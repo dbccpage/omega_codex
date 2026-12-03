@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.GraphBaseRestriction
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
+import AlgebraicGeometry.CycleClass.Thom.GraphBaseRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-! # Graph Open Immersion -/

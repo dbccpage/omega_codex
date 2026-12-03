@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CechModelSections
-import algebraic_geometry.quotients.finite_descent.FieldTensor
-import algebraic_geometry.quotients.finite_descent.FieldPoint
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelSections
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldPoint
 
 /-! # Model Section -/
 

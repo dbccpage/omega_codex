@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SignedCoefficientSums
+import NumberTheory.JointDickman.Counting.SignedCoefficientSums
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanSeparatedAlternatingComparison
-import group_theory.polycyclic_recognition.geometry.CartanPathTupleLifts
-import group_theory.polycyclic_recognition.analysis.CompactTupleThickening
-import group_theory.polycyclic_recognition.algebra.ShortSheetBridges
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSeparatedAlternatingComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPathTupleLifts
+import GroupTheory.PolycyclicRecognition.Analysis.CompactTupleThickening
+import GroupTheory.PolycyclicRecognition.Algebra.ShortSheetBridges
 
 namespace OAI
 

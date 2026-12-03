@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalBallUnitary
-import representation_theory.theta.adelic.RationalSU
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalBallUnitary
+import RepresentationTheory.Theta.Adelic.RationalSU
 
 /-! # Rational Ball Coordinates -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundNaturalNumbers
+import SetTheory.PartitionPrinciple.Geometry.GroundNaturalNumbers
 
 namespace OAI
 

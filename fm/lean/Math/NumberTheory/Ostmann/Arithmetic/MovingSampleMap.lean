@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSampleCoordinateLevels
-import number_theory.ostmann.arithmetic.MovingSlotRelabel
-import number_theory.ostmann.characters.TreeTupleProfiles
+import NumberTheory.Ostmann.Arithmetic.MovingSampleCoordinateLevels
+import NumberTheory.Ostmann.Arithmetic.MovingSlotRelabel
+import NumberTheory.Ostmann.Characters.TreeTupleProfiles
 
 namespace OAI
 

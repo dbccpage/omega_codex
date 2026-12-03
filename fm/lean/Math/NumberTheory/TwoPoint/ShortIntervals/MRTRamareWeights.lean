@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTRamareIdentity
+import NumberTheory.TwoPoint.ShortIntervals.MRTRamareIdentity
 
 namespace OAI
 

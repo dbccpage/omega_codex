@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryRectangles
-import computability.border_vnp.ShortenPublicWordRange
+import Computability.BorderVNP.PackedHistoryRectangles
+import Computability.BorderVNP.ShortenPublicWordRange
 
 /-! # Address and level range for every actual epoch rectangle -/
 

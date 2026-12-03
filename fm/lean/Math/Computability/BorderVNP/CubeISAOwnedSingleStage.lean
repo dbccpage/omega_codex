@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedStageFrame
+import Computability.BorderVNP.CubeISAOwnedStageFrame
 
 /-! # One complete oriented singleton stage with its actual frame setup -/
 

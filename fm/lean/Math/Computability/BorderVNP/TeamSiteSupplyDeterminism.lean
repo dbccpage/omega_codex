@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteSupply
+import Computability.BorderVNP.TeamSiteSupply
 
 /-! # Uniqueness of finite signed processor paths
 

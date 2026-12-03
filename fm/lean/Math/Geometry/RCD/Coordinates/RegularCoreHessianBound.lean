@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularBochnerDirectional
-import geometry.rcd.coordinates.RegularCoreBochner
-import geometry.rcd.coordinates.RegularTestAlgebra
+import Geometry.RCD.Coordinates.RegularBochnerDirectional
+import Geometry.RCD.Coordinates.RegularCoreBochner
+import Geometry.RCD.Coordinates.RegularTestAlgebra
 
 namespace OAI
 

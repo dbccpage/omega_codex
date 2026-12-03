@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteDilation
-import algebraic_geometry.hodge_conjecture.cm_extraction.BlockFamilyMatrices
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteDilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BlockFamilyMatrices
 
 /-! # Local Symplectic -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularActualFlux
-import mathematical_physics.defocusing_nls.certificates.HighAngularRayDecay
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularActualFlux
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularRayDecay
 
 namespace OAI
 

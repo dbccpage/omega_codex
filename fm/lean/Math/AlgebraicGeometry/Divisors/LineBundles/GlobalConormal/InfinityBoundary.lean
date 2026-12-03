@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.InfinityBundle
-import algebraic_geometry.divisors.line_bundles.conormal.InfinitySupport
-import algebraic_geometry.divisors.line_bundles.conormal.ProjectiveProper
-import algebraic_geometry.divisors.line_bundles.PullbackRange
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.InfinityBundle
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinitySupport
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ProjectiveProper
+import AlgebraicGeometry.Divisors.LineBundles.PullbackRange
 
 /-! # Infinity Boundary -/
 

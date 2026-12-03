@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionEarlyWorkspace
-import computability.border_vnp.DiagonalExternalSewScale
+import Computability.BorderVNP.TransmissionEarlyWorkspace
+import Computability.BorderVNP.DiagonalExternalSewScale
 
 /-! # Demand and geometry scratch for the actual rounded initial product cover -/
 

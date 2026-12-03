@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedFlexibleOriginalMesh
+import Combinatorics.Progressions.Estimates.AllocatedFlexibleOriginalMesh
 
 namespace OAI
 

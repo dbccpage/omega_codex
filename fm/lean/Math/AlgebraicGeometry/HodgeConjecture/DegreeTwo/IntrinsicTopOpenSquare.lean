@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicTopPushforward
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicTopPushforward
 
 /-! # Intrinsic Top Open Square -/
 

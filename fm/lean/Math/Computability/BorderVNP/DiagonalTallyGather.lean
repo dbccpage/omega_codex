@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMBroadcast
+import Computability.BorderVNP.DiagonalTallyRAMBroadcast
 
 /-!
 # Reading report operands through a public address vector

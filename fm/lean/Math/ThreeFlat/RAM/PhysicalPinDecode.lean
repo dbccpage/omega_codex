@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinFields
+import ThreeFlat.RAM.PhysicalPinFields
 
 namespace OAI
 /-! # The instruction expression implements the shape's row decoder -/

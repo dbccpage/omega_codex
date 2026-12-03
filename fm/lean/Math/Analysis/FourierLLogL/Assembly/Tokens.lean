@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.assembly.Duration
+import Analysis.FourierLLogL.Assembly.Duration
 /-! # The uniform output path -/
 
 open Function Set Filter

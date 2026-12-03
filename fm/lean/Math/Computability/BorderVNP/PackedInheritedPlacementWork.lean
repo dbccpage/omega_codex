@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedPlacementSum
+import Computability.BorderVNP.PackedInheritedPlacementSum
 
 /-! # The canonical complete staging tape for an arbitrary original work tape
 

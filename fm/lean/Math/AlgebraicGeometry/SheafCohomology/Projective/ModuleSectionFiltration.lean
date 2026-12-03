@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistPresentationRange
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistColumnRange
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistLocalGenerators
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousGeneratorImage
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsSurjective
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistPresentationRange
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistColumnRange
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistLocalGenerators
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousGeneratorImage
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsSurjective
 
 /-! # Module Section Filtration -/
 

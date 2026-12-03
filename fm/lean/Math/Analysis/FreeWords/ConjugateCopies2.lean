@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.ConjugateCopies
-import analysis.free_words.ConjugateFree
+import Analysis.FreeWords.ConjugateCopies
+import Analysis.FreeWords.ConjugateFree
 
 namespace OAI
 

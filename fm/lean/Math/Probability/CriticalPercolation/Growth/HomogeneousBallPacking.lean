@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
 
 namespace OAI
 

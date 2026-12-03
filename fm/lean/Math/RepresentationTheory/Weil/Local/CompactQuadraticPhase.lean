@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FiniteQuadraticPhase
-import representation_theory.weil.local.GaussianCompact
+import RepresentationTheory.Weil.Local.FiniteQuadraticPhase
+import RepresentationTheory.Weil.Local.GaussianCompact
 
 /-! # Compact Quadratic Phase -/
 

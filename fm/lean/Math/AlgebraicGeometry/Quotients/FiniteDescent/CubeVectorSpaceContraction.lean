@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeTensorCocycles
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeTensorCocycles
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Algebra.Exact.Basic
 

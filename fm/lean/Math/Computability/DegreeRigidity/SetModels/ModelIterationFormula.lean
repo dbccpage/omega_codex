@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ModelIterationTrace
+import Computability.DegreeRigidity.SetModels.ModelIterationTrace
 
 namespace OAI
 

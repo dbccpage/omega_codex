@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingStartupRoute
+import Computability.NearSquareRoot.ScheduleStagingStartupRoute
 
 /-! # Oversize split exponents on the complete physical startup machine
 

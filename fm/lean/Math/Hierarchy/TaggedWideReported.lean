@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideStack
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedWideStack
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Closing the physical shorter board on the native controller's link records -/

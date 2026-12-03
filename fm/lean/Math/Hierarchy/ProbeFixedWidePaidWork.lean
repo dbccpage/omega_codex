@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWidePaidRun
-import hierarchy.ProbeFixedPaidOperandWork
-import hierarchy.ProtocolRAMCoreSpillWork
-import hierarchy.ProtocolRAMCalendarSliceWork
+import Hierarchy.ProbeFixedWidePaidRun
+import Hierarchy.ProbeFixedPaidOperandWork
+import Hierarchy.ProtocolRAMCoreSpillWork
+import Hierarchy.ProtocolRAMCalendarSliceWork
 
 namespace OAI
 /-! # Pricing the actual direct, mate, forest, spill and boundary slices -/

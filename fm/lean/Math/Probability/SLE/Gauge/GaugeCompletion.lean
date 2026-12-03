@@ -1,4 +1,4 @@
-import probability.sle.gauge.ExactGaugeComparison
+import Probability.SLE.Gauge.ExactGaugeComparison
 
 namespace OAI
 

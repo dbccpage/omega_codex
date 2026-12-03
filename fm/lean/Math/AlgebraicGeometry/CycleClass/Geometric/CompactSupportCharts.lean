@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.CompactSupportExcision
-import algebraic_geometry.cycle_class.geometric.LocalHomologyCharts
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportExcision
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyCharts
 
 /-! # Compact Support Charts -/
 

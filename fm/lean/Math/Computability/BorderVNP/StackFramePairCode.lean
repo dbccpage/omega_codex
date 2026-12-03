@@ -1,5 +1,5 @@
-import computability.border_vnp.StackBooleanFrame
-import computability.rational_hitting.ProcedurePairs
+import Computability.BorderVNP.StackBooleanFrame
+import Computability.RationalHitting.ProcedurePairs
 
 /-!
 # Framing two bounded serialized words

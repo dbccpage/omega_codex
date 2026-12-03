@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.PicardCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.PicardCoordinates
 
 /-! # Picard Log -/
 

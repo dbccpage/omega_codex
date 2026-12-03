@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.WittVector.Complete
 import Mathlib.Data.ZMod.Basic
-import algebraic_geometry.picard.homomorphisms.Frobenius
+import AlgebraicGeometry.Picard.Homomorphisms.Frobenius
 
 /-! # Witt Prime -/
 

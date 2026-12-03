@@ -1,5 +1,5 @@
-import computability.integer_multiplication.morse.Opus
-import computability.integer_multiplication.scale.Stars
+import Computability.IntegerMultiplication.Morse.Opus
+import Computability.IntegerMultiplication.Scale.Stars
 
 namespace OAI
 namespace Computability

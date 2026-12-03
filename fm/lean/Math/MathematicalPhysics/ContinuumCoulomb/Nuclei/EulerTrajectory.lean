@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.EulerGeometry
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.EulerGeometry
 
 namespace OAI
 

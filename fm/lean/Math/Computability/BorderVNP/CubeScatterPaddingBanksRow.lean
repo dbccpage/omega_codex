@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPaddingBanks
+import Computability.BorderVNP.CubeScatterPaddingBanks
 
 /-! # Concrete three-pass and diagonal updates of the physical view banks -/
 

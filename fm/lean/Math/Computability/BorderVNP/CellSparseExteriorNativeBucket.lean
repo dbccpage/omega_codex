@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorNativeRun
-import computability.border_vnp.FragmentBucketProgram
-import computability.border_vnp.FragmentRowsBucketInput
+import Computability.BorderVNP.CellSparseExteriorNativeRun
+import Computability.BorderVNP.FragmentBucketProgram
+import Computability.BorderVNP.FragmentRowsBucketInput
 
 /-! # Feeding the actual stable-bucket output to the native sparse writer -/
 

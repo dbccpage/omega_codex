@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamTrace
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.PullbackUnit
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamTrace
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.PullbackUnit
 
 /-! # Trace Degree -/
 

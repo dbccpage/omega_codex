@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SlotOnMesh
+import MathematicalPhysics.Heisenberg.SlotOnMesh
 
 namespace OAI
 

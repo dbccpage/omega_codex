@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.commutator.AmplifiedTowerGeometry
-import analysis.commutator.IrreducibleMatrixTower
-import analysis.commutator.MatrixCornerInclusion
-import analysis.commutator.MatrixStandardForm
-import analysis.commutator.MatrixVectorTrace
-import analysis.commutator.NormalizedTowerFreePosition
+import Analysis.Commutator.AmplifiedTowerGeometry
+import Analysis.Commutator.IrreducibleMatrixTower
+import Analysis.Commutator.MatrixCornerInclusion
+import Analysis.Commutator.MatrixStandardForm
+import Analysis.Commutator.MatrixVectorTrace
+import Analysis.Commutator.NormalizedTowerFreePosition
 
 namespace OAI
 

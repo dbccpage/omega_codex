@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.geometric.FrobeniusCharacteristicPolynomial
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleTateCharacteristicPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.FrobeniusCharacteristicPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleTateCharacteristicPolynomial
 
 /-! # Etale Integer Characteristic Polynomial -/
 

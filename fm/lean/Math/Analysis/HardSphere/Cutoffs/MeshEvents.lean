@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.FreePathExpectation
-import analysis.hard_sphere.path_bounds.FreeVisitTravel
-import analysis.hard_sphere.cutoffs.MeshMoment
+import Analysis.HardSphere.Geometry.FreePathExpectation
+import Analysis.HardSphere.PathBounds.FreeVisitTravel
+import Analysis.HardSphere.Cutoffs.MeshMoment
 
 namespace OAI
 

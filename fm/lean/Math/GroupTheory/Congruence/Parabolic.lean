@@ -1,4 +1,4 @@
-import group_theory.congruence.OddHomology
+import GroupTheory.Congruence.OddHomology
 
 namespace OAI
 

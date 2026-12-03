@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveConnectionCech
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectivePhaseDefect
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveConnectionCech
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectivePhaseDefect
 
 /-! # Projective Curvature Defect -/
 

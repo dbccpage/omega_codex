@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import geometry.nodal_sets.elliptic.CompactSmoothExtension
+import Geometry.NodalSets.Elliptic.CompactSmoothExtension
 
 namespace OAI
 

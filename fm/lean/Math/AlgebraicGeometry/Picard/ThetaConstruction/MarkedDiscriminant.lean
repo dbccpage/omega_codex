@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.PolarizationTypeData
-import algebraic_geometry.picard.theta_construction.IntegralDualLe
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationTypeData
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualLe
 
 /-! # Marked Discriminant -/
 

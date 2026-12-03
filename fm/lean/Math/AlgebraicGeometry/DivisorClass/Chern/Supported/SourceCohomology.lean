@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SingularSheafPullback
-import algebraic_topology.cohomology.singular.SupportedRelativeComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularSheafPullback
+import AlgebraicTopology.Cohomology.Singular.SupportedRelativeComparison
 
 /-! # Source Cohomology -/
 

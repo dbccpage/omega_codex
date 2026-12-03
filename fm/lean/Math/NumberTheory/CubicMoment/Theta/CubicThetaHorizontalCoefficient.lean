@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaTorusCellIntegral
-import number_theory.cubic_moment.theta.CubicThetaEisensteinTorus
+import NumberTheory.CubicMoment.Theta.CubicThetaTorusCellIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinTorus
 
 namespace OAI
 

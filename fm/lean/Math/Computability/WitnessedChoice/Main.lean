@@ -1,4 +1,4 @@
-import computability.witnessed_choice.ChoiceSeparation
+import Computability.WitnessedChoice.ChoiceSeparation
 
 namespace OAI
 

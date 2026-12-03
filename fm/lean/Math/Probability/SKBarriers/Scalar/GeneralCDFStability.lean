@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.DyadicCDFStability
-import probability.sk_barriers.scalar.ScalarGeneralTerminal
+import Probability.SKBarriers.Scalar.DyadicCDFStability
+import Probability.SKBarriers.Scalar.ScalarGeneralTerminal
 
 namespace OAI
 

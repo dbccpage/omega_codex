@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMRouteSettlement
+import Hierarchy.ProtocolRAMRouteSettlement
 
 namespace OAI
 /-! # Mounting the two core/catalyst occurrence directories in the public header -/

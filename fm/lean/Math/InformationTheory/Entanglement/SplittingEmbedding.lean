@@ -1,5 +1,5 @@
-import analysis.quantum.ppt_square.FieldExtension
-import analysis.quantum.ppt_square.SplittingSetup
+import Analysis.Quantum.PPTSquare.FieldExtension
+import Analysis.Quantum.PPTSquare.SplittingSetup
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 namespace OAI

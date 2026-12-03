@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Unipotent
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Unipotent
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import Mathlib.NumberTheory.Padics.ProperSpace
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.RefilteredExpansionErrorBudget
-import combinatorics.progressions.estimates.ControlledRefilteredRecoveredExpansion
-import combinatorics.progressions.estimates.PrescribedComplementInputPartition
-import combinatorics.progressions.polynomial.TrivialPolynomialData
+import Combinatorics.Progressions.Dynamics.RefilteredExpansionErrorBudget
+import Combinatorics.Progressions.Estimates.ControlledRefilteredRecoveredExpansion
+import Combinatorics.Progressions.Estimates.PrescribedComplementInputPartition
+import Combinatorics.Progressions.Polynomial.TrivialPolynomialData
 
 namespace OAI
 

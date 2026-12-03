@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.FarPairError
-import measure_theory.falconer_completion.graphs.SpherePairFarSupported
+import MeasureTheory.FalconerCompletion.Graphs.FarPairError
+import MeasureTheory.FalconerCompletion.Graphs.SpherePairFarSupported
 
 namespace OAI
 

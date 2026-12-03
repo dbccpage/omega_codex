@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.PrescribedCurvature
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Betti
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.PrescribedCurvature
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Betti
 
 /-! # Metric Curvature -/
 

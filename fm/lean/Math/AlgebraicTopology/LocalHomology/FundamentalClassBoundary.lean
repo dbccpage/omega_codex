@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.FundamentalClass
+import AlgebraicTopology.LocalHomology.FundamentalClass
 
 /-! # Fundamental Class Boundary -/
 

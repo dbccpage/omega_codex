@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.FlatDescent
+import AlgebraicGeometry.SectionFields.FlatDescent
 
 namespace OAI
 

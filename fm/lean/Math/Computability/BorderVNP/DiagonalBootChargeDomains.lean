@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedJointCharge
+import Computability.BorderVNP.DiagonalIssuedJointCharge
 
 /-! # Clocks and charged visits of one physical boot family -/
 

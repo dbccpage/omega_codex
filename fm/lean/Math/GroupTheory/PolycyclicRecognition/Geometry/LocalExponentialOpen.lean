@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.DynkinLocalExponential
+import GroupTheory.PolycyclicRecognition.Geometry.DynkinLocalExponential
 
 namespace OAI
 

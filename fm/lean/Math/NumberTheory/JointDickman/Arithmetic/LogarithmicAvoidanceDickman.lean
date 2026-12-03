@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.LogarithmicAvoidanceRecurrence
-import number_theory.joint_dickman.arithmetic.DickmanReciprocalIntegral
+import NumberTheory.JointDickman.Arithmetic.LogarithmicAvoidanceRecurrence
+import NumberTheory.JointDickman.Arithmetic.DickmanReciprocalIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.RellichSmoothing
+import MathematicalPhysics.BFSS.RellichSmoothing
 
 namespace OAI
 

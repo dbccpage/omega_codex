@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.FiltrationSeparation
-import algebraic_geometry.stable_coordinate.FilteredRees
+import AlgebraicGeometry.StableCoordinate.FiltrationSeparation
+import AlgebraicGeometry.StableCoordinate.FilteredRees
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 

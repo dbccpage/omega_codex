@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.TorsionKernelFrame
-import algebraic_geometry.picard.poincare_bundle.symmetric.KernelTrivialization
-import algebraic_geometry.picard.poincare_bundle.kernel.IntersectionFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.TorsionKernelFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.KernelTrivialization
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.IntersectionFrames
 
 /-! # Obstruction -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsViews
-import linear_algebra.spectral_books.uniform_decorations.UniformDecorations
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsViews
+import LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
 
 /-! # Invariance of local label tests under map isomorphisms -/
 

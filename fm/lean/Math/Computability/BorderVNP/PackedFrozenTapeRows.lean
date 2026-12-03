@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenTapeCarry
+import Computability.BorderVNP.PackedFrozenTapeCarry
 
 /-! # Stable record order in the parallel frozen history tape -/
 

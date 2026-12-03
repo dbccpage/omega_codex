@@ -1,4 +1,4 @@
-import analysis.triangular.signs.ExceptionalInterval
+import Analysis.Triangular.Signs.ExceptionalInterval
 
 namespace OAI
 

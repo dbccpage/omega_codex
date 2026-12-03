@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CorrectedPrimeBilinear
-import number_theory.cubic_moment.estimates.FullPrimeModelOverlap
+import NumberTheory.CubicMoment.Estimates.CorrectedPrimeBilinear
+import NumberTheory.CubicMoment.Estimates.FullPrimeModelOverlap
 
 namespace OAI
 

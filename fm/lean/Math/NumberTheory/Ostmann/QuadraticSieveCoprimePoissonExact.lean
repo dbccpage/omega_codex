@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveCoprimePoissonCoefficients
-import number_theory.ostmann.QuadraticSieveCoprimePoissonErrors
-import number_theory.ostmann.QuadraticSieveCoprimePoissonTruncation
+import NumberTheory.Ostmann.QuadraticSieveCoprimePoissonCoefficients
+import NumberTheory.Ostmann.QuadraticSieveCoprimePoissonErrors
+import NumberTheory.Ostmann.QuadraticSieveCoprimePoissonTruncation
 
 namespace OAI
 

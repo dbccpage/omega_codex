@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderComplete
-import computability.vpvnp.LiveHeaderPrefixReject
+import Computability.VPVNP.LiveHeaderComplete
+import Computability.VPVNP.LiveHeaderPrefixReject
 
 /-!
 # Rejection of malformed padding by the complete native header table

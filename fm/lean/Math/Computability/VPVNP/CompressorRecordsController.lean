@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordFrame
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.CompressorRecordFrame
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Native controller for the compressor's directory of stages

@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.SecondaryBatch
+import Combinatorics.PlanarL1.SecondaryBatch
 
 namespace OAI
 

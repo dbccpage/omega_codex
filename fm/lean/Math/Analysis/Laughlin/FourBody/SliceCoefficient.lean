@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.Parity
-import analysis.laughlin.four_body.SlaterCoefficient
+import Analysis.Laughlin.FourBody.Parity
+import Analysis.Laughlin.FourBody.SlaterCoefficient
 
 namespace OAI
 

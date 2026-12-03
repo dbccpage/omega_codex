@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.QuotientCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.QuotientCover
 import Mathlib.RingTheory.Flat.LocallyFree
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

@@ -1,5 +1,5 @@
-import linear_algebra.moore.Cofactor
-import linear_algebra.moore.Kernel
+import LinearAlgebra.Moore.Cofactor
+import LinearAlgebra.Moore.Kernel
 
 /-! The cofactor adjugate identity, including singular quaternionic matrices. -/
 

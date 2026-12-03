@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Tower
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Tower
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamEquivalence
 
 /-! # Forms -/
 

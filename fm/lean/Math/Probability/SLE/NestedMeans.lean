@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.RectangleMeans
+import Probability.SLE.RectangleMeans
 
 namespace OAI
 

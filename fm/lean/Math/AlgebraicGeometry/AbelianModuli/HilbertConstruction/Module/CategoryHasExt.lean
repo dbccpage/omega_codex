@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.CategoryProjectives
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.CategoryProjectives
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 
 /-! # Category Has Ext -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLp
 
 /-! # One Form Frame Change -/
 

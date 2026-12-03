@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.AtomicMatrix
-import analysis.triangular.certificate.AtomicCandidate
+import Analysis.Triangular.Certificate.AtomicMatrix
+import Analysis.Triangular.Certificate.AtomicCandidate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.local.PrincipalSquareClasses
-import representation_theory.weil.local.NormSquareClasses
-import representation_theory.weil.local.CompactGroupIndex
+import RepresentationTheory.Weil.Local.PrincipalSquareClasses
+import RepresentationTheory.Weil.Local.NormSquareClasses
+import RepresentationTheory.Weil.Local.CompactGroupIndex
 
 /-! # Square Comparison -/
 

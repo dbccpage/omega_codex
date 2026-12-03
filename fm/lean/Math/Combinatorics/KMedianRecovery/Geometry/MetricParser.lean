@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.RationalStream
-import combinatorics.k_median_recovery.encoding.MatrixRows
-import combinatorics.k_median_recovery.recovery.RawUnary
+import Combinatorics.KMedianRecovery.Encoding.RationalStream
+import Combinatorics.KMedianRecovery.Encoding.MatrixRows
+import Combinatorics.KMedianRecovery.Recovery.RawUnary
 
 namespace OAI
 

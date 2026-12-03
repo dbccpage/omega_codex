@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryGrainPorts
-import hierarchy.DescentNextSignedRAM
+import Hierarchy.DescentOrdinaryGrainPorts
+import Hierarchy.DescentNextSignedRAM
 
 namespace OAI
 /-! # Physical coverage of both end roles, normalized child offsets, and padding -/

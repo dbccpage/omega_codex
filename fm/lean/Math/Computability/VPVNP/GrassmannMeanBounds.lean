@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannTypes
+import Computability.VPVNP.GrassmannTypes
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.Algebra.GroupWithZero
 import Mathlib.LinearAlgebra.Dimension.Constructions

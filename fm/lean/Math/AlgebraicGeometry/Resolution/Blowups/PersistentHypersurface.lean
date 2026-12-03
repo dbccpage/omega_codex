@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.DifferentialIdealTransform
-import algebraic_geometry.resolution.blowups.HypersurfaceChart
+import AlgebraicGeometry.Resolution.Blowups.DifferentialIdealTransform
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceChart
 
 /-! # Persistent Hypersurface -/
 

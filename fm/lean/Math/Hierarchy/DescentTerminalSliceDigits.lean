@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSliceRaw
-import hierarchy.DescentTerminalSliceClass
-import hierarchy.DescentTerminalRoleBirthWords
-import hierarchy.DescentPrimitivePaletteAllFit
+import Hierarchy.DescentTerminalSliceRaw
+import Hierarchy.DescentTerminalSliceClass
+import Hierarchy.DescentTerminalRoleBirthWords
+import Hierarchy.DescentPrimitivePaletteAllFit
 
 namespace OAI
 /-! # Reconstruct the six raw role fields from the original dated counters -/

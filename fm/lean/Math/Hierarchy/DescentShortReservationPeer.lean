@@ -1,5 +1,5 @@
-import hierarchy.DescentGoodPortCoherence
-import hierarchy.DescentPairedKeyComparison
+import Hierarchy.DescentGoodPortCoherence
+import Hierarchy.DescentPairedKeyComparison
 
 namespace OAI
 /-! # Computing actual rotor peer-column prefixes from host-shared comparisons and short interval names -/

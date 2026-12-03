@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineLazyTable
+import Computability.DirectedFeedback.Machines.MachineLazyTable
 
 namespace OAI
 

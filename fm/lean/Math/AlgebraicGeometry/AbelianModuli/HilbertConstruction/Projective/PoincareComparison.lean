@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.RelativePicardInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.RepresentingIsoPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.RelativePicardInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.RepresentingIsoPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointNormalization
 
 /-! # Poincare Comparison -/
 

@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.RasterChords
+import Combinatorics.HoneycombChords.RasterChords
 
 namespace OAI
 

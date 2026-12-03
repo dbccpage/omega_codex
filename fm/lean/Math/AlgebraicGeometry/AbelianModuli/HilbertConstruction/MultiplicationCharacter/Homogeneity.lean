@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.LineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.CharacterTranslation
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.FppfPointRoots
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FamilyTranslationPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.LocalEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.CharacterTranslation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.FppfPointRoots
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FamilyTranslationPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.LocalEquality
 
 /-! # Homogeneity -/
 

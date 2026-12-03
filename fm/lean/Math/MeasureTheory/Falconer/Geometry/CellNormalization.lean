@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.RadialZoomBounds
-import measure_theory.falconer.geometry.FiniteScaleBall
-import measure_theory.falconer.recursion.ProfileIncrementFrostman
+import MeasureTheory.Falconer.Radial.RadialZoomBounds
+import MeasureTheory.Falconer.Geometry.FiniteScaleBall
+import MeasureTheory.Falconer.Recursion.ProfileIncrementFrostman
 
 namespace OAI
 

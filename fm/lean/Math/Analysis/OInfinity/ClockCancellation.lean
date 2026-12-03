@@ -1,4 +1,4 @@
-import analysis.o_infinity.ClockCorrection
+import Analysis.OInfinity.ClockCorrection
 
 namespace OAI
 

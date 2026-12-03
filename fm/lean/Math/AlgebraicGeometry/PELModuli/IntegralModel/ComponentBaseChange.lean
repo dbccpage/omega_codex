@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.SplitComponents
-import algebraic_geometry.pel_moduli.integral_model.DisjointOpenCoverFinite
-import algebraic_geometry.pel_moduli.integral_model.section.Comparisons
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.SplitComponents
+import AlgebraicGeometry.PELModuli.IntegralModel.DisjointOpenCoverFinite
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
 
 /-! # Component Base Change -/
 

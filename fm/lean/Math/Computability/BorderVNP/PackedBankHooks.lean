@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenSeedDescriptorEndpoints
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.ShortenSeedDescriptorEndpoints
+import Computability.BorderVNP.CellSparseSemantics
 
 /-! # Canonical hook words at a sewn terminal
 

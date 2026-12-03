@@ -1,8 +1,8 @@
-import computability.quantum_factoring.BitStackRationalDivision
-import optimization.linear_programming.price_game.ControlScalarMachine
-import optimization.linear_programming.price_game.MarketContextMap
-import optimization.linear_programming.games.ChancePrecision
-import optimization.linear_programming.oracle_spec.ArithmeticEncoding
+import Computability.QuantumFactoring.BitStackRationalDivision
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.MarketContextMap
+import Optimization.LinearProgramming.Games.ChancePrecision
+import Optimization.LinearProgramming.OracleSpec.ArithmeticEncoding
 
 /-! Binary products and the small-discount parameters. The exponent and factorial
 argument are both supplied in unary. Each intermediate binary product fits in

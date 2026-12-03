@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSum
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSum
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonJets
 
 /-! # Intrinsic Kernel Sum Jets -/
 

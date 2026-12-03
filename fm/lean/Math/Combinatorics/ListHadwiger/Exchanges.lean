@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.BagContraction
+import Combinatorics.ListHadwiger.BagContraction
 
 namespace OAI
 

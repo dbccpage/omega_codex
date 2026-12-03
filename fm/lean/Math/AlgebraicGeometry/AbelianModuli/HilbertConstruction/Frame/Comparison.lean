@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.FrameRestriction
 
 /-! # Comparison -/
 

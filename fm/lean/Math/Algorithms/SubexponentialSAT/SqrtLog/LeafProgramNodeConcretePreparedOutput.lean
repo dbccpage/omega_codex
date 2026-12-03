@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteQueryOutput
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteQueryPreparation
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeNativeDense
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteQueryOutput
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteQueryPreparation
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeNativeDense
 
 namespace OAI.Algorithms
 

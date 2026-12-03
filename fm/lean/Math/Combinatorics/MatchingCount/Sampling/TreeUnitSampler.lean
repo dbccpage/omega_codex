@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeUnitDraw
-import combinatorics.matching_count.sampling.TreeUnitAssemble
+import Combinatorics.MatchingCount.Sampling.TreeUnitDraw
+import Combinatorics.MatchingCount.Sampling.TreeUnitAssemble
 
 namespace OAI
 

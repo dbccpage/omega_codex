@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeGCD
+import Combinatorics.MatchingCount.Arithmetic.TreeGCD
 
 namespace OAI
 

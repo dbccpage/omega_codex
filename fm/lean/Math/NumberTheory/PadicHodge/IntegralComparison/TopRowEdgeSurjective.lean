@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.TopRowEdge
-import number_theory.padic_hodge.integral_comparison.module.TotalFiltration
+import NumberTheory.PadicHodge.IntegralComparison.TopRowEdge
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalFiltration
 
 /-! # Top Row Edge Surjective -/
 

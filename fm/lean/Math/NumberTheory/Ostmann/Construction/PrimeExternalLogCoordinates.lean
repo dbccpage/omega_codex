@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SmoothGiantExternalAverage
-import number_theory.ostmann.arithmetic.MovingOuterKernel
+import NumberTheory.Ostmann.Construction.SmoothGiantExternalAverage
+import NumberTheory.Ostmann.Arithmetic.MovingOuterKernel
 
 namespace OAI
 

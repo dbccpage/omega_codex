@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleCanonicalSuffix
-import computability.vpvnp.PairShrinkSelectedKernelTransport
+import Computability.VPVNP.PairShrinkRoleCanonicalSuffix
+import Computability.VPVNP.PairShrinkSelectedKernelTransport
 
 /-! # The native shrinking suffix at the original selected term -/
 

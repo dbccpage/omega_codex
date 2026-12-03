@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillCases
-import hierarchy.ProbeFixedWideDirectInvoice
-import hierarchy.ProbeFixedWideBroadcastBits
+import Hierarchy.ProbeFixedWideSpillCases
+import Hierarchy.ProbeFixedWideDirectInvoice
+import Hierarchy.ProbeFixedWideBroadcastBits
 
 namespace OAI
 /-! # The original direct, mate, tree and overflow invoice at a dated attempt -/

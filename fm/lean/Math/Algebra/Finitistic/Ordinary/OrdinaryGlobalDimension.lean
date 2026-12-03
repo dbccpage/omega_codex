@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryProductOpposite
-import algebra.finitistic.ordinary.OrdinaryTensorGlobalDimension
+import Algebra.Finitistic.Ordinary.OrdinaryProductOpposite
+import Algebra.Finitistic.Ordinary.OrdinaryTensorGlobalDimension
 
 namespace OAI
 noncomputable section

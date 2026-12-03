@@ -1,5 +1,5 @@
-import hierarchy.DescentInitialDatePorts
-import hierarchy.DescentRegisterTimelineCore
+import Hierarchy.DescentInitialDatePorts
+import Hierarchy.DescentRegisterTimelineCore
 
 namespace OAI
 /-! # Public register addresses and memory along a sequence of native dates -/

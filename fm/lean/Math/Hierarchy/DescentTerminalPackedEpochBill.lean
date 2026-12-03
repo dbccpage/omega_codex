@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedEpochBill
-import hierarchy.DescentPackedEpochReader
+import Hierarchy.DescentPackedEpochBill
+import Hierarchy.DescentPackedEpochReader
 
 namespace OAI
 /-! # Packed rejection cost for the common independent-copy coefficient run -/

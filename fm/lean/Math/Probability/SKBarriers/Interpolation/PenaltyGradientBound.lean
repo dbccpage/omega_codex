@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.RootHessianIdentity
+import Probability.SKBarriers.Hierarchy.RootHessianIdentity
 
 namespace OAI
 

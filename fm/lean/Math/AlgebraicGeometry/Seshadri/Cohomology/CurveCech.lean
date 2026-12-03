@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.FiniteCover
-import algebraic_geometry.seshadri.divisors.OpenSectionsLinear
-import algebraic_geometry.seshadri.cohomology.ExtCokernel
+import AlgebraicGeometry.Seshadri.Cohomology.FiniteCover
+import AlgebraicGeometry.Seshadri.Divisors.OpenSectionsLinear
+import AlgebraicGeometry.Seshadri.Cohomology.ExtCokernel
 
 namespace OAI
 

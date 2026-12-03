@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.OpenImmersion
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GysinSmall
-import algebraic_geometry.cycle_class.thom.SmallerOpenDetection
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.OpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GysinSmall
+import AlgebraicGeometry.CycleClass.Thom.SmallerOpenDetection
 
 /-! # Gysin Open -/
 

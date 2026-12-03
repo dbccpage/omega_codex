@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSpanDispatch
-import hierarchy.DescentResetRetainedCableValue
-import hierarchy.DescentRangePage
+import Hierarchy.DescentResetSpanDispatch
+import Hierarchy.DescentResetRetainedCableValue
+import Hierarchy.DescentRangePage
 
 namespace OAI
 /-! # Normalization of an actual paid operand field at a registered range address -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.fields.FiniteModels
-import probability.spherical_field.quantiles.Distribution
+import Probability.SphericalField.Fields.FiniteModels
+import Probability.SphericalField.Quantiles.Distribution
 
 namespace OAI
 

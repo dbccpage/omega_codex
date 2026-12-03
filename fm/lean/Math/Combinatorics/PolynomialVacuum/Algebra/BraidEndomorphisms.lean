@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.TensorYangBaxter
+import Combinatorics.PolynomialVacuum.Algebra.TensorYangBaxter
 
 namespace OAI
 

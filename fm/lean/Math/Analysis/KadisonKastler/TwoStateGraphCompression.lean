@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphCompressionVectors
-import analysis.kadison_kastler.TwoStateCornerCompression
+import Analysis.KadisonKastler.GraphCompressionVectors
+import Analysis.KadisonKastler.TwoStateCornerCompression
 
 namespace OAI
 

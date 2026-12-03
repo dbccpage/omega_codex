@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SupportPlaces
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlaceAt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SupportPlaces
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlaceAt
 
 /-! # Truncated Lower -/
 

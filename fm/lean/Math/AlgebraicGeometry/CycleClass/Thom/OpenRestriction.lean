@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.OpenNormalPair
-import algebraic_geometry.cycle_class.thom.Degree
-import algebraic_geometry.cycle_class.thom.FixedNormalPair
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.OpenNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.FixedNormalPair
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Open Restriction -/
 

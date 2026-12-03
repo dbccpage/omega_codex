@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeExtensionCount
+import NumberTheory.TotientAsymptotic.PrimeExtensionCount
 
 namespace OAI
 

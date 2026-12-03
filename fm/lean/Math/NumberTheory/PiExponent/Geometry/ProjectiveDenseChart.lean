@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.WeightedCompactification
+import NumberTheory.PiExponent.Approximation.WeightedCompactification
 
 namespace OAI
 

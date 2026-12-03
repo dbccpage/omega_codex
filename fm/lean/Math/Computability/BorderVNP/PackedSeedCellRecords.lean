@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSeedResourceRate
-import computability.border_vnp.PackedBottomBoxCharges
-import computability.border_vnp.PackedBankPublicNodes
-import computability.border_vnp.PackedGroupedEpochs
+import Computability.BorderVNP.PackedSeedResourceRate
+import Computability.BorderVNP.PackedBottomBoxCharges
+import Computability.BorderVNP.PackedBankPublicNodes
+import Computability.BorderVNP.PackedGroupedEpochs
 
 /-!
 # Physical local records on each original wired grid tile

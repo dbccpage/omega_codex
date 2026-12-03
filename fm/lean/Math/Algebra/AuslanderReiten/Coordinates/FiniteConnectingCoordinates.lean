@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.homology.ShortExactConnecting
-import algebra.auslander_reiten.modules.FiniteModuleNaturality
-import algebra.auslander_reiten.complete.ProjectiveCompleteResolution
+import Algebra.AuslanderReiten.Homology.ShortExactConnecting
+import Algebra.AuslanderReiten.Modules.FiniteModuleNaturality
+import Algebra.AuslanderReiten.Complete.ProjectiveCompleteResolution
 
 namespace OAI
 

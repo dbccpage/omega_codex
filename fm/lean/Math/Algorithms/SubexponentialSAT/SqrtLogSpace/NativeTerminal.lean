@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramTrivial
-import algorithms.subexponential_sat.sqrt_log_space.NativeCorrect
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeaf
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramTrivial
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeaf
 
 /-! Actual outer-CNF terminal handling. The ambient unary header is retained;
 an empty formula emits its full count 2^n, and an empty clause emits zero. -/

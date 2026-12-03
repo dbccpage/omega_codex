@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Completion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Completion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
 
 /-! # Paired Completion -/
 

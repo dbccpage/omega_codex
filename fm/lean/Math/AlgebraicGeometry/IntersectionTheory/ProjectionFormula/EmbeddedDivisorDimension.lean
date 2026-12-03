@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.PointClosureDimension
-import algebraic_geometry.divisor_class.chern.SupportCodimension
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.PointClosureDimension
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyFiber
 
 /-! # Embedded Divisor Dimension -/
 

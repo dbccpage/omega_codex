@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.absorption.CentralHalfFlipIntertwining
-import analysis.jiang_su.absorption.TensorIdealAbsorption
-import analysis.jiang_su.tensor_products.HilbertTensorCache
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Absorption.CentralHalfFlipIntertwining
+import Analysis.JiangSu.Absorption.TensorIdealAbsorption
+import Analysis.JiangSu.TensorProducts.HilbertTensorCache
 
 namespace OAI
 

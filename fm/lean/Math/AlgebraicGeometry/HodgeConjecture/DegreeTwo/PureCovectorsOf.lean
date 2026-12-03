@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.Bidegree
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Pure Covectors Of -/

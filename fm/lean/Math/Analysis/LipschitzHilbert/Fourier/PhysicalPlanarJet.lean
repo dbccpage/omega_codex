@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PhysicalPlanarPacket
+import Analysis.LipschitzHilbert.Packets.PhysicalPlanarPacket
 
 namespace OAI
 

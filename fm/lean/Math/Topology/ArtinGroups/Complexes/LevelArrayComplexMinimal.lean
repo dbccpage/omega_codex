@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorArray2
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.complexes.Sum
-import topology.artin_groups.complexes.SumTestEquiv
+import Topology.ArtinGroups.Complexes.GeneratorArray2
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.Sum
+import Topology.ArtinGroups.Complexes.SumTestEquiv
 
 namespace OAI
 

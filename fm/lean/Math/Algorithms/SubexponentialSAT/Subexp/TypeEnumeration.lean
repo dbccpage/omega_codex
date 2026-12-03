@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.AssignmentAlphabetSemantics
-import algorithms.subexponential_sat.subexp.FiberEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.AssignmentAlphabetSemantics
+import Algorithms.SubexponentialSAT.Subexp.FiberEnumeration
 
 namespace OAI.Algorithms
 

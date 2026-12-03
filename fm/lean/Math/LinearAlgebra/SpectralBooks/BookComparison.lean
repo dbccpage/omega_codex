@@ -1,5 +1,5 @@
-import geometry.hyperbolic_groups.CATZero
-import geometry.integral_fillings.geometry.Comparison
+import Geometry.HyperbolicGroups.CATZero
+import Geometry.IntegralFillings.Geometry.Comparison
 
 /-! # Equivalent CAT(0) comparisons for the metric ultralimits and the Euclidean pages -/
 

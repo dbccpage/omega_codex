@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.IsomorphismDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.IsomorphismDescent
 import Mathlib.AlgebraicGeometry.ResidueField
 
 /-! # Isomorphism Field Descent -/

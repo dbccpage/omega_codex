@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.HigherLocalization
-import analysis.pde.dirichlet.rough.boundary.HalfballBootstrap
+import Analysis.PDE.Dirichlet.Rough.HigherLocalization
+import Analysis.PDE.Dirichlet.Rough.Boundary.HalfballBootstrap
 
 noncomputable section
 open Set Filter Metric

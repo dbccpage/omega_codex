@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.currents.ComponentMass
-import geometry.integral_fillings.currents.ActionLimits
+import Geometry.IntegralFillings.Currents.ComponentMass
+import Geometry.IntegralFillings.Currents.ActionLimits
 
 namespace OAI
 

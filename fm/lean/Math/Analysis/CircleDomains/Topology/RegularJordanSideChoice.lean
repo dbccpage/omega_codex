@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.LevelChartBox
+import Analysis.CircleDomains.Transfer.LevelChartBox
 
 namespace OAI
 

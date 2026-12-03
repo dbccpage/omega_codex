@@ -1,7 +1,7 @@
-import hierarchy.ProbeFlattening
-import hierarchy.ProbeLocalReplacement
-import linear_algebra.spectral_books.GeodesicExtension
-import linear_algebra.spectral_books.Theorem
+import Hierarchy.ProbeFlattening
+import Hierarchy.ProbeLocalReplacement
+import LinearAlgebra.SpectralBooks.GeodesicExtension
+import LinearAlgebra.SpectralBooks.Theorem
 
 namespace OAI
 /-! # Local Euclidean frames directly for an exact finite normalized spectral test -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalNeighborCalendar
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentTerminalNeighborCalendar
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Fixed H-times-D count rows, including empty neighbor entries and the reverse side -/

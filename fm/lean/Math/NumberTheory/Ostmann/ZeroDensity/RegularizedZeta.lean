@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.RemovableSingularity
-import number_theory.ostmann.characters.CharacterRightHalfPlane
+import NumberTheory.Ostmann.Characters.CharacterRightHalfPlane
 import PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation
 
 namespace OAI

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortScheduleTape
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathRelabelingProperties
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortScheduleTape
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathRelabelingProperties
 
 namespace OAI
 

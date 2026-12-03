@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TerminalLaw
+import Combinatorics.TriangleRemoval.Process.TerminalLaw
 
 namespace OAI
 

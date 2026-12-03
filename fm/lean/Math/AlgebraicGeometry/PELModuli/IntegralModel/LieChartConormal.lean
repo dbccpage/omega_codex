@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.LieFamilyDifferential
-import algebraic_geometry.pel_moduli.integral_model.section.TangentComparison
-import algebraic_geometry.pel_moduli.integral_model.AbelianConormalCharts
+import AlgebraicGeometry.PELModuli.IntegralModel.LieFamilyDifferential
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.TangentComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.AbelianConormalCharts
 
 /-! # Lie Chart Conormal -/
 

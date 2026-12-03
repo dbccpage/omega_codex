@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RotationalTwistLift
+import GroupTheory.PolycyclicRecognition.Geometry.RotationalTwistLift
 
 namespace OAI
 

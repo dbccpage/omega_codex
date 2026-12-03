@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SignedRightJacobiBasic
+import NumberTheory.Ostmann.Arithmetic.SignedRightJacobiBasic
 
 namespace OAI
 

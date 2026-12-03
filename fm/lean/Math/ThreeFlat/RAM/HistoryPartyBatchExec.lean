@@ -1,13 +1,13 @@
-import three_flat.ram.HistoryPartyBatch
-import three_flat.ram.HistoryPartyBootExec
-import three_flat.ram.HistoryPartySpecialization
-import three_flat.ram.HistoryPartyTapeRun
-import three_flat.ram.HistorySelectedRead
-import three_flat.ram.HistoryGeneratedStore
-import three_flat.ram.ExpressionReads
-import three_flat.ram.PhysicalExactRun
-import three_flat.ram.HeaderPipeline
-import three_flat.ram.WordQuotients
+import ThreeFlat.RAM.HistoryPartyBatch
+import ThreeFlat.RAM.HistoryPartyBootExec
+import ThreeFlat.RAM.HistoryPartySpecialization
+import ThreeFlat.RAM.HistoryPartyTapeRun
+import ThreeFlat.RAM.HistorySelectedRead
+import ThreeFlat.RAM.HistoryGeneratedStore
+import ThreeFlat.RAM.ExpressionReads
+import ThreeFlat.RAM.PhysicalExactRun
+import ThreeFlat.RAM.HeaderPipeline
+import ThreeFlat.RAM.WordQuotients
 
 namespace OAI
 /-! # Native generation of a selected party's batch header, command rows and operands -/

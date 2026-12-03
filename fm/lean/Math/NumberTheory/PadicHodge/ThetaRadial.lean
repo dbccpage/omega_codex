@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.FrobeniusSlopeThetaRoot
-import representation_theory.hecke.GeometricFamily
-import representation_theory.hecke.Theta
+import NumberTheory.PadicHodge.FrobeniusSlopeThetaRoot
+import RepresentationTheory.Hecke.GeometricFamily
+import RepresentationTheory.Hecke.Theta
 
 /-! # Theta Radial -/
 

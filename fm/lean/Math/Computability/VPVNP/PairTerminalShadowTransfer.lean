@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalShadowSpan
-import computability.vpvnp.LiveProgramCompressedPair
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairTerminalShadowSpan
+import Computability.VPVNP.LiveProgramCompressedPair
+import Computability.VPVNP.CompressorSourceTransport
 
 /-! # Preservation of the histogram descriptor through actual pair-stage transfers
 

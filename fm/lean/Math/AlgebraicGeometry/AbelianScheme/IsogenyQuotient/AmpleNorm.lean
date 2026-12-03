@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormSectionAffine
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormSectionAffine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 
 /-! # Ample Norm -/
 

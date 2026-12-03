@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.affine.MorphismOrdinaryPullback
-import number_theory.padic_hodge.integral_comparison.IndexedOrdinaryProjectedReindex
-import algebraic_geometry.crystalline.cohomology.affine.MorphismPairProducts
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.RefinementCoordinate
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismOrdinaryPullback
+import NumberTheory.PadicHodge.IntegralComparison.IndexedOrdinaryProjectedReindex
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismPairProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.RefinementCoordinate
 
 /-! # Morphism Ordinary Cech Coordinates -/
 

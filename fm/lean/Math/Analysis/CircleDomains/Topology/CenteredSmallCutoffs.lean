@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmallEnergyCutoff
+import Analysis.CircleDomains.Sobolev.SmallEnergyCutoff
 
 namespace OAI
 

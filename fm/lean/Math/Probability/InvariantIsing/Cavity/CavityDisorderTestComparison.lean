@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteTestComparison
-import probability.invariant_ising.cavity.CavityTestLimit
+import Probability.InvariantIsing.Cavity.CavityFiniteTestComparison
+import Probability.InvariantIsing.Cavity.CavityTestLimit
 
 namespace OAI
 

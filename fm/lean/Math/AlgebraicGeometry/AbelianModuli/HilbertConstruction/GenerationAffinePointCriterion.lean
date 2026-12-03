@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GenerationLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RangeCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GenerationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RangeCriterion
 
 /-! # Generation Affine Point Criterion -/
 

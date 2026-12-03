@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactSamplingParameters
-import combinatorics.contingency_tables.machines.ListWordProgram
+import Combinatorics.ContingencyTables.Sampling.ExactSamplingParameters
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
 
 namespace OAI
 

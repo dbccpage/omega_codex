@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Frontier
+import Computability.IntegerMultiplication.Phase.Frontier
 
 namespace OAI
 namespace Computability

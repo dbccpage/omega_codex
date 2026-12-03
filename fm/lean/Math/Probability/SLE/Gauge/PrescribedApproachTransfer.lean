@@ -1,7 +1,7 @@
-import probability.sle.gauge.PrescribedRadiusLevels
-import probability.sle.gauge.PrescribedVisitBound
-import probability.sle.loewner.ActualApproachAtRadius
-import probability.sle.gauge.ActualMissedCell
+import Probability.SLE.Gauge.PrescribedRadiusLevels
+import Probability.SLE.Gauge.PrescribedVisitBound
+import Probability.SLE.Loewner.ActualApproachAtRadius
+import Probability.SLE.Gauge.ActualMissedCell
 
 namespace OAI
 

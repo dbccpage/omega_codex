@@ -1,6 +1,6 @@
-import optimization.linear_programming.contract.AppOracleMachine
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.Contract.AppOracleMachine
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 /-! Compile a scalar-oracle program to an ordinary relocatable RAM fragment.
 Source code operates in the odd bank and real query callbacks run at their own

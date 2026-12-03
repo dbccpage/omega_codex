@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.AttachedEndL2
-import analysis.conductivity.variational.PhysicalStripIntegral
-import analysis.conductivity.geometry.SmoothCollarRate
+import Analysis.Conductivity.Branching.AttachedEndL2
+import Analysis.Conductivity.Variational.PhysicalStripIntegral
+import Analysis.Conductivity.Geometry.SmoothCollarRate
 
 namespace OAI
 

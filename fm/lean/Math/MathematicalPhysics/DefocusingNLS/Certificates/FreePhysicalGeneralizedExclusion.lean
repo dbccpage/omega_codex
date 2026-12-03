@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.FreePhysicalSymmetryNoChain
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeChainCore
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinColumnDerivative
+import MathematicalPhysics.DefocusingNLS.Certificates.FreePhysicalSymmetryNoChain
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeChainCore
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinColumnDerivative
 
 namespace OAI
 

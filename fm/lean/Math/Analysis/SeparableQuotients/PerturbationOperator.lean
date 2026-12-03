@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PathOperators
+import Analysis.SeparableQuotients.PathOperators
 
 namespace OAI
 

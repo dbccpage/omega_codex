@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomGridRowSize
-import computability.border_vnp.PackedFinalCellRowBounds
-import computability.border_vnp.PackedTableBoundSites
+import Computability.BorderVNP.PackedBottomGridRowSize
+import Computability.BorderVNP.PackedFinalCellRowBounds
+import Computability.BorderVNP.PackedTableBoundSites
 
 /-! # Public and private row bounds fixed by one paid crossing identity -/
 

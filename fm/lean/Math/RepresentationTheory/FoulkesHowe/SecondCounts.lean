@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.SecondLabels
+import RepresentationTheory.FoulkesHowe.SecondLabels
 
 namespace OAI
 

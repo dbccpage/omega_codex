@@ -16,10 +16,10 @@ import Mathlib.CategoryTheory.ObjectProperty.Kernels
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.RingTheory.Localization.Finiteness
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
-import algebraic_geometry.sheaf_cohomology.projective.ModuleRestrictLimits
-import algebraic_geometry.sheaf_cohomology.projective.ModuleRestrictPushforward
-import algebraic_geometry.sheaf_cohomology.projective.SpecBasicOpen
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleRestrictLimits
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleRestrictPushforward
+import AlgebraicGeometry.SheafCohomology.Projective.SpecBasicOpen
 
 /-! # Quasicoherent -/
 

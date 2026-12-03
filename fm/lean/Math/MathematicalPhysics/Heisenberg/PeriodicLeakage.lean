@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ReversedExposure
+import MathematicalPhysics.Heisenberg.ReversedExposure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.OccupiedWord
-import linear_algebra.finite_fourier.RadixWord
-import linear_algebra.finite_fourier.DyadicPrimeOrbit
+import LinearAlgebra.FiniteFourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.RadixWord
+import LinearAlgebra.FiniteFourier.DyadicPrimeOrbit
 
 /-! # Relabeling the occupied prime-axis word
 

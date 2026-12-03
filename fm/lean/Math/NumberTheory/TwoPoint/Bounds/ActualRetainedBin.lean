@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualRetainedPrefix
-import number_theory.two_point.walks.RetainedBoundaryScale
-import number_theory.two_point.walks.BlockTestNormalization
+import NumberTheory.TwoPoint.Bounds.ActualRetainedPrefix
+import NumberTheory.TwoPoint.Walks.RetainedBoundaryScale
+import NumberTheory.TwoPoint.Walks.BlockTestNormalization
 
 namespace OAI
 

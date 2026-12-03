@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAPacketTallyPrefix
+import Computability.BorderVNP.CubeISAPacketTallyPrefix
 
 /-! # Native execution of every selected packet in one physical declaration row
 

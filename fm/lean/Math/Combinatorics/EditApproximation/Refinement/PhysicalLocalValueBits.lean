@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalDenominator
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.numerics.RationalIntermediateBits
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalDenominator
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Numerics.RationalIntermediateBits
 
 namespace OAI
 

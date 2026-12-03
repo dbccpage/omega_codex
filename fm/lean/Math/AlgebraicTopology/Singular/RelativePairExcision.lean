@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.ChartFundamentalClass
-import algebraic_topology.singular.ExcisionField
+import AlgebraicTopology.LocalHomology.ChartFundamentalClass
+import AlgebraicTopology.Singular.ExcisionField
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.HomologySequenceLemmas

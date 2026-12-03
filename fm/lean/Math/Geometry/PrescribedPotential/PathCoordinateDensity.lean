@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CoordinateBalls
-import geometry.prescribed_potential.VolumeNormalization
+import Geometry.PrescribedPotential.CoordinateBalls
+import Geometry.PrescribedPotential.VolumeNormalization
 
 namespace OAI
 

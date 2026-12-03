@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPreChart
+import ThreeFlat.Diagonal.CompressorPreChart
 
 namespace OAI
 /-! # Carrying the old physical chart across histogram and chosen-layout publication -/

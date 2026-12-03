@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.NormalizedArgument
+import Analysis.CircleDomains.Modulus.NormalizedArgument
 
 namespace OAI
 

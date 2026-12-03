@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.MixedDarbouxElimination
-import geometry.isometric_immersion.metrics.RemainderCoefficientBounds
+import Geometry.IsometricImmersion.Darboux.MixedDarbouxElimination
+import Geometry.IsometricImmersion.Metrics.RemainderCoefficientBounds
 
 namespace OAI
 

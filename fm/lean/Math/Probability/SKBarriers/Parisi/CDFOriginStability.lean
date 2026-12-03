@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFCramer
-import probability.sk_barriers.parisi.CDFZeroSupport
-import probability.sk_barriers.parisi.CDFSusceptibilityIdentity
+import Probability.SKBarriers.Parisi.CDFCramer
+import Probability.SKBarriers.Parisi.CDFZeroSupport
+import Probability.SKBarriers.Parisi.CDFSusceptibilityIdentity
 
 namespace OAI
 

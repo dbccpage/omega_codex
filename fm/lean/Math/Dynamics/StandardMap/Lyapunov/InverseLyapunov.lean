@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.lyapunov.HyperbolicSet
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Lyapunov.HyperbolicSet
 
 namespace OAI
 

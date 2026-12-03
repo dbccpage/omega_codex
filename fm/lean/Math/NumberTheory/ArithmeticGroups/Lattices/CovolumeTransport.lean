@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.LatticeFrameAction
+import NumberTheory.ArithmeticGroups.Lattices.LatticeFrameAction
 
 /-! # Covolume Transport -/
 

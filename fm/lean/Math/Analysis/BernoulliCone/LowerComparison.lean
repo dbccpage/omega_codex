@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.SobolevIdeals
+import Analysis.BernoulliCone.SobolevIdeals
 
 namespace OAI
 

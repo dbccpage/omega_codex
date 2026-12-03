@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicTree
-import measure_theory.falconer.incidence.GridCount
+import MeasureTheory.Falconer.Estimates.DyadicTree
+import MeasureTheory.Falconer.Incidence.GridCount
 
 namespace OAI
 

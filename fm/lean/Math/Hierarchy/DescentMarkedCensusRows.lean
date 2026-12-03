@@ -1,5 +1,5 @@
-import hierarchy.DescentStageMeasures
-import hierarchy.DescentCensusRAM
+import Hierarchy.DescentStageMeasures
+import Hierarchy.DescentCensusRAM
 
 namespace OAI
 /-! # Native row census of an old marked branch -/

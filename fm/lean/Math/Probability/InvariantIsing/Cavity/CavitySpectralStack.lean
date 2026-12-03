@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityComplement
-import probability.invariant_ising.cavity.CavityGaussianContinuity
+import Probability.InvariantIsing.Cavity.CavityComplement
+import Probability.InvariantIsing.Cavity.CavityGaussianContinuity
 
 namespace OAI
 

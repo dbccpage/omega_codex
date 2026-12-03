@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointExterior
-import computability.border_vnp.DiagonalNativeTimedArena
+import Computability.BorderVNP.DiagonalJointExterior
+import Computability.BorderVNP.DiagonalNativeTimedArena
 
 /-! # Rejection and local readiness on the allocated timed packet arena -/
 

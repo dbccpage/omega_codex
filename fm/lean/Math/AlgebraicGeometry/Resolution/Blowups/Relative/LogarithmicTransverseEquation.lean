@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.ModuleDerivations
-import algebraic_geometry.resolution.blowups.relative.LogarithmicIdeal
-import algebraic_geometry.resolution.blowups.ResidualDropAllPrimes
+import AlgebraicGeometry.Resolution.Blowups.Etale.ModuleDerivations
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicIdeal
+import AlgebraicGeometry.Resolution.Blowups.ResidualDropAllPrimes
 
 /-! # Logarithmic Transverse Equation -/
 

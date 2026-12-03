@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.koszul.Functor
-import algebraic_geometry.crystalline.cohomology.koszul.ConstantsRetraction
-import algebraic_geometry.crystalline.cohomology.SingleComplex
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.ConstantsRetraction
+import AlgebraicGeometry.Crystalline.Cohomology.SingleComplex
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Objectwise Resolution -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEpochCapacity
-import hierarchy.DescentTerminalEpochOrders
+import Hierarchy.DescentTerminalEpochCapacity
+import Hierarchy.DescentTerminalEpochOrders
 
 namespace OAI
 /-! Each genuine ordinary shelf uses the gadget's profile alphabet, and its padded seat

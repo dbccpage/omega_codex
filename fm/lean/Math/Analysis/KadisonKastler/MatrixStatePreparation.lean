@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixStateHomogeneity
+import Analysis.KadisonKastler.MatrixStateHomogeneity
 
 namespace OAI
 

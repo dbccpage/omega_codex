@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.FormsModules
-import number_theory.padic_hodge.integral_comparison.open.SectionAlgebraIso
-import number_theory.padic_hodge.integral_comparison.module.SheafificationRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FormsModules
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionAlgebraIso
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafificationRestriction
 
 /-! # Forms Open Restriction -/
 

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.RationalCoordinates
-import representation_theory.hecke.radial_dilation.PositiveGraph
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
+import RepresentationTheory.Hecke.RadialDilation.PositiveGraph
 
 /-! # Frame Positivity -/
 

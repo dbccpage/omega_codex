@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.TranslationFiber
-import group_theory.simple_amenable.simplicial.PointFiberMonoidal
+import GroupTheory.SimpleAmenable.Configurations.TranslationFiber
+import GroupTheory.SimpleAmenable.Simplicial.PointFiberMonoidal
 
 namespace OAI
 

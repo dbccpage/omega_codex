@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.DualFamilyMorphism
-import algebraic_geometry.pel_moduli.integral_model.picard.Inv
+import AlgebraicGeometry.PELModuli.IntegralModel.DualFamilyMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.Inv
 
 /-! # Dual Poincare Base Change -/
 

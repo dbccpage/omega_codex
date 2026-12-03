@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.fermion.FermionLaurent
-import linear_algebra.spectral_books.fermion.FermionProduct
-import linear_algebra.spectral_books.fermion.FermionBalanced
-import linear_algebra.spectral_books.fermion.WickMultiplier
+import LinearAlgebra.SpectralBooks.Fermion.FermionLaurent
+import LinearAlgebra.SpectralBooks.Fermion.FermionProduct
+import LinearAlgebra.SpectralBooks.Fermion.FermionBalanced
+import LinearAlgebra.SpectralBooks.Fermion.WickMultiplier
 
 /-! # Extracting the two shifted integer matrix products -/
 

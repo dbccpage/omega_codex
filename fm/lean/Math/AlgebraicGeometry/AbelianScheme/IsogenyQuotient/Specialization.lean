@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Markings
-import algebraic_geometry.isogenies.neighbor_counting.QuotientComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Markings
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientComparison
 
 /-! # Specialization -/
 

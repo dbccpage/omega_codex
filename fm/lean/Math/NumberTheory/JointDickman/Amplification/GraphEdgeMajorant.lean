@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.GraphResidueNormalization
-import number_theory.joint_dickman.amplification.ArithmeticGraphBounds
+import NumberTheory.JointDickman.Probability.GraphResidueNormalization
+import NumberTheory.JointDickman.Amplification.ArithmeticGraphBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.CheapISAFetch
-import hierarchy.CheapISADispatch
+import Hierarchy.CheapISAFetch
+import Hierarchy.CheapISADispatch
 
 namespace OAI
 /-! # Reading an actual original instruction and entering its physical handler -/

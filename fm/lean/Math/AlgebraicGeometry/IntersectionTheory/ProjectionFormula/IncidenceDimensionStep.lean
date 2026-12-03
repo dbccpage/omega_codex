@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.Supports
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Incidence Dimension Step -/
 

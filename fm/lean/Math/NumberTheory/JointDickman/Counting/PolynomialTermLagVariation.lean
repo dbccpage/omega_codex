@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.LagParameterVariation
-import number_theory.joint_dickman.amplification.WeightedPolynomialBounds
+import NumberTheory.JointDickman.Counting.LagParameterVariation
+import NumberTheory.JointDickman.Amplification.WeightedPolynomialBounds
 
 namespace OAI
 

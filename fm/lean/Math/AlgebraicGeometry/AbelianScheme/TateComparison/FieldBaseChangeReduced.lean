@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ReducedFieldBaseChange
-import algebraic_geometry.quotients.finite_descent.BirationalGeneric
+import NumberTheory.ArithmeticGroups.Lattices.ReducedFieldBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.BirationalGeneric
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import Mathlib.AlgebraicGeometry.Pullbacks
 

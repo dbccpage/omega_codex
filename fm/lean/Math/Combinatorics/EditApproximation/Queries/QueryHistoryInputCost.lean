@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryBandInputCost
-import combinatorics.edit_approximation.queries.QueryHistoryCodeBounds
+import Combinatorics.EditApproximation.Queries.QueryBandInputCost
+import Combinatorics.EditApproximation.Queries.QueryHistoryCodeBounds
 
 namespace OAI
 

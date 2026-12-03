@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.SourceCoupling
-import combinatorics.sharp_ramsey.selection.FreshRepresentatives
+import Combinatorics.SharpRamsey.Exposure.SourceCoupling
+import Combinatorics.SharpRamsey.Selection.FreshRepresentatives
 
 namespace OAI
 

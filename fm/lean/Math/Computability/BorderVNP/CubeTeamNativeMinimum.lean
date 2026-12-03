@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeFirstMinimum
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.CubeFirstMinimum
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Native first-minimum scan of the team load array
 

@@ -1,14 +1,14 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalCalendarOwnerAdmission
-import computability.border_vnp.DiagonalCalendarOriginalOwnership
-import computability.border_vnp.DiagonalReturnedSourceExterior
-import computability.border_vnp.DiagonalPublishedWriterApplication
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarOwnerAdmission
+import Computability.BorderVNP.DiagonalCalendarOriginalOwnership
+import Computability.BorderVNP.DiagonalReturnedSourceExterior
+import Computability.BorderVNP.DiagonalPublishedWriterApplication
 
-import computability.border_vnp.DiagonalSelectedLookupProjections
-import computability.border_vnp.DiagonalCalendarIssuedBareAt
-import computability.border_vnp.DiagonalRecordedGeometryTerm
-import computability.border_vnp.DiagonalCalendarPlannerNetwork
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalCalendarIssuedBareAt
+import Computability.BorderVNP.DiagonalRecordedGeometryTerm
+import Computability.BorderVNP.DiagonalCalendarPlannerNetwork
 
 /-! # The physical geometry and network at an enrolled original field -/
 

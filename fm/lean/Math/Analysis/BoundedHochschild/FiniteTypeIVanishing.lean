@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteTypeIPieces
+import Analysis.BoundedHochschild.FiniteTypeIPieces
 
 namespace OAI
 

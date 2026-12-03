@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RepresentedProductBicentralizer
-import analysis.kadison_kastler.StateInputsStability
+import Analysis.KadisonKastler.RepresentedProductBicentralizer
+import Analysis.KadisonKastler.StateInputsStability
 
 namespace OAI
 

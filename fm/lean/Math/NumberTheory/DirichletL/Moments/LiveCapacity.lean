@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ActualLiveSlotRemoval
+import NumberTheory.DirichletL.Moments.ActualLiveSlotRemoval
 
 namespace OAI
 

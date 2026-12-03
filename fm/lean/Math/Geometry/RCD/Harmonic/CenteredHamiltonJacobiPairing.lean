@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakHamiltonJacobiPairing
-import geometry.rcd.sobolev.CompactLaplacian
+import Geometry.RCD.Sobolev.WeakHamiltonJacobiPairing
+import Geometry.RCD.Sobolev.CompactLaplacian
 
 namespace OAI
 

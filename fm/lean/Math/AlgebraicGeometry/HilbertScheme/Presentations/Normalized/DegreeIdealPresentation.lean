@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.LinearTransport
-import algebraic_geometry.hilbert_scheme.presentations.normalized.QuotientCover
-import algebraic_geometry.hilbert_scheme.presentations.SingleDegreeIdealReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.LinearTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.QuotientCover
+import AlgebraicGeometry.HilbertScheme.Presentations.SingleDegreeIdealReconstruction
 
 /-! # Degree Ideal Presentation -/
 

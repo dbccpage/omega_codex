@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormalRepresentationRange
-import analysis.kadison_kastler.ConjugateFactor
+import Analysis.KadisonKastler.NormalRepresentationRange
+import Analysis.KadisonKastler.ConjugateFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripPortBoard
-import hierarchy.ProtocolRAMCalendarLiveFormats
+import Hierarchy.ProbeStripPortBoard
+import Hierarchy.ProtocolRAMCalendarLiveFormats
 
 namespace OAI
 /-! # Actual port-padded formats at the resolved chronological stock addresses -/

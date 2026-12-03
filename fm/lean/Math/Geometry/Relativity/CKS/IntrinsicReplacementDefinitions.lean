@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.CutSurface
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.CutSurface
 
 namespace OAI
 

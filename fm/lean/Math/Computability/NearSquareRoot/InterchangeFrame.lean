@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeAddress
-import computability.integer_multiplication.spindle.Frame
+import Computability.NearSquareRoot.InterchangeAddress
+import Computability.IntegerMultiplication.Spindle.Frame
 
 /-!
 # Cutting a variable-width interchange address into equal recursive fields

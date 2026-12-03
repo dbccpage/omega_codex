@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.assembly.SupportedPerturbations
+import Geometry.IsometricImmersion.Assembly.SupportedPerturbations
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 namespace OAI

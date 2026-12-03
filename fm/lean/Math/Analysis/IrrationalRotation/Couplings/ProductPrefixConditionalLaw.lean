@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductPrefixDomination
-import analysis.irrational_rotation.sampling.ProductPrefixConditioning
+import Analysis.IrrationalRotation.Sampling.ProductPrefixDomination
+import Analysis.IrrationalRotation.Sampling.ProductPrefixConditioning
 
 namespace OAI
 

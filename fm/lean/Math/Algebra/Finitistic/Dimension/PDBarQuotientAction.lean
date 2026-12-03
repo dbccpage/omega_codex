@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDBarQuotient
+import Algebra.Finitistic.Dimension.PDBarQuotient
 import Mathlib.Algebra.Module.TransferInstance
 
 namespace OAI

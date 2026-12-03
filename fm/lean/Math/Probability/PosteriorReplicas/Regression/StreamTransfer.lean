@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.ObservationContinuity
-import probability.posterior_replicas.regression.StreamCaps
+import Probability.PosteriorReplicas.Regression.ObservationContinuity
+import Probability.PosteriorReplicas.Regression.StreamCaps
 
 namespace OAI
 

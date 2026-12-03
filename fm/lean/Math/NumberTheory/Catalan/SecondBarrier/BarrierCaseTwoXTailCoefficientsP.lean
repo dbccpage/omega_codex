@@ -1,7 +1,7 @@
 import Mathlib.Data.List.GetD
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.IntervalCases
-import number_theory.catalan.second_barrier.BarrierCaseTwoXExplicitGroup7
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoXExplicitGroup7
 
 namespace OAI
 

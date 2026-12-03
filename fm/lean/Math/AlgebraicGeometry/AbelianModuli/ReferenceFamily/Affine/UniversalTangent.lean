@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.TangentUniversalComparison
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.GlobalProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.TangentUniversalComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.GlobalProduct
 
 /-! # Universal Tangent -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Basic
+import Analysis.KadisonKastler.Basic
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Probability.Distributions.Cauchy
 import Mathlib.MeasureTheory.Integral.DominatedConvergence

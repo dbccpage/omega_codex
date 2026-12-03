@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ModuleCocycles
-import number_theory.padic_hodge.integral_comparison.BilinearQuotient
-import number_theory.padic_hodge.integral_comparison.cosimplicial.OneCupBoundary
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ModuleCocycles
+import NumberTheory.PadicHodge.IntegralComparison.BilinearQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.OneCupBoundary
 
 /-! # Module Cup -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.IsolatedIteratedTorEuler
-import algebraic_geometry.intersection_theory.projection_formula.proper.TorLength
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IsolatedIteratedTorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.TorLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
 
 /-! # Triple Support Euler -/
 

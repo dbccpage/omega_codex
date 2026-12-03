@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.ThresholdObstruction
+import Probability.SKBarriers.Dynamics.ThresholdObstruction
 
 namespace OAI
 

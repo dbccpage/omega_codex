@@ -1,5 +1,5 @@
-import probability.diluted_spin.InsertionPoint
-import probability.diluted_spin.TowerSum
+import Probability.DilutedSpin.InsertionPoint
+import Probability.DilutedSpin.TowerSum
 
 namespace OAI
 

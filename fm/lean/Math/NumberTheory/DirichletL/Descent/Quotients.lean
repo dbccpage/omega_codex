@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Hybrid
-import number_theory.dirichlet_l.cubic_sieve.Gcd
+import NumberTheory.DirichletL.Descent.Hybrid
+import NumberTheory.DirichletL.CubicSieve.Gcd
 
 namespace OAI
 

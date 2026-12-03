@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineCompleteEmbedding
-import probability.sle.LoewnerReflection
+import Probability.SLE.Gauge.SerpentineCompleteEmbedding
+import Probability.SLE.LoewnerReflection
 
 namespace OAI
 

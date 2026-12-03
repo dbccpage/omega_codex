@@ -1,4 +1,4 @@
-import hierarchy.DescentDonorFlatWords
+import Hierarchy.DescentDonorFlatWords
 
 namespace OAI
 /-! # Every occupied register of the public donor window has its real physical coefficients -/

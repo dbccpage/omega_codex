@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CanonicalNearDiagonal
+import Geometry.RCD.Heat.CanonicalNearDiagonal
 
 namespace OAI
 

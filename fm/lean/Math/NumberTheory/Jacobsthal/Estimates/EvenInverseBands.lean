@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import number_theory.jacobsthal.analysis.DensityComparison
-import number_theory.jacobsthal.partitions.BandShiftTransport
+import NumberTheory.Jacobsthal.Analysis.DensityComparison
+import NumberTheory.Jacobsthal.Partitions.BandShiftTransport
 
 namespace OAI
 

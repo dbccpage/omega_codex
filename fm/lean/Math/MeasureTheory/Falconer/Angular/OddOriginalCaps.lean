@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.OddAuxiliaryCaps
-import measure_theory.falconer.estimates.OriginalPairFilter
-import measure_theory.falconer.measures.LiftedProductPartition
+import MeasureTheory.Falconer.Angular.OddAuxiliaryCaps
+import MeasureTheory.Falconer.Estimates.OriginalPairFilter
+import MeasureTheory.Falconer.Measures.LiftedProductPartition
 
 namespace OAI
 

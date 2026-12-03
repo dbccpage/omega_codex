@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereDifferenceCoercivity
-import geometry.nodal_sets.elliptic.RealInteriorFluxDifference
-import geometry.nodal_sets.elliptic.RealSquareCutoffWeakGradient
+import Geometry.NodalSets.Charts.SphereDifferenceCoercivity
+import Geometry.NodalSets.Elliptic.RealInteriorFluxDifference
+import Geometry.NodalSets.Elliptic.RealSquareCutoffWeakGradient
 
 namespace OAI
 

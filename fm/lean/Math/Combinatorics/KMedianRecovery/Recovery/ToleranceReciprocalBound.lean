@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DyadicExponent
+import Combinatorics.KMedianRecovery.Recovery.DyadicExponent
 
 namespace OAI
 

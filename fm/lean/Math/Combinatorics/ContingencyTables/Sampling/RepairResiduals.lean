@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.RepairPrefixes
-import combinatorics.contingency_tables.transport.CompletionCounts
+import Combinatorics.ContingencyTables.Sampling.RepairPrefixes
+import Combinatorics.ContingencyTables.Transport.CompletionCounts
 
 namespace OAI
 

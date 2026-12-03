@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.SecondModeParentLists
-import number_theory.dirichlet_l.descent.SecondVaryingSupported
-import number_theory.dirichlet_l.descent.SecondPhysicalRows
+import NumberTheory.DirichletL.Descent.SecondModeParentLists
+import NumberTheory.DirichletL.Descent.SecondVaryingSupported
+import NumberTheory.DirichletL.Descent.SecondPhysicalRows
 
 namespace OAI
 

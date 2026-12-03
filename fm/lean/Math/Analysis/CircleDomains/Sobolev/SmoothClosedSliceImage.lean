@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothOpenImageMeasure
+import Analysis.CircleDomains.Sobolev.SmoothOpenImageMeasure
 
 namespace OAI
 

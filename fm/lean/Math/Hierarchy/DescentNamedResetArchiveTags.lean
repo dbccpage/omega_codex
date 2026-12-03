@@ -1,9 +1,9 @@
-import hierarchy.DescentDateTaggedOrdinals
-import hierarchy.DescentDatePortTaggedRead
-import hierarchy.DescentResetTaggedArchive
-import hierarchy.DescentCalendarRangeReturn
-import hierarchy.DescentPostedResetCheckpoints
-import hierarchy.DescentRegisteredSelectedReady
+import Hierarchy.DescentDateTaggedOrdinals
+import Hierarchy.DescentDatePortTaggedRead
+import Hierarchy.DescentResetTaggedArchive
+import Hierarchy.DescentCalendarRangeReturn
+import Hierarchy.DescentPostedResetCheckpoints
+import Hierarchy.DescentRegisteredSelectedReady
 
 namespace OAI
 /-! The reset publishes all seven operand pages on the registered cut's actual successor memory. -/

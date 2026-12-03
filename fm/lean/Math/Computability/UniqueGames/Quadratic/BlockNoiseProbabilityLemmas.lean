@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Data.FunLike.Fintype
 import Mathlib.Tactic.NormNum
-import computability.unique_games.quadratic.BlockCounting
-import computability.unique_games.quadratic.BlockDimension
-import computability.unique_games.quadratic.BlockNoise
+import Computability.UniqueGames.Quadratic.BlockCounting
+import Computability.UniqueGames.Quadratic.BlockDimension
+import Computability.UniqueGames.Quadratic.BlockNoise
 
 namespace OAI
 

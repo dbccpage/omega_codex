@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.Derivative
+import Analysis.PDE.Weak.Elliptic.Derivative
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 open Set _root_.MeasureTheory Filter InnerProductSpace

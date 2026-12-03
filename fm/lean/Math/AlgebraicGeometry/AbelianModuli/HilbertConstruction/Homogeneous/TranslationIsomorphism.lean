@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.BaseTwists
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationSectionFibers
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.RelativePicardInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.BaseTwists
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationSectionFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.RelativePicardInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
 
 /-! # Translation Isomorphism -/
 

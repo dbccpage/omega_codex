@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.PositiveMatrixTraceBound
-import analysis.affine_bernstein.DualHeightCalculus
+import Analysis.AffineBernstein.PositiveMatrixTraceBound
+import Analysis.AffineBernstein.DualHeightCalculus
 
 namespace OAI
 

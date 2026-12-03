@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineSections
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineSections
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionRestriction
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Affine Open Sections -/

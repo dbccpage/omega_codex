@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedChosenOriginalIdealAt
-import combinatorics.progressions.estimates.AllocatedProjectedChosenComparison
-import combinatorics.progressions.linear.AllocatedUniformMixtureProjection
+import Combinatorics.Progressions.Estimates.AllocatedChosenOriginalIdealAt
+import Combinatorics.Progressions.Estimates.AllocatedProjectedChosenComparison
+import Combinatorics.Progressions.Linear.AllocatedUniformMixtureProjection
 
 namespace OAI
 

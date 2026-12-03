@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.SimpleArcOccupation
+import Analysis.CircleDomains.Probability.SimpleArcOccupation
 
 namespace OAI
 

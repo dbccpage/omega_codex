@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PhysicalFieldComparison
-import probability.invariant_ising.cavity.CavityMultiplicityTransport
+import Probability.InvariantIsing.Fields.PhysicalFieldComparison
+import Probability.InvariantIsing.Cavity.CavityMultiplicityTransport
 
 namespace OAI
 

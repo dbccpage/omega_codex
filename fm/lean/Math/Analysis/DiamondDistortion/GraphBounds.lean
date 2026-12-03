@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.StartBounds
+import Analysis.DiamondDistortion.StartBounds
 
 namespace OAI
 

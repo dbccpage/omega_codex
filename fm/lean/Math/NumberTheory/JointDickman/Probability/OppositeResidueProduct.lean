@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ResidueProductError
+import NumberTheory.JointDickman.Probability.ResidueProductError
 
 namespace OAI
 

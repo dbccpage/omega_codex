@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapCallTable
+import Computability.VPVNP.PairSimulationMapCallTable
 
 /-!
 # Width-independent public constants of a fixed motif entry

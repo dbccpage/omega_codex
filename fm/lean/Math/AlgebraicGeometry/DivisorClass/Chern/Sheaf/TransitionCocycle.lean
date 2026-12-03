@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.sheaf.CohomologyLifts
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.CohomologyLifts
 
 /-! # Transition Cocycle -/
 

@@ -1,4 +1,4 @@
-import probability.matroid_prophet.pivots.Reindex
+import Probability.MatroidProphet.Pivots.Reindex
 import Mathlib.Data.Prod.Lex
 import Mathlib.Order.WithBot
 

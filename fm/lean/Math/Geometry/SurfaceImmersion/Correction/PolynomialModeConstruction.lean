@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.TensorPerturbationOperator
-import geometry.surface_immersion.geometry.SupportedOperatorTransport
-import geometry.surface_immersion.geometry.GeometricPerturbedParametrix
+import Geometry.SurfaceImmersion.Geometry.TensorPerturbationOperator
+import Geometry.SurfaceImmersion.Geometry.SupportedOperatorTransport
+import Geometry.SurfaceImmersion.Geometry.GeometricPerturbedParametrix
 
 namespace OAI
 

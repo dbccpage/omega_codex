@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedBoxRow
-import computability.near_square_root.SynchronizedNumberedBits
-import computability.near_square_root.PrecisionGridSplitRank
+import Computability.NearSquareRoot.SynchronizedBoxRow
+import Computability.NearSquareRoot.SynchronizedNumberedBits
+import Computability.NearSquareRoot.PrecisionGridSplitRank
 
 /-! # Physical bit and spectator numbering for the emitted box opcodes -/
 

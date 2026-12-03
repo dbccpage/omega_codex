@@ -1,4 +1,4 @@
-import information_theory.photon_number.ThermalLimit
+import InformationTheory.PhotonNumber.ThermalLimit
 
 namespace OAI
 

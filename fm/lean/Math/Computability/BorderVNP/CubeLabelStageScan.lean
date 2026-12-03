@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelStages
-import computability.border_vnp.CubeMeanPhysicalTables
+import Computability.BorderVNP.CubeLabelStages
+import Computability.BorderVNP.CubeMeanPhysicalTables
 import Mathlib.Data.List.TakeDrop
 
 /-! # The ascending RAM stages return the sparse scan's physical packing codes -/

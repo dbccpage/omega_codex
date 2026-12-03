@@ -1,4 +1,4 @@
-import hierarchy.DescentColonySiteRAM
+import Hierarchy.DescentColonySiteRAM
 
 namespace OAI
 /-! # The native score of one nonzero multiplier on every load group -/

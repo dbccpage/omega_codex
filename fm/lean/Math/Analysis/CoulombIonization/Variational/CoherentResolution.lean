@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CoherentPackets
+import Analysis.CoulombIonization.Localization.CoherentPackets
 
 namespace OAI
 

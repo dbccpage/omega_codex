@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongCutoffOperators
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongCutoffOperators
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferential
 
 /-! # Strong Cutoff Gradient -/
 

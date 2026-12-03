@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SeparateGroupClosure
-import group_theory.polycyclic_recognition.algebra.SeparateFiniteIndexDensity
+import GroupTheory.PolycyclicRecognition.Algebra.SeparateGroupClosure
+import GroupTheory.PolycyclicRecognition.Algebra.SeparateFiniteIndexDensity
 import Mathlib.Topology.Irreducible
 
 namespace OAI

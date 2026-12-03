@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.CoefficientSieveMajorant
+import NumberTheory.JointDickman.Arithmetic.CoefficientSieveMajorant
 
 namespace OAI
 

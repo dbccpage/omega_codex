@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.FaithfulRepresentation
+import Analysis.WeakInfiniteness.FaithfulRepresentation
 
 namespace OAI
 

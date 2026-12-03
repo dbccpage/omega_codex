@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionStructureParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionParameterNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineCechTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionStructureParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionParameterNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineCechTensorIsomorphism
 
 /-! # Section Tensor Isomorphism -/
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.BipartiteDartGeometry
-import combinatorics.crossing.PeriodicPolygon
+import Combinatorics.Crossing.BipartiteDartGeometry
+import Combinatorics.Crossing.PeriodicPolygon
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualCover
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActionLaws
-import algebraic_geometry.picard.poincare_bundle.kernel.GlobalLineDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualCover
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActionLaws
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.GlobalLineDescent
 
 /-! # Dual Linearization -/
 

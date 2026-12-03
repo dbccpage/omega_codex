@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.holonomy.FineStableGeometry
-import dynamics.standard_map.holonomy.FiniteOrbitDecay
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Holonomy.FineStableGeometry
+import Dynamics.StandardMap.Holonomy.FiniteOrbitDecay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.allen_cahn.EllipticRegularity
+import Analysis.AllenCahn.EllipticRegularity
 
 namespace OAI
 

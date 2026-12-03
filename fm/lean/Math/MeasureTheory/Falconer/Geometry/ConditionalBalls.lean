@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileBalls
+import MeasureTheory.Falconer.Recursion.ProfileBalls
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.AcyclicTwistInput
-import topology.artin_groups.complexes.MinimalEmbedding
-import topology.artin_groups.complexes.Cone
+import Topology.ArtinGroups.ParabolicIntersections.AcyclicTwistInput
+import Topology.ArtinGroups.Complexes.MinimalEmbedding
+import Topology.ArtinGroups.Complexes.Cone
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.Core
-import geometry.cylinder_covering.beams.NeighborhoodIntrinsic
+import Geometry.CylinderCovering.Beams.Core
+import Geometry.CylinderCovering.Beams.NeighborhoodIntrinsic
 
 namespace OAI
 

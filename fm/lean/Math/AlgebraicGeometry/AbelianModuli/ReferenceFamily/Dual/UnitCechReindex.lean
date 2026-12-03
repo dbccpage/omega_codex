@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechClasses
-import algebraic_geometry.divisor_class.chern.cech.ClassRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechClasses
+import AlgebraicGeometry.DivisorClass.Chern.Cech.ClassRefinement
 
 /-! # Unit Cech Reindex -/
 

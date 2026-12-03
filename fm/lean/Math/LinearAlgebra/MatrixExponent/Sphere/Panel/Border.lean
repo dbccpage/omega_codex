@@ -1,14 +1,14 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import linear_algebra.matrix_exponent.diagram.Pad
+import LinearAlgebra.MatrixExponent.Diagram.Pad
 import Mathlib.Order.Interval.Finset.Fin
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.sphere.panel.Shapes
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Shapes
 
 section
 /-!

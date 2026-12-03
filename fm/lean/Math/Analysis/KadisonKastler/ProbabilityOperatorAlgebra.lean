@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PoissonVectorAverage
+import Analysis.KadisonKastler.PoissonVectorAverage
 
 namespace OAI
 

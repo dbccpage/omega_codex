@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.SelectedStep
-import combinatorics.sharp_ramsey.marking.StageBudget
+import Combinatorics.SharpRamsey.Marking.SelectedStep
+import Combinatorics.SharpRamsey.Marking.StageBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.StableCompactProgram
-import three_flat.ram.StableCompactROMEntry
+import ThreeFlat.RAM.StableCompactProgram
+import ThreeFlat.RAM.StableCompactROMEntry
 
 namespace OAI
 /-! # Fixed decoder for stable-compaction row descriptors in public memory -/

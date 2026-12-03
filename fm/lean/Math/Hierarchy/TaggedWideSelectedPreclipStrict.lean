@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSelectedPreclipArchive
-import hierarchy.TaggedWireFundedPreclipStrict
+import Hierarchy.TaggedWideSelectedPreclipArchive
+import Hierarchy.TaggedWireFundedPreclipStrict
 
 namespace OAI
 /-! # Native bounds on the selected corrected date and its incoming chord widths -/

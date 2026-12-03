@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.NumericalLine
-import number_theory.ordinary_correlations.high_trace.NoFixedQualifyingPath
+import NumberTheory.OrdinaryCorrelations.HighTrace.NumericalLine
+import NumberTheory.OrdinaryCorrelations.HighTrace.NoFixedQualifyingPath
 
 namespace OAI
 

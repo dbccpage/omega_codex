@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.ConeMatrix
+import Analysis.HyperbolicCones.ConeMatrix
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.bin_packing.arithmetic.GraphTallyMachine
-import computability.bin_packing.computation.MachineCanonicalOutput
-import computability.bin_packing.cook_levin.VerifierCircuit
+import Computability.BinPacking.Arithmetic.GraphTallyMachine
+import Computability.BinPacking.Computation.MachineCanonicalOutput
+import Computability.BinPacking.CookLevin.VerifierCircuit
 
 namespace OAI
 

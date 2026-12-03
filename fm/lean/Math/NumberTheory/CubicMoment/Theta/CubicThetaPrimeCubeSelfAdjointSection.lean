@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeReciprocalGeometry
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeReciprocalGeometry
 
 namespace OAI
 

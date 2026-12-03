@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.GridGroundUpper
-import mathematical_physics.continuum_coulomb.nuclei.RoundingPolynomialBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GridGroundUpper
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.RoundingPolynomialBudget
 
 namespace OAI
 

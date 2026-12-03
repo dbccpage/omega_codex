@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalFactorCohomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SheafTermCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech_tuple.Isomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.FirstDifferentialInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalFactorCohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SheafTermCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CechTuple.Isomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.FirstDifferentialInjectivity
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # External Factor Cech Tensor -/

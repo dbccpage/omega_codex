@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.UniformProjection
+import NumberTheory.Ostmann.Supply.UniformProjection
 
 namespace OAI
 

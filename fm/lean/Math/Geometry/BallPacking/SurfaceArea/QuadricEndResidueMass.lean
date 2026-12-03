@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surface_area.SurfaceCutoffDefect
+import Geometry.BallPacking.SurfaceArea.SurfaceCutoffDefect
 
 namespace OAI
 

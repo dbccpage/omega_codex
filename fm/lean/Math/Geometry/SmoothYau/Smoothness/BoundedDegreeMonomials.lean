@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.MultilinearPolynomial
+import Geometry.SmoothYau.Smoothness.MultilinearPolynomial
 
 namespace OAI
 

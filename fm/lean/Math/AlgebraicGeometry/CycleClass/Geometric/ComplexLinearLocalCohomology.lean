@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ComplexLinearPuncturedHomotopy
-import algebraic_geometry.cycle_class.geometric.RelativeCochainHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLinearPuncturedHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainHomotopy
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Complex Linear Local Cohomology -/

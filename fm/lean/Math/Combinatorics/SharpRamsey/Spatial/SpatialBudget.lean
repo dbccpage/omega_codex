@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.PlanarScales
-import combinatorics.sharp_ramsey.spatial.SpatialPencils
+import Combinatorics.SharpRamsey.Parameters.PlanarScales
+import Combinatorics.SharpRamsey.Spatial.SpatialPencils
 
 namespace OAI
 

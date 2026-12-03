@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.AtomFlavors
-import combinatorics.hadwiger_counterexample.PhaseAlternativeSupport
+import Combinatorics.HadwigerCounterexample.AtomFlavors
+import Combinatorics.HadwigerCounterexample.PhaseAlternativeSupport
 
 namespace OAI
 

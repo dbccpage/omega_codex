@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszPrimePartialSummation
+import NumberTheory.TwoPointCorrelations.HalaszPrimePartialSummation
 
 namespace OAI
 

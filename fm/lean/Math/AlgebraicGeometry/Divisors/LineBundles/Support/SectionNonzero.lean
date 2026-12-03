@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierCycle
-import algebraic_geometry.divisors.line_bundles.deformation.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierCycle
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.ChowLocalization
 
 /-! # Section Nonzero -/
 

@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.search.DecisionRound
-import combinatorics.low_space_subset_sum.search.ExactFallback
-import combinatorics.low_space_subset_sum.search.MainGuard
-import combinatorics.low_space_subset_sum.representation.RepresentationTaskSpace
+import Combinatorics.LowSpaceSubsetSum.Search.DecisionRound
+import Combinatorics.LowSpaceSubsetSum.Search.ExactFallback
+import Combinatorics.LowSpaceSubsetSum.Search.MainGuard
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTaskSpace
 
 namespace OAI
 

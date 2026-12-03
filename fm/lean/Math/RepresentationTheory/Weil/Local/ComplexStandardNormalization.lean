@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ComplexFourierStandard
-import representation_theory.weil.local.FourierTensor
+import RepresentationTheory.Weil.Local.ComplexFourierStandard
+import RepresentationTheory.Weil.Local.FourierTensor
 
 /-! # Complex Standard Normalization -/
 

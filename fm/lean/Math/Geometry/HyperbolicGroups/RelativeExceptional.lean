@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.MacroExceptional
-import geometry.hyperbolic_groups.RelativeApexLocal
+import Geometry.HyperbolicGroups.MacroExceptional
+import Geometry.HyperbolicGroups.RelativeApexLocal
 
 namespace OAI
 

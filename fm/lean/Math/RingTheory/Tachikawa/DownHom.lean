@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Triangular
+import RingTheory.Tachikawa.Triangular
 
 namespace OAI
 

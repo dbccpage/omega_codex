@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.EquivalentDimensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyEulerCharacteristic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.EquivalentDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyEulerCharacteristic
 
 /-! # Fiber Euler Ground Field -/
 

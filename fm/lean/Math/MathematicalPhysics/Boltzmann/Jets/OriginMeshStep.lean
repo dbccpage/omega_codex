@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.compactness.SelectedLargeOutput
-import mathematical_physics.boltzmann.jets.GeometricMesh
-import mathematical_physics.boltzmann.jets.GeometricTwoCoreUniform
+import MathematicalPhysics.Boltzmann.Compactness.SelectedLargeOutput
+import MathematicalPhysics.Boltzmann.Jets.GeometricMesh
+import MathematicalPhysics.Boltzmann.Jets.GeometricTwoCoreUniform
 
 namespace OAI
 

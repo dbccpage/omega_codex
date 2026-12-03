@@ -1,5 +1,5 @@
-import computability.near_square_root.BoxMaskStep
-import computability.near_square_root.BoxOrder
+import Computability.NearSquareRoot.BoxMaskStep
+import Computability.NearSquareRoot.BoxOrder
 
 /-! # Building the dense validity mask in linear output time
 

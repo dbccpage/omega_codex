@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.BoundedConvolutionComposition
-import analysis.lipschitz_hilbert.fourier.ProductPVLinear
+import Analysis.LipschitzHilbert.Fourier.BoundedConvolutionComposition
+import Analysis.LipschitzHilbert.Fourier.ProductPVLinear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentVenueSlabWordTariff
+import Hierarchy.DescentVenueSlabWordTariff
 
 namespace OAI
 /-! # The compact peer directory and broadcast table at the end of the venue publisher -/

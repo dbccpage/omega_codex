@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshStatePrice
-import hierarchy.DescentPackedWalshLiteralBill
+import Hierarchy.DescentPackedWalshStatePrice
+import Hierarchy.DescentPackedWalshLiteralBill
 
 namespace OAI
 /-! # Separating the physical reset estimator's host words, short fields, and common controller -/

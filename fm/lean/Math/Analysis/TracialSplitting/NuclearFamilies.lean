@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.BlockAveraging
+import Analysis.TracialSplitting.BlockAveraging
 
 namespace OAI
 

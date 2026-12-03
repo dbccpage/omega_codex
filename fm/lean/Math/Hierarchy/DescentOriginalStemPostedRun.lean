@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarOriginalStems
-import hierarchy.DescentStemPublishedCoordinates
+import Hierarchy.DescentCalendarOriginalStems
+import Hierarchy.DescentStemPublishedCoordinates
 
 namespace OAI
 /-! # Signed and descriptor operands published by the same chronological reset -/

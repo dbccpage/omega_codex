@@ -1,6 +1,6 @@
-import algebra.affine_cancellation.ReesDerivation
-import algebra.affine_cancellation.GradedMap
-import algebra.affine_cancellation.DegenerationGrading
+import Algebra.AffineCancellation.ReesDerivation
+import Algebra.AffineCancellation.GradedMap
+import Algebra.AffineCancellation.DegenerationGrading
 
 namespace OAI
 

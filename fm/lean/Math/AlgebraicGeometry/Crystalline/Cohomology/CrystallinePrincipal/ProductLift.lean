@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Slice
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Slice
 
 /-! # Product Lift -/
 

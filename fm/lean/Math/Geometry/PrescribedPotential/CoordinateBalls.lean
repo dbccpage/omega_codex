@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.KaehlerClosedDerivatives
-import geometry.prescribed_potential.ParametrixAtlas
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.ParametrixAtlas
 
 namespace OAI
 

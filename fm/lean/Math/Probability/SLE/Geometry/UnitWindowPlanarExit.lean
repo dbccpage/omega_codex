@@ -1,6 +1,6 @@
-import probability.sle.geometry.PublishedConformalExitLaw
-import probability.sle.loewner.HalfPlaneFiniteExit
-import probability.sle.loewner.HalfPlaneExitBounds
+import Probability.SLE.Geometry.PublishedConformalExitLaw
+import Probability.SLE.Loewner.HalfPlaneFiniteExit
+import Probability.SLE.Loewner.HalfPlaneExitBounds
 
 namespace OAI
 

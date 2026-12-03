@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.IntegralNilshadow
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralNilshadow
 
 namespace OAI
 

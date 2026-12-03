@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterBudget
+import Hierarchy.TaggedShorterBudget
 
 namespace OAI
 /-! # Padding and splitting positive-width links into actual lane words -/

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.InitialAssemblyMetric
-import geometry.isometric_immersion.assembly.EnumeratedPatchTensors
+import Geometry.IsometricImmersion.Assembly.InitialAssemblyMetric
+import Geometry.IsometricImmersion.Assembly.EnumeratedPatchTensors
 
 namespace OAI
 

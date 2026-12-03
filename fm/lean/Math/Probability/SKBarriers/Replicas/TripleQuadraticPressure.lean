@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedAugment
-import probability.sk_barriers.replicas.TripleScaleStats
-import probability.sk_barriers.replicas.TripleDecoupling
-import probability.sk_barriers.replicas.TripleScheduleEndpoint
+import Probability.SKBarriers.Hierarchy.WeightedAugment
+import Probability.SKBarriers.Replicas.TripleScaleStats
+import Probability.SKBarriers.Replicas.TripleDecoupling
+import Probability.SKBarriers.Replicas.TripleScheduleEndpoint
 
 namespace OAI
 

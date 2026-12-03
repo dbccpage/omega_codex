@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Integral
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Integral
 
 /-! # Finite Basis Iterated Equiv -/
 

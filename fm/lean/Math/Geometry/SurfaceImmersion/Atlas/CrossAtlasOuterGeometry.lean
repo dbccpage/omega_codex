@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseOuterImmersion
-import geometry.surface_immersion.primitive.IntrinsicCrossingNaturality
+import Geometry.SurfaceImmersion.Atlas.PhaseOuterImmersion
+import Geometry.SurfaceImmersion.Primitive.IntrinsicCrossingNaturality
 
 namespace OAI
 

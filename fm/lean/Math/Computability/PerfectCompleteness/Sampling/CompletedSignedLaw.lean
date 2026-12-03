@@ -1,6 +1,6 @@
-import computability.perfect_completeness.reduction.FinitePreliminaryCompletion
-import computability.perfect_completeness.reduction.SignedCompletionSchedule
-import computability.perfect_completeness.sampling.MetadataFreeLaw
+import Computability.PerfectCompleteness.Reduction.FinitePreliminaryCompletion
+import Computability.PerfectCompleteness.Reduction.SignedCompletionSchedule
+import Computability.PerfectCompleteness.Sampling.MetadataFreeLaw
 
 namespace OAI
 

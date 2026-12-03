@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.ParamMoment
+import Geometry.Convex.GeneralMahler.ParamMoment
 
 namespace OAI
 /-! §02: continuity of layer expectations in normalization parameters. -/

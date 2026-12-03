@@ -1,5 +1,5 @@
-import optimization.linear_programming.native_price.Tape
-import optimization.linear_programming.compression.BinaryCanonical
+import Optimization.LinearProgramming.NativePrice.Tape
+import Optimization.LinearProgramming.Compression.BinaryCanonical
 
 /-! Canonical scalar lengths for the signed reduced price packet and all integer intermediates. -/
 namespace OAI

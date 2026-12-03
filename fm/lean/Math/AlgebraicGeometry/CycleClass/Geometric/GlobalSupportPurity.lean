@@ -1,11 +1,11 @@
-import algebraic_topology.de_rham.comparison.RationalFlasqueLowDegree
-import algebraic_topology.cohomology.singular.SheafQuasiIso
-import algebraic_geometry.cycle_class.geometric.SupportStalkVanishes
-import algebraic_topology.cohomology.singular.SupportedSheafFlasque
-import algebraic_topology.cohomology.singular.SheafFlasque
-import algebraic_topology.cohomology.singular.SupportedRelativeComparison
-import algebraic_geometry.cycle_class.geometric.ComplexNormalAtlas
-import algebraic_geometry.cycle_class.geometric.NormalSupportGerm
+import AlgebraicTopology.DeRham.Comparison.RationalFlasqueLowDegree
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
+import AlgebraicGeometry.CycleClass.Geometric.SupportStalkVanishes
+import AlgebraicTopology.Cohomology.Singular.SupportedSheafFlasque
+import AlgebraicTopology.Cohomology.Singular.SheafFlasque
+import AlgebraicTopology.Cohomology.Singular.SupportedRelativeComparison
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalAtlas
+import AlgebraicGeometry.CycleClass.Geometric.NormalSupportGerm
 
 /-! # Global Support Purity -/
 

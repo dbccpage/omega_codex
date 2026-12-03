@@ -1,4 +1,4 @@
-import probability.diluted_spin.CavityEndpointCount
+import Probability.DilutedSpin.CavityEndpointCount
 
 namespace OAI
 

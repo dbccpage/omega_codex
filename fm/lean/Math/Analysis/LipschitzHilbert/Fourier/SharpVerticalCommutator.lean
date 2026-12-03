@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PrincipalTimeMoment
-import analysis.lipschitz_hilbert.estimates.ShortSlopeCommutation
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Estimates.PrincipalTimeMoment
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeCommutation
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 
 namespace OAI
 

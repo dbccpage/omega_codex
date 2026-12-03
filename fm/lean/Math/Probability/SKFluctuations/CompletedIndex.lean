@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.Cumulative
-import probability.sk_fluctuations.Spin
+import Probability.SKFluctuations.Cumulative
+import Probability.SKFluctuations.Spin
 
 namespace OAI
 

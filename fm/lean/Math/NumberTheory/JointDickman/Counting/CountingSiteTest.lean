@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CountingSiteModel
-import number_theory.joint_dickman.amplification.SubsetPairTests
-import number_theory.joint_dickman.probability.SitePairTestSum
-import number_theory.joint_dickman.counting.LagEnvelopeMoments
+import NumberTheory.JointDickman.Counting.CountingSiteModel
+import NumberTheory.JointDickman.Amplification.SubsetPairTests
+import NumberTheory.JointDickman.Probability.SitePairTestSum
+import NumberTheory.JointDickman.Counting.LagEnvelopeMoments
 
 namespace OAI
 

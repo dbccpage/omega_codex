@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalRelayPadding
+import Hierarchy.DescentOriginalRelayPadding
 
 namespace OAI
 /-! # Physical coordinates of the occupied destination of an arbitrary original trunk -/

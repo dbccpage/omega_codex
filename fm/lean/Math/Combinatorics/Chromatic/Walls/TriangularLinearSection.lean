@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.IncomingExtremalLocality
-import combinatorics.chromatic.quantum_torus.PolynomialThetaIdentification
-import combinatorics.chromatic.walls.TriangularLinearIncoming
+import Combinatorics.Chromatic.Walls.IncomingExtremalLocality
+import Combinatorics.Chromatic.QuantumTorus.PolynomialThetaIdentification
+import Combinatorics.Chromatic.Walls.TriangularLinearIncoming
 
 namespace OAI
 

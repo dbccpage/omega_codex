@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RayHalfspace
-import group_theory.polycyclic_recognition.analysis.MixedWordBoxModel
+import GroupTheory.PolycyclicRecognition.Algebra.RayHalfspace
+import GroupTheory.PolycyclicRecognition.Analysis.MixedWordBoxModel
 
 namespace OAI
 

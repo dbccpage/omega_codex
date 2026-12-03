@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.Boxes
+import Geometry.KahlerSplitting.Boxes
 
 namespace OAI
 

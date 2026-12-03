@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ScalarH2BilinearDetection
-import group_theory.polycyclic_recognition.finiteness.ExteriorSquareHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarH2BilinearDetection
+import GroupTheory.PolycyclicRecognition.Finiteness.ExteriorSquareHomologyNaturality
 
 namespace OAI
 

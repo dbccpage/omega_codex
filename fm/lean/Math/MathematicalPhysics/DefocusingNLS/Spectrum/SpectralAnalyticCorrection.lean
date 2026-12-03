@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralResolventAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralResolventAnalytic
 
 namespace OAI
 

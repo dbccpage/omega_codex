@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameSource
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameSource
 
 /-! # Frame Pulled Map -/
 

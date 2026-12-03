@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMScan
-import linear_algebra.spectral_books.chord_graph.ChordGeometry
+import Hierarchy.ProtocolRAMScan
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordGeometry
 
 namespace OAI
 /-! # Primitive native fields for an ordered local packet -/

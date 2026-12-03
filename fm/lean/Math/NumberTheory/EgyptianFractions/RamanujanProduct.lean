@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ThreePrimeLocalFactor
+import NumberTheory.EgyptianFractions.ThreePrimeLocalFactor
 
 namespace OAI
 noncomputable section

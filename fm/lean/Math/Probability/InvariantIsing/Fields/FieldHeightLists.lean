@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldHeightCone
+import Probability.InvariantIsing.Fields.FieldHeightCone
 
 namespace OAI
 

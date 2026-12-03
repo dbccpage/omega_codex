@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeInterval
-import number_theory.totient_asymptotic.PrimeNumberTheorem
+import NumberTheory.TotientAsymptotic.PrimeInterval
+import NumberTheory.TotientAsymptotic.PrimeNumberTheorem
 
 namespace OAI
 

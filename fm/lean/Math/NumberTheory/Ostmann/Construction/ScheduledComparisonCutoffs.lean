@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledPrimeCutoffs
-import number_theory.ostmann.characters.CharacterBandCutoffs
+import NumberTheory.Ostmann.Construction.ScheduledPrimeCutoffs
+import NumberTheory.Ostmann.Characters.CharacterBandCutoffs
 
 namespace OAI
 

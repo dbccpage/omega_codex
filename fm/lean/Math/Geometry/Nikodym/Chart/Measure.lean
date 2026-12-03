@@ -1,5 +1,5 @@
-import geometry.nikodym.Definitions
-import geometry.nikodym.Measurability
+import Geometry.Nikodym.Definitions
+import Geometry.Nikodym.Measurability
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

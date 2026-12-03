@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedSeedCapacity
-import computability.border_vnp.PackedInheritedBirthRawFrame
-import computability.border_vnp.PackedBankVerified
+import Computability.BorderVNP.PackedInheritedSeedCapacity
+import Computability.BorderVNP.PackedInheritedBirthRawFrame
+import Computability.BorderVNP.PackedBankVerified
 
 /-! # Compiled immutable seed packets with physical resource bounds
 

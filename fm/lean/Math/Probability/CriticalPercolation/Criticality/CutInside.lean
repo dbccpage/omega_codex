@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.clusters.ComponentSelf
-import probability.critical_percolation.graph_geometry.Link2
+import Probability.CriticalPercolation.Clusters.ComponentSelf
+import Probability.CriticalPercolation.GraphGeometry.Link2
 
 namespace OAI
 

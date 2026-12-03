@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.EmissionLengthBounds
-import computability.quantum_factoring.NetworkAtArithmetic
-import computability.quantum_factoring.NetworkRecursionEmission
-import computability.quantum_factoring.RootCircuitEmission
+import Computability.QuantumFactoring.EmissionLengthBounds
+import Computability.QuantumFactoring.NetworkAtArithmetic
+import Computability.QuantumFactoring.NetworkRecursionEmission
+import Computability.QuantumFactoring.RootCircuitEmission
 
 namespace OAI
 

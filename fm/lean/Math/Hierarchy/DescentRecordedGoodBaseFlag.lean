@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarMatrixOrigins
-import hierarchy.DescentResetPeerRecordedFlag
+import Hierarchy.DescentCalendarMatrixOrigins
+import Hierarchy.DescentResetPeerRecordedFlag
 
 namespace OAI
 /-! Read the rotor-root mode directly from the reached physical high group. -/

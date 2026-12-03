@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.SmoothCoordinateAction
-import group_theory.polycyclic_recognition.geometry.AlgebraHomLieDifferential
-import group_theory.polycyclic_recognition.geometry.FaithfulDifferential
-import group_theory.polycyclic_recognition.algebra.PolynomialOneParameterNilpotent
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothCoordinateAction
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraHomLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.FaithfulDifferential
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialOneParameterNilpotent
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

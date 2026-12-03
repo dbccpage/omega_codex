@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianFamilyEnvelope
-import probability.invariant_ising.fields.FieldGaussianTiltMoments
+import Probability.InvariantIsing.Fields.FieldGaussianFamilyEnvelope
+import Probability.InvariantIsing.Fields.FieldGaussianTiltMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.BlockTesting
-import number_theory.two_point.bounds.ComplexPolarization
+import NumberTheory.TwoPoint.Walks.BlockTesting
+import NumberTheory.TwoPoint.Bounds.ComplexPolarization
 
 namespace OAI
 

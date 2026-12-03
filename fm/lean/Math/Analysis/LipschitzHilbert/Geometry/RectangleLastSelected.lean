@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.RectangleCoverSelection
+import Analysis.LipschitzHilbert.Geometry.RectangleCoverSelection
 
 namespace OAI
 

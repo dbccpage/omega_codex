@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.FilteredComponents
-import algebraic_geometry.comparison.betti.projective.FilteredImage
-import algebraic_geometry.comparison.betti.projective.ProjectiveFilteredComponents
+import AlgebraicGeometry.Comparison.Betti.Algebraic.FilteredComponents
+import AlgebraicGeometry.Comparison.Betti.Projective.FilteredImage
+import AlgebraicGeometry.Comparison.Betti.Projective.ProjectiveFilteredComponents
 
 /-! # Filtered Components -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.PolynomialGiantTests
-import number_theory.ostmann.characters.PolynomialValueBounds
-import number_theory.ostmann.arithmetic.ArithmeticCoincidences
+import NumberTheory.Ostmann.Characters.PolynomialGiantTests
+import NumberTheory.Ostmann.Characters.PolynomialValueBounds
+import NumberTheory.Ostmann.Arithmetic.ArithmeticCoincidences
 
 namespace OAI
 

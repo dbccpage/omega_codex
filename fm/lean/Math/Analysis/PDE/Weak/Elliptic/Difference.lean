@@ -1,4 +1,4 @@
-import analysis.pde.weak.CalculusWeakDifference
+import Analysis.PDE.Weak.CalculusWeakDifference
 
 /-! Translation identities for actual difference quotients. -/
 

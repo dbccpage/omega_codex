@@ -1,4 +1,4 @@
-import geometry.coboundary.Windows
+import Geometry.Coboundary.Windows
 
 namespace OAI
 

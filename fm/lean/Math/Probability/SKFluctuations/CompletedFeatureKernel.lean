@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalIncrementMoment
-import probability.sk_fluctuations.RootedIncrements
+import Probability.SKFluctuations.PhysicalIncrementMoment
+import Probability.SKFluctuations.RootedIncrements
 
 namespace OAI
 

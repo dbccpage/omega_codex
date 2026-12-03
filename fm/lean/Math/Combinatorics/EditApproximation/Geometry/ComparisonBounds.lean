@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.ComparisonTree
+import Combinatorics.EditApproximation.Geometry.ComparisonTree
 
 namespace OAI
 

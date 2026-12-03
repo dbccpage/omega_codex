@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.ColumnRowEstimates
+import Analysis.BoundedHochschild.ColumnRowEstimates
 
 namespace OAI
 

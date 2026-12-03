@@ -1,4 +1,4 @@
-import probability.sle.geometry.CompactConnectedNeighborhoods
+import Probability.SLE.Geometry.CompactConnectedNeighborhoods
 import Mathlib.Topology.Connected.LocallyPathConnected
 
 namespace OAI

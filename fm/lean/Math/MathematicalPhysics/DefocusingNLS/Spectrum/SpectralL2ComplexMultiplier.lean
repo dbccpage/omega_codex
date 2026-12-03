@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2Multiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2Multiplier
 
 namespace OAI
 

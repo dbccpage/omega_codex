@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGcdRemainder
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdRemainder
 
 namespace OAI
 

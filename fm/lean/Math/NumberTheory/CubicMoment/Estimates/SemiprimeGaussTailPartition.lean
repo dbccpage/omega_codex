@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailIdentity
-import number_theory.cubic_moment.estimates.SemiprimeFullSupport
-import number_theory.cubic_moment.estimates.PrimeTailWindow
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailIdentity
+import NumberTheory.CubicMoment.Estimates.SemiprimeFullSupport
+import NumberTheory.CubicMoment.Estimates.PrimeTailWindow
 
 namespace OAI
 

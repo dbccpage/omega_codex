@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchTypedRows
+import Hierarchy.DescentPackedMatchTypedRows
 
 namespace OAI
 /-! # All twelve cells of an issued matching record from its genuine old typed pair -/

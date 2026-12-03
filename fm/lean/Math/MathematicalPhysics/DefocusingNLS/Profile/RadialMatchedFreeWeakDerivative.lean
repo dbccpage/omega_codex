@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFreeBoundaryDerivative
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderDerivative
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFreeBoundaryDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilDerivative
 
 namespace OAI
 

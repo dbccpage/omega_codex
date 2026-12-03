@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.SmoothPresheafCech
-import number_theory.padic_hodge.integral_comparison.affine.CechSheafification
-import number_theory.padic_hodge.integral_comparison.AlgebraicSmoothCechProduct
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SmoothPresheafCech
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CechSheafification
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraicSmoothCechProduct
 
 /-! # Algebraic Smooth Cech -/
 

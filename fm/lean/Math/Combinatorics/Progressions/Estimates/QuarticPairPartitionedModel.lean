@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.QuarticKernelCorrelatedModel
+import Combinatorics.Progressions.Linear.QuarticKernelCorrelatedModel
 
 namespace OAI
 

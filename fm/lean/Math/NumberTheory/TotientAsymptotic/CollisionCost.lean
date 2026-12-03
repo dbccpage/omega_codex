@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionCount
-import number_theory.totient_asymptotic.Renewal
+import NumberTheory.TotientAsymptotic.CollisionCount
+import NumberTheory.TotientAsymptotic.Renewal
 
 namespace OAI
 

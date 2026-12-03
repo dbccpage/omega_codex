@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxRobin
 import Mathlib.Analysis.Analytic.Constructions
 
 namespace OAI

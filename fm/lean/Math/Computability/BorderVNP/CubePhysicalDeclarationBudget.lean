@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalDeclaration
+import Computability.BorderVNP.CubePhysicalDeclaration
 
 /-! # The physical communication budget for the declared cut
 

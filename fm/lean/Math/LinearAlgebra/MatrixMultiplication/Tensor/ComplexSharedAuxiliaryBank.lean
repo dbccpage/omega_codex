@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexLocalMaps
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexLocalMaps
 import Mathlib.Logic.Equiv.Basic
 
 namespace OAI

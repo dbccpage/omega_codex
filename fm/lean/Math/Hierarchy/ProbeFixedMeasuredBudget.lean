@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideWidth
-import hierarchy.ProbeFixedWideBudget
-import hierarchy.ProbeFixedWidePaidCheckout
+import Hierarchy.ProbeFixedWideWidth
+import Hierarchy.ProbeFixedWideBudget
+import Hierarchy.ProbeFixedWidePaidCheckout
 
 namespace OAI
 /-! # Cofinal native budget on the original reported width words -/

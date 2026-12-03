@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.mixed_targets.KeyTable
+import Analysis.MutuallyUnbiased.MixedTargets.KeyTable
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.differential_forms.manifold.LocallyConstantKernel
-import analysis.differential_forms.manifold.CochainAugmentation
-import algebraic_topology.de_rham.comparison.ManifoldSheafPoincare
-import algebraic_topology.de_rham.comparison.ConstantLocallyConstant
+import Analysis.DifferentialForms.Manifold.LocallyConstantKernel
+import Analysis.DifferentialForms.Manifold.CochainAugmentation
+import AlgebraicTopology.DeRham.Comparison.ManifoldSheafPoincare
+import AlgebraicTopology.DeRham.Comparison.ConstantLocallyConstant
 
 /-! # De Rham Resolution -/
 

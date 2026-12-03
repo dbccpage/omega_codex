@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.AffineTransport
-import topology.eilenberg_ganea.SeedConnection
+import Topology.EilenbergGanea.AffineTransport
+import Topology.EilenbergGanea.SeedConnection
 
 namespace OAI
 

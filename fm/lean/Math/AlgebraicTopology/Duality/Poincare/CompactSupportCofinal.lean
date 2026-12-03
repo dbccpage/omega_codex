@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.CompactExhaustionCofinal
-import algebraic_topology.duality.poincare.CompactSupportColimit
+import AlgebraicTopology.Duality.Poincare.CompactExhaustionCofinal
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
 
 /-! # Compact Support Cofinal -/
 

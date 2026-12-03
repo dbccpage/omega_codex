@@ -1,5 +1,5 @@
-import three_flat.ram.TickTerminalPinJobs
-import three_flat.ram.TickTerminalRootRun
+import ThreeFlat.RAM.TickTerminalPinJobs
+import ThreeFlat.RAM.TickTerminalRootRun
 
 namespace OAI
 /-! # Saving a selected terminal root's pin map in its own interval -/

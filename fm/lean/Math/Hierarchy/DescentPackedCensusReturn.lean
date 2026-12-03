@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedCensusTables
-import hierarchy.DescentPackedPhaseIssued
-import hierarchy.DescentPackedCensusPhaseWidth
-import hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentPackedCensusTables
+import Hierarchy.DescentPackedPhaseIssued
+import Hierarchy.DescentPackedCensusPhaseWidth
+import Hierarchy.DescentPackedCensusInvoice
 
 namespace OAI
 /-! # From the packed predecessor cable records to native matching names and paint -/

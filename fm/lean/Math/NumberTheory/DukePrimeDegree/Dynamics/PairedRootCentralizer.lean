@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PairedCoordinateAlgebra
-import number_theory.duke_prime_degree.dynamics.GenericRootCommutant
+import NumberTheory.DukePrimeDegree.Geometry.PairedCoordinateAlgebra
+import NumberTheory.DukePrimeDegree.Dynamics.GenericRootCommutant
 
 namespace OAI
 

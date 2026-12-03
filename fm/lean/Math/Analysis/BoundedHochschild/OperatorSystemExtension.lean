@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.OperatorSystemFunctionals
+import Analysis.BoundedHochschild.OperatorSystemFunctionals
 
 namespace OAI
 

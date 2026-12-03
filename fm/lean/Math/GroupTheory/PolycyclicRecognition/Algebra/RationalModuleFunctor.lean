@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.RationalTensorHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalTensorHomology
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 namespace OAI

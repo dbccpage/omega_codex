@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentNativeBankLookup
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Short raw neighbor tickets from physically installed private reset panels -/

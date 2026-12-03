@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicCohomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicCohomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicHomology
 
 /-! # Coordinates -/
 

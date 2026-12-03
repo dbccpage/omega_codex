@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.ConstraintGraph
-import computability.vertex_cover.pcp.PoweringOpinions
-import computability.vertex_cover.pcp.PoweringReach
+import Computability.VertexCover.PCP.ConstraintGraph
+import Computability.VertexCover.PCP.PoweringOpinions
+import Computability.VertexCover.PCP.PoweringReach
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentActorBudgetReadout
+import Hierarchy.DescentActorBudgetReadout
 
 namespace OAI
 /-! # The measured integer site cap and exactly saturated hubs in the returned reset network -/

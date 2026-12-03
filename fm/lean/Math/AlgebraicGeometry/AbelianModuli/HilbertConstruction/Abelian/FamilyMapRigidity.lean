@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Family Map Rigidity -/
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.PolygonalChainExistence
-import combinatorics.crossing.PolygonComposition
+import Combinatorics.Crossing.PolygonalChainExistence
+import Combinatorics.Crossing.PolygonComposition
 
 namespace OAI
 

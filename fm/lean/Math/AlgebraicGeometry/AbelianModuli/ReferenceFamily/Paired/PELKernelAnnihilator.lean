@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELPairingAdjoints
-import algebraic_geometry.abelian_scheme.tate_comparison.PairingNondegeneracy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.MorphismKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELPairingAdjoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.PairingNondegeneracy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.MorphismKernel
 
 /-! # PEL Kernel Annihilator -/
 

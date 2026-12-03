@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteQuadraticVariation
+import Geometry.SurfaceImmersion.Geometry.FiniteQuadraticVariation
 
 namespace OAI
 

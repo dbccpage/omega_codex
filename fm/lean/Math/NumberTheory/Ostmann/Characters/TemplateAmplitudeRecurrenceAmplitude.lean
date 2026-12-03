@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabelsBasic
-import number_theory.ostmann.characters.TemplateAmplitudePriorSources
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePhase
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWeight
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorSources
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePhase
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWeight
 
 namespace OAI
 

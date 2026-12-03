@@ -1,5 +1,5 @@
-import hierarchy.DescentHostDirectory
-import hierarchy.DescentResetDyadicOrder
+import Hierarchy.DescentHostDirectory
+import Hierarchy.DescentResetDyadicOrder
 
 namespace OAI
 /-! # The finite comparison word of a parent at one reset receiver -/

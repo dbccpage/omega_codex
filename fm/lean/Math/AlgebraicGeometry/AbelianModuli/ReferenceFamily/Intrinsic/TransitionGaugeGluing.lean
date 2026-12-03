@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.FrameTransitions
-import algebraic_geometry.abelian_moduli.reference_family.RestrictedFrameTransition
-import representation_theory.theta.geometric.intrinsic_frame.UnitGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.FrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RestrictedFrameTransition
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.UnitGluing
 
 /-! # Transition Gauge Gluing -/
 

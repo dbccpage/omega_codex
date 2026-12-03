@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.CommonRegularReference
-import measure_theory.falconer.estimates.ScalarReferenceObstruction
+import MeasureTheory.Falconer.Estimates.CommonRegularReference
+import MeasureTheory.Falconer.Estimates.ScalarReferenceObstruction
 
 namespace OAI
 

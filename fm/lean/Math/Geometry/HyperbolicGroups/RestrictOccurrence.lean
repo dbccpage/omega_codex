@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.RankCollection
-import geometry.hyperbolic_groups.WeightedCoincidence
+import Geometry.HyperbolicGroups.RankCollection
+import Geometry.HyperbolicGroups.WeightedCoincidence
 
 namespace OAI
 

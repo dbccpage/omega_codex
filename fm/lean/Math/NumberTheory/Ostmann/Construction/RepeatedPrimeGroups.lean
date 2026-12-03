@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CRTResidueMean
-import number_theory.ostmann.construction.RepeatedMultiplicity
+import NumberTheory.Ostmann.Construction.CRTResidueMean
+import NumberTheory.Ostmann.Construction.RepeatedMultiplicity
 
 namespace OAI
 

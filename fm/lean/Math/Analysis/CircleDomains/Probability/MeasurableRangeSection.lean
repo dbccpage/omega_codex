@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.BaireRangeSection
+import Analysis.CircleDomains.Selection.BaireRangeSection
 
 namespace OAI
 

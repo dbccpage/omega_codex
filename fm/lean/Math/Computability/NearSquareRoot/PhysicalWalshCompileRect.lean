@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshCompileRectSpec
-import computability.near_square_root.PhysicalWalshSwapIdle
-import computability.near_square_root.InterchangeROMBinaryInterface
-import computability.near_square_root.PhysicalWalshAgendaOps
-import computability.near_square_root.InterchangeROMAddress
+import Computability.NearSquareRoot.PhysicalWalshCompileRectSpec
+import Computability.NearSquareRoot.PhysicalWalshSwapIdle
+import Computability.NearSquareRoot.InterchangeROMBinaryInterface
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.InterchangeROMAddress
 
 /-! # Specializing the named native rectangle to a Walsh packet
 

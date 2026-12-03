@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Lattice
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Lattice
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
 
 /-! # Qadic Model Map -/
 

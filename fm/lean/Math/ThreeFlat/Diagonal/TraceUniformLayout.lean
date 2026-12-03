@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceUniformAddress
-import three_flat.diagonal.TracePhysicalArrayLayout
+import ThreeFlat.Diagonal.TraceUniformAddress
+import ThreeFlat.Diagonal.TracePhysicalArrayLayout
 
 namespace OAI
 /-! # Public XOR offsets for the program-independent checker -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.LocalizationEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.LocalizationEquiv
 import Mathlib.RingTheory.Localization.Free
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Flat.Stability

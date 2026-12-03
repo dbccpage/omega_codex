@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionFactorialApplication
-import combinatorics.contingency_tables.rooted.ForestRootPenalty
+import Combinatorics.ContingencyTables.Counting.CompanionFactorialApplication
+import Combinatorics.ContingencyTables.Rooted.ForestRootPenalty
 
 namespace OAI
 

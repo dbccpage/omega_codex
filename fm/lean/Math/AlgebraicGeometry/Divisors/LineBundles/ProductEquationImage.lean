@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.ProductPeriodicComplex
+import AlgebraicGeometry.Divisors.LineBundles.ProductPeriodicComplex
 import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-! # Product Equation Image -/

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.JointLocalLattice
+import RepresentationTheory.Theta.Geometric.JointLocalLattice
 
 /-! # Split Local Lattice -/
 

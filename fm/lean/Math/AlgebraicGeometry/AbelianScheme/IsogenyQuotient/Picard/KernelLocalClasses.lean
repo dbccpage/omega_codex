@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AffineSieveCover
-import algebraic_geometry.picard.homomorphisms.UnbundledGroup
-import algebraic_geometry.picard.homomorphisms.SheafMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AffineSieveCover
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGroup
+import AlgebraicGeometry.Picard.Homomorphisms.SheafMaps
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Kernel Local Classes -/

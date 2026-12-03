@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.CenteredCornerCompression
-import analysis.free_words.CornerWeakPowers
+import Analysis.FreeWords.CenteredCornerCompression
+import Analysis.FreeWords.CornerWeakPowers
 
 namespace OAI
 

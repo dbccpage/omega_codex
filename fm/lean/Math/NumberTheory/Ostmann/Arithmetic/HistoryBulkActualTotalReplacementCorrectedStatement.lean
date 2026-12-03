@@ -1,7 +1,7 @@
 import Mathlib.Basic.Real.Basic
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
-import number_theory.ostmann.construction.SelectedDiagonalEnvironment
-import number_theory.ostmann.Setup
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
+import NumberTheory.Ostmann.Construction.SelectedDiagonalEnvironment
+import NumberTheory.Ostmann.Setup
 
 namespace OAI
 

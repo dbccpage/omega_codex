@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.PathRealization
-import probability.strong_rayleigh.DecoderUniqueness
-import probability.strong_rayleigh.Model
+import Probability.StrongRayleigh.PathRealization
+import Probability.StrongRayleigh.DecoderUniqueness
+import Probability.StrongRayleigh.Model
 
 namespace OAI
 

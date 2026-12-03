@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.FiberGroupComparison
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.FiberGroupComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductData
 
 /-! # Pointed Product Fiber Normalization -/
 

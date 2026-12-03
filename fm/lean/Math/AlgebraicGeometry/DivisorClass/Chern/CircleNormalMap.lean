@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CircleArcWinding
-import algebraic_geometry.divisor_class.chern.NormalWinding
+import AlgebraicGeometry.DivisorClass.Chern.CircleArcWinding
+import AlgebraicGeometry.DivisorClass.Chern.NormalWinding
 
 /-! # Circle Normal Map -/
 

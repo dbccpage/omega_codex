@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.CouplingKernel
-import probability.perceptron.cavity.IndexedFreshTilt
+import Probability.Perceptron.Variational.CouplingKernel
+import Probability.Perceptron.Cavity.IndexedFreshTilt
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereFiniteAtlasSubsequence
-import geometry.nodal_sets.coefficients.FiniteSphereCoefficientAtlas
+import Geometry.NodalSets.Charts.SphereFiniteAtlasSubsequence
+import Geometry.NodalSets.Coefficients.FiniteSphereCoefficientAtlas
 
 namespace OAI
 

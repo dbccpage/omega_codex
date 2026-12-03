@@ -1,5 +1,5 @@
-import topology.coarse_assembly.ExplicitCircleFamily
-import topology.coarse_assembly.ConcretePersistence
+import Topology.CoarseAssembly.ExplicitCircleFamily
+import Topology.CoarseAssembly.ConcretePersistence
 
 namespace OAI
 

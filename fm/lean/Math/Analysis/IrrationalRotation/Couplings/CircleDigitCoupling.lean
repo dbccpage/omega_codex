@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.CircleDigitGeometry
-import analysis.irrational_rotation.product.OneCoordinateDensity
-import analysis.irrational_rotation.analysis.FiniteKernelMixture
+import Analysis.IrrationalRotation.Sampling.CircleDigitGeometry
+import Analysis.IrrationalRotation.Product.OneCoordinateDensity
+import Analysis.IrrationalRotation.Analysis.FiniteKernelMixture
 
 namespace OAI
 

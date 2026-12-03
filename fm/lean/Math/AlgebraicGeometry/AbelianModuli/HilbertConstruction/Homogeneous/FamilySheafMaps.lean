@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.FamilyMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.FamilyMaps
 
 /-! # Family Sheaf Maps -/
 

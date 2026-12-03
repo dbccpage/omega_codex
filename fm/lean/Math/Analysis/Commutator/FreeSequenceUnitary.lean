@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.commutator.ConjugatedFreeness
-import analysis.commutator.FreeMoments
-import analysis.commutator.NormalSubalgebra
-import analysis.commutator.TracialSmallCorners
-import analysis.commutator.UnitarySequence
-import analysis.commutator.WordScaling
+import Analysis.Commutator.ConjugatedFreeness
+import Analysis.Commutator.FreeMoments
+import Analysis.Commutator.NormalSubalgebra
+import Analysis.Commutator.TracialSmallCorners
+import Analysis.Commutator.UnitarySequence
+import Analysis.Commutator.WordScaling
 
 namespace OAI
 

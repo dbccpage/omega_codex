@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveMangoldt
+import NumberTheory.TwoPointCorrelations.ModFiveMangoldt
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 
 namespace OAI

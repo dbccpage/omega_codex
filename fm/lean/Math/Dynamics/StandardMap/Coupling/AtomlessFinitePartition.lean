@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coupling.FiniteMaximalCoupling
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coupling.FiniteMaximalCoupling
 
 namespace OAI
 

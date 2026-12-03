@@ -1,4 +1,4 @@
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! The actual donor table and the retained argument rectangle fit one operand field. -/

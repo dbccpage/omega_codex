@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.RestrictionNormalPair
-import algebraic_geometry.cycle_class.thom.open.NormalPairRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.RestrictionNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalPairRestriction
 
 /-! # Thom Open Restriction -/
 

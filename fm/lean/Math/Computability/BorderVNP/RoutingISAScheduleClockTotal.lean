@@ -1,8 +1,8 @@
-import computability.border_vnp.RoutingISAScheduleClockTally
-import computability.border_vnp.CellTeamSignedScales
-import computability.border_vnp.PackedBundleDirectoryRun
-import computability.border_vnp.PackedDirectoryNative
-import computability.border_vnp.PrivatePlacementProof
+import Computability.BorderVNP.RoutingISAScheduleClockTally
+import Computability.BorderVNP.CellTeamSignedScales
+import Computability.BorderVNP.PackedBundleDirectoryRun
+import Computability.BorderVNP.PackedDirectoryNative
+import Computability.BorderVNP.PrivatePlacementProof
 
 /-! # Combined rounded team clock for the signed evaluator
 

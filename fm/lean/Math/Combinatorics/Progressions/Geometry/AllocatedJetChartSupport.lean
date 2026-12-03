@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedLongMixedCoefficientBound
-import combinatorics.progressions.lattices.MixedArrayIntegerImage
+import Combinatorics.Progressions.Estimates.AllocatedLongMixedCoefficientBound
+import Combinatorics.Progressions.Lattices.MixedArrayIntegerImage
 
 namespace OAI
 

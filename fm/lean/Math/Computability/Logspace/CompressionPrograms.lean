@@ -1,5 +1,5 @@
-import computability.logspace.CompressionBounds
-import computability.logspace.QueryPrograms
+import Computability.Logspace.CompressionBounds
+import Computability.Logspace.QueryPrograms
 
 namespace OAI
 

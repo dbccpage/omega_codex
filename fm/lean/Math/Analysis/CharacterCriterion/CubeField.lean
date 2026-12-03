@@ -1,4 +1,4 @@
-import analysis.character_criterion.MatrixSimplex
+import Analysis.CharacterCriterion.MatrixSimplex
 
 namespace OAI
 

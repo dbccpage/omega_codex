@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.CochainCokernelIso
-import algebra.auslander_reiten.hom_complex.FullHomHomotopyMaps
+import Algebra.AuslanderReiten.Cones.CochainCokernelIso
+import Algebra.AuslanderReiten.HomComplex.FullHomHomotopyMaps
 
 namespace OAI
 

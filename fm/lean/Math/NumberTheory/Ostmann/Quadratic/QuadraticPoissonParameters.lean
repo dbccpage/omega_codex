@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticPoissonErrorBound
+import NumberTheory.Ostmann.Quadratic.QuadraticPoissonErrorBound
 
 namespace OAI
 

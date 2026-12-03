@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.OrientationBounds
+import MathematicalPhysics.CriticalSK.OrientationBounds
 
 namespace OAI
 

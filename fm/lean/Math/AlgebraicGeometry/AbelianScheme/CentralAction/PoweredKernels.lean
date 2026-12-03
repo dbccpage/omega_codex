@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.ScalarKernels
-import algebraic_geometry.abelian_scheme.central_action.Automorphisms
+import AlgebraicGeometry.AbelianScheme.CentralAction.ScalarKernels
+import AlgebraicGeometry.AbelianScheme.CentralAction.Automorphisms
 
 /-! # Powered Kernels -/
 

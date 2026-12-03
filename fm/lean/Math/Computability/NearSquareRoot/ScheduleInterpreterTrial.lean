@@ -1,6 +1,6 @@
-import computability.near_square_root.Schedule
-import computability.near_square_root.ScheduleInterpreter
-import computability.near_square_root.VisitedCells
+import Computability.NearSquareRoot.Schedule
+import Computability.NearSquareRoot.ScheduleInterpreter
+import Computability.NearSquareRoot.VisitedCells
 
 /-!
 # The geometric scheduler's bounded trial on physical tape configurations

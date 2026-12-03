@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.RoundReflectionDifferential
-import analysis.circle_domains.sobolev.SmoothWeightedL2Pullback
+import Analysis.CircleDomains.Reflection.RoundReflectionDifferential
+import Analysis.CircleDomains.Sobolev.SmoothWeightedL2Pullback
 
 namespace OAI
 

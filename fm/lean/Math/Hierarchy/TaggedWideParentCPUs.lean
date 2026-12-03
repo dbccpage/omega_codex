@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideMountedPair
-import hierarchy.TaggedWideHostAdmission
-import hierarchy.TaggedWideInstalledFloors
+import Hierarchy.TaggedWideMountedPair
+import Hierarchy.TaggedWideHostAdmission
+import Hierarchy.TaggedWideInstalledFloors
 
 namespace OAI
 /-! # Both real CPU gates and their shared binary input at every sufficiently large parent -/

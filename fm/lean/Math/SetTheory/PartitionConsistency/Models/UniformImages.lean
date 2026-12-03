@@ -1,7 +1,7 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.RelationCalculus
-import set_theory.partition_consistency.models.ConcreteQuotients
-import set_theory.partition_consistency.models.UniformNames
+import SetTheory.PartitionConsistency.Forcing.RelationCalculus
+import SetTheory.PartitionConsistency.Models.ConcreteQuotients
+import SetTheory.PartitionConsistency.Models.UniformNames
 
 namespace OAI
 

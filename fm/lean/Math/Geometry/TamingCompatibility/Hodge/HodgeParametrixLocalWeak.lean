@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.HodgeCutoffResidual
-import geometry.taming_compatibility.concentration.HodgeParametrixResidual
+import Geometry.TamingCompatibility.Concentration.HodgeCutoffResidual
+import Geometry.TamingCompatibility.Concentration.HodgeParametrixResidual
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.IntegralImage
-import algebraic_geometry.intersection_theory.projection_formula.proper.DivisorNorm
-import algebraic_geometry.intersection_theory.projection_formula.relative.PrincipalDivisor
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.IntegralImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.DivisorNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.PrincipalDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Principal Parameter -/
 

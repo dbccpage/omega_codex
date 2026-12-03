@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularCoreCharacters
-import analysis.kadison_kastler.FixedPointGap
-import analysis.kadison_kastler.PublishedKaplansky
+import Analysis.KadisonKastler.RegularCoreCharacters
+import Analysis.KadisonKastler.FixedPointGap
+import Analysis.KadisonKastler.PublishedKaplansky
 
 namespace OAI
 

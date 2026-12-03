@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SubsolutionUpperTailBound
+import Geometry.RCD.Sobolev.SubsolutionUpperTailBound
 
 namespace OAI
 

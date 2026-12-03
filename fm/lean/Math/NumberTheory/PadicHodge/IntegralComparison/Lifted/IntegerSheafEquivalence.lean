@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.AbelianSheafUniverses
+import NumberTheory.PadicHodge.IntegralComparison.AbelianSheafUniverses
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 

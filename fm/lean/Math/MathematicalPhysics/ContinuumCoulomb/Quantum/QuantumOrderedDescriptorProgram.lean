@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedDescriptors
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedDescriptors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
 
 namespace OAI
 

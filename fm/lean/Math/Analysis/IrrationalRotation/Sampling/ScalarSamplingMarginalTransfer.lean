@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.UniformIntervalPhase
+import Analysis.IrrationalRotation.Sampling.UniformIntervalPhase
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

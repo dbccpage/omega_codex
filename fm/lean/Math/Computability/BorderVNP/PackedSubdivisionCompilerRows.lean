@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCompilerRows
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.PackedCompilerRows
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
 
 /-! # Compiler row bounds after physical cable subdivision
 

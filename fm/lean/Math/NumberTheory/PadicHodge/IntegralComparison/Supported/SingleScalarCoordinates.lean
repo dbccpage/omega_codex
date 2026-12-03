@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.supported.SingleOpenCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented_cech.TopCoefficientIso
-import number_theory.padic_hodge.integral_comparison.functor.SingleCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SingleOpenCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.TopCoefficientIso
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleCoefficientNaturality
 
 /-! # Single Scalar Coordinates -/
 

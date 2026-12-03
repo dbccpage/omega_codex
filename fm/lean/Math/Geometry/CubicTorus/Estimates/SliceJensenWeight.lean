@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.AxialNormalCalibration
+import Geometry.CubicTorus.Reflection.AxialNormalCalibration
 
 namespace OAI
 

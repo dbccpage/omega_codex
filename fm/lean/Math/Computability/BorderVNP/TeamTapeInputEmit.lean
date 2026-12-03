@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamTapeInputEmitRecord
-import computability.vpvnp.RAMTapeRoutineTotalPorts
-import computability.vpvnp.StructuredStackCount
+import Computability.BorderVNP.TeamTapeInputEmitRecord
+import Computability.VPVNP.RAMTapeRoutineTotalPorts
+import Computability.VPVNP.StructuredStackCount
 
 /-! # Emitting the team's time-zero input records
 

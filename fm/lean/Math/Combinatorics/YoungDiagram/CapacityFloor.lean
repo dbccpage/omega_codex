@@ -1,4 +1,4 @@
-import combinatorics.young_diagram.LiteralCapacity
+import Combinatorics.YoungDiagram.LiteralCapacity
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 

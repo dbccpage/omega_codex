@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.TensorDescent
+import Combinatorics.EuclideanRamsey.TensorDescent
 
 namespace OAI
 

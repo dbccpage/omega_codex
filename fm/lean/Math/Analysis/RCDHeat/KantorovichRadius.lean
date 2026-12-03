@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.EntropyWassersteinGeodesic
-import analysis.rcd_heat.CompactKantorovich
+import Analysis.RCDHeat.EntropyWassersteinGeodesic
+import Analysis.RCDHeat.CompactKantorovich
 
 namespace OAI
 

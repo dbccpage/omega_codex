@@ -1,4 +1,4 @@
-import analysis.calculus.current.WaveDivergence
+import Analysis.Calculus.Current.WaveDivergence
 
 namespace OAI.Analysis.Calculus.Current
 

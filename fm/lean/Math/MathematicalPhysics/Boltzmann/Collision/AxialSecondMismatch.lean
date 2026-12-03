@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.CompressedAxialDecay
-import mathematical_physics.boltzmann.collision.AxialAtomicSheet
-import mathematical_physics.boltzmann.collision.AxialFlow
-import mathematical_physics.boltzmann.jets.FreeCoreGainKernel
-import mathematical_physics.boltzmann.jets.JetBarrierKinetic
-import mathematical_physics.boltzmann.jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Branching.CompressedAxialDecay
+import MathematicalPhysics.Boltzmann.Collision.AxialAtomicSheet
+import MathematicalPhysics.Boltzmann.Collision.AxialFlow
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreGainKernel
+import MathematicalPhysics.Boltzmann.Jets.JetBarrierKinetic
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.mean_payoff.Drift
+import Computability.MeanPayoff.Drift
 
 namespace OAI
 

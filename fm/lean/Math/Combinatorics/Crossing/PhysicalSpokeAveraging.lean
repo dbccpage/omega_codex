@@ -1,6 +1,6 @@
-import combinatorics.crossing.CircleOffsetParameter
-import combinatorics.crossing.GeneralSpokeAveraging
-import combinatorics.crossing.FiniteScaledRadius
+import Combinatorics.Crossing.CircleOffsetParameter
+import Combinatorics.Crossing.GeneralSpokeAveraging
+import Combinatorics.Crossing.FiniteScaledRadius
 
 namespace OAI
 

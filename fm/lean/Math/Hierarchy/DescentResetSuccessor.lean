@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedReset
-import hierarchy.DescentOrderedReentry
-import hierarchy.DescentResetAtomBudget
+import Hierarchy.DescentIssuedReset
+import Hierarchy.DescentOrderedReentry
+import Hierarchy.DescentResetAtomBudget
 
 namespace OAI
 /-! # Paying the first actual group stage following a rotor reset -/

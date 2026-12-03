@@ -1,5 +1,5 @@
-import computability.vpvnp.StructuredStackSafe
-import computability.vpvnp.EvaluatorRadixSpace
+import Computability.VPVNP.StructuredStackSafe
+import Computability.VPVNP.EvaluatorRadixSpace
 
 /-! # Time and space contracts for evaluator routines
 

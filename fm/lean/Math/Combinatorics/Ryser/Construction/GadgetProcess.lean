@@ -1,7 +1,7 @@
-import combinatorics.ryser.construction.GadgetShapes
-import combinatorics.ryser.line_cover.Process
-import combinatorics.ryser.line_cover.SurvivalNumerics
-import combinatorics.ryser.probability.ProductMap
+import Combinatorics.Ryser.Construction.GadgetShapes
+import Combinatorics.Ryser.LineCover.Process
+import Combinatorics.Ryser.LineCover.SurvivalNumerics
+import Combinatorics.Ryser.Probability.ProductMap
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic.Positivity
 import Lean.Elab.Tactic.Omega

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.ArithmeticQuadraticCoefficient
-import number_theory.ostmann.quadratic_center.DivisorCoefficientError
-import number_theory.ostmann.quadratic_center.OuterDivisorGrid
+import NumberTheory.Ostmann.Arithmetic.ArithmeticQuadraticCoefficient
+import NumberTheory.Ostmann.QuadraticCenter.DivisorCoefficientError
+import NumberTheory.Ostmann.QuadraticCenter.OuterDivisorGrid
 
 namespace OAI
 

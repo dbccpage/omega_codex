@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenProgram
-import hierarchy.DescentSeedTokenSourceRun
+import Hierarchy.DescentSeedTokenProgram
+import Hierarchy.DescentSeedTokenSourceRun
 
 namespace OAI
 /-! # Executing the original ballot census and publishing the first global role field -/

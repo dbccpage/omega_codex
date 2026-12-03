@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.SumReader
-import combinatorics.low_space_subset_sum.counting.CountedDedup
-import combinatorics.low_space_subset_sum.representation.RepresentationIntegerParameters
+import Combinatorics.LowSpaceSubsetSum.Streams.SumReader
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedDedup
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationIntegerParameters
 
 namespace OAI
 

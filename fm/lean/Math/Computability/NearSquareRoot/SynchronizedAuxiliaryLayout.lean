@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBorrowedPass
-import computability.near_square_root.SynchronizedShortTransform
+import Computability.NearSquareRoot.SynchronizedBorrowedPass
+import Computability.NearSquareRoot.SynchronizedShortTransform
 
 /-! # Layout of a restored Fourier batch
 

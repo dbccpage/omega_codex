@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.sphere_geometry.SphereExtension
-import geometry.borsuk.matrix_geometry.SymmetricCoordinates
+import Geometry.Borsuk.SphereGeometry.SphereExtension
+import Geometry.Borsuk.MatrixGeometry.SymmetricCoordinates
 
 namespace OAI
 

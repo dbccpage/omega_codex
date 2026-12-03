@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.RationalClosed
-import representation_theory.theta.adelic.IdeleClassInjection
-import representation_theory.theta.adelic.QuadraticHilbert
+import RepresentationTheory.Theta.Adelic.RationalClosed
+import RepresentationTheory.Theta.Adelic.IdeleClassInjection
+import RepresentationTheory.Theta.Adelic.QuadraticHilbert
 
 /-! # Idele Class Closed -/
 

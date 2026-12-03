@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedSignedBroadcast
+import Hierarchy.DescentSeedSignedBroadcast
 
 namespace OAI
 /-! # One-based donor tokens on each live lane of a packed seed word -/

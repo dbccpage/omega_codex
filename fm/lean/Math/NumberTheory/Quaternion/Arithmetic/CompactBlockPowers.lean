@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.IntegralCompact
+import NumberTheory.Quaternion.Arithmetic.IntegralCompact
 import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.Separation.Profinite
 

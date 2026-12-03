@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ClosedExpectation
-import analysis.kadison_kastler.FiniteAveraging
+import Analysis.KadisonKastler.ClosedExpectation
+import Analysis.KadisonKastler.FiniteAveraging
 
 namespace OAI
 

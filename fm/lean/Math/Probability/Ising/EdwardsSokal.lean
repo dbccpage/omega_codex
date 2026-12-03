@@ -1,5 +1,5 @@
-import probability.ising.RandomCluster
-import probability.ising.Colorings
+import Probability.Ising.RandomCluster
+import Probability.Ising.Colorings
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.IntegralDimension
-import arithmetic_geometry.ordinary_locus.openness.DefinitionsTorsion
-import arithmetic_geometry.ordinary_locus.openness.BaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.IntegralDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.DefinitionsTorsion
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseChange
 
 /-! # Geometric Dimension -/
 

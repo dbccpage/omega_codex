@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialDirichlet
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialDirichlet
 import Mathlib.Analysis.Complex.RemovableSingularity
 
 namespace OAI

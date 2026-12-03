@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.Epoch
-import optimization.linear_programming.compression.RequestFamily
-import optimization.linear_programming.compression.Restart
+import Optimization.LinearProgramming.Compression.Epoch
+import Optimization.LinearProgramming.Compression.RequestFamily
+import Optimization.LinearProgramming.Compression.Restart
 
 /-! Online minor compression across arbitrarily many adaptive requests and restarts. The
 local request interface is discharged by the lattice request lemma; the numerical bound

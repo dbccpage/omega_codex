@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.FiniteUpdate
-import probability.three_state_clauses.Correlation
+import Probability.ThreeStateClauses.FiniteUpdate
+import Probability.ThreeStateClauses.Correlation
 
 namespace OAI
 

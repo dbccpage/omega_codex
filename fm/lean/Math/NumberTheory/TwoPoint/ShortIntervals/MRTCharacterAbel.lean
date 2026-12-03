@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterSums
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterSums
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 

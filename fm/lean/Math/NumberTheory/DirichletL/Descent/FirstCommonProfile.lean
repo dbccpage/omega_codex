@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstNominal
-import number_theory.dirichlet_l.descent.FirstCoupledReindex
+import NumberTheory.DirichletL.Descent.FirstNominal
+import NumberTheory.DirichletL.Descent.FirstCoupledReindex
 
 namespace OAI
 

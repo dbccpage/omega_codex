@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISACheckLoop
-import computability.border_vnp.RoutingISAChecked
-import computability.border_vnp.RoutingISAAddressProof
-import computability.border_vnp.CubeFirstMinimum
+import Computability.BorderVNP.RoutingISACheckLoop
+import Computability.BorderVNP.RoutingISAChecked
+import Computability.BorderVNP.RoutingISAAddressProof
+import Computability.BorderVNP.CubeFirstMinimum
 
 /-! # Native row and coordinate checks for cube length declarations
 

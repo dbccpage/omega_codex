@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.CompactStageRestriction
-import algebraic_geometry.cycle_class.thom.immersion.SourceCompactPushforward
-import algebraic_geometry.hodge_conjecture.degree_two.OpenCompactStageDescent
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.CompactStageRestriction
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SourceCompactPushforward
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenCompactStageDescent
 
 /-! # Compact Open Stage -/
 

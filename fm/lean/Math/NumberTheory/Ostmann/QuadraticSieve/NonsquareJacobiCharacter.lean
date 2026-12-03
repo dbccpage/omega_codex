@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
-import number_theory.ostmann.quadratic_sieve.PrimitiveKernelCharacter
-import number_theory.ostmann.quadratic_sieve.WeightedJacobiMoment
+import NumberTheory.Ostmann.QuadraticSieve.PrimitiveKernelCharacter
+import NumberTheory.Ostmann.QuadraticSieve.WeightedJacobiMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanSampledBridge
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSampledBridge
 
 namespace OAI
 

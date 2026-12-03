@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialExecutionMarketBounds
-import optimization.linear_programming.price_game.MomentLocalCost
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.PriceGame.TrialExecutionMarketBounds
+import Optimization.LinearProgramming.PriceGame.MomentLocalCost
+import Optimization.LinearProgramming.RAM.Basic
 import Mathlib.Data.Nat.Log
 
 namespace OAI

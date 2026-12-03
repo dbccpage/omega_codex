@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.WeightedKernelOperator
-import probability.sk_ratio.variational.FormContinuity
-import probability.sk_ratio.matrices.AugmentedBounds
+import Probability.SKRatio.FiniteChain.WeightedKernelOperator
+import Probability.SKRatio.Variational.FormContinuity
+import Probability.SKRatio.Matrices.AugmentedBounds
 
 namespace OAI
 

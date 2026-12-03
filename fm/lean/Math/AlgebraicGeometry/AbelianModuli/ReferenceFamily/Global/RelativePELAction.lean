@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.PELActionAtlas
-import algebraic_geometry.abelian_moduli.reference_family.pel.AtlasUniversalValue
-import algebraic_geometry.abelian_moduli.reference_family.AtlasGlobalClassification
-import algebraic_geometry.pel_moduli.integral_model.reduced.TestBaseCover
-import algebraic_geometry.pel_moduli.integral_model.relative.ActionSeparation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PELActionAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.AtlasUniversalValue
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AtlasGlobalClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.TestBaseCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ActionSeparation
 
 /-! # Relative PEL Action -/
 

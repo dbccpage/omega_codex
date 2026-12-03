@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HessianActionProduct
-import geometry.rcd.heat.LocalLogarithmicLaplacian
+import Geometry.RCD.Sobolev.HessianActionProduct
+import Geometry.RCD.Heat.LocalLogarithmicLaplacian
 
 namespace OAI
 

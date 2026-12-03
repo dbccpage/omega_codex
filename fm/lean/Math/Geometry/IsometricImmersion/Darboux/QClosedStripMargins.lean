@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QSameStripMargins
+import Geometry.IsometricImmersion.Darboux.QSameStripMargins
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.radial_transition.MacroRegions
+import Probability.RadialTransition.MacroRegions
 
 namespace OAI
 

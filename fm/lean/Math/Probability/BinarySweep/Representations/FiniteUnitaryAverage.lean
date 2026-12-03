@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.representations.IsotypicMoment
-import probability.binary_sweep.processes.CoordinateLayerEdgeSwap
+import Probability.BinarySweep.Representations.IsotypicMoment
+import Probability.BinarySweep.Processes.CoordinateLayerEdgeSwap
 
 namespace OAI
 

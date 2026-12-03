@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.CoefficientDerivationLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.CoefficientDerivationLift
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # Coefficient Derivation Section -/

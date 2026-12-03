@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.PELIsogenyUnshift
-import representation_theory.theta.geometric.PELFrameTransport
-import representation_theory.theta.geometric.PowerTatePreimages
+import RepresentationTheory.Theta.Geometric.PELIsogenyUnshift
+import RepresentationTheory.Theta.Geometric.PELFrameTransport
+import RepresentationTheory.Theta.Geometric.PowerTatePreimages
 
 /-! # Unshift PEL Transport -/
 

@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import computability.unique_games.gadgets.ConcatenationLemmas
-import computability.unique_games.gadgets.NonlinearRecurrenceLemmas
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Gadgets.ConcatenationLemmas
+import Computability.UniqueGames.Gadgets.NonlinearRecurrenceLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

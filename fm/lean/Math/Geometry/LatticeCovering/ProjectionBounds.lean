@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Marginals
+import Geometry.LatticeCovering.Marginals
 
 namespace OAI
 

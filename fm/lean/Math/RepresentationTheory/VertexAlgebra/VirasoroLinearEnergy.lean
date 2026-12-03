@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.vertex_algebra.BlockGrowth
-import representation_theory.vertex_algebra.LoweringNormSq
+import RepresentationTheory.VertexAlgebra.BlockGrowth
+import RepresentationTheory.VertexAlgebra.LoweringNormSq
 
 namespace OAI
 

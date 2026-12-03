@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ScalarFlatCriticalValues
+import Geometry.SurfaceImmersion.Geometry.ScalarFlatCriticalValues
 
 namespace OAI
 

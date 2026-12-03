@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.BooleanRough01
-import combinatorics.sum_product.alignment.CoefficientPeeling01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.BooleanRough01
+import Combinatorics.SumProduct.Alignment.CoefficientPeeling01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

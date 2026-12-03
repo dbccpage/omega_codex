@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.VectorStrongSobolev
-import analysis.hodge_theory.decomposition.CompatibleRealInner
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongCutoffOperators
+import Analysis.HodgeTheory.Decomposition.VectorStrongSobolev
+import Analysis.HodgeTheory.Decomposition.CompatibleRealInner
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongCutoffOperators
 
 /-! # Vector Strong Cutoff -/
 

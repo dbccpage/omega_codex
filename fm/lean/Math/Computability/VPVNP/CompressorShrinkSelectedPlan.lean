@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorRecordsSelectedScoreRun
-import computability.vpvnp.CompressorRecordsSelectedArenaDemand
-import computability.vpvnp.CompressorRecordsShrinkPreimages
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorRecordsSelectedScoreRun
+import Computability.VPVNP.CompressorRecordsSelectedArenaDemand
+import Computability.VPVNP.CompressorRecordsShrinkPreimages
 
 /-!
 # Selected layout, placement, role and child-directory visits

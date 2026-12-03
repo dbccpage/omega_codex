@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FieldEstimates
-import geometry.rcd.coordinates.NormalizedJetStep
+import Geometry.RCD.Coordinates.FieldEstimates
+import Geometry.RCD.Coordinates.NormalizedJetStep
 
 namespace OAI
 

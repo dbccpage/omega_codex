@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.Representations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.Representations
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Representation Lifts -/

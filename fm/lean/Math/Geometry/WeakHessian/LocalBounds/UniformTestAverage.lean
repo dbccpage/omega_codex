@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.AverageTest
-import geometry.weak_hessian.local_bounds.AverageConvergence
-import geometry.weak_hessian.calculus.LipschitzPointLimit
+import Geometry.WeakHessian.LocalBounds.AverageTest
+import Geometry.WeakHessian.LocalBounds.AverageConvergence
+import Geometry.WeakHessian.Calculus.LipschitzPointLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 
 /-! # Lift Differential -/
 

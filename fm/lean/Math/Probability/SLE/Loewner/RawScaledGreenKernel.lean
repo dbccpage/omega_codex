@@ -1,6 +1,6 @@
-import probability.sle.stochastic.DriverLawKernelTransfer
-import probability.sle.stochastic.ScaledDriverFiltration
-import probability.sle.loewner.RawRestartGreenKernel
+import Probability.SLE.Stochastic.DriverLawKernelTransfer
+import Probability.SLE.Stochastic.ScaledDriverFiltration
+import Probability.SLE.Loewner.RawRestartGreenKernel
 
 namespace OAI
 

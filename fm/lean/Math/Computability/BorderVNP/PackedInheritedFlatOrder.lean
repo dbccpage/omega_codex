@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedDenseOrder
-import computability.border_vnp.ShortenAdaptiveFlatten
+import Computability.BorderVNP.PackedInheritedDenseOrder
+import Computability.BorderVNP.ShortenAdaptiveFlatten
 
 /-! # Private incidence order on a flattened pack's free ports
 

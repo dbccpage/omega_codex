@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWord
-import computability.vpvnp.StructuredStacks
+import Computability.VPVNP.RAMTapeWord
+import Computability.VPVNP.StructuredStacks
 import Mathlib.Tactic.DeriveFintype
 
 /-! # Repetition by a binary field digit

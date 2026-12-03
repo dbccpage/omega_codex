@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.Model
+import Combinatorics.PerfectMatching.Model
 
 namespace OAI
 

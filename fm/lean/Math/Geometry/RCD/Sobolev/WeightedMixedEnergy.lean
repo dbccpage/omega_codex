@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.WeightedBallEnergyLiminf
-import geometry.rcd.sobolev.WeightedQuadraticEnergy
-import geometry.rcd.sobolev.QuadraticEnergyLimit
-import geometry.rcd.sobolev.LocalLipschitzDerivative
-import geometry.rcd.sobolev.CorrectionInteriorEnergy
+import Geometry.RCD.Sobolev.WeightedBallEnergyLiminf
+import Geometry.RCD.Sobolev.WeightedQuadraticEnergy
+import Geometry.RCD.Sobolev.QuadraticEnergyLimit
+import Geometry.RCD.Sobolev.LocalLipschitzDerivative
+import Geometry.RCD.Sobolev.CorrectionInteriorEnergy
 
 namespace OAI
 

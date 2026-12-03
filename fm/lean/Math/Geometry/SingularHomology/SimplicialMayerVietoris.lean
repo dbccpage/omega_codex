@@ -1,4 +1,4 @@
-import geometry.singular_homology.SingularCoverChains
+import Geometry.SingularHomology.SingularCoverChains
 
 namespace OAI
 

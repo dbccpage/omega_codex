@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorEffective
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorEffective
 
 namespace OAI
 

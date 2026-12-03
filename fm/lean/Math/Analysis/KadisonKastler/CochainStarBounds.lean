@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OperatorCochainStar
-import analysis.kadison_kastler.RectangularRowNorm
+import Analysis.KadisonKastler.OperatorCochainStar
+import Analysis.KadisonKastler.RectangularRowNorm
 
 namespace OAI
 

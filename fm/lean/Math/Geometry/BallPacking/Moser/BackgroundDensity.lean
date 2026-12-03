@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.CircleCorrection
+import Geometry.BallPacking.Moser.CircleCorrection
 
 namespace OAI
 

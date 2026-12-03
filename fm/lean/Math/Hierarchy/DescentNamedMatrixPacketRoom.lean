@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedResetRootPagesFit
-import hierarchy.DescentOperandPreparedPackets
+import Hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentOperandPreparedPackets
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

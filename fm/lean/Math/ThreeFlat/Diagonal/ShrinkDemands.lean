@@ -1,7 +1,7 @@
-import three_flat.diagonal.SlotPayload
-import three_flat.diagonal.CompressorBundleCounts
-import three_flat.diagonal.CompressorRegularize
-import linear_algebra.spectral_books.PortWiring
+import ThreeFlat.Diagonal.SlotPayload
+import ThreeFlat.Diagonal.CompressorBundleCounts
+import ThreeFlat.Diagonal.CompressorRegularize
+import LinearAlgebra.SpectralBooks.PortWiring
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 

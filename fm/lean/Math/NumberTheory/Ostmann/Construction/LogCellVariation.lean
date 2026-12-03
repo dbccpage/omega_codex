@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.LogCellCalculus
-import number_theory.ostmann.Section07SmoothPartitionDerivative
+import NumberTheory.Ostmann.Construction.LogCellCalculus
+import NumberTheory.Ostmann.Section07SmoothPartitionDerivative
 
 namespace OAI
 

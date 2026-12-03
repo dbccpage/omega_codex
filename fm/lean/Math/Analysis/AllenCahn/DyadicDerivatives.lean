@@ -1,4 +1,4 @@
-import analysis.allen_cahn.Differences
+import Analysis.AllenCahn.Differences
 
 namespace OAI
 

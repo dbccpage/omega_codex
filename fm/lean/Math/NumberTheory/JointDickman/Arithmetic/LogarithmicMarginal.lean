@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ResidueAverageMass
-import number_theory.joint_dickman.amplification.CoarseCompactness
+import NumberTheory.JointDickman.Probability.ResidueAverageMass
+import NumberTheory.JointDickman.Amplification.CoarseCompactness
 
 namespace OAI
 

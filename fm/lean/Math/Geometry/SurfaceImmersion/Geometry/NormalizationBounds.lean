@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.NormalizedJetCorrection
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.SurfaceImmersion.Correction.NormalizedJetCorrection
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 
 namespace OAI
 

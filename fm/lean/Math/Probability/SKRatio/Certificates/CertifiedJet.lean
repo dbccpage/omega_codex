@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.calculus.PlusSpin
-import probability.sk_ratio.certificates.CertifiedInterval
+import Probability.SKRatio.Calculus.PlusSpin
+import Probability.SKRatio.Certificates.CertifiedInterval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.ExteriorSemilinearBaseChange
-import number_theory.padic_hodge.period_invariants.SemilinearComplexMap
+import NumberTheory.PadicHodge.PeriodInvariants.ExteriorSemilinearBaseChange
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexMap
 
 /-! # Koszul Semilinear Base Change -/
 

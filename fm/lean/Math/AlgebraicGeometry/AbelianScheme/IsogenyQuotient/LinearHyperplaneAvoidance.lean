@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.StandardProjectiveCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StandardProjectiveCharts
 import Mathlib.Algebra.Module.Submodule.Union
 
 /-! # Linear Hyperplane Avoidance -/

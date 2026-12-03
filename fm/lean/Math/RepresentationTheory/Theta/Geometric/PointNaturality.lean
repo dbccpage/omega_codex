@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PointCharts
-import representation_theory.theta.geometric.ChartNaturality
+import RepresentationTheory.Theta.Geometric.PointCharts
+import RepresentationTheory.Theta.Geometric.ChartNaturality
 
 /-! # Point Naturality -/
 

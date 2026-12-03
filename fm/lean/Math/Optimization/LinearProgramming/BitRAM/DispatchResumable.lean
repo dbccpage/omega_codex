@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.DispatchPrefix
-import optimization.linear_programming.bit_ram.DispatchCompiler
+import Optimization.LinearProgramming.BitRAM.DispatchPrefix
+import Optimization.LinearProgramming.BitRAM.DispatchCompiler
 
 /-! The LP epoch driver may end immediately when its minor-compression service restarts.
 This block returns before performing the next genuine price request. -/

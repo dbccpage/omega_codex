@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationCounters
-import computability.vpvnp.PairTerminalGatherGeometry
-import computability.vpvnp.PairTraversalRoleExecution
+import Computability.VPVNP.PairSimulationCounters
+import Computability.VPVNP.PairTerminalGatherGeometry
+import Computability.VPVNP.PairTraversalRoleExecution
 
 /-!
 # External memory throughout the final-site traversal

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationSectionFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationSectionFibers
 
 /-! # Point Section Translation -/
 

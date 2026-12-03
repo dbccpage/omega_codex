@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SmallPrimeSubset
+import NumberTheory.Ostmann.Construction.SmallPrimeSubset
 
 namespace OAI
 

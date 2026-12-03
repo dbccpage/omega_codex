@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.PartialJetGerm
-import geometry.nodal_sets.elliptic.RealJetLimitDerivative
+import Geometry.NodalSets.Elliptic.PartialJetGerm
+import Geometry.NodalSets.Elliptic.RealJetLimitDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellDirectoryMerge
-import computability.border_vnp.PackedBankPacketFields
-import computability.border_vnp.PackedBankBoxDirectory
+import Computability.BorderVNP.CellDirectoryMerge
+import Computability.BorderVNP.PackedBankPacketFields
+import Computability.BorderVNP.PackedBankBoxDirectory
 
 /-! # Static and expanded charges for the merged crossing-bank directory
 

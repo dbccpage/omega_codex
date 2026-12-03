@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridFineCapacity
-import computability.border_vnp.ParseBatchWiredWitness
+import Computability.BorderVNP.PackedGridFineCapacity
+import Computability.BorderVNP.ParseBatchWiredWitness
 
 /-! # Public capacities for the fixed private verifier in every actual seed-grid cell -/
 

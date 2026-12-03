@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularMode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularMode
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeaf
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafCall
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeaf
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafCall
 
 /-! Concrete shared-ABI loading, local execution and whole-count export for a
 DFS leaf. The local command remains explicit; its actual execution proof is

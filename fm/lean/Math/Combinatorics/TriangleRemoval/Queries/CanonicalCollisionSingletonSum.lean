@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.CardBiUnion
-import combinatorics.triangle_removal.probability.UniformSingletonRootSet
+import Combinatorics.TriangleRemoval.Process.CardBiUnion
+import Combinatorics.TriangleRemoval.Probability.UniformSingletonRootSet
 
 namespace OAI
 

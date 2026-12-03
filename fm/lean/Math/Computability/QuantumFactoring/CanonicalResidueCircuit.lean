@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TablePrimeSupport
+import Computability.QuantumFactoring.TablePrimeSupport
 
 namespace OAI
 

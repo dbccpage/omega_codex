@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedModularGeneralDetectorProductive
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralDetectorProductive
 
 namespace OAI
 

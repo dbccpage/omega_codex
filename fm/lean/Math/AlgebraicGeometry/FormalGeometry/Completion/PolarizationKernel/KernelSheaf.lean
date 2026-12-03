@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Chart
-import algebraic_geometry.formal_geometry.completion.polarization.PicardMap
-import algebraic_geometry.formal_geometry.completion.FamilyLiftFactorization
-import algebraic_geometry.formal_geometry.completion.MonomorphismSheafLifts
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Chart
+import AlgebraicGeometry.FormalGeometry.Completion.Polarization.PicardMap
+import AlgebraicGeometry.FormalGeometry.Completion.FamilyLiftFactorization
+import AlgebraicGeometry.FormalGeometry.Completion.MonomorphismSheafLifts
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 

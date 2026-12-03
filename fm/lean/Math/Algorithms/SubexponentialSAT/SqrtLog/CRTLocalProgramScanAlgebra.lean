@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramScan
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramCorrectionAlgebra
-import algorithms.subexponential_sat.SubexpLocalProductAlgebra
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramScan
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramCorrectionAlgebra
+import Algorithms.SubexponentialSAT.SubexpLocalProductAlgebra
 
 namespace OAI.Algorithms
 

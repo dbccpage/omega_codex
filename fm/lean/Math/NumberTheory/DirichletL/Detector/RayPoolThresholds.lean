@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RayPoolGood
-import number_theory.dirichlet_l.detector.RayPoolDisjoint
+import NumberTheory.DirichletL.Detector.RayPoolGood
+import NumberTheory.DirichletL.Detector.RayPoolDisjoint
 
 namespace OAI
 

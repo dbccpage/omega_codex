@@ -1,5 +1,5 @@
 import Mathlib.Probability.Independence.Basic
-import combinatorics.progressions.lattices.IntegerMatrixRealDensity
+import Combinatorics.Progressions.Lattices.IntegerMatrixRealDensity
 
 namespace OAI
 

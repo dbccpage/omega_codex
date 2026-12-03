@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.LatticeCovariance2
-import geometry.nodal_sets.waves.SeededGaussianJet
+import Geometry.NodalSets.Waves.LatticeCovariance2
+import Geometry.NodalSets.Waves.SeededGaussianJet
 
 namespace OAI
 

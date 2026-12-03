@@ -1,7 +1,7 @@
-import probability.switch_chain.DisjointCellCounting
-import probability.switch_chain.DisjointStateCell
-import probability.switch_chain.DisjointFiberCell
-import probability.switch_chain.DisjointFiberCoordinates
+import Probability.SwitchChain.DisjointCellCounting
+import Probability.SwitchChain.DisjointStateCell
+import Probability.SwitchChain.DisjointFiberCell
+import Probability.SwitchChain.DisjointFiberCoordinates
 
 namespace OAI
 

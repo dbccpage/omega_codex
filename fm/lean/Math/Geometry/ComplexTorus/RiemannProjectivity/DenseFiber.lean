@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.MaximalRankOf
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
+import Geometry.ComplexTorus.RiemannProjectivity.MaximalRankOf
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
 import Mathlib.Topology.OpenPartialHomeomorph.IsImage
 
 /-! # Dense Fiber -/

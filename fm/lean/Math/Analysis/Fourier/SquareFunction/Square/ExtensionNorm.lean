@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.square.ExtensionDifference
+import Analysis.Fourier.SquareFunction.Square.ExtensionDifference
 
 open OAI.Analysis.Fourier.Wave
 

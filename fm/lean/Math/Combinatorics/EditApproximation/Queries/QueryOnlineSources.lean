@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryInitialGather
-import combinatorics.edit_approximation.binary.BinaryBandReads
-import combinatorics.edit_approximation.binary.BinaryKeyedOnline
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryInitialGather
+import Combinatorics.EditApproximation.Binary.BinaryBandReads
+import Combinatorics.EditApproximation.Binary.BinaryKeyedOnline
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

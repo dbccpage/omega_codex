@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LongPrimeContext
-import number_theory.cubic_moment.estimates.GeometricPrimeIntervals
+import NumberTheory.CubicMoment.Estimates.LongPrimeContext
+import NumberTheory.CubicMoment.Estimates.GeometricPrimeIntervals
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.integral.CartierChowIntersection
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Integral
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Bundle
+import AlgebraicGeometry.Divisors.LineBundles.Integral.CartierChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Integral
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Bundle
 
 /-! # Chow Intersection -/
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakSurgeryProbability
+import Probability.BenjaminiSchramm.PeakSurgeryProbability
 
 namespace OAI
 

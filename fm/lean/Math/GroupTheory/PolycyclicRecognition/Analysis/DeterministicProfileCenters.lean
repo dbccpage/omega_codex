@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactProbabilityProduct
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbabilityProduct
 import Mathlib.MeasureTheory.Integral.Average
 
 namespace OAI

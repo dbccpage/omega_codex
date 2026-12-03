@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentReentryCommonHost
-import hierarchy.DescentResetIntervalAddress
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentReentryCommonHost
+import Hierarchy.DescentResetIntervalAddress
 
 namespace OAI
 /-! # Counting exactly the common physical positions that support reentry -/

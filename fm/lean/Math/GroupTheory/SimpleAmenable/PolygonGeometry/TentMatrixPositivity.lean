@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FlagGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.FlagGerms
 
 namespace OAI
 

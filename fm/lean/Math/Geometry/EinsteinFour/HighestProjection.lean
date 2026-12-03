@@ -1,5 +1,5 @@
-import geometry.einstein_four.HighestSquare
-import geometry.einstein_four.HighestCondition
+import Geometry.EinsteinFour.HighestSquare
+import Geometry.EinsteinFour.HighestCondition
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

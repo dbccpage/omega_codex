@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingProfileScan
+import Computability.BorderVNP.CrossingProfileScan
 
 /-!
 # Stable addresses for sparse fragment records

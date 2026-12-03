@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.radial.CapVariantsDefinitions
-import geometry.cylinder_covering.radial.CapCosts
-import geometry.cylinder_covering.radial.CapCoverage
-import geometry.cylinder_covering.radial.PairedSweep
+import Geometry.CylinderCovering.Radial.CapVariantsDefinitions
+import Geometry.CylinderCovering.Radial.CapCosts
+import Geometry.CylinderCovering.Radial.CapCoverage
+import Geometry.CylinderCovering.Radial.PairedSweep
 
 namespace OAI
 

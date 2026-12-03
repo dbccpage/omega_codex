@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.EvenCupShiftSections
-import algebraic_geometry.cycle_class.thom.EvenCupHomology
-import algebraic_geometry.hodge_conjecture.degree_two.LocalStalkQuasiIso
+import AlgebraicGeometry.CycleClass.Thom.EvenCupShiftSections
+import AlgebraicGeometry.CycleClass.Thom.EvenCupHomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalStalkQuasiIso
 
 /-! # Cup Stalk -/
 

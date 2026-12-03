@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ArcTimeChartPartition
-import geometry.surface_immersion.atlas.TimeCoordinateTransition
+import Geometry.SurfaceImmersion.Whitney.ArcTimeChartPartition
+import Geometry.SurfaceImmersion.Atlas.TimeCoordinateTransition
 
 namespace OAI
 

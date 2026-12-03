@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.AwayPELLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.OpenLevelTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.AwayPELLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OpenLevelTransport
 
 /-! # Away Level Transport -/
 

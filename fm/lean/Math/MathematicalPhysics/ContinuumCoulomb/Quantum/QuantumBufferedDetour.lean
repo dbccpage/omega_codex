@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedDogleg
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedDogleg
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.HilbertRegularization
+import RepresentationTheory.VertexAlgebra.HilbertRegularization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.JointBond
+import Probability.ClassicalON.JointBond
 
 namespace OAI
 

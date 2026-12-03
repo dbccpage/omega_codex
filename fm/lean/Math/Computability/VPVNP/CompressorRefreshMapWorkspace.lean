@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshMapCallWords
-import computability.vpvnp.PairSimulationMapWorkspace
-import computability.vpvnp.PairSimulationNodeFieldSpace
+import Computability.VPVNP.CompressorRefreshMapCallWords
+import Computability.VPVNP.PairSimulationMapWorkspace
+import Computability.VPVNP.PairSimulationNodeFieldSpace
 
 /-!
 # Uniform private workspace bounds for the actual refresh operand slices

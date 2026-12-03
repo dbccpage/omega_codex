@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.BalancedLeafEntropy
+import Combinatorics.LowSpaceSubsetSum.Counting.BalancedLeafEntropy
 
 namespace OAI
 

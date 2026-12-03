@@ -1,6 +1,6 @@
-import geometry.rcd.transport.ScaledRadialTransportForcing
-import geometry.rcd.transport.ScaledTransportConstants
-import geometry.rcd.harmonic.ResidualOuterBound
+import Geometry.RCD.Transport.ScaledRadialTransportForcing
+import Geometry.RCD.Transport.ScaledTransportConstants
+import Geometry.RCD.Harmonic.ResidualOuterBound
 
 namespace OAI
 

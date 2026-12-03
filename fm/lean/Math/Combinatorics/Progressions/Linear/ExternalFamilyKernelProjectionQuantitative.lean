@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ExternalUnitFamilyVerticalExpansion
-import combinatorics.progressions.linear.ExternalFamilyPrecenterProjectionData
+import Combinatorics.Progressions.Estimates.ExternalUnitFamilyVerticalExpansion
+import Combinatorics.Progressions.Linear.ExternalFamilyPrecenterProjectionData
 
 namespace OAI
 

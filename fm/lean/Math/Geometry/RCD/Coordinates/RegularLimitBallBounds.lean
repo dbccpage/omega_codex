@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularMovingVolumeRatio
-import geometry.rcd.metric.PointedBallSandwich
-import geometry.rcd.sobolev.WeakBallMassBounds
+import Geometry.RCD.Coordinates.RegularMovingVolumeRatio
+import Geometry.RCD.Metric.PointedBallSandwich
+import Geometry.RCD.Sobolev.WeakBallMassBounds
 
 namespace OAI
 

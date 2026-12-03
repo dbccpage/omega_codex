@@ -1,9 +1,9 @@
 import Mathlib
-import computability.max_cut.machines.MachineInitialHeaders
-import computability.max_cut.machines.MachineTuple
-import computability.max_cut.machines.CloneMachineModel
-import computability.max_cut.machines.MachineTemplateAddress
-import computability.max_cut.games.CanonicalWordTemplate
+import Computability.MaxCut.Machines.MachineInitialHeaders
+import Computability.MaxCut.Machines.MachineTuple
+import Computability.MaxCut.Machines.CloneMachineModel
+import Computability.MaxCut.Machines.MachineTemplateAddress
+import Computability.MaxCut.Games.CanonicalWordTemplate
 
 namespace OAI
 

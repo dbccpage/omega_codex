@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorResidualIntegrability
-import probability.invariant_ising.cavity.CavityPosteriorPair
+import Probability.InvariantIsing.Fields.PriorResidualIntegrability
+import Probability.InvariantIsing.Cavity.CavityPosteriorPair
 
 namespace OAI
 

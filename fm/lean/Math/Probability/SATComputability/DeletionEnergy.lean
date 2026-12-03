@@ -1,4 +1,4 @@
-import probability.sat_computability.DeletionHistory
+import Probability.SATComputability.DeletionHistory
 
 namespace OAI
 

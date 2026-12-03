@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.FrameCoordinates
 
 /-! # Section Coordinates -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.RestorationSubpower
+import MeasureTheory.Falconer.Shells.RestorationSubpower
 
 namespace OAI
 

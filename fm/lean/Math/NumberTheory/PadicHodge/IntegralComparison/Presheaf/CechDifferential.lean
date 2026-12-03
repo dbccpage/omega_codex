@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.CechProduct
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CechProduct
 
 /-! # Cech Differential -/
 

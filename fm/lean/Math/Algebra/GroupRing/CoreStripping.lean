@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.DegreeTwoSuppression
+import Algebra.GroupRing.DegreeTwoSuppression
 
 namespace OAI
 

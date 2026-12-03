@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRankedFixedTopSerialization
+import SetTheory.PartitionPrinciple.Forcing.GroundRankedFixedTopSerialization
 
 namespace OAI
 

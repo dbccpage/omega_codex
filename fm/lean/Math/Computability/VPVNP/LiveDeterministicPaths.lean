@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramRouting
-import computability.vpvnp.LiveHeaderUnique
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.LiveProgramRouting
+import Computability.VPVNP.LiveHeaderUnique
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # Removing a completed deterministic segment from a native group path

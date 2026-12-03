@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.LowNested
+import Analysis.LaughlinGap.LowNested
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.TorusRestriction
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualRadialSatake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.TorusRestriction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualRadialSatake
 
 /-! # Dual Radial Restriction -/
 

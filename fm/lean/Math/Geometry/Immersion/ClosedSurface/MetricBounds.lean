@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.ChartTransition
+import Geometry.Immersion.ClosedSurface.ChartTransition
 
 namespace OAI
 

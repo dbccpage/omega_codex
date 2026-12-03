@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorGridRestoration
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorGridRestoration
 
 namespace OAI
 

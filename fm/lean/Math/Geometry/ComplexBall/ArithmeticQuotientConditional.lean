@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotient
-import geometry.complex_ball.Cone
+import Geometry.ComplexBall.ArithmeticQuotient
+import Geometry.ComplexBall.Cone
 
 /-! # Arithmetic Quotient Conditional -/
 

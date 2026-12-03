@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Counted loops and straight-line programs in the step-counting RAM semantics. -/
 

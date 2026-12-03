@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.MarginalSecondDerivative
-import probability.sk_barriers.gaussian.LogDerivatives
+import Probability.SKBarriers.Calculus.MarginalSecondDerivative
+import Probability.SKBarriers.Gaussian.LogDerivatives
 
 namespace OAI
 

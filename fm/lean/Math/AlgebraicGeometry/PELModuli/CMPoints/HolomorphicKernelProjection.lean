@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.InvariantDifferential
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.PELModuli.CMPoints.InvariantDifferential
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-! # Holomorphic Kernel Projection -/

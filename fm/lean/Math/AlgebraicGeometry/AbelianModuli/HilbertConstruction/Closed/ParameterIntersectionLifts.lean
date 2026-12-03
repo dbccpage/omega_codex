@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ParameterIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ParameterIntersections
 
 /-! # Parameter Intersection Lifts -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.AdditiveSections
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientNaturality
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Additive Sections Naturality -/
 

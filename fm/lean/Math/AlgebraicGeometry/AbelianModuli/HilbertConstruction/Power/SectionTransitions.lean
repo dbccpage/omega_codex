@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.FrameRestriction
 
 /-! # Section Transitions -/
 

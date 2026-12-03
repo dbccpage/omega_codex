@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.SmoothSheaf
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultZeroKernel
+import RepresentationTheory.Theta.Geometric.SmoothSheaf
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultZeroKernel
 
 /-! # Smooth Zero Form Functions -/
 

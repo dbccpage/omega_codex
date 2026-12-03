@@ -1,5 +1,5 @@
-import algebra.depth_five.OccupationSum
-import algebra.depth_five.OccupationComparison
+import Algebra.DepthFive.OccupationSum
+import Algebra.DepthFive.OccupationComparison
 
 namespace OAI
 

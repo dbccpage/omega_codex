@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVMovingOrientedReplacement
+import Geometry.CubicTorus.Regularity.BVMovingOrientedReplacement
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedComplement
-import mathematical_physics.continuum_coulomb.one_particle.PlanarMultiwellScale
-import mathematical_physics.continuum_coulomb.one_particle.VerticalCappedScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedComplement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarMultiwellScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalCappedScale
 
 namespace OAI
 

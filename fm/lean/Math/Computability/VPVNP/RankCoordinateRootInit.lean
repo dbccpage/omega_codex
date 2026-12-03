@@ -1,8 +1,8 @@
-import computability.vpvnp.RankCoordinateCramer
-import computability.vpvnp.RankCoordinateReader
-import computability.vpvnp.RankQueryPlainRoot
-import computability.vpvnp.RankQueryStackGramInitialization
-import computability.vpvnp.SliceArithmeticCallCopies
+import Computability.VPVNP.RankCoordinateCramer
+import Computability.VPVNP.RankCoordinateReader
+import Computability.VPVNP.RankQueryPlainRoot
+import Computability.VPVNP.RankQueryStackGramInitialization
+import Computability.VPVNP.SliceArithmeticCallCopies
 
 /-! # Loading the two determinant roots from reusable advice
 

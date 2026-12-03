@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ACLWeakDerivatives
+import Analysis.CircleDomains.Sobolev.ACLWeakDerivatives
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

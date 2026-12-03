@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorReadySize
-import algorithms.subexponential_sat.sqrt_log.SquarefreeSupportCount
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyDomination
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesFinal
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorReadySize
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeSupportCount
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyDomination
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesFinal
 
 namespace OAI.Algorithms
 

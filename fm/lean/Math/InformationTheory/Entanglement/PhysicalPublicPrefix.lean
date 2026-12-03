@@ -1,5 +1,5 @@
-import information_theory.entanglement.PhysicalRightRawPrefix
-import information_theory.entanglement.HilbertRecordMap
+import InformationTheory.Entanglement.PhysicalRightRawPrefix
+import InformationTheory.Entanglement.HilbertRecordMap
 
 namespace OAI
 

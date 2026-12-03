@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexDotPairing
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorSymmetrization
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexDotPairing
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorSymmetrization
 import Mathlib.Tactic
 
 namespace OAI

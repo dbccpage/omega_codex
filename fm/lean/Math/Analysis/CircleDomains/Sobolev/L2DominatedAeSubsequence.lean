@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.L2DominatingSubsequence
+import Analysis.CircleDomains.Sobolev.L2DominatingSubsequence
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

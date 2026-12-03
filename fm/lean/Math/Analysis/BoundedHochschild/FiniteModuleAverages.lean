@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.EncodedMapFamilies
-import analysis.bounded_hochschild.RightModuleAveragingExistence
+import Analysis.BoundedHochschild.EncodedMapFamilies
+import Analysis.BoundedHochschild.RightModuleAveragingExistence
 
 namespace OAI
 

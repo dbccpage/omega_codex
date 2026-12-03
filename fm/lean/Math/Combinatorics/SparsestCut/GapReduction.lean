@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.FiniteGraph
+import Combinatorics.SparsestCut.FiniteGraph
 import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Data.List.OfFn
 import Mathlib.Basic.Real.Basic

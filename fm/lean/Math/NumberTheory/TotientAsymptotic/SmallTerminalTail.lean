@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SmallTerminalCount
-import number_theory.totient_asymptotic.GaussianTail
+import NumberTheory.TotientAsymptotic.SmallTerminalCount
+import NumberTheory.TotientAsymptotic.GaussianTail
 
 namespace OAI
 

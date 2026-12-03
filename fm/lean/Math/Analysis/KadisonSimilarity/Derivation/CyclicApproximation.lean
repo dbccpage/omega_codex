@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CyclicFactorization
-import analysis.kadison_similarity.similarity.CompletelyBoundedImplementation
+import Analysis.KadisonSimilarity.Derivation.CyclicFactorization
+import Analysis.KadisonSimilarity.Similarity.CompletelyBoundedImplementation
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

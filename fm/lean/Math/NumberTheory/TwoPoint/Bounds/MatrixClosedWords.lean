@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FiniteAverages
-import number_theory.two_point.bounds.FiniteProbability
+import NumberTheory.TwoPoint.Bounds.FiniteAverages
+import NumberTheory.TwoPoint.Bounds.FiniteProbability
 import Mathlib.Data.Matrix.Mul
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Algebra.BigOperators.Fin

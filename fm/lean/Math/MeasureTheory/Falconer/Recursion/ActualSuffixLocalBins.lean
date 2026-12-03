@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.ActualSuffixProjection
-import measure_theory.falconer.recursion.SuffixLocalBins
-import measure_theory.falconer.recursion.SuffixRetainedPairs
+import MeasureTheory.Falconer.Radial.ActualSuffixProjection
+import MeasureTheory.Falconer.Recursion.SuffixLocalBins
+import MeasureTheory.Falconer.Recursion.SuffixRetainedPairs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SpatialMatrixCutoffBudget
+import Combinatorics.Progressions.Linear.SpatialMatrixCutoffBudget
 
 namespace OAI
 

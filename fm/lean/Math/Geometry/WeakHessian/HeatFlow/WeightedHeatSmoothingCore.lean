@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.WeightedReversePoincare
+import Geometry.WeakHessian.LocalBounds.WeightedReversePoincare
 
 namespace OAI
 

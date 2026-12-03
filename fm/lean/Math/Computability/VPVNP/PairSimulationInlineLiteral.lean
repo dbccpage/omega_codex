@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Native synthesis of a fixed table word

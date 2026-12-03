@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedDecodeAgreement
-import number_theory.ostmann.arithmetic.LinearReversal
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeAgreement
+import NumberTheory.Ostmann.Arithmetic.LinearReversal
 
 namespace OAI
 

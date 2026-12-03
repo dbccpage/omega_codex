@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveO1Morphism
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Morphism
 
 namespace OAI
 

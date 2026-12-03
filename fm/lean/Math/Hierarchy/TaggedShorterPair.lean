@@ -1,6 +1,6 @@
-import hierarchy.TaggedData
-import three_flat.routing.CallTagCircuit
-import three_flat.routing.SwitchPad
+import Hierarchy.TaggedData
+import ThreeFlat.Routing.CallTagCircuit
+import ThreeFlat.Routing.SwitchPad
 
 namespace OAI
 /-! # Checking a compacted list pair with two equal-width tagged calls

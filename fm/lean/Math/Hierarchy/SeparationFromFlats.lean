@@ -1,6 +1,6 @@
-import hierarchy.GraphWitnessBounds
-import hierarchy.FixedGridCircuit
-import hierarchy.PaperBounds
+import Hierarchy.GraphWitnessBounds
+import Hierarchy.FixedGridCircuit
+import Hierarchy.PaperBounds
 
 namespace OAI
 /-! # All arithmetic consequences from the common prime-field hypothesis -/

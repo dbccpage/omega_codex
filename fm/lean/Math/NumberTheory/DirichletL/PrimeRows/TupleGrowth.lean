@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.prime_rows.PrincipalMask
-import number_theory.dirichlet_l.prime_rows.Conductor
-import number_theory.dirichlet_l.hecke.LogarithmicInput
-import number_theory.dirichlet_l.hecke.DeletionBounds
+import NumberTheory.DirichletL.PrimeRows.PrincipalMask
+import NumberTheory.DirichletL.PrimeRows.Conductor
+import NumberTheory.DirichletL.Hecke.LogarithmicInput
+import NumberTheory.DirichletL.Hecke.DeletionBounds
 
 namespace OAI
 

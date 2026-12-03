@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalShrinkImage
+import ThreeFlat.Diagonal.PhysicalShrinkImage
 
 namespace OAI
 /-! # Native successor images for the actual branch of the chronological move -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMValidatorPaths
+import Computability.VPVNP.RAMValidatorPaths
 
 /-!
 # A uniform bound on the private bit string of a successful site

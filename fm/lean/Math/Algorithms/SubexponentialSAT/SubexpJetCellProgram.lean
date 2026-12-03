@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFlatAdd
-import algorithms.subexponential_sat.ArrayUpdatePrograms
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.SubexpSymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFlatAdd
+import Algorithms.SubexponentialSAT.ArrayUpdatePrograms
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.SubexpSymbolicCost
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.InheritedSymbolSupport
-import measure_theory.falconer.angular.AngularLabelEligibility
-import measure_theory.falconer.angular.AngularEnergyDropping
+import MeasureTheory.Falconer.Fourier.InheritedSymbolSupport
+import MeasureTheory.Falconer.Angular.AngularLabelEligibility
+import MeasureTheory.Falconer.Angular.AngularEnergyDropping
 
 namespace OAI
 

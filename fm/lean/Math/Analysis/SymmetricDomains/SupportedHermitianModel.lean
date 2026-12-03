@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.symmetric_domains.NoncollapsedSupportedBoundary
-import analysis.symmetric_domains.Cutoff
-import analysis.symmetric_domains.Local
-import analysis.symmetric_domains.IndependentSupportRows
-import analysis.symmetric_domains.GlobalTwoSided
-import analysis.symmetric_domains.RawQuadraticModelNormalization
-import analysis.symmetric_domains.SupportedHermitianWeightedModel
+import Analysis.SymmetricDomains.NoncollapsedSupportedBoundary
+import Analysis.SymmetricDomains.Cutoff
+import Analysis.SymmetricDomains.Local
+import Analysis.SymmetricDomains.IndependentSupportRows
+import Analysis.SymmetricDomains.GlobalTwoSided
+import Analysis.SymmetricDomains.RawQuadraticModelNormalization
+import Analysis.SymmetricDomains.SupportedHermitianWeightedModel
 
 namespace OAI
 

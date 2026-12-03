@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_component.ChoiceGluing
-import algebraic_geometry.resolution.blowups.component.ChoiceOpenCover
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.ChoiceGluing
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceOpenCover
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
 
 /-! # Choice Atlas -/
 

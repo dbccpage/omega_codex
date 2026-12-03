@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomWeightedValue
-import computability.border_vnp.PackedInheritedObservationFiber
+import Computability.BorderVNP.PackedBottomWeightedValue
+import Computability.BorderVNP.PackedInheritedObservationFiber
 
 /-! # Observation fibers of unlinked weighted original boxes
 

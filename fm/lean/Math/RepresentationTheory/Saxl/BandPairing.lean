@@ -1,4 +1,4 @@
-import representation_theory.saxl.ColumnContraction
+import RepresentationTheory.Saxl.ColumnContraction
 
 namespace OAI
 

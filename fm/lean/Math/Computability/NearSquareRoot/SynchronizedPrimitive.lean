@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPair
+import Computability.NearSquareRoot.SynchronizedPair
 import Mathlib.Data.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.PointFraction
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientSectionEvaluation
-import number_theory.padic_hodge.integral_comparison.koszul_point.SectionQuotient
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.PointFraction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientSectionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.SectionQuotient
 
 /-! # Fixed Coefficient Point Fraction -/
 

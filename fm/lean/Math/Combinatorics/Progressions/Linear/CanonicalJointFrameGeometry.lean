@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.RoundedAffineLifts
-import combinatorics.progressions.probability.AnisotropicSmoothPairLaw
+import Combinatorics.Progressions.Lattices.RoundedAffineLifts
+import Combinatorics.Progressions.Probability.AnisotropicSmoothPairLaw
 
 namespace OAI
 

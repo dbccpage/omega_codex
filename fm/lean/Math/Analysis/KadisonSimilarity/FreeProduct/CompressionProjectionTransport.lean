@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.CompressionSetup
+import Analysis.KadisonSimilarity.FreeProduct.CompressionSetup
 
 namespace OAI
 

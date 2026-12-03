@@ -1,5 +1,5 @@
-import analysis.fourier.bessel_potential.SchwartzMultiplier
-import analysis.fourier.bessel_potential.SchwartzGrowth
+import Analysis.Fourier.BesselPotential.SchwartzMultiplier
+import Analysis.Fourier.BesselPotential.SchwartzGrowth
 
 open OAI.Analysis.Fourier.Wave
 

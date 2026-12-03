@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomCechConcentration
-import number_theory.padic_hodge.integral_comparison.cech.ConcentratedNaturality
-import number_theory.padic_hodge.integral_comparison.InternalHomTotalNaturality
-import number_theory.padic_hodge.integral_comparison.ConcentratedSerre
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomCechConcentration
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentratedNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomTotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ConcentratedSerre
 
 /-! # Internal Hom Concentration Naturality -/
 

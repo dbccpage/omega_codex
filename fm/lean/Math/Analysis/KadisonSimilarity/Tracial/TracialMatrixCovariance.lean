@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialMatrixRealization
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixRealization
 
 namespace OAI
 

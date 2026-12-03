@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.AbsolutePiola
-import geometry.nodal_sets.charts.SphereTransitionScalar
-import geometry.nodal_sets.charts.SphereTransitionTensor
+import Geometry.NodalSets.Charts.AbsolutePiola
+import Geometry.NodalSets.Charts.SphereTransitionScalar
+import Geometry.NodalSets.Charts.SphereTransitionTensor
 
 namespace OAI
 

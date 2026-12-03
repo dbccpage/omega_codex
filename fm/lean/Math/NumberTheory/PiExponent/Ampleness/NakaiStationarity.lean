@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.cohomology.CartierEulerPair
-import number_theory.pi_exponent.cohomology.EulerTwistTransport
-import number_theory.pi_exponent.cohomology.NakaiEulerGrowth
-import number_theory.pi_exponent.cohomology.NoetherianAmpleSerreVanishing
+import NumberTheory.PiExponent.Cohomology.CartierEulerPair
+import NumberTheory.PiExponent.Cohomology.EulerTwistTransport
+import NumberTheory.PiExponent.Cohomology.NakaiEulerGrowth
+import NumberTheory.PiExponent.Cohomology.NoetherianAmpleSerreVanishing
 
 namespace OAI
 

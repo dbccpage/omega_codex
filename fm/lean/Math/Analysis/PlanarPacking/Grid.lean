@@ -1,4 +1,4 @@
-import analysis.planar_packing.Fejer
+import Analysis.PlanarPacking.Fejer
 
 namespace OAI
 

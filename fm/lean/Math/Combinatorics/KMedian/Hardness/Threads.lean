@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.hardness.Composition
+import Combinatorics.KMedian.Hardness.Composition
 
 namespace OAI
 

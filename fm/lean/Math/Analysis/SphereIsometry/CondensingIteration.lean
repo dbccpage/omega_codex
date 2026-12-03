@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.KuratowskiConvexHull
+import Analysis.SphereIsometry.KuratowskiConvexHull
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas

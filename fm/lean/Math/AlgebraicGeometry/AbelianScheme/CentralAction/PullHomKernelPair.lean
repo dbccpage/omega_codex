@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.PullHom
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback
 
 /-! # Pull Hom Kernel Pair -/

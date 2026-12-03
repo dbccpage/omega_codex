@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.CyclicProductBudget
-import combinatorics.progressions.nilpotent.CyclicNiltestDetection
+import Combinatorics.Progressions.Dynamics.CyclicProductBudget
+import Combinatorics.Progressions.Nilpotent.CyclicNiltestDetection
 
 namespace OAI
 

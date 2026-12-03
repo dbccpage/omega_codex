@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PhysicalEpochComparison
+import Combinatorics.Progressions.Dynamics.PhysicalEpochComparison
 
 namespace OAI
 

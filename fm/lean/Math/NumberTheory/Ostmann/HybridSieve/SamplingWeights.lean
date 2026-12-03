@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.CharacterFamily
+import NumberTheory.Ostmann.HybridSieve.CharacterFamily
 
 namespace OAI
 

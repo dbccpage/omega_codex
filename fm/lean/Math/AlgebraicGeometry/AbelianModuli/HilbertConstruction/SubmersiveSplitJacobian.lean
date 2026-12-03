@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubmersiveSplitPresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubmersiveSplitDifferential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubmersiveSplitPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubmersiveSplitDifferential
 import Mathlib.RingTheory.Extension.Presentation.Submersive
 
 /-! # Submersive Split Jacobian -/

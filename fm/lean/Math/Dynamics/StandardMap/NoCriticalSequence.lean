@@ -1,4 +1,4 @@
-import dynamics.standard_map.TerminalStrict
+import Dynamics.StandardMap.TerminalStrict
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.ordinary_correlations.high_trace.IntegerResidues
-import number_theory.ordinary_correlations.high_trace.PrivateFamily
-import number_theory.ordinary_correlations.high_trace.AmplitudeGeOne
-import number_theory.ordinary_correlations.high_trace.Restrict
-import number_theory.ordinary_correlations.high_trace.FactorsAppendSubset
-import number_theory.ordinary_correlations.high_trace.Ordered
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrivateFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.AmplitudeGeOne
+import NumberTheory.OrdinaryCorrelations.HighTrace.Restrict
+import NumberTheory.OrdinaryCorrelations.HighTrace.FactorsAppendSubset
+import NumberTheory.OrdinaryCorrelations.HighTrace.Ordered
 
 namespace OAI
 

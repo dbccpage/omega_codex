@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingWordPorts
-import computability.border_vnp.CrossingMaskCounter
+import Computability.BorderVNP.CrossingWordPorts
+import Computability.BorderVNP.CrossingMaskCounter
 
 /-! # Exterior and normal-order signs of a padded field packet -/
 

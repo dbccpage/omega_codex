@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.MeasureAdd
-import probability.ballisticity.estimates.EndpointPrefixConditionedReal
+import Probability.Ballisticity.Estimates.MeasureAdd
+import Probability.Ballisticity.Estimates.EndpointPrefixConditionedReal
 
 namespace OAI
 

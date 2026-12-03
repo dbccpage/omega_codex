@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.CorrugationFirstResidual
-import geometry.nodal_sets.coefficients.MetricGradientResidual
+import Geometry.NodalSets.Coefficients.CorrugationFirstResidual
+import Geometry.NodalSets.Coefficients.MetricGradientResidual
 
 namespace OAI
 

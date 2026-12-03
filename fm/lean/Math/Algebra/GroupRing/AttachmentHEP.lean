@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.HomotopyFunctor
-import algebra.group_ring.CellHEP
+import Algebra.GroupRing.HomotopyFunctor
+import Algebra.GroupRing.CellHEP
 
 namespace OAI
 

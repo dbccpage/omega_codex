@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinNormBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinNormBounds
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.Topology.Order.Compact
 

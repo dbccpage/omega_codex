@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusChartCompletion
-import combinatorics.chromatic.graded_algebra.PowerSeriesProductLeading
+import Combinatorics.Chromatic.Walls.QuantumTorusChartCompletion
+import Combinatorics.Chromatic.GradedAlgebra.PowerSeriesProductLeading
 
 namespace OAI
 

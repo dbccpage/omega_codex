@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalStageBinary
-import three_flat.diagonal.CompressorChildOrder
-import three_flat.diagonal.HistoryWork
+import ThreeFlat.Diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.CompressorChildOrder
+import ThreeFlat.Diagonal.HistoryWork
 
 namespace OAI
 /-! # Child counts of the physical refresh and shrink moves -/

@@ -1,6 +1,6 @@
-import probability.sle.angle.ActualAngleWarmup
-import probability.sle.geometry.ExtendedDiskAngle
-import probability.sle.geometry.NormalizedDiskDensity
+import Probability.SLE.Angle.ActualAngleWarmup
+import Probability.SLE.Geometry.ExtendedDiskAngle
+import Probability.SLE.Geometry.NormalizedDiskDensity
 
 namespace OAI
 

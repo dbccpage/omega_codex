@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.CoordinateFrameAction
-import representation_theory.theta.adelic.GeometricHalfFrame
-import representation_theory.theta.adelic.RationalRealSymplectic
+import RepresentationTheory.Theta.Adelic.CoordinateFrameAction
+import RepresentationTheory.Theta.Adelic.GeometricHalfFrame
+import RepresentationTheory.Theta.Adelic.RationalRealSymplectic
 
 /-! # Geometric Comparison -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.interspersed.Machines
-import computability.interspersed.Stacks
+import Computability.Interspersed.Machines
+import Computability.Interspersed.Stacks
 
 namespace OAI
 

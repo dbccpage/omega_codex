@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeights
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeights
 
 /-! # Laurent Ordered Factors -/
 

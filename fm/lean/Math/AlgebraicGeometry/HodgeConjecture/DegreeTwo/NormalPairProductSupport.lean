@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OpenNormal
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalFin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenNormal
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalFin
 import Mathlib.Topology.Homeomorph.Lemmas
 
 /-! # Normal Pair Product Support -/

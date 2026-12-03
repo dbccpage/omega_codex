@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.PresentationGradedClass
-import algebraic_geometry.divisors.line_bundles.LocallyProductGradedClass
+import AlgebraicGeometry.Divisors.LineBundles.PresentationGradedClass
+import AlgebraicGeometry.Divisors.LineBundles.LocallyProductGradedClass
 
 /-! # Presentation Fiber Class -/
 

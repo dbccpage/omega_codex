@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AffineFormFaithfulness
-import algebraic_geometry.abelian_scheme.tate_comparison.FormsAffineLocality
-import algebraic_geometry.hodge_conjecture.cm_extraction.AffineEvaluation
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerGluing
-import algebraic_geometry.comparison.betti.smooth.FormNaturality
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
-import topology.euclidean.OpenCoordinateTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.AffineFormFaithfulness
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormsAffineLocality
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AffineEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerGluing
+import AlgebraicGeometry.Comparison.Betti.Smooth.FormNaturality
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
+import Topology.Euclidean.OpenCoordinateTransport
 
 /-! # Global Form Faithfulness -/
 

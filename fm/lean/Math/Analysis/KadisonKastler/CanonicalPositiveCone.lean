@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularPositiveCone
-import analysis.kadison_kastler.TomitaPositivePairing
-import analysis.kadison_kastler.ModularOrbitCommutant
+import Analysis.KadisonKastler.ModularPositiveCone
+import Analysis.KadisonKastler.TomitaPositivePairing
+import Analysis.KadisonKastler.ModularOrbitCommutant
 
 namespace OAI
 

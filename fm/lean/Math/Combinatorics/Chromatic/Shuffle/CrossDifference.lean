@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.QuotientAlg
+import Combinatorics.Chromatic.Shuffle.QuotientAlg
 
 namespace OAI
 

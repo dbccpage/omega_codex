@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenGroundPoset
+import Computability.DegreeRigidity.CohenForcing.CohenGroundPoset
 
 namespace OAI
 

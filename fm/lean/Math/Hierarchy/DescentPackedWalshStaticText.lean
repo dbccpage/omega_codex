@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedWalshStatePrice
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedWalshStatePrice
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Exact cheap opcode and register/label tariffs of the packed measurement routines -/

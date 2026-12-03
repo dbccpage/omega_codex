@@ -1,5 +1,5 @@
-import hierarchy.PhysicalTraceContraction
-import hierarchy.FactorBucketInputs
+import Hierarchy.PhysicalTraceContraction
+import Hierarchy.FactorBucketInputs
 
 namespace OAI
 /-! # Scheduling the repeated physical compressor in terminal archive order -/

@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorTiming
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarCharacteristics
-import mathematical_physics.navier_stokes.forced_computation.programs.PullbackMass
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorBumpMass
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorTiming
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarCharacteristics
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PullbackMass
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorBumpMass
 
 namespace OAI
 

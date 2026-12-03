@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CompactProfiles
+import NumberTheory.DirichletL.Eisenstein.CompactProfiles
 
 namespace OAI
 

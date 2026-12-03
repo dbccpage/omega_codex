@@ -1,8 +1,8 @@
-import hierarchy.DescentReturnUnitRate
-import hierarchy.DescentOrdinaryTailShapeRate
-import hierarchy.DescentSignedRateNumbers
-import hierarchy.DescentCalibratedIncomingVolume
-import hierarchy.DescentDonorCensusFloor
+import Hierarchy.DescentReturnUnitRate
+import Hierarchy.DescentOrdinaryTailShapeRate
+import Hierarchy.DescentSignedRateNumbers
+import Hierarchy.DescentCalibratedIncomingVolume
+import Hierarchy.DescentDonorCensusFloor
 
 namespace OAI
 /-! # One public calibration for every selected ordinary return and all its successor rows -/

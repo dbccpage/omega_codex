@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexRotationTorus
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexRotationTorus
 import Mathlib.Algebra.Lie.Derivation.Basic
 
 namespace OAI

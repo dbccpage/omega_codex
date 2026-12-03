@@ -1,10 +1,10 @@
-import hierarchy.GridPhysicalFactorBudget
-import hierarchy.PhysicalTraceRun
-import hierarchy.GridTraceCap
-import hierarchy.GridSelector
-import hierarchy.TraceDescriptorScan
-import hierarchy.TracePhysicalSiteCount
-import hierarchy.GridPhysicalSelectorOrder
+import Hierarchy.GridPhysicalFactorBudget
+import Hierarchy.PhysicalTraceRun
+import Hierarchy.GridTraceCap
+import Hierarchy.GridSelector
+import Hierarchy.TraceDescriptorScan
+import Hierarchy.TracePhysicalSiteCount
+import Hierarchy.GridPhysicalSelectorOrder
 
 namespace OAI
 /-! # Canonical grid selectors for the concrete repeated RAM compressor -/

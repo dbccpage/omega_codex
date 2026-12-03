@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszLogPhase
-import number_theory.two_point.halasz.HalaszWeightedPrefix
-import number_theory.two_point.halasz.HalaszCubicMaximum
+import NumberTheory.TwoPoint.Halasz.HalaszLogPhase
+import NumberTheory.TwoPoint.Halasz.HalaszWeightedPrefix
+import NumberTheory.TwoPoint.Halasz.HalaszCubicMaximum
 
 namespace OAI
 

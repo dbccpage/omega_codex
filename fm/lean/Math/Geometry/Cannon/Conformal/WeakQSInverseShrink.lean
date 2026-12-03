@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.conformal.PreservesProducts
+import Geometry.Cannon.Conformal.PreservesProducts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentOperandFieldJoin
+import Hierarchy.DescentOperandFieldJoin
 
 namespace OAI
 /-! # A zero candidate contributes nothing for any signed query word -/

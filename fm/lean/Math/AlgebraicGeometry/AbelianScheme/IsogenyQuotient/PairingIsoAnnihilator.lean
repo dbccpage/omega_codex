@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingRestriction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingRestriction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
 
 /-! # Pairing Iso Annihilator -/
 

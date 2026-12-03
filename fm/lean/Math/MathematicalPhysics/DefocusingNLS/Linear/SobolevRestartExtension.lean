@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevTimeTranslation
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevTimeTranslation
 
 namespace OAI
 

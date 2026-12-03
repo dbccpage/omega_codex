@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FieldSimp
-import number_theory.ostmann.supply.RetainedBandScales
+import NumberTheory.Ostmann.Supply.RetainedBandScales
 
 namespace OAI
 

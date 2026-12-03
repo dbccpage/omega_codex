@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.RestrictionB
+import Combinatorics.Chromatic.Shuffle.RestrictionB
 
 namespace OAI
 

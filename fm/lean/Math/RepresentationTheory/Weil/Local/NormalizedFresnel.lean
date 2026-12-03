@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FresnelLimit
-import representation_theory.weil.local.NonarchimedeanCover
+import RepresentationTheory.Weil.Local.FresnelLimit
+import RepresentationTheory.Weil.Local.NonarchimedeanCover
 
 /-! # Normalized Fresnel -/
 

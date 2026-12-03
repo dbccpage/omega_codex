@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.AnchoredGridPhases
-import geometry.surface_immersion.atlas.AnchoredGridCover
-import geometry.surface_immersion.atlas.MetricReadBounds
-import geometry.surface_immersion.atlas.GridCellGeometry
-import geometry.immersion.closed_surface.GoodAtlas
+import Geometry.SurfaceImmersion.Atlas.AnchoredGridPhases
+import Geometry.SurfaceImmersion.Atlas.AnchoredGridCover
+import Geometry.SurfaceImmersion.Atlas.MetricReadBounds
+import Geometry.SurfaceImmersion.Atlas.GridCellGeometry
+import Geometry.Immersion.ClosedSurface.GoodAtlas
 
 namespace OAI
 

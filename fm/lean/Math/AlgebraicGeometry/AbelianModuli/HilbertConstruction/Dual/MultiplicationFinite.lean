@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ReverseFiniteHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ReverseFiniteHomomorphism
 
 /-! # Multiplication Finite -/
 

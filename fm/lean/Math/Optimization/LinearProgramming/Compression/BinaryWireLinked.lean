@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.BinaryWireAdapter
-import optimization.linear_programming.bit_ram.NativeLinked
-import optimization.linear_programming.games.RecoveryMachineWire
+import Optimization.LinearProgramming.Compression.BinaryWireAdapter
+import Optimization.LinearProgramming.BitRAM.NativeLinked
+import Optimization.LinearProgramming.Games.RecoveryMachineWire
 
 namespace OAI
 namespace Optimization

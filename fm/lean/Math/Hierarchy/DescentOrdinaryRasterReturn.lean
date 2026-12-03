@@ -1,4 +1,4 @@
-import hierarchy.DescentVenueQuantityState
+import Hierarchy.DescentVenueQuantityState
 
 namespace OAI
 /-! # Dense ordinary actor and payment outputs following the reached host numbering -/

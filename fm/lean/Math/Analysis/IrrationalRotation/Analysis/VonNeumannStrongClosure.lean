@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.Commutant
+import Analysis.IrrationalRotation.Operators.Commutant
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 namespace OAI

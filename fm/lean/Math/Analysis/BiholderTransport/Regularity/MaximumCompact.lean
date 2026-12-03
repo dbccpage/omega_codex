@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.GraphCoordinates
-import analysis.biholder_transport.regularity.MaximumFamily
+import Analysis.BiholderTransport.Coordinates.GraphCoordinates
+import Analysis.BiholderTransport.Regularity.MaximumFamily
 
 namespace OAI
 

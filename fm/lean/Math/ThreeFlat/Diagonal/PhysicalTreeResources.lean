@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalWordAssembly
-import three_flat.diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.HistoryStageCharges
 
 namespace OAI
 /-! # Compiled-tree resources charged to an actual selected physical history -/

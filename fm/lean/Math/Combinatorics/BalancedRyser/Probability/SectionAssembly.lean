@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.construction.DeterministicReduction
-import combinatorics.balanced_ryser.deletion.SelectedDeletionFromSelection
-import combinatorics.balanced_ryser.incidence.CorePencilAssembly
-import combinatorics.balanced_ryser.probability.MainAssembly
+import Combinatorics.BalancedRyser.Construction.DeterministicReduction
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionFromSelection
+import Combinatorics.BalancedRyser.Incidence.CorePencilAssembly
+import Combinatorics.BalancedRyser.Probability.MainAssembly
 
 namespace OAI
 

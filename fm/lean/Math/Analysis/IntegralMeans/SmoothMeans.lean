@@ -1,4 +1,4 @@
-import analysis.integral_means.TraceBounds
+import Analysis.IntegralMeans.TraceBounds
 
 namespace OAI
 

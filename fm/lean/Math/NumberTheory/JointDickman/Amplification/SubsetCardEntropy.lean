@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SubsetCountBounds
+import NumberTheory.JointDickman.Amplification.SubsetCountBounds
 
 namespace OAI
 

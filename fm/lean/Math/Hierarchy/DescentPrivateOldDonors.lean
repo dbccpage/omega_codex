@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateWireOrigin
-import hierarchy.DescentBundleSelected
+import Hierarchy.DescentPrivateWireOrigin
+import Hierarchy.DescentBundleSelected
 
 namespace OAI
 /-! # Carried live p-words at a real old site and the empty hidden space of born parties -/

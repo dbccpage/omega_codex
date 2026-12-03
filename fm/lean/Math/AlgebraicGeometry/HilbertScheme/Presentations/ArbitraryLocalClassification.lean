@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.ArbitraryLocalParameter
-import algebraic_geometry.hilbert_scheme.presentations.local.RingPointOpenLift
-import algebraic_geometry.hilbert_scheme.presentations.ExactCanonicalFiberPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.ArbitraryInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.ArbitraryLocalParameter
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.RingPointOpenLift
+import AlgebraicGeometry.HilbertScheme.Presentations.ExactCanonicalFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.ArbitraryInjectivity
 
 /-! # Arbitrary Local Classification -/
 

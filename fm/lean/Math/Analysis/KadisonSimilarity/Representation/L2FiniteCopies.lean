@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.L2HilbertSum
-import analysis.kadison_similarity.representation.OrthogonalColumns
+import Analysis.KadisonSimilarity.Representation.L2HilbertSum
+import Analysis.KadisonSimilarity.Representation.OrthogonalColumns
 
 namespace OAI
 

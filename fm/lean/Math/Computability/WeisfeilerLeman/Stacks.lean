@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Turing
+import Computability.WeisfeilerLeman.Turing
 
 namespace OAI
 

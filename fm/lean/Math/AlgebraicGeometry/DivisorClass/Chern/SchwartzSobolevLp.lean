@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.VectorEmbeddingRange
+import Analysis.HodgeTheory.Decomposition.VectorEmbeddingRange
 
 /-! # Schwartz Sobolev Lp -/
 

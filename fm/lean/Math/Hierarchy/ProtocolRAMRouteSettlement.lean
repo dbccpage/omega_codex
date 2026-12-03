@@ -1,7 +1,7 @@
-import hierarchy.ProbeRouteOccurrences
-import hierarchy.ProtocolRAMWeightedScatter
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMControl
+import Hierarchy.ProbeRouteOccurrences
+import Hierarchy.ProtocolRAMWeightedScatter
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMControl
 
 namespace OAI
 /-! # Native aggregation of final widths on the original priced physical edges -/

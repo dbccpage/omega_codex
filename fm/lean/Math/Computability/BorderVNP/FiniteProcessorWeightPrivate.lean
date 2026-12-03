@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProcessorWeightSegments
+import Computability.BorderVNP.FiniteProcessorWeightSegments
 
 /-! # Accumulated field products along native private paths
 

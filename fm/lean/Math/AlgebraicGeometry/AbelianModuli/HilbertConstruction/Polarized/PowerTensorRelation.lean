@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Parallelogram
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Parallelogram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
 
 /-! # Power Tensor Relation -/
 

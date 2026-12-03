@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
-import analysis.commutator.ReducingRepresentation
+import Analysis.Commutator.BicommutantOrbit
+import Analysis.Commutator.ReducingRepresentation
 
 namespace OAI
 

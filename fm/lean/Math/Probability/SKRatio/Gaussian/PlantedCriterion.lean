@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.calculus.SmallTemperature
-import probability.sk_ratio.gaussian.GaussianFunctional
-import probability.sk_ratio.entropy.AnnealedTransfer
+import Probability.SKRatio.Calculus.SmallTemperature
+import Probability.SKRatio.Gaussian.GaussianFunctional
+import Probability.SKRatio.Entropy.AnnealedTransfer
 
 namespace OAI
 

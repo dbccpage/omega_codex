@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryHistoryInputs
-import combinatorics.edit_approximation.geometry.ActualRoundedGroupInputs
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryHistoryInputs
+import Combinatorics.EditApproximation.Geometry.ActualRoundedGroupInputs
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCoreCatalogueSource
+import Hierarchy.ProtocolRAMCoreCatalogueSource
 
 namespace OAI
 /-! # Core catalogue from a raw permutation and the fixed directory words -/

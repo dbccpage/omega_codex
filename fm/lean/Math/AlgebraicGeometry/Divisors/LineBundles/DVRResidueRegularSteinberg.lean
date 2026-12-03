@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.DVRResidueOf
+import AlgebraicGeometry.Divisors.LineBundles.DVRResidueOf
 
 /-! # DVR Residue Regular Steinberg -/
 

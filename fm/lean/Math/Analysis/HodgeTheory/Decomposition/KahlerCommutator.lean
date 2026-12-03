@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.LefschetzConnection
-import analysis.hodge_theory.decomposition.LefschetzSymbol
-import analysis.hodge_theory.decomposition.CovectorSymbolAction
-import analysis.hodge_theory.decomposition.CovariantAdjointPair
+import Analysis.HodgeTheory.Decomposition.LefschetzConnection
+import Analysis.HodgeTheory.Decomposition.LefschetzSymbol
+import Analysis.HodgeTheory.Decomposition.CovectorSymbolAction
+import Analysis.HodgeTheory.Decomposition.CovariantAdjointPair
 
 /-! # Kahler Commutator -/
 

@@ -5,7 +5,7 @@ import Mathlib.Data.Finset.Union
 import Mathlib.Data.Fintype.Card
 import Mathlib.Data.List.Infix
 import Mathlib.Order.Interval.Set.Basic
-import computability.bin_packing.machines.IntegerPackingArithmetic
+import Computability.BinPacking.Machines.IntegerPackingArithmetic
 
 namespace OAI
 

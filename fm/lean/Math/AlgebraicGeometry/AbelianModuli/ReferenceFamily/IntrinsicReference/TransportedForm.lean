@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TransportedMarking
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestPolarization
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestLattice
-import representation_theory.theta.geometric.relative.IntegralPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TransportedMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestLattice
+import RepresentationTheory.Theta.Geometric.Relative.IntegralPolarization
 
 /-! # Transported Form -/
 

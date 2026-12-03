@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLimitGrowth
-import analysis.riesz_rectifiability.kernel.BoundedBoxHeight
+import Analysis.RieszRectifiability.Limits.CompactLimitGrowth
+import Analysis.RieszRectifiability.Kernel.BoundedBoxHeight
 
 namespace OAI
 

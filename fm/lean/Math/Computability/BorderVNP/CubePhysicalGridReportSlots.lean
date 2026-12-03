@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalOwnedReportSlots
-import computability.border_vnp.PackedGridSidecar
-import computability.border_vnp.CellTeamReportCharge
+import Computability.BorderVNP.CubePhysicalOwnedReportSlots
+import Computability.BorderVNP.PackedGridSidecar
+import Computability.BorderVNP.CellTeamReportCharge
 
 /-! # Charging every emitted unary report to its true original signed-grid power slot -/
 

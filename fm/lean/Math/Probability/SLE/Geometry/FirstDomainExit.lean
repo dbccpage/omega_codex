@@ -1,5 +1,5 @@
-import probability.sle.geometry.LocalCrosscutSides
-import probability.sle.LoewnerCharts
+import Probability.SLE.Geometry.LocalCrosscutSides
+import Probability.SLE.LoewnerCharts
 
 namespace OAI
 

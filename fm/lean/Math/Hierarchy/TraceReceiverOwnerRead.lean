@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverOwnerRun
-import hierarchy.GridReceiverDirectoryFrame
+import Hierarchy.TraceReceiverOwnerRun
+import Hierarchy.GridReceiverDirectoryFrame
 
 namespace OAI
 /-! # The three physical inputs of the receiver's owner mount -/

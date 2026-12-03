@@ -1,5 +1,5 @@
-import geometry.nodal_sets.smooth_limit.FiniteJetSummableTailLemmas
-import geometry.nodal_sets.smooth_limit.SphereSummableChartLimit
+import Geometry.NodalSets.SmoothLimit.FiniteJetSummableTailLemmas
+import Geometry.NodalSets.SmoothLimit.SphereSummableChartLimit
 
 namespace OAI
 

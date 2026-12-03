@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
-import group_theory.polycyclic_recognition.algebra.PolynomialModelHom
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelHom
 
 namespace OAI
 

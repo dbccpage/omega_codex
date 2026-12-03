@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanDefs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.SquareRootProgram
-import computability.quantum_factoring.BitStackRationalDivision
+import MathematicalPhysics.ContinuumCoulomb.Programs.SquareRootProgram
+import Computability.QuantumFactoring.BitStackRationalDivision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.SmoothShellPartition
+import MeasureTheory.Falconer.Shells.SmoothShellPartition
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 namespace OAI

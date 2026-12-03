@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenDenseMeasurements
-import computability.border_vnp.ShortenDenseFitted
-import computability.border_vnp.ShortenRetainedLoadStep
+import Computability.BorderVNP.ShortenDenseMeasurements
+import Computability.BorderVNP.ShortenDenseFitted
+import Computability.BorderVNP.ShortenRetainedLoadStep
 
 /-!
 # Per-tile records of the publicly sorted dense physical step

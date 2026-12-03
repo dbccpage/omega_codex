@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.DistanceFrequencyBox
+import MeasureTheory.Falconer.Fourier.DistanceFrequencyBox
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshExternal
-import computability.vpvnp.CompressorRecordChoices
-import computability.vpvnp.DegreeRefreshConversion
+import Computability.VPVNP.CompressorRecordRefreshExternal
+import Computability.VPVNP.CompressorRecordChoices
+import Computability.VPVNP.DegreeRefreshConversion
 
 /-!
 # Selecting and recording one expander-motif term per port block

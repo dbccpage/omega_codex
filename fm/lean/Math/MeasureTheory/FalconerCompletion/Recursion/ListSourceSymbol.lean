@@ -1,10 +1,10 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.AngularOperator2
-import measure_theory.falconer_completion.angular.SymbolMulDerivativeBound
-import measure_theory.falconer_completion.graphs.AllMaskProductAdmissible
-import measure_theory.falconer_completion.recursion.MaskScale2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.AngularOperator2
+import MeasureTheory.FalconerCompletion.Angular.SymbolMulDerivativeBound
+import MeasureTheory.FalconerCompletion.Graphs.AllMaskProductAdmissible
+import MeasureTheory.FalconerCompletion.Recursion.MaskScale2
 
 namespace OAI
 

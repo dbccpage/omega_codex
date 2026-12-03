@@ -1,4 +1,4 @@
-import computability.border_vnp.CellProfileGenerator
+import Computability.BorderVNP.CellProfileGenerator
 
 /-! # Moving the selector test under a fresh candidate-count loop -/
 

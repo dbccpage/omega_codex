@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityReservoirRotation
-import probability.invariant_ising.cavity.CavityConcreteBase
-import probability.invariant_ising.cavity.CavityOrbitFactorizationAE
+import Probability.InvariantIsing.Cavity.CavityReservoirRotation
+import Probability.InvariantIsing.Cavity.CavityConcreteBase
+import Probability.InvariantIsing.Cavity.CavityOrbitFactorizationAE
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryModel
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryGeneratorAction
-import group_theory.polycyclic_recognition.geometry.CartanSamplingParameters
-import group_theory.polycyclic_recognition.algebra.TemplateInverseRays
-import group_theory.polycyclic_recognition.algebra.PositiveRayPullback
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryGeneratorAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingParameters
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateInverseRays
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveRayPullback
 
 namespace OAI
 

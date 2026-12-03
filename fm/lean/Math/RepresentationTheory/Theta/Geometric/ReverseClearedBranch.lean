@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.cleared.ComplementType
-import representation_theory.theta.geometric.UnshiftPELTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricSplitFrame
+import RepresentationTheory.Theta.Geometric.Cleared.ComplementType
+import RepresentationTheory.Theta.Geometric.UnshiftPELTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricSplitFrame
 
 /-! # Reverse Cleared Branch -/
 

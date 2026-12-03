@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalStoredReportContext
-import computability.border_vnp.DiagonalCalendarPlannerReportCoordinates
+import Computability.BorderVNP.DiagonalOriginalStoredReportContext
+import Computability.BorderVNP.DiagonalCalendarPlannerReportCoordinates
 
 /-! # The four coordinates of a stored report on the original inputs -/
 

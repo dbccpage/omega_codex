@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProperIntegral
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperIntegral
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 

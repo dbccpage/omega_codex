@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.ResolutionSupportedUniqueness
-import number_theory.padic_hodge.integral_comparison.projective_resolution.HomotopyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ResolutionSupportedUniqueness
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.HomotopyNaturality
 
 /-! # Canonical Supported Lift -/
 

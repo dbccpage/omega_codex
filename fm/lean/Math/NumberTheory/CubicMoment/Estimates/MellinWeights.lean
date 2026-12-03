@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DispersionAlgebra
-import number_theory.cubic_moment.estimates.WeightedPrimeInput
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Estimates.WeightedPrimeInput
 
 namespace OAI
 

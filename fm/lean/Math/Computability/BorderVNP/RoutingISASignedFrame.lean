@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedReaderArena
-import computability.border_vnp.TransmissionPacketOperands
-import computability.border_vnp.TransmissionJointHeaderBoot
+import Computability.BorderVNP.RoutingISASignedReaderArena
+import Computability.BorderVNP.TransmissionPacketOperands
+import Computability.BorderVNP.TransmissionJointHeaderBoot
 
 /-! # Ordinary length-only operands of the complete signed evaluator -/
 

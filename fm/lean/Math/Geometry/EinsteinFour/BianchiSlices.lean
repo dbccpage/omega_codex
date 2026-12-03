@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestProjection
+import Geometry.EinsteinFour.HighestProjection
 
 namespace OAI
 

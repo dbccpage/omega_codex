@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningRescale
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningRescale
 import Mathlib.Topology.MetricSpace.Pseudo.Defs
 import Mathlib.Analysis.SpecificLimits.Basic
 

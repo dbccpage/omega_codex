@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACubeConstantRun
+import Computability.BorderVNP.RoutingISACubeConstantRun
 
 /-! # Placing the fixed cube lookup tables outside all routed input banks -/
 

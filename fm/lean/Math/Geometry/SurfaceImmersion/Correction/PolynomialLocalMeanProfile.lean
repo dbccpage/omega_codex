@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialLocalMean
+import Geometry.SurfaceImmersion.Correction.PolynomialLocalMean
 
 namespace OAI
 

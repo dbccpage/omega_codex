@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TateComparisonCompletion
-import algebraic_geometry.abelian_scheme.central_action.FiniteOrder
-import number_theory.class_group.Finiteness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TateComparisonCompletion
+import AlgebraicGeometry.AbelianScheme.CentralAction.FiniteOrder
+import NumberTheory.ClassGroup.Finiteness
 
 /-! # Central Finite -/
 

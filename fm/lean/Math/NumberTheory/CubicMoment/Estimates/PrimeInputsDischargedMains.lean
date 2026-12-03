@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.KummerDischargedMains
-import number_theory.cubic_moment.angular.AngularPrimeInputsProof
+import NumberTheory.CubicMoment.Estimates.KummerDischargedMains
+import NumberTheory.CubicMoment.Angular.AngularPrimeInputsProof
 
 namespace OAI
 

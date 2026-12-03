@@ -1,12 +1,12 @@
-import hierarchy.DescentScheduledSelectedReady
-import hierarchy.DescentPostedResetCheckpoints
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentNamedArchivePrefix
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentSevenPrimitiveRoles
-import hierarchy.DescentNamedPrimitiveVenue
-import hierarchy.DescentFreshArgumentRoom
-import hierarchy.DescentScheduledInheritedTokens
+import Hierarchy.DescentScheduledSelectedReady
+import Hierarchy.DescentPostedResetCheckpoints
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentNamedArchivePrefix
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentSevenPrimitiveRoles
+import Hierarchy.DescentNamedPrimitiveVenue
+import Hierarchy.DescentFreshArgumentRoom
+import Hierarchy.DescentScheduledInheritedTokens
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

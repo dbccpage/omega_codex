@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.PreparedDecisionWork
-import combinatorics.low_space_subset_sum.search.GuardedDecision
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedDecisionWork
+import Combinatorics.LowSpaceSubsetSum.Search.GuardedDecision
 
 namespace OAI
 

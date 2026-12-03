@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BilinearBlockCorrelation
+import Combinatorics.HadwigerCounterexample.BilinearBlockCorrelation
 
 namespace OAI
 

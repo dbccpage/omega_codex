@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.TotalExact
+import Algebra.Finitistic.Rectification.TotalExact
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 
 namespace OAI

@@ -1,9 +1,9 @@
-import computability.vpvnp.LiveHeaderBits
-import three_flat.diagonal.TraceInputSlots
-import three_flat.diagonal.TraceSlotOrder
-import three_flat.diagonal.TraceWordTests
-import three_flat.routing.TypedWiring
-import three_flat.diagonal.TraceCpuBits
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceInputSlots
+import ThreeFlat.Diagonal.TraceSlotOrder
+import ThreeFlat.Diagonal.TraceWordTests
+import ThreeFlat.Routing.TypedWiring
+import ThreeFlat.Diagonal.TraceCpuBits
 
 namespace OAI
 /-! # Bounded-fan-in serialization of one native probe record -/

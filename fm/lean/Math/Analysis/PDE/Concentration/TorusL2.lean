@@ -1,4 +1,4 @@
-import analysis.pde.concentration.ForwardSymbol
+import Analysis.PDE.Concentration.ForwardSymbol
 import Mathlib.Analysis.Fourier.AddCircleMulti
 
 noncomputable section

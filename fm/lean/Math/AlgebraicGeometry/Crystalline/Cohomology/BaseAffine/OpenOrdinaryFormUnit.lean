@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base_affine.OrdinaryFormUnit
-import algebraic_geometry.crystalline.cohomology.base_affine.OpenFormRegularity
-import number_theory.padic_hodge.integral_comparison.SheafificationUnitRestriction
-import number_theory.padic_hodge.integral_comparison.SheafificationUnitIso
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OrdinaryFormUnit
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OpenFormRegularity
+import NumberTheory.PadicHodge.IntegralComparison.SheafificationUnitRestriction
+import NumberTheory.PadicHodge.IntegralComparison.SheafificationUnitIso
 
 /-! # Open Ordinary Form Unit -/
 

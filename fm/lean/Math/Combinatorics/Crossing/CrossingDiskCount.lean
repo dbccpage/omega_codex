@@ -1,4 +1,4 @@
-import combinatorics.crossing.CrossingDiskUniqueness
+import Combinatorics.Crossing.CrossingDiskUniqueness
 import Mathlib.Data.Set.Card
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.InjectiveHomPullback
-import algebraic_geometry.comparison.betti.ExtExactFunctorNaturality
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomPullback
+import AlgebraicGeometry.Comparison.Betti.ExtExactFunctorNaturality
 
 /-! # Injective Ext Pullback -/
 

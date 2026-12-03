@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.DividedUniversal
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.DividedUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
 
 /-! # Envelope -/
 

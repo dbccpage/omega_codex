@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveContourKernel
+import NumberTheory.TwoPoint.Fourier.ModFiveContourKernel
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 namespace OAI

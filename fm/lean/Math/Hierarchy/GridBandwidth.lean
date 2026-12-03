@@ -1,4 +1,4 @@
-import hierarchy.GridDyadicScale
+import Hierarchy.GridDyadicScale
 import Mathlib.Tactic.Positivity
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentSIMDLookup
-import three_flat.routing.CallBatches
+import Hierarchy.DescentSIMDLookup
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! # Repartition a padded packed row at arbitrary old and new lane widths -/

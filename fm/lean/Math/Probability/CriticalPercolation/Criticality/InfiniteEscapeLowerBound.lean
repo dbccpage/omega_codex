@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.InfiniteEventSubsetHit
-import probability.critical_percolation.criticality.SharpnessPhi
+import Probability.CriticalPercolation.GraphGeometry.InfiniteEventSubsetHit
+import Probability.CriticalPercolation.Criticality.SharpnessPhi
 
 namespace OAI
 

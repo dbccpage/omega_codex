@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightExprDeriv
-import number_theory.ostmann.arithmetic.PrimeCellFreezing
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightExprDeriv
+import NumberTheory.Ostmann.Arithmetic.PrimeCellFreezing
 
 namespace OAI
 

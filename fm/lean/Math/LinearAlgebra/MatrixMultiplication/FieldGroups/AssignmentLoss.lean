@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_groups.AssignmentCore
-import linear_algebra.matrix_multiplication.field_groups.AdmissibilityCore
-import linear_algebra.matrix_multiplication.field_groups.Compatibility
-import linear_algebra.matrix_multiplication.joint_extraction.MaskedGoodSelection
+import LinearAlgebra.MatrixMultiplication.FieldGroups.AssignmentCore
+import LinearAlgebra.MatrixMultiplication.FieldGroups.AdmissibilityCore
+import LinearAlgebra.MatrixMultiplication.FieldGroups.Compatibility
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MaskedGoodSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramPairStages
-import computability.vpvnp.PairedChain
+import Computability.VPVNP.LiveProgramPairStages
+import Computability.VPVNP.PairedChain
 
 /-! # The public operands of the two sparse-header preparation stages -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialComplexTesting
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialComplexTesting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DivisorRetained
-import number_theory.dirichlet_l.moments.DivisorActualBoundary
+import NumberTheory.DirichletL.Moments.DivisorRetained
+import NumberTheory.DirichletL.Moments.DivisorActualBoundary
 
 namespace OAI
 

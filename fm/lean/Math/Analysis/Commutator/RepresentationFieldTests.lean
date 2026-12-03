@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CountableStarHomTests
-import analysis.commutator.DecomposableOperator
-import analysis.commutator.MatrixTowerGNS
+import Analysis.Commutator.CountableStarHomTests
+import Analysis.Commutator.DecomposableOperator
+import Analysis.Commutator.MatrixTowerGNS
 
 namespace OAI
 

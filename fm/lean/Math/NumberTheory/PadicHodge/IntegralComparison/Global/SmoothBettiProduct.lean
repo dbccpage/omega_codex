@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global.SmoothCohomologyCup
-import algebraic_geometry.abelian_variety.GeometricCup
+import NumberTheory.PadicHodge.IntegralComparison.Global.SmoothCohomologyCup
+import AlgebraicGeometry.AbelianVariety.GeometricCup
 
 /-! # Smooth Betti Product -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.HornerEncoding
-import computability.quantum_factoring.ArithmeticPredicates
-import computability.quantum_factoring.CyclicPowerCircuit
+import Computability.QuantumFactoring.HornerEncoding
+import Computability.QuantumFactoring.ArithmeticPredicates
+import Computability.QuantumFactoring.CyclicPowerCircuit
 
 namespace OAI
 

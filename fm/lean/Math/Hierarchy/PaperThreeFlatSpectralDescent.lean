@@ -1,6 +1,6 @@
-import hierarchy.PaperBoundsSpectralDescent
-import three_flat.SquareExponent
-import three_flat.RationalBound
+import Hierarchy.PaperBoundsSpectralDescent
+import ThreeFlat.SquareExponent
+import ThreeFlat.RationalBound
 
 namespace OAI
 namespace Hierarchy

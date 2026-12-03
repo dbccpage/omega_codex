@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.StarConvexPoincare
-import analysis.differential_forms.manifold.OpenDeRhamX
+import AlgebraicTopology.DeRham.Comparison.StarConvexPoincare
+import Analysis.DifferentialForms.Manifold.OpenDeRhamX
 
 /-! # Star Convex -/
 

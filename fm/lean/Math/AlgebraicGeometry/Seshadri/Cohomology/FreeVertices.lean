@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.ToricH1
-import algebraic_geometry.seshadri.cohomology.ToricPolynomial
+import AlgebraicGeometry.Seshadri.Cohomology.ToricH1
+import AlgebraicGeometry.Seshadri.Cohomology.ToricPolynomial
 
 namespace OAI
 

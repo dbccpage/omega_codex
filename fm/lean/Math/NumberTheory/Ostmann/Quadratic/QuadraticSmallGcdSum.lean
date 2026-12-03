@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSmallGcdGrowth
-import number_theory.ostmann.quadratic.QuadraticSmallGcdPowerSaving
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallGcdGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallGcdPowerSaving
 
 namespace OAI
 

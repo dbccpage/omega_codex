@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMatcherClock
-import hierarchy.DescentDatedMatcherHardwareBill
-import hierarchy.DescentMatcherCountTariff
+import Hierarchy.DescentDatedMatcherClock
+import Hierarchy.DescentDatedMatcherHardwareBill
+import Hierarchy.DescentMatcherCountTariff
 
 namespace OAI
 /-! # Native match and count prices on the same census, roster and layout tables -/

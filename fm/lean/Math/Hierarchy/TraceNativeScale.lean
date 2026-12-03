@@ -1,6 +1,6 @@
-import hierarchy.TraceDistributionScale
-import three_flat.diagonal.NativeTrace
-import three_flat.diagonal.TraceStaticCost
+import Hierarchy.TraceDistributionScale
+import ThreeFlat.Diagonal.NativeTrace
+import ThreeFlat.Diagonal.TraceStaticCost
 
 namespace OAI
 /-! # Native 64w-bit verifier and the initial dimensions of paired-input buckets -/

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.complete.CompleteStableComparison
+import Algebra.AuslanderReiten.Complete.CompleteStableComparison
 import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexCohomology
 

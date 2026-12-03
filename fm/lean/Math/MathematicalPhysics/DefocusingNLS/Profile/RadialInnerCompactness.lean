@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerDerivative
 import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import Mathlib.Topology.Sequences

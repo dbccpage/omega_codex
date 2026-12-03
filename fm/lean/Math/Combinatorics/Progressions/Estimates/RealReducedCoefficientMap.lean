@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FirstCoefficientDerivativeBounds
-import combinatorics.progressions.geometry.RealFastCoefficientCoordinates
-import combinatorics.progressions.geometry.ReducedSquareCoefficientCoordinates
+import Combinatorics.Progressions.Estimates.FirstCoefficientDerivativeBounds
+import Combinatorics.Progressions.Geometry.RealFastCoefficientCoordinates
+import Combinatorics.Progressions.Geometry.ReducedSquareCoefficientCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.ActualAdviceSampling
-import computability.max_cut.games.StageData
+import Computability.MaxCut.Encoding.ActualAdviceSampling
+import Computability.MaxCut.Games.StageData
 
 namespace OAI
 

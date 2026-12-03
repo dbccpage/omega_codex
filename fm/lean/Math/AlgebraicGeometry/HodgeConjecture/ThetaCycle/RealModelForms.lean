@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealModelCharts
-import analysis.differential_forms.manifold.DeRhamDiffeomorph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealModelCharts
+import Analysis.DifferentialForms.Manifold.DeRhamDiffeomorph
 
 /-! # Real Model Forms -/
 

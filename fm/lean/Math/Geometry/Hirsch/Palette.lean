@@ -1,4 +1,4 @@
-import geometry.hirsch.Tags
+import Geometry.Hirsch.Tags
 
 noncomputable section
 

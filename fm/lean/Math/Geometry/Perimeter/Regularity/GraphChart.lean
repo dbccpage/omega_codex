@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.GraphPhase
+import Geometry.Perimeter.Regularity.GraphPhase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.EntropySeries
+import InformationTheory.BooleanNoise.EntropySeries
 
 namespace OAI
 

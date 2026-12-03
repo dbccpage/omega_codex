@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamRawArenaInputs
+import Computability.BorderVNP.CubeTeamRawArenaInputs
 
 /-! # Inverting the two raw scatter calls on an actual arena view -/
 

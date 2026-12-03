@@ -1,4 +1,4 @@
-import analysis.rotation_weights.TrialBounds
+import Analysis.RotationWeights.TrialBounds
 
 namespace OAI
 

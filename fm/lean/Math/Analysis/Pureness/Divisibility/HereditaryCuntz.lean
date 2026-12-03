@@ -1,5 +1,5 @@
-import analysis.pureness.divisibility.Hereditary
-import analysis.pureness.cuntz.CStarCuntz
+import Analysis.Pureness.Divisibility.Hereditary
+import Analysis.Pureness.Cuntz.CStarCuntz
 
 namespace OAI
 namespace CuntzPureness

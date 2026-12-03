@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCover
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalRefinedReindex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCover
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalRefinedReindex
 
 /-! # Morphism Refinement -/
 

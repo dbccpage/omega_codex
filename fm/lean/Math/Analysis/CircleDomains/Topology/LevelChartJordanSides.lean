@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JordanLocalSides
-import analysis.circle_domains.selection.RegularContours
+import Analysis.CircleDomains.Topology.JordanLocalSides
+import Analysis.CircleDomains.Selection.RegularContours
 
 namespace OAI
 

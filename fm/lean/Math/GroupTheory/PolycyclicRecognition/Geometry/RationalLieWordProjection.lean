@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.WordProjectionAdjoint
-import group_theory.polycyclic_recognition.geometry.FiniteLieNorm
+import GroupTheory.PolycyclicRecognition.Geometry.WordProjectionAdjoint
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteLieNorm
 
 namespace OAI
 

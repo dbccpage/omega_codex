@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.OscillatorLimits
+import MathematicalPhysics.BFSS.OscillatorLimits
 
 namespace OAI
 

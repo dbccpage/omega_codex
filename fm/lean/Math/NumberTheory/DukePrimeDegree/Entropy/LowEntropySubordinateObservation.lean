@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.ControlledSubordinateObservation
-import number_theory.duke_prime_degree.entropy.LowEntropyRadialHeight
+import NumberTheory.DukePrimeDegree.Entropy.ControlledSubordinateObservation
+import NumberTheory.DukePrimeDegree.Entropy.LowEntropyRadialHeight
 
 namespace OAI
 

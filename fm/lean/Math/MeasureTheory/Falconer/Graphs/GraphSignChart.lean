@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphCoordinateInverse
-import measure_theory.falconer.radial.RadialDensity
+import MeasureTheory.Falconer.Graphs.GraphCoordinateInverse
+import MeasureTheory.Falconer.Radial.RadialDensity
 
 namespace OAI
 

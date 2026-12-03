@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkDescriptorSpan
+import ThreeFlat.Diagonal.ShrinkDescriptorSpan
 
 namespace OAI
 /-! # Indexed readback from a contiguous series of stateful native scans -/

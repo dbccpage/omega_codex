@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularAlgebra
-import number_theory.cubic_moment.estimates.PrimeTailProductMean
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularAlgebra
+import NumberTheory.CubicMoment.Estimates.PrimeTailProductMean
 
 namespace OAI
 

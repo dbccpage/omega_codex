@@ -8,7 +8,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.SimpRw
-import optimization.linear_programming.price_game.MarketBid
+import Optimization.LinearProgramming.PriceGame.MarketBid
 
 /-! # Balanced prices from a market transshipment (Section 4)
 

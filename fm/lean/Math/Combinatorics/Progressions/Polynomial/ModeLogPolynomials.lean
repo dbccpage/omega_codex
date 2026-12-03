@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ModeRankLogBudget
+import Combinatorics.Progressions.Linear.ModeRankLogBudget
 
 namespace OAI
 

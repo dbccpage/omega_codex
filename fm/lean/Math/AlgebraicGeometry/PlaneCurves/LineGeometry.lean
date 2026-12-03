@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Field.Basic
 import Mathlib.Algebra.Module.LinearMap.Defs
 import Mathlib.Algebra.Module.Pi
-import algebraic_geometry.plane_curves.LineRestriction
+import AlgebraicGeometry.PlaneCurves.LineRestriction
 
 namespace OAI
 

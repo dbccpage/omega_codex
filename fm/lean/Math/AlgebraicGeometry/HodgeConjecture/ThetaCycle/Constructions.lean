@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteCMWedgeProduct
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMWedgeAlbanese
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteCMWedgeProduct
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMWedgeAlbanese
 
 /-! # Constructions -/
 

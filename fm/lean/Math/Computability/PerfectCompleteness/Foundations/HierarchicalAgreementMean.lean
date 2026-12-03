@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.BucketQuotientAgreement
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
-import computability.perfect_completeness.sampling.DensityVariation
+import Computability.PerfectCompleteness.Construction.BucketQuotientAgreement
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Sampling.DensityVariation
 
 namespace OAI
 

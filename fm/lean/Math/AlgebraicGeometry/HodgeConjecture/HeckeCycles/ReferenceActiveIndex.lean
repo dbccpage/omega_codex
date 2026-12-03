@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceComparisonPlace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Identity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceComparisonPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Identity
 
 /-! # Reference Active Index -/
 

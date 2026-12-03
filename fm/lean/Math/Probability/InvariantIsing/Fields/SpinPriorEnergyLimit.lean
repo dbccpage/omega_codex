@@ -1,9 +1,9 @@
-import probability.invariant_ising.fields.SpinPriorWardLimits
-import probability.invariant_ising.fields.SpinPriorObservableAverageLaw
-import probability.invariant_ising.spectral.SpectralPartition
-import probability.invariant_ising.spectral.SpectralCanonicalIdentification
-import probability.invariant_ising.spectral.SpectralArrayEnergy
-import probability.invariant_ising.arrays.TensorSingleObservable
+import Probability.InvariantIsing.Fields.SpinPriorWardLimits
+import Probability.InvariantIsing.Fields.SpinPriorObservableAverageLaw
+import Probability.InvariantIsing.Spectral.SpectralPartition
+import Probability.InvariantIsing.Spectral.SpectralCanonicalIdentification
+import Probability.InvariantIsing.Spectral.SpectralArrayEnergy
+import Probability.InvariantIsing.Arrays.TensorSingleObservable
 
 namespace OAI
 

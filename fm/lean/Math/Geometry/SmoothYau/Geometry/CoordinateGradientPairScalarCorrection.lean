@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.LocalIntegrationPartsC1
-import geometry.smooth_yau.limits.IntegrableCompactTsupport
-import geometry.smooth_yau.smoothness.ContDiffMetricFluxC1
+import Geometry.SmoothYau.Estimates.LocalIntegrationPartsC1
+import Geometry.SmoothYau.Limits.IntegrableCompactTsupport
+import Geometry.SmoothYau.Smoothness.ContDiffMetricFluxC1
 
 namespace OAI
 

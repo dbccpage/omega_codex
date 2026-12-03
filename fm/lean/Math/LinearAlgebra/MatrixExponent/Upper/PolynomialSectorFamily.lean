@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.PolynomialSectors
-import linear_algebra.matrix_exponent.upper.PolynomialWeightFamily
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.PolynomialSectors
+import LinearAlgebra.MatrixExponent.Upper.PolynomialWeightFamily
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

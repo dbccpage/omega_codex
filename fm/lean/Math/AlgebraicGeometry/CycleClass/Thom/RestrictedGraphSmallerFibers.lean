@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.product.SmallerOpen
+import AlgebraicGeometry.CycleClass.Thom.Product.SmallerOpen
 import Mathlib.SetTheory.Cardinal.NatCard
 
 /-! # Restricted Graph Smaller Fibers -/

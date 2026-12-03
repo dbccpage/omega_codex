@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorRefreshStageFrame
 
 /-! # Read and write bounds for native report lists
 

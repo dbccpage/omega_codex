@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.AdaptedBasis
-import linear_algebra.moore.Schur
+import Analysis.PDE.Dirichlet.AdaptedBasis
+import LinearAlgebra.Moore.Schur
 
 open scoped Matrix ComplexOrder MatrixOrder
 

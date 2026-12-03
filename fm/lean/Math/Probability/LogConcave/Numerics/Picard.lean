@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.MeanTree
-import probability.log_concave.oracle_programs.CenteringMeanCircuit
+import Probability.LogConcave.Numerics.MeanTree
+import Probability.LogConcave.OraclePrograms.CenteringMeanCircuit
 
 namespace OAI
 

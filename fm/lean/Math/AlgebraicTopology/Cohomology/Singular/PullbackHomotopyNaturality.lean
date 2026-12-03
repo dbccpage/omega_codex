@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.Homotopy
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_geometry.cycle_class.geometric.RelativeHomotopy
+import AlgebraicTopology.Cohomology.Singular.Homotopy
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomotopy
 
 /-! # Pullback Homotopy Naturality -/
 

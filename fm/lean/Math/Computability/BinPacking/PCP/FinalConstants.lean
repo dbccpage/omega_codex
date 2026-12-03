@@ -5,8 +5,8 @@ import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.computation.MachineRegularDummyRow
-import computability.bin_packing.expanders.PreprocessingTableSpectral
+import Computability.BinPacking.Computation.MachineRegularDummyRow
+import Computability.BinPacking.Expanders.PreprocessingTableSpectral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HodgeFullness
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HodgeFullness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralAction
 
 /-! # Hodge Iso -/
 

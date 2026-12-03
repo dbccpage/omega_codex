@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalConeChange
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCech
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctorSquare
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSquare
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalConeChange
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctorSquare
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSquare
 
 /-! # Diagonal Cech Change -/
 

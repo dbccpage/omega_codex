@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPrimitiveSpace
-import hierarchy.DescentTerminalPointerGather
-import hierarchy.DescentTerminalMaskAllocation
-import hierarchy.DescentTerminalPrivateSourceChannels
+import Hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentTerminalPointerGather
+import Hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalPrivateSourceChannels
 
 namespace OAI
 /-! # Concrete primitive-family RAM layout following the last chronological frame -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.Reduction
-import algebraic_geometry.crystalline.cohomology.QuotientMultivariableTo
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Reduction
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientMultivariableTo
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Thickening
 
 /-! # Multivariable Thickening -/
 

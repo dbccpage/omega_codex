@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.PrimeSlotBound
+import NumberTheory.DirichletL.Moments.PrimeSlotBound
 
 namespace OAI
 

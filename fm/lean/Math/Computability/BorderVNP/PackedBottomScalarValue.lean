@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomBoxValue
-import computability.border_vnp.PackedBottomScalarWiring
+import Computability.BorderVNP.PackedBottomBoxValue
+import Computability.BorderVNP.PackedBottomScalarWiring
 
 /-! # Scalar contraction at a padded grouped bottom site
 

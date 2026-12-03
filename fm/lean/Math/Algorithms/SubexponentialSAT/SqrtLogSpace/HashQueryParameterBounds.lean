@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryEntry
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryInputBounds
-import algorithms.subexponential_sat.sqrt_log_space.QueryParameterBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryFrontendBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryEnvelopeBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryEntry
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryInputBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryParameterBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryFrontendBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryEnvelopeBudgets
 
 /-! Actual trial and accepted queries inherit the width-fixed scalar caps.
 Every generic validity and raw-scope premise is discharged from the literal

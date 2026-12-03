@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.MatchingBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralEndpointMultiplicity
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEndpointMultiplicity
 
 namespace OAI
 

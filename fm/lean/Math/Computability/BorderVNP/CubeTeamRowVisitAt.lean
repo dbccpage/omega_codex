@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamRowInverse
+import Computability.BorderVNP.CubeTeamRowInverse
 
 /-! # Locating an actual ordered-pair visit in a returned team traversal -/
 

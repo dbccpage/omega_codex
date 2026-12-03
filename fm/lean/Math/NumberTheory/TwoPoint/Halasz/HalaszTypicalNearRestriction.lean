@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszTypicalNearActual
-import number_theory.two_point.halasz.HalaszOriginalNearRestriction
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalNearActual
+import NumberTheory.TwoPoint.Halasz.HalaszOriginalNearRestriction
 
 namespace OAI
 

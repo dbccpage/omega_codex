@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleSlopeTopology
-import number_theory.pi_exponent.ampleness.AmpleThresholdPolynomial
-import number_theory.pi_exponent.approximation.NumericalSlopeInduction
+import NumberTheory.PiExponent.Ampleness.AmpleSlopeTopology
+import NumberTheory.PiExponent.Ampleness.AmpleThresholdPolynomial
+import NumberTheory.PiExponent.Approximation.NumericalSlopeInduction
 
 namespace OAI
 

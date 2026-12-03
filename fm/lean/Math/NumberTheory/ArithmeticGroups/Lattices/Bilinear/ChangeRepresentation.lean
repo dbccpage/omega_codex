@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ContinuousBracketChange
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketChange
 
 /-! # Change Representation -/
 

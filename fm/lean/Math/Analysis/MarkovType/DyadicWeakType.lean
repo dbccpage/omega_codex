@@ -1,4 +1,4 @@
-import analysis.markov_type.DyadicWeakAmplification
+import Analysis.MarkovType.DyadicWeakAmplification
 
 namespace OAI
 

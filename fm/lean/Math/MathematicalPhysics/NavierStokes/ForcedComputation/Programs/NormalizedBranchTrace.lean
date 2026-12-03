@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarBranchAnchors
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedPulseSchedule
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarBranchAnchors
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedPulseSchedule
 
 namespace OAI
 

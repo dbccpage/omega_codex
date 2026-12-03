@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.XiBoundary
+import NumberTheory.PrimePackets.XiBoundary
 
 namespace OAI
 

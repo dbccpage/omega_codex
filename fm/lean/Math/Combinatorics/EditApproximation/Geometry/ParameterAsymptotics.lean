@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.AccuracyCutoff
+import Combinatorics.EditApproximation.Geometry.AccuracyCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.SourceChow
-import algebraic_geometry.intersection_theory.projection_formula.general.ComponentRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.SourceChow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ComponentRestriction
 
 /-! # Chow -/
 

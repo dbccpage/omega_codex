@@ -1,4 +1,4 @@
-import analysis.nodal_length.TerminalGrid
+import Analysis.NodalLength.TerminalGrid
 
 namespace OAI
 

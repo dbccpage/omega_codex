@@ -1,7 +1,7 @@
-import probability.free_ising.critical.NoisePathConstants
-import probability.free_ising.ising.CopySmallLogLoss
-import probability.free_ising.ising.NoiseTwoTails
-import probability.free_ising.ising.OrientedStemTail
+import Probability.FreeIsing.Critical.NoisePathConstants
+import Probability.FreeIsing.Ising.CopySmallLogLoss
+import Probability.FreeIsing.Ising.NoiseTwoTails
+import Probability.FreeIsing.Ising.OrientedStemTail
 
 namespace OAI
 

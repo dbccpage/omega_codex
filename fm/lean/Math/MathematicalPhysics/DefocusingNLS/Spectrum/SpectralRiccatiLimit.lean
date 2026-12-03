@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRiccatiBarriers
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRiccatiBarriers
 import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 namespace OAI

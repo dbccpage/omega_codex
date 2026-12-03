@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixEmbedding
-import analysis.kadison_kastler.ScalarAmplification
-import analysis.kadison_kastler.FiniteMatrixFreeModel
+import Analysis.KadisonKastler.MatrixEmbedding
+import Analysis.KadisonKastler.ScalarAmplification
+import Analysis.KadisonKastler.FiniteMatrixFreeModel
 
 namespace OAI
 

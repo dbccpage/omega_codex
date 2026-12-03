@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.CodingBounds
-import computability.degree_rigidity.effective.LocalColumnIndices
+import Computability.DegreeRigidity.Effective.CodingBounds
+import Computability.DegreeRigidity.Effective.LocalColumnIndices
 
 namespace OAI
 

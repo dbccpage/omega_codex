@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshAllSlots
-import computability.vpvnp.CompressorRecordRefreshBaseOutput
-import computability.vpvnp.CompressorRecordRefreshInputs
+import Computability.VPVNP.CompressorRecordRefreshAllSlots
+import Computability.VPVNP.CompressorRecordRefreshBaseOutput
+import Computability.VPVNP.CompressorRecordRefreshInputs
 
 /-!
 # The six incidence columns after degree refresh

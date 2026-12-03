@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.StandardShapiro
+import GroupTheory.FiniteType.StandardShapiro
 
 namespace OAI
 

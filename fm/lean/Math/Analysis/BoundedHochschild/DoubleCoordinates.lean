@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PaulsenExtension
+import Analysis.BoundedHochschild.PaulsenExtension
 
 namespace OAI
 

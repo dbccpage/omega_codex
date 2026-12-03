@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.BrownianMesh
-import probability.sk_gap.localization.FixedTimeQuenched
+import Probability.SKGap.Brownian.BrownianMesh
+import Probability.SKGap.Localization.FixedTimeQuenched
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideLocalRun
-import hierarchy.TaggedWideInstalledFloors
-import hierarchy.TaggedWideWindowResident
-import hierarchy.TaggedWideFullGates
-import hierarchy.TaggedWideReplayLengths
+import Hierarchy.ProbeFixedWideLocalRun
+import Hierarchy.TaggedWideInstalledFloors
+import Hierarchy.TaggedWideWindowResident
+import Hierarchy.TaggedWideFullGates
+import Hierarchy.TaggedWideReplayLengths
 
 namespace OAI
 /-! # Numeric operands of the dated and terminal programs on the installed tape -/

@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyMatrixTrace
-import analysis.pureness.states.FiniteFamilyScalarRank
+import Analysis.Pureness.States.FiniteFamilyMatrixTrace
+import Analysis.Pureness.States.FiniteFamilyScalarRank
 
 namespace OAI
 noncomputable section

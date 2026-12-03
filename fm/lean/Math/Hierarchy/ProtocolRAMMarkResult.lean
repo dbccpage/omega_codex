@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMMarkPaths
+import Hierarchy.ProtocolRAMMarkPaths
 
 namespace OAI
 /-! # Native purchase decisions and the unused marked tiles -/

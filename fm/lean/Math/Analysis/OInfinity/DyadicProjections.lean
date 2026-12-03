@@ -1,4 +1,4 @@
-import analysis.o_infinity.JordanWigner
+import Analysis.OInfinity.JordanWigner
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.IntegralPolarization
+import AlgebraicGeometry.ComplexMultiplication.CM.IntegralPolarization
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteConsistencyRows
-import computability.border_vnp.TeamContractionWireChecks
+import Computability.BorderVNP.TeamSiteConsistencyRows
+import Computability.BorderVNP.TeamContractionWireChecks
 
 /-! # Native memory correctness of the actual per-site sorting rows
 

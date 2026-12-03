@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPrivateHardware
-import hierarchy.DescentIssuedLeafSelector
+import Hierarchy.DescentPackedPrivateHardware
+import Hierarchy.DescentIssuedLeafSelector
 
 namespace OAI
 /-! # Gathering the actual finite source fields of the mixed packed reset device -/

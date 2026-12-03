@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RenewalMoment
-import number_theory.totient_asymptotic.RenewalSeriesAlgebra
+import NumberTheory.TotientAsymptotic.RenewalMoment
+import NumberTheory.TotientAsymptotic.RenewalSeriesAlgebra
 
 namespace OAI
 

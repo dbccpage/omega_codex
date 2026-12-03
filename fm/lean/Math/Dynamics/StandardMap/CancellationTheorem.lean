@@ -1,4 +1,4 @@
-import dynamics.standard_map.CancellationArea
+import Dynamics.StandardMap.CancellationArea
 
 namespace OAI
 

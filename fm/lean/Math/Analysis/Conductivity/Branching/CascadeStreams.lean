@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CrossingEstimates
-import analysis.conductivity.variational.ScaledSmoothSeries
+import Analysis.Conductivity.Variational.CrossingEstimates
+import Analysis.Conductivity.Variational.ScaledSmoothSeries
 
 namespace OAI
 

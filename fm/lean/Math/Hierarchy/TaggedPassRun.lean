@@ -1,5 +1,5 @@
-import hierarchy.TaggedPassRunCore
-import hierarchy.TaggedRadixChainCalls
+import Hierarchy.TaggedPassRunCore
+import Hierarchy.TaggedRadixChainCalls
 
 namespace OAI
 /-! # Cost and exposed gap of a physically installed radix pass sequence -/

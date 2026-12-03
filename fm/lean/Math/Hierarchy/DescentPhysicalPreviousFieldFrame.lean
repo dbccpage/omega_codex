@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalResetDatedFields
-import hierarchy.DescentResetControlCuts
+import Hierarchy.DescentTerminalResetDatedFields
+import Hierarchy.DescentResetControlCuts
 
 namespace OAI
 /-! The physical operand pass reads the field dictionary and the signed pages

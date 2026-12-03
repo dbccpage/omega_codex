@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.HarmonicUnitMean
-import geometry.rcd.metric.RescaledBallVolume
-import geometry.rcd.harmonic.HarmonicMeanValueInput
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Harmonic.HarmonicUnitMean
+import Geometry.RCD.Metric.RescaledBallVolume
+import Geometry.RCD.Harmonic.HarmonicMeanValueInput
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 import Mathlib.Topology.Compactness.Lindelof
 
 namespace OAI

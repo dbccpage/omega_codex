@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorOrthogonal
-import mathematical_physics.continuum_coulomb.quantum.QuantumTensorPairLinear
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourCounterterm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorOrthogonal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTensorPairLinear
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourCounterterm
 
 namespace OAI
 

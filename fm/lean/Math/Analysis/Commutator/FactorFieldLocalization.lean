@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CentralAverage
-import analysis.commutator.DiagonalCommute
-import analysis.commutator.FactorFieldBound
+import Analysis.Commutator.CentralAverage
+import Analysis.Commutator.DiagonalCommute
+import Analysis.Commutator.FactorFieldBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATypedTaskGather
-import computability.border_vnp.RoutingISATypedTaskMemory
+import Computability.BorderVNP.RoutingISATypedTaskGather
+import Computability.BorderVNP.RoutingISATypedTaskMemory
 
 /-! # Native memory stores and the ownership branch of one cell task -/
 

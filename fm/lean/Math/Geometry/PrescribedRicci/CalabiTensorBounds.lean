@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiTensorAlgebra
-import geometry.prescribed_ricci.MatrixCompactBounds
-import geometry.prescribed_ricci.MatrixComponentBounds
+import Geometry.PrescribedRicci.CalabiTensorAlgebra
+import Geometry.PrescribedRicci.MatrixCompactBounds
+import Geometry.PrescribedRicci.MatrixComponentBounds
 
 namespace OAI
 

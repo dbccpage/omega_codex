@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.LocalIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.LocalIsomorphisms
 
 /-! # Local Equality -/
 

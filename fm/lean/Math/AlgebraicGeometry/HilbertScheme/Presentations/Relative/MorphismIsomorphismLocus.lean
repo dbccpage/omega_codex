@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.FiniteFlatIsomorphismRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.FiniteFlatIsomorphismRepresentation
 
 /-! # Morphism Isomorphism Locus -/
 

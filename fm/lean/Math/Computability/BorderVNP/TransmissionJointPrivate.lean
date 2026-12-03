@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionJointReads
+import Computability.BorderVNP.TransmissionJointReads
 
 /-! # The private site strings read back from the same physical processor literals -/
 

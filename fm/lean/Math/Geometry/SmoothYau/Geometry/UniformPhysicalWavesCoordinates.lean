@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.NormalFamilyWaveZero
+import Geometry.SmoothYau.Estimates.NormalFamilyWaveZero
 
 namespace OAI
 

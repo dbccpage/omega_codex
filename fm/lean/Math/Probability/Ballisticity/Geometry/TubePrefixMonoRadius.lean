@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.coupling.QuenchedPrefixDeterminedFuture
-import probability.ballisticity.estimates.RecordOrPrefixAdd
+import Probability.Ballisticity.Coupling.QuenchedPrefixDeterminedFuture
+import Probability.Ballisticity.Estimates.RecordOrPrefixAdd
 
 namespace OAI
 

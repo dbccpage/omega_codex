@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentWords
-import number_theory.ostmann.construction.FullAtomTransferWeight
+import NumberTheory.Ostmann.Construction.ConstituentWords
+import NumberTheory.Ostmann.Construction.FullAtomTransferWeight
 
 namespace OAI
 

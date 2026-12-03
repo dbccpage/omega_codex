@@ -1,5 +1,5 @@
-import computability.near_square_root.BoxRank
-import computability.near_square_root.BoxFin
+import Computability.NearSquareRoot.BoxRank
+import Computability.NearSquareRoot.BoxFin
 import Mathlib.Data.List.Forall2
 
 /-! # The validity mask in tape order

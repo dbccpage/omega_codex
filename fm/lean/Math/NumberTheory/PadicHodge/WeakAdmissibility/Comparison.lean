@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.DenominatorBound
-import number_theory.padic_hodge.weak_admissibility.BoundedCompletion
+import NumberTheory.PadicHodge.WeakAdmissibility.DenominatorBound
+import NumberTheory.PadicHodge.WeakAdmissibility.BoundedCompletion
 
 /-! # Comparison -/
 

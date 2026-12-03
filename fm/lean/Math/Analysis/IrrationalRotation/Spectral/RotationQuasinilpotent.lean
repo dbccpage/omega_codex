@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.RotationNonzero
-import analysis.irrational_rotation.rotation.CircleFiberDecay
-import analysis.irrational_rotation.analysis.FieldPowerBounds
+import Analysis.IrrationalRotation.Rotation.RotationNonzero
+import Analysis.IrrationalRotation.Rotation.CircleFiberDecay
+import Analysis.IrrationalRotation.Analysis.FieldPowerBounds
 
 namespace OAI
 

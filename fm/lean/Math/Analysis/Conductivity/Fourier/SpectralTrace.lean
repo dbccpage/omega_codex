@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.IntervalTraceEnergy
+import Analysis.Conductivity.Sobolev.IntervalTraceEnergy
 
 namespace OAI
 

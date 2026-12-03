@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarForcingModulus
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHopping
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarForcingModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHopping
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalIn
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalIn
 
 /-! # Principal Fixed Cone Coordinates -/
 

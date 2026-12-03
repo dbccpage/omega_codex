@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryOutput
-import combinatorics.edit_approximation.binary.IntegerAlgorithm
+import Combinatorics.EditApproximation.Refinement.ComputedQueryOutput
+import Combinatorics.EditApproximation.Binary.IntegerAlgorithm
 
 namespace OAI
 

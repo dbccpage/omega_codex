@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.ModuliOrbits
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexPELRigidity
+import RepresentationTheory.Theta.Geometric.Reference.ModuliOrbits
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexPELRigidity
 
 /-! # Action Free -/
 

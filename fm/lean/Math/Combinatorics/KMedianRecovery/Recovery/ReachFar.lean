@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CloseSandwich
-import combinatorics.k_median_recovery.algorithms.BudgetBound
-import combinatorics.k_median_recovery.strictness.ClippedMap
+import Combinatorics.KMedianRecovery.Recovery.CloseSandwich
+import Combinatorics.KMedianRecovery.Algorithms.BudgetBound
+import Combinatorics.KMedianRecovery.Strictness.ClippedMap
 
 namespace OAI
 

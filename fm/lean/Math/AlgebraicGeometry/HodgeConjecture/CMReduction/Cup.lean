@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.CycleOperations
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupPullback
-import algebraic_geometry.hodge_conjecture.cm_reduction.IntegralPresentation
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CycleOperations
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupPullback
+import AlgebraicGeometry.HodgeConjecture.CMReduction.IntegralPresentation
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 
 /-! # Cup -/
 

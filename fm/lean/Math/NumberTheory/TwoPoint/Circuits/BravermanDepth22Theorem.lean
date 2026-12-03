@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitDyadicComparison
-import number_theory.two_point.circuits.CircuitLogarithmicBudget
+import NumberTheory.TwoPoint.Circuits.CircuitDyadicComparison
+import NumberTheory.TwoPoint.Circuits.CircuitLogarithmicBudget
 
 namespace OAI
 

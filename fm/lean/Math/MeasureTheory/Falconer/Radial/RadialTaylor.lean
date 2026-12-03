@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.LaplacianFourier
-import measure_theory.falconer.fourier.OscillatoryTaylor
+import MeasureTheory.Falconer.Fourier.LaplacianFourier
+import MeasureTheory.Falconer.Fourier.OscillatoryTaylor
 
 namespace OAI
 

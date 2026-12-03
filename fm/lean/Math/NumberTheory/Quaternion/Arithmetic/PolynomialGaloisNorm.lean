@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.GaloisNorm
+import NumberTheory.Quaternion.Arithmetic.GaloisNorm
 import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-! # Polynomial Galois Norm -/

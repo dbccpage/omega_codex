@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSignedBudget
-import combinatorics.k_median.sparse.SparseGridRounding
+import Combinatorics.KMedian.Sparse.SparseSignedBudget
+import Combinatorics.KMedian.Sparse.SparseGridRounding
 
 namespace OAI
 

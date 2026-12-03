@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordDimensionScale
-import number_theory.totient_asymptotic.QuarterPowerBudget
+import NumberTheory.TotientAsymptotic.FordDimensionScale
+import NumberTheory.TotientAsymptotic.QuarterPowerBudget
 
 namespace OAI
 

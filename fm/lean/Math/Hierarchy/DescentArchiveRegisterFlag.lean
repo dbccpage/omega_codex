@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentPackedHistoryMass
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentPackedHistoryMass
 
 namespace OAI
 /-! # Initial occupancy and the original paid count on each later register -/

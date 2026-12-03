@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.VisualFactorMalnormal
-import topology.artin_groups.parabolic_intersections.GeneratorPowers
+import Topology.ArtinGroups.ParabolicIntersections.VisualFactorMalnormal
+import Topology.ArtinGroups.ParabolicIntersections.GeneratorPowers
 
 namespace OAI
 

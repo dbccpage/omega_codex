@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AnchoredReferenceDomination
-import combinatorics.progressions.fixed_density.Energy
+import Combinatorics.Progressions.Estimates.AnchoredReferenceDomination
+import Combinatorics.Progressions.FixedDensity.Energy
 
 namespace OAI
 

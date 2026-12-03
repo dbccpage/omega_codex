@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistOtherTest
+import Topology.ArtinGroups.Complexes.PositiveTwistOtherTest
 
 namespace OAI
 

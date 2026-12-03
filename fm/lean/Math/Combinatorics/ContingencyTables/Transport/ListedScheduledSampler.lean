@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.ListedBooleanDraw
-import combinatorics.contingency_tables.sampling.FirstPaperBinaryParameters
-import combinatorics.contingency_tables.sampling.FirstPaperFiniteSampler
+import Combinatorics.ContingencyTables.Transport.ListedBooleanDraw
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBinaryParameters
+import Combinatorics.ContingencyTables.Sampling.FirstPaperFiniteSampler
 
 namespace OAI
 

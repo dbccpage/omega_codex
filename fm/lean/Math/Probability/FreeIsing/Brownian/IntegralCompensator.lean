@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.IntegralProcess
-import probability.free_ising.estimates.CompensatedSquareLimit
-import probability.free_ising.stochastic.SelectedCompensator
-import probability.free_ising.stochastic.StoppedBrownianSquare
+import Probability.FreeIsing.Brownian.IntegralProcess
+import Probability.FreeIsing.Estimates.CompensatedSquareLimit
+import Probability.FreeIsing.Stochastic.SelectedCompensator
+import Probability.FreeIsing.Stochastic.StoppedBrownianSquare
 
 namespace OAI
 

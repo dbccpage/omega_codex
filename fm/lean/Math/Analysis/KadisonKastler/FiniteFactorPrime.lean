@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TraceInvariantVectors
-import analysis.kadison_kastler.Jordan
+import Analysis.KadisonKastler.TraceInvariantVectors
+import Analysis.KadisonKastler.Jordan
 
 namespace OAI
 

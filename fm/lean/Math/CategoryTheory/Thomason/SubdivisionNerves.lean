@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SubdivisionMaps
+import CategoryTheory.Thomason.SubdivisionMaps
 
 namespace OAI
 

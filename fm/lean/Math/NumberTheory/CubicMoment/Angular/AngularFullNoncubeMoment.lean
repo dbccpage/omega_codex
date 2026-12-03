@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularStructuredFrequencyPolynomial
-import number_theory.cubic_moment.estimates.DilatedNoncubeMass
-import number_theory.cubic_moment.estimates.LogarithmicNoncube
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Angular.AngularStructuredFrequencyPolynomial
+import NumberTheory.CubicMoment.Estimates.DilatedNoncubeMass
+import NumberTheory.CubicMoment.Estimates.LogarithmicNoncube
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
 
 namespace OAI
 

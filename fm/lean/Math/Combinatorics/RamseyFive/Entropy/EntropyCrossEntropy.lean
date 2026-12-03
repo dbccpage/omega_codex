@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.LogSum
+import Combinatorics.RamseyFive.Entropy.LogSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.LocalRadialSmallness
-import geometry.rcd.coordinates.RadialFitSmallness
+import Geometry.RCD.Harmonic.LocalRadialSmallness
+import Geometry.RCD.Coordinates.RadialFitSmallness
 
 namespace OAI
 

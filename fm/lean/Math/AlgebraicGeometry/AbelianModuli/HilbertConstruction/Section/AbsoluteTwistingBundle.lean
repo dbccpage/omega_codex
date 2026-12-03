@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveTwistingFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.QuotientZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveTwistingFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.QuotientZero
 
 /-! # Absolute Twisting Bundle -/
 

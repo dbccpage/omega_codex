@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTermBasic
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTransport
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceForwardBActual
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceForwardRSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTermBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTransport
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceForwardBActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceForwardRSource
 
 namespace OAI
 

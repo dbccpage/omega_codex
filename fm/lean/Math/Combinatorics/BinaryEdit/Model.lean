@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.Model
+import Combinatorics.TreeEdit.Model
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaledPrimeInput
-import number_theory.cubic_moment.estimates.CubicNumeratorCharacter
+import NumberTheory.CubicMoment.Estimates.ScaledPrimeInput
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorCharacter
 
 namespace OAI
 

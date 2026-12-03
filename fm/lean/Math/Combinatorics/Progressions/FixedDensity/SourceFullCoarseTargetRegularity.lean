@@ -1,5 +1,5 @@
-import combinatorics.progressions.fixed_density.AdaptiveCoarseTargetRegularity
-import combinatorics.progressions.fixed_density.TowerDominatingGrowth
+import Combinatorics.Progressions.FixedDensity.AdaptiveCoarseTargetRegularity
+import Combinatorics.Progressions.FixedDensity.TowerDominatingGrowth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreCharacters
-import analysis.kadison_kastler.RegularCoreFields
+import Analysis.KadisonKastler.RegularCoreCharacters
+import Analysis.KadisonKastler.RegularCoreFields
 
 namespace OAI
 

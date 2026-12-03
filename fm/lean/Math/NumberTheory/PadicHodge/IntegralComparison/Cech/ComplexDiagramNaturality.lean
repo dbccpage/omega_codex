@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramCoordinates
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientNaturality
 
 /-! # Complex Diagram Naturality -/
 

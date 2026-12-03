@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Principal Open Factorization -/
 

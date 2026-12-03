@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.FiberPolynomialBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberPolynomialBaseChange
 
 /-! # Polynomial Subfunctor -/
 

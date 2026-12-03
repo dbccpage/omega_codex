@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.moser.SmoothManifoldIntegral
-import geometry.ball_packing.relative_jets.SymplecticProjectionNaturality
+import Geometry.BallPacking.Moser.SmoothManifoldIntegral
+import Geometry.BallPacking.RelativeJets.SymplecticProjectionNaturality
 
 namespace OAI
 

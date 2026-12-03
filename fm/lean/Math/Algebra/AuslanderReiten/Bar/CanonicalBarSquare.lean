@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.BarBalancedCanonical
-import algebra.auslander_reiten.tensor.EnvelopingEvaluationFunctor
+import Algebra.AuslanderReiten.Bar.BarBalancedCanonical
+import Algebra.AuslanderReiten.Tensor.EnvelopingEvaluationFunctor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPublicParentWord
-import hierarchy.DescentIssuedContactShape
+import Hierarchy.DescentResetPublicParentWord
+import Hierarchy.DescentIssuedContactShape
 
 namespace OAI
 /-! # Short reset parent words from the local shape and the returned source payload -/

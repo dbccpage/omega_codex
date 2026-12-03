@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.CircuitFamily
-import optimization.linear_programming.farkas.Subspace
-import optimization.linear_programming.price_game.StatesRestart
+import Optimization.LinearProgramming.Geometry.CircuitFamily
+import Optimization.LinearProgramming.Farkas.Subspace
+import Optimization.LinearProgramming.PriceGame.StatesRestart
 
 /-! From complementary circuit supports to the integer hidden costs of the price game. -/
 namespace OAI

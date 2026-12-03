@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPrimitiveCheckpoint
-import hierarchy.DescentResetNodeTariff
+import Hierarchy.DescentResetPrimitiveCheckpoint
+import Hierarchy.DescentResetNodeTariff
 
 namespace OAI
 /-! # Instruction and clock bills for the global reset primitive strip -/

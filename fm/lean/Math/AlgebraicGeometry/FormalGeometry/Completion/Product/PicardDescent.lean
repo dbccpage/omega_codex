@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.FlatPicardDescent
+import AlgebraicGeometry.FormalGeometry.Completion.FlatPicardDescent
 
 /-! # Picard Descent -/
 

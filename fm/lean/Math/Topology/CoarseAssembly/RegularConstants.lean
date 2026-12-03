@@ -1,4 +1,4 @@
-import topology.coarse_assembly.AveragingEnergy
+import Topology.CoarseAssembly.AveragingEnergy
 
 namespace OAI
 

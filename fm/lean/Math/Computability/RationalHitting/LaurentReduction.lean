@@ -1,4 +1,4 @@
-import computability.rational_hitting.Wronskian
+import Computability.RationalHitting.Wronskian
 
 namespace OAI
 

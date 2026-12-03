@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ExactOmegaGraph
-import computability.degree_rigidity.constructibility.FiniteStageSetBounds
+import Computability.DegreeRigidity.SetModels.ExactOmegaGraph
+import Computability.DegreeRigidity.Constructibility.FiniteStageSetBounds
 
 namespace OAI
 

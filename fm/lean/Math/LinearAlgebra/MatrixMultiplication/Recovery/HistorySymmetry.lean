@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.tensor.CompleteWordPair
-import linear_algebra.matrix_multiplication.recovery.InheritedMasks
-import linear_algebra.matrix_multiplication.recovery.ExactRecovery
+import LinearAlgebra.MatrixMultiplication.Tensor.CompleteWordPair
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMasks
+import LinearAlgebra.MatrixMultiplication.Recovery.ExactRecovery
 
 namespace OAI
 

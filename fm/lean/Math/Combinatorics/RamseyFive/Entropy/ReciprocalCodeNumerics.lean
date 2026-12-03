@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.StageNumerics
-import combinatorics.ramsey_five.entropy.WindowBudgetNumerics
+import Combinatorics.RamseyFive.Entropy.StageNumerics
+import Combinatorics.RamseyFive.Entropy.WindowBudgetNumerics
 
 namespace OAI
 

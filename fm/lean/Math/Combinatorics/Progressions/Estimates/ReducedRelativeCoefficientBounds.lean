@@ -1,11 +1,11 @@
-import combinatorics.progressions.dynamics.ReducedRelativeBudget
-import combinatorics.progressions.estimates.FirstCoefficientDimension
-import combinatorics.progressions.estimates.RealReducedCoefficientMap
-import combinatorics.progressions.estimates.ReducedDiagonalBounds
-import combinatorics.progressions.estimates.ReducedSymbolDimensions
-import combinatorics.progressions.estimates.SquareStructureHeight
-import combinatorics.progressions.linear.LayerOneCoefficientBasis
-import combinatorics.progressions.linear.RealReducedFastKernel
+import Combinatorics.Progressions.Dynamics.ReducedRelativeBudget
+import Combinatorics.Progressions.Estimates.FirstCoefficientDimension
+import Combinatorics.Progressions.Estimates.RealReducedCoefficientMap
+import Combinatorics.Progressions.Estimates.ReducedDiagonalBounds
+import Combinatorics.Progressions.Estimates.ReducedSymbolDimensions
+import Combinatorics.Progressions.Estimates.SquareStructureHeight
+import Combinatorics.Progressions.Linear.LayerOneCoefficientBasis
+import Combinatorics.Progressions.Linear.RealReducedFastKernel
 
 namespace OAI
 

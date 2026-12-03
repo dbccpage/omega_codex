@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.RootInformationBound
-import number_theory.duke_prime_degree.dynamics.RootInvariantLeaves
+import NumberTheory.DukePrimeDegree.Entropy.RootInformationBound
+import NumberTheory.DukePrimeDegree.Dynamics.RootInvariantLeaves
 
 namespace OAI
 

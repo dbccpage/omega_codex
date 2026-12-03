@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.SplitConnected
-import arithmetic_geometry.models.CommonStage
+import ArithmeticGeometry.Models.SpreadingOut.SplitConnected
+import ArithmeticGeometry.Models.CommonStage
 
 /-! # Split Finite -/
 

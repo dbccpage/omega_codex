@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.history.Dense
-import linear_algebra.matrix_exponent.packing.Budget
-import linear_algebra.matrix_exponent.packing.RestoreCost
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.packing.FieldLift
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.transcript.match.Runs
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.History.Dense
+import LinearAlgebra.MatrixExponent.Packing.Budget
+import LinearAlgebra.MatrixExponent.Packing.RestoreCost
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Transcript.Match.Runs
 
 /-! # Retaining the original ordering of exposed spans -/
 

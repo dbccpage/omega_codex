@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.collisions.PartialPhysicalLaw
-import analysis.hard_sphere.comparison.ExactFiberLikelihood
-import analysis.hard_sphere.comparison.IntegratedFiber
-import analysis.hard_sphere.comparison.LocalMoment
+import Analysis.HardSphere.Collisions.PartialPhysicalLaw
+import Analysis.HardSphere.Comparison.ExactFiberLikelihood
+import Analysis.HardSphere.Comparison.IntegratedFiber
+import Analysis.HardSphere.Comparison.LocalMoment
 
 namespace OAI
 

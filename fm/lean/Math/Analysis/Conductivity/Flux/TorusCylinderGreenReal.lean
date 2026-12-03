@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sources.AngularJet
-import analysis.conductivity.flux.WeakFluxClassicalC1
-import analysis.conductivity.fourier.TorusPeriodicDescent
+import Analysis.Conductivity.Sources.AngularJet
+import Analysis.Conductivity.Flux.WeakFluxClassicalC1
+import Analysis.Conductivity.Fourier.TorusPeriodicDescent
 
 namespace OAI
 

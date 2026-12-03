@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
 
 /-! # Points Block Height Iso -/
 

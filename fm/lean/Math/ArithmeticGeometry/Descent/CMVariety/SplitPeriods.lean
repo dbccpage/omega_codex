@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.Rigidity
-import algebraic_geometry.complex_multiplication.DecompositionEmbeddingBasis
+import ArithmeticGeometry.Descent.CMVariety.Rigidity
+import AlgebraicGeometry.ComplexMultiplication.DecompositionEmbeddingBasis
 
 /-! # Split Periods -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coordinate.BlowupOverlap
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BlowupOverlap
 
 /-! # Overlap Outside Boundary -/
 

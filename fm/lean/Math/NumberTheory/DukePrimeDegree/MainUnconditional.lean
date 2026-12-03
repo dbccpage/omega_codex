@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.MainStarkDischarged
-import number_theory.duke_prime_degree.entropy.RegularEntropyDischarge
+import NumberTheory.DukePrimeDegree.MainStarkDischarged
+import NumberTheory.DukePrimeDegree.Entropy.RegularEntropyDischarge
 
 namespace OAI
 

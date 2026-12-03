@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorCollision
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanNonzeroOriginal
-import number_theory.ostmann.arithmetic.HistoryPairGiantCoordinates
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorCollision
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanNonzeroOriginal
+import NumberTheory.Ostmann.Arithmetic.HistoryPairGiantCoordinates
 
 namespace OAI
 

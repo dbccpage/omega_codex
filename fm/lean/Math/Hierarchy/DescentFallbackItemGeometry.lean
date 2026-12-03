@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedIssuedFallback
-import hierarchy.DescentFallbackItemSelect
+import Hierarchy.DescentPackedIssuedFallback
+import Hierarchy.DescentFallbackItemSelect
 
 namespace OAI
 /-! # Exact selection of an old item in every reached fallback cell -/

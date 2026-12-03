@@ -1,4 +1,4 @@
-import computability.rational_hitting.DenseDeterminant
+import Computability.RationalHitting.DenseDeterminant
 
 namespace OAI
 

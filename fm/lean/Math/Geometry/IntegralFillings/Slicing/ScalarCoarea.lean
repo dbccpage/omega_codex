@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.integral_fillings.slicing.CoordinateDerivative
-import geometry.integral_fillings.slicing.CoordinateIntegral
-import geometry.integral_fillings.currents.Summation
-import geometry.integral_fillings.charts.ScalarPieces
-import geometry.integral_fillings.slicing.CoordinateCoarea
+import Geometry.IntegralFillings.Slicing.CoordinateDerivative
+import Geometry.IntegralFillings.Slicing.CoordinateIntegral
+import Geometry.IntegralFillings.Currents.Summation
+import Geometry.IntegralFillings.Charts.ScalarPieces
+import Geometry.IntegralFillings.Slicing.CoordinateCoarea
 
 namespace OAI
 

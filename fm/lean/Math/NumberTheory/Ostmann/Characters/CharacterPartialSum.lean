@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.LSeries.SumCoeff
-import number_theory.ostmann.zero_density.PublishedComplexZeroDensity
+import NumberTheory.Ostmann.ZeroDensity.PublishedComplexZeroDensity
 
 namespace OAI
 

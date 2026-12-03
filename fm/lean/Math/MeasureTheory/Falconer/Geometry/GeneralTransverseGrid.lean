@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.IntegerBox
-import measure_theory.falconer.geometry.TransverseGridCoordinates
+import MeasureTheory.Falconer.Geometry.IntegerBox
+import MeasureTheory.Falconer.Geometry.TransverseGridCoordinates
 
 namespace OAI
 

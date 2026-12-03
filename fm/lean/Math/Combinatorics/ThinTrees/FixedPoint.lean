@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.SimultaneousResponse
+import Combinatorics.ThinTrees.SimultaneousResponse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.Boundary
-import algebraic_geometry.resolution.blowups.global.UniformIncidenceTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Boundary
+import AlgebraicGeometry.Resolution.Blowups.Global.UniformIncidenceTransform
 
 /-! # Incidence Control Prefix -/
 

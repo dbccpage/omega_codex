@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.tracial.TracialAutomorphisms
-import analysis.kadison_similarity.free_product.ReducedWordModel
-import analysis.kadison_similarity.free_product.TracialWordDensity
-import analysis.kadison_similarity.tracial.TracialMatrixCovariance
-import analysis.kadison_similarity.free_product.FreeProductAutomorphisms
+import Analysis.KadisonSimilarity.Tracial.TracialAutomorphisms
+import Analysis.KadisonSimilarity.FreeProduct.ReducedWordModel
+import Analysis.KadisonSimilarity.FreeProduct.TracialWordDensity
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixCovariance
+import Analysis.KadisonSimilarity.FreeProduct.FreeProductAutomorphisms
 
 namespace OAI
 

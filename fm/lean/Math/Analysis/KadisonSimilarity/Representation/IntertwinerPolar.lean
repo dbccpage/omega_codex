@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.DominatedVectorRealization
+import Analysis.KadisonSimilarity.Representation.DominatedVectorRealization
 
 namespace OAI
 

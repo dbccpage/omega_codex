@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.FourPointCaps
+import MeasureTheory.Falconer.Angular.FourPointCaps
 
 namespace OAI
 

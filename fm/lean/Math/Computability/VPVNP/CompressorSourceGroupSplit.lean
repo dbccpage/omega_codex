@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSourceGroups
+import Computability.VPVNP.CompressorSourceGroups
 
 /-! # Splitting a chronological group at a selected source row
 

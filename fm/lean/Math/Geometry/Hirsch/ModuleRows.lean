@@ -1,4 +1,4 @@
-import geometry.hirsch.Panels
+import Geometry.Hirsch.Panels
 
 noncomputable section
 

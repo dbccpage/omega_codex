@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularSource
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularSource
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite.CoverCocycles
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CoverCocycles
 
 /-! # Cover Character -/
 

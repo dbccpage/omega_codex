@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.LocalAdmissibility
-import mathematical_physics.boltzmann.compactness.RenormalizedIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.LocalAdmissibility
+import MathematicalPhysics.Boltzmann.Compactness.RenormalizedIntegrability
 
 namespace OAI
 

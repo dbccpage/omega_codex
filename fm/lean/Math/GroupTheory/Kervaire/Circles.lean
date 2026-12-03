@@ -1,4 +1,4 @@
-import group_theory.kervaire.VertexJoin
+import GroupTheory.Kervaire.VertexJoin
 
 namespace OAI
 

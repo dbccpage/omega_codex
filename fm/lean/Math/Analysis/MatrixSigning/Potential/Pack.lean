@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.Vars
-import analysis.matrix_signing.optimization.EquivSymmetricMap
-import analysis.matrix_signing.matrices.JordanCLMStrictPos
+import Analysis.MatrixSigning.Potential.Vars
+import Analysis.MatrixSigning.Optimization.EquivSymmetricMap
+import Analysis.MatrixSigning.Matrices.JordanCLMStrictPos
 
 namespace OAI
 

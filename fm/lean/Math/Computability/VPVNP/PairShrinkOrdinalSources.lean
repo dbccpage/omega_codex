@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkSiteSources
-import computability.vpvnp.PairShrinkCanonicalSite
-import computability.vpvnp.PairShrinkRoleMapActions
+import Computability.VPVNP.PairShrinkSiteSources
+import Computability.VPVNP.PairShrinkCanonicalSite
+import Computability.VPVNP.PairShrinkRoleMapActions
 
 /-!
 # The published source at a shrinking row ordinal

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.PrimitiveGauss
-import number_theory.cubic_gauss.ResiduePoisson
+import NumberTheory.CubicGauss.PrimitiveGauss
+import NumberTheory.CubicGauss.ResiduePoisson
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPrimitiveRead
-import hierarchy.DescentOrdinaryFinalCount
+import Hierarchy.DescentDatedPrimitiveRead
+import Hierarchy.DescentOrdinaryFinalCount
 
 namespace OAI
 /-! The final ordinary counter preserves the exact primitive bank required by the next numbered date. -/

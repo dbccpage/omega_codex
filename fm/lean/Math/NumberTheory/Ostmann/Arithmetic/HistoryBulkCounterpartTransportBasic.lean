@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceCounterpartValue
-import number_theory.ostmann.construction.AssignmentReinsert
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceCounterpartValue
+import NumberTheory.Ostmann.Construction.AssignmentReinsert
 
 namespace OAI
 

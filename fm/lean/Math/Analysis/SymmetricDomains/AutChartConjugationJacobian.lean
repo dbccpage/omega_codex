@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.AutFirstJetRegular
-import analysis.symmetric_domains.ProjectedChartConjugationDifferential
+import Analysis.SymmetricDomains.AutFirstJetRegular
+import Analysis.SymmetricDomains.ProjectedChartConjugationDifferential
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.FiniteMatrixProductProjections
-import analysis.kadison_kastler.TracialSequenceFactor
-import analysis.kadison_kastler.PublishedMatrixUltraproduct
-import analysis.kadison_kastler.ConcreteTraceUniqueness
+import Analysis.KadisonKastler.FiniteMatrixProductProjections
+import Analysis.KadisonKastler.TracialSequenceFactor
+import Analysis.KadisonKastler.PublishedMatrixUltraproduct
+import Analysis.KadisonKastler.ConcreteTraceUniqueness
 
 namespace OAI
 

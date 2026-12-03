@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.IncidentMatrix
-import probability.log_concave.jet_estimates.JetCongrList
+import Probability.LogConcave.TensorGraphs.IncidentMatrix
+import Probability.LogConcave.JetEstimates.JetCongrList
 
 namespace OAI
 

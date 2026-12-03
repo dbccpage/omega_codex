@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalExteriorHeaders
+import Hierarchy.DescentTerminalExteriorHeaders
 
 namespace OAI
 /-! # The active exterior header rows fit the same purchased array as the private headers -/

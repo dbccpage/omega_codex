@@ -1,6 +1,6 @@
-import three_flat.BitNetwork
-import three_flat.diagonal.TraceSlotFormat
-import three_flat.diagonal.TraceSharedOrdinal
+import ThreeFlat.BitNetwork
+import ThreeFlat.Diagonal.TraceSlotFormat
+import ThreeFlat.Diagonal.TraceSharedOrdinal
 
 namespace OAI
 /-! # Physical row ports and shared-bit ownership indices -/

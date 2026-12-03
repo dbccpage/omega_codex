@@ -1,5 +1,5 @@
-import probability.sle.geometry.PublishedFiniteBoundaryExtension
-import probability.sle.geometry.MeasurableBoundaryRestart
+import Probability.SLE.Geometry.PublishedFiniteBoundaryExtension
+import Probability.SLE.Geometry.MeasurableBoundaryRestart
 
 namespace OAI
 

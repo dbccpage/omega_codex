@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.CutoffScale
-import probability.sk_ratio.matrices.GoeMatrixQuadCoeff
-import probability.sk_ratio.matrices.GaussianRows
-import probability.sk_ratio.variational.UniformGap
+import Probability.SKRatio.FiniteChain.CutoffScale
+import Probability.SKRatio.Matrices.GoeMatrixQuadCoeff
+import Probability.SKRatio.Matrices.GaussianRows
+import Probability.SKRatio.Variational.UniformGap
 
 namespace OAI
 

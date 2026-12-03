@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.SearchContactMoments
-import probability.critical_percolation.exploration.CompileContactScoreErase
-import probability.critical_percolation.product_measure.ExposureLawSupport
+import Probability.CriticalPercolation.Exploration.SearchContactMoments
+import Probability.CriticalPercolation.Exploration.CompileContactScoreErase
+import Probability.CriticalPercolation.ProductMeasure.ExposureLawSupport
 
 namespace OAI
 

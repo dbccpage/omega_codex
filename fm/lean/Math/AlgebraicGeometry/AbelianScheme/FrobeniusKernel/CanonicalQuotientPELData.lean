@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientPolarization
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalAction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientRosatiCondition
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientPolarization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalAction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientRosatiCondition
 
 /-! # Canonical Quotient PEL Data -/
 

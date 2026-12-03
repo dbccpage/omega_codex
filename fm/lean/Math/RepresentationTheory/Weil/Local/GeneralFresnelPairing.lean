@@ -1,5 +1,5 @@
-import representation_theory.weil.local.QuadraticDiagonalData
-import representation_theory.weil.local.FresnelChangeCoordinates
+import RepresentationTheory.Weil.Local.QuadraticDiagonalData
+import RepresentationTheory.Weil.Local.FresnelChangeCoordinates
 
 /-! # General Fresnel Pairing -/
 

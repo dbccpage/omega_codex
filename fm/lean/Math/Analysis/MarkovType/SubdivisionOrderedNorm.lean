@@ -1,7 +1,7 @@
-import analysis.markov_type.SubdivisionSameSign
-import analysis.markov_type.SubdivisionMergeCoordinates
-import analysis.markov_type.SubdivisionNearIsometry
-import analysis.markov_type.CoordinateFactorization
+import Analysis.MarkovType.SubdivisionSameSign
+import Analysis.MarkovType.SubdivisionMergeCoordinates
+import Analysis.MarkovType.SubdivisionNearIsometry
+import Analysis.MarkovType.CoordinateFactorization
 
 namespace OAI
 

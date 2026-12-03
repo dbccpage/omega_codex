@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-import number_theory.pi_exponent.local_algebra.LocalizationQuotientParameters
+import NumberTheory.PiExponent.LocalAlgebra.LocalizationQuotientParameters
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.collisions.IteratedInsertion
-import analysis.hard_sphere.collisions.IntegrableCompInsertNth
-import analysis.hard_sphere.geometry.ScalarPartitionIms
+import Analysis.HardSphere.Collisions.IteratedInsertion
+import Analysis.HardSphere.Collisions.IntegrableCompInsertNth
+import Analysis.HardSphere.Geometry.ScalarPartitionIms
 
 namespace OAI
 

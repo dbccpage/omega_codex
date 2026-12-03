@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.Finset.Image
-import number_theory.ostmann.quadratic.QuadraticKernelSeparation
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelSeparation
 
 namespace OAI
 

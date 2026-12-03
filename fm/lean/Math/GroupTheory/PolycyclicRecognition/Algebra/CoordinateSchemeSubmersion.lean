@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateSchemeBasis
-import group_theory.polycyclic_recognition.analysis.CompactSubmersionFamily
-import group_theory.polycyclic_recognition.geometry.NormalizedExponentialLaws
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateSchemeBasis
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSubmersionFamily
+import GroupTheory.PolycyclicRecognition.Geometry.NormalizedExponentialLaws
 import Mathlib.Analysis.Calculus.Deriv.Prod
 
 namespace OAI

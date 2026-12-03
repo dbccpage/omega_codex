@@ -1,5 +1,5 @@
-import analysis.pde.variational.ScaledEquation
-import analysis.pde.weak.elliptic.Product
+import Analysis.PDE.Variational.ScaledEquation
+import Analysis.PDE.Weak.Elliptic.Product
 
 open Set _root_.MeasureTheory InnerProductSpace Filter
 open scoped ContDiff

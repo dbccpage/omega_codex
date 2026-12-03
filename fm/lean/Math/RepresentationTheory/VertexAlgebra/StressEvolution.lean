@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.SymmetricWeakCommute
+import RepresentationTheory.VertexAlgebra.SymmetricWeakCommute
 
 namespace OAI
 

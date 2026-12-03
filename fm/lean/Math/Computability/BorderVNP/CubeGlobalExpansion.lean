@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCubeNetwork
+import Computability.BorderVNP.DiagonalCubeNetwork
 
 /-! # Simultaneous replacement of antipodal packets
 

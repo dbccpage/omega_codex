@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.Span
+import Combinatorics.MatchingCount.Sampling.Span
 
 namespace OAI
 

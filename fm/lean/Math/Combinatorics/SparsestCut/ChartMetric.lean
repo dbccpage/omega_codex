@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.TriangleRepair
+import Combinatorics.SparsestCut.TriangleRepair
 
 namespace OAI
 

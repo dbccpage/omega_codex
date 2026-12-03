@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.analytic.De
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
 import Mathlib.Algebra.Homology.CochainComplexPlus
 
 /-! # Complex Support -/

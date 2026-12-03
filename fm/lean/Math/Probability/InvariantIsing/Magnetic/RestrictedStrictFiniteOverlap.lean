@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityStrictFiniteSpin
-import probability.invariant_ising.magnetic.RestrictedFiniteModelDepth
-import probability.invariant_ising.fields.PriorLabeledOverlapObservable
+import Probability.InvariantIsing.Cavity.CavityStrictFiniteSpin
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteModelDepth
+import Probability.InvariantIsing.Fields.PriorLabeledOverlapObservable
 
 namespace OAI
 

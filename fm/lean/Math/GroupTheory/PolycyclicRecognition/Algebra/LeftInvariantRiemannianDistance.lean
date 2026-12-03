@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.LeftInvariantRiemannianLength
-import group_theory.polycyclic_recognition.analysis.ConnectedEMetric
+import GroupTheory.PolycyclicRecognition.Algebra.LeftInvariantRiemannianLength
+import GroupTheory.PolycyclicRecognition.Analysis.ConnectedEMetric
 import Mathlib.Topology.MetricSpace.IsometricSMul
 
 namespace OAI

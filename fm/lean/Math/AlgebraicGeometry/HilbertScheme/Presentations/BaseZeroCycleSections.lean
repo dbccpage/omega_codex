@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroCycleCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.ModuleProductElements
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroCycleCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleProductElements
 
 /-! # Base Zero Cycle Sections -/
 

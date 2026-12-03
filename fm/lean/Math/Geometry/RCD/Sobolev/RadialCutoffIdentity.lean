@@ -1,5 +1,5 @@
-import geometry.rcd.metric.InwardDistance
-import geometry.rcd.coordinates.VolumeProfileRegularity
+import Geometry.RCD.Metric.InwardDistance
+import Geometry.RCD.Coordinates.VolumeProfileRegularity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalInputFee
-import hierarchy.DescentNamedRegisteredSuffix
-import hierarchy.DescentDatePopulation
-import hierarchy.DescentRetainedMovementBits
+import Hierarchy.DescentPhysicalInputFee
+import Hierarchy.DescentNamedRegisteredSuffix
+import Hierarchy.DescentDatePopulation
+import Hierarchy.DescentRetainedMovementBits
 
 namespace OAI
 /-! # The two true argument-entry input fees on the original selected calendar -/

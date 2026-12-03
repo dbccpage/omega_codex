@@ -1,4 +1,4 @@
-import probability.projection_moments.Streaming
+import Probability.ProjectionMoments.Streaming
 
 namespace OAI
 

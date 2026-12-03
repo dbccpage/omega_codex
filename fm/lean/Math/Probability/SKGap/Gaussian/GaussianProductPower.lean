@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianProductIntegral
-import probability.sk_gap.matrix.MatrixSeminorm
+import Probability.SKGap.Gaussian.GaussianProductIntegral
+import Probability.SKGap.Matrix.MatrixSeminorm
 
 namespace OAI
 

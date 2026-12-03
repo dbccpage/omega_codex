@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.FockComparison
+import Analysis.Laughlin.ThreeBody.FockComparison
 
 namespace OAI
 

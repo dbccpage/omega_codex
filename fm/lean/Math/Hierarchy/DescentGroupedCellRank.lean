@@ -1,5 +1,5 @@
-import hierarchy.DescentGroupedMeasuredPaint
-import hierarchy.DescentMeasuredCellRank
+import Hierarchy.DescentGroupedMeasuredPaint
+import Hierarchy.DescentMeasuredCellRank
 
 namespace OAI
 /-! # The relative winning-cell ordinal of each old site using a shared host roster -/

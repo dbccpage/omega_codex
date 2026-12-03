@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.CoupledConeLink
-import geometry.perimeter.regularity.ConeLinkSupport
+import Geometry.Perimeter.Regularity.CoupledConeLink
+import Geometry.Perimeter.Regularity.ConeLinkSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.GeneratedDegreeRelations
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneratedDegreeRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedIdeal
 
 /-! # Generated Ideal Reconstruction -/
 

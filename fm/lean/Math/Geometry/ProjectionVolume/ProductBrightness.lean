@@ -1,7 +1,7 @@
-import geometry.projection_volume.ProductNormals
-import geometry.projection_volume.ProductCoefficients
-import geometry.projection_volume.ProductFacetAreaValues
-import geometry.projection_volume.ProjectionJacobian
+import Geometry.ProjectionVolume.ProductNormals
+import Geometry.ProjectionVolume.ProductCoefficients
+import Geometry.ProjectionVolume.ProductFacetAreaValues
+import Geometry.ProjectionVolume.ProjectionJacobian
 
 namespace OAI
 

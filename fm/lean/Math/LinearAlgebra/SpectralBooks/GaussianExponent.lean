@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.DualExponent
-import linear_algebra.spectral_books.Flattening
-import linear_algebra.spectral_books.GaussianTest
+import LinearAlgebra.SpectralBooks.DualExponent
+import LinearAlgebra.SpectralBooks.Flattening
+import LinearAlgebra.SpectralBooks.GaussianTest
 
 /-! # The Gaussian rectangular bound on arithmetic exponents -/
 

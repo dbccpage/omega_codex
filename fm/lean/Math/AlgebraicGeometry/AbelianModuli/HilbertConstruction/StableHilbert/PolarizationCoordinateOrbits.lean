@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationMarkedPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroGraphPowerSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.MarkedOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationMarkedPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroGraphPowerSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.MarkedOrbits
 
 /-! # Polarization Coordinate Orbits -/
 

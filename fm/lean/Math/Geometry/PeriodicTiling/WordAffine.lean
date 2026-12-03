@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.WordAffineAlgebra
-import geometry.periodic_tiling.WordAffineCount
-import geometry.periodic_tiling.WordAffineGeometry
+import Geometry.PeriodicTiling.WordAffineAlgebra
+import Geometry.PeriodicTiling.WordAffineCount
+import Geometry.PeriodicTiling.WordAffineGeometry
 import Mathlib.Tactic.Push
 
 namespace OAI

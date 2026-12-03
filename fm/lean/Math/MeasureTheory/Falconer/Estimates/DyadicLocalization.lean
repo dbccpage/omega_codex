@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.DyadicFailedTests
-import measure_theory.falconer.angular.IneligibleCapTerms
-import measure_theory.falconer.estimates.LocalizationSum
+import MeasureTheory.Falconer.Estimates.DyadicFailedTests
+import MeasureTheory.Falconer.Angular.IneligibleCapTerms
+import MeasureTheory.Falconer.Estimates.LocalizationSum
 
 namespace OAI
 

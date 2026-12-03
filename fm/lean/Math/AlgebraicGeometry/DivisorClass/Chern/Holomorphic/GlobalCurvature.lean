@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CurvatureOverlap
-import analysis.differential_forms.manifold.ManifoldSheaf
-import analysis.differential_forms.manifold.CovectorAction
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CurvatureOverlap
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
+import Analysis.DifferentialForms.Manifold.CovectorAction
 
 /-! # Global Curvature -/
 

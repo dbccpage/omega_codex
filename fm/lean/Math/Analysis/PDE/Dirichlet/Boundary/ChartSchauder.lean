@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.boundary.ChartData
-import analysis.pde.dirichlet.ChartForcing
-import analysis.pde.schauder.calculus.boundary.DriftJet
-import analysis.pde.dirichlet.periodic.chart.LocalizationUniform
+import Analysis.PDE.Dirichlet.Boundary.ChartData
+import Analysis.PDE.Dirichlet.ChartForcing
+import Analysis.PDE.Schauder.Calculus.Boundary.DriftJet
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationUniform
 
 open Set Metric InnerProductSpace Filter
 open scoped Topology Matrix.Norms.Elementwise

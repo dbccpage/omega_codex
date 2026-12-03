@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveVirtualPairContinuation
-import computability.vpvnp.PairSimulationLeafBootClock
-import computability.vpvnp.PairSimulationLeafImageHandler
-import computability.vpvnp.PairSimulationNominationAssembly
+import Computability.VPVNP.LiveVirtualPairContinuation
+import Computability.VPVNP.PairSimulationLeafBootClock
+import Computability.VPVNP.PairSimulationLeafImageHandler
+import Computability.VPVNP.PairSimulationNominationAssembly
 
 /-! # Resource bounds for the native leaves of a virtual pair -/
 

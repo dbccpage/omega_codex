@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.FirstPriorityParents
-import number_theory.dirichlet_l.descent.PrincipalSelectorMass
+import NumberTheory.DirichletL.Inversion.FirstPriorityParents
+import NumberTheory.DirichletL.Descent.PrincipalSelectorMass
 
 namespace OAI
 

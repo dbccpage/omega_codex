@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockSplitSteps
+import Probability.SKFluctuations.ClockSplitSteps
 
 namespace OAI
 

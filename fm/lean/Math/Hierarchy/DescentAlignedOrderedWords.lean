@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseWordOrder
+import Hierarchy.DescentSparseWordOrder
 
 namespace OAI
 /-! # Aligned intervals in the chronological concatenation of whole cable widths -/

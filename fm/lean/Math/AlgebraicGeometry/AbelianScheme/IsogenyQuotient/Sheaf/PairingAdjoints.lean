@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SheafPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingRestriction
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBlocks
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SheafPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingRestriction
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBlocks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
 
 /-! # Pairing Adjoints -/
 

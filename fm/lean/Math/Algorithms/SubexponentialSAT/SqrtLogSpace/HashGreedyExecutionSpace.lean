@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyExecution
 
 /-! Prefix storage for the actual candidate attempt. The full marked-query
 runtime never appears in this bound: the marked queries supply an independent

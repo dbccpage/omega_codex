@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeCokernel
 import Mathlib.RingTheory.Noetherian.Basic
 import Mathlib.RingTheory.LocalRing.Module
 

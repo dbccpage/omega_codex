@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayPairPack
+import Computability.VPVNP.MacaulayPairPack
 
 /-! # Returning the powered-row equality flag on the caller's physical ports -/
 

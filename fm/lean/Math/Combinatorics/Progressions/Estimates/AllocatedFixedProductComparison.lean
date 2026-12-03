@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedPositiveSpatialComparison
+import Combinatorics.Progressions.Geometry.AllocatedPositiveSpatialComparison
 
 namespace OAI
 

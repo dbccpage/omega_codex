@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.probability.Marking
-import combinatorics.matching_count.machines.TreeWeightTable
+import Combinatorics.MatchingCount.Probability.Marking
+import Combinatorics.MatchingCount.Machines.TreeWeightTable
 
 namespace OAI
 

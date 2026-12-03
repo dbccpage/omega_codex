@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanGroupConjugation
-import group_theory.polycyclic_recognition.geometry.RootRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.RootRepresentation
 
 namespace OAI
 

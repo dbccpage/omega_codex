@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.MixedPeriodicBounds
+import Geometry.SurfaceImmersion.Primitive.MixedPeriodicBounds
 
 namespace OAI
 

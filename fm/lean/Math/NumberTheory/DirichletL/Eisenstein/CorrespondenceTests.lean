@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.InverseCorrespondence
+import NumberTheory.DirichletL.Eisenstein.InverseCorrespondence
 
 namespace OAI
 

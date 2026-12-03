@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.TriangleSquare
+import Geometry.HyperbolicGroups.TriangleSquare
 
 namespace OAI
 

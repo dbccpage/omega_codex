@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.EntropyMeanComparison
-import probability.invariant_ising.fields.FieldPairProductLaw
+import Probability.InvariantIsing.Pressure.EntropyMeanComparison
+import Probability.InvariantIsing.Fields.FieldPairProductLaw
 
 namespace OAI
 

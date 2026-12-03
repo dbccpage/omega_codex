@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.IndexedAssemblyComparison
-import algebra.finitistic.bar.SignedBlockExplicit
+import Algebra.Finitistic.Bar.IndexedAssemblyComparison
+import Algebra.Finitistic.Bar.SignedBlockExplicit
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

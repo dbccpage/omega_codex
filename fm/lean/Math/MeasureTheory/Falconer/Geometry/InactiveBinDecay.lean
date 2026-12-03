@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.InactiveBinIntegral
-import measure_theory.falconer.geometry.InactiveBinScales
+import MeasureTheory.Falconer.Measures.InactiveBinIntegral
+import MeasureTheory.Falconer.Geometry.InactiveBinScales
 
 namespace OAI
 

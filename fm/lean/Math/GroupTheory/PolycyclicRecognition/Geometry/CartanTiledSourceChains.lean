@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanTiledSourceCell
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledSourceCell
 
 namespace OAI
 

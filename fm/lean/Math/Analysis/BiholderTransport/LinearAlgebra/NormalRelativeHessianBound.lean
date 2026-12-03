@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.NormLower
-import analysis.biholder_transport.linear_algebra.ActualRelativeHessianBound
-import analysis.biholder_transport.coordinates.CoordinateTrueLog
+import Analysis.BiholderTransport.Regularity.NormLower
+import Analysis.BiholderTransport.LinearAlgebra.ActualRelativeHessianBound
+import Analysis.BiholderTransport.Coordinates.CoordinateTrueLog
 
 namespace OAI
 

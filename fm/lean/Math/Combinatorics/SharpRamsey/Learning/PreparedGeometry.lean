@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.PreparedDecoder
-import combinatorics.sharp_ramsey.learning.PreparedVariance
+import Combinatorics.SharpRamsey.Learning.PreparedDecoder
+import Combinatorics.SharpRamsey.Learning.PreparedVariance
 
 namespace OAI
 

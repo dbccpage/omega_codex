@@ -1,10 +1,10 @@
-import algebraic_geometry.isogenies.neighbor_counting.FixedKernelCriterion
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointActiveCriteria
-import algebraic_geometry.isogenies.neighbor_counting.CoordinatePresentationFactorTransport
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FactorSquares
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointKernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.geometric.SourceAction
-import algebraic_geometry.isogenies.neighbor_counting.SpecialKernelPresentations
+import AlgebraicGeometry.Isogenies.NeighborCounting.FixedKernelCriterion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointActiveCriteria
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinatePresentationFactorTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FactorSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.SourceAction
+import AlgebraicGeometry.Isogenies.NeighborCounting.SpecialKernelPresentations
 
 /-! # Point Coordinate Criteria -/
 

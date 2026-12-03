@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RadialPerturbation
-import geometry.taming_compatibility.elliptic.HermitianDerivativeNorms
+import Geometry.TamingCompatibility.Functional.RadialPerturbation
+import Geometry.TamingCompatibility.Elliptic.HermitianDerivativeNorms
 
 namespace OAI
 

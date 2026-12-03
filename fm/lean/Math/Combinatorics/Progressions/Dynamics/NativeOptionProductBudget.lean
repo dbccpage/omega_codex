@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.NativeProductOrbitMetric
+import Combinatorics.Progressions.Geometry.NativeProductOrbitMetric
 
 namespace OAI
 

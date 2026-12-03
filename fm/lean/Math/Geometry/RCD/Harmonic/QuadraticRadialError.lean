@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.QuadraticUniformBounds
+import Geometry.RCD.Harmonic.QuadraticUniformBounds
 
 namespace OAI
 

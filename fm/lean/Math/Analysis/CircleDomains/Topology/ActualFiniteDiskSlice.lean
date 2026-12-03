@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.FiniteDiskSlicePayment
-import analysis.circle_domains.rigidity.AxialSlicesFromTrace
+import Analysis.CircleDomains.Modulus.FiniteDiskSlicePayment
+import Analysis.CircleDomains.Rigidity.AxialSlicesFromTrace
 
 namespace OAI
 

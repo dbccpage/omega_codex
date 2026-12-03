@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMountedBirth
+import Hierarchy.DescentOrdinaryMountedBirth
 
 namespace OAI
 /-! # Material source words at every reference in the dated ordinary directory -/

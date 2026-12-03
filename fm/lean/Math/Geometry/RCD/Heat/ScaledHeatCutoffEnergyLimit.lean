@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ScaledHeatCutoffEnergy
+import Geometry.RCD.Heat.ScaledHeatCutoffEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceSelectedFarBound
-import analysis.lipschitz_hilbert.trees.SourceSelectedQuadratic
+import Analysis.LipschitzHilbert.Geometry.SourceSelectedFarBound
+import Analysis.LipschitzHilbert.Trees.SourceSelectedQuadratic
 
 namespace OAI
 

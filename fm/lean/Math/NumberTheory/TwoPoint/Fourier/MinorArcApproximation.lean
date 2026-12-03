@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcBilinearSieve
+import NumberTheory.TwoPoint.Fourier.MinorArcBilinearSieve
 import Mathlib.NumberTheory.DiophantineApproximation.Basic
 
 namespace OAI

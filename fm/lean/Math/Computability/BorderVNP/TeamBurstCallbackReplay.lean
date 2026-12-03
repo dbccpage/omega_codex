@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamBurstCallback
-import computability.border_vnp.TeamBurstProbeReplay
+import Computability.BorderVNP.TeamBurstCallback
+import Computability.BorderVNP.TeamBurstProbeReplay
 
 /-! # Chronological path replay through the complete burst callback
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.FormsScalarOpenMap
-import number_theory.padic_hodge.geometric_comparison.section.GeometricRestriction
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarHomExt
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.FormsScalarOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Section.GeometricRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarHomExt
 
 /-! # Forms Scalar Open Naturality -/
 

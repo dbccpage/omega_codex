@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesBasic
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesBasic
 
 namespace OAI
 

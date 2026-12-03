@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.HistoryLayout
+import Computability.MultitapeWeakETH.HistoryLayout
 
 /-! # Reading recursive child ordinals and role words directly from a terminal log -/
 

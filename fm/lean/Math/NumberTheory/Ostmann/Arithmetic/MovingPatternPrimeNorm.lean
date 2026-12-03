@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeBulk
-import number_theory.ostmann.arithmetic.MovingSpectatorCost
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeBulk
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCost
 
 namespace OAI
 

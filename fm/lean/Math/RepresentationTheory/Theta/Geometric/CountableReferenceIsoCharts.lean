@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.IsoLabels
-import representation_theory.theta.geometric.CountableKernelCharts
+import RepresentationTheory.Theta.Geometric.Reference.IsoLabels
+import RepresentationTheory.Theta.Geometric.CountableKernelCharts
 
 /-! # Countable Reference Iso Charts -/
 

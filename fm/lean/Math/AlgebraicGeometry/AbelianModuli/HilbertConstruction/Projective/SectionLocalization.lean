@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.RatioSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.RatioSections
 
 /-! # Section Localization -/
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularPrimeTailHeckeMean
-import number_theory.cubic_moment.estimates.PrimeTailWindow
-import number_theory.cubic_moment.estimates.BilinearHeightTail
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnvelope
+import NumberTheory.CubicMoment.Angular.AngularPrimeTailHeckeMean
+import NumberTheory.CubicMoment.Estimates.PrimeTailWindow
+import NumberTheory.CubicMoment.Estimates.BilinearHeightTail
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnvelope
 
 namespace OAI
 

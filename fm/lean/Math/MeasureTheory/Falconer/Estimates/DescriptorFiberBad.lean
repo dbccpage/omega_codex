@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.DescriptorMaskExceptional
-import measure_theory.falconer.measures.ClassSupport
-import measure_theory.falconer.radial.RadialSphereLaw
+import MeasureTheory.Falconer.Estimates.DescriptorMaskExceptional
+import MeasureTheory.Falconer.Measures.ClassSupport
+import MeasureTheory.Falconer.Radial.RadialSphereLaw
 
 namespace OAI
 

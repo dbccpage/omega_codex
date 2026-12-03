@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTPrimeBands
+import NumberTheory.TwoPointCorrelations.MRTPrimeBands
 
 namespace OAI
 

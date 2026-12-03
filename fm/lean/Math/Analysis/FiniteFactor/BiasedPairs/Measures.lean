@@ -1,7 +1,7 @@
-import analysis.finite_factor.crossed_product.StageCoupling
-import analysis.finite_factor.orbit_sampling.TorusMarginals
-import analysis.finite_factor.coupling.Order
-import analysis.finite_factor.coupling.VectorBayes
+import Analysis.FiniteFactor.CrossedProduct.StageCoupling
+import Analysis.FiniteFactor.OrbitSampling.TorusMarginals
+import Analysis.FiniteFactor.Coupling.Order
+import Analysis.FiniteFactor.Coupling.VectorBayes
 
 namespace OAI
 

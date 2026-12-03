@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.StatesFeedback
-import optimization.linear_programming.price_game.QueryWire
-import optimization.linear_programming.price_game.ComputationIO
+import Optimization.LinearProgramming.PriceGame.StatesFeedback
+import Optimization.LinearProgramming.PriceGame.QueryWire
+import Optimization.LinearProgramming.PriceGame.ComputationIO
 
 /-! The complete wire cost of each feedback vector, including branch-dependent free labels. -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TerminalLaw
-import combinatorics.triangle_removal.probability.FiniteMean
+import Combinatorics.TriangleRemoval.Process.TerminalLaw
+import Combinatorics.TriangleRemoval.Probability.FiniteMean
 
 namespace OAI
 

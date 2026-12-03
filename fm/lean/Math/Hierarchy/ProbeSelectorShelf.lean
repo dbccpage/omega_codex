@@ -1,5 +1,5 @@
-import hierarchy.ProbeVariableHistogram
-import hierarchy.ProbeVariableUnary
+import Hierarchy.ProbeVariableHistogram
+import Hierarchy.ProbeVariableUnary
 
 namespace OAI
 /-! # A fixed selector controller with external binary histogram fields -/

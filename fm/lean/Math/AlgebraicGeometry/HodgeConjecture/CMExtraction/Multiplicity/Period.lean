@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Multiplicity
-import number_theory.arithmetic_groups.Diagonal
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Multiplicity
+import NumberTheory.ArithmeticGroups.Diagonal
 
 /-! # Period -/
 

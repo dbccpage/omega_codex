@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.Basic
+import NumberTheory.JointDickman.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

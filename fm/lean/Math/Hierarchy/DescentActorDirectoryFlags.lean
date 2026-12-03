@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # One live reset-directory flag per static rack, including isolated actors -/

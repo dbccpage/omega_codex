@@ -1,5 +1,5 @@
-import hierarchy.ProbeChainBall
-import hierarchy.ProbePayload
+import Hierarchy.ProbeChainBall
+import Hierarchy.ProbePayload
 
 namespace OAI
 /-! # Distinct physical roots of marked chains and exceptional local-price tests -/

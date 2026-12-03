@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.WeightedJetExpressions
-import geometry.surface_immersion.correction.JetPolynomialVector
+import Geometry.SurfaceImmersion.Correction.WeightedJetExpressions
+import Geometry.SurfaceImmersion.Correction.JetPolynomialVector
 
 namespace OAI
 

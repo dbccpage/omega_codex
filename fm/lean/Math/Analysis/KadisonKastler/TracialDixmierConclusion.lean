@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteTracialAveraging
+import Analysis.KadisonKastler.FiniteTracialAveraging
 
 namespace OAI
 

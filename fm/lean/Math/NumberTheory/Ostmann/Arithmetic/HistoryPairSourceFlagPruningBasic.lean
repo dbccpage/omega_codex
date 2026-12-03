@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsFinite
 
 namespace OAI
 

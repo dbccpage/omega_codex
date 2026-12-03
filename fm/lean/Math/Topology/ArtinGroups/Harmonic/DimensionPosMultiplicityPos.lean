@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.UnfoldedCartanSymm
-import topology.artin_groups.harmonic.DimensionNonneg
-import topology.artin_groups.harmonic.FusionSignedPacketExterior
+import Topology.ArtinGroups.Complexes.UnfoldedCartanSymm
+import Topology.ArtinGroups.Harmonic.DimensionNonneg
+import Topology.ArtinGroups.Harmonic.FusionSignedPacketExterior
 
 namespace OAI
 

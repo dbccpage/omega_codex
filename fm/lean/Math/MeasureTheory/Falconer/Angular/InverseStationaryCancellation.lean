@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.InverseStationaryOperators
+import MeasureTheory.Falconer.Angular.InverseStationaryOperators
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

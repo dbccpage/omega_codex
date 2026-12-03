@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszDistanceCutoff
+import NumberTheory.TwoPointCorrelations.HalaszDistanceCutoff
 
 namespace OAI
 

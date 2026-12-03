@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GridNear
-import analysis.hard_sphere.geometry.AddedSites
+import Analysis.HardSphere.Geometry.GridNear
+import Analysis.HardSphere.Geometry.AddedSites
 
 namespace OAI
 

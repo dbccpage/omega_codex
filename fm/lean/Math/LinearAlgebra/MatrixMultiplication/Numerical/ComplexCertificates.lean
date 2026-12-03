@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.numerical.ComplexCertificatesLog
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexCertificatesLog
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

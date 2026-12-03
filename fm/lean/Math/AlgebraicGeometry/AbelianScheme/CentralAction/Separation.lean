@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.CentralRepresentatives
-import algebraic_geometry.abelian_scheme.central_action.Hecke
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralCartan
+import AlgebraicGeometry.AbelianScheme.CentralAction.CentralRepresentatives
+import AlgebraicGeometry.AbelianScheme.CentralAction.Hecke
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralCartan
 
 /-! # Separation -/
 

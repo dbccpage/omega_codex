@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.BinaryFormulaLemmas
-import computability.perfect_completeness.machines.BinaryNameMachine
-import computability.perfect_completeness.machines.BinaryOccurrenceRename
-import computability.perfect_completeness.Model
+import Computability.PerfectCompleteness.Machines.BinaryFormulaLemmas
+import Computability.PerfectCompleteness.Machines.BinaryNameMachine
+import Computability.PerfectCompleteness.Machines.BinaryOccurrenceRename
+import Computability.PerfectCompleteness.Model
 
 namespace OAI
 

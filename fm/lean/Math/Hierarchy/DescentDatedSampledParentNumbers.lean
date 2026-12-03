@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSampledOperandValues
-import hierarchy.DescentDatedSampledMaterialValues
-import hierarchy.DescentDatedOperandPhysicalRead
-import hierarchy.DescentDatedTicketDigit
+import Hierarchy.DescentDatedSampledOperandValues
+import Hierarchy.DescentDatedSampledMaterialValues
+import Hierarchy.DescentDatedOperandPhysicalRead
+import Hierarchy.DescentDatedTicketDigit
 
 namespace OAI
 /-! # The two actual signed parent digits at the operand reader's new packing -/

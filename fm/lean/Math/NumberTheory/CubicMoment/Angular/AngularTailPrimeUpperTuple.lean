@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularTailPrimeTailGeometry
-import number_theory.cubic_moment.angular.AngularTailPrimeUpperGroupBound
-import number_theory.cubic_moment.estimates.UpperHeightSuffix
+import NumberTheory.CubicMoment.Angular.AngularTailPrimeTailGeometry
+import NumberTheory.CubicMoment.Angular.AngularTailPrimeUpperGroupBound
+import NumberTheory.CubicMoment.Estimates.UpperHeightSuffix
 
 namespace OAI
 

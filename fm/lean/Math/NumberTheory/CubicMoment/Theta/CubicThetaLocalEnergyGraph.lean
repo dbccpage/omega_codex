@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaLocalEnergyJet
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalEnergyJet
 
 namespace OAI
 

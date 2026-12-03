@@ -1,5 +1,5 @@
-import measure_theory.compact_factors.AlgebraModels
-import measure_theory.compact_factors.Stationary
+import MeasureTheory.CompactFactors.AlgebraModels
+import MeasureTheory.CompactFactors.Stationary
 
 namespace OAI
 

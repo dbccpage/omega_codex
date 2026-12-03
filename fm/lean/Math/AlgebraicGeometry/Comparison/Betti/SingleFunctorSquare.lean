@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.derived.ComplexSquare
+import AlgebraicGeometry.Comparison.Betti.Derived.ComplexSquare
 
 /-! # Single Functor Square -/
 

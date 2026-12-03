@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.DiskAutomorphism
-import analysis.crouzeix.Hurwitz
+import Analysis.Crouzeix.DiskAutomorphism
+import Analysis.Crouzeix.Hurwitz
 
 namespace OAI
 

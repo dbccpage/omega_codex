@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.DivisorPolarization
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.DividedPolarizationSymmetry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.DivisorPolarization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.DividedPolarizationSymmetry
 
 /-! # Divisor Polarization -/
 

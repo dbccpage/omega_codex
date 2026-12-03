@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkRadialIdentity
+import Probability.Perceptron.Cavity.BulkRadialIdentity
 
 namespace OAI
 

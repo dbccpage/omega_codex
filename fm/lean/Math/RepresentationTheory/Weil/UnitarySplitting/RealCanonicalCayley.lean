@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.RealCayleyLift
-import representation_theory.weil.unitary_splitting.RealCayleyComposition
-import representation_theory.weil.unitary_splitting.PositiveCommutation
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyLift
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyComposition
+import RepresentationTheory.Weil.UnitarySplitting.PositiveCommutation
 
 /-! # Real Canonical Cayley -/
 

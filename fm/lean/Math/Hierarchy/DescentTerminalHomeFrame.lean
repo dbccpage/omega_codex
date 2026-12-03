@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHomeAny
-import hierarchy.DescentTerminalHomeAllocation
+import Hierarchy.DescentTerminalHomeAny
+import Hierarchy.DescentTerminalHomeAllocation
 
 namespace OAI
 /-! # Write support of the physical home counter on arbitrary input, including malformed shifts -/

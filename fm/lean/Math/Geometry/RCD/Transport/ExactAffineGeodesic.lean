@@ -1,4 +1,4 @@
-import geometry.rcd.transport.NearbyAffineGeodesic
+import Geometry.RCD.Transport.NearbyAffineGeodesic
 
 namespace OAI
 

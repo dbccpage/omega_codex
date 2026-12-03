@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.WindowDeletionCount
-import combinatorics.ramsey_five.marking.GoodWindowVariation
-import combinatorics.ramsey_five.entropy.GoodIndexThreshold
+import Combinatorics.RamseyFive.Marking.WindowDeletionCount
+import Combinatorics.RamseyFive.Marking.GoodWindowVariation
+import Combinatorics.RamseyFive.Entropy.GoodIndexThreshold
 
 namespace OAI
 

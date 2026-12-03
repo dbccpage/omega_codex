@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Scalar
+import Computability.IntegerMultiplication.Net.Scalar
 
 namespace OAI
 namespace Computability

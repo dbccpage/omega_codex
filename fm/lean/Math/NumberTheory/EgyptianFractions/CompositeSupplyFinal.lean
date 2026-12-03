@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.CompositeBadDensityBound
-import number_theory.egyptian_fractions.EightProductRationalSupply
-import number_theory.egyptian_fractions.CubeFreeSupplyFromExceptions
-import number_theory.egyptian_fractions.CompositeMarkedReduction
+import NumberTheory.EgyptianFractions.CompositeBadDensityBound
+import NumberTheory.EgyptianFractions.EightProductRationalSupply
+import NumberTheory.EgyptianFractions.CubeFreeSupplyFromExceptions
+import NumberTheory.EgyptianFractions.CompositeMarkedReduction
 
 namespace OAI
 noncomputable section

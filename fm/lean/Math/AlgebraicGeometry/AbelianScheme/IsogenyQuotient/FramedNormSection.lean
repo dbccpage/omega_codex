@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.SchemeNorm
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.PowerNumerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineAnnihilation
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.BaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeNorm
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.PowerNumerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.BaseChange
 
 /-! # Framed Norm Section -/
 

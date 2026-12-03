@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Measure
-import analysis.pde.concentration.SpatialLatticeCell
-import analysis.pde.concentration.CellBoundary
+import Analysis.PDE.Concentration.Packet.Measure
+import Analysis.PDE.Concentration.SpatialLatticeCell
+import Analysis.PDE.Concentration.CellBoundary
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

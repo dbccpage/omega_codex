@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.RestoreCorrection
-import number_theory.dirichlet_l.prime_rows.CentralNormalized
-import number_theory.dirichlet_l.prime_rows.CentralRamified
+import NumberTheory.DirichletL.PrimeRows.RestoreCorrection
+import NumberTheory.DirichletL.PrimeRows.CentralNormalized
+import NumberTheory.DirichletL.PrimeRows.CentralRamified
 
 namespace OAI
 

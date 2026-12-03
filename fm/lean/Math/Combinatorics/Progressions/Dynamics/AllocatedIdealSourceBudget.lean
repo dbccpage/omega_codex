@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedSourceNormalization
-import combinatorics.progressions.polynomial.AllocatedIdealScalePolynomial
+import Combinatorics.Progressions.Estimates.AllocatedSourceNormalization
+import Combinatorics.Progressions.Polynomial.AllocatedIdealScalePolynomial
 
 namespace OAI
 

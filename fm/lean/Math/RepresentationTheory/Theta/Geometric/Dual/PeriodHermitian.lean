@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.DualQuotient
+import RepresentationTheory.Theta.Geometric.Period.DualQuotient
 
 /-! # Period Hermitian -/
 

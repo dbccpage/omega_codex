@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GridActivePenalty
+import Analysis.HardSphere.Geometry.GridActivePenalty
 
 namespace OAI
 

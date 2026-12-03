@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedScatterShape
-import computability.border_vnp.CubeScatterPacketInverse
+import Computability.BorderVNP.CubeISAOwnedScatterShape
+import Computability.BorderVNP.CubeScatterPacketInverse
 
 /-! # Native callback scattering one selected packet in the owned-row traversal -/
 

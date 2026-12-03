@@ -1,5 +1,5 @@
-import algebra.formal_group.honda.NilpotentTower
-import algebra.formal_group.honda.Transport
+import Algebra.FormalGroup.Honda.NilpotentTower
+import Algebra.FormalGroup.Honda.Transport
 
 namespace OAI
 

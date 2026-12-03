@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.RankPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.RankPoints
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Rank Closed Points -/

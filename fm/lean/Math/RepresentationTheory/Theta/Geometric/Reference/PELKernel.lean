@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.PELFiniteMatrix
-import representation_theory.theta.geometric.EmbeddingSpan
+import RepresentationTheory.Theta.Geometric.Reference.PELFiniteMatrix
+import RepresentationTheory.Theta.Geometric.EmbeddingSpan
 
 /-! # PEL Kernel -/
 

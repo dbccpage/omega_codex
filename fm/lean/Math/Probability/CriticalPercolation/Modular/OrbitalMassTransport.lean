@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.GraphModular
-import probability.critical_percolation.graph_geometry.OrbitRepresentatives
+import Probability.CriticalPercolation.Modular.GraphModular
+import Probability.CriticalPercolation.GraphGeometry.OrbitRepresentatives
 
 namespace OAI
 

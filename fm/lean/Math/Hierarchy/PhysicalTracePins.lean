@@ -1,6 +1,6 @@
-import hierarchy.TraceDistribution
-import hierarchy.PhysicalTracePlan
-import three_flat.diagonal.PhysicalBlockTreeSize
+import Hierarchy.TraceDistribution
+import Hierarchy.PhysicalTracePlan
+import ThreeFlat.Diagonal.PhysicalBlockTreeSize
 
 namespace OAI
 /-! # Counts of external pins reaching a specific physical terminal site -/

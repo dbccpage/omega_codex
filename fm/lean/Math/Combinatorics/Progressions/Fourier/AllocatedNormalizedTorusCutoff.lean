@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedBufferedAmbientCutoff
-import combinatorics.progressions.estimates.AllocatedCanonicalNormalizer
+import Combinatorics.Progressions.Estimates.AllocatedBufferedAmbientCutoff
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalNormalizer
 
 namespace OAI
 

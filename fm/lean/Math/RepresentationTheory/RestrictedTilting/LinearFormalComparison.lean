@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.MatrixFormalComparison
-import representation_theory.restricted_tilting.CoordinateTensor
+import RepresentationTheory.RestrictedTilting.MatrixFormalComparison
+import RepresentationTheory.RestrictedTilting.CoordinateTensor
 
 namespace OAI
 

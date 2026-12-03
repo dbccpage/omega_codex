@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.SupportedClass
-import number_theory.padic_hodge.integral_comparison.projective_point.SupportedClass
-import number_theory.padic_hodge.integral_comparison.projective_point.PrincipalConcentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.SupportedClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SupportedClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PrincipalConcentration
 
 /-! # Local Class -/
 

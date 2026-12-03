@@ -1,7 +1,7 @@
-import hierarchy.DescentMaskedLookupBook
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentMaskedLookupBook
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Native masked unary columns with a literal program, a rounded address allocation and word reads -/

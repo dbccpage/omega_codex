@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.EqualityCurve
-import probability.sk_gap.entropy.EntropyTestBoundQPos
+import Probability.SKGap.Localization.EqualityCurve
+import Probability.SKGap.Entropy.EntropyTestBoundQPos
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPlacedFrames
+import Hierarchy.DescentTerminalPlacedFrames
 
 namespace OAI
 /-! # Seed and exterior admission in the compact high-flight layout -/

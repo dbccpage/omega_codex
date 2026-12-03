@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.TransportedLabel
-import representation_theory.theta.geometric.FieldMarkingKernelRank
-import representation_theory.theta.geometric.universal.DistinguishedRank
+import RepresentationTheory.Theta.Geometric.Reference.TransportedLabel
+import RepresentationTheory.Theta.Geometric.FieldMarkingKernelRank
+import RepresentationTheory.Theta.Geometric.Universal.DistinguishedRank
 
 /-! # Transported Kernel -/
 

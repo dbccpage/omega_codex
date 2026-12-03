@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPanelPublicCapacity
-import hierarchy.DescentDateTaggedOrdinals
-import hierarchy.DescentNamedReachedCandidates
+import Hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentDateTaggedOrdinals
+import Hierarchy.DescentNamedReachedCandidates
 
 namespace OAI
 /-! # Operand cells of the ranked reset after the original private and public publishers -/

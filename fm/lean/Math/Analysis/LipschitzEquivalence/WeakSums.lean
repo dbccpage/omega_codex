@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.Schur
+import Analysis.LipschitzEquivalence.Schur
 
 namespace OAI
 

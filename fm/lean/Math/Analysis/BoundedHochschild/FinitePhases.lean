@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.RareScales
+import Analysis.BoundedHochschild.RareScales
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.FramePositivity
-import representation_theory.hecke.radial_dilation.RealStructure
-import representation_theory.weil.unitary_splitting.SymplecticCoordinates
+import RepresentationTheory.Hecke.RadialDilation.FramePositivity
+import RepresentationTheory.Hecke.RadialDilation.RealStructure
+import RepresentationTheory.Weil.UnitarySplitting.SymplecticCoordinates
 
 /-! # Symplectic Basis -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowAdjacentParameter
+import MathematicalPhysics.DefocusingNLS.Profile.SlowAdjacentParameter
 
 namespace OAI
 

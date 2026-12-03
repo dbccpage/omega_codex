@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.InverseStationaryCancellation
+import MeasureTheory.Falconer.Angular.InverseStationaryCancellation
 
 namespace OAI
 

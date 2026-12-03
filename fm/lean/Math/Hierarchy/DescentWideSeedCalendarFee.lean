@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEpochBits
-import hierarchy.DescentProfileSeatCalendar
-import hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentTerminalEpochBits
+import Hierarchy.DescentProfileSeatCalendar
+import Hierarchy.DescentSeedTokenNumbers
 
 namespace OAI
 /-! # Word mass of the original packed selector and its charge at the initial date -/

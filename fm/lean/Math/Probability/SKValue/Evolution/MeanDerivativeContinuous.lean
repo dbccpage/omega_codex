@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.processes.MeshMeanBound
-import probability.sk_value.equations.FirstMomentPerturbation
+import Probability.SKValue.Processes.MeshMeanBound
+import Probability.SKValue.Equations.FirstMomentPerturbation
 
 namespace OAI
 

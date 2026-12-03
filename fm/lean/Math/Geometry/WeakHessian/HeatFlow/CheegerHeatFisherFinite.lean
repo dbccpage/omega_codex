@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatFisherTransport
-import geometry.weak_hessian.entropy.FisherEpsilon
+import Geometry.WeakHessian.HeatFlow.CheegerHeatFisherTransport
+import Geometry.WeakHessian.Entropy.FisherEpsilon
 
 namespace OAI
 

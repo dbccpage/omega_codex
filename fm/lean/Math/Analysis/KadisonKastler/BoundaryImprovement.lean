@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Polar
+import Analysis.KadisonKastler.Polar
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

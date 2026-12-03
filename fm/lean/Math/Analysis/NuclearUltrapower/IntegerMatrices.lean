@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.SOSSemantics
+import Analysis.NuclearUltrapower.SOSSemantics
 
 namespace OAI
 

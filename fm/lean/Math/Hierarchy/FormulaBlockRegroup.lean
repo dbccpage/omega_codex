@@ -1,9 +1,9 @@
-import hierarchy.FormulaPartitionCount
-import hierarchy.FormulaBlockFactors
-import hierarchy.GraphWireClass
-import hierarchy.GraphWireCoefficients
-import hierarchy.ABPFirstCutRegroup
-import hierarchy.SlotCoefficientClosure
+import Hierarchy.FormulaPartitionCount
+import Hierarchy.FormulaBlockFactors
+import Hierarchy.GraphWireClass
+import Hierarchy.GraphWireCoefficients
+import Hierarchy.ABPFirstCutRegroup
+import Hierarchy.SlotCoefficientClosure
 
 namespace OAI
 /-! # Formula partitions on the physical legs of a graph tensor

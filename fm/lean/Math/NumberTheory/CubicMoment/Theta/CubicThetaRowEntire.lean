@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHeatStrip
-import number_theory.cubic_moment.theta.CubicThetaFourierRemainder
+import NumberTheory.CubicMoment.Theta.CubicThetaHeatStrip
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierRemainder
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.MatrixDynamics
+import Geometry.QuadricBundles.MatrixDynamics
 
 namespace OAI
 

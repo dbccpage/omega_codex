@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPhaseIntegral
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseIntegral
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

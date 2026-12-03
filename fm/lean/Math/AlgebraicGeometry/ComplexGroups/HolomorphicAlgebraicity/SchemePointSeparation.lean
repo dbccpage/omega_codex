@@ -1,7 +1,7 @@
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
-import algebraic_geometry.foundations.scheme.ImmersionComplexPoints
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
-import algebraic_geometry.cycle_class.geometric.ReducedClosed
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.ImmersionComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
+import AlgebraicGeometry.CycleClass.Geometric.ReducedClosed
 
 /-! # Scheme Point Separation -/
 

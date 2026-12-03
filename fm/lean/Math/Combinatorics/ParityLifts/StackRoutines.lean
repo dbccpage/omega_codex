@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.StackMachine
+import Combinatorics.ParityLifts.StackMachine
 
 namespace OAI
 

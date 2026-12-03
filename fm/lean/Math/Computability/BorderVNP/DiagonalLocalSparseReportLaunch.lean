@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSparseReportDelivery
-import computability.border_vnp.DiagonalSparsePreparedReports
+import Computability.BorderVNP.DiagonalSparseReportDelivery
+import Computability.BorderVNP.DiagonalSparsePreparedReports
 
 /-! # The sparse and report clocks on one actual native report proposal -/
 

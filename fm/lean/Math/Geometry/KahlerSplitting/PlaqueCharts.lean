@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.ContinuousBoxes
+import Geometry.KahlerSplitting.ContinuousBoxes
 
 namespace OAI
 

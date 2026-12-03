@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCarlemanEstimate
-import geometry.nodal_sets.elliptic.RealCarlemanWeight
+import Geometry.NodalSets.Elliptic.RealCarlemanEstimate
+import Geometry.NodalSets.Elliptic.RealCarlemanWeight
 
 namespace OAI
 

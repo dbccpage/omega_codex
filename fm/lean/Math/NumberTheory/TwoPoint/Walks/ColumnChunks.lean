@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.ColumnBoundaryEncoding
-import number_theory.two_point.bounds.CompressedRuns
-import number_theory.two_point.bounds.RunPartition
+import NumberTheory.TwoPoint.Walks.ColumnBoundaryEncoding
+import NumberTheory.TwoPoint.Bounds.CompressedRuns
+import NumberTheory.TwoPoint.Bounds.RunPartition
 
 namespace OAI
 

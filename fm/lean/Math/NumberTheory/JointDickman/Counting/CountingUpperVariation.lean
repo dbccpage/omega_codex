@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingLagVariation
-import number_theory.joint_dickman.amplification.TruncatedUpperVariation
+import NumberTheory.JointDickman.Counting.CountingLagVariation
+import NumberTheory.JointDickman.Amplification.TruncatedUpperVariation
 
 namespace OAI
 

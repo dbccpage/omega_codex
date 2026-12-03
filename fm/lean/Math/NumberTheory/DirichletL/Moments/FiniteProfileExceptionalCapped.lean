@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalRow
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalRow
 
 namespace OAI
 noncomputable section

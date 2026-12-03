@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternIntegrand
-import number_theory.ostmann.characters.FourierWindowDecay
+import NumberTheory.Ostmann.Arithmetic.MovingPatternIntegrand
+import NumberTheory.Ostmann.Characters.FourierWindowDecay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedModularGeneralDetectorNativeBounds
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralDetectorNativeBounds
 
 namespace OAI
 

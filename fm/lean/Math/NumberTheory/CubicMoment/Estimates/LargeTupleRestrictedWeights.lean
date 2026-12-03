@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeTupleWeightLengths
+import NumberTheory.CubicMoment.Estimates.LargeTupleWeightLengths
 
 namespace OAI
 

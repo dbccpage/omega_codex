@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Associated
-import number_theory.ostmann.arithmetic.MovingSeparatedPageCRT
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedPageCRT
 
 namespace OAI
 

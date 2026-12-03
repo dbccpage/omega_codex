@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.PuncturedGreenBarrier
-import analysis.coulomb_ionization.variational.InnerPotential
+import Analysis.CoulombIonization.FieldAnalysis.PuncturedGreenBarrier
+import Analysis.CoulombIonization.Variational.InnerPotential
 
 namespace OAI
 

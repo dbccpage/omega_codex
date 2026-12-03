@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FinalHistoryCorrelations
+import NumberTheory.Ostmann.Construction.FinalHistoryCorrelations
 
 namespace OAI
 

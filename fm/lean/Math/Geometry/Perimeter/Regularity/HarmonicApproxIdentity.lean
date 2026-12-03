@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.HarmonicKernel
+import Geometry.Perimeter.Regularity.HarmonicKernel
 
 namespace OAI
 

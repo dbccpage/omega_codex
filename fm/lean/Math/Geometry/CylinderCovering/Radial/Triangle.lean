@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.TriangleDefinitions
+import Geometry.CylinderCovering.Radial.TriangleDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.SphericalSixthMoment
-import geometry.einstein_four.SphericalMeasureMass
+import Geometry.EinsteinFour.SphericalSixthMoment
+import Geometry.EinsteinFour.SphericalMeasureMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.routing.SpillTwoPass
-import three_flat.routing.SpillControlCost
+import ThreeFlat.Routing.SpillTwoPass
+import ThreeFlat.Routing.SpillControlCost
 
 namespace OAI
 /-! # Size of a complete sparse two-pass compaction stage -/

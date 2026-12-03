@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsBasic
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsDefs
-import number_theory.ostmann.arithmetic.HistoryBulkIntegralReplacementBounds
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIntegralReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualDefs
 
 namespace OAI
 

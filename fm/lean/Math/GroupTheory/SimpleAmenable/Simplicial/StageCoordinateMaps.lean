@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.PowerDiagonal
-import group_theory.simple_amenable.homology.StageRefinementHomology
-import group_theory.simple_amenable.configurations.EmptyStage
+import GroupTheory.SimpleAmenable.Simplicial.PowerDiagonal
+import GroupTheory.SimpleAmenable.Homology.StageRefinementHomology
+import GroupTheory.SimpleAmenable.Configurations.EmptyStage
 
 namespace OAI
 

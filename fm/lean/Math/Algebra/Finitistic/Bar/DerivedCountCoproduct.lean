@@ -1,6 +1,6 @@
-import algebra.finitistic.bar.CountProjective
-import algebra.finitistic.bar.KProjectiveCoproduct
-import algebra.finitistic.bar.ExtensionColimits
+import Algebra.Finitistic.Bar.CountProjective
+import Algebra.Finitistic.Bar.KProjectiveCoproduct
+import Algebra.Finitistic.Bar.ExtensionColimits
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits HomologicalComplex TrivSqZeroExt

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicFrameComparison
-import algebraic_geometry.abelian_moduli.reference_family.cech.OneCocycleValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicFrameComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.OneCocycleValues
 
 /-! # Frame Unit Cocycle -/
 

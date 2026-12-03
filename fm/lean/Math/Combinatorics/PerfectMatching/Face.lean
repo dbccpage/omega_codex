@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.Polytope
+import Combinatorics.PerfectMatching.Polytope
 
 namespace OAI
 

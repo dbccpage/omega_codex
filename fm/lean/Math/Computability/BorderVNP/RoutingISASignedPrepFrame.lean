@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepEnd
-import computability.border_vnp.RoutingISASignedPrepBroadcast
+import Computability.BorderVNP.RoutingISASignedPrepEnd
+import Computability.BorderVNP.RoutingISASignedPrepBroadcast
 
 /-! # The physical schedule and its admissible signed builders at one broadcast -/
 

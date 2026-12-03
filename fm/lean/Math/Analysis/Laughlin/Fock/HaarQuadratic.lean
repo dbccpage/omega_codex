@@ -1,6 +1,6 @@
-import analysis.laughlin.exterior.FamilyCovariance
-import analysis.laughlin.fock.MatrixQuadratic
-import analysis.laughlin.spin.CompactAverage
+import Analysis.Laughlin.Exterior.FamilyCovariance
+import Analysis.Laughlin.Fock.MatrixQuadratic
+import Analysis.Laughlin.Spin.CompactAverage
 
 namespace OAI
 

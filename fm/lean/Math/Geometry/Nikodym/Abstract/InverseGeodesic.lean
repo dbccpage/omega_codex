@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.Geodesic
-import geometry.nikodym.InverseGeodesic
+import Geometry.Nikodym.Abstract.Geodesic
+import Geometry.Nikodym.InverseGeodesic
 
 noncomputable section
 open Set Bundle Manifold Filter

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIConstructed
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIRatio
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIConstructed
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIRatio
 import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
 
 namespace OAI

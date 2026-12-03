@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.OppositeTracialGeometry
+import Analysis.KadisonSimilarity.Tracial.OppositeTracialGeometry
 
 namespace OAI
 

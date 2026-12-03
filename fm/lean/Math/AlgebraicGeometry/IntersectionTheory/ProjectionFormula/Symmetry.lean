@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Symmetry
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Symmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Symmetry -/
 

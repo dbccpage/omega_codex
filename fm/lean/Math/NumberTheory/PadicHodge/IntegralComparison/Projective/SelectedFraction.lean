@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.SelectedFractionCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelPrincipalSheaf
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SelectedFractionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelPrincipalSheaf
 
 /-! # Selected Fraction -/
 

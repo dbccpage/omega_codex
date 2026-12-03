@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.DimensionDropFibres
-import analysis.jiang_su.dimension_drop.DimensionDropFibreGenerators
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.DimensionDropFibres
+import Analysis.JiangSu.DimensionDrop.DimensionDropFibreGenerators
 
 namespace OAI
 

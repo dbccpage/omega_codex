@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.LayerSums
+import Combinatorics.Ramsey.CycleClique.Construction.LayerSums
 
 namespace OAI
 

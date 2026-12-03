@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialHypersurface
-import algebraic_geometry.resolution.blowups.etale.Derivation
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Etale.Derivation
 
 /-! # Differential Hypersurface Neighborhood -/
 

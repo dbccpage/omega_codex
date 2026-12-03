@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.ConcaveSlopes
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.ProfileSlopes
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.Recurrence
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.ExponentComparison
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.ConcaveSlopes
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.ProfileSlopes
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.Recurrence
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.ExponentComparison
 
 namespace OAI
 

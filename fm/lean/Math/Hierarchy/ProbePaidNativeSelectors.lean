@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProbeFixedPrintedRole
 
 namespace OAI
 /-! # The original finite role selected by each physical debit operand -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNodeXorBits
+import Computability.NearSquareRoot.PhysicalWalshNodeXorBits
 
 /-! # Routing an arbitrary axis XOR through a fixed three-slot gate
 

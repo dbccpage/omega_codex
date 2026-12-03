@@ -1,5 +1,5 @@
-import geometry.rcd.metric.VolumeDensityLimit
-import geometry.rcd.metric.VolumeRegime
+import Geometry.RCD.Metric.VolumeDensityLimit
+import Geometry.RCD.Metric.VolumeRegime
 
 namespace OAI
 

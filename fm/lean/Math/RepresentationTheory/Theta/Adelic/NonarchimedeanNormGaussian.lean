@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticLocalGaussian
-import representation_theory.weil.local.GaussianSquareClasses
+import RepresentationTheory.Theta.Adelic.QuadraticLocalGaussian
+import RepresentationTheory.Weil.Local.GaussianSquareClasses
 
 /-! # Nonarchimedean Norm Gaussian -/
 

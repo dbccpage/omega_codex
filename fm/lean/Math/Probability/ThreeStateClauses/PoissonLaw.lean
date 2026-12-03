@@ -1,7 +1,7 @@
 import Mathlib
-import probability.three_state_clauses.BranchGrowth
-import probability.three_state_clauses.ObservedMixtures
-import probability.three_state_clauses.PoissonMoments
+import Probability.ThreeStateClauses.BranchGrowth
+import Probability.ThreeStateClauses.ObservedMixtures
+import Probability.ThreeStateClauses.PoissonMoments
 
 namespace OAI
 

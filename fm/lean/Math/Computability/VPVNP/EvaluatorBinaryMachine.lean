@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorProgramMonomial
-import computability.vpvnp.EvaluatorScheduleCount
-import computability.vpvnp.RAMTapeSpaceNamed
+import Computability.VPVNP.EvaluatorProgramMonomial
+import Computability.VPVNP.EvaluatorScheduleCount
+import Computability.VPVNP.RAMTapeSpaceNamed
 
 /-!
 # Binary machine for matrix-index evaluation

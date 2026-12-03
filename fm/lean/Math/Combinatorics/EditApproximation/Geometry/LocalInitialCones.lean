@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.InitialConeTable
-import combinatorics.edit_approximation.geometry.LocalGrid
-import combinatorics.edit_approximation.geometry.ConeLocality
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.InitialConeTable
+import Combinatorics.EditApproximation.Geometry.LocalGrid
+import Combinatorics.EditApproximation.Geometry.ConeLocality
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

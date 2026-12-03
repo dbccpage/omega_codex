@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.BlockSearchPreparation
-import algorithms.subexponential_sat.subexp.CandidateArrayProgram
-import algorithms.subexponential_sat.subexp.PairScoreProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPreparation
+import Algorithms.SubexponentialSAT.Subexp.CandidateArrayProgram
+import Algorithms.SubexponentialSAT.Subexp.PairScoreProgram
 
 namespace OAI.Algorithms
 

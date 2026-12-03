@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.pcp.Folding
-import computability.max_cut.games.Deletion
-import computability.max_cut.games.ActualAdviceStochasticBridge
-import computability.max_cut.pcp.RepetitionUpper
+import Computability.MaxCut.PCP.Folding
+import Computability.MaxCut.Games.Deletion
+import Computability.MaxCut.Games.ActualAdviceStochasticBridge
+import Computability.MaxCut.PCP.RepetitionUpper
 
 namespace OAI
 

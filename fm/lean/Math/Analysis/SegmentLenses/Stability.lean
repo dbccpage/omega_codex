@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Radial
+import Analysis.SegmentLenses.Radial
 
 namespace OAI
 

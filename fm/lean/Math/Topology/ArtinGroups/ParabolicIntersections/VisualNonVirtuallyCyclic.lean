@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.VisualInfiniteBranching
-import topology.artin_groups.parabolic_intersections.AmalgamNoncommuting
+import Topology.ArtinGroups.ParabolicIntersections.VisualInfiniteBranching
+import Topology.ArtinGroups.ParabolicIntersections.AmalgamNoncommuting
 import Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic
 
 namespace OAI

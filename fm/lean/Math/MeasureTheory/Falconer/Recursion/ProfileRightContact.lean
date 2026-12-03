@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileSuffixContact
+import MeasureTheory.Falconer.Recursion.ProfileSuffixContact
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Topology.Order.IntermediateValue
 

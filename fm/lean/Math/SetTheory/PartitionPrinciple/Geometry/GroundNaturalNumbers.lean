@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMixtureNames
+import SetTheory.PartitionPrinciple.Forcing.GroundMixtureNames
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellGeneratorMachine
-import computability.border_vnp.RoutingISACompactDirectory
-import computability.border_vnp.RoutingISAExternalBank
+import Computability.BorderVNP.CellGeneratorMachine
+import Computability.BorderVNP.RoutingISACompactDirectory
+import Computability.BorderVNP.RoutingISAExternalBank
 
 /-!
 # Exact private contractions from compact cell descriptions

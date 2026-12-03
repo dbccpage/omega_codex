@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GroupedPivotPhase
-import number_theory.ostmann.characters.PivotKeyReduction
+import NumberTheory.Ostmann.Construction.GroupedPivotPhase
+import NumberTheory.Ostmann.Characters.PivotKeyReduction
 
 namespace OAI
 

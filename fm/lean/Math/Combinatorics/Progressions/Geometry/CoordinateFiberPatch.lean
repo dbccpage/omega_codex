@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Prod
-import combinatorics.progressions.estimates.RelativeFiberSlicePatch
-import combinatorics.progressions.estimates.SmoothWindowChange
+import Combinatorics.Progressions.Estimates.RelativeFiberSlicePatch
+import Combinatorics.Progressions.Estimates.SmoothWindowChange
 
 namespace OAI
 

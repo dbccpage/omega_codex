@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticInverseVariation
+import Probability.InvariantIsing.Magnetic.MagneticInverseVariation
 
 namespace OAI
 

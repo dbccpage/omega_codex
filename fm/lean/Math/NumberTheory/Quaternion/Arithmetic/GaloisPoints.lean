@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.AlgebraicHypotheses
+import NumberTheory.Quaternion.Arithmetic.AlgebraicHypotheses
 import Mathlib.FieldTheory.Galois.Basic
 
 /-! # Galois Points -/

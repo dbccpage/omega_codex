@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCubeCoordinates
-import number_theory.cubic_moment.theta.CubicThetaDensityLocal
+import NumberTheory.CubicMoment.Theta.CubicThetaCubeCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaDensityLocal
 
 namespace OAI
 

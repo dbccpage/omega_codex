@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileTie
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.PhysicalWalshCompileTie
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # A physical two-way choice with separate time and space bounds -/
 

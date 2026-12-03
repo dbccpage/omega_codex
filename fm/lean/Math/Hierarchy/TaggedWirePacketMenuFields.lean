@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketMenu
-import hierarchy.TaggedWirePacketGatheredOpcode
+import Hierarchy.TaggedWirePacketMenu
+import Hierarchy.TaggedWirePacketGatheredOpcode
 
 namespace OAI
 /-! # The same opcode tree for all runtime choices of anchors, acquired IDs and positive histograms -/

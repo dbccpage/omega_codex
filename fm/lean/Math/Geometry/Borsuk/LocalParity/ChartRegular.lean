@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.sphere_geometry.HemisphereChart
+import Geometry.Borsuk.SphereGeometry.HemisphereChart
 
 namespace OAI
 

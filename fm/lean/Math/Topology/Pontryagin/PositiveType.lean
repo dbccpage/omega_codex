@@ -1,4 +1,4 @@
-import topology.pontryagin.Convolution
+import Topology.Pontryagin.Convolution
 import Mathlib.Analysis.Complex.Order
 import Mathlib.Topology.Algebra.PontryaginDual
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator

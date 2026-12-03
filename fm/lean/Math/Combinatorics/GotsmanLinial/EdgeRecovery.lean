@@ -1,5 +1,5 @@
-import combinatorics.gotsman_linial.HilbertSchmidt
-import combinatorics.gotsman_linial.SignParity
+import Combinatorics.GotsmanLinial.HilbertSchmidt
+import Combinatorics.GotsmanLinial.SignParity
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Linarith

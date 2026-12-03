@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.BootstrapGridError
+import NumberTheory.TotientAsymptotic.BootstrapGridError
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundBelowInitialCompression
-import set_theory.partition_principle.geometry.GroundRawRefinementDataIdentification
-import set_theory.partition_principle.transfinite.RefinementHistoryPrefixLevels
+import SetTheory.PartitionPrinciple.Geometry.GroundBelowInitialCompression
+import SetTheory.PartitionPrinciple.Geometry.GroundRawRefinementDataIdentification
+import SetTheory.PartitionPrinciple.Transfinite.RefinementHistoryPrefixLevels
 
 namespace OAI
 

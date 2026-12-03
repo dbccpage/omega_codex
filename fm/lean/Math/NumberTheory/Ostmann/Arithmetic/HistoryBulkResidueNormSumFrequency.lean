@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageBasic
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageHaarBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageHaarBasic
 
 namespace OAI
 

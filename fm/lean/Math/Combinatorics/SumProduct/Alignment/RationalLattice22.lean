@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sum_product.alignment.EmbeddedCube01
-import combinatorics.sum_product.alignment.IntegerArrays01
-import combinatorics.sum_product.alignment.RationalLattice21
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.EmbeddedCube01
+import Combinatorics.SumProduct.Alignment.IntegerArrays01
+import Combinatorics.SumProduct.Alignment.RationalLattice21
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

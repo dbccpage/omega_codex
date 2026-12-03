@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Comp
-import geometry.nodal_sets.coefficients.CoordinateCorrection
-import geometry.nodal_sets.elliptic.SmoothQuotient
+import Geometry.NodalSets.Coefficients.CoordinateCorrection
+import Geometry.NodalSets.Elliptic.SmoothQuotient
 
 namespace OAI
 

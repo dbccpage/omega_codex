@@ -1,5 +1,5 @@
-import analysis.pde.green.SmallQuaternion
-import analysis.pde.green.TimeTest
+import Analysis.PDE.Green.SmallQuaternion
+import Analysis.PDE.Green.TimeTest
 
 /-! The quantitative current Green identity for tests in the extended time. -/
 

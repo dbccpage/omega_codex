@@ -1,4 +1,4 @@
-import probability.directional_walk.Radii
+import Probability.DirectionalWalk.Radii
 
 namespace OAI
 

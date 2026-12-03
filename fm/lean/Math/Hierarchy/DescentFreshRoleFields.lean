@@ -1,7 +1,7 @@
-import hierarchy.DescentFreshRoleHeaderData
-import hierarchy.DescentStableAtomFields
+import Hierarchy.DescentFreshRoleHeaderData
+import Hierarchy.DescentStableAtomFields
 
-import hierarchy.DescentFreshRoleMeasuredFields
+import Hierarchy.DescentFreshRoleMeasuredFields
 
 namespace OAI
 /-! # The original role header and preserved operand fields -/

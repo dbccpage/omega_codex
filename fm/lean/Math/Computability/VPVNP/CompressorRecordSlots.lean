@@ -1,7 +1,7 @@
-import computability.vpvnp.ShrinkingSlots
-import computability.vpvnp.CompressorSlotRankRAM
-import computability.vpvnp.ExpanderSlots
-import computability.vpvnp.DegreeRefreshTopology
+import Computability.VPVNP.ShrinkingSlots
+import Computability.VPVNP.CompressorSlotRankRAM
+import Computability.VPVNP.ExpanderSlots
+import Computability.VPVNP.DegreeRefreshTopology
 
 /-!
 # Recording the two slot numbers of each surviving arc

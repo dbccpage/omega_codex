@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ScalarParametersJoined
-import probability.sk_gap.localization.PhiRatio
+import Probability.SKGap.Localization.ScalarParametersJoined
+import Probability.SKGap.Localization.PhiRatio
 
 namespace OAI
 

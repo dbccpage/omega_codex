@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.CoordinateFibers
-import algebraic_geometry.pel_moduli.cm_points.PointField
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateFibers
+import AlgebraicGeometry.PELModuli.CMPoints.PointField
 
 /-! # Component Field Point -/
 

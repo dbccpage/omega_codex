@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.entropy.Entropy
-import probability.sk_ratio.gaussian.HammingGeometry
+import Probability.SKRatio.Entropy.Entropy
+import Probability.SKRatio.Gaussian.HammingGeometry
 
 namespace OAI
 

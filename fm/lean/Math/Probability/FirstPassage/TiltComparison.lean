@@ -1,4 +1,4 @@
-import probability.first_passage.FiniteTiltLaw
+import Probability.FirstPassage.FiniteTiltLaw
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

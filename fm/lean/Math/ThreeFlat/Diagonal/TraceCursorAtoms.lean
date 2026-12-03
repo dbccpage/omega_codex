@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceNativeCursor
-import three_flat.diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.TraceNativeCursor
+import ThreeFlat.Diagonal.HistoryAssembly
 
 namespace OAI
 /-! # Actual initial history atoms in the order external bits, outgoing words, incoming words -/

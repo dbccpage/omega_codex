@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionSlotRows
-import computability.near_square_root.SynchronizedPlacementTape
-import computability.near_square_root.SynchronizedShortAxis
+import Computability.NearSquareRoot.PrecisionSlotRows
+import Computability.NearSquareRoot.SynchronizedPlacementTape
+import Computability.NearSquareRoot.SynchronizedShortAxis
 
 /-! # Phase queries in a borrowing batch on a padded physical block -/
 

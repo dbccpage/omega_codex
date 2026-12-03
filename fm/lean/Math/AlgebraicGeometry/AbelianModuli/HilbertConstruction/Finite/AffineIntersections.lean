@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FiniteCoverModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FiniteCoverModels
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Affine Intersections -/

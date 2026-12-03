@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CompositeSupplySize
-import number_theory.egyptian_fractions.MarkedPrefixBridge
+import NumberTheory.EgyptianFractions.CompositeSupplySize
+import NumberTheory.EgyptianFractions.MarkedPrefixBridge
 
 namespace OAI
 noncomputable section

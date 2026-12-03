@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTNormalizedParameters
-import number_theory.totient_asymptotic.NormalPrimeBands
+import NumberTheory.TotientAsymptotic.PPTNormalizedParameters
+import NumberTheory.TotientAsymptotic.NormalPrimeBands
 
 namespace OAI
 

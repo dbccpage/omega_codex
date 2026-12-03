@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.DensityLocalization
-import dynamics.smooth_obstruction.SwitchScales
+import Dynamics.SmoothObstruction.DensityLocalization
+import Dynamics.SmoothObstruction.SwitchScales
 
 namespace OAI
 

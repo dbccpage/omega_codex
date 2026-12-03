@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SieveCutoffScale
+import NumberTheory.TwoPoint.Bounds.SieveCutoffScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.CountableLaw
+import Probability.SphericalField.Poisson.CountableLaw
 
 namespace OAI
 

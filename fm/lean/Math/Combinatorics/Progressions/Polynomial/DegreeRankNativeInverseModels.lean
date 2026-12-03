@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnitVerticalNativeInverseModels
+import Combinatorics.Progressions.Estimates.UnitVerticalNativeInverseModels
 
 namespace OAI
 

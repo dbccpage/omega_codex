@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedStockOperands
-import hierarchy.ProtocolRAMCalendarStripPublicROM
+import Hierarchy.ProbeFixedStockOperands
+import Hierarchy.ProtocolRAMCalendarStripPublicROM
 
 namespace OAI
 /-! # The mounted catalyst directory ends before the private event arena -/

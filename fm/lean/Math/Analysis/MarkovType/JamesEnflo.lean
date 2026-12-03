@@ -1,7 +1,7 @@
-import analysis.markov_type.StructuralL2Estimates
-import analysis.markov_type.FiniteLowerL2Cotype
-import analysis.markov_type.TriangularReflexivity
-import analysis.markov_type.TriangularRepresentability
+import Analysis.MarkovType.StructuralL2Estimates
+import Analysis.MarkovType.FiniteLowerL2Cotype
+import Analysis.MarkovType.TriangularReflexivity
+import Analysis.MarkovType.TriangularRepresentability
 
 namespace OAI
 

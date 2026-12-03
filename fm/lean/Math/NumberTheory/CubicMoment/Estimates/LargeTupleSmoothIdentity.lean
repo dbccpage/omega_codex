@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleCoordinateWeights
-import number_theory.cubic_moment.estimates.LargeTupleEnvelope
+import NumberTheory.CubicMoment.Estimates.LargeTupleCoordinateWeights
+import NumberTheory.CubicMoment.Estimates.LargeTupleEnvelope
 
 namespace OAI
 

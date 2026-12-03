@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAScheduledLength
-import computability.border_vnp.RoutingISARelayProof
-import computability.border_vnp.RoutingISAOffsetControl
-import computability.border_vnp.RoutingISATableSetup
+import Computability.BorderVNP.RoutingISAScheduledLength
+import Computability.BorderVNP.RoutingISARelayProof
+import Computability.BorderVNP.RoutingISAOffsetControl
+import Computability.BorderVNP.RoutingISATableSetup
 
 /-! # The triangular enumeration of the physical relay program -/
 

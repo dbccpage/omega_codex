@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.threshold.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Threshold.Model
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.Calculus.DSlope

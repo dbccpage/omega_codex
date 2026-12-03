@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarInitialChildren
+import MeasureTheory.Falconer.Estimates.ScalarInitialChildren
 import Mathlib.Data.Nat.Log
 
 namespace OAI

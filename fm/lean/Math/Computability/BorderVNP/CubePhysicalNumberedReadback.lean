@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalNumberedPlacement
-import computability.border_vnp.DiagonalDirectoryGuardedPaths
-import computability.border_vnp.DiagonalNativeDemandCore
+import Computability.BorderVNP.CubePhysicalNumberedPlacement
+import Computability.BorderVNP.DiagonalDirectoryGuardedPaths
+import Computability.BorderVNP.DiagonalNativeDemandCore
 
 /-! # Recovering a numbered packet subtotal from the routed path and its owners -/
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.path.LimitData
-import analysis.pde.nonlinear.BanachBootstrap
-import analysis.pde.nonlinear.Fourth
+import Analysis.PDE.Dirichlet.Path.LimitData
+import Analysis.PDE.Nonlinear.BanachBootstrap
+import Analysis.PDE.Nonlinear.Fourth
 
 open Set Module
 open scoped Topology Matrix.Norms.Elementwise ComplexOrder

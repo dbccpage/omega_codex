@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.SelectedResidueL1Surrogate
-import combinatorics.progressions.sampling.PhysicalRowsCoveredL1Sampling
+import Combinatorics.Progressions.Lattices.SelectedResidueL1Surrogate
+import Combinatorics.Progressions.Sampling.PhysicalRowsCoveredL1Sampling
 
 namespace OAI
 

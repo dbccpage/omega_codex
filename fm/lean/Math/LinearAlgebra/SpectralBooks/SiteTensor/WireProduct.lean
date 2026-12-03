@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Split
-import linear_algebra.spectral_books.DiagonalProduct
+import LinearAlgebra.SpectralBooks.SiteTensor.Split
+import LinearAlgebra.SpectralBooks.DiagonalProduct
 
 /-! # The identity term of an exterior split
 

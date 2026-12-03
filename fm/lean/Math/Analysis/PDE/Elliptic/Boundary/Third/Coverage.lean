@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.InverseSubtractedHolder
-import analysis.pde.elliptic.PeriodicChartCoverage
+import Analysis.PDE.Elliptic.Boundary.InverseSubtractedHolder
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
 
 /-! A fixed physical neighborhood for the third-order boundary estimate.
 The inverse germ, coverage, and restoration of boundary data are all derived

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntegralActionLifting
-import algebraic_geometry.pel_moduli.cm_points.GroupMapReflection
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralActionLifting
+import AlgebraicGeometry.PELModuli.CMPoints.GroupMapReflection
 
 /-! # Generic Integral Action -/
 

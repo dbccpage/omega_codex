@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundRankedLayerSelection
-import set_theory.partition_principle.geometry.GroundSerializedBoundNormalization
-import set_theory.partition_principle.geometry.GroundSerializedCandidateLevels
+import SetTheory.PartitionPrinciple.Geometry.GroundRankedLayerSelection
+import SetTheory.PartitionPrinciple.Geometry.GroundSerializedBoundNormalization
+import SetTheory.PartitionPrinciple.Geometry.GroundSerializedCandidateLevels
 
 namespace OAI
 

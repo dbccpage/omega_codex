@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingNonprincipalObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonprincipalObservation
 
 namespace OAI
 

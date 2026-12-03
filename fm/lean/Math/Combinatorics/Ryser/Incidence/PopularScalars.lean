@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.FiniteSets
-import combinatorics.ryser.incidence.PopularOverlap
+import Combinatorics.Ryser.Incidence.FiniteSets
+import Combinatorics.Ryser.Incidence.PopularOverlap
 import Mathlib.Algebra.Group.Pointwise.Finset.Scalar
 import Mathlib.Algebra.Field.Basic
 import Mathlib.Tactic.Positivity

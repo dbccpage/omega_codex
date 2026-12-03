@@ -1,6 +1,6 @@
-import hierarchy.DescentCompactRankPeers
-import hierarchy.DescentPhysicalRankPortPhase
-import hierarchy.DescentResetPeerJointRead
+import Hierarchy.DescentCompactRankPeers
+import Hierarchy.DescentPhysicalRankPortPhase
+import Hierarchy.DescentResetPeerJointRead
 
 namespace OAI
 /-! # The physical compact port image names the same sorted neighbors as the sparse source -/

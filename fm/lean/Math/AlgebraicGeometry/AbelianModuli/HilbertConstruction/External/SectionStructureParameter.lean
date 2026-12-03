@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionTensorMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.UnitRight
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.ModuleTensorTarget
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.ModuleTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionTensorMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.UnitRight
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.ModuleTensorTarget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.ModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorSectionValues
 
 /-! # Section Structure Parameter -/
 

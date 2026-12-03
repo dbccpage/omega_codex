@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.PrepEnergy
+import Dynamics.ConditionalShuffle.PrepEnergy
 
 namespace OAI
 

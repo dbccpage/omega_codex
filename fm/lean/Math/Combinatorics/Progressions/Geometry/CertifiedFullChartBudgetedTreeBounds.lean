@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.CeilingExponentialTreeBudget
-import combinatorics.progressions.estimates.FiniteClassifiedRepresentatives
-import combinatorics.progressions.estimates.FiniteGradedBranchPrefixLog
-import combinatorics.progressions.geometry.TerminalChartSlowEvaluation
+import Combinatorics.Progressions.Dynamics.CeilingExponentialTreeBudget
+import Combinatorics.Progressions.Estimates.FiniteClassifiedRepresentatives
+import Combinatorics.Progressions.Estimates.FiniteGradedBranchPrefixLog
+import Combinatorics.Progressions.Geometry.TerminalChartSlowEvaluation
 
 namespace OAI
 

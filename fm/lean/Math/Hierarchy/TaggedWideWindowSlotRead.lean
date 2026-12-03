@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidePublishedSlots
+import Hierarchy.TaggedWidePublishedSlots
 
 namespace OAI
 /-! # Keeping the two scaled socket operands through the terminal write -/

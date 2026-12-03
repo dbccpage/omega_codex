@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledReserveFactor
-import computability.near_square_root.CRTControlledReserveMoves
+import Computability.NearSquareRoot.CRTControlledReserveFactor
+import Computability.NearSquareRoot.CRTControlledReserveMoves
 
 /-! # Uniform four-stage position descriptors with logarithmic reserves
 

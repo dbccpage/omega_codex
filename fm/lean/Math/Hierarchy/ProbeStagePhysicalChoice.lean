@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageChoiceReads
-import hierarchy.ProbeStageHistoryCost
+import Hierarchy.ProbeStageChoiceReads
+import Hierarchy.ProbeStageHistoryCost
 
 namespace OAI
 /-! # The actual chosen color and charged probes of a physical stage record -/

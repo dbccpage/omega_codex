@@ -1,11 +1,11 @@
-import three_flat.diagonal.ShrinkNativeHalfRows
-import three_flat.diagonal.ShrinkLayerRows
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.diagonal.ShrinkPublishedIncidents
-import three_flat.diagonal.ShrinkPublishedHalves
-import three_flat.diagonal.ShrinkPublishedChildren
-import three_flat.diagonal.PhysicalShrinkBase
-import three_flat.diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.ShrinkNativeHalfRows
+import ThreeFlat.Diagonal.ShrinkLayerRows
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.ShrinkPublishedIncidents
+import ThreeFlat.Diagonal.ShrinkPublishedHalves
+import ThreeFlat.Diagonal.ShrinkPublishedChildren
+import ThreeFlat.Diagonal.PhysicalShrinkBase
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
 
 namespace OAI
 /-! # The child, half and occupied-motif rows charged to each physical shrink successor -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.ConsecutiveFieldPressure
+import Probability.InvariantIsing.Cavity.ConsecutiveFieldPressure
 
 namespace OAI
 

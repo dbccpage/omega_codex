@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.LocalizationStalks
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationStalks
 import Mathlib.AlgebraicGeometry.Morphisms.Preimmersion
 
 /-! # Stalk Localization -/

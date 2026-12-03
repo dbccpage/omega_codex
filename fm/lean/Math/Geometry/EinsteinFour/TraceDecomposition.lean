@@ -1,5 +1,5 @@
-import geometry.einstein_four.TraceCurvature
-import geometry.einstein_four.HighestHessian
+import Geometry.EinsteinFour.TraceCurvature
+import Geometry.EinsteinFour.HighestHessian
 
 namespace OAI
 

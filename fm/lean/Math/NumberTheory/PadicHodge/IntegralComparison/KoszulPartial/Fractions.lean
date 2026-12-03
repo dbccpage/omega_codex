@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.HomPresheaf
-import number_theory.padic_hodge.integral_comparison.cech.DenominatorUnits
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.HomPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Cech.DenominatorUnits
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-! # Fractions -/

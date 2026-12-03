@@ -1,5 +1,5 @@
-import computability.vpvnp.MotifSelector
-import computability.vpvnp.WireTensor
+import Computability.VPVNP.MotifSelector
+import Computability.VPVNP.WireTensor
 
 /-!
 # Local selector checks inside wire tensors

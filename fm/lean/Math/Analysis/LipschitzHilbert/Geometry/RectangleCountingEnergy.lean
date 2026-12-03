@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.LaceyLiGeometry
+import Analysis.LipschitzHilbert.Geometry.LaceyLiGeometry
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

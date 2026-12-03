@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeTopGroup
-import geometry.hyperbolic_groups.ConeDecorationGroup
-import geometry.hyperbolic_groups.PolygonBoundaryList
+import Geometry.HyperbolicGroups.ConeTopGroup
+import Geometry.HyperbolicGroups.ConeDecorationGroup
+import Geometry.HyperbolicGroups.PolygonBoundaryList
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.complexity.OnlineInitialCost
+import Combinatorics.MatchingCount.Complexity.OnlineInitialCost
 
 namespace OAI
 

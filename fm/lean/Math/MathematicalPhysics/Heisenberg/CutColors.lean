@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SurfaceTail
+import MathematicalPhysics.Heisenberg.SurfaceTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopCovariantContinuity
+import Analysis.LipschitzHilbert.Estimates.TopCovariantContinuity
 
 namespace OAI
 

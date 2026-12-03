@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CoarseErrorLimit
+import NumberTheory.JointDickman.Amplification.CoarseErrorLimit
 
 namespace OAI
 

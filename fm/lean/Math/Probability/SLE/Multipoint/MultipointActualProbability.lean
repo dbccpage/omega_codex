@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointActualBudget
-import probability.sle.multipoint.MultipointActualCutoffs
-import probability.sle.multipoint.MultipointCompletionExhaustion
+import Probability.SLE.Multipoint.MultipointActualBudget
+import Probability.SLE.Multipoint.MultipointActualCutoffs
+import Probability.SLE.Multipoint.MultipointCompletionExhaustion
 
 namespace OAI
 

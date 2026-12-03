@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireHopData
-import hierarchy.TaggedShorterCommonScan
+import Hierarchy.TaggedWireHopData
+import Hierarchy.TaggedShorterCommonScan
 
 namespace OAI
 /-! # The actual weighted native prefix as the slot of a route occurrence -/

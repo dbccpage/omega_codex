@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.gaussian.SplitConvergence
+import Probability.SKValue.Gaussian.SplitConvergence
 
 namespace OAI
 

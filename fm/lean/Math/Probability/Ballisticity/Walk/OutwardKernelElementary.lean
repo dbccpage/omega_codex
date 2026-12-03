@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.entropy.BufferCostBounds
+import Probability.Ballisticity.Entropy.BufferCostBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.ACFrameEndpointPairing
+import Geometry.RCD.Coordinates.ACFrameEndpointPairing
 
 namespace OAI
 

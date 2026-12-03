@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.AnisotropicCompositionSmall
-import geometry.smooth_yau.estimates.QuadraticInnerSpace
+import Geometry.SmoothYau.Estimates.AnisotropicCompositionSmall
+import Geometry.SmoothYau.Estimates.QuadraticInnerSpace
 
 namespace OAI
 

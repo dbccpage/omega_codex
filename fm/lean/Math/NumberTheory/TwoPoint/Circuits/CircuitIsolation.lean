@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.CircuitDyadicSampling
-import number_theory.two_point.circuits.CircuitProbabilisticMethod
-import number_theory.two_point.bounds.IndependentSampling
+import NumberTheory.TwoPoint.Circuits.CircuitDyadicSampling
+import NumberTheory.TwoPoint.Circuits.CircuitProbabilisticMethod
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
 
 namespace OAI
 

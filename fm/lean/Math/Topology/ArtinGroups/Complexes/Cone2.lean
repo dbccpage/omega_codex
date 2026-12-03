@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveWordActionAppend
-import topology.artin_groups.complexes.LayerConeEquivalence
-import topology.artin_groups.complexes.PositiveConeIndex
+import Topology.ArtinGroups.Complexes.PositiveWordActionAppend
+import Topology.ArtinGroups.Complexes.LayerConeEquivalence
+import Topology.ArtinGroups.Complexes.PositiveConeIndex
 
 namespace OAI
 

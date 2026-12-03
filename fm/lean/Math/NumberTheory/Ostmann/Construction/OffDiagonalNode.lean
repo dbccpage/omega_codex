@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CanonicalPrimeRecurrence
-import number_theory.ostmann.construction.OffDiagonalPair
+import NumberTheory.Ostmann.Construction.CanonicalPrimeRecurrence
+import NumberTheory.Ostmann.Construction.OffDiagonalPair
 
 namespace OAI
 

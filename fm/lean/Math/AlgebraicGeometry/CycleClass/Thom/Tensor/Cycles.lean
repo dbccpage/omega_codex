@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.TensorBoundary
-import algebraic_geometry.divisor_class.chern.TensorArbitraryRepresentatives
-import algebraic_geometry.cycle_class.thom.TripleCross
-import algebraic_topology.kunneth.Add
+import AlgebraicGeometry.DivisorClass.Chern.TensorBoundary
+import AlgebraicGeometry.DivisorClass.Chern.TensorArbitraryRepresentatives
+import AlgebraicGeometry.CycleClass.Thom.TripleCross
+import AlgebraicTopology.Kunneth.Add
 
 /-! # Cycles -/
 

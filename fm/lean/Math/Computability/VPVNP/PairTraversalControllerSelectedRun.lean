@@ -1,10 +1,10 @@
-import computability.vpvnp.PairTraversalControllerRunReads
-import computability.vpvnp.PairTraversalControllerSetupReads
-import computability.vpvnp.PairTraversalReferenceReads
-import computability.vpvnp.PairTraversalControllerLocation
-import computability.vpvnp.PairTraversalReferenceFootprint
-import computability.vpvnp.PairArenaBudget
-import computability.vpvnp.CompressorOrdinalProgress
+import Computability.VPVNP.PairTraversalControllerRunReads
+import Computability.VPVNP.PairTraversalControllerSetupReads
+import Computability.VPVNP.PairTraversalReferenceReads
+import Computability.VPVNP.PairTraversalControllerLocation
+import Computability.VPVNP.PairTraversalReferenceFootprint
+import Computability.VPVNP.PairArenaBudget
+import Computability.VPVNP.CompressorOrdinalProgress
 
 /-!
 # Native traversal-controller execution on the selected compression branch

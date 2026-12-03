@@ -1,4 +1,4 @@
-import analysis.nuclearity.CompletedSpatialSum
+import Analysis.Nuclearity.CompletedSpatialSum
 
 namespace OAI
 

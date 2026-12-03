@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanResidualBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanResidualBounds
 
 namespace OAI
 

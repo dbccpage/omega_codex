@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.SpatialDecay
+import Combinatorics.HoneycombCorridor.SpatialDecay
 
 namespace OAI
 

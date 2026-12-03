@@ -1,5 +1,5 @@
-import hierarchy.DescentCanvasDateBill
-import hierarchy.DescentResetIngressWork
+import Hierarchy.DescentCanvasDateBill
+import Hierarchy.DescentResetIngressWork
 
 namespace OAI
 /-! Fund the physical reset ingress at the date's old host and group counts. -/

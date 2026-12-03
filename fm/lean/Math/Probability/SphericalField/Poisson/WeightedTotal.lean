@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.Superposition
+import Probability.SphericalField.Poisson.Superposition
 
 namespace OAI
 

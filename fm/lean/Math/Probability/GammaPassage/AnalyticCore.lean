@@ -1,5 +1,5 @@
-import probability.first_passage.PlaneGeometry
-import probability.gamma_passage.Target
+import Probability.FirstPassage.PlaneGeometry
+import Probability.GammaPassage.Target
 import Mathlib.Analysis.Calculus.Darboux
 import Mathlib.Topology.Order.MonotoneContinuity
 import Mathlib.Analysis.Calculus.ContDiff.Deriv

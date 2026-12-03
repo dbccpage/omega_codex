@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.SmallOrbitSection
+import NumberTheory.DukePrimeDegree.Dynamics.SmallOrbitSection
 
 namespace OAI
 

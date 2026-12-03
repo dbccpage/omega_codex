@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.marked.IntegralNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LatticeLevelComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.IntegralNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LatticeLevelComparison
 
 /-! # Lattice Map Level Comparison -/
 

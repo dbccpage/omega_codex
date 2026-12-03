@@ -1,6 +1,6 @@
-import analysis.pureness.completion.CompletedCornerRange
-import analysis.pureness.operators.StarHomOrderReflection
-import analysis.pureness.cuntz.CuntzRankMonotone
+import Analysis.Pureness.Completion.CompletedCornerRange
+import Analysis.Pureness.Operators.StarHomOrderReflection
+import Analysis.Pureness.Cuntz.CuntzRankMonotone
 
 namespace OAI
 noncomputable section

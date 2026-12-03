@@ -1,5 +1,5 @@
-import computability.integer_multiplication.dune.Lace
-import computability.integer_multiplication.compass.Idle
+import Computability.IntegerMultiplication.Dune.Lace
+import Computability.IntegerMultiplication.Compass.Idle
 
 namespace OAI
 namespace Computability

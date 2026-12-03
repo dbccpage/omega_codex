@@ -1,6 +1,6 @@
-import hierarchy.DescentContactMaskRanks
-import hierarchy.DescentContactSelfRanks
-import hierarchy.DescentPrivateRankRequests
+import Hierarchy.DescentContactMaskRanks
+import Hierarchy.DescentContactSelfRanks
+import Hierarchy.DescentPrivateRankRequests
 
 namespace OAI
 /-! The three ranked private mask fields on an actual inherited five-field root page. -/

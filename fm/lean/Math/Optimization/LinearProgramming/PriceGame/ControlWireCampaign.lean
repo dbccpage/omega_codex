@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlWire
-import optimization.linear_programming.price_game.ControlCampaign
+import Optimization.LinearProgramming.PriceGame.ControlWire
+import Optimization.LinearProgramming.PriceGame.ControlCampaign
 
 namespace OAI
 namespace Optimization

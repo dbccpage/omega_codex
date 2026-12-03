@@ -1,6 +1,6 @@
-import hierarchy.DescentResidentGeometryPhase
-import hierarchy.DescentDonorLayoutBit
-import hierarchy.DescentPackedColonyStep
+import Hierarchy.DescentResidentGeometryPhase
+import Hierarchy.DescentDonorLayoutBit
+import Hierarchy.DescentPackedColonyStep
 
 namespace OAI
 /-! # The same dynamic geometry phase publishes all three distinct resident banks -/

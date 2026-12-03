@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainTaskCapFulfillment
+import SetTheory.PartitionPrinciple.Geometry.GroundMainTaskCapFulfillment
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CompactHilbertCenter
-import analysis.kadison_kastler.WOTVectorLowerSemicontinuity
-import analysis.kadison_kastler.AbelianDerivationAveraging
-import analysis.factor_generation.TraceTopology
+import Analysis.KadisonKastler.CompactHilbertCenter
+import Analysis.KadisonKastler.WOTVectorLowerSemicontinuity
+import Analysis.KadisonKastler.AbelianDerivationAveraging
+import Analysis.FactorGeneration.TraceTopology
 
 namespace OAI
 

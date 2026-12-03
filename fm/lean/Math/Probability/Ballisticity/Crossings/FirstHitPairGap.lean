@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonWidthProcess
-import probability.ballisticity.renewal.RenewalCountBounds
+import Probability.Ballisticity.Estimates.CommonWidthProcess
+import Probability.Ballisticity.Renewal.RenewalCountBounds
 
 namespace OAI
 

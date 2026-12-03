@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.ProjectedVelocityFrame
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Primitive.ProjectedVelocityFrame
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

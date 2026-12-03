@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.ProfileMoments
-import mathematical_physics.bfss.PotentialLimits
+import MathematicalPhysics.BFSS.ProfileMoments
+import MathematicalPhysics.BFSS.PotentialLimits
 
 namespace OAI
 

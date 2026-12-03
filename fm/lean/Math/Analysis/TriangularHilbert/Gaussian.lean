@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CubicProduct
+import Analysis.TriangularHilbert.CubicProduct
 
 namespace OAI
 

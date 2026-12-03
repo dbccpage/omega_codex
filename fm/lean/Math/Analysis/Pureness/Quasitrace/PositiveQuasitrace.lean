@@ -1,6 +1,6 @@
-import analysis.pureness.projections.FiniteSpectralIntegralCommuting
-import analysis.pureness.projections.FiniteSpectralIntegralRootLimit
-import analysis.pureness.projections.FiniteSpectralIntegralContinuity
+import Analysis.Pureness.Projections.FiniteSpectralIntegralCommuting
+import Analysis.Pureness.Projections.FiniteSpectralIntegralRootLimit
+import Analysis.Pureness.Projections.FiniteSpectralIntegralContinuity
 import Mathlib.Analysis.CStarAlgebra.SpecialFunctions.PosPart
 
 namespace OAI

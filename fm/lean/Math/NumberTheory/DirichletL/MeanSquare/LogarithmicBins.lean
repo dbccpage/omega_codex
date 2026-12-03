@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.SourceTransfer
+import NumberTheory.DirichletL.MeanSquare.SourceTransfer
 
 namespace OAI
 

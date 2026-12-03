@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TensorUnitMean
-import number_theory.ostmann.supply.ElementaryPolynomial
+import NumberTheory.Ostmann.Characters.TensorUnitMean
+import NumberTheory.Ostmann.Supply.ElementaryPolynomial
 
 namespace OAI
 

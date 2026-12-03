@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AutomorphyBundleMetric
-import representation_theory.theta.geometric.holomorphic.AutomorphyBundle
-import representation_theory.theta.geometric.PeriodPolarizationAutomorphy
+import RepresentationTheory.Theta.Geometric.AutomorphyBundleMetric
+import RepresentationTheory.Theta.Geometric.Holomorphic.AutomorphyBundle
+import RepresentationTheory.Theta.Geometric.PeriodPolarizationAutomorphy
 
 /-! # Polarization Bundle -/
 

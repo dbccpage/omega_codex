@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentStaticUnary
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentStaticUnary
 
 namespace OAI
 /-! # One immutable small ROM projects a previous direction to its old source slot -/

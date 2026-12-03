@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.FullBoxPrefixLower
+import NumberTheory.Jacobsthal.Paths.FullBoxPrefixLower
 
 namespace OAI
 

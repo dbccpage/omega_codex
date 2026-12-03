@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.IsogenyEtale
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedGeometricPointDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.IsogenyEtale
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedGeometricPointDetection
 import Mathlib.GroupTheory.OrderOfElement
 
 /-! # Kernel Annihilator -/

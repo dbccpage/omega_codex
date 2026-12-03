@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicChartLogarithm
-import arithmetic_geometry.descent.cm_variety.FamilyLogarithm
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicChartLogarithm
+import ArithmeticGeometry.Descent.CMVariety.FamilyLogarithm
 
 /-! # Constructed Holomorphic Logarithm -/
 

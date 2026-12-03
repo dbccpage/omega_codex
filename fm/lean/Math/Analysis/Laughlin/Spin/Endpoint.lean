@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.GenericNormalizedLadder
-import analysis.laughlin.spin.Support
+import Analysis.Laughlin.Spin.GenericNormalizedLadder
+import Analysis.Laughlin.Spin.Support
 
 namespace OAI
 

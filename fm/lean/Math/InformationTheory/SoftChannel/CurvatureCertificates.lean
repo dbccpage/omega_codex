@@ -1,6 +1,6 @@
-import information_theory.boolean_noise.CurvatureCertificates
-import information_theory.boolean_noise.InverseRegularity
-import information_theory.soft_channel.EndpointLimits
+import InformationTheory.BooleanNoise.CurvatureCertificates
+import InformationTheory.BooleanNoise.InverseRegularity
+import InformationTheory.SoftChannel.EndpointLimits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.RelabelMeasure
-import probability.free_ising.factors.DiagonalRecovery
-import probability.free_ising.factors.RecoveryEquivariance
-import probability.free_ising.factors.Transfer
+import Probability.FreeIsing.Estimates.RelabelMeasure
+import Probability.FreeIsing.Factors.DiagonalRecovery
+import Probability.FreeIsing.Factors.RecoveryEquivariance
+import Probability.FreeIsing.Factors.Transfer
 
 namespace OAI
 

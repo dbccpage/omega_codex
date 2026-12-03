@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CKSFoliationFields
-import geometry.relativity.cks.LogPhysicalMass
-import geometry.relativity.cks.LogPhysicalTensor
+import Geometry.Relativity.CKS.CKSFoliationFields
+import Geometry.Relativity.CKS.LogPhysicalMass
+import Geometry.Relativity.CKS.LogPhysicalTensor
 
 namespace OAI
 

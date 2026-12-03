@@ -1,5 +1,5 @@
-import information_theory.photon_number.PhysicalMinimum
-import information_theory.photon_number.Duality
+import InformationTheory.PhotonNumber.PhysicalMinimum
+import InformationTheory.PhotonNumber.Duality
 
 namespace OAI
 

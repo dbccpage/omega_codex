@@ -1,5 +1,5 @@
-import computability.border_vnp.CellEmitAddress
-import computability.border_vnp.CellEmitWordCost
+import Computability.BorderVNP.CellEmitAddress
+import Computability.BorderVNP.CellEmitWordCost
 
 /-! # Sharp clocks for construction of private arithmetic-address templates -/
 

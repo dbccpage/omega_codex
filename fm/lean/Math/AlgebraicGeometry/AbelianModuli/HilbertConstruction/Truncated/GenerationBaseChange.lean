@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.ClassificationNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.SingleDegreeGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.GenerationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.LiftedGenerationConditions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.ClassificationNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.SingleDegreeGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.GenerationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LiftedGenerationConditions
 
 /-! # Generation Base Change -/
 

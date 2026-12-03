@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.OriginalFamilies
+import Combinatorics.SharpRamsey.Selection.OriginalFamilies
 
 namespace OAI
 

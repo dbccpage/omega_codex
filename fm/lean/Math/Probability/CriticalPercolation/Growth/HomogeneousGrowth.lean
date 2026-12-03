@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.modular.RelativeModular
-import probability.critical_percolation.modular.ActionOrbitTransport
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.growth.HomogeneousAverage
-import probability.critical_percolation.criticality.NormalClosureGrowth
+import Probability.CriticalPercolation.Modular.RelativeModular
+import Probability.CriticalPercolation.Modular.ActionOrbitTransport
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Growth.HomogeneousAverage
+import Probability.CriticalPercolation.Criticality.NormalClosureGrowth
 
 namespace OAI
 

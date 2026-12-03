@@ -1,5 +1,5 @@
-import three_flat.ram.TraceSuffixTail
-import three_flat.diagonal.TraceBitInput
+import ThreeFlat.RAM.TraceSuffixTail
+import ThreeFlat.Diagonal.TraceBitInput
 
 namespace OAI
 /-! # The oracle computes the prepared evaluator's actual public bits -/

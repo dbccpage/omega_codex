@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootCommutator
-import number_theory.duke_prime_degree.geometry.LeafNullClosure
+import NumberTheory.DukePrimeDegree.Geometry.RootCommutator
+import NumberTheory.DukePrimeDegree.Geometry.LeafNullClosure
 
 namespace OAI
 

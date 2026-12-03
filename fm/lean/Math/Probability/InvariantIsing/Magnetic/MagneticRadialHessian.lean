@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticFieldRadial
-import probability.invariant_ising.magnetic.MagneticLevelDerivative
-import probability.invariant_ising.fields.FieldHeightRadialHessian
+import Probability.InvariantIsing.Magnetic.MagneticFieldRadial
+import Probability.InvariantIsing.Magnetic.MagneticLevelDerivative
+import Probability.InvariantIsing.Fields.FieldHeightRadialHessian
 
 namespace OAI
 

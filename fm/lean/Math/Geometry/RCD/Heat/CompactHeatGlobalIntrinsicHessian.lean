@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatGlobalHessianLimit
-import geometry.rcd.sobolev.LocalHessianLimitPairing
-import geometry.rcd.heat.CompactHeatLimitOptimalTriplets
+import Geometry.RCD.Heat.CompactHeatGlobalHessianLimit
+import Geometry.RCD.Sobolev.LocalHessianLimitPairing
+import Geometry.RCD.Heat.CompactHeatLimitOptimalTriplets
 
 namespace OAI
 

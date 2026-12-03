@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReturnedBankDispatch
+import Computability.BorderVNP.DiagonalReturnedBankDispatch
 
 /-! # The source chart and issued reports at the observed frame address -/
 

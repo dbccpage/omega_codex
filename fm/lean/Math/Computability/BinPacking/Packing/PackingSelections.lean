@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import computability.bin_packing.inventory.CurrentMatches
-import computability.bin_packing.inventory.InventoryScores
+import Computability.BinPacking.Inventory.CurrentMatches
+import Computability.BinPacking.Inventory.InventoryScores
 
 namespace OAI
 

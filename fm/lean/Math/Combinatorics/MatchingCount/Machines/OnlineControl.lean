@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeCompiler
-import combinatorics.matching_count.tapes.OnlineComposition
+import Combinatorics.MatchingCount.Machines.TreeCompiler
+import Combinatorics.MatchingCount.Tapes.OnlineComposition
 
 namespace OAI
 

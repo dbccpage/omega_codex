@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.ColoredEdge
+import Combinatorics.MatchingCount.Graphs.ColoredEdge
 
 namespace OAI
 

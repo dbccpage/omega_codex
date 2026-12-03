@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Field
-import number_theory.ostmann.construction.CollisionTestTransfer
+import NumberTheory.Ostmann.Construction.CollisionTestTransfer
 
 namespace OAI
 

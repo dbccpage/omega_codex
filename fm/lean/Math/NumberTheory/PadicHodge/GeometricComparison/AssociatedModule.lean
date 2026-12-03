@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.Cech
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Cech
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
 
 /-! # Associated Module -/
 

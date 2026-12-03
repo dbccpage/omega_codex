@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.QRPermutationLogFormula
-import number_theory.arithmetic_groups.lattices.QRCompactLogBounds
-import number_theory.arithmetic_groups.lattices.compact.TriangularConjugates
+import NumberTheory.ArithmeticGroups.Lattices.QRPermutationLogFormula
+import NumberTheory.ArithmeticGroups.Lattices.QRCompactLogBounds
+import NumberTheory.ArithmeticGroups.Lattices.Compact.TriangularConjugates
 
 /-! # Permutation Log Control -/
 

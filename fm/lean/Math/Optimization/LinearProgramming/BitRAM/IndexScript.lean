@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.RAMCount
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.RAMCount
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Straight-line evaluation of actual address-only RAM instructions. -/
 namespace OAI

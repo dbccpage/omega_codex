@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.ProjectionDiagonal
-import analysis.finite_factor.crossed_product.InvariantConull
+import Analysis.FiniteFactor.CrossedProduct.ProjectionDiagonal
+import Analysis.FiniteFactor.CrossedProduct.InvariantConull
 
 namespace OAI
 

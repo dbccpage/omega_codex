@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeObservable
-import number_theory.ostmann.characters.MixedPairHaarRegularity
-import number_theory.ostmann.arithmetic.PrimePairHaarRegularity
-import number_theory.ostmann.arithmetic.MovingKernelTransport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeObservable
+import NumberTheory.Ostmann.Characters.MixedPairHaarRegularity
+import NumberTheory.Ostmann.Arithmetic.PrimePairHaarRegularity
+import NumberTheory.Ostmann.Arithmetic.MovingKernelTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.WellCapRegularity
-import mathematical_physics.continuum_coulomb.nuclei.NuclearRounding
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.WellCapRegularity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearRounding
 
 namespace OAI
 

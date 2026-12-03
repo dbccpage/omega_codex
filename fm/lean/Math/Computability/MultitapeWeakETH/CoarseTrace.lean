@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.TracePaths
+import Computability.MultitapeWeakETH.TracePaths
 
 /-! # The fixed-machine coarse trace lemma for timely successful paths -/
 

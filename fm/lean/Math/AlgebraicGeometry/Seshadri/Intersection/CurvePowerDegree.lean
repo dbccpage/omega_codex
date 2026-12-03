@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CohomologyIso
-import algebraic_geometry.seshadri.intersection.CurveDegreeAdditivity
+import AlgebraicGeometry.Seshadri.Cohomology.CohomologyIso
+import AlgebraicGeometry.Seshadri.Intersection.CurveDegreeAdditivity
 
 namespace OAI
 

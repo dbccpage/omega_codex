@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AmplifiedPoisson
-import number_theory.ostmann.quadratic_center.FrequencySplit
-import number_theory.ostmann.quadratic_center.NormalizedPoisson
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedPoisson
+import NumberTheory.Ostmann.QuadraticCenter.FrequencySplit
+import NumberTheory.Ostmann.QuadraticCenter.NormalizedPoisson
 
 namespace OAI
 

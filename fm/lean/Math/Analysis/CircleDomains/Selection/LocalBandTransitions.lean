@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.BandStability
-import analysis.circle_domains.sobolev.PeriodizedLevels
+import Analysis.CircleDomains.Selection.BandStability
+import Analysis.CircleDomains.Sobolev.PeriodizedLevels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Probability.CircleNullImage
 
 namespace OAI
 

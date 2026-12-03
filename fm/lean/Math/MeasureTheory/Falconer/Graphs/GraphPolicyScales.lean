@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphScaleData
-import measure_theory.falconer.estimates.FarPolicyScales
+import MeasureTheory.Falconer.Graphs.GraphScaleData
+import MeasureTheory.Falconer.Estimates.FarPolicyScales
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.FractionalBandGeometry
+import Probability.BenjaminiSchramm.FractionalBandGeometry
 
 namespace OAI
 

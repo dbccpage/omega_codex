@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.ArrayFill
+import Optimization.LinearProgramming.RAM.ArrayFill
 
 /-! Fixed address-bank bookkeeping for the full pivot prefix. The packed input and row
 buffers occupy the scalar bank. The pivot table occupies a disjoint high address-bank region. -/

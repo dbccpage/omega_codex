@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeTupleDecomposition
+import NumberTheory.CubicMoment.Estimates.PrimeTupleDecomposition
 
 namespace OAI
 

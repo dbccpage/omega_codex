@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityTelescoping
+import Probability.Perceptron.Cavity.CavityTelescoping
 
 namespace OAI
 

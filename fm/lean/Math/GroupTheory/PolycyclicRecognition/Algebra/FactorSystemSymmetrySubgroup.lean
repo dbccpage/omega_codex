@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FactorSystemTwist
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemTwist
 
 namespace OAI
 

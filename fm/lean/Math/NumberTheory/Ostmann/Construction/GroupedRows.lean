@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.Diagonal
-import number_theory.ostmann.construction.FiniteTransfer
+import NumberTheory.Ostmann.Construction.Diagonal
+import NumberTheory.Ostmann.Construction.FiniteTransfer
 
 namespace OAI
 

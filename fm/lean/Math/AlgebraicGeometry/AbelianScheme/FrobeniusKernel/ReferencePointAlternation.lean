@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferenceFieldAlternation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointFieldPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferenceFieldAlternation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointFieldPairing
 
 /-! # Reference Point Alternation -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.LineGraphs
-import algebraic_geometry.hodge_conjecture.theta_cycle.SquareRoot
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LineGraphs
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SquareRoot
 
 /-! # Line Periods -/
 

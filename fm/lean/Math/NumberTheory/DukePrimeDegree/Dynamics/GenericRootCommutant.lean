@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootOrbitRationality
+import NumberTheory.DukePrimeDegree.Dynamics.RootOrbitRationality
 
 namespace OAI
 

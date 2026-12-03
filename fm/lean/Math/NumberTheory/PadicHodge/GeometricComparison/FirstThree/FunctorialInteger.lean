@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.FunctorialMap
-import algebraic_geometry.comparison.betti.complex.Extension
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.FunctorialMap
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Functorial Integer -/
 

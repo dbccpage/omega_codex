@@ -1,8 +1,8 @@
 import Mathlib
-import set_theory.partition_consistency.construction.SaturatedMonoids
-import set_theory.partition_consistency.forcing.ProductForcing
-import set_theory.partition_consistency.forcing.ChoiceFailure
-import set_theory.partition_consistency.algebra.PlacementExtensions
+import SetTheory.PartitionConsistency.Construction.SaturatedMonoids
+import SetTheory.PartitionConsistency.Forcing.ProductForcing
+import SetTheory.PartitionConsistency.Forcing.ChoiceFailure
+import SetTheory.PartitionConsistency.Algebra.PlacementExtensions
 
 namespace OAI
 

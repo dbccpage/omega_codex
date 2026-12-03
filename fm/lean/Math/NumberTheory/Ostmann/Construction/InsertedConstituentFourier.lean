@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InsertedConstituentWords
+import NumberTheory.Ostmann.Construction.InsertedConstituentWords
 
 namespace OAI
 

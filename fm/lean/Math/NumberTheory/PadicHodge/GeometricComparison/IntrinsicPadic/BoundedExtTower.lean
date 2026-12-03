@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded.CohomologyTransition
-import number_theory.padic_hodge.integral_comparison.SequentialKernelLimit
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CohomologyTransition
+import NumberTheory.PadicHodge.IntegralComparison.SequentialKernelLimit
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
 
 /-! # Bounded Ext Tower -/
 

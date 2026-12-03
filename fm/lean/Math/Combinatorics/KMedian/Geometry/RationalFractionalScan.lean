@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalImageCost
-import combinatorics.k_median.geometry.RationalAllParameters
-import combinatorics.k_median.geometry.RationalFractionalInput
-import combinatorics.k_median.geometry.RationalUnitScan
+import Combinatorics.KMedian.Geometry.RationalImageCost
+import Combinatorics.KMedian.Geometry.RationalAllParameters
+import Combinatorics.KMedian.Geometry.RationalFractionalInput
+import Combinatorics.KMedian.Geometry.RationalUnitScan
 
 namespace OAI
 

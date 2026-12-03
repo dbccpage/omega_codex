@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CupScalarExtension
-import algebraic_geometry.complex_multiplication.cm.KnownRealization
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
-import algebraic_geometry.hodge_conjecture.cm_reduction.PolarizationFactor
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CupScalarExtension
+import AlgebraicGeometry.ComplexMultiplication.CM.KnownRealization
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PolarizationFactor
 
 /-! # Geometric Pairing -/
 

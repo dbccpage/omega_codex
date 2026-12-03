@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarEncoding
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarEncoding
 
 namespace OAI
 

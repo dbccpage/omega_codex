@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineCodec
-import optimization.linear_programming.price_game.MarketFlowMachineGraph
-import optimization.linear_programming.price_game.MarketBitStackReadout
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineCodec
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineGraph
+import Optimization.LinearProgramming.PriceGame.MarketBitStackReadout
 
 /-! The serialized bit-scaling action performs the same primal and dual update as the
 typed residual-network solver. -/

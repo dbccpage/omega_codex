@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionFourCommandCutoff
-import computability.near_square_root.BoundedProgramForget
-import computability.near_square_root.ScheduleRegisterSelectLink
+import Computability.NearSquareRoot.CRTPositionFourCommandCutoff
+import Computability.NearSquareRoot.BoundedProgramForget
+import Computability.NearSquareRoot.ScheduleRegisterSelectLink
 
 /-! # Correctness of cutoff dispatch without a reserve assumption -/
 

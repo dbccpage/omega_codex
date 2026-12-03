@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.MellinBoundedFrequencyLimit
-import number_theory.joint_dickman.amplification.BinWeightedMarginal
-import number_theory.joint_dickman.arithmetic.FiniteBinDistributionDischarge
+import NumberTheory.JointDickman.Analysis.MellinBoundedFrequencyLimit
+import NumberTheory.JointDickman.Amplification.BinWeightedMarginal
+import NumberTheory.JointDickman.Arithmetic.FiniteBinDistributionDischarge
 
 namespace OAI
 

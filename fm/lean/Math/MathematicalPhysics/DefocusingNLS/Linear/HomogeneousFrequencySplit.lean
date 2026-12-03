@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorCompact
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorBound
-import mathematical_physics.defocusing_nls.linear.HomogeneousDyadicPartition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorCompact
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDyadicPartition
 
 namespace OAI
 

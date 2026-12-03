@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerWalshPackedProfile
-import computability.near_square_root.PhysicalWalshCompileNodeRoutedTotal
-import computability.near_square_root.SelectedPhysicalKernel
+import Computability.NearSquareRoot.FixedLayerWalshPackedProfile
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeRoutedTotal
+import Computability.NearSquareRoot.SelectedPhysicalKernel
 
 /-! # From the physical XOR opcodes to both costs of the same compiled piece -/
 

@@ -1,5 +1,5 @@
-import probability.posterior_replicas.information.ObservationCorrelation
-import probability.posterior_replicas.information.ReplicaLoss
+import Probability.PosteriorReplicas.Information.ObservationCorrelation
+import Probability.PosteriorReplicas.Information.ReplicaLoss
 
 namespace OAI
 

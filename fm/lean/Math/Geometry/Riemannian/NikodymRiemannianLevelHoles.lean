@@ -1,6 +1,6 @@
-import geometry.nikodym.LocalCoordinateHoles
-import geometry.riemannian.LengthSpace
-import geometry.riemannian.NikodymAmbientDistance
+import Geometry.Nikodym.LocalCoordinateHoles
+import Geometry.Riemannian.LengthSpace
+import Geometry.Riemannian.NikodymAmbientDistance
 
 noncomputable section
 open Set Metric Filter Bundle Manifold

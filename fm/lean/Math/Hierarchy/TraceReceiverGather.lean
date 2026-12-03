@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverForest
-import three_flat.ram.TickMountedPins
-import three_flat.ram.HistoryPadCorrect
-import three_flat.ram.HistoryReadyTape
-import three_flat.ram.HistoryGeneratedStore
+import Hierarchy.TraceReceiverForest
+import ThreeFlat.RAM.TickMountedPins
+import ThreeFlat.RAM.HistoryPadCorrect
+import ThreeFlat.RAM.HistoryReadyTape
+import ThreeFlat.RAM.HistoryGeneratedStore
 
 namespace OAI
 /-! # Gathering selected roots from their physical four-word streams

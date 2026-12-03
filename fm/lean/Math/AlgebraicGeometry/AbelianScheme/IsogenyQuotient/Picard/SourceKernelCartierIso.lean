@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.SourceKernelCartierEmbedding
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CoprimeKernelCartierIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.GroupEmbeddingIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelCartierComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.SourceKernelCartierEmbedding
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CoprimeKernelCartierIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.GroupEmbeddingIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelCartierComparison
 
 /-! # Source Kernel Cartier Iso -/
 

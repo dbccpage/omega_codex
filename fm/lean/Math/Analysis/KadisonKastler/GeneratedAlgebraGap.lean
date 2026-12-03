@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedKaplansky
-import analysis.kadison_kastler.RestrictionGap
+import Analysis.KadisonKastler.PublishedKaplansky
+import Analysis.KadisonKastler.RestrictionGap
 
 namespace OAI
 

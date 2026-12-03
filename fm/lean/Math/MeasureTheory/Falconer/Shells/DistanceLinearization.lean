@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.DyadicCube
+import MeasureTheory.Falconer.Geometry.DyadicCube
 import Mathlib.Analysis.InnerProductSpace.Basic
 
 namespace OAI

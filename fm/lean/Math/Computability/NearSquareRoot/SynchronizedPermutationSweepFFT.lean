@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweep
-import computability.near_square_root.SynchronizedPermutationBatchSemantics
-import computability.near_square_root.SynchronizedPackedPermutation
+import Computability.NearSquareRoot.SynchronizedPermutationSweep
+import Computability.NearSquareRoot.SynchronizedPermutationBatchSemantics
+import Computability.NearSquareRoot.SynchronizedPackedPermutation
 
 /-! # Batched Fourier permutations on the tape's natural list of records -/
 

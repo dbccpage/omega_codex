@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ZariskiExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ZariskiExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
 import Mathlib.CategoryTheory.Limits.FullSubcategory

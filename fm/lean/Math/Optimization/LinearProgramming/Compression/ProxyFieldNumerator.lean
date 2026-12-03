@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyProgram
-import optimization.linear_programming.field_transfer.Proxy
+import Optimization.LinearProgramming.Compression.ProxyProgram
+import Optimization.LinearProgramming.FieldTransfer.Proxy
 
 namespace OAI
 namespace Optimization

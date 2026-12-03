@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.DistanceEligibleIndices
-import measure_theory.falconer.estimates.DistanceActivityStrip
-import measure_theory.falconer.graphs.DistancePairDegree
+import MeasureTheory.Falconer.Estimates.DistanceEligibleIndices
+import MeasureTheory.Falconer.Estimates.DistanceActivityStrip
+import MeasureTheory.Falconer.Graphs.DistancePairDegree
 
 namespace OAI
 

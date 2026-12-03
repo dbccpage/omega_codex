@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSourceDeriv
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSupportZero
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSourceDeriv
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSupportZero
 
 namespace OAI
 

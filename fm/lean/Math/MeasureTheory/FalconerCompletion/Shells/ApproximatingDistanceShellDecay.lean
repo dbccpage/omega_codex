@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.estimates.AssemblySmallParameters
-import measure_theory.falconer_completion.graphs.AssemblyPairCoefficientSum
-import measure_theory.falconer_completion.shells.TwoProfileComponentShell
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Estimates.AssemblySmallParameters
+import MeasureTheory.FalconerCompletion.Graphs.AssemblyPairCoefficientSum
+import MeasureTheory.FalconerCompletion.Shells.TwoProfileComponentShell
 
 namespace OAI
 

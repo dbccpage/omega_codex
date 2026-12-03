@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldFiniteNeighborhood
-import probability.invariant_ising.fields.FieldHeightUpdate
+import Probability.InvariantIsing.Fields.FieldFiniteNeighborhood
+import Probability.InvariantIsing.Fields.FieldHeightUpdate
 
 namespace OAI
 

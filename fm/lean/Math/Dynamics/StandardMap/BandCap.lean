@@ -1,4 +1,4 @@
-import dynamics.standard_map.BandGeometry
+import Dynamics.StandardMap.BandGeometry
 
 namespace OAI
 

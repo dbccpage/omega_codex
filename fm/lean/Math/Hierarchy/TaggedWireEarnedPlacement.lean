@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireEarnedPlacementCore
-import hierarchy.TaggedWireEarnedEdges
-import hierarchy.ProbeFixedRowFaces
-import hierarchy.ProbePaidOriginalFaces
+import Hierarchy.TaggedWireEarnedPlacementCore
+import Hierarchy.TaggedWireEarnedEdges
+import Hierarchy.ProbeFixedRowFaces
+import Hierarchy.ProbePaidOriginalFaces
 
 namespace OAI
 /-! The catalogue roles of each earned ballot on the genuine dated board. -/

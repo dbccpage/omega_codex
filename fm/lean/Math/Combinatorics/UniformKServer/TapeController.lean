@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochExpectation
-import combinatorics.uniform_k_server.EpochFinite
+import Combinatorics.UniformKServer.EpochExpectation
+import Combinatorics.UniformKServer.EpochFinite
 
 namespace OAI
 

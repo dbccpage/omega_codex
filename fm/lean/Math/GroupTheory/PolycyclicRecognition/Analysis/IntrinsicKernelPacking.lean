@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicTriangularRealization
-import group_theory.polycyclic_recognition.geometry.SmoothExponentialHeight
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicTriangularRealization
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothExponentialHeight
 
 namespace OAI
 

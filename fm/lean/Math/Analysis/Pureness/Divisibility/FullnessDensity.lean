@@ -1,5 +1,5 @@
-import analysis.pureness.completion.ClosedIdeals
-import analysis.pureness.operators.FiniteIdealSums
+import Analysis.Pureness.Completion.ClosedIdeals
+import Analysis.Pureness.Operators.FiniteIdealSums
 import Mathlib.Analysis.Normed.Ring.Units
 
 namespace OAI

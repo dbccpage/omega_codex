@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CorrugationFrameOperatorBounds
-import geometry.nodal_sets.hausdorff.HausdorffDistortion
+import Geometry.NodalSets.Charts.CorrugationFrameOperatorBounds
+import Geometry.NodalSets.Hausdorff.HausdorffDistortion
 
 namespace OAI
 

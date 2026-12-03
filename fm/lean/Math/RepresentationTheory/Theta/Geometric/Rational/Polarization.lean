@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.Hermitian
-import representation_theory.theta.geometric.rational.PeriodCM
+import RepresentationTheory.Theta.Geometric.Period.Hermitian
+import RepresentationTheory.Theta.Geometric.Rational.PeriodCM
 
 /-! # Polarization -/
 

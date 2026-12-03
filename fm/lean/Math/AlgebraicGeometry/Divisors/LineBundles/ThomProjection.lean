@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.projection.NormalRestriction
-import algebraic_geometry.divisors.line_bundles.projection.Immersion
-import algebraic_geometry.divisors.line_bundles.CenteredManifoldChart
-import algebraic_geometry.cycle_class.thom.Degree
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExtensionNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Projection.NormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Projection.Immersion
+import AlgebraicGeometry.Divisors.LineBundles.CenteredManifoldChart
+import AlgebraicGeometry.CycleClass.Thom.Degree
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExtensionNaturality
 
 /-! # Thom Projection -/
 

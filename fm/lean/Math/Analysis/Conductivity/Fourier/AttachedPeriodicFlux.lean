@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.conductivity.sources.AngularPhysicalTest
-import analysis.conductivity.sources.FaceIntegral
-import analysis.conductivity.variational.PhysicalFaceSum
-import analysis.conductivity.geometry.AffineCylinderIntegral
-import analysis.conductivity.sources.FacePasting
-import analysis.conductivity.sources.FluxCylinder
+import Analysis.Conductivity.Sources.AngularPhysicalTest
+import Analysis.Conductivity.Sources.FaceIntegral
+import Analysis.Conductivity.Variational.PhysicalFaceSum
+import Analysis.Conductivity.Geometry.AffineCylinderIntegral
+import Analysis.Conductivity.Sources.FacePasting
+import Analysis.Conductivity.Sources.FluxCylinder
 
 namespace OAI
 

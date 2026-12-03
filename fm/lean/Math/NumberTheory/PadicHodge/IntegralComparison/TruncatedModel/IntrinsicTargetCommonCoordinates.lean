@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.IntrinsicCechCoefficientComposite
-import number_theory.padic_hodge.integral_comparison.truncated_model.TargetCommonReferenceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.IntrinsicCechCoefficientComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TargetCommonReferenceCoordinates
 
 /-! # Intrinsic Target Common Coordinates -/
 

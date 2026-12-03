@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TermsAreSheaves
-import number_theory.padic_hodge.geometric_comparison.SheafificationLeft
-import algebraic_geometry.crystalline.cohomology.cech.Resolution
-import algebraic_geometry.crystalline.cohomology.cech.AugmentedSections
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermsAreSheaves
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationLeft
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.AugmentedSections
 
 /-! # Sheaf Degree Zero -/
 

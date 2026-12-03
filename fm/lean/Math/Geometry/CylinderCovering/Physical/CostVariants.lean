@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.physical.CostVariantsDefinitions
-import geometry.cylinder_covering.physical.Coordinates
-import geometry.cylinder_covering.radial.CapCosts
-import geometry.cylinder_covering.radial.SqrtCap
+import Geometry.CylinderCovering.Physical.CostVariantsDefinitions
+import Geometry.CylinderCovering.Physical.Coordinates
+import Geometry.CylinderCovering.Radial.CapCosts
+import Geometry.CylinderCovering.Radial.SqrtCap
 
 namespace OAI
 

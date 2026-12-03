@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_point.ShiftedMap
-import number_theory.padic_hodge.integral_comparison.projective_point.ReferenceUnitClass
-import number_theory.padic_hodge.integral_comparison.projective.UnitConcentrationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.ShiftedMap
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ReferenceUnitClass
+import NumberTheory.PadicHodge.IntegralComparison.Projective.UnitConcentrationCoordinates
 
 /-! # Local Section Data -/
 

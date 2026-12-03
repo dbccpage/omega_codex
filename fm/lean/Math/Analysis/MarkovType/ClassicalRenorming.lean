@@ -1,5 +1,5 @@
-import analysis.markov_type.JamesEnflo
-import analysis.markov_type.PisierPowerRenorming
+import Analysis.MarkovType.JamesEnflo
+import Analysis.MarkovType.PisierPowerRenorming
 
 namespace OAI
 

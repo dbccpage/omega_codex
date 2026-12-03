@@ -1,4 +1,4 @@
-import analysis.numerical_range.CauchyProjection
+import Analysis.NumericalRange.CauchyProjection
 
 namespace OAI
 

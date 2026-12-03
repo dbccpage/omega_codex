@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MatchedLevelExtraction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ScalarConjugate
-import algebraic_geometry.hodge_conjecture.cm_extraction.LiftedRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MatchedLevelExtraction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ScalarConjugate
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LiftedRestriction
 
 /-! # Coefficient Extraction -/
 

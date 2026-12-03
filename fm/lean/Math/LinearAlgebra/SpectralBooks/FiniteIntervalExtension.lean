@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.FiniteIntervalPoint
-import linear_algebra.spectral_books.FinitePriceSpace
-import linear_algebra.spectral_books.GeodesicExtensionTower
+import LinearAlgebra.SpectralBooks.SiteTensor.FiniteIntervalPoint
+import LinearAlgebra.SpectralBooks.FinitePriceSpace
+import LinearAlgebra.SpectralBooks.GeodesicExtensionTower
 
 /-! # A metric midpoint extension preserving all finite tensor prices
 

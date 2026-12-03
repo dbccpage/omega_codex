@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.DomainExponential
+import Combinatorics.EditApproximation.Geometry.DomainExponential
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

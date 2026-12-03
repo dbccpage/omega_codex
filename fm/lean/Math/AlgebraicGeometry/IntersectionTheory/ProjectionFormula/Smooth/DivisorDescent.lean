@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DivisorPrincipal
-import algebraic_geometry.intersection_theory.projection_formula.component.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DivisorPrincipal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Principal
 
 /-! # Divisor Descent -/
 

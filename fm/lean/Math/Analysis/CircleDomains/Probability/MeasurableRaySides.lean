@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CrosscutPathSides
-import analysis.circle_domains.probability.RayFamilyMeasurable
+import Analysis.CircleDomains.Topology.CrosscutPathSides
+import Analysis.CircleDomains.Probability.RayFamilyMeasurable
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

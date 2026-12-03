@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramLiteralState
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramMemory
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramLiteralState
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramMemory
 
 namespace OAI.Algorithms
 

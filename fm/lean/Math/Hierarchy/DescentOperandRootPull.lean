@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemChipProjection
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentResetStemChipProjection
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # The root packet at the original actor of every reset operand row -/

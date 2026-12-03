@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_ricci.MatrixWirtinger
-import geometry.prescribed_ricci.MatrixWirtingerExtra
-import geometry.prescribed_ricci.VolumePathRicci
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.MatrixWirtinger
+import Geometry.PrescribedRicci.MatrixWirtingerExtra
+import Geometry.PrescribedRicci.VolumePathRicci
 
 namespace OAI
 

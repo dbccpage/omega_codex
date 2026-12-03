@@ -1,5 +1,5 @@
-import algebra.depth_five.MixedOperator
-import algebra.depth_five.IteratedDerivative
+import Algebra.DepthFive.MixedOperator
+import Algebra.DepthFive.IteratedDerivative
 
 namespace OAI
 

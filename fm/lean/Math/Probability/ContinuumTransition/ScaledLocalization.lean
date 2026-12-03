@@ -1,4 +1,4 @@
-import probability.continuum_transition.ScaledBounded
+import Probability.ContinuumTransition.ScaledBounded
 
 namespace OAI
 

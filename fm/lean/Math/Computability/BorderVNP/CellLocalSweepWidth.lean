@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalSweepFields
-import computability.border_vnp.CellBoxSpanWidth
+import Computability.BorderVNP.CellLocalSweepFields
+import Computability.BorderVNP.CellBoxSpanWidth
 
 /-! # Width of the real scalar fields passed to each compact box visit -/
 

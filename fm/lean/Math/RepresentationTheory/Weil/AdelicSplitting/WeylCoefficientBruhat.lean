@@ -1,8 +1,8 @@
-import representation_theory.weil.adelic_splitting.WeylCoefficientTransport
-import representation_theory.weil.adelic_splitting.ComplexWeylCoefficients
-import representation_theory.weil.unitary_splitting.RealWeylCoefficients
-import representation_theory.weil.unitary_splitting.WeylSynthesisAdd
-import representation_theory.weil.local.ArchimedeanClassification
+import RepresentationTheory.Weil.AdelicSplitting.WeylCoefficientTransport
+import RepresentationTheory.Weil.AdelicSplitting.ComplexWeylCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.RealWeylCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesisAdd
+import RepresentationTheory.Weil.Local.ArchimedeanClassification
 
 /-! # Weyl Coefficient Bruhat -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWideCorrectedSpillRun
+import Hierarchy.ProbeFixedWideCorrectedSpillRun
 
 namespace OAI
 /-! # Concrete paid register snapshot retained by both variants of the dated spill network -/

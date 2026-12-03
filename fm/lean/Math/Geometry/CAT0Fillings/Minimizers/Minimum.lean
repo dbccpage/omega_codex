@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.minimizers.Normalization
+import Geometry.CAT0Fillings.Minimizers.Normalization
 
 namespace OAI
 

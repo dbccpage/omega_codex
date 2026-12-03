@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.ConstantCoefficient01
-import combinatorics.sum_product.alignment.RoughJoint01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.ConstantCoefficient01
+import Combinatorics.SumProduct.Alignment.RoughJoint01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

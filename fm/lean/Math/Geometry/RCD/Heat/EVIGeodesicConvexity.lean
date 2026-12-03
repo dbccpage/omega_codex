@@ -1,5 +1,5 @@
-import geometry.rcd.heat.EVIInitialLimit
-import geometry.rcd.transport.GeodesicSquareLower
+import Geometry.RCD.Heat.EVIInitialLimit
+import Geometry.RCD.Transport.GeodesicSquareLower
 
 namespace OAI
 

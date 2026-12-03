@@ -1,4 +1,4 @@
-import algebra.determinantal.Nilpotents
+import Algebra.Determinantal.Nilpotents
 
 namespace OAI
 

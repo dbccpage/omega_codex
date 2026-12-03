@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.KMSMomentConstants
+import Computability.DirectedFeedback.Probability.KMSMomentConstants
 
 namespace OAI
 

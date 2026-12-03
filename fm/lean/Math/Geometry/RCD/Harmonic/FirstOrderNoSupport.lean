@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderSupportThreshold
-import geometry.rcd.transport.FirstOrderUniformDistortion
+import Geometry.RCD.Harmonic.FirstOrderSupportThreshold
+import Geometry.RCD.Transport.FirstOrderUniformDistortion
 
 namespace OAI
 

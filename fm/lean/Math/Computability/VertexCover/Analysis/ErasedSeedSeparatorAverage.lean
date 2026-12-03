@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.GraphCompleteness
-import computability.vertex_cover.analysis.OppositePairSeparatorResidual
+import Computability.VertexCover.Analysis.GraphCompleteness
+import Computability.VertexCover.Analysis.OppositePairSeparatorResidual
 
 namespace OAI
 

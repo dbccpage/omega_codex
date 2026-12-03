@@ -1,4 +1,4 @@
-import analysis.rotation_weights.LogarithmicDrops
+import Analysis.RotationWeights.LogarithmicDrops
 
 namespace OAI
 

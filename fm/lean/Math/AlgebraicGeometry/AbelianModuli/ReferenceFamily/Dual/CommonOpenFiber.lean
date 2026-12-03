@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.OpenChart
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.OpenChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualReduction
 
 /-! # Common Open Fiber -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetAverage
-import number_theory.ostmann.tree.SamePairMajorant
+import NumberTheory.Ostmann.Tree.QuartetAverage
+import NumberTheory.Ostmann.Tree.SamePairMajorant
 
 namespace OAI
 

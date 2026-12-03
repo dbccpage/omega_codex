@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.UniformWrapper
-import combinatorics.uniform_k_server.StackCoins
+import Combinatorics.UniformKServer.UniformWrapper
+import Combinatorics.UniformKServer.StackCoins
 
 namespace OAI
 

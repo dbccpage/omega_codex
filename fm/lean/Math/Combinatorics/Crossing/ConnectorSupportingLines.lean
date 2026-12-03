@@ -1,5 +1,5 @@
-import combinatorics.crossing.SpokePieceIsolation
-import combinatorics.crossing.SpokeEndpointSeparation
+import Combinatorics.Crossing.SpokePieceIsolation
+import Combinatorics.Crossing.SpokeEndpointSeparation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.SymmetryAtPoint
-import algebraic_geometry.picard.poincare_bundle.line.SymmetryFormulaFibers
-import algebraic_geometry.picard.poincare_bundle.bilinear.ContractionIntertwining
-import algebraic_geometry.picard.poincare_bundle.FramedInducingFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.SymmetryAtPoint
+import AlgebraicGeometry.Picard.PoincareBundle.Line.SymmetryFormulaFibers
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ContractionIntertwining
+import AlgebraicGeometry.Picard.PoincareBundle.FramedInducingFormula
 
 /-! # Inducing Fiber Contraction Symmetry -/
 

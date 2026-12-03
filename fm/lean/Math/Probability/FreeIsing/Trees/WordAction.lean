@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.RadialRepresentation
-import probability.free_ising.trees.Koopman
+import Probability.FreeIsing.Estimates.RadialRepresentation
+import Probability.FreeIsing.Trees.Koopman
 
 namespace OAI
 

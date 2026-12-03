@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.TriangularFold
+import Geometry.WeakHessian.LocalBounds.TriangularFold
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.ram.TickGreedyRow
-import three_flat.diagonal.TickGreedyNested
-import three_flat.diagonal.TickGreedyWord
+import ThreeFlat.RAM.TickGreedyRow
+import ThreeFlat.Diagonal.TickGreedyNested
+import ThreeFlat.Diagonal.TickGreedyWord
 
 namespace OAI
 /-! # The native packing update is the greedy schedule on natural numbers -/

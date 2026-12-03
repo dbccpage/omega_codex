@@ -1,6 +1,6 @@
-import hierarchy.DescentReached
-import hierarchy.DescentNamedPlacement
-import hierarchy.DescentDensePhysicalOrder
+import Hierarchy.DescentReached
+import Hierarchy.DescentNamedPlacement
+import Hierarchy.DescentDensePhysicalOrder
 
 namespace OAI
 /-! # Start the first nonlinear ordinary choice on the numbered physical seed graph

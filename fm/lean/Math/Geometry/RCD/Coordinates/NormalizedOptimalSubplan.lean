@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalMidpointSplice
+import Geometry.RCD.Transport.OptimalMidpointSplice
 
 namespace OAI
 

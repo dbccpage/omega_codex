@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.RegularFunctionContinuity
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import RepresentationTheory.Theta.Geometric.RegularFunctionContinuity
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 
 /-! # Open Regular Function Values -/
 

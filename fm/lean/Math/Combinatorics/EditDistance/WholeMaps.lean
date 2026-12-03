@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.UpperBound
-import combinatorics.edit_distance.AlphabetLower
+import Combinatorics.EditDistance.UpperBound
+import Combinatorics.EditDistance.AlphabetLower
 
 namespace OAI
 

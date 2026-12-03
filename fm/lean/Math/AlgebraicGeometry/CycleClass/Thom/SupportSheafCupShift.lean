@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SupportSheafCupCochain
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportExactnessShift
+import AlgebraicGeometry.CycleClass.Thom.SupportSheafCupCochain
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportExactnessShift
 
 /-! # Support Sheaf Cup Shift -/
 

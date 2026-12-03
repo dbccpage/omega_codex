@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.FirstVisitRatioTail
+import NumberTheory.Jacobsthal.Paths.FirstVisitRatioTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PositiveDensityRetained
+import Combinatorics.Progressions.Probability.PositiveDensityRetained
 
 namespace OAI
 

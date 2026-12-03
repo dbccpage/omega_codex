@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionDiskCoverage
-import analysis.riesz_rectifiability.projections.CoveredProjectionCharts
+import Analysis.RieszRectifiability.Restart.ActiveProjectionDiskCoverage
+import Analysis.RieszRectifiability.Projections.CoveredProjectionCharts
 
 namespace OAI
 

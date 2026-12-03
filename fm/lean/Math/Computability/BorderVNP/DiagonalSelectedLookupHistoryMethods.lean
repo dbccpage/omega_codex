@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedLookupProjections
-import computability.border_vnp.DiagonalReplayCandidateBanks
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalReplayCandidateBanks
 
 /-! # The issued history and its exact tail evidence -/
 

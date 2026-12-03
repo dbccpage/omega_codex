@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.brown_measure.Model
+import Analysis.BrownMeasure.Model
 
 namespace OAI
 

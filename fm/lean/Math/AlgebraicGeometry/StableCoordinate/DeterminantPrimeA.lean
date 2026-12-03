@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.ObstructionDomains
+import AlgebraicGeometry.StableCoordinate.ObstructionDomains
 import Mathlib.RingTheory.MvPolynomial.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FiniteRieszPairing
-import analysis.riesz_rectifiability.limits.LipschitzMomentConvergence
+import Analysis.RieszRectifiability.Kernel.FiniteRieszPairing
+import Analysis.RieszRectifiability.Limits.LipschitzMomentConvergence
 
 namespace OAI
 

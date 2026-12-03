@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.BinarySeries
-import computability.degree_rigidity.computability.RationalCut
+import Computability.DegreeRigidity.Computability.BinarySeries
+import Computability.DegreeRigidity.Computability.RationalCut
 
 namespace OAI
 

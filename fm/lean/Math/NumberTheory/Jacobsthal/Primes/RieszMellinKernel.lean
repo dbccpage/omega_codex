@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.LocalZeroMass
+import NumberTheory.Jacobsthal.Estimates.LocalZeroMass
 
 namespace OAI
 

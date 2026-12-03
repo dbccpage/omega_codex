@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Expectation
+import Combinatorics.ThinTrees.Expectation
 
 namespace OAI
 

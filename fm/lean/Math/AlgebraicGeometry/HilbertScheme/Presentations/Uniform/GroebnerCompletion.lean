@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.ControlledCompletionCertificates
-import algebraic_geometry.hilbert_scheme.presentations.CriticalPairRemainders
-import algebraic_geometry.hilbert_scheme.presentations.BuchbergerCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.ControlledCompletionCertificates
+import AlgebraicGeometry.HilbertScheme.Presentations.CriticalPairRemainders
+import AlgebraicGeometry.HilbertScheme.Presentations.BuchbergerCriterion
 import Mathlib.Data.Nat.Find
 
 /-! # Groebner Completion -/

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.LocalRandomSourceQuery
-import combinatorics.edit_approximation.refinement.ComputedEarlierInputBudget
-import combinatorics.edit_approximation.refinement.ComputedGroupNumerical
+import Combinatorics.EditApproximation.Geometry.LocalRandomSourceQuery
+import Combinatorics.EditApproximation.Refinement.ComputedEarlierInputBudget
+import Combinatorics.EditApproximation.Refinement.ComputedGroupNumerical
 
 namespace OAI
 

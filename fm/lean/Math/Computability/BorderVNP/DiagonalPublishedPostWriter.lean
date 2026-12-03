@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalWriterPostAtOwner
+import Computability.BorderVNP.DiagonalWriterPostAtOwner
 
 /-! # The original published writer used by a native post-call request -/
 

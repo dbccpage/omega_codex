@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.NonprincipalBoundary
-import number_theory.dirichlet_l.prime_rows.WGrowth
+import NumberTheory.DirichletL.PrimeRows.NonprincipalBoundary
+import NumberTheory.DirichletL.PrimeRows.WGrowth
 
 namespace OAI
 

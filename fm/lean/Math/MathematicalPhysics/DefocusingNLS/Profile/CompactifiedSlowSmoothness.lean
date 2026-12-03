@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.CompactifiedSlowDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.CompactifiedSlowDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 

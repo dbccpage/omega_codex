@@ -1,8 +1,8 @@
 import Mathlib.FieldTheory.AlgebraicClosure
 import Mathlib.RingTheory.Etale.Field
 import Mathlib.RingTheory.Etale.Kaehler
-import number_theory.pi_exponent.analysis.LogarithmicObstruction
-import number_theory.pi_exponent.local_algebra.TranscendenceBasisReduction
+import NumberTheory.PiExponent.Analysis.LogarithmicObstruction
+import NumberTheory.PiExponent.LocalAlgebra.TranscendenceBasisReduction
 
 namespace OAI
 

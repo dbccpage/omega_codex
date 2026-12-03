@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterPerronEstimate
-import number_theory.joint_dickman.analysis.CharacterScaleDecay
+import NumberTheory.JointDickman.Analysis.CharacterPerronEstimate
+import NumberTheory.JointDickman.Analysis.CharacterScaleDecay
 
 namespace OAI
 

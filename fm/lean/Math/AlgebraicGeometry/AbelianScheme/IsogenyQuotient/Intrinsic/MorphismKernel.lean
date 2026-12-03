@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.RelativeAnnihilator
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.RelativeAnnihilator
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Morphism Kernel -/
 

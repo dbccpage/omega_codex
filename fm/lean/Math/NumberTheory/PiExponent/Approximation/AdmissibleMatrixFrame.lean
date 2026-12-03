@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.WeightedAffineFrame
-import number_theory.pi_exponent.jets.AffineJetCoefficientInterface
+import NumberTheory.PiExponent.Ampleness.WeightedAffineFrame
+import NumberTheory.PiExponent.Jets.AffineJetCoefficientInterface
 
 namespace OAI
 

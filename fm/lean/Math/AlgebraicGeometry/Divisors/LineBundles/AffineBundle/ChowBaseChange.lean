@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.open.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
 
 /-! # Chow Base Change -/
 

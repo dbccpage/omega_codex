@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CompatibleQadicChoice
-import algebraic_geometry.pel_moduli.cm_points.CompatiblePrime
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CompatibleQadicChoice
+import AlgebraicGeometry.PELModuli.CMPoints.CompatiblePrime
 
 /-! # Fixed Closure Point Prime -/
 

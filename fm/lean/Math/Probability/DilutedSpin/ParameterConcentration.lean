@@ -1,5 +1,5 @@
-import probability.diluted_spin.ConcentrationRate
-import probability.diluted_spin.SingletonRoot
+import Probability.DilutedSpin.ConcentrationRate
+import Probability.DilutedSpin.SingletonRoot
 
 namespace OAI
 

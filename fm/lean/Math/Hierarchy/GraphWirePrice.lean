@@ -1,5 +1,5 @@
-import hierarchy.GraphWireClass
-import hierarchy.WireProductPrice
+import Hierarchy.GraphWireClass
+import Hierarchy.WireProductPrice
 import Mathlib.Analysis.Normed.Module.Basic
 
 namespace OAI

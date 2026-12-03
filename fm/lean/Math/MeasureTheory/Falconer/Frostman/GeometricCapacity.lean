@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.DyadicGeometry
-import measure_theory.falconer.frostman.ContentBound
-import measure_theory.falconer.frostman.Capacity
+import MeasureTheory.Falconer.Geometry.DyadicGeometry
+import MeasureTheory.Falconer.Frostman.ContentBound
+import MeasureTheory.Falconer.Frostman.Capacity
 import Mathlib.MeasureTheory.OuterMeasure.OfFunction
 
 namespace OAI

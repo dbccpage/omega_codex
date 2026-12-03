@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.EdgeGraph
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeGraph
 
 namespace OAI
 

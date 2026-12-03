@@ -1,6 +1,6 @@
-import mathematical_physics.rapid_forcing.ClassicalSolution
-import mathematical_physics.rapid_forcing.Energy
-import mathematical_physics.rapid_forcing.Uniqueness
+import MathematicalPhysics.RapidForcing.ClassicalSolution
+import MathematicalPhysics.RapidForcing.Energy
+import MathematicalPhysics.RapidForcing.Uniqueness
 
 namespace OAI
 

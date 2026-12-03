@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
-import number_theory.catalan.determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
 
 namespace OAI
 

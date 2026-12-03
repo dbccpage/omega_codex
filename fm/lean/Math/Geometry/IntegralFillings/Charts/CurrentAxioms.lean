@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.integral_fillings.charts.Extensions
-import geometry.integral_fillings.jacobian.Coordinates
-import geometry.integral_fillings.charts.LinearMass
-import geometry.integral_fillings.charts.CurrentContinuity
+import Geometry.IntegralFillings.Charts.Extensions
+import Geometry.IntegralFillings.Jacobian.Coordinates
+import Geometry.IntegralFillings.Charts.LinearMass
+import Geometry.IntegralFillings.Charts.CurrentContinuity
 
 namespace OAI
 

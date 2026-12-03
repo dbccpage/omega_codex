@@ -1,6 +1,6 @@
 import Mathlib
-import probability.unimodular_percolation.clusters.LargeContacts
-import probability.unimodular_percolation.two_cluster.Score
+import Probability.UnimodularPercolation.Clusters.LargeContacts
+import Probability.UnimodularPercolation.TwoCluster.Score
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceCenter
-import algebraic_geometry.resolution.blowups.global.CenterBoundaryColon
-import algebraic_geometry.resolution.blowups.ComaximalFactorUniqueness
-import algebraic_geometry.resolution.blowups.affine.KernelSums
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.CenterBoundaryColon
+import AlgebraicGeometry.Resolution.Blowups.ComaximalFactorUniqueness
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelSums
 
 /-! # Binary Incidence -/
 

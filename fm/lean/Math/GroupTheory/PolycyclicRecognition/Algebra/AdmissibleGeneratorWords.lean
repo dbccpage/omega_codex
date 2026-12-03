@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ContinuousFlowAffinity
-import group_theory.polycyclic_recognition.algebra.GeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Geometry.ContinuousFlowAffinity
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorSchemes
 
 namespace OAI
 

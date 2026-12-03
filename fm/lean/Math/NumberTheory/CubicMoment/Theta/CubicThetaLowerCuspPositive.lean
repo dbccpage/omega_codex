@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaLowerCusp
-import number_theory.cubic_moment.theta.CubicThetaShiftedPositiveSeries
-import number_theory.cubic_moment.theta.CubicThetaNormalizedSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaLowerCusp
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedPositiveSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaNormalizedSeries
 
 namespace OAI
 

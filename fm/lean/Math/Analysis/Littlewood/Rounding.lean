@@ -1,4 +1,4 @@
-import analysis.littlewood.Gaussian
+import Analysis.Littlewood.Gaussian
 
 namespace OAI
 

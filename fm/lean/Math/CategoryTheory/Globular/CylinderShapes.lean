@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderContractibility
+import CategoryTheory.Globular.CylinderContractibility
 
 namespace OAI
 

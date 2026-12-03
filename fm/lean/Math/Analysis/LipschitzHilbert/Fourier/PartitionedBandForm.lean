@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.PartitionedAnnularForm
-import analysis.lipschitz_hilbert.fourier.RectangularFrequencyCutoff
-import analysis.lipschitz_hilbert.trees.SlopePartitionGrid
+import Analysis.LipschitzHilbert.Fourier.PartitionedAnnularForm
+import Analysis.LipschitzHilbert.Fourier.RectangularFrequencyCutoff
+import Analysis.LipschitzHilbert.Trees.SlopePartitionGrid
 
 namespace OAI
 

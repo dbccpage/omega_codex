@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.ModelAppendedPairs
-import analysis.circle_domains.topology.CompactPriorityTest
-import analysis.circle_domains.topology.CompactHeightPullback
+import Analysis.CircleDomains.Transfer.ModelAppendedPairs
+import Analysis.CircleDomains.Topology.CompactPriorityTest
+import Analysis.CircleDomains.Topology.CompactHeightPullback
 
 namespace OAI
 

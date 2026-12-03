@@ -1,4 +1,4 @@
-import analysis.cotype.PatternPairing
+import Analysis.Cotype.PatternPairing
 
 namespace OAI
 

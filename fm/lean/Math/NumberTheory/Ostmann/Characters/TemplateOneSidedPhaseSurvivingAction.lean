@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesActual
-import number_theory.ostmann.characters.TemplateOneSidedPhaseSurvivingPair
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesActual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseSurvivingPair
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.ParameterIntrinsicCompatibility
-import algebraic_geometry.picard.poincare_bundle.intrinsic.TranslationTests
-import algebraic_geometry.picard.poincare_bundle.intrinsic.DescentIso
+import AlgebraicGeometry.Picard.PoincareBundle.ParameterIntrinsicCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.TranslationTests
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.DescentIso
 
 /-! # Parameter Intrinsic Iso -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticOuterBandBounds
-import number_theory.ostmann.quadratic.QuadraticSmallKernelHighBound
+import NumberTheory.Ostmann.Quadratic.QuadraticOuterBandBounds
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelHighBound
 
 namespace OAI
 

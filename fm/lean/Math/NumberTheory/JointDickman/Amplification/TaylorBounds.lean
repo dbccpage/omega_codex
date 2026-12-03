@@ -1,1 +1,1 @@
-import number_theory.prime_gaps.TaylorBounds
+import NumberTheory.PrimeGaps.TaylorBounds

@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorOrdinaryHop
-import hierarchy.DescentExteriorResetHop
-import hierarchy.DescentExteriorCalendar
+import Hierarchy.DescentExteriorOrdinaryHop
+import Hierarchy.DescentExteriorResetHop
+import Hierarchy.DescentExteriorCalendar
 
 namespace OAI
 /-! # Primitive inputs used at a public-pin ancestry step -/

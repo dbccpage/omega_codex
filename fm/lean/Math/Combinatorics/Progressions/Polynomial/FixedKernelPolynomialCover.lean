@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BoundedExtendedSiteSection
-import combinatorics.progressions.estimates.BoundedHomogeneousFactorization
-import combinatorics.progressions.linear.FixedKernelSiteImage
+import Combinatorics.Progressions.Estimates.BoundedExtendedSiteSection
+import Combinatorics.Progressions.Estimates.BoundedHomogeneousFactorization
+import Combinatorics.Progressions.Linear.FixedKernelSiteImage
 
 namespace OAI
 

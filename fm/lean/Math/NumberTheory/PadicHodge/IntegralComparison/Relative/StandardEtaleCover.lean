@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.StandardCover
+import NumberTheory.PadicHodge.IntegralComparison.Etale.StandardCover
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 

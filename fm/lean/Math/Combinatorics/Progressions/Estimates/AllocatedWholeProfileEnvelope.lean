@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedWholeProfileUniformCap
-import combinatorics.progressions.probability.AllocatedSiteWindowProbability
-import combinatorics.progressions.sampling.AllocatedBooleanRowsSampling
+import Combinatorics.Progressions.Estimates.AllocatedWholeProfileUniformCap
+import Combinatorics.Progressions.Probability.AllocatedSiteWindowProbability
+import Combinatorics.Progressions.Sampling.AllocatedBooleanRowsSampling
 
 namespace OAI
 

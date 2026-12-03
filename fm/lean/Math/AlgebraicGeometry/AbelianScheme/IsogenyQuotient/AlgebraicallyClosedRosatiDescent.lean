@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RecoveredPicardInjection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedHomDescent
-import algebraic_geometry.abelian_moduli.reference_family.RosatiBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RecoveredPicardInjection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedHomDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RosatiBaseChange
 
 /-! # Algebraically Closed Rosati Descent -/
 

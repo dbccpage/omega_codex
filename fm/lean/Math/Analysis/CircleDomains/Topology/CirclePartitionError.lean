@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CirclePartitionGradient
-import analysis.circle_domains.sobolev.PartitionLiftErrorSum
+import Analysis.CircleDomains.Sobolev.CirclePartitionGradient
+import Analysis.CircleDomains.Sobolev.PartitionLiftErrorSum
 
 namespace OAI
 

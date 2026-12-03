@@ -1,9 +1,9 @@
-import hierarchy.DescentRangeRegisterType
-import hierarchy.DescentRangePage
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentPreviousOperandLayout
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentRangeRegisterType
+import Hierarchy.DescentRangePage
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! The live packed argument bank and all three scalar reads, independently of the date that produced the bank. -/

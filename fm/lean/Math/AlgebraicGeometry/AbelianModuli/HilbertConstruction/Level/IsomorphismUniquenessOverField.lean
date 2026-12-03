@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.RigidityOverField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.RigidityOverField
 
 /-! # Isomorphism Uniqueness Over Field -/
 

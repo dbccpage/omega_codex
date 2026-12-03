@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.RootFamiliesAt
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ParametricIntegralAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.RootFamiliesAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ParametricIntegralAt
 
 /-! # Moments -/
 

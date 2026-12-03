@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorInstalledMatrix
-import hierarchy.DescentResetContactShapePayload
-import hierarchy.DescentResetStemRead
+import Hierarchy.DescentRotorInstalledMatrix
+import Hierarchy.DescentResetContactShapePayload
+import Hierarchy.DescentResetStemRead
 
 namespace OAI
 /-! # Previous signed donor slots for occupied contacts and empty structural reservations -/

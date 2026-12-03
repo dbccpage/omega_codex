@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.closed.CyclePushforward
-import algebraic_geometry.divisors.line_bundles.open.CycleRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Closed.CyclePushforward
+import AlgebraicGeometry.Divisors.LineBundles.Open.CycleRestriction
 
 /-! # Supported Cycle Lift -/
 

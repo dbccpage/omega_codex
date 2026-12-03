@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed_immersion.Outside
-import algebraic_geometry.comparison.betti.sheaf.ModuleStalkIsoCriterion
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.Outside
+import AlgebraicGeometry.Comparison.Betti.Sheaf.ModuleStalkIsoCriterion
 
 /-! # Module -/
 

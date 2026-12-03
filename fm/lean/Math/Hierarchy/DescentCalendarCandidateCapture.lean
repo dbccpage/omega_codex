@@ -1,8 +1,8 @@
-import hierarchy.DescentCalendarMeasuredChannels
-import hierarchy.DescentCalendarJointRegisters
-import hierarchy.DescentPhysicalContactInputs
-import hierarchy.DescentResetPeerCorrectionRoom
-import hierarchy.DescentGenuineRosterDistinct
+import Hierarchy.DescentCalendarMeasuredChannels
+import Hierarchy.DescentCalendarJointRegisters
+import Hierarchy.DescentPhysicalContactInputs
+import Hierarchy.DescentResetPeerCorrectionRoom
+import Hierarchy.DescentGenuineRosterDistinct
 
 namespace OAI
 /-! # Physical reachability bounds for every measured reset candidate channel -/

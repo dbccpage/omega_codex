@@ -1,4 +1,4 @@
-import hierarchy.DescentDatePortPaidRoom
+import Hierarchy.DescentDatePortPaidRoom
 
 namespace OAI
 /-! # The actual atom bank at each returned venue -/

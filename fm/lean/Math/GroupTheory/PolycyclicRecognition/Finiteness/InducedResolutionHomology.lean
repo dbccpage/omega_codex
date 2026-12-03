@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalInductionExact
+import GroupTheory.PolycyclicRecognition.Algebra.NormalInductionExact
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro
 
 namespace OAI

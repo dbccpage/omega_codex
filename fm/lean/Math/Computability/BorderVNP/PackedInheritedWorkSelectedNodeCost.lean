@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkNodeRectangle
-import computability.border_vnp.PackedInheritedWorkSelectedPreCost
-import computability.border_vnp.PackedInheritedWorkNamedCost
-import computability.border_vnp.PackedInheritedWorkHorizon
+import Computability.BorderVNP.PackedInheritedWorkNodeRectangle
+import Computability.BorderVNP.PackedInheritedWorkSelectedPreCost
+import Computability.BorderVNP.PackedInheritedWorkNamedCost
+import Computability.BorderVNP.PackedInheritedWorkHorizon
 
 /-! # Sparse width-gate charge at the real selected node -/
 

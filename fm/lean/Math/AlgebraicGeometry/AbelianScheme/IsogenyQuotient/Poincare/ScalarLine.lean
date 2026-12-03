@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.OriginFrames
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormalizedProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.OriginFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormalizedProductOrigin
 
 /-! # Scalar Line -/
 

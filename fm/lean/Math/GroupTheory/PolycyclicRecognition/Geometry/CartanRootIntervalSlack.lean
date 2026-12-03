@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.RootIntervalSlack
-import group_theory.polycyclic_recognition.geometry.CartanFactorCharts
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.RootIntervalSlack
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorCharts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
 
 namespace OAI
 

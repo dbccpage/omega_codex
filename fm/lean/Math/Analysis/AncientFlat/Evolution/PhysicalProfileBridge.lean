@@ -1,8 +1,8 @@
-import analysis.ancient_flat.evolution.FinitePhysicalAncient
-import analysis.ancient_flat.profile.ProfileSymbols
-import analysis.ancient_flat.weighted.WeightedSource
-import analysis.ancient_flat.weighted.ExactXNorm
-import analysis.ancient_flat.weighted.WeightedEstimate
+import Analysis.AncientFlat.Evolution.FinitePhysicalAncient
+import Analysis.AncientFlat.Profile.ProfileSymbols
+import Analysis.AncientFlat.Weighted.WeightedSource
+import Analysis.AncientFlat.Weighted.ExactXNorm
+import Analysis.AncientFlat.Weighted.WeightedEstimate
 
 namespace OAI
 noncomputable section

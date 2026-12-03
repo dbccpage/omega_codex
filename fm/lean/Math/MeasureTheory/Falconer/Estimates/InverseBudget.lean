@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.LocalInverse
-import measure_theory.falconer.fourier.MaskedJetBudget
+import MeasureTheory.Falconer.Estimates.LocalInverse
+import MeasureTheory.Falconer.Fourier.MaskedJetBudget
 
 namespace OAI
 

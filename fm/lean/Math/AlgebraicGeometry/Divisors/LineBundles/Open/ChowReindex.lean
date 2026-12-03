@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.DimensionChowReindex
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChowReindex
 
 /-! # Chow Reindex -/
 

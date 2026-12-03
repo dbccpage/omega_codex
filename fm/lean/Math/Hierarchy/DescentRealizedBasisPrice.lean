@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResetLayout
-import hierarchy.DescentMixingTrajectory
+import Hierarchy.DescentPaidResetLayout
+import Hierarchy.DescentMixingTrajectory
 
 namespace OAI
 /-! # Paying the reset charges for exactly the layout returned by the mixer -/

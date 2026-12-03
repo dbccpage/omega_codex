@@ -1,4 +1,4 @@
-import three_flat.diagonal.MotifPayload
+import ThreeFlat.Diagonal.MotifPayload
 
 namespace OAI
 /-! # A fixed number of histogram words per motif

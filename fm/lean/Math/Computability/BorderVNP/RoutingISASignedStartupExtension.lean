@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedFrame
-import computability.border_vnp.CubeISAHeaderInstallExtension
+import Computability.BorderVNP.RoutingISASignedFrame
+import Computability.BorderVNP.CubeISAHeaderInstallExtension
 
 /-! # The same 81 startup words for the signed tasks, geometric packet and cube -/
 

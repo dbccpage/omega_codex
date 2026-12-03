@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RobertsSeparable
+import RingTheory.Multiplicity.RobertsSeparable
 
 namespace OAI
 

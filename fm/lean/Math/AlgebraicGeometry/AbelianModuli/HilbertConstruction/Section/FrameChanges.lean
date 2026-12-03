@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmbeddingFrameCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmbeddingFrameCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionBundleTransport
 
 /-! # Frame Changes -/
 

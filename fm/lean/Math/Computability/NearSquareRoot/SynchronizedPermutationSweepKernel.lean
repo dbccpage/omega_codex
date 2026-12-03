@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationSweepTicket
+import Computability.NearSquareRoot.SynchronizedPermutationSweepTicket
 
 /-! # The raw Fourier permutation from one compiled batch kernel -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.Endomorphisms
+import AlgebraicGeometry.HilbertScheme.Presentations.Endomorphisms
 import Mathlib.CategoryTheory.Subfunctor.Image
 
 /-! # Family Equation Operations -/

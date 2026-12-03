@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.MainStatements
-import number_theory.joint_dickman.amplification.MovingThresholds
-import number_theory.joint_dickman.arithmetic.DickmanDistribution
+import NumberTheory.JointDickman.MainStatements
+import NumberTheory.JointDickman.Amplification.MovingThresholds
+import NumberTheory.JointDickman.Arithmetic.DickmanDistribution
 import Mathlib.Topology.Order.IsLUB
 import Mathlib.Topology.Instances.Rat
 

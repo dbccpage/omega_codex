@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedActorSetup
-import hierarchy.DescentPhysicalResetActors
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentActorHeaderControl
-import hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentDatedActorSetup
+import Hierarchy.DescentPhysicalResetActors
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentActorHeaderControl
+import Hierarchy.DescentResetMiddleCalendar
 
 namespace OAI
 /-! The actor controller, its roster order and both opcode columns are public at the reset date. -/

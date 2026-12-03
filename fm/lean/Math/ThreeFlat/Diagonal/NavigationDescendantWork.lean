@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalEndLevel
-import three_flat.diagonal.NavigationSlotSchedule
+import ThreeFlat.Diagonal.PhysicalEndLevel
+import ThreeFlat.Diagonal.NavigationSlotSchedule
 
 namespace OAI
 /-! # Summing native per-node work along physical terminal-parent fibers -/

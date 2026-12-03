@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowLocalEquation
-import mathematical_physics.continuum_coulomb.nuclei.FlowSliceBound
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowLocalEquation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowSliceBound
 
 namespace OAI
 

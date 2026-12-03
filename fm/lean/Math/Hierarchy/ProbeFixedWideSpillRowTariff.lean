@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarSpillRow
-import hierarchy.TaggedWideTerminalSiteTariff
-import hierarchy.ProbeFixedWideSignedPartyTariff
-import hierarchy.TaggedWidePartyTariff
+import Hierarchy.TaggedWideCalendarSpillRow
+import Hierarchy.TaggedWideTerminalSiteTariff
+import Hierarchy.ProbeFixedWideSignedPartyTariff
+import Hierarchy.TaggedWidePartyTariff
 
 namespace OAI
 /-! # Per-site charge of a dated, physically seated spill comparator -/

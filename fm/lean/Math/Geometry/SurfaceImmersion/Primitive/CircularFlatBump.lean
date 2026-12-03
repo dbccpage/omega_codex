@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ConvexQuadraticPhase
+import Geometry.SurfaceImmersion.Atlas.ConvexQuadraticPhase
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

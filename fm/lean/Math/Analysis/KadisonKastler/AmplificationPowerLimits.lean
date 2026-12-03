@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.AmplificationWordLimits
-import analysis.kadison_kastler.AmplificationWordUnits
-import analysis.kadison_kastler.ControlledPowerDrift
+import Analysis.KadisonKastler.AmplificationWordLimits
+import Analysis.KadisonKastler.AmplificationWordUnits
+import Analysis.KadisonKastler.ControlledPowerDrift
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.MetricPolynomialIncrement
-import geometry.surface_immersion.primitive.AtlasPrimitiveUpdate
-import geometry.surface_immersion.primitive.PrimitiveSlowErrorProfiles
-import geometry.surface_immersion.geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Correction.MetricPolynomialIncrement
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveUpdate
+import Geometry.SurfaceImmersion.Primitive.PrimitiveSlowErrorProfiles
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
 
 namespace OAI
 

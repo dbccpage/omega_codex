@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.RestrictionGeometry
-import combinatorics.sharp_ramsey.execution.OutputRebase
-import combinatorics.sharp_ramsey.marking.HighRankChoices
+import Combinatorics.SharpRamsey.Exposure.RestrictionGeometry
+import Combinatorics.SharpRamsey.Execution.OutputRebase
+import Combinatorics.SharpRamsey.Marking.HighRankChoices
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.perfect_completeness.machines.NormalizedTargetTapeBound
-import computability.perfect_completeness.reduction.NormalizedTargetInitialization
-import computability.perfect_completeness.reduction.TargetFinalizeBound
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.PerfectCompleteness.Machines.NormalizedTargetTapeBound
+import Computability.PerfectCompleteness.Reduction.NormalizedTargetInitialization
+import Computability.PerfectCompleteness.Reduction.TargetFinalizeBound
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

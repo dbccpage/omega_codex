@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechCoordinates
-import number_theory.padic_hodge.integral_comparison.module.TotalInjectionElements
-import number_theory.padic_hodge.integral_comparison.module.CochainClasses
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalInjectionElements
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClasses
 
 /-! # Cech Large Top -/
 

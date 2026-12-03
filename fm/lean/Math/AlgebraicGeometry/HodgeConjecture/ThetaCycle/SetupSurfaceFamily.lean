@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PeriodTotal
-import algebraic_geometry.hodge_conjecture.theta_cycle.HeckeCycles
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PeriodTotal
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.HeckeCycles
 
 /-! # Setup Surface Family -/
 

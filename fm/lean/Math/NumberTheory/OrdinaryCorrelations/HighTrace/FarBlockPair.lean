@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.WalkBetweenSupport
-import number_theory.ordinary_correlations.high_trace.FarCorrupted
-import number_theory.ordinary_correlations.high_trace.TreeBlocksWithEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkBetweenSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.FarCorrupted
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreeBlocksWithEdges
 
 namespace OAI
 

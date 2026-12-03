@@ -1,5 +1,5 @@
-import analysis.finite_factor.coupling.Density
-import analysis.finite_factor.coupling.Parameters
+import Analysis.FiniteFactor.Coupling.Density
+import Analysis.FiniteFactor.Coupling.Parameters
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

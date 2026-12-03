@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorEnergy
+import NumberTheory.DirichletL.Moments.DivisorEnergy
 
 namespace OAI
 

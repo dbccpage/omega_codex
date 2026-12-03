@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.phase.Transport
-import mathematical_physics.transonic.profile.GlobalExistence
+import MathematicalPhysics.Transonic.Phase.Transport
+import MathematicalPhysics.Transonic.Profile.GlobalExistence
 
 namespace OAI
 

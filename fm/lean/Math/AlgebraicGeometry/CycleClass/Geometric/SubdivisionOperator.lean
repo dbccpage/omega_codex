@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.BarycentricSimplex
-import algebraic_geometry.cycle_class.geometric.SingularChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.BarycentricSimplex
+import AlgebraicGeometry.CycleClass.Geometric.SingularChainSupport
 import Mathlib.GroupTheory.Perm.Sign
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

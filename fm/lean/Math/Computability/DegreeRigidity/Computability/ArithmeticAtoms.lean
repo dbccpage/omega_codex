@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticHierarchy
-import computability.degree_rigidity.ordinal_codes.IndexPresentation
+import Computability.DegreeRigidity.Computability.ArithmeticHierarchy
+import Computability.DegreeRigidity.OrdinalCodes.IndexPresentation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ResidualCuspDecay
+import NumberTheory.DirichletL.Eisenstein.ResidualCuspDecay
 
 namespace OAI
 

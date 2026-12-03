@@ -1,4 +1,4 @@
-import three_flat.routing.PackedRows
+import ThreeFlat.Routing.PackedRows
 
 namespace OAI
 /-! # Indexed ports of a fixed-width block of records -/

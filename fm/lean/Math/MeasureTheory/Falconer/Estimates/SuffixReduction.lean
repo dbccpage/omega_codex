@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SuffixDirection
-import measure_theory.falconer.estimates.RetainedPairs
+import MeasureTheory.Falconer.Angular.SuffixDirection
+import MeasureTheory.Falconer.Estimates.RetainedPairs
 
 namespace OAI
 

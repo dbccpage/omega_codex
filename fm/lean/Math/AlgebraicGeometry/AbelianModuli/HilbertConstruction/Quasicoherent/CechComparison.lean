@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.SheafCohomologyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoverCechAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.SheafCohomologyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoverCechAcyclicity
 
 /-! # Cech Comparison -/
 

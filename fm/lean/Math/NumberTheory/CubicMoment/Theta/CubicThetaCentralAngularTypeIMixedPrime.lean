@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularTypeIMixedPrime
-import number_theory.cubic_moment.theta.CubicThetaCentralTypeIAdapters
+import NumberTheory.CubicMoment.Angular.AngularTypeIMixedPrime
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralTypeIAdapters
 
 namespace OAI
 

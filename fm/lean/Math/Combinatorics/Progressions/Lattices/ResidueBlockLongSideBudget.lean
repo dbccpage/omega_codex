@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.BoxBlockBudget
+import Combinatorics.Progressions.Geometry.BoxBlockBudget
 
 namespace OAI
 

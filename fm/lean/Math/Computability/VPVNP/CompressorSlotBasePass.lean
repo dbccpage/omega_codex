@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedScheduleRAM
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedScheduleRAM
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Scanning two output tables of the compressed base graph

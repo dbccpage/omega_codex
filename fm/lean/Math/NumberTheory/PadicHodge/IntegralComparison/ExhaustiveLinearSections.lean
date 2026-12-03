@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ExhaustivePresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustivePresheafSections
 import Mathlib.Algebra.Module.Submodule.Basic
 import Mathlib.Algebra.Module.Pi
 

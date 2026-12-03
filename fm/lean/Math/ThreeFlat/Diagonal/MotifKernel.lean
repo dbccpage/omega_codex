@@ -1,5 +1,5 @@
-import computability.vpvnp.MotifBase
-import three_flat.diagonal.WireRewrite
+import Computability.VPVNP.MotifBase
+import ThreeFlat.Diagonal.WireRewrite
 import Mathlib.Logic.Equiv.Basic
 
 namespace OAI

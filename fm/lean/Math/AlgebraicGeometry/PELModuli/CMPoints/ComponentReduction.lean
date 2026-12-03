@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PointSpecialization
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
+import AlgebraicGeometry.PELModuli.CMPoints.PointSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
 
 /-! # Component Reduction -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SeparationCoefficients
-import combinatorics.chromatic.graded_algebra.LaurentProductNaturality
-import combinatorics.chromatic.graded_algebra.LaurentGeometric
+import Combinatorics.Chromatic.Shuffle.SeparationCoefficients
+import Combinatorics.Chromatic.GradedAlgebra.LaurentProductNaturality
+import Combinatorics.Chromatic.GradedAlgebra.LaurentGeometric
 
 namespace OAI
 

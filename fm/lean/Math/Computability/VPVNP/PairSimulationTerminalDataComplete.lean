@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTraceJobs
+import Computability.VPVNP.PairSimulationTraceJobs
 
 /-! # Reconstructing the trace of every selected branch and terminal witness -/
 

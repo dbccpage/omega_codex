@@ -1,7 +1,7 @@
 import Mathlib.Analysis.InnerProductSpace.Basic
-import analysis.laughlin.asymptotics.Perturbation
-import analysis.laughlin.asymptotics.TruncatedScaling
-import analysis.laughlin.fock.Inner
+import Analysis.Laughlin.Asymptotics.Perturbation
+import Analysis.Laughlin.Asymptotics.TruncatedScaling
+import Analysis.Laughlin.Fock.Inner
 
 namespace OAI
 

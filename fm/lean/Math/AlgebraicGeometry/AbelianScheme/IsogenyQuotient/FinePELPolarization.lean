@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELTarget
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourceTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELTarget
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourceTransport
 
 /-! # Fine PEL Polarization -/
 

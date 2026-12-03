@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireSpillMatrix
+import Hierarchy.TaggedWireSpillMatrix
 
 namespace OAI
 /-! # The actual mixed-radix input of a carried spill -/

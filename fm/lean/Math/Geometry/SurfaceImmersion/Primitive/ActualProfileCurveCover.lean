@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.ActualProfileCollar
+import Geometry.SurfaceImmersion.Whitney.ActualProfileCollar
 
 namespace OAI
 

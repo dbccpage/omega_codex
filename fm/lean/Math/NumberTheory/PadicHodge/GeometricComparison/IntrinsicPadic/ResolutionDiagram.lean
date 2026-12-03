@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagram
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.DiagramPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagram
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.DiagramPullback
 
 /-! # Resolution Diagram -/
 

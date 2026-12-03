@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Basis.Prod
-import combinatorics.progressions.estimates.RationalRowReduction
-import combinatorics.progressions.geometry.DilationPairCoordinates
+import Combinatorics.Progressions.Estimates.RationalRowReduction
+import Combinatorics.Progressions.Geometry.DilationPairCoordinates
 
 namespace OAI
 

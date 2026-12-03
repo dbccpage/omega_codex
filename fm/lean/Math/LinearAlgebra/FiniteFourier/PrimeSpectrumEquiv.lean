@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeQueryTuple
+import LinearAlgebra.FiniteFourier.PrimeQueryTuple
 
 /-! # Fourier inversion for a pair of digit tuples
 

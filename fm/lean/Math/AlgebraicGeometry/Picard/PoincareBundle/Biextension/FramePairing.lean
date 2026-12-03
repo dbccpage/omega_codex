@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FrameRatioPullback
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.FrameRatioPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Frame Pairing -/
 

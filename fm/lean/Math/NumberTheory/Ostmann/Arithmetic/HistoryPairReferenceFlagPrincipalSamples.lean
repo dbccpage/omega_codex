@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagPrincipalBulkSamples
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagPrincipalFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagPrincipalBulkSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagPrincipalFamily
 
 namespace OAI
 

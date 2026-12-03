@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixSmallCorner
-import analysis.kadison_similarity.tracial.TracialSmallCornerTransfer
+import Analysis.KadisonSimilarity.Tracial.MatrixSmallCorner
+import Analysis.KadisonSimilarity.Tracial.TracialSmallCornerTransfer
 import Mathlib.Data.Matrix.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryOuter
+import Computability.BorderVNP.PackedHistoryOuter
 
 /-! # Public transcript sum of an iterated physical pack expansion -/
 

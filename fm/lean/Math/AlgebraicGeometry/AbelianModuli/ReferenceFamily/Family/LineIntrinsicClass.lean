@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.LineTangentBoundary
-import algebraic_geometry.abelian_moduli.reference_family.regular.BoundaryShuffle
-import algebraic_geometry.abelian_moduli.reference_family.fixed.CechCover
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.LineTangentBoundary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.BoundaryShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Fixed.CechCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.RegularSections
 
 /-! # Line Intrinsic Class -/
 

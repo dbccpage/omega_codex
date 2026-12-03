@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomCechTotal
-import number_theory.padic_hodge.integral_comparison.cech.ConcentratedCohomology
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentratedCohomology
 import Mathlib.Algebra.Category.Grp.Limits
 
 /-! # Internal Hom Cech Concentration -/

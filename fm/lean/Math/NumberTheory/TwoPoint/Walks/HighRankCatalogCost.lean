@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.HighRankPaddingSum
+import NumberTheory.TwoPoint.Walks.HighRankPaddingSum
 
 namespace OAI
 

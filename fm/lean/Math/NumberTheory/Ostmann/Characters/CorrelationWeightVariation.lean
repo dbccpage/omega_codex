@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SchwartzWeightVariation
+import NumberTheory.Ostmann.Characters.SchwartzWeightVariation
 
 namespace OAI
 

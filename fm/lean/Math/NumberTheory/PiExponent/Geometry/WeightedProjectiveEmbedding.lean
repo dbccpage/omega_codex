@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.geometry.ProjectiveO1Identity
-import number_theory.pi_exponent.geometry.ProjectiveSectionsPullback
-import number_theory.pi_exponent.geometry.WeightedProjectiveLineBundle
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Identity
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionsPullback
+import NumberTheory.PiExponent.Geometry.WeightedProjectiveLineBundle
 
 namespace OAI
 

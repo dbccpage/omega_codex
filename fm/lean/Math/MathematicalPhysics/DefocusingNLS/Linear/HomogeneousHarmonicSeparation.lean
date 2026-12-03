@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicTrace
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicFunctional
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicTrace
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicFunctional
 
 namespace OAI
 

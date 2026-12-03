@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatFisherVariation
+import Geometry.RCD.Heat.HeatFisherVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.complex_bundle.DirectSum
-import geometry.complex_bundle.Sections
+import Geometry.ComplexBundle.DirectSum
+import Geometry.ComplexBundle.Sections
 
 namespace OAI
 

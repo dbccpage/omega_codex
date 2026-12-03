@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedScatterSingleRow
-import computability.border_vnp.CubeScatterChoiceTape
-import computability.border_vnp.CubeISAOwnedScatterRealization
+import Computability.BorderVNP.CubeISAOwnedScatterSingleRow
+import Computability.BorderVNP.CubeScatterChoiceTape
+import Computability.BorderVNP.CubeISAOwnedScatterRealization
 
 /-! # Encoding a singleton row's local bit fields from a chronological tape -/
 

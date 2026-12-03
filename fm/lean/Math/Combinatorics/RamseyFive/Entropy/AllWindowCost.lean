@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.AmbientPivotPotential
-import combinatorics.ramsey_five.entropy.VariableTreeCost
-import combinatorics.ramsey_five.marking.WindowDeletionCount
+import Combinatorics.RamseyFive.Geometry.AmbientPivotPotential
+import Combinatorics.RamseyFive.Entropy.VariableTreeCost
+import Combinatorics.RamseyFive.Marking.WindowDeletionCount
 
 namespace OAI
 

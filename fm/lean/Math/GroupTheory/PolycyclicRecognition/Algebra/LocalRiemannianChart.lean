@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.LeftInvariantRiemannianDistance
-import group_theory.polycyclic_recognition.algebra.RiemannianChartLength
+import GroupTheory.PolycyclicRecognition.Algebra.LeftInvariantRiemannianDistance
+import GroupTheory.PolycyclicRecognition.Algebra.RiemannianChartLength
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

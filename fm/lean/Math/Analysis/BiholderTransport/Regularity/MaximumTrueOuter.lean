@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.OriginalOuterLimit
-import analysis.biholder_transport.regularity.MaximumActiveLimits
-import analysis.biholder_transport.regularity.MaximumOuterSamples
+import Analysis.BiholderTransport.Regularity.OriginalOuterLimit
+import Analysis.BiholderTransport.Regularity.MaximumActiveLimits
+import Analysis.BiholderTransport.Regularity.MaximumOuterSamples
 
 namespace OAI
 

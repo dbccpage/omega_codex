@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedIntersections
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedGridEdge
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedIntersections
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedGridEdge
 
 namespace OAI
 

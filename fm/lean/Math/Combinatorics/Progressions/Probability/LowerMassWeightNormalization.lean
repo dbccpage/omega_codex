@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import combinatorics.progressions.estimates.PositiveWeightNormalization
+import Combinatorics.Progressions.Estimates.PositiveWeightNormalization
 
 namespace OAI
 

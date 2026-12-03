@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PicardDual
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.DualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PicardDual
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.DualData
 
 /-! # Picard Dual -/
 

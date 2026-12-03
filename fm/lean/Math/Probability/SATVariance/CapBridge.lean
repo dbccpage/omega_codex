@@ -1,4 +1,4 @@
-import probability.sat_variance.CappedUpper
+import Probability.SATVariance.CappedUpper
 
 namespace OAI
 

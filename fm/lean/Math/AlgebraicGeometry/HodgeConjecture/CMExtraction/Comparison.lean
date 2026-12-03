@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ComparisonBetti
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CentralFinite
-import algebraic_geometry.hodge_conjecture.cm_extraction.SummandTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.CharacterRefinement
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ComparisonBetti
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CentralFinite
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SummandTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CharacterRefinement
 
 /-! # Comparison -/
 

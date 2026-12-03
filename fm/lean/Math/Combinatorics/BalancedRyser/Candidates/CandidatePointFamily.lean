@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateLineHitFamily
-import combinatorics.balanced_ryser.incidence.CandidatePointIncidenceMean
+import Combinatorics.BalancedRyser.Candidates.CandidateLineHitFamily
+import Combinatorics.BalancedRyser.Incidence.CandidatePointIncidenceMean
 
 namespace OAI
 

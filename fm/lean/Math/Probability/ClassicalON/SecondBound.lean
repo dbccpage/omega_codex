@@ -1,4 +1,4 @@
-import probability.classical_on.SecondGauge
+import Probability.ClassicalON.SecondGauge
 
 namespace OAI
 

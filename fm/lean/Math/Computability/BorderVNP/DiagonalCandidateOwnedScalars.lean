@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateReportFamily
-import computability.border_vnp.DiagonalSignedSharedCubeReadback
+import Computability.BorderVNP.DiagonalCandidateReportFamily
+import Computability.BorderVNP.DiagonalSignedSharedCubeReadback
 
 /-! # Native frame scalars at a returned candidate's owned output -/
 

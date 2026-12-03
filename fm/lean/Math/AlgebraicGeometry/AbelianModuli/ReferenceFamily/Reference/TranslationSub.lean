@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodLiftDisplacements
-import algebraic_geometry.abelian_moduli.reference_family.DolbeaultTransition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodLiftDisplacements
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DolbeaultTransition
 
 /-! # Translation Sub -/
 

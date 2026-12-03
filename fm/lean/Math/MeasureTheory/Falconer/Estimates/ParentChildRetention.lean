@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ChildRetention
-import measure_theory.falconer.estimates.ParentPrefixRetention
+import MeasureTheory.Falconer.Estimates.ChildRetention
+import MeasureTheory.Falconer.Estimates.ParentPrefixRetention
 
 namespace OAI
 

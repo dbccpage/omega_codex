@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.BlockLeafCounts
+import MeasureTheory.Falconer.Incidence.BlockLeafCounts
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

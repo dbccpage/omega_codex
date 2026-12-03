@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitPolynomialGrowth
+import NumberTheory.TwoPoint.Circuits.CircuitPolynomialGrowth
 
 namespace OAI
 

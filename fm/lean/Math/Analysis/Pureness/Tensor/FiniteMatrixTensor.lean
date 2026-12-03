@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.NuclearTensorNorm
+import Analysis.Pureness.Tensor.NuclearTensorNorm
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 

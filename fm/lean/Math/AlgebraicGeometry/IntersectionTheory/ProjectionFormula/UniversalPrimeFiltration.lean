@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.FixedPrimeFiltration
-import algebraic_geometry.intersection_theory.projection_formula.flat.FiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FixedPrimeFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.FiltrationEuler
 
 /-! # Universal Prime Filtration -/
 

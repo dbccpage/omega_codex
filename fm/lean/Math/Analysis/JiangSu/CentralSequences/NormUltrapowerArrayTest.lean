@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.tensor_products.RationalStarHomExtension
-import analysis.jiang_su.cuntz_semigroup.RationalTerms
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TensorProducts.RationalStarHomExtension
+import Analysis.JiangSu.CuntzSemigroup.RationalTerms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RenewalConvolution
-import number_theory.totient_asymptotic.PrefixLower
+import NumberTheory.TotientAsymptotic.RenewalConvolution
+import NumberTheory.TotientAsymptotic.PrefixLower
 
 namespace OAI
 

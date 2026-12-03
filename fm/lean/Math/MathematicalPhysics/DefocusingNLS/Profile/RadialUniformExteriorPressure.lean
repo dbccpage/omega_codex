@@ -1,8 +1,8 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformAnnulus
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPressureIdentity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformAnnulus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPressureIdentity
 import Mathlib.Analysis.SpecificLimits.Normed
-import mathematical_physics.defocusing_nls.profile.RadialMatchedInnerAmplitude
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedInnerAmplitude
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
 
 namespace OAI
 

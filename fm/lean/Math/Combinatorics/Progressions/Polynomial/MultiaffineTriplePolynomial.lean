@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.WeightedOrbitNormalization
-import combinatorics.progressions.geometry.MultidegreeCoordinateSplit
+import Combinatorics.Progressions.Estimates.WeightedOrbitNormalization
+import Combinatorics.Progressions.Geometry.MultidegreeCoordinateSplit
 
 namespace OAI
 

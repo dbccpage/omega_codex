@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionSelectedDefs
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageSelectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionSelectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageSelectedDefs
 
 namespace OAI
 

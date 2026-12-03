@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TotalBinError
-import analysis.lipschitz_hilbert.estimates.BinErrorParameters
+import Analysis.LipschitzHilbert.Estimates.TotalBinError
+import Analysis.LipschitzHilbert.Estimates.BinErrorParameters
 
 namespace OAI
 

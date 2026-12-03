@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.DecompositionAmplitude
-import number_theory.ostmann.construction.InitialEtaConstruction
-import number_theory.ostmann.construction.SourceRangeSeparation
-import number_theory.ostmann.supply.Statement
+import NumberTheory.Ostmann.Construction.DecompositionAmplitude
+import NumberTheory.Ostmann.Construction.InitialEtaConstruction
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Supply.Statement
 
 namespace OAI
 

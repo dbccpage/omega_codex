@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarFrame
-import hierarchy.TaggedWideRetentionBit
+import Hierarchy.TaggedWideCalendarFrame
+import Hierarchy.TaggedWideRetentionBit
 
 namespace OAI
 /-! # Local observations for a fixed frame on an original native branch -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.HalfCocycle
-import algebraic_geometry.hodge_conjecture.cm_extraction.GaussianSplitting
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.HalfCocycle
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GaussianSplitting
 
 /-! # Rational Splitting -/
 

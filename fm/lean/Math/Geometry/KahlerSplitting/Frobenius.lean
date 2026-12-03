@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.CommutingFlows
+import Geometry.KahlerSplitting.CommutingFlows
 
 namespace OAI
 

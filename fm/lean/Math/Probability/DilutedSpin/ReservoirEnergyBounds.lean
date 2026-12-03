@@ -1,4 +1,4 @@
-import probability.diluted_spin.CavityAllocatedMean
+import Probability.DilutedSpin.CavityAllocatedMean
 
 namespace OAI
 

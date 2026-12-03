@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSelectedScoreRun
-import computability.vpvnp.CompressorRecordsDemandOutput
+import Computability.VPVNP.CompressorRecordsSelectedScoreRun
+import Computability.VPVNP.CompressorRecordsDemandOutput
 
 /-! # Consecutive score, placement and role arrays for a selected shrinking term
 

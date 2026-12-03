@@ -1,5 +1,5 @@
-import geometry.einstein_four.BianchiHessian
-import geometry.einstein_four.WeylEstimates00
+import Geometry.EinsteinFour.BianchiHessian
+import Geometry.EinsteinFour.WeylEstimates00
 
 namespace OAI
 

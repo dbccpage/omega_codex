@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.FiniteMeasureTightControl
-import analysis.circle_domains.probability.MeasureFamilySubadditivity
+import Analysis.CircleDomains.Probability.FiniteMeasureTightControl
+import Analysis.CircleDomains.Probability.MeasureFamilySubadditivity
 
 namespace OAI
 

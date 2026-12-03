@@ -1,8 +1,8 @@
-import hierarchy.DescentClosedRosterCoverage
-import hierarchy.DescentIssuedGoodHeaders
-import hierarchy.DescentInstalledPublicHeader
-import hierarchy.DescentResetHeaderPlacement
-import hierarchy.DescentTreePrefixIntervals
+import Hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentInstalledPublicHeader
+import Hierarchy.DescentResetHeaderPlacement
+import Hierarchy.DescentTreePrefixIntervals
 
 namespace OAI
 /-! # Local address of a direct contact using the true output socket and selected side -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.SourceTriple
+import NumberTheory.DirichletL.Detector.SourceTriple
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.recorder_boxes.Affine
-import analysis.recorder_radix.Scales
+import Geometry.RecorderBoxes.Affine
+import Analysis.RecorderRadix.Scales
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMPrelude
-import computability.near_square_root.InterchangeROMRecursionThick
-import computability.near_square_root.InterchangeROMTableArithmetic
+import Computability.NearSquareRoot.InterchangeROMPrelude
+import Computability.NearSquareRoot.InterchangeROMRecursionThick
+import Computability.NearSquareRoot.InterchangeROMTableArithmetic
 
 /-! # A uniform clock for the native interchange prelude -/
 

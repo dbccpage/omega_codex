@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenCatalogStep
+import Computability.BorderVNP.ShortenCatalogStep
 
 /-!
 # The small wire-length cap is invariant across shortening rounds

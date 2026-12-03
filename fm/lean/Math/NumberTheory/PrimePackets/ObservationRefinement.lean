@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ConditionalObservations
+import NumberTheory.PrimePackets.ConditionalObservations
 
 namespace OAI
 

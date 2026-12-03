@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeKernelAction
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.GlobalLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeKernelAction
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.GlobalLineDescent
 
 /-! # Split Multiplicative Line Descent -/
 

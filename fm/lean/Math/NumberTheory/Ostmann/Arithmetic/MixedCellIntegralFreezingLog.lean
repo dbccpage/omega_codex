@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MixedCellIntegralFreezing
+import NumberTheory.Ostmann.Arithmetic.MixedCellIntegralFreezing
 
 namespace OAI
 

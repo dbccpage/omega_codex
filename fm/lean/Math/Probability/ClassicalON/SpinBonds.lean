@@ -1,4 +1,4 @@
-import probability.classical_on.RawBond
+import Probability.ClassicalON.RawBond
 
 namespace OAI
 

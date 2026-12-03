@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterLogDerivativeLeft
-import number_theory.ostmann.zero_density.SmoothContourResidue
+import NumberTheory.Ostmann.Characters.CharacterLogDerivativeLeft
+import NumberTheory.Ostmann.ZeroDensity.SmoothContourResidue
 
 namespace OAI
 

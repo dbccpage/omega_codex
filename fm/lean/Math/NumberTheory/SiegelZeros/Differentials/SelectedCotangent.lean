@@ -10,8 +10,8 @@ import Mathlib.RingTheory.Localization.Algebra
 import Mathlib.RingTheory.Localization.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.local_algebra.JetCoefficients
-import number_theory.siegel_zeros.structure.IdentityHeight
+import NumberTheory.SiegelZeros.LocalAlgebra.JetCoefficients
+import NumberTheory.SiegelZeros.Structure.IdentityHeight
 
 namespace OAI
 

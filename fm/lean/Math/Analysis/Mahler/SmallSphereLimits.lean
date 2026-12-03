@@ -1,6 +1,6 @@
-import analysis.mahler.RealLogBridge
-import analysis.mahler.SphereOrientation
-import analysis.mahler.StripRegularLevels
+import Analysis.Mahler.RealLogBridge
+import Analysis.Mahler.SphereOrientation
+import Analysis.Mahler.StripRegularLevels
 
 namespace OAI
 

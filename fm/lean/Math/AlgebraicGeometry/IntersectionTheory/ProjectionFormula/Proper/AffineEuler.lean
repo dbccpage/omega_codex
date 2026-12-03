@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.HigherEuler
-import algebraic_geometry.intersection_theory.projection_formula.affine.EulerStrata
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.HigherEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.EulerStrata
 
 /-! # Affine Euler -/
 

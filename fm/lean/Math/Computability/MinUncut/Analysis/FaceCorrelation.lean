@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.Density
-import computability.min_uncut.estimates.EuclideanInvariantScore
+import Computability.MinUncut.Estimates.Density
+import Computability.MinUncut.Estimates.EuclideanInvariantScore
 
 namespace OAI
 

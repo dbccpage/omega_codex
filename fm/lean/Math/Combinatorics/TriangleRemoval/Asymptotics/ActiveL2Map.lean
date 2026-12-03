@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.MovingStarDegree
+import Combinatorics.TriangleRemoval.Spectral.MovingStarDegree
 
 namespace OAI
 

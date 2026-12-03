@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Lie Rank Pullback Composition -/
 

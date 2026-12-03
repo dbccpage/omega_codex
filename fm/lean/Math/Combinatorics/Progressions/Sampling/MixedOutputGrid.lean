@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.estimates.SelectedOutputL1
-import combinatorics.progressions.lattices.LatticeDensityL1
-import combinatorics.progressions.probability.ObservedProductDensity
+import Combinatorics.Progressions.Estimates.SelectedOutputL1
+import Combinatorics.Progressions.Lattices.LatticeDensityL1
+import Combinatorics.Progressions.Probability.ObservedProductDensity
 
 namespace OAI
 

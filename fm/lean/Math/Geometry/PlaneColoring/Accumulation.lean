@@ -1,5 +1,5 @@
-import geometry.plane_coloring.Exclusion
-import geometry.plane_coloring.FourTransport
+import Geometry.PlaneColoring.Exclusion
+import Geometry.PlaneColoring.FourTransport
 
 namespace OAI
 

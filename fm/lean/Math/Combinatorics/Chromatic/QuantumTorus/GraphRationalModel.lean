@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.Model
-import combinatorics.chromatic.walls.RationalIntervalModel
+import Combinatorics.Chromatic.Model
+import Combinatorics.Chromatic.Walls.RationalIntervalModel
 
 namespace OAI
 

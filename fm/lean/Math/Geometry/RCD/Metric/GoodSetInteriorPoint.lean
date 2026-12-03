@@ -1,4 +1,4 @@
-import geometry.rcd.metric.NearbySmallBallMass
+import Geometry.RCD.Metric.NearbySmallBallMass
 
 namespace OAI
 

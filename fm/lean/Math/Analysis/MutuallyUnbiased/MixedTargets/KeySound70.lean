@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_targets.Keys70
-import analysis.mutually_unbiased.mixed_semantics.Canonical326
+import Analysis.MutuallyUnbiased.MixedTargets.Keys70
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical326
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NormalizedTwistAffineCells
+import Combinatorics.Progressions.Lattices.NormalizedTwistAffineCells
 
 namespace OAI
 

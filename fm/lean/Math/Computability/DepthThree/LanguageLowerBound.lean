@@ -1,5 +1,5 @@
-import computability.depth_three.HardSlice
-import computability.depth_three.CircuitQuantitative
+import Computability.DepthThree.HardSlice
+import Computability.DepthThree.CircuitQuantitative
 
 namespace OAI
 

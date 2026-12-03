@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.IntegralAdeles
+import NumberTheory.Quaternion.Arithmetic.IntegralAdeles
 
 /-! # Commensurability -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateHeaderCheap
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPrivateHeaderCheap
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Publish retained ordinary pair counts to the selector verifier's low registers -/

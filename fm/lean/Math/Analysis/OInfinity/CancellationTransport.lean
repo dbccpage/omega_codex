@@ -1,5 +1,5 @@
-import analysis.o_infinity.CancellationBandwidth
-import analysis.o_infinity.ToeplitzCompression
+import Analysis.OInfinity.CancellationBandwidth
+import Analysis.OInfinity.ToeplitzCompression
 
 namespace OAI
 

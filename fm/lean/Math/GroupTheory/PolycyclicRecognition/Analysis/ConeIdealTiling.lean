@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ConeIdealBoxCalculus
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCompact
-import group_theory.polycyclic_recognition.analysis.FiniteConjugateTiling
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealBoxCalculus
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCompact
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteConjugateTiling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.CoverNormal
-import algebraic_geometry.plane_curves.NecessarySections
+import AlgebraicGeometry.PlaneCurves.CoverNormal
+import AlgebraicGeometry.PlaneCurves.NecessarySections
 
 namespace OAI
 

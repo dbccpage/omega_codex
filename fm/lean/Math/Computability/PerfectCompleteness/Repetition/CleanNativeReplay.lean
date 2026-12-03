@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.CleanDecoderRateLemmas
-import computability.perfect_completeness.repetition.CleanPhysicalCanonicalQuery
+import Computability.PerfectCompleteness.Decoding.CleanDecoderRateLemmas
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalCanonicalQuery
 
 namespace OAI
 

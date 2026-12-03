@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageWordStore
+import Hierarchy.ProbeStageWordStore
 
 namespace OAI
 /-! # The native linear scan invoked only on a missed candidate string -/

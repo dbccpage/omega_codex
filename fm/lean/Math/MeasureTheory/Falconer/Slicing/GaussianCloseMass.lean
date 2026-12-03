@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianSliceMass
-import measure_theory.falconer.recursion.PotentialPair
+import MeasureTheory.Falconer.Slicing.GaussianSliceMass
+import MeasureTheory.Falconer.Recursion.PotentialPair
 
 namespace OAI
 

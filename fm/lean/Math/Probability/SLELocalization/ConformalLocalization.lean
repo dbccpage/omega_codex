@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle_localization.EuclideanApproach
+import Probability.SLELocalization.EuclideanApproach
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedPlacement
+import Hierarchy.DescentResetRetainedPlacement
 
 namespace OAI
 namespace Hierarchy.DescentRetainedTargetPlacement.Chart

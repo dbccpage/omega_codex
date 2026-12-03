@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
-import analysis.mutually_unbiased.Model
+import Analysis.MutuallyUnbiased.Model
 
 namespace OAI
 

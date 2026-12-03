@@ -1,4 +1,4 @@
-import analysis.modular_theory.CoreIntegrals
+import Analysis.ModularTheory.CoreIntegrals
 
 namespace OAI
 

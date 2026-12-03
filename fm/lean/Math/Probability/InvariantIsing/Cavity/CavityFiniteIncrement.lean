@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityActualErrorRates
-import probability.invariant_ising.cavity.CavityIncrementComparison
+import Probability.InvariantIsing.Cavity.CavityActualErrorRates
+import Probability.InvariantIsing.Cavity.CavityIncrementComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.base_change.ScalarExtension
+import Algebra.AuslanderReiten.BaseChange.ScalarExtension
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Flat.Basic
 

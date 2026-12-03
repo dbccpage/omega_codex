@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.HolomorphicTransport
-import representation_theory.theta.geometric.intrinsic.FrameRationalEquiv
-import representation_theory.theta.geometric.MarkingComplexTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.FrameRationalEquiv
+import RepresentationTheory.Theta.Geometric.MarkingComplexTransport
 
 /-! # Central Periods -/
 

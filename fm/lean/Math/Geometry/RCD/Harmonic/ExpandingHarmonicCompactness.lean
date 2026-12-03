@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.ExpandingHarmonicLimit
+import Geometry.RCD.Harmonic.ExpandingHarmonicLimit
 
 namespace OAI
 

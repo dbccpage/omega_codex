@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.RootCost
+import Combinatorics.SharpRamsey.Marking.RootCost
 
 namespace OAI
 

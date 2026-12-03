@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.LieFiberEquivalence
-import algebraic_geometry.pel_moduli.integral_model.section.AffineLieNaturality
-import algebraic_geometry.pel_moduli.integral_model.LieAlgebraic
+import AlgebraicGeometry.PELModuli.IntegralModel.LieFiberEquivalence
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.AffineLieNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.LieAlgebraic
 
 /-! # Lie Family Differential -/
 

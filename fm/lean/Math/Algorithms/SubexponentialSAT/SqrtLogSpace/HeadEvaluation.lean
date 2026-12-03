@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.MomentsBuckets
-import algorithms.subexponential_sat.sqrt_log.LayoutInterface
-import algorithms.subexponential_sat.sqrt_log.MomentsSparse
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsBuckets
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutInterface
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsSparse
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 /-! Restricted sums over the actual Boolean heads. All products are formed in

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.SmoothGlobal
+import Analysis.HodgeTheory.Decomposition.SmoothGlobal
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-! # Compact Inclusion -/

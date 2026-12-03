@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.ReadyTests
+import Combinatorics.SharpRamsey.Learning.ReadyTests
 
 namespace OAI
 

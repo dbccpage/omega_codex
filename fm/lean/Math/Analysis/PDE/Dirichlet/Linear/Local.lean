@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.ComparisonLocal
-import analysis.pde.dirichlet.Linearized
+import Analysis.PDE.Dirichlet.ComparisonLocal
+import Analysis.PDE.Dirichlet.Linearized
 
 open Set Filter
 open scoped Topology Matrix ComplexOrder

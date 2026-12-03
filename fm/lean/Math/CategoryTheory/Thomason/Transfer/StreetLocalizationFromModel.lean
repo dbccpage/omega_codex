@@ -1,10 +1,10 @@
-import category_theory.thomason.simplicial.FinitePosetUnitReduction
-import category_theory.thomason.simplicial.SubdivisionWeakLifting
-import category_theory.thomason.strict.StreetFilteredColimits
-import category_theory.thomason.transfer.SimplicialRangeGluing
-import category_theory.thomason.transfer.ThomasonQuillenBridge
-import category_theory.thomason.transfer.ThomasonSmallObject
-import category_theory.thomason.transfer.WeakFactorizationRecognition
+import CategoryTheory.Thomason.Simplicial.FinitePosetUnitReduction
+import CategoryTheory.Thomason.Simplicial.SubdivisionWeakLifting
+import CategoryTheory.Thomason.Strict.StreetFilteredColimits
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Transfer.ThomasonSmallObject
+import CategoryTheory.Thomason.Transfer.WeakFactorizationRecognition
 import Mathlib.CategoryTheory.Limits.Shapes.WidePullbacks
 
 namespace OAI

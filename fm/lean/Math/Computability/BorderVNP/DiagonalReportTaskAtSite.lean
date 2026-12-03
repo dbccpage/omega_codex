@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateReportTaskImage
+import Computability.BorderVNP.DiagonalCandidateReportTaskImage
 
 /-! # Transferring the returned source geometry to the original selected site -/
 

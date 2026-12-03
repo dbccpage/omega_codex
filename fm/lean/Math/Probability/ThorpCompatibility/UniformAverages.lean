@@ -1,6 +1,6 @@
 import Mathlib
-import probability.thorp_compatibility.Model
-import probability.thorp_compatibility.PermutationProbability
+import Probability.ThorpCompatibility.Model
+import Probability.ThorpCompatibility.PermutationProbability
 
 namespace OAI
 

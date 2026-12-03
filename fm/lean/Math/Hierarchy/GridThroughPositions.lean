@@ -1,6 +1,6 @@
-import hierarchy.GridThrough
-import hierarchy.GridLensWiring
-import hierarchy.GridIdentity
+import Hierarchy.GridThrough
+import Hierarchy.GridLensWiring
+import Hierarchy.GridIdentity
 
 namespace OAI
 /-! # Where the addressed bits of a through program occur in the lens -/

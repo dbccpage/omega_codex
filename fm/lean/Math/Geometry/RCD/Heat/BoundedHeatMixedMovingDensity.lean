@@ -1,5 +1,5 @@
-import geometry.rcd.heat.BoundedHeatMixedHessianDensity
-import geometry.rcd.harmonic.WeightedMixedError
+import Geometry.RCD.Heat.BoundedHeatMixedHessianDensity
+import Geometry.RCD.Harmonic.WeightedMixedError
 
 namespace OAI
 

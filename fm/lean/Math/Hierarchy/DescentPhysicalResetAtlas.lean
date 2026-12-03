@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedRootBook
-import hierarchy.DescentPhysicalResetRoots
-import hierarchy.DescentResetActorCalendar
+import Hierarchy.DescentRecordedRootBook
+import Hierarchy.DescentPhysicalResetRoots
+import Hierarchy.DescentResetActorCalendar
 
 namespace OAI
 /-! Fixed root tables and actor instructions selected at the public reset date. -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.frame.SchemeFiniteType
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SchemeFiniteType
 
 /-! # Scheme Universal Trivialization -/
 

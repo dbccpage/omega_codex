@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalControl
-import number_theory.dirichlet_l.moments.RetainedProfile
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalControl
+import NumberTheory.DirichletL.Moments.RetainedProfile
 
 namespace OAI
 

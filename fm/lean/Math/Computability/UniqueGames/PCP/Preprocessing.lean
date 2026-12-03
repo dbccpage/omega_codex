@@ -1,7 +1,7 @@
-import computability.unique_games.pcp.ExpandersLemmas
-import computability.unique_games.pcp.OverlayLemmas
-import computability.unique_games.pcp.PoweringPortReindexLemmas
-import computability.unique_games.pcp.VertexPadding
+import Computability.UniqueGames.PCP.ExpandersLemmas
+import Computability.UniqueGames.PCP.OverlayLemmas
+import Computability.UniqueGames.PCP.PoweringPortReindexLemmas
+import Computability.UniqueGames.PCP.VertexPadding
 
 namespace OAI
 

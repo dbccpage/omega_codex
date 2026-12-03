@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBQuestMixed
-import computability.near_square_root.InterchangeCenterRetype
-import computability.near_square_root.InterchangeFatRecursion
+import Computability.NearSquareRoot.InterchangeBQuestMixed
+import Computability.NearSquareRoot.InterchangeCenterRetype
+import Computability.NearSquareRoot.InterchangeFatRecursion
 
 /-!
 # Selecting the recursive center on thick requests

@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedClockInvoice
-import hierarchy.ProbeArchiveRowBound
-import hierarchy.ProbeBoundaryOccupancy
-import hierarchy.TaggedWidePlacement
-import hierarchy.ProtocolRAMCoreRouteSafe
+import Hierarchy.ProbeFixedClockInvoice
+import Hierarchy.ProbeArchiveRowBound
+import Hierarchy.ProbeBoundaryOccupancy
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.ProtocolRAMCoreRouteSafe
 
 namespace OAI
 /-! # Per-edge occupancy of the original early-spill and boundary-feed programs -/

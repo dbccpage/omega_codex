@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.AttachedEndGradientL2
-import analysis.conductivity.sobolev.CutSlopeH1
+import Analysis.Conductivity.Branching.AttachedEndGradientL2
+import Analysis.Conductivity.Sobolev.CutSlopeH1
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteExponentLinearGroups
-import group_theory.polycyclic_recognition.algebra.TorsionEigenvaluesUnipotentPower
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteExponentLinearGroups
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionEigenvaluesUnipotentPower
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Minpoly
 import Mathlib.FieldTheory.Separable
 

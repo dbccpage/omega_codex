@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorProfileBounds
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodizeBound
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorBump
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorProfileBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodizeBound
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorBump
 
 namespace OAI
 

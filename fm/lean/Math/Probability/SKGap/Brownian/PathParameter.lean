@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.PathCutoff
-import probability.sk_gap.localization.RealParameterIncrement
+import Probability.SKGap.Brownian.PathCutoff
+import Probability.SKGap.Localization.RealParameterIncrement
 
 namespace OAI
 

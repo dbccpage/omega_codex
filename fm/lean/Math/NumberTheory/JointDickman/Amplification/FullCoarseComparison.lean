@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FullSpatialComparison
+import NumberTheory.JointDickman.Amplification.FullSpatialComparison
 
 namespace OAI
 

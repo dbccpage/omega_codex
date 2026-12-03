@@ -1,6 +1,6 @@
-import game_theory.snaky_conditional.templates.Level30Part02
-import game_theory.snaky_conditional.templates.Level31Part04
-import game_theory.snaky_conditional.templates.Level31Part05
+import GameTheory.SnakyConditional.Templates.Level30Part02
+import GameTheory.SnakyConditional.Templates.Level31Part04
+import GameTheory.SnakyConditional.Templates.Level31Part05
 
 namespace OAI
 

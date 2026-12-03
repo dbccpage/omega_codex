@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechChartAugmentation
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechInjective
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricResolution
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechChartAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechInjective
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricResolution
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransportNaturality
 
 /-! # Cech Local -/
 

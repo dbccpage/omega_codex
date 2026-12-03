@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.TagPaymentMeasure
-import analysis.circle_domains.probability.AffinePhysicalOccupation
+import Analysis.CircleDomains.Probability.TagPaymentMeasure
+import Analysis.CircleDomains.Probability.AffinePhysicalOccupation
 
 namespace OAI
 

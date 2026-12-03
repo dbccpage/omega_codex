@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeQuad
+import Combinatorics.MatchingCount.Machines.TreeQuad
 
 namespace OAI
 

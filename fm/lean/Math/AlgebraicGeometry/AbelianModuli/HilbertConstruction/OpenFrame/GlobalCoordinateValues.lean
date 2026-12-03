@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.CoordinateSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.CoordinateSections
 
 /-! # Global Coordinate Values -/
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickSlotForest
-import three_flat.ram.HistoryCompiledRows
-import three_flat.ram.HeaderScan
+import ThreeFlat.Diagonal.TickSlotForest
+import ThreeFlat.RAM.HistoryCompiledRows
+import ThreeFlat.RAM.HeaderScan
 
 namespace OAI
 /-! # The final selected-root concatenation uses a common physical input -/

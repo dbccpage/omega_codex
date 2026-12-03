@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.CoverCocycleSurjectivity
+import NumberTheory.PadicHodge.IntegralComparison.CoverCocycleSurjectivity
 
 /-! # Cover Cocycle Classes -/
 

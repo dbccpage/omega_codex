@@ -1,4 +1,4 @@
-import hierarchy.DescentCensusPrecision
+import Hierarchy.DescentCensusPrecision
 
 namespace OAI
 /-! # Bit widths of the local Walsh census -/

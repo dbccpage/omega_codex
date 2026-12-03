@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.HalfBallPair
+import Analysis.PDE.Elliptic.Boundary.HalfBallPair
 
 /-! Strict boundary slope-interval contraction for an actual linear elliptic
 equation with bounded forcing.  No Harnack or barrier estimate is assumed. -/

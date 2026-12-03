@@ -1,9 +1,9 @@
-import algebraic_geometry.comparison.betti.filtered.StalkExactness
-import algebraic_geometry.comparison.betti.Brutal
-import algebraic_geometry.comparison.betti.holomorphic.FilteredComplex
-import algebraic_geometry.comparison.betti.holomorphic.StalkExactness
-import algebraic_geometry.comparison.betti.module.SheafStalkQuasiIso
-import algebraic_geometry.comparison.betti.module.StalkExactFunctor
+import AlgebraicGeometry.Comparison.Betti.Filtered.StalkExactness
+import AlgebraicGeometry.Comparison.Betti.Brutal
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredComplex
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StalkExactness
+import AlgebraicGeometry.Comparison.Betti.Module.SheafStalkQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Module.StalkExactFunctor
 
 /-! # Above -/
 

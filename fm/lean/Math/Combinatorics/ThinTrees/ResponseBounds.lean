@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.DyadicSelection
+import Combinatorics.ThinTrees.DyadicSelection
 
 namespace OAI
 

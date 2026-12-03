@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.LowerComparison
+import Analysis.BernoulliCone.LowerComparison
 
 namespace OAI
 

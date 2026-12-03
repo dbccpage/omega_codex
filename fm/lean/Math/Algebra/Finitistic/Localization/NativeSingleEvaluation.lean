@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.NativeProjectiveModel
-import algebra.finitistic.bimodule.BimoduleDerivedShift
+import Algebra.Finitistic.Localization.NativeProjectiveModel
+import Algebra.Finitistic.Bimodule.BimoduleDerivedShift
 
 namespace OAI
 noncomputable section

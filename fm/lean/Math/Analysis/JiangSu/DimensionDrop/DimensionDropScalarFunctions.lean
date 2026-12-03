@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.DimensionDropRestriction
-import analysis.jiang_su.c_star_algebras.ClosedFunctionAlgebraGluing
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.DimensionDropRestriction
+import Analysis.JiangSu.CStarAlgebras.ClosedFunctionAlgebraGluing
 
 namespace OAI
 

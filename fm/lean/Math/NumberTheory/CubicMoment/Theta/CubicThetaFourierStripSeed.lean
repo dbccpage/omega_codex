@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRowTranslationEquiv
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierProfile
-import number_theory.cubic_moment.theta.CubicThetaHorizontalDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaRowTranslationEquiv
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierProfile
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalDomain
 
 namespace OAI
 

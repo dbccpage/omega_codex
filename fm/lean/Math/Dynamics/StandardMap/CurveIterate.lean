@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveOneStep
+import Dynamics.StandardMap.CurveOneStep
 
 namespace OAI
 

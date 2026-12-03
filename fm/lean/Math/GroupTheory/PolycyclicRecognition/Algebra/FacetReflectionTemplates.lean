@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.AffineFacetAgreement
-import group_theory.polycyclic_recognition.analysis.InwardFacetSegment
-import group_theory.polycyclic_recognition.analysis.ReflectedSegmentSupport
+import GroupTheory.PolycyclicRecognition.Analysis.AffineFacetAgreement
+import GroupTheory.PolycyclicRecognition.Analysis.InwardFacetSegment
+import GroupTheory.PolycyclicRecognition.Analysis.ReflectedSegmentSupport
 
 namespace OAI
 

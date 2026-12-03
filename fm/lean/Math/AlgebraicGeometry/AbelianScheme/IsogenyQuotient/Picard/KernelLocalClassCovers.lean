@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.KernelLocalClasses
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.KernelLocalClasses
 import Mathlib.CategoryTheory.Sites.Closed
 
 /-! # Kernel Local Class Covers -/

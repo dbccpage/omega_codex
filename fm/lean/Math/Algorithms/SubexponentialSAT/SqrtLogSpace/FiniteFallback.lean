@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.ProgramFrames
-import algorithms.subexponential_sat.sqrt_log_space.EncodingBounds
-import algorithms.subexponential_sat.sqrt_log_space.NativeCorrect
-import algorithms.subexponential_sat.sqrt_log_space.CompileSpace
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
+import Algorithms.SubexponentialSAT.ProgramFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.EncodingBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CompileSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
 import Mathlib.Data.Fintype.EquivFin
-import algorithms.subexponential_sat.BitProgram
+import Algorithms.SubexponentialSAT.BitProgram
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.FinCases

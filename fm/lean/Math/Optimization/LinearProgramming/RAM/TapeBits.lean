@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.RAM.Basic
 import Lean.Elab.Tactic.Omega
 
 /-! Elementary sizes of the ordinary rational input tape. -/

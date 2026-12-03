@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.OrderedArcSeparation
+import Geometry.SurfaceImmersion.Whitney.OrderedArcSeparation
 import Mathlib.Topology.UnitInterval
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.DirichletZeroPenalty
+import NumberTheory.Jacobsthal.Primes.DirichletZeroPenalty
 
 namespace OAI
 

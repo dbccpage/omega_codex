@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalRoutedCoreReadback
-import computability.border_vnp.DiagonalAdmittedOriginalRunsAtStart
-import computability.border_vnp.DiagonalSelectedOriginalAtRestored
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalAdmittedOriginalRunsAtStart
+import Computability.BorderVNP.DiagonalSelectedOriginalAtRestored
 
 /-! # Original prefix runs for every source on the selected admitted report routes -/
 

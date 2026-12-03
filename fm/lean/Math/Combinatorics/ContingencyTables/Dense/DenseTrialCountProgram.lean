@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.machines.PreparedOffsetCount
-import combinatorics.contingency_tables.dense.GridIndexProgram
-import combinatorics.contingency_tables.dense.DenseTableCoordinates
-import combinatorics.contingency_tables.dense.DenseWalkTabulation
+import Combinatorics.ContingencyTables.Machines.PreparedOffsetCount
+import Combinatorics.ContingencyTables.Dense.GridIndexProgram
+import Combinatorics.ContingencyTables.Dense.DenseTableCoordinates
+import Combinatorics.ContingencyTables.Dense.DenseWalkTabulation
 
 namespace OAI
 

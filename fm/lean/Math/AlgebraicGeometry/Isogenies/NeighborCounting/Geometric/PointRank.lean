@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.Enumeration
-import algebraic_geometry.pel_moduli.cm_points.FiniteGroupPresentation
-import algebraic_geometry.pel_moduli.cm_points.EtaleRank
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.Enumeration
+import AlgebraicGeometry.PELModuli.CMPoints.FiniteGroupPresentation
+import AlgebraicGeometry.PELModuli.CMPoints.EtaleRank
 
 /-! # Point Rank -/
 

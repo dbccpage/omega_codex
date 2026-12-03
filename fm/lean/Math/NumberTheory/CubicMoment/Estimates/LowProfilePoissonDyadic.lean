@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowProfilePoissonAnnulus
-import number_theory.cubic_moment.estimates.HeightPoissonDyadic
+import NumberTheory.CubicMoment.Estimates.LowProfilePoissonAnnulus
+import NumberTheory.CubicMoment.Estimates.HeightPoissonDyadic
 
 namespace OAI
 noncomputable section

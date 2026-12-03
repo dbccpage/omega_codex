@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.ConditionalCharge
+import Probability.GaussianInformation.Kernel.ConditionalCharge
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PairedTranslateCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TranslateLineSquare
-import algebraic_geometry.quotients.finite_descent.AffineComplement
-import algebraic_geometry.quotients.finite_descent.TensorSection
-import algebraic_geometry.quotients.finite_descent.SectionBase
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PairedTranslateCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TranslateLineSquare
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineComplement
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Group Projectivity -/
 

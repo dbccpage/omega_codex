@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.RecursiveSets
-import combinatorics.sensitivity.TournamentCounts
+import Combinatorics.Sensitivity.RecursiveSets
+import Combinatorics.Sensitivity.TournamentCounts
 
 namespace OAI
 

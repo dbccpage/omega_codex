@@ -1,4 +1,4 @@
-import analysis.finite_factor.matrix.Entries
+import Analysis.FiniteFactor.Matrix.Entries
 
 namespace OAI
 

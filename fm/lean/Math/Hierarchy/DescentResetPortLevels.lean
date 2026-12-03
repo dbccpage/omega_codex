@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStencilReaders
-import hierarchy.DescentResetWalshCutoff
-import hierarchy.DescentPackedFlowReturn
+import Hierarchy.DescentResetStencilReaders
+import Hierarchy.DescentResetWalshCutoff
+import Hierarchy.DescentPackedFlowReturn
 
 namespace OAI
 /-! # Reading the live host and adjacent selected reset depths -/

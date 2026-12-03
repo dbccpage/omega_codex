@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRefreshOldWidths
-import computability.vpvnp.LaneReindex
+import Computability.VPVNP.CompressorRecordRefreshOldWidths
+import Computability.VPVNP.LaneReindex
 
 /-!
 # Constructing the degree-refresh bundle directory

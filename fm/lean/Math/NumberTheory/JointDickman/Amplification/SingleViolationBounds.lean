@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SingleCoefficientIndicators
+import NumberTheory.JointDickman.Counting.SingleCoefficientIndicators
 
 namespace OAI
 

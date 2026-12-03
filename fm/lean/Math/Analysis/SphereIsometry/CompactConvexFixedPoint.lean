@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.CompactApproximation
+import Analysis.SphereIsometry.CompactApproximation
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

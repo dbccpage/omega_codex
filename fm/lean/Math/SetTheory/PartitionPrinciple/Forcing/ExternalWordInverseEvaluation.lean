@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.GroundExternalWordQuotient
+import SetTheory.PartitionPrinciple.Models.GroundExternalWordQuotient
 
 namespace OAI
 

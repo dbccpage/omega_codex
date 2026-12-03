@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Tactic
-import combinatorics.progressions.geometry.ControlledSumCoordinates
-import combinatorics.progressions.linear.RationalTaggedSpanProjection
+import Combinatorics.Progressions.Geometry.ControlledSumCoordinates
+import Combinatorics.Progressions.Linear.RationalTaggedSpanProjection
 
 namespace OAI
 

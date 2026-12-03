@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.finite.RegularPrincipalSupport
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.divisors.line_bundles.finite.PrimeImagePoint
-import algebraic_geometry.divisors.line_bundles.finite.GradedOverPushforward
-import algebraic_geometry.divisors.line_bundles.graded.RationalPointDivisor
-import algebraic_geometry.cycle_class.thom.Point
+import AlgebraicGeometry.Divisors.LineBundles.Finite.RegularPrincipalSupport
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PrimeImagePoint
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedOverPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Graded.RationalPointDivisor
+import AlgebraicGeometry.CycleClass.Thom.Point
 
 /-! # Regular Supported Cycle -/
 

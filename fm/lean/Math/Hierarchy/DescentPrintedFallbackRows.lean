@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedPublicFallbackRows
-import hierarchy.DescentRelaySocketObserved
+import Hierarchy.DescentObservedPublicFallbackRows
+import Hierarchy.DescentRelaySocketObserved
 
 namespace OAI
 /-! # The saved packet and calibrated GL sheet on the original native fallback configuration -/

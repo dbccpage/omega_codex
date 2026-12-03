@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.TierLabels
-import combinatorics.uniform_k_server.TierKeyProcess
+import Combinatorics.UniformKServer.TierLabels
+import Combinatorics.UniformKServer.TierKeyProcess
 
 namespace OAI
 

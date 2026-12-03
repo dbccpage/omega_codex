@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.OpenFramesFactored
-import algebraic_geometry.isogenies.neighbor_counting.FramedHom
+import RepresentationTheory.Theta.Geometric.OpenFramesFactored
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedHom
 
 /-! # Reduced Frame -/
 

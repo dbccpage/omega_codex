@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomBoxLocality
-import computability.border_vnp.PackedTableBoundGrid
+import Computability.BorderVNP.PackedBottomBoxLocality
+import Computability.BorderVNP.PackedTableBoundGrid
 
 /-! # The size of the complete original private grid box
 

@@ -1,4 +1,4 @@
-import geometry.kahler.BaseMeans
+import Geometry.Kahler.BaseMeans
 
 namespace OAI
 

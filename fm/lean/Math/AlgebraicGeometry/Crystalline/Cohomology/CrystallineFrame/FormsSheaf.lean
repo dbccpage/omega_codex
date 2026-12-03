@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.finite.TensorSheaf
-import algebraic_geometry.crystalline.cohomology.FunctionsSheaf
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafPushforward
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TensorSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.FunctionsSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafPushforward
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Resolution
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Forms Sheaf -/

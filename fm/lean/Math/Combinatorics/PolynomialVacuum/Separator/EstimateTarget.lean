@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.PairingTarget
-import combinatorics.honeycomb_corridor.Bridges
+import Combinatorics.PolynomialVacuum.Pairing.PairingTarget
+import Combinatorics.HoneycombCorridor.Bridges
 
 namespace OAI
 

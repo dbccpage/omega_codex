@@ -1,4 +1,4 @@
-import analysis.pde.wave_equation.Membership
+import Analysis.PDE.WaveEquation.Membership
 
 open OAI.Analysis.Fourier.Wave
 

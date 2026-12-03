@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.ClusterExposure
+import Probability.BenjaminiSchramm.ClusterExposure
 
 namespace OAI
 

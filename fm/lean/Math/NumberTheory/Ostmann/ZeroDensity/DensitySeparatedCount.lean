@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityPolynomialBalanced
-import number_theory.ostmann.zero_density.DensityIntegralBalanced
+import NumberTheory.Ostmann.ZeroDensity.DensityPolynomialBalanced
+import NumberTheory.Ostmann.ZeroDensity.DensityIntegralBalanced
 
 namespace OAI
 

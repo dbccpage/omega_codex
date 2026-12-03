@@ -1,4 +1,4 @@
-import computability.mean_payoff.Pivots
+import Computability.MeanPayoff.Pivots
 
 namespace OAI
 

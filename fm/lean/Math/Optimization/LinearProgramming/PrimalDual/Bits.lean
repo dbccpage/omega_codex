@@ -1,8 +1,8 @@
 import Mathlib.Data.Rat.Lemmas
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
-import optimization.linear_programming.ram.Basic
-import optimization.linear_programming.primal_dual.Matrix
+import Optimization.LinearProgramming.RAM.Basic
+import Optimization.LinearProgramming.PrimalDual.Matrix
 
 /-! Encoding lengths of the intermediate dot products and normalizations in §2.
 The register encoding is `RAM.ratBits`, with the reduced signed numerator and

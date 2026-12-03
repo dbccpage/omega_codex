@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HeldCycleAverage
-import number_theory.ostmann.characters.QuartetLocalBounds
+import NumberTheory.Ostmann.Characters.HeldCycleAverage
+import NumberTheory.Ostmann.Characters.QuartetLocalBounds
 
 namespace OAI
 

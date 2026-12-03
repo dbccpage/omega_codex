@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.TestAlgebra
+import Combinatorics.ParityLifts.TestAlgebra
 
 namespace OAI
 

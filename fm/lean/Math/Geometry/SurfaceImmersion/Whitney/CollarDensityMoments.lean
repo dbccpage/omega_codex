@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.BlendedVelocityPath
-import geometry.surface_immersion.whitney.CollarVelocityPeriod
+import Geometry.SurfaceImmersion.Primitive.BlendedVelocityPath
+import Geometry.SurfaceImmersion.Whitney.CollarVelocityPeriod
 
 namespace OAI
 

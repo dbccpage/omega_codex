@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphRowMetric
+import Analysis.KadisonKastler.GraphRowMetric
 
 namespace OAI
 

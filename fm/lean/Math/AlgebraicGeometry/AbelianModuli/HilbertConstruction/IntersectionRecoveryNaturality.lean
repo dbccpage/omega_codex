@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntersectionRecoveryBaseFactor
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReferenceIntersectionFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntersectionRecoveryBaseFactor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReferenceIntersectionFunctor
 
 /-! # Intersection Recovery Naturality -/
 

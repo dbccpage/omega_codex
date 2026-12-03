@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.RAMSerialization
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Nat.Log
 import Mathlib.Logic.Equiv.Fin.Basic

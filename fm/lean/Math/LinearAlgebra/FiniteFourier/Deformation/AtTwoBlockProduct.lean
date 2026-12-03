@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointTransport
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointSplit
-import linear_algebra.finite_fourier.deformation.AtTwoTransportProduct
-import linear_algebra.finite_fourier.deformation.AtTwoUniformHeight
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointTransport
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointSplit
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoTransportProduct
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoUniformHeight
 
 /-! # The integral block product in undeformed coordinates
 

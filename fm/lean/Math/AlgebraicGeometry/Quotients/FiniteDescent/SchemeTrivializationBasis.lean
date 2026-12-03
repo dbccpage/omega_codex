@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.LocalizedBasisAlgebra
-import algebraic_geometry.quotients.finite_descent.AffineBasis
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalizedBasisAlgebra
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineBasis
 
 /-! # Scheme Trivialization Basis -/
 

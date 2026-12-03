@@ -1,5 +1,5 @@
-import combinatorics.crossing.DrawingEdgeWalk
-import combinatorics.crossing.OrderedKnotCover
+import Combinatorics.Crossing.DrawingEdgeWalk
+import Combinatorics.Crossing.OrderedKnotCover
 
 namespace OAI
 

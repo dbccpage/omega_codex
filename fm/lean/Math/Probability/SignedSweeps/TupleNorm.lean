@@ -1,4 +1,4 @@
-import probability.signed_sweeps.KernelBounds
+import Probability.SignedSweeps.KernelBounds
 
 namespace OAI
 

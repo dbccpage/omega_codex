@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ReconstructedWordQueries
-import number_theory.ostmann.construction.FormulaCoprimality
+import NumberTheory.Ostmann.Arithmetic.ReconstructedWordQueries
+import NumberTheory.Ostmann.Construction.FormulaCoprimality
 
 namespace OAI
 

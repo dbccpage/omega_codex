@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.TorusMap
-import representation_theory.theta.geometric.family.Homotopy
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusMap
+import RepresentationTheory.Theta.Geometric.Family.Homotopy
 import Mathlib.Analysis.Convex.PathConnected
 
 /-! # Torus Homotopy -/

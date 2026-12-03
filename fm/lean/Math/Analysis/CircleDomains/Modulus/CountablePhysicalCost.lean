@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.CountablePhysicalLength
-import analysis.circle_domains.probability.CollarTimeMeasures
-import analysis.circle_domains.probability.PhysicalPieceTimeMeasure
+import Analysis.CircleDomains.Modulus.CountablePhysicalLength
+import Analysis.CircleDomains.Probability.CollarTimeMeasures
+import Analysis.CircleDomains.Probability.PhysicalPieceTimeMeasure
 
 namespace OAI
 

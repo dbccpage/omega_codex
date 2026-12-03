@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionEstimatorConfidence
-import combinatorics.contingency_tables.counting.CompanionEstimatorRange
+import Combinatorics.ContingencyTables.Counting.CompanionEstimatorConfidence
+import Combinatorics.ContingencyTables.Counting.CompanionEstimatorRange
 
 namespace OAI
 

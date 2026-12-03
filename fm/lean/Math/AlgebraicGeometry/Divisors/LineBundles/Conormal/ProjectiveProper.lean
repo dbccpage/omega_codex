@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.Compactification
-import algebraic_geometry.divisors.line_bundles.conormal.SupportCover
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.Compactification
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SupportCover
 
 /-! # Projective Proper -/
 

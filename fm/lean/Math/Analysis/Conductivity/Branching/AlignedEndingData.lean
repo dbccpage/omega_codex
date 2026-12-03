@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.CascadePeriodicity
-import analysis.conductivity.branching.EndingCoordinateTransport
+import Analysis.Conductivity.Fourier.CascadePeriodicity
+import Analysis.Conductivity.Branching.EndingCoordinateTransport
 
 namespace OAI
 

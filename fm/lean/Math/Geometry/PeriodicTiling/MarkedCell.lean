@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.MarkedTile
-import geometry.periodic_tiling.CyclicQuotient
-import geometry.periodic_tiling.VoxelMeasure
+import Geometry.PeriodicTiling.MarkedTile
+import Geometry.PeriodicTiling.CyclicQuotient
+import Geometry.PeriodicTiling.VoxelMeasure
 import Mathlib.Tactic.Abel
 
 namespace OAI

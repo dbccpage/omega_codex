@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.FinitePosteriorAC
+import Analysis.FiniteFactor.Coupling.FinitePosteriorAC
 
 namespace OAI
 

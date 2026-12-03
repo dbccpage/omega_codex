@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLabeledRestrictedNumerator
+import Probability.InvariantIsing.Cavity.CavityLabeledRestrictedNumerator
 
 namespace OAI
 

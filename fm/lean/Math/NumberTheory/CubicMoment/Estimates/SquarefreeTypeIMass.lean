@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductMoment
-import number_theory.cubic_moment.estimates.RoughMoebius
+import NumberTheory.CubicMoment.Decomposition.StoppedProductMoment
+import NumberTheory.CubicMoment.Estimates.RoughMoebius
 
 namespace OAI
 

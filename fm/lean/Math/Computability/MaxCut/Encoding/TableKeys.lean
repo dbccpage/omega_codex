@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.AdviceFibers
-import computability.max_cut.games.RawPrivateTable
+import Computability.MaxCut.Encoding.AdviceFibers
+import Computability.MaxCut.Games.RawPrivateTable
 
 namespace OAI
 

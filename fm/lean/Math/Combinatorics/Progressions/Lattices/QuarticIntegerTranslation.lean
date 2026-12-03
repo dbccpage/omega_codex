@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticSurvivorMultilinearization
+import Combinatorics.Progressions.Estimates.QuarticSurvivorMultilinearization
 
 namespace OAI
 

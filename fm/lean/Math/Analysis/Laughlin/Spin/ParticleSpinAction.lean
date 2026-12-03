@@ -1,5 +1,5 @@
-import analysis.laughlin.EnergyNonnegative
-import analysis.laughlin.spin.Representation
+import Analysis.Laughlin.EnergyNonnegative
+import Analysis.Laughlin.Spin.Representation
 
 namespace OAI
 

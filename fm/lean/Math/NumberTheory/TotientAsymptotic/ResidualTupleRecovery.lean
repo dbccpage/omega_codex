@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrefixSize
-import number_theory.totient_asymptotic.TupleRecovery
+import NumberTheory.TotientAsymptotic.PrefixSize
+import NumberTheory.TotientAsymptotic.TupleRecovery
 
 namespace OAI
 

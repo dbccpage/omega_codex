@@ -1,6 +1,6 @@
-import computability.vpvnp.MotifEntry
-import computability.vpvnp.PrimedCounterGuessWord
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.MotifEntry
+import Computability.VPVNP.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Reading a padded motif field in private RAM

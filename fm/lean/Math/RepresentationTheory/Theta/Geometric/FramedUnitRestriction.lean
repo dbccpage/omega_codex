@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FramedUnitIsomorphisms
-import representation_theory.theta.geometric.PowerGaugeCover
+import RepresentationTheory.Theta.Geometric.FramedUnitIsomorphisms
+import RepresentationTheory.Theta.Geometric.PowerGaugeCover
 
 /-! # Framed Unit Restriction -/
 

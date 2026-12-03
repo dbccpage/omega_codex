@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.QuietSweeps
+import MathematicalPhysics.Heisenberg.QuietSweeps
 
 namespace OAI
 

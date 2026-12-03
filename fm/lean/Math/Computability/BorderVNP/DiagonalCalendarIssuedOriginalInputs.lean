@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarIssuedGeometry
+import Computability.BorderVNP.DiagonalCalendarIssuedGeometry
 
 /-! # The original free pins and cell bundles on the selected calendar -/
 

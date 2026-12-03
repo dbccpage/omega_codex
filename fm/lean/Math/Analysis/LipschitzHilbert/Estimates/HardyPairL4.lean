@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineProductSpectrum
+import Analysis.LipschitzHilbert.Fourier.LineProductSpectrum
 
 namespace OAI
 

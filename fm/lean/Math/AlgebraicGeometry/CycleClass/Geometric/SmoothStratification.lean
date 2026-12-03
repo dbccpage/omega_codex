@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SmoothStratum
-import algebraic_geometry.cycle_class.geometric.ReducedClosed
+import AlgebraicGeometry.CycleClass.Geometric.SmoothStratum
+import AlgebraicGeometry.CycleClass.Geometric.ReducedClosed
 
 /-! # Smooth Stratification -/
 

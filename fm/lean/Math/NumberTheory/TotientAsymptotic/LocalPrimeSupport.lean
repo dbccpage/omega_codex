@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalPrimeGrid
-import number_theory.totient_asymptotic.PrimeDiscardCutoff
+import NumberTheory.TotientAsymptotic.LocalPrimeGrid
+import NumberTheory.TotientAsymptotic.PrimeDiscardCutoff
 
 namespace OAI
 

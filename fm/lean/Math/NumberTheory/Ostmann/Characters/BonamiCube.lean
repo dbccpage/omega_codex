@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Logic.Equiv.Basic
-import number_theory.ostmann.characters.BonamiMean
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Characters.BonamiMean
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

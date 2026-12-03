@@ -1,9 +1,9 @@
-import algebraic_geometry.isogenies.neighbor_counting.Dual
-import algebraic_geometry.isogenies.neighbor_counting.QuotientComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Polarization
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCancellation
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
+import AlgebraicGeometry.Isogenies.NeighborCounting.Dual
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Polarization
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCancellation
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
 
 /-! # Polarized Comparison -/
 

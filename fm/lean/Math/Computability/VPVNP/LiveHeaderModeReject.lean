@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderPrepared
-import computability.vpvnp.LiveHeaderPrefixReject
+import Computability.VPVNP.LiveHeaderPrepared
+import Computability.VPVNP.LiveHeaderPrefixReject
 
 /-! # Rejection of incompatible incident modes by the complete native header table -/
 

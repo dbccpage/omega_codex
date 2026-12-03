@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.CardVectorLifts
+import Combinatorics.SharpRamsey.Marking.CardVectorLifts
 
 namespace OAI
 

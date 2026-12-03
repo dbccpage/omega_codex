@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTypedRosterIssuance
+import Computability.BorderVNP.DiagonalTypedRosterIssuance
 
 /-! # Issued calls of the selected native source acquisition -/
 

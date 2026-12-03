@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.supported.SectionsRestrictionIso
-import number_theory.padic_hodge.integral_comparison.principal.CanonicalSupportCover
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SectionsRestrictionIso
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CanonicalSupportCover
 
 /-! # Single Same Support -/
 

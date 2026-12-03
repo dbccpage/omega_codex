@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISAHeaderInstallBoot
-import computability.border_vnp.CubeLabelScratch
-import computability.border_vnp.TransmissionTableAllocation
-import computability.border_vnp.RoutingISACubeConstantArena
+import Computability.BorderVNP.CubeISAHeaderInstallBoot
+import Computability.BorderVNP.CubeLabelScratch
+import Computability.BorderVNP.TransmissionTableAllocation
+import Computability.BorderVNP.RoutingISACubeConstantArena
 
 /-! # One length-only address allocation for the public and routed cube computation
 

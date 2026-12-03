@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.ErasureDecay
-import combinatorics.k_median.sparse.SparseEnumeratedSurvival
+import Combinatorics.KMedian.Process.ErasureDecay
+import Combinatorics.KMedian.Sparse.SparseEnumeratedSurvival
 
 namespace OAI
 

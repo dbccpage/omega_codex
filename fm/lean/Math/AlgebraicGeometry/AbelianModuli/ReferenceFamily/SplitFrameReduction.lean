@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.FramedHom
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedHom
 
 /-! # Split Frame Reduction -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.FieldPointDivisor
-import algebraic_geometry.divisors.line_bundles.LocalizationPointDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.FieldPointDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationPointDivisor
 import Mathlib.RingTheory.Localization.Algebra
 
 /-! # Generic Fiber -/

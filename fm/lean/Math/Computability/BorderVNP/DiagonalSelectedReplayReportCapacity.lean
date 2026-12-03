@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedCandidateReportCapacity
-import computability.border_vnp.DiagonalFrozenCandidateReportsOnReplay
+import Computability.BorderVNP.DiagonalSelectedCandidateReportCapacity
+import Computability.BorderVNP.DiagonalFrozenCandidateReportsOnReplay
 
 /-! # Capacity at the selected replay test before specializing the calendar -/
 

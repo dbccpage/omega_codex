@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.UltraIntertwinerNormalization
-import representation_theory.weil.unitary_splitting.UltraSurjectivity
+import RepresentationTheory.Weil.UnitarySplitting.UltraIntertwinerNormalization
+import RepresentationTheory.Weil.UnitarySplitting.UltraSurjectivity
 
 /-! # Ultra Cayley Lift -/
 

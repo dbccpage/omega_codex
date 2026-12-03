@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTerminalPriorBit
-import hierarchy.TaggedWireFinish
+import Hierarchy.TaggedWireTerminalPriorBit
+import Hierarchy.TaggedWireFinish
 
 namespace OAI
 /-! # Previous barrel bit of the actual reported terminal matrix -/

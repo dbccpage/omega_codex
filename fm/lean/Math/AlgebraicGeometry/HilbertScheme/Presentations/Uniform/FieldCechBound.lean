@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.InfiniteFieldCechBound
-import algebraic_geometry.hilbert_scheme.presentations.FieldExtensionCechDescent
-import algebraic_geometry.hilbert_scheme.presentations.uniform.Bound
+import AlgebraicGeometry.HilbertScheme.Presentations.InfiniteFieldCechBound
+import AlgebraicGeometry.HilbertScheme.Presentations.FieldExtensionCechDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.Bound
 
 /-! # Field Cech Bound -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarFeedBoot
-import hierarchy.ProtocolRAMCalendarJointHeader
+import Hierarchy.ProtocolRAMCalendarFeedBoot
+import Hierarchy.ProtocolRAMCalendarJointHeader
 
 namespace OAI
 /-! # Reopening both fixed integer tables in the priced calendar -/

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFilteredLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFilteredLimit
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

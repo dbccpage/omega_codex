@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NestedScalarMeans
-import analysis.kadison_kastler.ScalarPullbackAlgebra
+import Analysis.KadisonKastler.NestedScalarMeans
+import Analysis.KadisonKastler.ScalarPullbackAlgebra
 
 namespace OAI
 

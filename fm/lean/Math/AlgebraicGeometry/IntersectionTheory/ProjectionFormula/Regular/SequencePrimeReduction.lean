@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceReduction
-import algebraic_geometry.intersection_theory.projection_formula.parameter.QuotientSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceReduction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.QuotientSupport
 
 /-! # Sequence Prime Reduction -/
 

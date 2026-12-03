@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothCoefficientExtension
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricDirichlet
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothCoefficientExtension
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricDirichlet
 
 /-! # Smooth Metric Localization -/
 

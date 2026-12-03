@@ -1,4 +1,4 @@
-import combinatorics.crossing.MarkedCurveDisks
+import Combinatorics.Crossing.MarkedCurveDisks
 import Mathlib.Topology.Separation.Regular
 
 namespace OAI

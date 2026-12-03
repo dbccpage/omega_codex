@@ -1,7 +1,7 @@
-import combinatorics.progressions.sampling.ContainedProgressionForecastDisintegration
-import combinatorics.progressions.sampling.ForecastInactiveFixedPath
-import combinatorics.progressions.sampling.ForecastInactiveFixedProduct
-import combinatorics.progressions.sampling.ForecastInactiveSlicedFixedPath
+import Combinatorics.Progressions.Sampling.ContainedProgressionForecastDisintegration
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedPath
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedProduct
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedFixedPath
 
 namespace OAI
 

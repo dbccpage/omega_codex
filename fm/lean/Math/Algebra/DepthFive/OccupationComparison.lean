@@ -1,4 +1,4 @@
-import algebra.depth_five.OccupationRatioAlgebra
+import Algebra.DepthFive.OccupationRatioAlgebra
 
 namespace OAI
 

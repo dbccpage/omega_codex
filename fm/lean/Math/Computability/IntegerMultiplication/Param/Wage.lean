@@ -1,5 +1,5 @@
-import computability.integer_multiplication.param.Costs
-import computability.integer_multiplication.grid.Tax
+import Computability.IntegerMultiplication.Param.Costs
+import Computability.IntegerMultiplication.Grid.Tax
 
 namespace OAI
 namespace Computability

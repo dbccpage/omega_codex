@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Kernel Base Change -/
 

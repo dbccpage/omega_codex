@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedVenueActorDirectory
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentNamedVenueActorDirectory
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # The selected matrix word at the attained retained-role checkpoint -/

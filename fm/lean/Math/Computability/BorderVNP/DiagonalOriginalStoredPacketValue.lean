@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEmittedReportTransport
-import computability.border_vnp.DiagonalOriginalStoredReportShape
-import computability.border_vnp.DiagonalOriginalStoredSiteIndices
+import Computability.BorderVNP.DiagonalEmittedReportTransport
+import Computability.BorderVNP.DiagonalOriginalStoredReportShape
+import Computability.BorderVNP.DiagonalOriginalStoredSiteIndices
 
 /-! # The sparse call packet carried by a stored original report -/
 

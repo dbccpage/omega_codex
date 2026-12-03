@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportWrites
-import computability.border_vnp.DiagonalTallyCountChecked
+import Computability.BorderVNP.DiagonalTallyReportWrites
+import Computability.BorderVNP.DiagonalTallyCountChecked
 
 /-! # Absolute readback and uniqueness of the compact report choice bits -/
 

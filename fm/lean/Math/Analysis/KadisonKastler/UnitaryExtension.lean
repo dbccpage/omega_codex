@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompletelyBounded
+import Analysis.KadisonKastler.CompletelyBounded
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
 
 namespace OAI

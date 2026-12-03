@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedCoveredHaarTransfer
-import combinatorics.progressions.estimates.AllocatedPrescribedCoveredComparison
-import combinatorics.progressions.estimates.CoveredJetSampleMeasurable
-import combinatorics.progressions.probability.AllocatedMassTupleComparison
+import Combinatorics.Progressions.Estimates.AllocatedCoveredHaarTransfer
+import Combinatorics.Progressions.Estimates.AllocatedPrescribedCoveredComparison
+import Combinatorics.Progressions.Estimates.CoveredJetSampleMeasurable
+import Combinatorics.Progressions.Probability.AllocatedMassTupleComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.intersection.TwoSupportCup
-import algebraic_geometry.cycle_class.thom.immersion.GlobalSupportedCup
+import AlgebraicGeometry.CycleClass.Thom.Intersection.TwoSupportCup
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GlobalSupportedCup
 
 /-! # Gysin -/
 

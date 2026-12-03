@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
-import algebraic_geometry.intersection_theory.projection_formula.smooth.GenericField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.GenericField
 
 /-! # Generic Field -/
 

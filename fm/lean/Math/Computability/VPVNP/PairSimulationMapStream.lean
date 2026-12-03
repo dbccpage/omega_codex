@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapLookup
+import Computability.VPVNP.PairSimulationMapLookup
 
 /-!
 # Reading a grouped motif one copy at a time

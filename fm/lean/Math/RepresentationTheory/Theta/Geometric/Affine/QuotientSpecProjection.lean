@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.affine.QuotientProjection
-import representation_theory.theta.geometric.QuotientJacobianFlatness
+import RepresentationTheory.Theta.Geometric.Affine.QuotientProjection
+import RepresentationTheory.Theta.Geometric.QuotientJacobianFlatness
 
 /-! # Quotient Spec Projection -/
 

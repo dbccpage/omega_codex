@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Tests
+import Analysis.C0Absorption.Tests
 
 namespace OAI
 

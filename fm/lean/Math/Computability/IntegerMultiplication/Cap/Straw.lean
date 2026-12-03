@@ -1,5 +1,5 @@
-import computability.integer_multiplication.cap.Inverse
-import computability.integer_multiplication.scale.Stars
+import Computability.IntegerMultiplication.Cap.Inverse
+import Computability.IntegerMultiplication.Scale.Stars
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointEvaluationCM
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointEvaluationCM
 
 /-! # Detection -/
 

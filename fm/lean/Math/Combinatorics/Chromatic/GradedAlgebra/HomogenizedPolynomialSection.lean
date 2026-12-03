@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.SectionIncoming
-import combinatorics.chromatic.walls.PolynomialIncomingPerturbation
+import Combinatorics.Chromatic.Walls.SectionIncoming
+import Combinatorics.Chromatic.Walls.PolynomialIncomingPerturbation
 
 namespace OAI
 

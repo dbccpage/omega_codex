@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.FiberLocalization
-import geometry.perimeter.regularity.QuadraticError
-import geometry.perimeter.regularity.WeightedSquareLimit
+import Geometry.Perimeter.Regularity.FiberLocalization
+import Geometry.Perimeter.Regularity.QuadraticError
+import Geometry.Perimeter.Regularity.WeightedSquareLimit
 
 namespace OAI
 

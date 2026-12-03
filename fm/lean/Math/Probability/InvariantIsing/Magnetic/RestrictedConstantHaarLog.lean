@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedRandomHaarLog
-import probability.invariant_ising.cavity.CavityExtraLogAverage
+import Probability.InvariantIsing.Magnetic.RestrictedRandomHaarLog
+import Probability.InvariantIsing.Cavity.CavityExtraLogAverage
 
 namespace OAI
 

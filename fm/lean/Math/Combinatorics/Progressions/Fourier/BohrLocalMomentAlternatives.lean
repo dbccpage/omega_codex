@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LocalMomentScale
-import combinatorics.progressions.fourier.BohrTorusApproximation
+import Combinatorics.Progressions.Estimates.LocalMomentScale
+import Combinatorics.Progressions.Fourier.BohrTorusApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.SecondMomentPairing
-import algebra.depth_five.PairingWeights
+import Algebra.DepthFive.SecondMomentPairing
+import Algebra.DepthFive.PairingWeights
 
 namespace OAI
 

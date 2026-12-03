@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireShortWalkWords
-import hierarchy.TaggedWireRoutedPackets
-import hierarchy.TaggedWireStripPaths
+import Hierarchy.TaggedWireShortWalkWords
+import Hierarchy.TaggedWireRoutedPackets
+import Hierarchy.TaggedWireStripPaths
 
 namespace OAI
 /-! # Outside its physical ball a routed packet accepts every pair of states -/

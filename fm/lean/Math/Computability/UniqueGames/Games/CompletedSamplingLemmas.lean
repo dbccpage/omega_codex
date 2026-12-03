@@ -1,8 +1,8 @@
-import computability.unique_games.games.FactorizationLemmas
-import computability.unique_games.games.FinishBoundsLemmas
-import computability.unique_games.games.PartialRevealLemmas
-import computability.unique_games.games.SelectedCommonMarginalLemmas
-import computability.unique_games.games.SelectionSequence
+import Computability.UniqueGames.Games.FactorizationLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
+import Computability.UniqueGames.Games.PartialRevealLemmas
+import Computability.UniqueGames.Games.SelectedCommonMarginalLemmas
+import Computability.UniqueGames.Games.SelectionSequence
 
 namespace OAI
 

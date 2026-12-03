@@ -1,4 +1,4 @@
-import computability.matching_count.RawSize
+import Computability.MatchingCount.RawSize
 
 namespace OAI
 

@@ -4,8 +4,8 @@ import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp
-import analysis.quantum.ppt_square.SplittingField
-import analysis.quantum.ppt_square.Directions
+import Analysis.Quantum.PPTSquare.SplittingField
+import Analysis.Quantum.PPTSquare.Directions
 
 namespace OAI
 

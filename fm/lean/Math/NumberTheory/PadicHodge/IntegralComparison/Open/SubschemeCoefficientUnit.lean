@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.open.SubschemeSectionDiagram
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleScalars
-import number_theory.padic_hodge.integral_comparison.affine_principal.Injective
+import NumberTheory.PadicHodge.IntegralComparison.Open.SubschemeSectionDiagram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleScalars
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Injective
 
 /-! # Subscheme Coefficient Unit -/
 

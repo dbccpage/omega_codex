@@ -1,11 +1,11 @@
-import information_theory.entanglement.CombinatorialAssembly
-import information_theory.entanglement.ProjectionReindex
-import information_theory.entanglement.ProjectionRealMain
-import information_theory.entanglement.ProjectionSquare
-import analysis.quantum.ppt_square.ChannelModel
-import analysis.quantum.ppt_square.TraceCompletion
-import analysis.quantum.ppt_square.Compression
-import analysis.quantum.ppt_square.ChannelCompletion
+import InformationTheory.Entanglement.CombinatorialAssembly
+import InformationTheory.Entanglement.ProjectionReindex
+import InformationTheory.Entanglement.ProjectionRealMain
+import InformationTheory.Entanglement.ProjectionSquare
+import Analysis.Quantum.PPTSquare.ChannelModel
+import Analysis.Quantum.PPTSquare.TraceCompletion
+import Analysis.Quantum.PPTSquare.Compression
+import Analysis.Quantum.PPTSquare.ChannelCompletion
 
 namespace OAI
 

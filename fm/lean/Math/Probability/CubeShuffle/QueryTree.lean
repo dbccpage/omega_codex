@@ -1,5 +1,5 @@
-import probability.cube_shuffle.Basic
-import probability.cube_shuffle.ButterflyRoutes
+import Probability.CubeShuffle.Basic
+import Probability.CubeShuffle.ButterflyRoutes
 
 namespace OAI
 

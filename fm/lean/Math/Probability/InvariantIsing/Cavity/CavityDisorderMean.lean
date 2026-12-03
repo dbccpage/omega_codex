@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityDisorderTest
-import probability.invariant_ising.cavity.CavityReplicaLinearity
+import Probability.InvariantIsing.Cavity.CavityDisorderTest
+import Probability.InvariantIsing.Cavity.CavityReplicaLinearity
 
 namespace OAI
 

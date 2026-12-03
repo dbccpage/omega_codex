@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FiniteLaw
+import Geometry.HyperbolicGroups.FiniteLaw
 
 namespace OAI
 

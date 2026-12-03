@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.MachineUniformCopyOrder
-import computability.unique_games.machines.MachineUniformRounding
-import computability.unique_games.reduction.RealTargetLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineUniformCopyOrder
+import Computability.UniqueGames.Machines.MachineUniformRounding
+import Computability.UniqueGames.Reduction.RealTargetLemmas
 
 namespace OAI
 

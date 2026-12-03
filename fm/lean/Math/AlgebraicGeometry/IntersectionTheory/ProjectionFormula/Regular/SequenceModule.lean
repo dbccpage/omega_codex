@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
 import Mathlib.RingTheory.Regular.ProjectiveDimension
 
 /-! # Sequence Module -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferencePaddedEnergy
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferencePrimeGates
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceShift
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferencePaddedEnergy
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferencePrimeGates
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceShift
 
 namespace OAI
 

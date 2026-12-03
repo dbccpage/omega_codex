@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularActualPatches
+import Geometry.RCD.Coordinates.RegularActualPatches
 
 namespace OAI
 

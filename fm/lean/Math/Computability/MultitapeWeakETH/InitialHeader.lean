@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.IncidenceMemory
-import computability.vpvnp.CompressorCurrentGraph
+import Computability.MultitapeWeakETH.IncidenceMemory
+import Computability.VPVNP.CompressorCurrentGraph
 
 /-! # Installing the level-zero header of the formula graph -/
 

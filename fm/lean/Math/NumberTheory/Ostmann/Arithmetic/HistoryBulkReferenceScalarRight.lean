@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceScalarBasic
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceScalarCoordinatesRight
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceScalarBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceScalarCoordinatesRight
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedKernelDetection
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricKernelChoices
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberPolarizationType
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedKernelDetection
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricKernelChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberPolarizationType
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberLattices
 
 /-! # Chosen Branch Injectivity -/
 

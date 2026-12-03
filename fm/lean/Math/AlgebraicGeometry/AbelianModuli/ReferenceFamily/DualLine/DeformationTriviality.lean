@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.DeformationClass
-import algebraic_geometry.abelian_moduli.reference_family.dual.CechCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TransitionGaugeGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.DeformationClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CechCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TransitionGaugeGluing
 
 /-! # Deformation Triviality -/
 

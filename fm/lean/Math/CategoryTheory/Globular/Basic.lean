@@ -1,4 +1,4 @@
-import category_theory.globular.Model
+import CategoryTheory.Globular.Model
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CechCup
-import number_theory.padic_hodge.integral_comparison.frame.CosimplicialTransformation
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechLinearNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.Frame.CosimplicialTransformation
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechLinearNaturality
 
 /-! # Witt Cech Cup -/
 

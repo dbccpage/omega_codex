@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.estimates.PrimitiveTransfer
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.ostmann.dirichlet.QuadraticPolePenaltySharp
-import number_theory.ostmann.reuse.SiegelGap
+import NumberTheory.Jacobsthal.Estimates.PrimitiveTransfer
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.Dirichlet.QuadraticPolePenaltySharp
+import NumberTheory.Ostmann.Reuse.SiegelGap
 
 namespace OAI
 

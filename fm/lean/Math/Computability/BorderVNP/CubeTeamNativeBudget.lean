@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamNativeAssignment
+import Computability.BorderVNP.CubeTeamNativeAssignment
 
 /-! # The paper's joint-weight bound on native team totals -/
 

@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Interlacing
+import Combinatorics.ThinTrees.Interlacing
 
 namespace OAI
 

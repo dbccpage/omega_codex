@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
-import group_theory.polycyclic_recognition.analysis.ChainProducts
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

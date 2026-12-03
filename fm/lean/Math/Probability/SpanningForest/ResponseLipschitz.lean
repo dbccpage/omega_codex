@@ -1,4 +1,4 @@
-import probability.spanning_forest.FiniteResponse
+import Probability.SpanningForest.FiniteResponse
 
 namespace OAI
 

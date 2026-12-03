@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.ParameterRecovery
-import algebraic_geometry.picard.poincare_bundle.recovered.KernelPairingCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.ParameterRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.KernelPairingCharacter
 
 /-! # Intrinsic Pairing -/
 

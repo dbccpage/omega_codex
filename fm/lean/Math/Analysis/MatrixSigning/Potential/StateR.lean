@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.FaceValueDirectionVariations
-import analysis.matrix_signing.potential.StateIA
-import analysis.matrix_signing.potential.ResponseInputSub
+import Analysis.MatrixSigning.Potential.FaceValueDirectionVariations
+import Analysis.MatrixSigning.Potential.StateIA
+import Analysis.MatrixSigning.Potential.ResponseInputSub
 
 namespace OAI
 

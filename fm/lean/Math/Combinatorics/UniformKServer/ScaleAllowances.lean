@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionScales
-import combinatorics.uniform_k_server.LevelAllowances
+import Combinatorics.UniformKServer.PartitionScales
+import Combinatorics.UniformKServer.LevelAllowances
 
 namespace OAI
 

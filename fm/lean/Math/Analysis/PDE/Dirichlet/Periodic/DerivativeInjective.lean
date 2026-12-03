@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.C2HolderPeriodicDerivative
-import analysis.pde.dirichlet.linear.BanachUniqueness
-import linear_algebra.moore.Monotone
+import Analysis.PDE.Dirichlet.C2HolderPeriodicDerivative
+import Analysis.PDE.Dirichlet.Linear.BanachUniqueness
+import LinearAlgebra.Moore.Monotone
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise ComplexOrder

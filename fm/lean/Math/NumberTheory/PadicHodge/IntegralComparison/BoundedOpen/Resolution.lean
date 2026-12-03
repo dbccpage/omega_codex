@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.OpenCohomology
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.OpenCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
 
 /-! # Resolution -/
 

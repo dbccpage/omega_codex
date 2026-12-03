@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationDirectory
-import three_flat.diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.NavigationDirectory
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
 
 namespace OAI
 /-! # The chronological directory and its length for the physical program -/

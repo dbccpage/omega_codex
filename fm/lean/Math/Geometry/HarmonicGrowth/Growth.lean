@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.Realization
+import Geometry.HarmonicGrowth.Realization
 
 namespace OAI
 

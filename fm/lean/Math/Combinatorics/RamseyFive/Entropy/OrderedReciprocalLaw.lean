@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.Windows
-import combinatorics.ramsey_five.marking.ReciprocalLowConflict
+import Combinatorics.RamseyFive.Trees.Windows
+import Combinatorics.RamseyFive.Marking.ReciprocalLowConflict
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseExtension
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseExtension
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
 
 /-! # Forms Coefficient Map -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
 
 /-! # Carrier Comparison Iso Composition -/
 

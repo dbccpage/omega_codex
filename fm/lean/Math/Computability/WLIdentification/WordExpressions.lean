@@ -1,4 +1,4 @@
-import computability.wl_identification.BoundedWords
+import Computability.WLIdentification.BoundedWords
 
 namespace OAI
 

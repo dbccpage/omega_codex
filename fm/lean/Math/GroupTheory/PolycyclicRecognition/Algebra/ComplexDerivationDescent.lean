@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexifiedLieAutomorphism
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexifiedLieAutomorphism
 
 namespace OAI
 

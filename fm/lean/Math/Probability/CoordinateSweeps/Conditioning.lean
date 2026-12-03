@@ -1,7 +1,7 @@
 import Mathlib
-import probability.coordinate_sweeps.Grid
-import representation_theory.unitary.Basic
-import analysis.matrix.TensorMoment
+import Probability.CoordinateSweeps.Grid
+import RepresentationTheory.Unitary.Basic
+import Analysis.Matrix.TensorMoment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.SingularNaturality
-import algebraic_geometry.complex_multiplication.reference.SingularHypercohomologyNaturality
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularHypercohomologyNaturality
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
 
 /-! # Singular Constant Cohomology Naturality -/
 

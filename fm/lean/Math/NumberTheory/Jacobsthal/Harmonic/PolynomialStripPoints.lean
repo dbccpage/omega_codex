@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.GlobalFiniteBranches
+import NumberTheory.Jacobsthal.Paths.GlobalFiniteBranches
 
 namespace OAI
 

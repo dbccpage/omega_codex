@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTensorFunctional
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossNonvanishing
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTensorFunctional
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossNonvanishing
 
 /-! # Relative Tensor Homology -/
 

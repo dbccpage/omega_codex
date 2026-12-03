@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualSheaf
-import algebraic_geometry.isogenies.neighbor_counting.field.NormalizedPicardInjection
-import algebraic_geometry.pel_moduli.integral_model.picard.RigidifiedUniqueness
-import algebraic_geometry.isogenies.neighbor_counting.field.PicardGlobalFunctions
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualSheaf
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.NormalizedPicardInjection
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.RigidifiedUniqueness
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.PicardGlobalFunctions
 
 /-! # Dual Normalized Transport -/
 

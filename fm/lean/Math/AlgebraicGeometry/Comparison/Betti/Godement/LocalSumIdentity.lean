@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.godement.Resolution
-import algebraic_geometry.comparison.betti.godement.SupportedExtension
+import AlgebraicGeometry.Comparison.Betti.Godement.Resolution
+import AlgebraicGeometry.Comparison.Betti.Godement.SupportedExtension
 
 /-! # Local Sum Identity -/
 

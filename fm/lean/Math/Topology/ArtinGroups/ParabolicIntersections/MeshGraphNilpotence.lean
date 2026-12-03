@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MeshGraphWeights
-import topology.artin_groups.parabolic_intersections.MeshNormalization
+import Topology.ArtinGroups.ParabolicIntersections.MeshGraphWeights
+import Topology.ArtinGroups.ParabolicIntersections.MeshNormalization
 
 namespace OAI
 

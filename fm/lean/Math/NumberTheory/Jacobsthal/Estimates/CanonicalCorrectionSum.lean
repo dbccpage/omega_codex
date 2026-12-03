@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.partitions.ActualRepeatedBinStep
-import number_theory.jacobsthal.paths.ActualOwnerLocalComparison
-import number_theory.jacobsthal.paths.CanonicalKeyWitness
+import NumberTheory.Jacobsthal.Partitions.ActualRepeatedBinStep
+import NumberTheory.Jacobsthal.Paths.ActualOwnerLocalComparison
+import NumberTheory.Jacobsthal.Paths.CanonicalKeyWitness
 
 namespace OAI
 

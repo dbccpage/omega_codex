@@ -1,4 +1,4 @@
-import analysis.cotype.ProjectionDeficit
+import Analysis.Cotype.ProjectionDeficit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ScalarExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.DifferentialKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ScalarExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.DifferentialKernels
 
 /-! # Kernel Scalar Exactness -/
 

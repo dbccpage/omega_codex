@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RelativeRegularizationGain
-import measure_theory.falconer.recursion.IntermediateProfiles
+import MeasureTheory.Falconer.Estimates.RelativeRegularizationGain
+import MeasureTheory.Falconer.Recursion.IntermediateProfiles
 
 namespace OAI
 

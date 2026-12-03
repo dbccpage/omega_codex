@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantGroupPoints
-import algebraic_geometry.picard.homomorphisms.Kernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantGroupPoints
+import AlgebraicGeometry.Picard.Homomorphisms.Kernel
 
 /-! # Etale Open -/
 

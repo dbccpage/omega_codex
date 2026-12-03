@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.LipschitzPairReplacement
-import group_theory.polycyclic_recognition.analysis.MetricQuasiEquivalence
-import group_theory.polycyclic_recognition.algebra.TransferredAction
+import GroupTheory.PolycyclicRecognition.Analysis.LipschitzPairReplacement
+import GroupTheory.PolycyclicRecognition.Analysis.MetricQuasiEquivalence
+import GroupTheory.PolycyclicRecognition.Algebra.TransferredAction
 
 namespace OAI
 

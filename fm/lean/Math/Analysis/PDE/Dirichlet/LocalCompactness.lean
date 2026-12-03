@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.HolderCompactness
+import Analysis.PDE.Dirichlet.HolderCompactness
 import Mathlib.Topology.UniformSpace.Ascoli
 import Mathlib.Topology.UniformSpace.CompactConvergence
 import Mathlib.Topology.UniformSpace.CompleteSeparated

@@ -1,4 +1,4 @@
-import dynamics.standard_map.ProductSum
+import Dynamics.StandardMap.ProductSum
 
 namespace OAI
 

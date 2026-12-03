@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorCompleteShrinkRates
-import computability.vpvnp.CompressorShrinkGeometryCharge
-import computability.vpvnp.CompressorShrinkScheduledPrefix
+import Computability.VPVNP.CompressorCompleteShrinkRates
+import Computability.VPVNP.CompressorShrinkGeometryCharge
+import Computability.VPVNP.CompressorShrinkScheduledPrefix
 
 /-! # Traffic of the first thirty-six scheduled shrinking rows
 

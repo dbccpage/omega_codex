@@ -1,5 +1,5 @@
-import three_flat.ram.ChunkRequestScan
-import three_flat.ram.ChunkRequestCursor
+import ThreeFlat.RAM.ChunkRequestScan
+import ThreeFlat.RAM.ChunkRequestCursor
 
 namespace OAI
 /-! # Semantics of a complete interval of chunk requests -/

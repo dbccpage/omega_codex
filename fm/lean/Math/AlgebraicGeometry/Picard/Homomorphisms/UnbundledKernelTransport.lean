@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledGeometricKernel
-import algebraic_geometry.picard.homomorphisms.KernelTransport
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGeometricKernel
+import AlgebraicGeometry.Picard.Homomorphisms.KernelTransport
 
 /-! # Unbundled Kernel Transport -/
 

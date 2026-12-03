@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityBoundedReweighting
+import Probability.InvariantIsing.Cavity.CavityBoundedReweighting
 
 namespace OAI
 

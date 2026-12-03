@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyAllocatedCellSource
-import computability.border_vnp.RoutingISATypedTaskAllocation
-import computability.border_vnp.CellTeamPreparedPaths
+import Computability.BorderVNP.DiagonalTallyAllocatedCellSource
+import Computability.BorderVNP.RoutingISATypedTaskAllocation
+import Computability.BorderVNP.CellTeamPreparedPaths
 
 /-! # Actual report operands survive the typed cell program and selected cube lookups -/
 

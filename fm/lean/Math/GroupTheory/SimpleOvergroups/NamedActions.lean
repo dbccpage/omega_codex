@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_overgroups.BoundedContexts
+import GroupTheory.SimpleOvergroups.BoundedContexts
 
 namespace OAI
 

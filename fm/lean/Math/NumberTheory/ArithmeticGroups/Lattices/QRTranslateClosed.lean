@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.TranslatedIntersectionFiniteVolume
-import number_theory.arithmetic_groups.lattices.QRRegionBasisCovariance
-import number_theory.arithmetic_groups.lattices.AutomorphismAdjointDerivations
+import NumberTheory.ArithmeticGroups.Lattices.TranslatedIntersectionFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.QRRegionBasisCovariance
+import NumberTheory.ArithmeticGroups.Lattices.AutomorphismAdjointDerivations
 
 /-! # QR Translate Closed -/
 

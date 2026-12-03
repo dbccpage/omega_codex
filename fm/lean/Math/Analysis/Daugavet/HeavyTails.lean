@@ -1,4 +1,4 @@
-import analysis.daugavet.SignAverages
+import Analysis.Daugavet.SignAverages
 
 namespace OAI
 

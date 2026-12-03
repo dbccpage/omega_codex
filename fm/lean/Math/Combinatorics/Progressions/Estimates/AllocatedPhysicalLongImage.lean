@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedFixedKernelCover
-import combinatorics.progressions.probability.AllocatedLongJetMixture
+import Combinatorics.Progressions.Linear.AllocatedFixedKernelCover
+import Combinatorics.Progressions.Probability.AllocatedLongJetMixture
 
 namespace OAI
 

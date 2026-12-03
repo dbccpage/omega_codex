@@ -1,4 +1,4 @@
-import computability.vpvnp.LivePublicParser
+import Computability.VPVNP.LivePublicParser
 
 /-! # The paper's full-degree parser with its prescribed state count
 

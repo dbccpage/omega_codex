@@ -1,6 +1,6 @@
-import computability.vpvnp.GrassmannCompletion
-import computability.vpvnp.GrassmannFrames
-import computability.vpvnp.GrassmannFrameValue
+import Computability.VPVNP.GrassmannCompletion
+import Computability.VPVNP.GrassmannFrames
+import Computability.VPVNP.GrassmannFrameValue
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!

@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateMaskDeck
-import hierarchy.DescentContactPostTrunkPitch
-import hierarchy.DescentResetCompactedCandidates
+import Hierarchy.DescentPrivateMaskDeck
+import Hierarchy.DescentContactPostTrunkPitch
+import Hierarchy.DescentResetCompactedCandidates
 
 namespace OAI
 /-! # Executing the private fields on the actual issued root pages and the retained pitch table -/

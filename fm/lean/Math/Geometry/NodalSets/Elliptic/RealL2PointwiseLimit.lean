@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-import geometry.nodal_sets.elliptic.RealCompactH1Approximation
+import Geometry.NodalSets.Elliptic.RealCompactH1Approximation
 
 namespace OAI
 

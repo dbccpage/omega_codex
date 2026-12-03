@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.scalar_limits.Dirac
+import Geometry.Cannon.ScalarLimits.Dirac
 
 namespace OAI
 

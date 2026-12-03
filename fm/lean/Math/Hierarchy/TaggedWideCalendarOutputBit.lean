@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarExit
-import hierarchy.TaggedWireTerminalScale
-import hierarchy.TaggedWideCalendarLeaf
-import hierarchy.TaggedWideLeafBits
+import Hierarchy.TaggedWideCalendarExit
+import Hierarchy.TaggedWireTerminalScale
+import Hierarchy.TaggedWideCalendarLeaf
+import Hierarchy.TaggedWideLeafBits
 
 namespace OAI
 /-! # The terminal comparator reads the actual original committed row digit -/

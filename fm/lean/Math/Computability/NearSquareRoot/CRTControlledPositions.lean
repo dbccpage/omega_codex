@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionPairs
-import computability.near_square_root.CRTPositionBorrow
-import computability.near_square_root.CRTPositionShort
+import Computability.NearSquareRoot.CRTPositionPairs
+import Computability.NearSquareRoot.CRTPositionBorrow
+import Computability.NearSquareRoot.CRTPositionShort
 
 /-! # Routing bit-position permutations through disjoint chunks
 

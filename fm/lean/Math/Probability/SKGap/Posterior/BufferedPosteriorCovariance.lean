@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.posterior.BufferedPosteriorDirection
+import Probability.SKGap.Posterior.BufferedPosteriorDirection
 
 namespace OAI
 

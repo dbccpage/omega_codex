@@ -1,5 +1,5 @@
-import hierarchy.DescentUniformOperandRooms
-import hierarchy.DescentUniformMetadataRoom
+import Hierarchy.DescentUniformOperandRooms
+import Hierarchy.DescentUniformMetadataRoom
 
 namespace OAI
 /-! A common address exponent for the ordinary metadata and seven final operand fields. -/

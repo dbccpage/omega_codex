@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.beltrami.RectCrossing
+import Geometry.Cannon.Beltrami.RectCrossing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.GroupRetractions
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.AffineCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConormalDeformedSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.GroupRetractions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.AffineCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConormalDeformedSquare
 
 /-! # Pulled Tangent Difference -/
 

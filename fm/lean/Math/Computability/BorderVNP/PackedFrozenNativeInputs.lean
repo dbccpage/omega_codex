@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenNamedEmit
-import computability.border_vnp.PackedFrozenNamedReady
-import computability.border_vnp.PackedFrozenNamedRead
-import computability.border_vnp.PackedFrozenOldPorts
-import computability.border_vnp.PackedFrozenNamedWidths
+import Computability.BorderVNP.PackedFrozenNamedEmit
+import Computability.BorderVNP.PackedFrozenNamedReady
+import Computability.BorderVNP.PackedFrozenNamedRead
+import Computability.BorderVNP.PackedFrozenOldPorts
+import Computability.BorderVNP.PackedFrozenNamedWidths
 
 /-! # Actual child wires, clipping operands and normalized old incidence fields of the joint native node -/
 

@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CompletedCompressions
-import analysis.pureness.stabilization.MatrixLimitLift
+import Analysis.Pureness.Completion.CompletedCompressions
+import Analysis.Pureness.Stabilization.MatrixLimitLift
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.shear_flows.RationalEvaluation
-import mathematical_physics.navier_stokes.shear_flows.Extension
+import MathematicalPhysics.NavierStokes.ShearFlows.RationalEvaluation
+import MathematicalPhysics.NavierStokes.ShearFlows.Extension
 
 namespace OAI
 

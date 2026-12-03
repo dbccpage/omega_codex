@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.HomogeneousPicardEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.relative.DualGroupLaw
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.HomogeneousPicardEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.DualGroupLaw
 
 /-! # Poincare Class Additivity -/
 

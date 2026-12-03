@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ProductDivisorPullback
-import algebraic_geometry.intersection_theory.projection_formula.general.DivisorPullbackOnCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ProductDivisorPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.DivisorPullbackOnCycles
 
 /-! # Divisor Pullback -/
 

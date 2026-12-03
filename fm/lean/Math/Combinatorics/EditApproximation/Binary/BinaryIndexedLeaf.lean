@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.IndexedTerminalWork
-import combinatorics.edit_approximation.binary.BinaryDistanceWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.IndexedTerminalWork
+import Combinatorics.EditApproximation.Binary.BinaryDistanceWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

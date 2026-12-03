@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine.CoefficientEvaluation
-import number_theory.padic_hodge.integral_comparison.affine_principal.CoefficientMaps
-import number_theory.padic_hodge.integral_comparison.CoefficientEvaluationBaseChange
-import number_theory.padic_hodge.integral_comparison.affine_principal.OrientedPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.CoefficientMaps
+import NumberTheory.PadicHodge.IntegralComparison.CoefficientEvaluationBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.OrientedPurity
 
 /-! # Coefficient Restriction -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentTaskDirectoryReturn
-import computability.border_vnp.RoutingISASignedPrepArguments
+import Computability.BorderVNP.FragmentTaskDirectoryReturn
+import Computability.BorderVNP.RoutingISASignedPrepArguments
 
 /-! # Real public argument inputs on the signed fragment and task arenas -/
 

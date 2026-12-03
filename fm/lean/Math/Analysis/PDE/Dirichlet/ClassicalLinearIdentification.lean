@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.linear.BanachUniqueness
-import analysis.normed.function.holder.SmoothPeriodicExtensionJets
+import Analysis.PDE.Dirichlet.Linear.BanachUniqueness
+import Analysis.Normed.Function.Holder.SmoothPeriodicExtensionJets
 
 /-! Identification of a classical solution with a closed-domain Hölder
 solution. No Hölder assumption is made on the classical second derivative. -/

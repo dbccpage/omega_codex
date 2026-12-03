@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.LatticeResidualSupport
-import geometry.nodal_sets.coefficients.PlacedEnvelopeResidualWaves
+import Geometry.NodalSets.Coefficients.LatticeResidualSupport
+import Geometry.NodalSets.Coefficients.PlacedEnvelopeResidualWaves
 
 namespace OAI
 

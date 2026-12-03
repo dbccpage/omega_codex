@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Pi
-import number_theory.ostmann.tree.ProductFibers
+import NumberTheory.Ostmann.Tree.ProductFibers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanExclusionWitness
-import analysis.circle_domains.selection.RestrictedCoordinateMarks
+import Analysis.CircleDomains.Selection.MeanExclusionWitness
+import Analysis.CircleDomains.Selection.RestrictedCoordinateMarks
 
 namespace OAI
 

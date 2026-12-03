@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.GeometricDescent
-import algebraic_geometry.hodge_conjecture.cm_variety.Products
+import AlgebraicGeometry.HodgeConjecture.GeometricDescent
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Products
 
 /-! # Geometric Four -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.SourceBalance
-import combinatorics.k_median.process.UnbalancedActions
+import Combinatorics.KMedian.Process.SourceBalance
+import Combinatorics.KMedian.Process.UnbalancedActions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNGeometry
-import combinatorics.chromatic.walls.HNRestrictionOrder
+import Combinatorics.Chromatic.Walls.HNGeometry
+import Combinatorics.Chromatic.Walls.HNRestrictionOrder
 
 namespace OAI
 

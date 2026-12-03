@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ExteriorDiskNormalization
-import analysis.circle_domains.reflection.ReflectionTiles
+import Analysis.CircleDomains.Uniformization.ExteriorDiskNormalization
+import Analysis.CircleDomains.Reflection.ReflectionTiles
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentMaskedLookupBook
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentMaskedLookupBook
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedCensusRAM
 
 namespace OAI
 /-! # All role-specific packed transforms of a single previous donor register -/

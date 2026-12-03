@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.planar_graphs.TraceCard
-import geometry.cannon.plane_topology.VertexNearCard
+import Geometry.Cannon.PlanarGraphs.TraceCard
+import Geometry.Cannon.PlaneTopology.VertexNearCard
 
 namespace OAI
 

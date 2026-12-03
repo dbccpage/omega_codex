@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.FractionalSlabGeometry
+import Probability.BenjaminiSchramm.FractionalSlabGeometry
 
 namespace OAI
 

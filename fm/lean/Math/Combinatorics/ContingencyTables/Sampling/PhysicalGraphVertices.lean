@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ContextGraphMembership
+import Combinatorics.ContingencyTables.Transport.ContextGraphMembership
 
 namespace OAI
 

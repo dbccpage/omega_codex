@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.currents.PlaneMeasure
-import geometry.taming_compatibility.differential_forms.PlaneTransverseGraph
+import Geometry.TamingCompatibility.Currents.PlaneMeasure
+import Geometry.TamingCompatibility.DifferentialForms.PlaneTransverseGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.LocalRiemannianChart
+import GroupTheory.PolycyclicRecognition.Algebra.LocalRiemannianChart
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

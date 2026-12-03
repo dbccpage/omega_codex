@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.ProfileWordProgram
-import combinatorics.contingency_tables.transport.ListedOutputSemantics
-import combinatorics.contingency_tables.transport.BoundedProfileSemantics
-import combinatorics.contingency_tables.transport.ListedBooleanDraw
+import Combinatorics.ContingencyTables.Sampling.ProfileWordProgram
+import Combinatorics.ContingencyTables.Transport.ListedOutputSemantics
+import Combinatorics.ContingencyTables.Transport.BoundedProfileSemantics
+import Combinatorics.ContingencyTables.Transport.ListedBooleanDraw
 
 namespace OAI
 

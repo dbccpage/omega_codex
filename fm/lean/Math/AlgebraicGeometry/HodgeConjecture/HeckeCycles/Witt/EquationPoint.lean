@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticEquationPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.LiftRecovery
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionPointProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.PointFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticEquationPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.LiftRecovery
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionPointProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.PointFrobenius
 
 /-! # Equation Point -/
 

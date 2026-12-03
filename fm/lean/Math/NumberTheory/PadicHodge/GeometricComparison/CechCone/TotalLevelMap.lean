@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalTransportAugmentation
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalTransportAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctor
 
 /-! # Total Level Map -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.ReplicaVarianceSplit
+import Probability.SKBarriers.Replicas.ReplicaVarianceSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
 import Mathlib
 
 /-! # Iso Eq -/

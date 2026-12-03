@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.ActualTagFreezing
-import number_theory.jacobsthal.primes.LargePrimeDeletion
+import NumberTheory.Jacobsthal.Paths.ActualTagFreezing
+import NumberTheory.Jacobsthal.Primes.LargePrimeDeletion
 
 namespace OAI
 

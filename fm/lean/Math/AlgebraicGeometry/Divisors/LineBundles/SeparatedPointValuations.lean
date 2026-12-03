@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.DVRAbsoluteValue
-import algebraic_geometry.divisors.line_bundles.SeparatedStalkImages
+import AlgebraicGeometry.Divisors.LineBundles.DVRAbsoluteValue
+import AlgebraicGeometry.Divisors.LineBundles.SeparatedStalkImages
 
 /-! # Separated Point Valuations -/
 

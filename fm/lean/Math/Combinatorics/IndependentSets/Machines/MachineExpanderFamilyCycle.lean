@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineExpanderFamilyAffine
-import combinatorics.independent_sets.machines.MachineExpanderFamilyBounds
+import Combinatorics.IndependentSets.Machines.MachineExpanderFamilyAffine
+import Combinatorics.IndependentSets.Machines.MachineExpanderFamilyBounds
 
 namespace OAI
 

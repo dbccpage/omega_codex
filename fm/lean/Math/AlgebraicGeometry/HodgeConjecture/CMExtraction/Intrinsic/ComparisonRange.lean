@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ComparisonFiltration
-import algebraic_geometry.hodge_conjecture.cm_extraction.Comparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ComparisonFiltration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Comparison
 
 /-! # Comparison Range -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ideal.ComplementEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ComplementEtalePullback
 
 /-! # Residual Neighborhood Etale Pullback -/
 

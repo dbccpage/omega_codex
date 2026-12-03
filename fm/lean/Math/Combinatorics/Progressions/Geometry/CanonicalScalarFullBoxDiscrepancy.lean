@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnconditionedTrimmedSliceFamily
+import Combinatorics.Progressions.Estimates.UnconditionedTrimmedSliceFamily
 
 namespace OAI
 

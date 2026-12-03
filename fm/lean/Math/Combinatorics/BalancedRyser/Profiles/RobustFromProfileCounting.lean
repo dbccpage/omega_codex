@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.RobustNearCover
-import combinatorics.balanced_ryser.selection.OccupancyClassVisibility
+import Combinatorics.BalancedRyser.Probability.RobustNearCover
+import Combinatorics.BalancedRyser.Selection.OccupancyClassVisibility
 
 namespace OAI
 

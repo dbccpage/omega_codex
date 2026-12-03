@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.ProjectivePolarizationIntrinsic
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PolarizationSubfunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompositeParameterPoints
-import algebraic_geometry.hilbert_scheme.presentations.SubfunctorRepresentations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.ProjectivePolarizationIntrinsic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PolarizationSubfunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompositeParameterPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.SubfunctorRepresentations
 
 /-! # Projective Polarization Representation -/
 

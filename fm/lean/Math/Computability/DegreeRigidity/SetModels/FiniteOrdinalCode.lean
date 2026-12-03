@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalPairCode
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalPairCode
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.LowInactiveEnergy
-import number_theory.dirichlet_l.reflection.SourcePhysical
-import number_theory.dirichlet_l.reflection.SourceBudget
+import NumberTheory.DirichletL.Reflection.LowInactiveEnergy
+import NumberTheory.DirichletL.Reflection.SourcePhysical
+import NumberTheory.DirichletL.Reflection.SourceBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.MeasureKernelConvolution
+import MeasureTheory.Falconer.Fourier.MeasureKernelConvolution
 
 namespace OAI
 

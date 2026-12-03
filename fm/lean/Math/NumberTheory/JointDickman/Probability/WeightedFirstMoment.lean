@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.ArithmeticMomentComparison
-import number_theory.joint_dickman.probability.SitePairFirstLaw
-import number_theory.joint_dickman.amplification.InteriorRegularity
+import NumberTheory.JointDickman.Probability.ArithmeticMomentComparison
+import NumberTheory.JointDickman.Probability.SitePairFirstLaw
+import NumberTheory.JointDickman.Amplification.InteriorRegularity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanSamplingParameters
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingParameters
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.heat.UniformCenteredSecondVariation
-import geometry.rcd.heat.CompactHeatActualPlanLimit
-import geometry.rcd.metric.DominatedCompactProbability
-import geometry.rcd.transport.CompressedFiniteUnique
+import Geometry.RCD.Heat.UniformCenteredSecondVariation
+import Geometry.RCD.Heat.CompactHeatActualPlanLimit
+import Geometry.RCD.Metric.DominatedCompactProbability
+import Geometry.RCD.Transport.CompressedFiniteUnique
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorCutoffOperator
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferential
+import Analysis.HodgeTheory.Decomposition.VectorCutoffOperator
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferential
 
 /-! # Vector Cutoff Differential -/
 

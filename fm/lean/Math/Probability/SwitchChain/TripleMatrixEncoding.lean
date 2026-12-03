@@ -1,4 +1,4 @@
-import probability.switch_chain.TripleInternalEncoding
+import Probability.SwitchChain.TripleInternalEncoding
 
 namespace OAI
 

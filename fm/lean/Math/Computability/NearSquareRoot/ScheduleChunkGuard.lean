@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleSchoolRelease
-import computability.near_square_root.ScheduleSchoolSegments
-import computability.near_square_root.ScheduleInterpreterTrial
+import Computability.NearSquareRoot.ScheduleSchoolRelease
+import Computability.NearSquareRoot.ScheduleSchoolSegments
+import Computability.NearSquareRoot.ScheduleInterpreterTrial
 
 /-!
 # Physical fences for digit calls

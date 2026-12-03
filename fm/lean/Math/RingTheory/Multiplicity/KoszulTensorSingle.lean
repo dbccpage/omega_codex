@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechNatTrans
+import RingTheory.Multiplicity.LechNatTrans
 
 namespace OAI
 

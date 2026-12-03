@@ -1,6 +1,6 @@
-import probability.diluted_spin.RootMatrixTriple
-import probability.diluted_spin.SizeSpinRoot
-import probability.diluted_spin.TwoSideProjection
+import Probability.DilutedSpin.RootMatrixTriple
+import Probability.DilutedSpin.SizeSpinRoot
+import Probability.DilutedSpin.TwoSideProjection
 
 namespace OAI
 

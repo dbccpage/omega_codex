@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AntiTwoFormCoefficients
-import algebraic_geometry.divisor_class.chern.line.CovectorTypes
+import AlgebraicGeometry.DivisorClass.Chern.AntiTwoFormCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorTypes
 
 /-! # Anti Two Contractions -/
 

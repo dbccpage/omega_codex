@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarPrefixCoefficient
+import Probability.SKBarriers.Scalar.ScalarPrefixCoefficient
 
 namespace OAI
 

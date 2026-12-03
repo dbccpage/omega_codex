@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FixedCircuitExclusion
-import analysis.circle_domains.rigidity.MaskedCoordinateData
-import analysis.circle_domains.topology.PhysicalCollarCoordinates
+import Analysis.CircleDomains.Selection.FixedCircuitExclusion
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateData
+import Analysis.CircleDomains.Topology.PhysicalCollarCoordinates
 
 namespace OAI
 

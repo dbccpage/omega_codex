@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryHeightBudgetCost
-import number_theory.ostmann.construction.HistoryGiantGuard
+import NumberTheory.Ostmann.Arithmetic.HistoryHeightBudgetCost
+import NumberTheory.Ostmann.Construction.HistoryGiantGuard
 
 namespace OAI
 

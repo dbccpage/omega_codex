@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPadding
+import Computability.NearSquareRoot.SynchronizedPadding
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Matrix.PEquiv
 

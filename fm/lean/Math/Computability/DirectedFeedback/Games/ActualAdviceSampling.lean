@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.VisibleTransfer
+import Computability.DirectedFeedback.Games.VisibleTransfer
 
 namespace OAI
 

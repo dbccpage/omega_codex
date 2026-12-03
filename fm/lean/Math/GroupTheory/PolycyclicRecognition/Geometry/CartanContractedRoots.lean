@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ContractedNilpotentFlow
-import group_theory.polycyclic_recognition.geometry.CartanGlobalGeneratorWords
+import GroupTheory.PolycyclicRecognition.Geometry.ContractedNilpotentFlow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGlobalGeneratorWords
 
 namespace OAI
 

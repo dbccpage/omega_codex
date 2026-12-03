@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.PairDecomposition
+import Analysis.LaughlinFock.PairDecomposition
 
 namespace OAI
 

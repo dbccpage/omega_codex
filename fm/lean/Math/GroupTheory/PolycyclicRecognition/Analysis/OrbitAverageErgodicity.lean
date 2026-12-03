@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.OrbitAverageLimitMass
-import group_theory.polycyclic_recognition.analysis.CountableMeasureTests
+import GroupTheory.PolycyclicRecognition.Algebra.OrbitAverageLimitMass
+import GroupTheory.PolycyclicRecognition.Analysis.CountableMeasureTests
 import Mathlib.Dynamics.Ergodic.Action.Basic
 
 namespace OAI

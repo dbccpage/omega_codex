@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.affine.Comparison
-import algebraic_geometry.crystalline.cohomology.large.FlatScalarExtension
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtension
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Comparison
+import AlgebraicGeometry.Crystalline.Cohomology.Large.FlatScalarExtension
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtension
 
 /-! # Lifted Witt -/
 

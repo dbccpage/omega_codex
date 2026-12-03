@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.EditMetric
+import Combinatorics.TreeEdit.EditMetric
 
 namespace OAI
 

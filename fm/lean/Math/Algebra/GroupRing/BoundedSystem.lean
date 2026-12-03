@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.SupportedImage
-import algebra.group_ring.WeightedGirth
+import Algebra.GroupRing.SupportedImage
+import Algebra.GroupRing.WeightedGirth
 
 namespace OAI
 

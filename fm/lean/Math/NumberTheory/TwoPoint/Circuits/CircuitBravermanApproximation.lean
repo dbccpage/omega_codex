@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitNormBudget
-import number_theory.two_point.circuits.CircuitDegreeBound
+import NumberTheory.TwoPoint.Circuits.CircuitNormBudget
+import NumberTheory.TwoPoint.Circuits.CircuitDegreeBound
 
 namespace OAI
 

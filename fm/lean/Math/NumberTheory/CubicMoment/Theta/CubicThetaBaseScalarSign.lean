@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaBaseScalarNorm
-import number_theory.cubic_moment.theta.CubicThetaBaseScalarReal
+import NumberTheory.CubicMoment.Theta.CubicThetaBaseScalarNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaBaseScalarReal
 
 namespace OAI
 

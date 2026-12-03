@@ -6,8 +6,8 @@ This file has been modified.
 -/
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.GroupTheory.Perm.Fin
-import algebraic_geometry.sheaf_cohomology.projective.HomologicalComplexExactRetract
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechComparison
+import AlgebraicGeometry.SheafCohomology.Projective.HomologicalComplexExactRetract
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechComparison
 
 /-! # Ordered Base Cech Alternating -/
 

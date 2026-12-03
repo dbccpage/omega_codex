@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.Divisors
-import number_theory.ostmann.arithmetic.LcmFrequencySum
+import NumberTheory.Ostmann.Arithmetic.LcmFrequencySum
 
 namespace OAI
 

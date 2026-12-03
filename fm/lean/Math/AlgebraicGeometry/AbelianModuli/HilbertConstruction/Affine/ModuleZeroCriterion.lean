@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.VanishingOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.VanishingOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.IsoImage
 
 /-! # Module Zero Criterion -/
 

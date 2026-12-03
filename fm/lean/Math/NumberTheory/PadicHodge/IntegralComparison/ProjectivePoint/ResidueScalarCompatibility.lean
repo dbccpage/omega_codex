@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueSingleCoordinates
-import number_theory.padic_hodge.integral_comparison.projective_point.DataScalar
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.DataScalar
 
 /-! # Residue Scalar Compatibility -/
 

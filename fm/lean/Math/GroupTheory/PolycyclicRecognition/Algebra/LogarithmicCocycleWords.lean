@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CocycleContractingFlow
-import group_theory.polycyclic_recognition.algebra.SwitchBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CocycleContractingFlow
+import GroupTheory.PolycyclicRecognition.Algebra.SwitchBounds
 
 namespace OAI
 

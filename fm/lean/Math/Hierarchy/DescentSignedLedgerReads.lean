@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedPrimitiveBanks
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentSignedPrefixReceipt
+import Hierarchy.DescentSignedPrimitiveBanks
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentSignedPrefixReceipt
 
 namespace OAI
 /-! Access to genuine entries of the append-only prefix, shared binary

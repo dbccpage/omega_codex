@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.DiagonalResolution
+import GroupTheory.SimpleAmenable.Simplicial.DiagonalResolution
 
 namespace OAI
 

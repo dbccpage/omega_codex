@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TypeILowKernel
-import number_theory.cubic_moment.estimates.SparseEnvelopeWeights
-import number_theory.cubic_moment.estimates.TypeIMixedWeights
+import NumberTheory.CubicMoment.Estimates.TypeILowKernel
+import NumberTheory.CubicMoment.Estimates.SparseEnvelopeWeights
+import NumberTheory.CubicMoment.Estimates.TypeIMixedWeights
 
 namespace OAI
 

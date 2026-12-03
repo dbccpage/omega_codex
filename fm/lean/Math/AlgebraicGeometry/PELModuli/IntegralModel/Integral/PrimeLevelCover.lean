@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GeometricPrimeLevel
-import algebraic_geometry.pel_moduli.integral_model.integral.FrameFactorization
+import AlgebraicGeometry.PELModuli.IntegralModel.GeometricPrimeLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.FrameFactorization
 
 /-! # Prime Level Cover -/
 

@@ -1,5 +1,5 @@
-import analysis.cotype.ProjectionGenerator
-import analysis.cotype.ExponentialIntegral
+import Analysis.Cotype.ProjectionGenerator
+import Analysis.Cotype.ExponentialIntegral
 
 namespace OAI
 

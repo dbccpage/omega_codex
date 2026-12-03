@@ -1,8 +1,8 @@
-import computability.unique_games.machines.PoweringMachineRow
-import computability.unique_games.pcp.CloudRoundingLemmas
-import computability.unique_games.pcp.GenericGraphTables
-import computability.unique_games.pcp.PoweringLabelsLemmas
-import computability.unique_games.pcp.PoweringOpinionTables
+import Computability.UniqueGames.Machines.PoweringMachineRow
+import Computability.UniqueGames.PCP.CloudRoundingLemmas
+import Computability.UniqueGames.PCP.GenericGraphTables
+import Computability.UniqueGames.PCP.PoweringLabelsLemmas
+import Computability.UniqueGames.PCP.PoweringOpinionTables
 
 namespace OAI
 

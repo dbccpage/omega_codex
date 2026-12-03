@@ -1,4 +1,4 @@
-import geometry.einstein_four.CotangentJacobian
+import Geometry.EinsteinFour.CotangentJacobian
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 

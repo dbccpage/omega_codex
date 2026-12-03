@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.install.ControlWeight
-import linear_algebra.matrix_exponent.transcript.protocol.Machine
-import linear_algebra.matrix_exponent.diagram.Canonical
-import linear_algebra.matrix_exponent.diagram.Present
-import linear_algebra.matrix_exponent.transcript.protocol.StringOrder
-import linear_algebra.matrix_exponent.transcript.protocol.Physical
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Install.ControlWeight
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Machine
+import LinearAlgebra.MatrixExponent.Diagram.Canonical
+import LinearAlgebra.MatrixExponent.Diagram.Present
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.StringOrder
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Physical
 
 /-! # Literal bits in weighted sums over a hidden tape -/
 

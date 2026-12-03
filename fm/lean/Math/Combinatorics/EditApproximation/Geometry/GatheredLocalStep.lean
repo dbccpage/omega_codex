@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.LocalWideStep
-import combinatorics.edit_approximation.geometry.GatheredInputs
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.LocalWideStep
+import Combinatorics.EditApproximation.Geometry.GatheredInputs
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.CommonSliceGeometry
+import NumberTheory.Jacobsthal.Partitions.CommonSliceGeometry
 
 namespace OAI
 

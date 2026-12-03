@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldCommonRefinement
-import probability.invariant_ising.fields.FieldHeightClosedSupport
+import Probability.InvariantIsing.Fields.FieldCommonRefinement
+import Probability.InvariantIsing.Fields.FieldHeightClosedSupport
 
 namespace OAI
 

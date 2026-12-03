@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.ArrayBounds
+import Probability.GaussianReplacement.ArrayBounds
 
 namespace OAI
 

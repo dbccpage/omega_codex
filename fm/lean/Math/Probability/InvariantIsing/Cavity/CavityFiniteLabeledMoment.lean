@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLabeledTiltMoment
+import Probability.InvariantIsing.Cavity.CavityLabeledTiltMoment
 
 namespace OAI
 

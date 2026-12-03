@@ -1,7 +1,7 @@
-import geometry.rcd.heat.HeatFisherCurvature
-import geometry.rcd.coordinates.RegularizedFisherContinuity
-import geometry.rcd.heat.FisherScalarComparison
-import geometry.rcd.heat.HeatEntropyInterpolation
+import Geometry.RCD.Heat.HeatFisherCurvature
+import Geometry.RCD.Coordinates.RegularizedFisherContinuity
+import Geometry.RCD.Heat.FisherScalarComparison
+import Geometry.RCD.Heat.HeatEntropyInterpolation
 
 namespace OAI
 

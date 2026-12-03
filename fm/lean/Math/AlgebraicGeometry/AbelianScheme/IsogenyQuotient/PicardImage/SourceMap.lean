@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.VerticalPicardSheafMap
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.VerticalPicardSheafMap
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.GroupRigidity
 
 /-! # Source Map -/
 

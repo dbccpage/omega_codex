@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.NoncomparableRadialSymmetry
+import MeasureTheory.Falconer.Radial.NoncomparableRadialSymmetry
 
 namespace OAI
 

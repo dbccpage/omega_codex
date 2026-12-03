@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import hierarchy.ProtocolRAMScalarROMTable
-import hierarchy.ProtocolRAMCalendarTime
+import Hierarchy.ProtocolRAMScalarROMTable
+import Hierarchy.ProtocolRAMCalendarTime
 
 namespace OAI
 /-! # Scalar and score pages for every actual deadline in the finite mesh -/

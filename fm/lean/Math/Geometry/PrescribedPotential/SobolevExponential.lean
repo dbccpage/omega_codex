@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedProduct
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealPoisson
-import geometry.prescribed_potential.RealSobolev
+import Geometry.PrescribedPotential.CompletedProduct
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealPoisson
+import Geometry.PrescribedPotential.RealSobolev
 
 namespace OAI
 

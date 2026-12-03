@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ChartFrameSmooth
-import geometry.nodal_sets.charts.SeedChartPrincipal
-import geometry.nodal_sets.charts.SphereChartTransition
+import Geometry.NodalSets.Charts.ChartFrameSmooth
+import Geometry.NodalSets.Charts.SeedChartPrincipal
+import Geometry.NodalSets.Charts.SphereChartTransition
 
 namespace OAI
 

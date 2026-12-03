@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedWideFlightSources
+import Hierarchy.DescentNamedWideFlightSources
 
 namespace OAI
 /-! Earned scalar invoices at a width independent of the static graph index. -/

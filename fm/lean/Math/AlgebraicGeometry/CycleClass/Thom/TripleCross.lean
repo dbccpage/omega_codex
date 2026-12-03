@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.TripleModels
-import algebraic_geometry.cycle_class.thom.tensor.Associator
+import AlgebraicGeometry.CycleClass.Thom.TripleModels
+import AlgebraicGeometry.CycleClass.Thom.Tensor.Associator
 
 /-! # Triple Cross -/
 

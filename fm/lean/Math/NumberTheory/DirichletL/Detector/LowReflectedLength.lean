@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowReflectedExponent
+import NumberTheory.DirichletL.Detector.LowReflectedExponent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.ActualFixedSpatialSlicedInactiveGridCap
-import combinatorics.progressions.sampling.PreparedActualSlicedForecastSetup
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialSlicedInactiveGridCap
+import Combinatorics.Progressions.Sampling.PreparedActualSlicedForecastSetup
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveHeaderRead
-import computability.border_vnp.CubeRouteHeaderCapacity
-import computability.border_vnp.PackedHistoryBroadcastRAM
+import Computability.BorderVNP.DiagonalPositiveHeaderRead
+import Computability.BorderVNP.CubeRouteHeaderCapacity
+import Computability.BorderVNP.PackedHistoryBroadcastRAM
 
 /-! # Parsing the full physical positive header at its exact reserved width -/
 

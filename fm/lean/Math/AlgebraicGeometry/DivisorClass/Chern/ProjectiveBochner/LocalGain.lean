@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.OpenFlux
-import algebraic_geometry.divisor_class.chern.projective_bochner.ForcingSobolev
-import analysis.hodge_theory.decomposition.VectorHigherCutoffForcing
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.OpenFlux
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.ForcingSobolev
+import Analysis.HodgeTheory.Decomposition.VectorHigherCutoffForcing
 
 /-! # Local Gain -/
 

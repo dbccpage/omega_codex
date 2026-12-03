@@ -7,8 +7,8 @@ This file has been modified.
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.AlgebraicGeometry.Noetherian
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeightAssembly
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupportAlternating
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeightAssembly
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupportAlternating
 
 /-! # Laurent Exceptional Weights -/
 

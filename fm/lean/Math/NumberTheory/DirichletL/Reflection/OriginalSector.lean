@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.OriginalBranchSum
-import number_theory.dirichlet_l.reflection.LiteralNormalized
+import NumberTheory.DirichletL.Reflection.OriginalBranchSum
+import NumberTheory.DirichletL.Reflection.LiteralNormalized
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SmoothSurfaceDimension
+import AlgebraicGeometry.Seshadri.Geometry.SmoothSurfaceDimension
 
 namespace OAI
 

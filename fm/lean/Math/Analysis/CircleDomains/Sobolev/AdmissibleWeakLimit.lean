@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.AdmissibleL2Convex
-import analysis.circle_domains.sobolev.HilbertWeakConvexApproximation
-import analysis.circle_domains.probability.MeasureFamilySignedLimit
+import Analysis.CircleDomains.Sobolev.AdmissibleL2Convex
+import Analysis.CircleDomains.Sobolev.HilbertWeakConvexApproximation
+import Analysis.CircleDomains.Probability.MeasureFamilySignedLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.Model
-import combinatorics.binary_edit.SubsequenceIntersection
-import combinatorics.binary_edit.LCS
+import Combinatorics.BinaryEdit.Model
+import Combinatorics.BinaryEdit.SubsequenceIntersection
+import Combinatorics.BinaryEdit.LCS
 
 namespace OAI
 

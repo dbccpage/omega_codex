@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionRecordArithmetic
+import Computability.NearSquareRoot.PrecisionRecordArithmetic
 
 /-! # Multiplying a data record by a guarded phase coefficient
 

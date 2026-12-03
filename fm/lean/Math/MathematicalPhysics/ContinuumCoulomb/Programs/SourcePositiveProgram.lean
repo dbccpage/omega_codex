@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorOffsetProgram
-import mathematical_physics.continuum_coulomb.reduction.SourceNormalizationCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorOffsetProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceNormalizationCorrectness
 
 namespace OAI
 

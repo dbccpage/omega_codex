@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.SectorScale
+import Analysis.Fourier.WavePackets.SectorScale
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

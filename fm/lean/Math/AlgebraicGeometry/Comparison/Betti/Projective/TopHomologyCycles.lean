@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AdditiveHomology
-import algebraic_geometry.comparison.betti.projective_twist.TopCohomology
+import AlgebraicGeometry.Comparison.Betti.AdditiveHomology
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.TopCohomology
 
 /-! # Top Homology Cycles -/
 

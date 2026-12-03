@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Classification
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Classification
 import Mathlib.RingTheory.Artinian.Module
 
 /-! # Affine Line Frame -/

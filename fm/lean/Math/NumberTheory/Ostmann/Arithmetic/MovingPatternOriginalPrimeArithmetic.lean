@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternTwoPrimeIntegratedRate
-import number_theory.ostmann.arithmetic.MovingPatternOriginalPrimeNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTwoPrimeIntegratedRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternOriginalPrimeNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.RowComparisonConstruction
-import probability.free_ising.gibbs.CovarianceStrictConvergence
-import probability.free_ising.gibbs.CovarianceUniformEnergy
+import Probability.FreeIsing.Brownian.RowComparisonConstruction
+import Probability.FreeIsing.Gibbs.CovarianceStrictConvergence
+import Probability.FreeIsing.Gibbs.CovarianceUniformEnergy
 
 namespace OAI
 

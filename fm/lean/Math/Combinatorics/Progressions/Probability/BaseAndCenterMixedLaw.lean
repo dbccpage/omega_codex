@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AnchoredSelectedOneSiteComparison
-import combinatorics.progressions.estimates.AnchoredTranslatedNormalization
-import combinatorics.progressions.estimates.AnchoredTrimmedReference
+import Combinatorics.Progressions.Estimates.AnchoredSelectedOneSiteComparison
+import Combinatorics.Progressions.Estimates.AnchoredTranslatedNormalization
+import Combinatorics.Progressions.Estimates.AnchoredTrimmedReference
 
 namespace OAI
 

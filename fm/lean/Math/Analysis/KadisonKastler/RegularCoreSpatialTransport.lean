@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PointwiseL2Spatial
-import analysis.kadison_kastler.RegularCoreAlgebra
+import Analysis.KadisonKastler.PointwiseL2Spatial
+import Analysis.KadisonKastler.RegularCoreAlgebra
 
 namespace OAI
 

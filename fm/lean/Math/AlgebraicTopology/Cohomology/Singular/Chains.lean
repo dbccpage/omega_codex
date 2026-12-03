@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Basic
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Basic
+import AlgebraicTopology.Cohomology.Singular.Functor
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 import Mathlib.CategoryTheory.Limits.Preserves.Opposites
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products

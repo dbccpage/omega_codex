@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.KMSBasisComparisonPseudorandom
+import Computability.DirectedFeedback.Games.KMSBasisComparisonPseudorandom
 
 namespace OAI
 

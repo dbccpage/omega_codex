@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.DyadicBoxes
-import analysis.riesz_rectifiability.limits.WeakCellMass
+import Analysis.RieszRectifiability.Kernel.DyadicBoxes
+import Analysis.RieszRectifiability.Limits.WeakCellMass
 
 namespace OAI
 

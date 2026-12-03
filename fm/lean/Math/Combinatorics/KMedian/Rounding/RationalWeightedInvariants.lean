@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalWeightedStep
+import Combinatorics.KMedian.Rounding.RationalWeightedStep
 
 namespace OAI
 

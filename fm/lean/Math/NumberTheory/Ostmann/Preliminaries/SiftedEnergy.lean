@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic
-import number_theory.ostmann.SharpSieve
+import NumberTheory.Ostmann.SharpSieve
 
 namespace OAI
 

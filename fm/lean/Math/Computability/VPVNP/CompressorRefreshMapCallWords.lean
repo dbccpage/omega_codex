@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshMapFrameFields
-import computability.vpvnp.PairSimulationMapCallSetup
+import Computability.VPVNP.CompressorRefreshMapFrameFields
+import Computability.VPVNP.PairSimulationMapCallSetup
 
 /-!
 # The raw private descriptor of a refresh map call

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.geometry.RoundPowerGlobalProfileResidual
-import geometry.smooth_yau.geometry.ThreeProjectionNormedSpace
-import geometry.smooth_yau.limits.CutoffFactorCompactRaw
-import geometry.smooth_yau.smoothness.RoundPowerExteriorPerturbationJet
+import Geometry.SmoothYau.Geometry.RoundPowerGlobalProfileResidual
+import Geometry.SmoothYau.Geometry.ThreeProjectionNormedSpace
+import Geometry.SmoothYau.Limits.CutoffFactorCompactRaw
+import Geometry.SmoothYau.Smoothness.RoundPowerExteriorPerturbationJet
 
 namespace OAI
 

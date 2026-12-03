@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SelectedUnitCellPenalty
-import analysis.hard_sphere.capacity.SectorActiveCapacity
-import analysis.hard_sphere.geometry.HalfShiftCover
+import Analysis.HardSphere.Geometry.SelectedUnitCellPenalty
+import Analysis.HardSphere.Capacity.SectorActiveCapacity
+import Analysis.HardSphere.Geometry.HalfShiftCover
 
 namespace OAI
 

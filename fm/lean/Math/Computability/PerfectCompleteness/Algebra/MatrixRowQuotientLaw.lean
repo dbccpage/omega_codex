@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.LinearAlgebra.Prod
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

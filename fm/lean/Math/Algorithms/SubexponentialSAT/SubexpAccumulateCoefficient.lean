@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCoefficientLookup
-import algorithms.subexponential_sat.SubexpJetCellProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCoefficientLookup
+import Algorithms.SubexponentialSAT.SubexpJetCellProgram
 
 namespace OAI.Algorithms
 

@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalystMasterSettle
-import hierarchy.ProtocolRAMCatalystStripDates
-import hierarchy.ProtocolRAMCatalystArchiveMasterAll
-import hierarchy.ProtocolRAMCoreRouteSafe
-import hierarchy.ProtocolRAMMachine
+import Hierarchy.ProtocolRAMCatalystMasterSettle
+import Hierarchy.ProtocolRAMCatalystStripDates
+import Hierarchy.ProtocolRAMCatalystArchiveMasterAll
+import Hierarchy.ProtocolRAMCoreRouteSafe
+import Hierarchy.ProtocolRAMMachine
 
 namespace OAI
 /-! # Execution from the common economic header through both dated strips and settlement -/

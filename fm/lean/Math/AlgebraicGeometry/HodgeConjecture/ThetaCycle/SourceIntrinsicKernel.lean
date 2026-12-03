@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernel
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalLevel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalLevel
 
 /-! # Source Intrinsic Kernel -/
 

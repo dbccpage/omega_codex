@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasPolynomialRepresentation
-import geometry.surface_immersion.correction.AtlasPolynomialCalculus
-import geometry.surface_immersion.geometry.InitialInputBounds
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialRepresentation
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialCalculus
+import Geometry.SurfaceImmersion.Geometry.InitialInputBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalLocalization
-import mathematical_physics.defocusing_nls.linear.LocalizationFourierEnergy
-import mathematical_physics.defocusing_nls.linear.LocalizationFatou
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.LocalizationFourierEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.LocalizationFatou
 
 namespace OAI
 

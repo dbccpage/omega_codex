@@ -1,2 +1,2 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.VaryingSpectralResolventBase
+import Geometry.SmoothYau.Spectrum.VaryingSpectralResolventBase

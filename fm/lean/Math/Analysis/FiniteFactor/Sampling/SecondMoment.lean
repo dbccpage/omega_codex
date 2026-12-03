@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.Transport
+import Analysis.FiniteFactor.Sampling.Transport
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

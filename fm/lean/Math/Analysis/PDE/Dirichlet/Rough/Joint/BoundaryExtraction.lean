@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.ParameterExtraction
-import analysis.normed.function.holder.C2HolderJointClosedChart
+import Analysis.PDE.Dirichlet.Rough.Joint.ParameterExtraction
+import Analysis.Normed.Function.Holder.C2HolderJointClosedChart
 
 noncomputable section
 open Set Filter

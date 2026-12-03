@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateOrbitMinimizer
-import analysis.kadison_kastler.StateOrbitNorm
+import Analysis.KadisonKastler.StateOrbitMinimizer
+import Analysis.KadisonKastler.StateOrbitNorm
 
 namespace OAI
 

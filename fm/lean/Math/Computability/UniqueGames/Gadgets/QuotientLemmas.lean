@@ -8,8 +8,8 @@ import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.Quotient.Card
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.gadgets.ConcatenationLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Gadgets.ConcatenationLemmas
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.affine.TangentCarrierComparison
-import algebraic_geometry.resolution.blowups.TangentCarrierBoundaryReindex
-import algebraic_geometry.resolution.blowups.TangentCarrierInactiveBoundary
-import algebraic_geometry.resolution.blowups.etale.TransverseDirectionModIdeal
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Affine.TangentCarrierComparison
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierInactiveBoundary
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseDirectionModIdeal
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
 
 /-! # Logarithmic Tangent Comparison -/
 

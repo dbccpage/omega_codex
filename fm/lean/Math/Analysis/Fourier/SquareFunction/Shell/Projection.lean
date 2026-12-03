@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.shell.OperatorBounds
-import analysis.fourier.square_function.CombiningDilates
-import analysis.fourier.bochner_riesz.ProjectionDilation
+import Analysis.Fourier.SquareFunction.Shell.OperatorBounds
+import Analysis.Fourier.SquareFunction.CombiningDilates
+import Analysis.Fourier.BochnerRiesz.ProjectionDilation
 
 open OAI.Analysis.Fourier.Wave
 

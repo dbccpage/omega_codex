@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ParameterJetDerivative
-import algebraic_geometry.comparison.betti.MixedSliceParameterDerivative
-import algebraic_geometry.comparison.betti.MixedJetAlgebra
+import AlgebraicGeometry.Comparison.Betti.ParameterJetDerivative
+import AlgebraicGeometry.Comparison.Betti.MixedSliceParameterDerivative
+import AlgebraicGeometry.Comparison.Betti.MixedJetAlgebra
 
 /-! # Mixed Jet Partial Derivatives -/
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RepeatedWordData
+import NumberTheory.Jacobsthal.Paths.RepeatedWordData
 
 namespace OAI
 

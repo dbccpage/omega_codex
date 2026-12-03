@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.zero_density.NonexceptionalRieszBound
+import NumberTheory.Ostmann.ZeroDensity.NonexceptionalRieszBound
 
 namespace OAI
 

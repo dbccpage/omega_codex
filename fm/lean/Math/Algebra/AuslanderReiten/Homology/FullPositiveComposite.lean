@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.FullPositiveModel
+import Algebra.AuslanderReiten.Homology.FullPositiveModel
 
 namespace OAI
 

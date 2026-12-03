@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.BoundedJumpRemoval
-import analysis.circle_domains.selection.JumpBlockCountBound
+import Analysis.CircleDomains.Selection.BoundedJumpRemoval
+import Analysis.CircleDomains.Selection.JumpBlockCountBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReferenceIntersectionDirectedCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Pullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally.DirectedPullbackDiagram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReferenceIntersectionDirectedCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Pullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Locally.DirectedPullbackDiagram
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Reference Intersection Colimit -/

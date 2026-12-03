@@ -5,7 +5,7 @@ import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Data.Fintype.Sort
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
 
 /-!
 # Connectivity of the ordinary information carried by moving stations

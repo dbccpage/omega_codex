@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.FiniteSubsets
-import algebraic_geometry.hilbert_scheme.presentations.cech.Signs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.FiniteSubsets
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Signs
 import Mathlib.Order.Interval.Finset.Fin
 
 /-! # Subset Signs -/

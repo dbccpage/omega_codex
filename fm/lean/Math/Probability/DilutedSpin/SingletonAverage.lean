@@ -1,4 +1,4 @@
-import probability.diluted_spin.FullCubeConditionalContinuity
+import Probability.DilutedSpin.FullCubeConditionalContinuity
 
 namespace OAI
 

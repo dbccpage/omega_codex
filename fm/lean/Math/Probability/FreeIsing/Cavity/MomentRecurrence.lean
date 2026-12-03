@@ -1,5 +1,5 @@
-import probability.free_ising.energy.MixedMoments
-import probability.free_ising.energy.MomentTail
+import Probability.FreeIsing.Energy.MixedMoments
+import Probability.FreeIsing.Energy.MomentTail
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreePostRealization
-import combinatorics.matching_count.machines.PhysicalProgram
-import combinatorics.matching_count.machines.OnlineTree
+import Combinatorics.MatchingCount.Machines.TreePostRealization
+import Combinatorics.MatchingCount.Machines.PhysicalProgram
+import Combinatorics.MatchingCount.Machines.OnlineTree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumSlots
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicKernelFactorization
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicKernelFactorization
 
 /-! # Intrinsic Source Total Factorization -/
 

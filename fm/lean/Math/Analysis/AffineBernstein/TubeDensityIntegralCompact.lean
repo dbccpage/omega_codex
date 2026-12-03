@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.CompactDifferentiation
-import analysis.affine_bernstein.HessianVariation
+import Analysis.AffineBernstein.CompactDifferentiation
+import Analysis.AffineBernstein.HessianVariation
 
 namespace OAI
 

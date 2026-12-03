@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.PrincipalSmoothLimit
-import analysis.circle_domains.sobolev.ExteriorCoefficientAreaProof
-import analysis.circle_domains.topology.PlanarSchoenfliesProof
-import analysis.circle_domains.topology.FiniteCircleGreenProof
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothLimit
+import Analysis.CircleDomains.Sobolev.ExteriorCoefficientAreaProof
+import Analysis.CircleDomains.Topology.PlanarSchoenfliesProof
+import Analysis.CircleDomains.Topology.FiniteCircleGreenProof
 
 namespace OAI
 

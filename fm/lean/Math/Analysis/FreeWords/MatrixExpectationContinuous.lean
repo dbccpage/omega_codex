@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.AmplifiedModelDefinitions
+import Analysis.FreeWords.AmplifiedModelDefinitions
 
 namespace OAI
 

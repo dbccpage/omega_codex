@@ -1,6 +1,6 @@
-import probability.gamma_passage.LocalPassageMGF
-import probability.gamma_passage.MGFDerivative
-import probability.gamma_passage.DyadicDerivativeBound
+import Probability.GammaPassage.LocalPassageMGF
+import Probability.GammaPassage.MGFDerivative
+import Probability.GammaPassage.DyadicDerivativeBound
 
 namespace OAI
 

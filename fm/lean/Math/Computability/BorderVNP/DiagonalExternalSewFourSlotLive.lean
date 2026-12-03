@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewFourSlot
+import Computability.BorderVNP.DiagonalExternalSewFourSlot
 
 /-! # The live four-slot addresses are exactly the occupied exterior intervals -/
 

@@ -1,7 +1,7 @@
-import combinatorics.expectation_threshold.SelectorDefinitionsLemmas
-import combinatorics.expectation_threshold.SelectorProfile
-import combinatorics.expectation_threshold.SelectorReconstruction
-import combinatorics.expectation_threshold.SelectorTruncation
+import Combinatorics.ExpectationThreshold.SelectorDefinitionsLemmas
+import Combinatorics.ExpectationThreshold.SelectorProfile
+import Combinatorics.ExpectationThreshold.SelectorReconstruction
+import Combinatorics.ExpectationThreshold.SelectorTruncation
 
 namespace OAI
 

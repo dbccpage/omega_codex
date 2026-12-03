@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.PrimeRectangleGeometry
-import linear_algebra.finite_fourier.PrimeCommonCoordinates
-import linear_algebra.finite_fourier.PrimeSpectrumEquiv
-import linear_algebra.finite_fourier.PrimeRectangleSystem
+import LinearAlgebra.FiniteFourier.PrimeRectangleGeometry
+import LinearAlgebra.FiniteFourier.PrimeCommonCoordinates
+import LinearAlgebra.FiniteFourier.PrimeSpectrumEquiv
+import LinearAlgebra.FiniteFourier.PrimeRectangleSystem
 
 /-! # Common-coordinate transfers between ordinary query arrays -/
 

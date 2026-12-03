@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedTransition
-import mathematical_physics.continuum_coulomb.one_particle.CoulombGramApprox
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedTransition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombGramApprox
 import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
 
 namespace OAI

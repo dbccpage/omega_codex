@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.EulerSchedule
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.EulerSchedule
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Parameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Parameters
 
 /-! # Parameter Base Change -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionGridPass
-import computability.near_square_root.PrecisionGridPassSpace
-import computability.near_square_root.PrecisionGridDigits
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.PrecisionGridPass
+import Computability.NearSquareRoot.PrecisionGridPassSpace
+import Computability.NearSquareRoot.PrecisionGridDigits
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Uniform taped construction of global phase coefficients -/
 

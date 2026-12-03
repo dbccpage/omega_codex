@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.ReindexCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.ReindexRefinement
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.ReindexCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.ReindexRefinement
 
 /-! # Reindex Family Refinement -/
 

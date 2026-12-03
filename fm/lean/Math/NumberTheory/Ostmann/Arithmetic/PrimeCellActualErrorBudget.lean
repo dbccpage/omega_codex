@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudgetMass
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudgetMixed
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudgetMass
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudgetMixed
 
 namespace OAI
 

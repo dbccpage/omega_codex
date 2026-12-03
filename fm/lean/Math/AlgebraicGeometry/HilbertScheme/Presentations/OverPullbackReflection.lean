@@ -1,5 +1,5 @@
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.MapOverBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.MapOverBase
 
 /-! # Over Pullback Reflection -/
 

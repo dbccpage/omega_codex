@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteHaagerupBounds
+import Analysis.KadisonKastler.FiniteHaagerupBounds
 
 namespace OAI
 

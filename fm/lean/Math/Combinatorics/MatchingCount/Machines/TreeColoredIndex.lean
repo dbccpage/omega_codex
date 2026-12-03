@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeRefreshTables
+import Combinatorics.MatchingCount.Machines.TreeRefreshTables
 
 namespace OAI
 

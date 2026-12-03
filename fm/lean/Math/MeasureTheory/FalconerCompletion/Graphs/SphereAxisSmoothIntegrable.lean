@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.InverseAngularTerms
-import measure_theory.falconer_completion.sphere.SphereInverseArbitraryPower
+import MeasureTheory.FalconerCompletion.Angular.InverseAngularTerms
+import MeasureTheory.FalconerCompletion.Sphere.SphereInverseArbitraryPower
 
 namespace OAI
 

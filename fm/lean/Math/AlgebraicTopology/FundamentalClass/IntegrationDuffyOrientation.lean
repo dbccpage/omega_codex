@@ -1,4 +1,4 @@
-import algebraic_topology.fundamental_class.DuffyDerivative
+import AlgebraicTopology.FundamentalClass.DuffyDerivative
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Constructions.Pi
 

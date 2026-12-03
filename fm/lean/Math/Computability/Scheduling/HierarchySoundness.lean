@@ -1,4 +1,4 @@
-import computability.scheduling.HierarchyCompleteness
+import Computability.Scheduling.HierarchyCompleteness
 
 namespace OAI
 

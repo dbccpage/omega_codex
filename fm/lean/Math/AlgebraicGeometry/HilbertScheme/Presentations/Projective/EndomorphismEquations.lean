@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ProjectiveEquationLoci
-import algebraic_geometry.hilbert_scheme.presentations.EndomorphismTupleEquations
-import algebraic_geometry.hilbert_scheme.presentations.ExactSegrePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ProjectiveEquationLoci
+import AlgebraicGeometry.HilbertScheme.Presentations.EndomorphismTupleEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.ExactSegrePresentation
 
 /-! # Endomorphism Equations -/
 

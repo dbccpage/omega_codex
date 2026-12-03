@@ -1,6 +1,6 @@
-import hierarchy.DescentLivePrivateWords
-import hierarchy.DescentBundleTerminal
-import hierarchy.ProtocolStackContraction
+import Hierarchy.DescentLivePrivateWords
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.ProtocolStackContraction
 
 namespace OAI
 /-! # Exact cancellation of idle words and one binary multiplicity menu for the whole terminal graph -/

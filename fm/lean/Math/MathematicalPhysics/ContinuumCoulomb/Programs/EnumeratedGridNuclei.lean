@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CenteredGaussEquiv
-import mathematical_physics.continuum_coulomb.one_particle.GridNuclei
-import mathematical_physics.continuum_coulomb.reduction.FormStability
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CenteredGaussEquiv
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GridNuclei
+import MathematicalPhysics.ContinuumCoulomb.Reduction.FormStability
 
 namespace OAI
 

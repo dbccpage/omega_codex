@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.AddConst
-import geometry.weak_hessian.calculus.LipschitzDerivQuadraticRemainder
+import Geometry.WeakHessian.Sobolev.AddConst
+import Geometry.WeakHessian.Calculus.LipschitzDerivQuadraticRemainder
 
 namespace OAI
 

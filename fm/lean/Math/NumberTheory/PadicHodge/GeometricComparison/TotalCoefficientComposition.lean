@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.TotalComplexFunctor
+import AlgebraicGeometry.Comparison.Betti.TotalComplexFunctor
 
 /-! # Total Coefficient Composition -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedFamilyMemoCode
-import combinatorics.edit_approximation.refinement.PhysicalFamilySampling
+import Combinatorics.EditApproximation.Refinement.ComputedFamilyMemoCode
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilySampling
 
 namespace OAI
 

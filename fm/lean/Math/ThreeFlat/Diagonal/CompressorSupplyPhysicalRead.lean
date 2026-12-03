@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorSupplyCrossRead
-import three_flat.diagonal.CompressorRetainedWidth
+import ThreeFlat.Diagonal.CompressorSupplyCrossRead
+import ThreeFlat.Diagonal.CompressorRetainedWidth
 
 namespace OAI
 /-! # The four-word origin of an actual issued bit in an incident motif -/

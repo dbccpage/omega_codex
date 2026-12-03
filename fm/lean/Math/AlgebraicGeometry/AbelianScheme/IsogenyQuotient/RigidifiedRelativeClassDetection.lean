@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.RelativeZeroTriviality
-import algebraic_geometry.quotients.finite_descent.PicardPullbackId
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.RelativeZeroTriviality
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPullbackId
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
 
 /-! # Rigidified Relative Class Detection -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.TorusTransport
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
 
 namespace OAI
 

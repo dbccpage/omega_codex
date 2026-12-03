@@ -1,5 +1,5 @@
-import analysis.mahler.ExteriorAlternatization
-import analysis.mahler.WedgeAlgebra
+import Analysis.Mahler.ExteriorAlternatization
+import Analysis.Mahler.WedgeAlgebra
 
 namespace OAI
 

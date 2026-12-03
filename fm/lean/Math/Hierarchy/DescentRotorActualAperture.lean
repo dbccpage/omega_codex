@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicOperandFlatTap
+import Hierarchy.DescentPublicOperandFlatTap
 
 namespace OAI
 /-! # The actual donor and physical query of a covered public rotor word -/

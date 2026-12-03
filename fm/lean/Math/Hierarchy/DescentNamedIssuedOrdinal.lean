@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedIssuedOperands
+import Hierarchy.DescentDatedIssuedOperands
 
 namespace OAI
 /-! Seven retained operands at the actual fixed-width reset menu. -/

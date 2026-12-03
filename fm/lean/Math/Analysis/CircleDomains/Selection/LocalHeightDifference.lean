@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FlattenedHeightError
-import analysis.circle_domains.sobolev.VerticalWeakConstant
-import analysis.circle_domains.sobolev.CompactCutoffEnergy
+import Analysis.CircleDomains.Selection.FlattenedHeightError
+import Analysis.CircleDomains.Sobolev.VerticalWeakConstant
+import Analysis.CircleDomains.Sobolev.CompactCutoffEnergy
 
 namespace OAI
 

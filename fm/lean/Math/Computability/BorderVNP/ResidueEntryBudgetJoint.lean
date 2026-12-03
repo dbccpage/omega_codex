@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryBudget
-import computability.border_vnp.ResidueEntryOutput
+import Computability.BorderVNP.ResidueEntryBudget
+import Computability.BorderVNP.ResidueEntryOutput
 
 /-! # The complete Boolean entry verifier satisfies the polynomial budget -/
 

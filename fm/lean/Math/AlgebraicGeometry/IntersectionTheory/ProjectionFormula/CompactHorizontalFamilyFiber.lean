@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.CompactFamilyComponent
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyFiber
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterCycle
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Polynomial
-import algebraic_geometry.intersection_theory.projection_formula.parameter.CycleTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CompactFamilyComponent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Polynomial
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.CycleTransport
 
 /-! # Compact Horizontal Family Fiber -/
 

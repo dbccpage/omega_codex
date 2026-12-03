@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPrincipalPotential
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorPressure
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPrincipalPotential
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorPressure
 
 namespace OAI
 

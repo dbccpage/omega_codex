@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.exploration.CompileEmptyReads
+import Probability.CriticalPercolation.Exploration.CompileEmptyReads
 
 namespace OAI
 

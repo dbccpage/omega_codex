@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PreservationMatrix
+import Analysis.KadisonKastler.PreservationMatrix
 import Mathlib.Data.Fintype.Perm
 
 namespace OAI

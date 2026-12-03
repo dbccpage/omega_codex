@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATable
+import Computability.BorderVNP.RoutingISATable
 
 /-!
 # Reading the common branch and checking physical relay bits

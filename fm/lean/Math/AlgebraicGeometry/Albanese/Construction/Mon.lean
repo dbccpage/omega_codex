@@ -1,13 +1,13 @@
-import algebraic_geometry.albanese.construction.Smooth
-import algebraic_geometry.albanese.construction.Rigidity
-import algebraic_geometry.albanese.construction.GeneratedClosed
-import algebraic_geometry.albanese.construction.RefinementBound
-import algebraic_geometry.albanese.construction.EtaleMono
-import algebraic_geometry.albanese.construction.Trivial
-import algebraic_geometry.albanese.construction.MaximalRefinement
-import algebraic_geometry.albanese.construction.SegreLocal
-import algebraic_geometry.albanese.construction.Bounded
-import algebraic_geometry.albanese.construction.DimensionBound
+import AlgebraicGeometry.Albanese.Construction.Smooth
+import AlgebraicGeometry.Albanese.Construction.Rigidity
+import AlgebraicGeometry.Albanese.Construction.GeneratedClosed
+import AlgebraicGeometry.Albanese.Construction.RefinementBound
+import AlgebraicGeometry.Albanese.Construction.EtaleMono
+import AlgebraicGeometry.Albanese.Construction.Trivial
+import AlgebraicGeometry.Albanese.Construction.MaximalRefinement
+import AlgebraicGeometry.Albanese.Construction.SegreLocal
+import AlgebraicGeometry.Albanese.Construction.Bounded
+import AlgebraicGeometry.Albanese.Construction.DimensionBound
 
 /-! # Mon -/
 

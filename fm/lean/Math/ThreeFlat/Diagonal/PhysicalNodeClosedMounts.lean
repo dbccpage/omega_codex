@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalNodeTapeBounds
-import three_flat.diagonal.NavigationRootPublication
+import ThreeFlat.Diagonal.PhysicalNodeTapeBounds
+import ThreeFlat.Diagonal.NavigationRootPublication
 
 namespace OAI
 /-! # The original packed parameter words survive both native archive passes -/

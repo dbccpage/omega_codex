@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.PrincipalSubordinateGraphTransfer
+import Analysis.CircleDomains.Transfer.PrincipalSubordinateGraphTransfer
 
 namespace OAI
 

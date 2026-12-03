@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpScopeMembershipProgram
-import algorithms.subexponential_sat.SubexpIncidencePlanPrimitives
-import algorithms.subexponential_sat.RecordMappedPrograms
-import algorithms.subexponential_sat.subexp.IncidencePlanSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpScopeMembershipProgram
+import Algorithms.SubexponentialSAT.SubexpIncidencePlanPrimitives
+import Algorithms.SubexponentialSAT.RecordMappedPrograms
+import Algorithms.SubexponentialSAT.Subexp.IncidencePlanSpec
 
 namespace OAI.Algorithms
 

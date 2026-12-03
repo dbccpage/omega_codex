@@ -1,7 +1,7 @@
-import analysis.fourier.wave_packets.packet.FamilyBarriers
-import analysis.fourier.wave_packets.dirichlet.Existence
-import analysis.fourier.wave_packets.PulledCoefficients
-import analysis.fourier.wave_packets.CalculusPacketPushbackGeometry
+import Analysis.Fourier.WavePackets.Packet.FamilyBarriers
+import Analysis.Fourier.WavePackets.Dirichlet.Existence
+import Analysis.Fourier.WavePackets.PulledCoefficients
+import Analysis.Fourier.WavePackets.CalculusPacketPushbackGeometry
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.UpperUnitriangularGroup
-import number_theory.arithmetic_groups.lattices.OperatorWeightMatrix
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnitriangularGroup
+import NumberTheory.ArithmeticGroups.Lattices.OperatorWeightMatrix
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 
 /-! # Strict Ordered Unipotent Matrices -/
 

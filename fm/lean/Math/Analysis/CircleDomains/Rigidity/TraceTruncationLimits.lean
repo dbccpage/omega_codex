@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.SmoothTraceTruncation
+import Analysis.CircleDomains.Rigidity.SmoothTraceTruncation
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

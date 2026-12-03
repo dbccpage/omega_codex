@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundCountableRowSequenceReflection
-import set_theory.partition_principle.transfinite.GroundRawRefinementStageZF
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableRowSequenceReflection
+import SetTheory.PartitionPrinciple.Transfinite.GroundRawRefinementStageZF
 
 namespace OAI
 

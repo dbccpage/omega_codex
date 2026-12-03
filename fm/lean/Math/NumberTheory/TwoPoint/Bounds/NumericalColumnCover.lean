@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.MidpointCut
-import number_theory.two_point.bounds.LowRankColumnCover
+import NumberTheory.TwoPoint.Bounds.MidpointCut
+import NumberTheory.TwoPoint.Bounds.LowRankColumnCover
 
 namespace OAI
 

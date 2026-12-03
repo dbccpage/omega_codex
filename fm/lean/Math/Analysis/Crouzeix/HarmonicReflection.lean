@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.HarmonicMaximum
+import Analysis.Crouzeix.HarmonicMaximum
 
 namespace OAI
 

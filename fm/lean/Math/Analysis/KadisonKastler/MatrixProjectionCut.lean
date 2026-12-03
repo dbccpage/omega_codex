@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CentralProjectionEnergy
-import analysis.kadison_kastler.ConjugateVectorSupport
-import analysis.kadison_kastler.MatrixCentralRefinement
+import Analysis.KadisonKastler.CentralProjectionEnergy
+import Analysis.KadisonKastler.ConjugateVectorSupport
+import Analysis.KadisonKastler.MatrixCentralRefinement
 
 namespace OAI
 

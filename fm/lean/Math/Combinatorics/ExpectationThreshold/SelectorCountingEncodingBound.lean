@@ -1,6 +1,6 @@
-import combinatorics.expectation_threshold.SelectorCountingEncoding
-import combinatorics.expectation_threshold.SelectorCountingEncodingRows
-import combinatorics.expectation_threshold.SelectorProfile
+import Combinatorics.ExpectationThreshold.SelectorCountingEncoding
+import Combinatorics.ExpectationThreshold.SelectorCountingEncodingRows
+import Combinatorics.ExpectationThreshold.SelectorProfile
 
 namespace OAI
 

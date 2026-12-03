@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.CommonCenterCharacter
+import NumberTheory.Ostmann.Quadratic.CommonCenterCharacter
 
 namespace OAI
 

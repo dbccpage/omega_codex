@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.OrthonormalRectangle
-import measure_theory.falconer.geometry.NormalSeparation
+import MeasureTheory.Falconer.Geometry.OrthonormalRectangle
+import MeasureTheory.Falconer.Geometry.NormalSeparation
 
 namespace OAI
 

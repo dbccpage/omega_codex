@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionAcross
-import computability.border_vnp.TransmissionHistoryReadback
-import computability.border_vnp.TransmissionLegTable
+import Computability.BorderVNP.TransmissionAcross
+import Computability.BorderVNP.TransmissionHistoryReadback
+import Computability.BorderVNP.TransmissionLegTable
 
 /-! # Delivered words in returned native team histories -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PullbackTensorFrame
-import representation_theory.theta.geometric.AlgebraicTensorFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PullbackTensorFrame
+import RepresentationTheory.Theta.Geometric.AlgebraicTensorFrames
 
 /-! # Open Frame Agreement -/
 

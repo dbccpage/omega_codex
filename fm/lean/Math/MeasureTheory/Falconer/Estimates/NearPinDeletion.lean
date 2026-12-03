@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.CellwisePairDeletion
+import MeasureTheory.Falconer.Estimates.CellwisePairDeletion
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
 
 namespace OAI

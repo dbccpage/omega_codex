@@ -1,4 +1,4 @@
-import probability.projection_moments.Polar
+import Probability.ProjectionMoments.Polar
 
 namespace OAI
 

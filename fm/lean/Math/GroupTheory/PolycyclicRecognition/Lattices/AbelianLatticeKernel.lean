@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeInnerAdjoint
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeInnerAdjoint
 
 namespace OAI
 

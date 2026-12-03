@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedHistoryDense
-import computability.border_vnp.ShortenCatalogProgram
+import Computability.BorderVNP.DiagonalTaggedHistoryDense
+import Computability.BorderVNP.ShortenCatalogProgram
 
 /-! # Preserving a prepared catalog on the physical dense layout -/
 

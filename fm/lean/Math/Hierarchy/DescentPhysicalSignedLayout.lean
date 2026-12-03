@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentSignedStageFormat
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentSignedStageFormat
 
 namespace OAI
 /-! # The signed layout issued by an ordinary date -/

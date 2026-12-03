@@ -1,4 +1,4 @@
-import geometry.hirsch.Calibration
+import Geometry.Hirsch.Calibration
 
 noncomputable section
 

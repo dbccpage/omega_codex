@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.ScalarExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Polynomial
+import NumberTheory.PadicHodge.ScalarExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Polynomial
 
 /-! # Summand Polynomial -/
 

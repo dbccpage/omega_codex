@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.ActualKernelPairSum
+import NumberTheory.Ostmann.Supply.ActualKernelPairSum
 
 namespace OAI
 

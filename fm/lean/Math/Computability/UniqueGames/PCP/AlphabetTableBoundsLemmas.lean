@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.pcp.AlphabetGraphLemmas
-import computability.unique_games.pcp.NameCompaction
-import computability.unique_games.pcp.Table
+import Computability.UniqueGames.PCP.AlphabetGraphLemmas
+import Computability.UniqueGames.PCP.NameCompaction
+import Computability.UniqueGames.PCP.Table
 
 namespace OAI
 

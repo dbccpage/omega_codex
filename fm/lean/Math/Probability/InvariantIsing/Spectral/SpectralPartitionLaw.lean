@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralPartitionIndex
-import probability.invariant_ising.spectral.FiniteSpectralMeasure
+import Probability.InvariantIsing.Spectral.SpectralPartitionIndex
+import Probability.InvariantIsing.Spectral.FiniteSpectralMeasure
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleLoadCommand
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleRefinement
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoader
-import algorithms.subexponential_sat.sqrt_log_space.HeadLoaderBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleLoadCommand
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleRefinement
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoader
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadLoaderBudgets
 
 /-! Concrete head reloads for the attained-signature DFS.  The matrix comes
 from the fixed native integer-entry machine, and each reload restores one

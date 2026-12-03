@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackRankRAM
-import hierarchy.DescentIssuedTerminalId
+import Hierarchy.DescentFallbackRankRAM
+import Hierarchy.DescentIssuedTerminalId
 
 namespace OAI
 /-! # Sparse ROM queries from a measured old terminal to its candidate neighbor leaves -/

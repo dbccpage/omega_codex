@@ -1,4 +1,4 @@
-import analysis.henon_emden.NewtonBounds
+import Analysis.HenonEmden.NewtonBounds
 
 namespace OAI
 

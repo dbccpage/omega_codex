@@ -1,4 +1,4 @@
-import analysis.calculus.current.Amplitudes
+import Analysis.Calculus.Current.Amplitudes
 
 namespace OAI.Analysis.Calculus.Current
 

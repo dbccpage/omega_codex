@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.BinaryJointConvexity
-import linear_algebra.spectral_books.FiniteIntervalExtension
-import linear_algebra.spectral_books.GridCubeExtension
-import linear_algebra.spectral_books.SpectralBookConstruction
+import LinearAlgebra.SpectralBooks.BinaryJointConvexity
+import LinearAlgebra.SpectralBooks.FiniteIntervalExtension
+import LinearAlgebra.SpectralBooks.GridCubeExtension
+import LinearAlgebra.SpectralBooks.SpectralBookConstruction
 
 /-! # From a Euclidean spectral flat to the three-page book
 

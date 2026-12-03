@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Symmetrization
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorSymmetrization
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Symmetrization
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorSymmetrization
 import Mathlib.Tactic.GCongr
 
 namespace OAI

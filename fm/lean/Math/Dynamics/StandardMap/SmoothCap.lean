@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaleTruncation
+import Dynamics.StandardMap.ScaleTruncation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PlanarCommonBudget
+import MeasureTheory.Falconer.Estimates.PlanarCommonBudget
 
 namespace OAI
 

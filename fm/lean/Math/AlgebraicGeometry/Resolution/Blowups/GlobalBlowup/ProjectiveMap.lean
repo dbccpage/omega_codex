@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ReesProjectiveComparison
-import algebraic_geometry.resolution.blowups.ClosedProjectiveSectionOverlap
-import algebraic_geometry.resolution.blowups.affine.ComplexNaturality
-import algebraic_geometry.resolution.blowups.global_blowup.MapGluing
+import AlgebraicGeometry.Resolution.Blowups.ReesProjectiveComparison
+import AlgebraicGeometry.Resolution.Blowups.ClosedProjectiveSectionOverlap
+import AlgebraicGeometry.Resolution.Blowups.Affine.ComplexNaturality
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapGluing
 
 /-! # Projective Map -/
 

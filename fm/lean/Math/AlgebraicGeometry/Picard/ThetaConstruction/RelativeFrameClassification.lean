@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeFrameRigidity
-import algebraic_geometry.formal_geometry.completion.GlobalNormalizedFrameClassification
-import algebraic_geometry.formal_geometry.completion.projective.RigidifiedFrames
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalNormalizedFrameClassification
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.RigidifiedFrames
 
 /-! # Relative Frame Classification -/
 

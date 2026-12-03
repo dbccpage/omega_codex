@@ -1,4 +1,4 @@
-import analysis.mahler.ConvexMain
+import Analysis.Mahler.ConvexMain
 
 namespace OAI
 

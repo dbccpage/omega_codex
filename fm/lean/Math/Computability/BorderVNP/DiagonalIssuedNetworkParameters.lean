@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellAddressPhysical
+import Computability.BorderVNP.PackedCellAddressPhysical
 
 /-! # Parameters of the representation returned by the signed writer -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BasisQuotientLifts
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.BasisQuotientLifts
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
 
 namespace OAI
 

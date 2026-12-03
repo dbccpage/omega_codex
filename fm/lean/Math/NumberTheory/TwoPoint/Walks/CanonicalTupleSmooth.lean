@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.TupleSmoothCost
-import number_theory.two_point.walks.CanonicalTupleSlices
-import number_theory.two_point.walks.RetainedRowScale
+import NumberTheory.TwoPoint.Walks.TupleSmoothCost
+import NumberTheory.TwoPoint.Walks.CanonicalTupleSlices
+import NumberTheory.TwoPoint.Walks.RetainedRowScale
 
 namespace OAI
 

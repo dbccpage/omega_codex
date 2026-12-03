@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.FirstJetNonvanishing
-import geometry.nodal_sets.elliptic.RoundCoordinateGradient
+import Geometry.NodalSets.Elliptic.FirstJetNonvanishing
+import Geometry.NodalSets.Elliptic.RoundCoordinateGradient
 
 namespace OAI
 

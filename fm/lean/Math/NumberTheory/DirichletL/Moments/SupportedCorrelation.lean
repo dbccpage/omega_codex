@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CommonSupport
-import number_theory.dirichlet_l.moments.Mask
+import NumberTheory.DirichletL.Moments.CommonSupport
+import NumberTheory.DirichletL.Moments.Mask
 
 namespace OAI
 

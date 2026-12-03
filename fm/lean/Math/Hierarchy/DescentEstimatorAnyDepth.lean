@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshResident
-import hierarchy.DescentDyadicReductionAny
+import Hierarchy.DescentPackedWalshResident
+import Hierarchy.DescentDyadicReductionAny
 
 namespace OAI
 /-! # All estimator depth rows execute on every input word -/

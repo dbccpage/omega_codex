@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseHistory
-import combinatorics.contingency_tables.transport.FinitePaddedAverage
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseHistory
+import Combinatorics.ContingencyTables.Transport.FinitePaddedAverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ChildAssemblyProjection
-import computability.perfect_completeness.decoding.CutProjectionAssembly
-import computability.perfect_completeness.foundations.CutSlotOutside
+import Computability.PerfectCompleteness.Decoding.ChildAssemblyProjection
+import Computability.PerfectCompleteness.Decoding.CutProjectionAssembly
+import Computability.PerfectCompleteness.Foundations.CutSlotOutside
 
 namespace OAI
 

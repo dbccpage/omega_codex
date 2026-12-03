@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.ComponentPosteriorStationarity
-import probability.free_ising.trees.NoisyBranchTransport
+import Probability.FreeIsing.Posterior.ComponentPosteriorStationarity
+import Probability.FreeIsing.Trees.NoisyBranchTransport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.Model
-import geometry.weak_mtw.coordinates.PairNormalDistance
+import Geometry.WeakMTW.Model
+import Geometry.WeakMTW.Coordinates.PairNormalDistance
 
 namespace OAI
 

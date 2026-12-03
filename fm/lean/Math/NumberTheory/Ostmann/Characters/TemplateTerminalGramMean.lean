@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateTerminalGram
-import number_theory.ostmann.characters.TemplateTerminalParity
+import NumberTheory.Ostmann.Characters.TemplateTerminalGram
+import NumberTheory.Ostmann.Characters.TemplateTerminalParity
 
 namespace OAI
 

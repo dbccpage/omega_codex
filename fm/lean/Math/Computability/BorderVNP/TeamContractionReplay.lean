@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionReplayRun
+import Computability.BorderVNP.TeamContractionReplayRun
 
 /-! # Finite dictionary of signed accepting stack witnesses
 

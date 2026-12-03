@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.Charts
-import algebraic_geometry.cycle_class.thom.integral.ClosureLocalization
-import algebraic_geometry.cycle_class.thom.LocalizationRationalOrder
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Charts
+import AlgebraicGeometry.CycleClass.Thom.Integral.ClosureLocalization
+import AlgebraicGeometry.CycleClass.Thom.LocalizationRationalOrder
 
 /-! # Stalk Map -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.PlateScales
-import measure_theory.falconer.radial.HeavyPlateCover
+import MeasureTheory.Falconer.Radial.PlateScales
+import MeasureTheory.Falconer.Radial.HeavyPlateCover
 
 namespace OAI
 

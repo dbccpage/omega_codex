@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.InitialBudgetJointReplacement
+import Combinatorics.Progressions.Dynamics.InitialBudgetJointReplacement
 
 namespace OAI
 

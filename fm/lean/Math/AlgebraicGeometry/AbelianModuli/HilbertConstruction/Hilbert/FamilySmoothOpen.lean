@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.SmoothOpenClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.ClassifierNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.SmoothOpenClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.ClassifierNaturality
 
 /-! # Family Smooth Open -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.OrbitRationality
-import number_theory.prime_packets.AtomMass
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitRationality
+import NumberTheory.PrimePackets.AtomMass
 
 namespace OAI
 

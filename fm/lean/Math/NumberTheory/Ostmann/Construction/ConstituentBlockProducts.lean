@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentCopiedAssignment
+import NumberTheory.Ostmann.Construction.ConstituentCopiedAssignment
 
 namespace OAI
 

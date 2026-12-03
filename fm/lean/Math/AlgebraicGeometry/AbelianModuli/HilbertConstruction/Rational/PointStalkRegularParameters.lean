@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldEtaleCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.StalkScalarResidue
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.RationalRetractionParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldEtaleCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.StalkScalarResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.RationalRetractionParameters
 import Mathlib.RingTheory.Smooth.Flat
 
 /-! # Point Stalk Regular Parameters -/

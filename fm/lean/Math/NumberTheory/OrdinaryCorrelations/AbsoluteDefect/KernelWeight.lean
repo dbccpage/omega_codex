@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.CompleteInverseOne
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CompleteInverseOne
 
 namespace OAI
 

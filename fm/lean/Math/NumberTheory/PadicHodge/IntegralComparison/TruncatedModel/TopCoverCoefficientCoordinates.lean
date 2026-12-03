@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoverCoefficients
-import number_theory.padic_hodge.integral_comparison.module_cech.OrderedForget
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientComposition
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoverCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.OrderedForget
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientComposition
 
 /-! # Top Cover Coefficient Coordinates -/
 

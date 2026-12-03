@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.AbelianModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import arithmetic_geometry.models.spreading_out.GeometricFieldComponents
+import RepresentationTheory.Theta.Geometric.Torus.AbelianModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import ArithmeticGeometry.Models.SpreadingOut.GeometricFieldComponents
 
 /-! # Abelian Scheme -/
 

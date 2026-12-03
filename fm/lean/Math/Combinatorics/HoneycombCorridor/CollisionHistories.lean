@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.CycleSplice
+import Combinatorics.HoneycombCorridor.CycleSplice
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPrimeTariff
-import hierarchy.DescentPreparedSignedTariff
-import hierarchy.DescentPhysicalResetBooks
+import Hierarchy.DescentResetPrimeTariff
+import Hierarchy.DescentPreparedSignedTariff
+import Hierarchy.DescentPhysicalResetBooks
 
 namespace OAI
 /-! The complete reset up to the published roots has three consecutive paid computations. -/

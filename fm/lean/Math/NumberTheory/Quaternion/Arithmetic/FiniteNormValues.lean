@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.AdelicLatticeMahler
-import number_theory.quaternion.arithmetic.CompactIntegralValues
-import number_theory.quaternion.arithmetic.AdelicNormValues
+import NumberTheory.Quaternion.Arithmetic.AdelicLatticeMahler
+import NumberTheory.Quaternion.Arithmetic.CompactIntegralValues
+import NumberTheory.Quaternion.Arithmetic.AdelicNormValues
 
 /-! # Finite Norm Values -/
 

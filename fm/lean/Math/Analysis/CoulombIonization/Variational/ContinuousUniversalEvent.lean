@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.OriginalFieldOscillationBarrier
-import analysis.coulomb_ionization.localization.InverseNetEventsBarrier
+import Analysis.CoulombIonization.FieldAnalysis.OriginalFieldOscillationBarrier
+import Analysis.CoulombIonization.Localization.InverseNetEventsBarrier
 
 namespace OAI
 

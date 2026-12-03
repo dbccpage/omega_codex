@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.VectorMaximal
-import analysis.fourier.wave_packets.Young
+import Analysis.Fourier.SquareFunction.VectorMaximal
+import Analysis.Fourier.WavePackets.Young
 
 /-! Weighted integral synthesis for Hilbert-valued shell families. -/
 

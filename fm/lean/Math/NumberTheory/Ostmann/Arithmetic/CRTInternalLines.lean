@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CRTLineAverage
-import number_theory.ostmann.arithmetic.InternalLineProbability
+import NumberTheory.Ostmann.Arithmetic.CRTLineAverage
+import NumberTheory.Ostmann.Arithmetic.InternalLineProbability
 
 namespace OAI
 

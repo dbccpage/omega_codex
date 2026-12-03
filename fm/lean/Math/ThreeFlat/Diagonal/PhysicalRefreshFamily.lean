@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.PhysicalRecordAlphabet
-import three_flat.diagonal.PhysicalCardinalTransport
-import three_flat.diagonal.PhysicalRefreshCopies
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalRecordAlphabet
+import ThreeFlat.Diagonal.PhysicalCardinalTransport
+import ThreeFlat.Diagonal.PhysicalRefreshCopies
 
 namespace OAI
 /-! # Refresh branches in the exact native row and symbol order -/

@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.QuotientLocalizationIs
+import Geometry.ComplexTorus.RiemannProjectivity.QuotientLocalizationIs
 import Mathlib.RingTheory.Smooth.Locus
-import geometry.complex_torus.riemann_projectivity.GraphRegular
+import Geometry.ComplexTorus.RiemannProjectivity.GraphRegular
 
 /-! # Smooth Reference Point -/
 

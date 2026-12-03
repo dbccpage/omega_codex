@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMLeafCommand
+import Computability.NearSquareRoot.InterchangeROMLeafCommand
 
 /-! # Local time for the shared interchange front end -/
 

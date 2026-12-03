@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.PlaqueCharts
+import Geometry.KahlerSplitting.PlaqueCharts
 
 namespace OAI
 

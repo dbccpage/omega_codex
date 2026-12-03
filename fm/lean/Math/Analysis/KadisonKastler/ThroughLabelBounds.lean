@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ThroughLabel
+import Analysis.KadisonKastler.ThroughLabel
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

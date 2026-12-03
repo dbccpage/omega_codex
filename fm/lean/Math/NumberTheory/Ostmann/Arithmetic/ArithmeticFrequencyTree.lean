@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrequencyTreeSum
-import number_theory.ostmann.characters.SignedFrequencySum
+import NumberTheory.Ostmann.Arithmetic.FrequencyTreeSum
+import NumberTheory.Ostmann.Characters.SignedFrequencySum
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveEvaluatorTailCost
-import computability.vpvnp.LiveHeaderResources
-import computability.vpvnp.LiveProgramLayout
-import computability.vpvnp.LiveWordCapacity
+import Computability.VPVNP.LiveEvaluatorTailCost
+import Computability.VPVNP.LiveHeaderResources
+import Computability.VPVNP.LiveProgramLayout
+import Computability.VPVNP.LiveWordCapacity
 
 /-!
 # Choosing the physical processor count after the live preparation costs

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementCatalogue
-import linear_algebra.spectral_books.port_graph.ReplacementDecoderIso
-import linear_algebra.spectral_books.port_graph.ReplacementAcceptedRep
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoderIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
 
 /-! # The reverse map for the checked replacement catalogue
 

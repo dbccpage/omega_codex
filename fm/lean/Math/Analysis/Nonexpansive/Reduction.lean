@@ -1,6 +1,6 @@
-import analysis.nonexpansive.MinimalInvariant
-import analysis.nonexpansive.ScalarNormalization
-import analysis.nonexpansive.WeakMetric
+import Analysis.Nonexpansive.MinimalInvariant
+import Analysis.Nonexpansive.ScalarNormalization
+import Analysis.Nonexpansive.WeakMetric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWWordDimensions
-import linear_algebra.matrix_multiplication.field_parameters.Contractions
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWWordDimensions
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Contractions
 
 namespace OAI
 

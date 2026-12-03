@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RootTruncation
+import Combinatorics.Chromatic.GradedAlgebra.RootTruncation
 
 namespace OAI
 

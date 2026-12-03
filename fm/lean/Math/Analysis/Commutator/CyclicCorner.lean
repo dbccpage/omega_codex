@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
+import Analysis.Commutator.BicommutantOrbit
 
 namespace OAI
 

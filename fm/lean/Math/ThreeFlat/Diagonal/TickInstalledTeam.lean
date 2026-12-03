@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickLocalMatrix
-import three_flat.ram.TickTransferWeight
-import three_flat.ram.TickChunkTransfer
+import ThreeFlat.Diagonal.TickLocalMatrix
+import ThreeFlat.RAM.TickTransferWeight
+import ThreeFlat.RAM.TickChunkTransfer
 
 namespace OAI
 /-! # Identifying the installed one-tick team with the chronological scalar -/

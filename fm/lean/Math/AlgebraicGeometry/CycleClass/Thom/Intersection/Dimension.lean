@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.betti.SmoothDimension
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.Betti.SmoothDimension
 
 /-! # Dimension -/
 

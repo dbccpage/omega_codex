@@ -1,5 +1,5 @@
-import computability.border_vnp.DecisionDeformationCuts
-import computability.border_vnp.BranchCurveAffineDimension
+import Computability.BorderVNP.DecisionDeformationCuts
+import Computability.BorderVNP.BranchCurveAffineDimension
 import Mathlib.RingTheory.Polynomial.Ideal
 
 /-! # A curve above the isolated zero in the special fiber

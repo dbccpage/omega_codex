@@ -1,4 +1,4 @@
-import measure_theory.self_similar.FiniteEntropy
+import MeasureTheory.SelfSimilar.FiniteEntropy
 
 namespace OAI
 

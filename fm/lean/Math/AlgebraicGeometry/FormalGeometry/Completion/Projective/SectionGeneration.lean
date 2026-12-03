@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.SectionsDetectMaps
-import algebraic_geometry.formal_geometry.completion.ClosedSectionGeneration
-import algebraic_geometry.formal_geometry.completion.GeneratedLineBundleFrames
-import algebraic_geometry.formal_geometry.completion.LineBundleProjection
+import AlgebraicGeometry.FormalGeometry.Completion.SectionsDetectMaps
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedSectionGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.GeneratedLineBundleFrames
+import AlgebraicGeometry.FormalGeometry.Completion.LineBundleProjection
 
 /-! # Section Generation -/
 

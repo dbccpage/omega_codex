@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.Numerator
+import Combinatorics.ThinTrees.Metric.Numerator
 
 namespace OAI
 

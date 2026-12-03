@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBornBudget
-import hierarchy.DescentOrdinaryBornBook
-import hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentOrdinaryBornBudget
+import Hierarchy.DescentOrdinaryBornBook
+import Hierarchy.DescentPackedColumnHardware
 
 namespace OAI
 /-! # Cost of publishing newborn operands from the mounted donor chip -/

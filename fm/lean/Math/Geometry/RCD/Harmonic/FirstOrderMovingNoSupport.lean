@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderInteriorRestriction
-import geometry.rcd.harmonic.FirstOrderNoSupport
+import Geometry.RCD.Harmonic.FirstOrderInteriorRestriction
+import Geometry.RCD.Harmonic.FirstOrderNoSupport
 
 namespace OAI
 

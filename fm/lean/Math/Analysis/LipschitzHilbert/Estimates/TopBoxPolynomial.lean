@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.WeightedExceptionalArea
-import analysis.lipschitz_hilbert.packets.TopWeightedPacket
-import analysis.lipschitz_hilbert.packets.PacketBoxes
+import Analysis.LipschitzHilbert.Estimates.WeightedExceptionalArea
+import Analysis.LipschitzHilbert.Packets.TopWeightedPacket
+import Analysis.LipschitzHilbert.Packets.PacketBoxes
 
 namespace OAI
 

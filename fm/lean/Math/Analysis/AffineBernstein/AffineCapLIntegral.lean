@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.AffineInvariantCap
+import Analysis.AffineBernstein.AffineInvariantCap
 
 namespace OAI
 

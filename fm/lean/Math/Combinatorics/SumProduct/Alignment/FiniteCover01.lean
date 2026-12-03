@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.FourierObstruction01
-import combinatorics.sum_product.alignment.ProgressionPartition01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.FourierObstruction01
+import Combinatorics.SumProduct.Alignment.ProgressionPartition01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

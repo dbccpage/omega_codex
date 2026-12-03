@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.ContractionAverage
+import Combinatorics.SparsestCut.ContractionAverage
 
 namespace OAI
 

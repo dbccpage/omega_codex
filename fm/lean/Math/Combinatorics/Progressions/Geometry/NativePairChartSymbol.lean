@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerFrozenChart
+import Combinatorics.Progressions.Lattices.IntegerFrozenChart
 
 namespace OAI
 

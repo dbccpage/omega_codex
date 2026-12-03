@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.BaseChangeMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.BaseChangeMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyNaturality
 
 /-! # Parameter Base Change -/
 

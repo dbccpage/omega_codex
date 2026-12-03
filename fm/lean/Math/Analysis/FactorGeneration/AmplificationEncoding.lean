@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Complex.Module
-import analysis.factor_generation.MatrixEncoding
-import analysis.factor_generation.MatrixSequence
-import analysis.factor_generation.ProjectionEncoding
+import Analysis.FactorGeneration.MatrixEncoding
+import Analysis.FactorGeneration.MatrixSequence
+import Analysis.FactorGeneration.ProjectionEncoding
 
 namespace OAI
 

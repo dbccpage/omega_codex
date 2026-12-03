@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedCutObservations
-import hierarchy.DescentRegisterCutInduction
-import hierarchy.DescentRegisteredReelAddresses
+import Hierarchy.DescentNamedCutObservations
+import Hierarchy.DescentRegisterCutInduction
+import Hierarchy.DescentRegisteredReelAddresses
 
 namespace OAI
 /-! # Reading the original count and rotation words of the registered history -/

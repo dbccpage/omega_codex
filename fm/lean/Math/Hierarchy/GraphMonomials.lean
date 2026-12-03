@@ -1,4 +1,4 @@
-import hierarchy.GraphContractions
+import Hierarchy.GraphContractions
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 namespace OAI

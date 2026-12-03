@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.derivation.CommonCyclicIntertwining
-import analysis.kadison_similarity.representation.VectorL2Representation
-import analysis.kadison_similarity.representation.ScalarLocalizationLimit
-import analysis.kadison_similarity.representation.IntertwinerExtension
+import Analysis.KadisonSimilarity.Derivation.CommonCyclicIntertwining
+import Analysis.KadisonSimilarity.Representation.VectorL2Representation
+import Analysis.KadisonSimilarity.Representation.ScalarLocalizationLimit
+import Analysis.KadisonSimilarity.Representation.IntertwinerExtension
 
 namespace OAI
 

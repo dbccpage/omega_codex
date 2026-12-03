@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedSpatialProxyCap
+import Combinatorics.Progressions.Geometry.AllocatedSpatialProxyCap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.SquareNorm
-import combinatorics.independent_sets.reduction.InfluenceSqParamMeasurable
-import combinatorics.independent_sets.reduction.Full
+import Combinatorics.IndependentSets.Reduction.SquareNorm
+import Combinatorics.IndependentSets.Reduction.InfluenceSqParamMeasurable
+import Combinatorics.IndependentSets.Reduction.Full
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.depth_three.RestrictionCostCorrelation
-import computability.depth_three.RestrictionExpectedCost
+import Computability.DepthThree.RestrictionCostCorrelation
+import Computability.DepthThree.RestrictionExpectedCost
 import Mathlib.Tactic.Linarith
 
 namespace OAI

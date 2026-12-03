@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedNamedWidthRead
-import computability.border_vnp.PackedFrozenNodeProgram
+import Computability.BorderVNP.PackedInheritedNamedWidthRead
+import Computability.BorderVNP.PackedFrozenNodeProgram
 
 /-! # Child width operands of the named frozen-tape node
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.RealJetPrefixBounds
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Geometry.RealJetPrefixBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
 
 namespace OAI
 

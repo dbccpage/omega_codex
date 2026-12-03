@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ClosedHilbertAdditivity
-import algebraic_geometry.formal_geometry.completion.CoherentLineBundleTensor
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedHilbertAdditivity
+import AlgebraicGeometry.FormalGeometry.Completion.CoherentLineBundleTensor
 
 /-! # Coherent Cokernel Tensor -/
 

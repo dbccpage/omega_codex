@@ -1,5 +1,5 @@
-import probability.diluted_spin.CommonTreeSample
-import probability.diluted_spin.RootCoefficients
+import Probability.DilutedSpin.CommonTreeSample
+import Probability.DilutedSpin.RootCoefficients
 
 namespace OAI
 

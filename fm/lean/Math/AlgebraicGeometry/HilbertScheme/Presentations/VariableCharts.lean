@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.VariableEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationScalarRestriction
-import algebraic_geometry.hilbert_scheme.presentations.graded.ModuleRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.VariableEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationScalarRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ModuleRestriction
 
 /-! # Variable Charts -/
 

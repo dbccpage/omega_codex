@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 import Mathlib.CategoryTheory.ObjectProperty.Kernels
-import algebraic_geometry.sheaf_cohomology.AffineH
+import AlgebraicGeometry.SheafCohomology.AffineH
 
 /-! # Affine Exact -/
 

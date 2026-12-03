@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.InnerRoundRows
-import optimization.linear_programming.lattice.BitRoundingKernels
-import optimization.linear_programming.compression.InnerGraph
-import optimization.linear_programming.compression.RoundingBudgets
+import Optimization.LinearProgramming.Compression.InnerRoundRows
+import Optimization.LinearProgramming.Lattice.BitRoundingKernels
+import Optimization.LinearProgramming.Compression.InnerGraph
+import Optimization.LinearProgramming.Compression.RoundingBudgets
 
 /-! Finite-state sequencing of the two native sign-rounding dialogues and the graph/grid
 dialogue. All external requests use the same signed list of generator and candidate exponents. -/

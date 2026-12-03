@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.Basic
+import Optimization.LinearProgramming.Elimination.Basic
 
 /-! Cramer's rule on the independent columns recovers an exact solution of any consistent
 rectangular system, over its original ordered field. -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ExteriorDecay
+import Analysis.CircleDomains.Selection.ExteriorDecay
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

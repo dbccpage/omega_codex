@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckRouting
-import computability.border_vnp.CoverDeckTower
+import Computability.BorderVNP.CoverDeckRouting
+import Computability.BorderVNP.CoverDeckTower
 
 /-!
 # Paths in the product tile graph

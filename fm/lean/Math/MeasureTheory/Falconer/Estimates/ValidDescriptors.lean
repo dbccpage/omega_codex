@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DescriptorTests
+import MeasureTheory.Falconer.Estimates.DescriptorTests
 
 namespace OAI
 

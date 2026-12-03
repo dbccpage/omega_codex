@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGlobalMeromorphic
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalMeromorphic
 
 namespace OAI
 

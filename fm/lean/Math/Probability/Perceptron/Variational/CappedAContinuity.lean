@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.sphere.SphereKernel
+import Probability.Perceptron.Sphere.SphereKernel
 
 namespace OAI
 

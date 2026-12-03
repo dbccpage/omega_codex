@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.InnovationFiniteLaw
-import probability.strong_rayleigh.InnovationPathCriterion
+import Probability.StrongRayleigh.InnovationFiniteLaw
+import Probability.StrongRayleigh.InnovationPathCriterion
 
 namespace OAI
 

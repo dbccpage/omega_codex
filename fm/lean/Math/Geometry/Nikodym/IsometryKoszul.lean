@@ -1,4 +1,4 @@
-import geometry.nikodym.SmoothMetric
+import Geometry.Nikodym.SmoothMetric
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

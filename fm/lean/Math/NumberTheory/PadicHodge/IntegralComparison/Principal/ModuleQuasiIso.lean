@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleHomology
 
 /-! # Module Quasi Iso -/
 

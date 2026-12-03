@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RadialHeightContinuity
+import NumberTheory.DukePrimeDegree.Geometry.RadialHeightContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
-import number_theory.padic_hodge.integral_comparison.presentation.ResolutionFaceMaps
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.ResolutionFaceMaps
 import Mathlib.Algebra.Category.ModuleCat.Products
 
 /-! # Differential -/

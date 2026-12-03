@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.RadialSingular
-import analysis.biholder_transport.linear_algebra.SchurBackground
+import Analysis.BiholderTransport.CostGeometry.RadialSingular
+import Analysis.BiholderTransport.LinearAlgebra.SchurBackground
 
 namespace OAI
 

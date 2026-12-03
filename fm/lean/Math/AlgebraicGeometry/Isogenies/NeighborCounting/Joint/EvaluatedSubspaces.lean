@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActiveSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ChoiceFunctor
-import algebraic_geometry.isogenies.neighbor_counting.ActionRoundTrip
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ChoiceFunctor
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionRoundTrip
 
 /-! # Evaluated Subspaces -/
 

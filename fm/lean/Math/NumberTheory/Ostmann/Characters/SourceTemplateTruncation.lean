@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyBudgetBasic
-import number_theory.ostmann.characters.SourceTemplatePhase
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetBasic
+import NumberTheory.Ostmann.Characters.SourceTemplatePhase
 
 namespace OAI
 

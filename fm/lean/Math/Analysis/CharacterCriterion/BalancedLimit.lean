@@ -1,4 +1,4 @@
-import analysis.character_criterion.BalancedSystem
+import Analysis.CharacterCriterion.BalancedSystem
 
 namespace OAI
 

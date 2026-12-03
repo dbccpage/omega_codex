@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.profiles.ProfileEmpiricalMeasure
+import Combinatorics.BalancedRyser.Profiles.ProfileEmpiricalMeasure
 
 namespace OAI
 

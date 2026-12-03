@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.ZeroMode
-import number_theory.dirichlet_l.moments.GaussEnergy
-import number_theory.dirichlet_l.moments.Tail
-import number_theory.dirichlet_l.moments.Extraction
+import NumberTheory.DirichletL.Moments.ZeroMode
+import NumberTheory.DirichletL.Moments.GaussEnergy
+import NumberTheory.DirichletL.Moments.Tail
+import NumberTheory.DirichletL.Moments.Extraction
 
 namespace OAI
 

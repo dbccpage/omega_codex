@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductPolynomialSections
-import algebraic_geometry.sheaf_cohomology.projective.WeightedFreeComponentValues
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductPolynomialSections
+import AlgebraicGeometry.SheafCohomology.Projective.WeightedFreeComponentValues
 
 /-! # Twisted Coproduct Components -/
 

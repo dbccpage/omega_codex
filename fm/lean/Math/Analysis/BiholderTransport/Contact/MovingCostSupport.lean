@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ActiveCompact
-import analysis.biholder_transport.regularity.ContDiffParametricSecant
-import analysis.biholder_transport.coordinates.CompactEventuallyFiberwise
+import Analysis.BiholderTransport.Coordinates.ActiveCompact
+import Analysis.BiholderTransport.Regularity.ContDiffParametricSecant
+import Analysis.BiholderTransport.Coordinates.CompactEventuallyFiberwise
 
 namespace OAI
 

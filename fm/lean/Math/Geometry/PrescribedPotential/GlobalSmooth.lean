@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedResolvent
-import geometry.prescribed_potential.GlobalParametrix
-import geometry.prescribed_potential.PatchDifferential
+import Geometry.PrescribedPotential.CompletedResolvent
+import Geometry.PrescribedPotential.GlobalParametrix
+import Geometry.PrescribedPotential.PatchDifferential
 
 namespace OAI
 

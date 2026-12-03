@@ -11,8 +11,8 @@ import Mathlib.CategoryTheory.Monoidal.Types.Basic
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Generator
 import Mathlib.CategoryTheory.Localization.Monoidal.Functor
 import Mathlib.LinearAlgebra.Finsupp.Pi
-import algebraic_geometry.sheaf_cohomology.projective.Monoidal
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.Monoidal
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorMonoidal
 
 /-! # Pullback Tensor General -/
 

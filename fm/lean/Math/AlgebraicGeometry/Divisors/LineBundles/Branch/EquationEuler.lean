@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.branch.FiltrationWeight
-import algebraic_geometry.divisors.line_bundles.EquationUnitLength
+import AlgebraicGeometry.Divisors.LineBundles.Branch.FiltrationWeight
+import AlgebraicGeometry.Divisors.LineBundles.EquationUnitLength
 
 /-! # Equation Euler -/
 

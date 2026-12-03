@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenRawWriter
-import computability.border_vnp.DiagonalFrozenReturnInputs
-import computability.border_vnp.DiagonalReturnedWriterScan
+import Computability.BorderVNP.DiagonalFrozenRawWriter
+import Computability.BorderVNP.DiagonalFrozenReturnInputs
+import Computability.BorderVNP.DiagonalReturnedWriterScan
 
 /-! # The returned directory writer on an equal sewn-network layout -/
 

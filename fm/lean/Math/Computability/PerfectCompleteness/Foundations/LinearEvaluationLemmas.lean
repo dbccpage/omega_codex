@@ -6,10 +6,10 @@ import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.Logic.Equiv.Prod
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.reduction.BinaryLinear
-import computability.unique_games.reduction.FinalParametersLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
+import Computability.UniqueGames.Reduction.FinalParametersLemmas
 
 namespace OAI
 

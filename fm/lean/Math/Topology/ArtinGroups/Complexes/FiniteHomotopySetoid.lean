@@ -1,10 +1,10 @@
 import Mathlib
-import topology.artin_groups.complexes.Identity
-import topology.artin_groups.complexes.PositiveTwistHomotopy
-import topology.artin_groups.complexes.NormalizedInverseTwistHomotopy
-import topology.artin_groups.complexes.NormalizedReverseTwistHomotopy
-import topology.artin_groups.complexes.CommuteTwistSwap
-import topology.artin_groups.coxeter.BraidCorePlacement
+import Topology.ArtinGroups.Complexes.Identity
+import Topology.ArtinGroups.Complexes.PositiveTwistHomotopy
+import Topology.ArtinGroups.Complexes.NormalizedInverseTwistHomotopy
+import Topology.ArtinGroups.Complexes.NormalizedReverseTwistHomotopy
+import Topology.ArtinGroups.Complexes.CommuteTwistSwap
+import Topology.ArtinGroups.Coxeter.BraidCorePlacement
 
 namespace OAI
 

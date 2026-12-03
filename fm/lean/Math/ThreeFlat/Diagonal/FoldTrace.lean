@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Exposing the independent inputs of a folded evaluator's native trace -/

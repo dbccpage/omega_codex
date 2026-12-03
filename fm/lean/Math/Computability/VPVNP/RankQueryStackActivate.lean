@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngineSpec
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RankQueryStackEngineSpec
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Installing the six computed child words as the next live Schur query -/
 

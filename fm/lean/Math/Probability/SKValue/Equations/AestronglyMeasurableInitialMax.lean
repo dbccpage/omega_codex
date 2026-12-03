@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.processes.MeshRaw
-import probability.sk_value.processes.MeshMaxError
+import Probability.SKValue.Processes.MeshRaw
+import Probability.SKValue.Processes.MeshMaxError
 
 namespace OAI
 

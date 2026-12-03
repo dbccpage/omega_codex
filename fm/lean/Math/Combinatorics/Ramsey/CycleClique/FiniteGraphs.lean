@@ -1,17 +1,17 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.ChainProfiles
-import combinatorics.ramsey.cycle_clique.ChainRearrangement
-import combinatorics.ramsey.cycle_clique.CycleShortening
-import combinatorics.ramsey.cycle_clique.Exceptional
-import combinatorics.ramsey.cycle_clique.ExteriorBalls
-import combinatorics.ramsey.cycle_clique.ExteriorPaths
-import combinatorics.ramsey.cycle_clique.Independence
-import combinatorics.ramsey.cycle_clique.IndependenceTwo
-import combinatorics.ramsey.cycle_clique.InducedGraphs
-import combinatorics.ramsey.cycle_clique.LargeSystems
-import combinatorics.ramsey.cycle_clique.MarkedChains
-import combinatorics.ramsey.cycle_clique.PathSystems
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.ChainProfiles
+import Combinatorics.Ramsey.CycleClique.ChainRearrangement
+import Combinatorics.Ramsey.CycleClique.CycleShortening
+import Combinatorics.Ramsey.CycleClique.Exceptional
+import Combinatorics.Ramsey.CycleClique.ExteriorBalls
+import Combinatorics.Ramsey.CycleClique.ExteriorPaths
+import Combinatorics.Ramsey.CycleClique.Independence
+import Combinatorics.Ramsey.CycleClique.IndependenceTwo
+import Combinatorics.Ramsey.CycleClique.InducedGraphs
+import Combinatorics.Ramsey.CycleClique.LargeSystems
+import Combinatorics.Ramsey.CycleClique.MarkedChains
+import Combinatorics.Ramsey.CycleClique.PathSystems
 
 namespace OAI
 

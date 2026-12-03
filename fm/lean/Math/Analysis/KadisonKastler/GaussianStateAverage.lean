@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.GaussianStateKernel
-import analysis.kadison_kastler.RegularWeightedIntegral
-import analysis.kadison_kastler.RegularCoreIntersection
+import Analysis.KadisonKastler.GaussianStateKernel
+import Analysis.KadisonKastler.RegularWeightedIntegral
+import Analysis.KadisonKastler.RegularCoreIntersection
 
 namespace OAI
 

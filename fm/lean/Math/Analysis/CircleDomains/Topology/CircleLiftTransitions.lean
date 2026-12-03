@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CircleLifts
+import Analysis.CircleDomains.Topology.CircleLifts
 
 namespace OAI
 

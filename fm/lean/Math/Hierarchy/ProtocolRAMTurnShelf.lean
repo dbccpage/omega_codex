@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnDirectory
-import hierarchy.ProtocolRAMTurnReplay
+import Hierarchy.ProtocolRAMTurnDirectory
+import Hierarchy.ProtocolRAMTurnReplay
 
 namespace OAI
 /-! # Compiling the chronological turn records into the paid site shelves -/

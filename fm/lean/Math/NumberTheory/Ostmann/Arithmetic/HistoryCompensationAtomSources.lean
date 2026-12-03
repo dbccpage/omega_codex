@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationAtomBasic
-import number_theory.ostmann.arithmetic.HistoryCompensationMomentSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationAtomBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationMomentSelected
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresheafDiagramProduct
-import number_theory.padic_hodge.integral_comparison.cech.DiagramAugmentationProduct
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalAugmentationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafDiagramProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.DiagramAugmentationProduct
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalAugmentationNaturality
 
 /-! # Presheaf Diagram Augmentation Product -/
 

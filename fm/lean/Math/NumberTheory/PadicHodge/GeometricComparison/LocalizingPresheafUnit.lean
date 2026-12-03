@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.LocalizingPresheafSheafification
-import number_theory.padic_hodge.geometric_comparison.BasisSheafificationUnit
+import NumberTheory.PadicHodge.GeometricComparison.LocalizingPresheafSheafification
+import NumberTheory.PadicHodge.GeometricComparison.BasisSheafificationUnit
 
 /-! # Localizing Presheaf Unit -/
 

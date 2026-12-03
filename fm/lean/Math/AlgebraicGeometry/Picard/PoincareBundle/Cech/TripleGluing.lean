@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.TripleExtension
-import algebraic_geometry.picard.poincare_bundle.ExtensionComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.TripleExtension
+import AlgebraicGeometry.Picard.PoincareBundle.ExtensionComposition
 
 /-! # Triple Gluing -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorOwnedProduct
-import computability.border_vnp.FiniteEvaluatorSignedCubeDictionary
+import Computability.BorderVNP.FiniteEvaluatorOwnedProduct
+import Computability.BorderVNP.FiniteEvaluatorSignedCubeDictionary
 
 /-! # Native field contraction at a returned physical routing assignment
 

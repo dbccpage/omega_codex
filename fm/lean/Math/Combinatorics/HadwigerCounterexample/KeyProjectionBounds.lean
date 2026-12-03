@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.UniformLeafComparisons
+import Combinatorics.HadwigerCounterexample.UniformLeafComparisons
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.IntervalSumIntegrable
-import probability.free_ising.stochastic.StoppedBrownianIntegral
+import Probability.FreeIsing.Estimates.IntervalSumIntegrable
+import Probability.FreeIsing.Stochastic.StoppedBrownianIntegral
 
 namespace OAI
 

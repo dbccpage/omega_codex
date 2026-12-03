@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.GeometricEdgeWitness
+import NumberTheory.Jacobsthal.Paths.GeometricEdgeWitness
 
 namespace OAI
 

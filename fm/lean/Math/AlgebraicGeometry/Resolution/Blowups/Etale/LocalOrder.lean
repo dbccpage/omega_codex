@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.LocalCoordinates
-import algebraic_geometry.resolution.blowups.MappedEulerOrderCriterion
-import algebraic_geometry.resolution.blowups.PersistentHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalCoordinates
+import AlgebraicGeometry.Resolution.Blowups.MappedEulerOrderCriterion
+import AlgebraicGeometry.Resolution.Blowups.PersistentHypersurface
 
 /-! # Local Order -/
 

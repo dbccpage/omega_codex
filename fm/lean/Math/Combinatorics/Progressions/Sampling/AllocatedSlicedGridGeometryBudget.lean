@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedDetectedCanonicalPeriod
+import Combinatorics.Progressions.Estimates.AllocatedDetectedCanonicalPeriod
 
 namespace OAI
 

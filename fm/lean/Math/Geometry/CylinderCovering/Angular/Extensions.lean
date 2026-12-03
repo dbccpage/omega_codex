@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.ExtensionsCore
-import geometry.cylinder_covering.angular.TableCover
+import Geometry.CylinderCovering.Angular.ExtensionsCore
+import Geometry.CylinderCovering.Angular.TableCover
 
 namespace OAI
 

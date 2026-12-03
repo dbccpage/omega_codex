@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BoundedLatticeSubgroups
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryUniqueness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BoundedLatticeSubgroups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryUniqueness
 
 /-! # Typed Lattice Choices -/
 

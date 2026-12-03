@@ -1,4 +1,4 @@
-import geometry.rcd.heat.OsmoticEnergyAlgebra
+import Geometry.RCD.Heat.OsmoticEnergyAlgebra
 
 namespace OAI
 

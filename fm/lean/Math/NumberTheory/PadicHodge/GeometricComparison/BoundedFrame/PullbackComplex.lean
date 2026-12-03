@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackDiagram
-import number_theory.padic_hodge.integral_comparison.relative.DiagramComplexMap
-import number_theory.padic_hodge.integral_comparison.relative.ComplexRestriction
-import number_theory.padic_hodge.integral_comparison.relative.PostcomposeComplex
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackDiagram
+import NumberTheory.PadicHodge.IntegralComparison.Relative.DiagramComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Relative.PostcomposeComplex
 
 /-! # Pullback Complex -/
 

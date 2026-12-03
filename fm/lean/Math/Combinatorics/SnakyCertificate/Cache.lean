@@ -1,19 +1,19 @@
-import combinatorics.snaky_certificate.CacheData00
-import combinatorics.snaky_certificate.CacheData01
-import combinatorics.snaky_certificate.CacheData02
-import combinatorics.snaky_certificate.CacheData03
-import combinatorics.snaky_certificate.CacheData04
-import combinatorics.snaky_certificate.CacheData05
-import combinatorics.snaky_certificate.CacheData06
-import combinatorics.snaky_certificate.CacheData07
-import combinatorics.snaky_certificate.CacheData08
-import combinatorics.snaky_certificate.CacheData09
-import combinatorics.snaky_certificate.CacheData10
-import combinatorics.snaky_certificate.CacheData11
-import combinatorics.snaky_certificate.CacheData12
-import combinatorics.snaky_certificate.CacheData13
-import combinatorics.snaky_certificate.CacheData14
-import combinatorics.snaky_certificate.CacheData15
+import Combinatorics.SnakyCertificate.CacheData00
+import Combinatorics.SnakyCertificate.CacheData01
+import Combinatorics.SnakyCertificate.CacheData02
+import Combinatorics.SnakyCertificate.CacheData03
+import Combinatorics.SnakyCertificate.CacheData04
+import Combinatorics.SnakyCertificate.CacheData05
+import Combinatorics.SnakyCertificate.CacheData06
+import Combinatorics.SnakyCertificate.CacheData07
+import Combinatorics.SnakyCertificate.CacheData08
+import Combinatorics.SnakyCertificate.CacheData09
+import Combinatorics.SnakyCertificate.CacheData10
+import Combinatorics.SnakyCertificate.CacheData11
+import Combinatorics.SnakyCertificate.CacheData12
+import Combinatorics.SnakyCertificate.CacheData13
+import Combinatorics.SnakyCertificate.CacheData14
+import Combinatorics.SnakyCertificate.CacheData15
 
 namespace OAI
 

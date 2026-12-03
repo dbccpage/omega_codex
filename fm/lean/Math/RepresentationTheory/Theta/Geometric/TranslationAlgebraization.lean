@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.TransformedHyperplaneIso
-import representation_theory.theta.geometric.AlgebraicTranslation
-import representation_theory.theta.geometric.PowerAlgebraization
+import RepresentationTheory.Theta.Geometric.TransformedHyperplaneIso
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
+import RepresentationTheory.Theta.Geometric.PowerAlgebraization
 
 /-! # Translation Algebraization -/
 

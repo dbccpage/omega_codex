@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.LowGradientEnergyLowerWeighted
-import computability.min_uncut.analysis.FreshCorrelation
+import Computability.MinUncut.Analysis.LowGradientEnergyLowerWeighted
+import Computability.MinUncut.Analysis.FreshCorrelation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.AdicMapInjectivity
-import number_theory.padic_hodge.period_invariants.ScalarDivisibilityModules
+import NumberTheory.PadicHodge.PeriodInvariants.AdicMapInjectivity
+import NumberTheory.PadicHodge.PeriodInvariants.ScalarDivisibilityModules
 
 /-! # Principal Adic Linear Criterion -/
 

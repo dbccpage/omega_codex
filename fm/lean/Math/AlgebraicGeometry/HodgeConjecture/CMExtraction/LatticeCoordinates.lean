@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientVectorCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientVectorCoordinates
 import Mathlib.Algebra.Module.Lattice
 
 /-! # Lattice Coordinates -/

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.CoverBoundary
-import geometry.hyperbolic_groups.ElementaryCone
+import Geometry.HyperbolicGroups.CoverBoundary
+import Geometry.HyperbolicGroups.ElementaryCone
 
 namespace OAI
 

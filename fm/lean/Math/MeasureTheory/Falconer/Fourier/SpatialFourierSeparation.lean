@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SpatialAnnulusKernel
+import MeasureTheory.Falconer.Fourier.SpatialAnnulusKernel
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import combinatorics.binary_edit.FiniteSeparation
-import combinatorics.binary_edit.FiniteWordL1Mean
-import combinatorics.binary_edit.ParameterImage
-import combinatorics.binary_edit.FiniteAlphabet
-import combinatorics.binary_edit.FiniteFamilyTransfer
-import combinatorics.binary_edit.PrimeSupply
-import combinatorics.binary_edit.EditDeficit
+import Combinatorics.BinaryEdit.FiniteSeparation
+import Combinatorics.BinaryEdit.FiniteWordL1Mean
+import Combinatorics.BinaryEdit.ParameterImage
+import Combinatorics.BinaryEdit.FiniteAlphabet
+import Combinatorics.BinaryEdit.FiniteFamilyTransfer
+import Combinatorics.BinaryEdit.PrimeSupply
+import Combinatorics.BinaryEdit.EditDeficit
 
 namespace OAI
 

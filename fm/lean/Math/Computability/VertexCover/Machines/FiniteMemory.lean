@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.fourier.SourceOccurrences
-import computability.vertex_cover.reduction.ConditionNested
-import computability.vertex_cover.machines.Primitives
+import Computability.VertexCover.Fourier.SourceOccurrences
+import Computability.VertexCover.Reduction.ConditionNested
+import Computability.VertexCover.Machines.Primitives
 
 namespace OAI
 

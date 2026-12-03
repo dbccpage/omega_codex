@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.Kernel
-import representation_theory.theta.adelic.SplitComparison
-import representation_theory.theta.adelic.TensorProjective
+import RepresentationTheory.Weil.UnitarySplitting.Kernel
+import RepresentationTheory.Theta.Adelic.SplitComparison
+import RepresentationTheory.Theta.Adelic.TensorProjective
 
 /-! # Arch Comparison -/
 

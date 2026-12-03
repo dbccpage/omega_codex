@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.RationalPureCocycle
+import Combinatorics.Chromatic.Walls.RationalPureCocycle
 
 namespace OAI
 

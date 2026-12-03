@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.LeadingRepresentations
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.LeadingRepresentations
 
 /-! # Buchberger Criterion -/
 

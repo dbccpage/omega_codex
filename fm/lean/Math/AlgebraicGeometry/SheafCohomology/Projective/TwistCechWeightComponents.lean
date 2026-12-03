@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.LaurentCechData
-import algebraic_geometry.sheaf_cohomology.projective.LaurentWeightFinite
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentCechData
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentWeightFinite
 
 /-! # Twist Cech Weight Components -/
 

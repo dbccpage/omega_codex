@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.FiberSectionTrace
-import number_theory.padic_hodge.integral_comparison.SurjectiveBaseChange
-import number_theory.padic_hodge.integral_comparison.principal.SectionKernel
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FiberSectionTrace
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SectionKernel
 
 /-! # Fiber Section Neighborhood -/
 

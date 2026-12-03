@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-import number_theory.siegel_zeros.local_algebra.TriangularLocalParametersTransport
+import NumberTheory.SiegelZeros.LocalAlgebra.TriangularLocalParametersTransport
 
 namespace OAI
 

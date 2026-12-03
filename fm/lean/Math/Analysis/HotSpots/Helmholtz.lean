@@ -1,4 +1,4 @@
-import analysis.hot_spots.Variational
+import Analysis.HotSpots.Variational
 
 namespace OAI
 

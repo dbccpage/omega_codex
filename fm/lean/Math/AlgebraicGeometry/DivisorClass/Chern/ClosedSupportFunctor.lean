@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.supported.SectionQuasiIso
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SectionQuasiIso
 
 /-! # Closed Support Functor -/
 

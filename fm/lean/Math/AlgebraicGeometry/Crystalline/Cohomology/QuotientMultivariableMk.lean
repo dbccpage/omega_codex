@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.QuotientMultivariableD
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientMultivariableD
 
 /-! # Quotient Multivariable Mk -/
 

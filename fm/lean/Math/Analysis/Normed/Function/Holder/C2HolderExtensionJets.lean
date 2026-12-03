@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderRegularity
-import analysis.pde.dirichlet.NonlinearParameterJetActual
+import Analysis.Normed.Function.Holder.C2HolderRegularity
+import Analysis.PDE.Dirichlet.NonlinearParameterJetActual
 
 noncomputable section
 open Set Filter

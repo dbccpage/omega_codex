@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.heat.Logarithm
-import probability.spherical_field.gibbs.ReplicaIdentity
+import Probability.SphericalField.Heat.Logarithm
+import Probability.SphericalField.Gibbs.ReplicaIdentity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PointedMapParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PointedMapParameters
 
 /-! # Pointed Map Representation -/
 

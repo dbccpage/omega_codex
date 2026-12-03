@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularTwistedRetainedMoment
-import number_theory.cubic_moment.angular.AngularSmoothApproximation
+import NumberTheory.CubicMoment.Angular.AngularTwistedRetainedMoment
+import NumberTheory.CubicMoment.Angular.AngularSmoothApproximation
 
 namespace OAI
 

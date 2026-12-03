@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportSymmetries
+import GroupTheory.PolycyclicRecognition.Analysis.SupportSymmetries
 
 namespace OAI
 

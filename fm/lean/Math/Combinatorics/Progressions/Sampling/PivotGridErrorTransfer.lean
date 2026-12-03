@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.PivotNormalizedMatrix
+import Combinatorics.Progressions.Linear.PivotNormalizedMatrix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.integral_means.SharpModel
+import Analysis.IntegralMeans.SharpModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitRawForward
-import probability.sle.loewner.TargetInverseProperties
+import Probability.SLE.Loewner.SlitRawForward
+import Probability.SLE.Loewner.TargetInverseProperties
 
 namespace OAI
 

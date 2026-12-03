@@ -1,9 +1,9 @@
-import topology.artin_groups.parabolic_intersections.PointedProfile
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCap
-import topology.artin_groups.harmonic.MultiplicityZero
+import Topology.ArtinGroups.ParabolicIntersections.PointedProfile
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCap
+import Topology.ArtinGroups.Harmonic.MultiplicityZero
 import Mathlib
-import topology.artin_groups.realizations.FrameFamilyWeightedLevel
+import Topology.ArtinGroups.Realizations.FrameFamilyWeightedLevel
 
 namespace OAI
 

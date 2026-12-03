@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.cannon.energy.Plane
-import geometry.cannon.boundary.BoundaryPuncturedPathConnected
-import geometry.cannon.scalar_limits.Exhaustion
-import geometry.cannon.energy.MeshTransportBound
-import geometry.cannon.scalar_limits.NormalizedLevelsEscape
-import geometry.cannon.energy.AffineRangeBounded
+import Geometry.Cannon.Energy.Plane
+import Geometry.Cannon.Boundary.BoundaryPuncturedPathConnected
+import Geometry.Cannon.ScalarLimits.Exhaustion
+import Geometry.Cannon.Energy.MeshTransportBound
+import Geometry.Cannon.ScalarLimits.NormalizedLevelsEscape
+import Geometry.Cannon.Energy.AffineRangeBounded
 
 namespace OAI
 

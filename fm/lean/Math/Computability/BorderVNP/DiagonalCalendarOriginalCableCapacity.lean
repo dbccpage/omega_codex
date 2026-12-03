@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarWriterTopology
-import computability.border_vnp.DiagonalCalendarMeanPairCapacity
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalFrozenExecutionRange
-import computability.border_vnp.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarWriterTopology
+import Computability.BorderVNP.DiagonalCalendarMeanPairCapacity
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
 
 /-! # The capacity of the original calendar cables on the installed packet layout -/
 

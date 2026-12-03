@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorPrivateRangeRows
+import Hierarchy.DescentRotorPrivateRangeRows
 
 namespace OAI
 /-! # Physical argument order for every good-rotor operation -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarLogCurvature
-import probability.invariant_ising.haar.HaarMinimumGradient
+import Probability.InvariantIsing.Haar.HaarLogCurvature
+import Probability.InvariantIsing.Haar.HaarMinimumGradient
 
 namespace OAI
 

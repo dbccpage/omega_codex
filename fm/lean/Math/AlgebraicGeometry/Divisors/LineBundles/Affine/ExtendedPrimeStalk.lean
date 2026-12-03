@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.FlatExtendedPrimeOrder
-import algebraic_geometry.divisors.line_bundles.FlatMorphismOrder
+import AlgebraicGeometry.Divisors.LineBundles.FlatExtendedPrimeOrder
+import AlgebraicGeometry.Divisors.LineBundles.FlatMorphismOrder
 
 /-! # Extended Prime Stalk -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.Attachment
-import combinatorics.triangle_removal.process.EdgeMatching
-import combinatorics.triangle_removal.process.OlderSeed
+import Combinatorics.TriangleRemoval.Process.Attachment
+import Combinatorics.TriangleRemoval.Process.EdgeMatching
+import Combinatorics.TriangleRemoval.Process.OlderSeed
 
 namespace OAI
 

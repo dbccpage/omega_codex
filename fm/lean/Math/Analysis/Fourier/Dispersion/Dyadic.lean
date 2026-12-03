@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Frequency
-import analysis.fourier.local_smoothing.DyadicReconstruction
+import Analysis.Fourier.Dispersion.Frequency
+import Analysis.Fourier.LocalSmoothing.DyadicReconstruction
 
 open OAI.Analysis.Fourier.Wave
 

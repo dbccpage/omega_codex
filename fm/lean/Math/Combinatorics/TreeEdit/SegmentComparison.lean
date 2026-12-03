@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.Alignments
+import Combinatorics.TreeEdit.Alignments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideControlValues
+import Hierarchy.TaggedWideControlValues
 
 namespace OAI
 /-! # Project a native control field to its numerical word -/

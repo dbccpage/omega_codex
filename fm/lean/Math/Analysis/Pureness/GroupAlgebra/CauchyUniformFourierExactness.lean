@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.CauchyFourierIdealApproximation
-import analysis.pureness.tensor.SpatialFourierConvergence
+import Analysis.Pureness.GroupAlgebra.CauchyFourierIdealApproximation
+import Analysis.Pureness.Tensor.SpatialFourierConvergence
 
 namespace OAI
 noncomputable section

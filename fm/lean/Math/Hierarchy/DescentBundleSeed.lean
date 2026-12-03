@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleExpose
-import hierarchy.DescentBoundedWorldHistory
+import Hierarchy.DescentBundleExpose
+import Hierarchy.DescentBoundedWorldHistory
 
 namespace OAI
 /-! # The actual stacked seed's immutable payload operands -/

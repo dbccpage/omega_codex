@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.OrbitEstimate
+import Geometry.HeilbronnTriangle.OrbitEstimate
 
 namespace OAI
 

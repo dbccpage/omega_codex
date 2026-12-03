@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.NormalOrbitHull
-import analysis.bounded_hochschild.FiniteTraceCover
+import Analysis.BoundedHochschild.NormalOrbitHull
+import Analysis.BoundedHochschild.FiniteTraceCover
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.gaussian.ProductGaussianDensity
-import probability.sk_gap.gaussian.ScalarMomentGram
-import probability.sk_gap.gaussian.GaussianGramMomentsJoined
+import Probability.SKGap.Gaussian.ProductGaussianDensity
+import Probability.SKGap.Gaussian.ScalarMomentGram
+import Probability.SKGap.Gaussian.GaussianGramMomentsJoined
 
 namespace OAI
 

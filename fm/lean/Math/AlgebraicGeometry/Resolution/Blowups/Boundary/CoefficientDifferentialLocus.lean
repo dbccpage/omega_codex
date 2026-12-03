@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.LocalBoundaryCoefficientNeighborhood
-import algebraic_geometry.resolution.blowups.boundary.CoefficientOpenPoints
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointChartTransport
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryCoefficientNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoefficientOpenPoints
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointChartTransport
 
 /-! # Coefficient Differential Locus -/
 

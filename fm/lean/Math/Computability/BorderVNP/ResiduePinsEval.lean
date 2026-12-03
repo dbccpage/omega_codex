@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueAmbientJet
-import computability.border_vnp.ResiduePinsBasis
+import Computability.BorderVNP.ResidueAmbientJet
+import Computability.BorderVNP.ResiduePinsBasis
 
 /-!
 # Branch evaluation of the finite test space

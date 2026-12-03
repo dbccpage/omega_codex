@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SheafComplexLift
-import algebraic_topology.cohomology.singular.StalkLocalIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SheafComplexLift
+import AlgebraicTopology.Cohomology.Singular.StalkLocalIso
 import Mathlib.Topology.Sheaves.Abelian
 
 /-! # Local Stalk Quasi Iso -/

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.ReplacementUniform
-import linear_algebra.spectral_books.port_graph.ReplacementChoices
-import linear_algebra.spectral_books.port_graph.PatchRoleHeader
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoices
+import LinearAlgebra.SpectralBooks.PortGraph.PatchRoleHeader
 
 /-! # Encoding roles from the checked record catalogue -/
 

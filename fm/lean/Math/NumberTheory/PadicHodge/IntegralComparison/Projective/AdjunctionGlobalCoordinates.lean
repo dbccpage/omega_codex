@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionGlobal
 
 /-! # Adjunction Global Coordinates -/
 

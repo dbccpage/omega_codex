@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import number_theory.siegel_zeros.structure.KoszulDualStep
+import NumberTheory.SiegelZeros.Structure.KoszulDualStep
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.BranchExponent
-import measure_theory.falconer.angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Recursion.BranchExponent
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
 
 namespace OAI
 

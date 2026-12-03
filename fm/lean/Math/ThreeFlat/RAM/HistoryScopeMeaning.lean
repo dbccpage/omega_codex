@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryScopeReaders
+import ThreeFlat.RAM.HistoryScopeReaders
 
 namespace OAI
 /-! # The supply reader of the selected physical shrinking stage -/

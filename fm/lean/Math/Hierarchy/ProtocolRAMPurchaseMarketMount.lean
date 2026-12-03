@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPurchaseCalendarROM
-import hierarchy.ProtocolRAMPurchaseMarketResult
-import hierarchy.ProtocolRAMStaticSlabs
-import hierarchy.ProbeStagePhysicalOrdinal
+import Hierarchy.ProtocolRAMPurchaseCalendarROM
+import Hierarchy.ProtocolRAMPurchaseMarketResult
+import Hierarchy.ProtocolRAMStaticSlabs
+import Hierarchy.ProbeStagePhysicalOrdinal
 
 namespace OAI
 /-! # Static sampler advice, permutation input, and reusable stage geometry -/

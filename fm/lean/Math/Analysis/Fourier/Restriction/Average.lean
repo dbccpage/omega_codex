@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.Young
-import analysis.fourier.restriction.IntegralKernel
-import analysis.fourier.bochner_riesz.FourierLimit
+import Analysis.Fourier.WavePackets.Young
+import Analysis.Fourier.Restriction.IntegralKernel
+import Analysis.Fourier.BochnerRiesz.FourierLimit
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

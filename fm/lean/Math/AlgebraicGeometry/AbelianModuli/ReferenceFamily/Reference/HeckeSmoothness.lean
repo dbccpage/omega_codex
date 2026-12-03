@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ScaledPELQuotients
-import algebraic_geometry.abelian_moduli.reference_family.HeckeSmoothLocus
-import algebraic_geometry.abelian_moduli.reference_family.PELStratumLocalRegularity
-import algebraic_geometry.abelian_moduli.reference_family.PrimeBallLatticeIsogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ScaledPELQuotients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HeckeSmoothLocus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PELStratumLocalRegularity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PrimeBallLatticeIsogenies
 
 /-! # Hecke Smoothness -/
 

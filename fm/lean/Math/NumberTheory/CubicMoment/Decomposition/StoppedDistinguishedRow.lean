@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedIntervals
-import number_theory.cubic_moment.estimates.LongDistinguishedInterval
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedIntervals
+import NumberTheory.CubicMoment.Estimates.LongDistinguishedInterval
 
 namespace OAI
 

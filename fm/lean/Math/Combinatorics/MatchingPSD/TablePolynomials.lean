@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.TableCoordinates
+import Combinatorics.MatchingPSD.TableCoordinates
 
 namespace OAI
 

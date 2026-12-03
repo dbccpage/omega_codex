@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceJournalRows
-import hierarchy.TraceDescriptorScan
-import hierarchy.TraceNativeAdmittedWork
-import three_flat.diagonal.PhysicalNodeDirectoryCap
-import three_flat.diagonal.InitialMetadataScan
+import ThreeFlat.Diagonal.TraceJournalRows
+import Hierarchy.TraceDescriptorScan
+import Hierarchy.TraceNativeAdmittedWork
+import ThreeFlat.Diagonal.PhysicalNodeDirectoryCap
+import ThreeFlat.Diagonal.InitialMetadataScan
 
 namespace OAI
 /-! # Protected seed and finite bounds for both forms of trace recovery -/

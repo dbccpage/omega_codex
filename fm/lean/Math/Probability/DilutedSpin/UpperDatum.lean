@@ -1,5 +1,5 @@
-import probability.diluted_spin.CountBridgeTools
-import probability.diluted_spin.UpperCountState
+import Probability.DilutedSpin.CountBridgeTools
+import Probability.DilutedSpin.UpperCountState
 
 namespace OAI
 

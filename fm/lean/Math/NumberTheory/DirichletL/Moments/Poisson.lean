@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Fourier
+import NumberTheory.DirichletL.Moments.Fourier
 
 namespace OAI
 

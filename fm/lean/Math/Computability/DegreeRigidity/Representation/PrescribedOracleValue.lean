@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.PrescribedUnrestrictedGroundProgram
-import computability.degree_rigidity.representation.OwnProgramValue
-import computability.degree_rigidity.cohen_forcing.CohenProgramTotality
+import Computability.DegreeRigidity.Representation.PrescribedUnrestrictedGroundProgram
+import Computability.DegreeRigidity.Representation.OwnProgramValue
+import Computability.DegreeRigidity.CohenForcing.CohenProgramTotality
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GeneratedMeetFilters
-import set_theory.partition_principle.forcing.SmallCodedMeetActions
-import set_theory.partition_principle.geometry.TileStarIncomingCodes
+import SetTheory.PartitionPrinciple.Forcing.GeneratedMeetFilters
+import SetTheory.PartitionPrinciple.Forcing.SmallCodedMeetActions
+import SetTheory.PartitionPrinciple.Geometry.TileStarIncomingCodes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.UnitWindowPlanarExit
+import Probability.SLE.Geometry.UnitWindowPlanarExit
 
 namespace OAI
 

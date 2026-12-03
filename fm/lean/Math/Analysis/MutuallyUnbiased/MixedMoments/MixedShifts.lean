@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.mixed_moments.MixedMoments
-import analysis.mutually_unbiased.moments.Orthogonality
-import analysis.mutually_unbiased.matrix.Equivalence
+import Analysis.MutuallyUnbiased.MixedMoments.MixedMoments
+import Analysis.MutuallyUnbiased.Moments.Orthogonality
+import Analysis.MutuallyUnbiased.Matrix.Equivalence
 
 namespace OAI
 

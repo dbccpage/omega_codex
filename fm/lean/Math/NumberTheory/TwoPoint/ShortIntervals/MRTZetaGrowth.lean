@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTWeakVKStrip
-import number_theory.two_point.short_intervals.MRTWeakVKDerivative
-import number_theory.two_point.short_intervals.MRTZetaRightBound
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakVKStrip
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakVKDerivative
+import NumberTheory.TwoPoint.ShortIntervals.MRTZetaRightBound
 
 namespace OAI
 

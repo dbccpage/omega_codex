@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.halfspace.LocalH2
-import analysis.pde.weak.boundary.TangentialLocalH1
-import analysis.pde.variational.LocalizedEquation
+import Analysis.PDE.Weak.Boundary.Halfspace.LocalH2
+import Analysis.PDE.Weak.Boundary.TangentialLocalH1
+import Analysis.PDE.Variational.LocalizedEquation
 
 /-! Boundary H² and zero-trace tangential H¹ representatives on genuine
 neighborhoods, with all auxiliary cutoffs and their bounds constructed. -/

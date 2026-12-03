@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Cycle
-import algebraic_geometry.intersection_theory.projection_formula.component.Principal
-import algebraic_geometry.intersection_theory.projection_formula.integral.ComponentFactor
-import algebraic_geometry.intersection_theory.projection_formula.component.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Cycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.ComponentFactor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Bilinear
 
 /-! # Cycle Components -/
 

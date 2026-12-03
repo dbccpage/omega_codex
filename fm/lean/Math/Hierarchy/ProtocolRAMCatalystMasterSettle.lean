@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystSettlement
-import hierarchy.ProtocolRAMCatalystArchiveDates
-import hierarchy.ProtocolRAMCatalystArchiveMaster
-import hierarchy.ProtocolRAMCoreRoutePaid
+import Hierarchy.ProtocolRAMCatalystSettlement
+import Hierarchy.ProtocolRAMCatalystArchiveDates
+import Hierarchy.ProtocolRAMCatalystArchiveMaster
+import Hierarchy.ProtocolRAMCoreRoutePaid
 
 namespace OAI
 /-! # The terminal execution for all actual signed strips issued from the joined boot -/

@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.FixedCutoffNeighborhood
-import geometry.rcd.heat.UniformHeatControlsAt
-import geometry.rcd.heat.UniformHeatBase
-import geometry.rcd.metric.UniformMassBackground
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.FixedCutoffNeighborhood
+import Geometry.RCD.Heat.UniformHeatControlsAt
+import Geometry.RCD.Heat.UniformHeatBase
+import Geometry.RCD.Metric.UniformMassBackground
 
 namespace OAI
 

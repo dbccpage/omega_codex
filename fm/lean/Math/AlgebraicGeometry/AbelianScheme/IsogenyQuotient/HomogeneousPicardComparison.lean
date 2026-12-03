@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.SheafComparison
-import algebraic_geometry.picard.poincare_bundle.Homogeneous
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Picard
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.SheafComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Homogeneous
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Picard
 
 /-! # Homogeneous Picard Comparison -/
 

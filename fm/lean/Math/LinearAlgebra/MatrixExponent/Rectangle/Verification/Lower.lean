@@ -1,15 +1,15 @@
-import linear_algebra.matrix_exponent.rectangle.verification.Gaps
-import linear_algebra.matrix_exponent.rectangle.verification.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Gaps
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Model
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.BlockProducts
+import LinearAlgebra.MatrixExponent.BlockProducts
 import Mathlib.LinearAlgebra.Vandermonde
-import linear_algebra.matrix_exponent.CircuitCost
-import linear_algebra.matrix_exponent.rectangle.verification.Possible
-import linear_algebra.matrix_exponent.rectangle.verification.TreePossible
-import linear_algebra.matrix_exponent.rectangle.Dual
-import linear_algebra.matrix_exponent.rectangle.Bounds
-import linear_algebra.matrix_exponent.rectangle.border.Surplus
+import LinearAlgebra.MatrixExponent.CircuitCost
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Possible
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.TreePossible
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
+import LinearAlgebra.MatrixExponent.Rectangle.Bounds
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
 
 /-!
 # Finite support from a Shannon entropy bound

@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.counting.CountedSubsets
-import combinatorics.low_space_subset_sum.counting.CountedWeights
-import combinatorics.low_space_subset_sum.counting.CountedDedup
-import combinatorics.low_space_subset_sum.streams.MeasuredSort
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedSubsets
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedWeights
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedDedup
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredSort
 
 namespace OAI
 

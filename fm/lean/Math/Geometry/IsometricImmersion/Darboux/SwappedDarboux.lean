@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.CoordinateSwap
-import geometry.isometric_immersion.darboux.DarbouxEquation
+import Geometry.IsometricImmersion.Coordinates.CoordinateSwap
+import Geometry.IsometricImmersion.Darboux.DarbouxEquation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFieldRecursion
-import probability.invariant_ising.fields.FieldEndpointProduct
-import probability.invariant_ising.cavity.CavityTiltTransport
+import Probability.InvariantIsing.Magnetic.RestrictedFieldRecursion
+import Probability.InvariantIsing.Fields.FieldEndpointProduct
+import Probability.InvariantIsing.Cavity.CavityTiltTransport
 
 namespace OAI
 

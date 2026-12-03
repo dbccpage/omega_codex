@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Multiplicity
-import geometry.complex_ball.ArithmeticQuotientEquationsData
-import representation_theory.hecke.radial_dilation.PairingTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Multiplicity
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
+import RepresentationTheory.Hecke.RadialDilation.PairingTransport
 
 /-! # Rational Phase Column -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceDuality
-import number_theory.padic_hodge.integral_comparison.etale.SectionKernel
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceDuality
+import NumberTheory.PadicHodge.IntegralComparison.Etale.SectionKernel
 
 /-! # Section Trace -/
 

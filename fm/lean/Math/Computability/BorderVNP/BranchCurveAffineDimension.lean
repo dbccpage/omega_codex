@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchCurveDimension
+import Computability.BorderVNP.BranchCurveDimension
 import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 import Mathlib.RingTheory.IntegralClosure.GoingDown
 import Mathlib.RingTheory.Jacobson.Ring

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingHarmonicCounterpart
-import number_theory.ostmann.arithmetic.MovingSmallProductLower
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicCounterpart
+import NumberTheory.Ostmann.Arithmetic.MovingSmallProductLower
 
 namespace OAI
 

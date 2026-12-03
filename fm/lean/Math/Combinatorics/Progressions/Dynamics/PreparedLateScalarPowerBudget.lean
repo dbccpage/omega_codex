@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedModularDetectorBadProduct
+import Combinatorics.Progressions.Estimates.PreparedModularDetectorBadProduct
 
 namespace OAI
 

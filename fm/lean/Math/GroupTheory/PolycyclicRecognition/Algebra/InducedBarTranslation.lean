@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BarAutomorphism
-import group_theory.polycyclic_recognition.finiteness.IntegerExtensionHomology
+import GroupTheory.PolycyclicRecognition.Algebra.BarAutomorphism
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerExtensionHomology
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.QuadraticGeometricLimit
-import number_theory.ordinary_correlations.absolute_defect.SharpLogGate
-import number_theory.ordinary_correlations.absolute_defect.ExpBound
-import number_theory.ordinary_correlations.absolute_defect.PrimeStart
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.QuadraticGeometricLimit
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpLogGate
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ExpBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeStart
 
 namespace OAI
 

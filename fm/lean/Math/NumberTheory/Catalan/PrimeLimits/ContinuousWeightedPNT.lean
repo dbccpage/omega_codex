@@ -8,7 +8,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Topology.UniformSpace.HeineCantor
-import number_theory.zeta_five.arithmetic.LargePrimeWeighted
+import NumberTheory.ZetaFive.Arithmetic.LargePrimeWeighted
 
 namespace OAI
 

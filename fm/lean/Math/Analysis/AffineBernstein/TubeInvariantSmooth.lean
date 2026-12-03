@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatBlockCalculus
-import analysis.affine_bernstein.NewtonBasis
+import Analysis.AffineBernstein.FlatBlockCalculus
+import Analysis.AffineBernstein.NewtonBasis
 
 namespace OAI
 

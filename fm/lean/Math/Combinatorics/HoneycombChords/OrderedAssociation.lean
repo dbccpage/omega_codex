@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.ResidualAsymptotics
-import combinatorics.honeycomb_chords.FourFunctions
+import Combinatorics.HoneycombChords.ResidualAsymptotics
+import Combinatorics.HoneycombChords.FourFunctions
 
 namespace OAI
 

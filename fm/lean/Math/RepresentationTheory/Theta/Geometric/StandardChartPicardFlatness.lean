@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.picard.LocalFlatnessOverRing
-import representation_theory.theta.geometric.SpecLocalizationProperties
-import representation_theory.theta.geometric.SpecLocalRings
+import RepresentationTheory.Theta.Geometric.Picard.LocalFlatnessOverRing
+import RepresentationTheory.Theta.Geometric.SpecLocalizationProperties
+import RepresentationTheory.Theta.Geometric.SpecLocalRings
 
 /-! # Standard Chart Picard Flatness -/
 

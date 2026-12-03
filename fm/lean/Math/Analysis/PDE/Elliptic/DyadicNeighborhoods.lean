@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.DyadicBoxes
+import Analysis.PDE.Elliptic.DyadicBoxes
 
 open Set BoxIntegral Filter
 open scoped Topology

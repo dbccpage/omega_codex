@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.FramedPullback
-import number_theory.pi_exponent.local_algebra.FiniteGlobalPresentation
+import NumberTheory.PiExponent.Approximation.FramedPullback
+import NumberTheory.PiExponent.LocalAlgebra.FiniteGlobalPresentation
 
 namespace OAI
 

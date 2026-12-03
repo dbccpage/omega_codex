@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingTableSpectral
+import Computability.MinUncut.PCP.PreprocessingTableSpectral
 
 namespace OAI
 

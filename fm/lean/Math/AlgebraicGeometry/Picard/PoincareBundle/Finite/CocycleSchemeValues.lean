@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.CocyclePointEvaluation
-import algebraic_geometry.abelian_scheme.cartier_duality.HopfScalarsOf
+import AlgebraicGeometry.Picard.PoincareBundle.CocyclePointEvaluation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.HopfScalarsOf
 
 /-! # Cocycle Scheme Values -/
 

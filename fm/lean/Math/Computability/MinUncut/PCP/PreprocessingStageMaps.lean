@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.SpectralCut
+import Computability.MinUncut.PCP.SpectralCut
 
 namespace OAI
 

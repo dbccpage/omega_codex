@@ -1,7 +1,7 @@
-import three_flat.diagonal.RefreshDense
-import three_flat.diagonal.PortMotifGrid
-import three_flat.PortExtension
-import linear_algebra.spectral_books.FinitePriceSpace
+import ThreeFlat.Diagonal.RefreshDense
+import ThreeFlat.Diagonal.PortMotifGrid
+import ThreeFlat.PortExtension
+import LinearAlgebra.SpectralBooks.FinitePriceSpace
 
 namespace OAI
 /-! # The refresh motif on a finite set of ports

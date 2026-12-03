@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.cycle.LocalLocalHomology
-import algebraic_geometry.closed_immersion.HolomorphicChartsAt
-import algebraic_topology.local_homology.NormalProjectionOverlap
+import AlgebraicGeometry.Cycle.LocalLocalHomology
+import AlgebraicGeometry.ClosedImmersion.HolomorphicChartsAt
+import AlgebraicTopology.LocalHomology.NormalProjectionOverlap
 
 /-! # Smooth Pair Coclass Overlap -/
 

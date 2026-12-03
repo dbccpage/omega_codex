@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MetricCoarseBridge
-import group_theory.polycyclic_recognition.analysis.LinearMetricChains
+import GroupTheory.PolycyclicRecognition.Analysis.MetricCoarseBridge
+import GroupTheory.PolycyclicRecognition.Analysis.LinearMetricChains
 import Mathlib.Geometry.Group.WordMetric
 import Mathlib.Analysis.Normed.Group.Basic
 

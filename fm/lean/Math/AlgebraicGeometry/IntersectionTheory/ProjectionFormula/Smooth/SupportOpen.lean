@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.Grading
-import algebraic_geometry.cycle_class.geometric.SmoothStratum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
+import AlgebraicGeometry.CycleClass.Geometric.SmoothStratum
 
 /-! # Support Open -/
 

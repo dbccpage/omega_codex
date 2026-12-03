@@ -1,4 +1,4 @@
-import representation_theory.saxl.PathContraction
+import RepresentationTheory.Saxl.PathContraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.DipoleRemove
+import Geometry.HyperbolicGroups.DipoleRemove
 
 namespace OAI
 

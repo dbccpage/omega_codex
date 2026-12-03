@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.PowerSeriesSplitLeading
-import combinatorics.chromatic.walls.CompletedPureComparison
+import Combinatorics.Chromatic.GradedAlgebra.PowerSeriesSplitLeading
+import Combinatorics.Chromatic.Walls.CompletedPureComparison
 
 namespace OAI
 

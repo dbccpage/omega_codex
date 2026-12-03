@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeRouteInverse
-import computability.border_vnp.RoutingISASignedPrepAllBroadcasts
+import Computability.BorderVNP.DiagonalNativeRouteInverse
+import Computability.BorderVNP.RoutingISASignedPrepAllBroadcasts
 
 /-! # Recovering the complete preparation at the physical admissible broadcast -/
 

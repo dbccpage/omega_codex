@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealEquivalence
-import algebraic_geometry.hilbert_scheme.presentations.projective.Saturation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Saturation
 
 /-! # Ideal Order -/
 

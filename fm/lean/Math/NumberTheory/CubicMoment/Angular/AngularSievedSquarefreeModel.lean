@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularSievedFullModel
-import number_theory.cubic_moment.angular.AngularCubeMassLogSaving
+import NumberTheory.CubicMoment.Angular.AngularSievedFullModel
+import NumberTheory.CubicMoment.Angular.AngularCubeMassLogSaving
 
 namespace OAI
 

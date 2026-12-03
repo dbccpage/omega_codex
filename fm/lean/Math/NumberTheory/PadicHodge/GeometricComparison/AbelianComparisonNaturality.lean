@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.AbelianGlobalFilteredComparisons
-import number_theory.padic_hodge.geometric_comparison.intrinsic.PullbackScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.Betti
-import number_theory.padic_hodge.geometric_comparison.de_rham.Functor
+import NumberTheory.PadicHodge.GeometricComparison.AbelianGlobalFilteredComparisons
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.PullbackScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Betti
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Functor
 
 /-! # Abelian Comparison Naturality -/
 

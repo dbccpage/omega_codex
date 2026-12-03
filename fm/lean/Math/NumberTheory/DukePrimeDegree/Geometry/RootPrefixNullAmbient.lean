@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixNullStationarity
-import number_theory.duke_prime_degree.entropy.RootPrefixAmbientFuture
-import number_theory.duke_prime_degree.geometry.RootPrefixStationaryImages
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixNullStationarity
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixAmbientFuture
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixStationaryImages
 
 namespace OAI
 

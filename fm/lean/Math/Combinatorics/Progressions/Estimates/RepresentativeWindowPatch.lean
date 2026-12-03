@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.QuantitativeMetricPartition
-import combinatorics.progressions.probability.IntervalDivisorProbability
-import combinatorics.progressions.sampling.CyclicInteriorScore
-import combinatorics.progressions.sampling.PositivePartitionScore
+import Combinatorics.Progressions.Geometry.QuantitativeMetricPartition
+import Combinatorics.Progressions.Probability.IntervalDivisorProbability
+import Combinatorics.Progressions.Sampling.CyclicInteriorScore
+import Combinatorics.Progressions.Sampling.PositivePartitionScore
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalControllerInputs
+import Computability.VPVNP.PairTraversalControllerInputs
 
 /-!
 # Locating the level of a popped traversal node

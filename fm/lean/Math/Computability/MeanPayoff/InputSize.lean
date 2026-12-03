@@ -1,4 +1,4 @@
-import computability.mean_payoff.RootBox
+import Computability.MeanPayoff.RootBox
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Function.Jacobian
-import geometry.nodal_sets.elliptic.RealCubeL2EmbeddingLemmas
+import Geometry.NodalSets.Elliptic.RealCubeL2EmbeddingLemmas
 
 namespace OAI
 

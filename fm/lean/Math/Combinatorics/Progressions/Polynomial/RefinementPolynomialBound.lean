@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.QuantitativeBohrBound
+import Combinatorics.Progressions.Fourier.QuantitativeBohrBound
 
 namespace OAI
 

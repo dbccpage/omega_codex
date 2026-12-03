@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.BoundedPolynomial
-import arithmetic_geometry.models.spreading_out.AlgebraicSpecialization
+import ArithmeticGeometry.Models.SpreadingOut.BoundedPolynomial
+import ArithmeticGeometry.Models.SpreadingOut.AlgebraicSpecialization
 
 /-! # Factorization Algebra -/
 

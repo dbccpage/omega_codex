@@ -1,5 +1,5 @@
-import algebra.formula_hitting.OrderBasis
-import algebra.formula_hitting.Minors
+import Algebra.FormulaHitting.OrderBasis
+import Algebra.FormulaHitting.Minors
 
 namespace OAI
 

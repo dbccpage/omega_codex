@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.BoundedSmooth
+import Probability.SKSupport.Foundations.BoundedSmooth
 
 namespace OAI
 

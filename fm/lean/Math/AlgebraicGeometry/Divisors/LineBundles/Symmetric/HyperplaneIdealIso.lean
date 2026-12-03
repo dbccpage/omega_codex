@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projective.LinearDivisorIdealIso
-import algebraic_geometry.divisors.line_bundles.symmetric.SplitHyperplane
-import algebraic_geometry.divisors.line_bundles.symmetric.DegreeOneCover
+import AlgebraicGeometry.Divisors.LineBundles.Projective.LinearDivisorIdealIso
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.SplitHyperplane
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.DegreeOneCover
 
 /-! # Hyperplane Ideal Iso -/
 

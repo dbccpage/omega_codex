@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.ConditionalMiddleNorm
-import probability.sk_gap.localization.ConditionalMiddleSize
+import Probability.SKGap.Matrix.ConditionalMiddleNorm
+import Probability.SKGap.Localization.ConditionalMiddleSize
 
 namespace OAI
 

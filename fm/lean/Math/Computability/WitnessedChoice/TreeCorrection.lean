@@ -1,4 +1,4 @@
-import computability.witnessed_choice.CycleTranslation
+import Computability.WitnessedChoice.CycleTranslation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticSourceEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.EvaluatedTestEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlignedReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticSourceEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.EvaluatedTestEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlignedReduction
 
 /-! # Special Equation -/
 

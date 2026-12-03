@@ -1,9 +1,9 @@
-import arithmetic_geometry.descent.cm_variety.CountableGroupMaps
-import arithmetic_geometry.descent.cm_variety.StandardModuli
-import algebraic_geometry.abelian_scheme.central_action.PolarizationEtale
-import algebraic_geometry.pel_moduli.integral_model.IsogenyComplementGeometry
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCancellation
-import algebraic_geometry.abelian_scheme.HomExtensionLocalRings
+import ArithmeticGeometry.Descent.CMVariety.CountableGroupMaps
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
+import AlgebraicGeometry.AbelianScheme.CentralAction.PolarizationEtale
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyComplementGeometry
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCancellation
+import AlgebraicGeometry.AbelianScheme.HomExtensionLocalRings
 
 /-! # Countable Polarization Maps -/
 

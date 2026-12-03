@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.ReducedLocalFiberTriviality
-import algebraic_geometry.picard.theta_construction.FieldFrameReflection
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.ReducedLocalFiberTriviality
+import AlgebraicGeometry.Picard.ThetaConstruction.FieldFrameReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Reduced Local Geometric Triviality -/

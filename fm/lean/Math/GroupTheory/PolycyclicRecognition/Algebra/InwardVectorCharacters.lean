@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CompactCharacterCertificates
-import group_theory.polycyclic_recognition.algebra.NegativeRayDescent
+import GroupTheory.PolycyclicRecognition.Analysis.CompactCharacterCertificates
+import GroupTheory.PolycyclicRecognition.Algebra.NegativeRayDescent
 import Mathlib.Topology.MetricSpace.ProperSpace
 import Mathlib.Analysis.InnerProductSpace.Continuous
 

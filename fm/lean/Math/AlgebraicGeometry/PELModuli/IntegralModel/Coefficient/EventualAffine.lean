@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.CoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.AffineComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.AffineComparison
 
 /-! # Eventual Affine -/
 

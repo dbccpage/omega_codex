@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.LineFrameBaseChange
-import number_theory.padic_hodge.integral_comparison.LinearHomBaseChange
-import number_theory.padic_hodge.integral_comparison.affine_principal.Hom
+import NumberTheory.PadicHodge.IntegralComparison.LineFrameBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.LinearHomBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Hom
 
 /-! # Line Frame -/
 

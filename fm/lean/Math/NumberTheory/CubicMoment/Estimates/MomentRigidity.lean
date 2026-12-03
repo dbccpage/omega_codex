@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MomentExponents
+import NumberTheory.CubicMoment.Estimates.MomentExponents
 
 namespace OAI
 

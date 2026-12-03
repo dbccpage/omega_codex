@@ -1,5 +1,5 @@
-import analysis.ode.smooth_flow.Superposition
-import analysis.ode.smooth_flow.FixedPoint
+import Analysis.ODE.SmoothFlow.Superposition
+import Analysis.ODE.SmoothFlow.FixedPoint
 import Mathlib.Analysis.ODE.ExistUnique
 
 noncomputable section

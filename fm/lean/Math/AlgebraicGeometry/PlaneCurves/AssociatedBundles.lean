@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.Forms
-import algebraic_geometry.plane_curves.RationalKernels
+import AlgebraicGeometry.PlaneCurves.Forms
+import AlgebraicGeometry.PlaneCurves.RationalKernels
 
 namespace OAI
 

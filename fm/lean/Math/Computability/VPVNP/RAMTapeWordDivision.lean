@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordSlice
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMTapeWordSlice
+import Computability.VPVNP.RAMProgram
 
 /-!
 # Restoring binary division on a word tape

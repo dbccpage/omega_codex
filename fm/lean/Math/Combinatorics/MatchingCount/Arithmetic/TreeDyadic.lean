@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.Related2
-import combinatorics.matching_count.complexity.TreeChoiceCosts
+import Combinatorics.MatchingCount.Graphs.Related2
+import Combinatorics.MatchingCount.Complexity.TreeChoiceCosts
 
 namespace OAI
 

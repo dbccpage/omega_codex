@@ -1,8 +1,8 @@
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentRecordedReservationRead
-import hierarchy.DescentRotorPeerIssue
-import hierarchy.DescentRotorHostMetadata
-import hierarchy.DescentPaddedFlowRoster
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentRecordedReservationRead
+import Hierarchy.DescentRotorPeerIssue
+import Hierarchy.DescentRotorHostMetadata
+import Hierarchy.DescentPaddedFlowRoster
 
 namespace OAI
 /-! # The six rotor reservation fields at a native, padded old-host row -/

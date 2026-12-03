@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenPrivateFunding
-import computability.border_vnp.DiagonalCalendarDeployment
+import Computability.BorderVNP.DiagonalFrozenPrivateFunding
+import Computability.BorderVNP.DiagonalCalendarDeployment
 
 /-! # Private source bounds on the selected signed calendar -/
 

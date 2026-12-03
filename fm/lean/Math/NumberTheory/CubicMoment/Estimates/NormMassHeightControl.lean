@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.UniformNormHeight
+import NumberTheory.CubicMoment.Estimates.UniformNormHeight
 
 namespace OAI
 

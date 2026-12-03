@@ -1,6 +1,6 @@
-import representation_theory.theta.PoissonAutomorphyNormalizationData
-import representation_theory.theta.DerivativeFactorizationAdelicLattice
-import representation_theory.theta.geometric.No
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Theta.DerivativeFactorizationAdelicLattice
+import RepresentationTheory.Theta.Geometric.No
 
 /-! # Linear Theta -/
 

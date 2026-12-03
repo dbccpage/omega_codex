@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.CuspMass
+import NumberTheory.PrimePackets.CuspMass
 
 namespace OAI
 

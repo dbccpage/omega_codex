@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.NormalResidues
+import Algebra.FiniteTensor.NormalResidues
 
 namespace OAI
 

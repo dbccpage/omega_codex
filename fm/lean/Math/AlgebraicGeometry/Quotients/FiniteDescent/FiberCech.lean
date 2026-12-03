@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.RingEquiv
-import algebraic_geometry.quotients.finite_descent.FiberScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.RingEquiv
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberScalar
 
 /-! # Fiber Cech -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineInitial
-import combinatorics.matching_count.complexity.OnlineScheduleCost
+import Combinatorics.MatchingCount.Algorithm.OnlineInitial
+import Combinatorics.MatchingCount.Complexity.OnlineScheduleCost
 
 namespace OAI
 

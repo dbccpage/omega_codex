@@ -1,6 +1,6 @@
-import hierarchy.DescentPreparedRotorInputs
-import hierarchy.DescentPreparedFallbackRanks
-import hierarchy.DescentContactSenderRead
+import Hierarchy.DescentPreparedRotorInputs
+import Hierarchy.DescentPreparedFallbackRanks
+import Hierarchy.DescentContactSenderRead
 
 namespace OAI
 /-! # Original sender operands at the attained reset root memory -/

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.CompleteFlow
-import geometry.nearby_lagrangian.ImplicitRoots
-import geometry.nearby_lagrangian.Superposition
+import Geometry.NearbyLagrangian.CompleteFlow
+import Geometry.NearbyLagrangian.ImplicitRoots
+import Geometry.NearbyLagrangian.Superposition
 
 namespace OAI
 

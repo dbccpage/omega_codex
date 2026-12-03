@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryActualBandOptimizer
-import combinatorics.edit_approximation.numerics.OptimizerBitEnvelope
+import Combinatorics.EditApproximation.Binary.BinaryActualBandOptimizer
+import Combinatorics.EditApproximation.Numerics.OptimizerBitEnvelope
 
 namespace OAI
 

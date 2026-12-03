@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PinBridge
+import MathematicalPhysics.Heisenberg.PinBridge
 
 namespace OAI
 

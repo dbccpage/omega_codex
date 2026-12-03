@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ReesRootQuotient
-import ring_theory.multiplicity.ReesRootThickeningEuler
+import RingTheory.Multiplicity.ReesRootQuotient
+import RingTheory.Multiplicity.ReesRootThickeningEuler
 
 namespace OAI
 

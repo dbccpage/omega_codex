@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseDeletion
-import combinatorics.k_median.reduction.CloseFromServing
+import Combinatorics.KMedian.Sparse.SparseDeletion
+import Combinatorics.KMedian.Reduction.CloseFromServing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RoundedComparison
-import combinatorics.edit_approximation.geometry.BalancedWidths
+import Combinatorics.EditApproximation.Geometry.RoundedComparison
+import Combinatorics.EditApproximation.Geometry.BalancedWidths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sat_computability.MaskDelay
+import Probability.SATComputability.MaskDelay
 
 namespace OAI
 

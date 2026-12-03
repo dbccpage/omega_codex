@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ProductCorrelations
+import NumberTheory.ShortEgyptian.ProductCorrelations
 
 namespace OAI
 

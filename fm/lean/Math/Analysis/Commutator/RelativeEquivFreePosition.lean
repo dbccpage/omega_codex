@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AbstractFreeCornerFromUnitary
-import analysis.commutator.AllUnitaryTests
-import analysis.commutator.ConstantSequenceClosedTransport
-import analysis.commutator.UnitaryEquivMoments
+import Analysis.Commutator.AbstractFreeCornerFromUnitary
+import Analysis.Commutator.AllUnitaryTests
+import Analysis.Commutator.ConstantSequenceClosedTransport
+import Analysis.Commutator.UnitaryEquivMoments
 
 namespace OAI
 

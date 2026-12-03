@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedFundedCursor
-import hierarchy.DescentResetOriginClass
-import hierarchy.DescentResetPrimitivePage
-import hierarchy.DescentPrimitiveBirthCases
+import Hierarchy.DescentReachedFundedCursor
+import Hierarchy.DescentResetOriginClass
+import Hierarchy.DescentResetPrimitivePage
+import Hierarchy.DescentPrimitiveBirthCases
 
 namespace OAI
 /-! # Actual funded admission of every new relay and bank node at its installed ordinal -/

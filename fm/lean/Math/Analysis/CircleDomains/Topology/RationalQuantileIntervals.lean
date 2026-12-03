@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.AtomlessQuantiles
+import Analysis.CircleDomains.Selection.AtomlessQuantiles
 import Mathlib.MeasureTheory.Measure.Regular
 
 namespace OAI

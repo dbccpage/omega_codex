@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.FaithfulLinePullback
-import arithmetic_geometry.ordinary_locus.openness.ModulePullbackOpen
+import AlgebraicGeometry.Isogenies.NeighborCounting.FaithfulLinePullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModulePullbackOpen
 
 /-! # Faithful Pullback Unit -/
 

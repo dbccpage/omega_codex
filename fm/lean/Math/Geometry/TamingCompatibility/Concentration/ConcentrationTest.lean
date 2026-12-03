@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.currents.PlaneFirstVariation
-import geometry.taming_compatibility.differential_forms.PlaneTestCoefficient
-import geometry.taming_compatibility.differential_forms.CutGradientBound
+import Geometry.TamingCompatibility.Currents.PlaneFirstVariation
+import Geometry.TamingCompatibility.DifferentialForms.PlaneTestCoefficient
+import Geometry.TamingCompatibility.DifferentialForms.CutGradientBound
 
 namespace OAI
 

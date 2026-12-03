@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianRieszScaling
+import MeasureTheory.Falconer.Slicing.GaussianRieszScaling
 
 namespace OAI
 

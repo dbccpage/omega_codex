@@ -1,11 +1,11 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.dynamics.RecursivePatchStepBudget
-import combinatorics.progressions.lattices.AffineLiftInsertion
-import combinatorics.progressions.lattices.AffineResidualRecovery
-import combinatorics.progressions.linear.BufferedKernelFamily
-import combinatorics.progressions.polynomial.PolynomialPatchRankPadding
-import combinatorics.progressions.sampling.BufferedScalarScoreBound
-import combinatorics.progressions.sampling.BufferedScoreDiscount
+import Combinatorics.Progressions.Dynamics.RecursivePatchStepBudget
+import Combinatorics.Progressions.Lattices.AffineLiftInsertion
+import Combinatorics.Progressions.Lattices.AffineResidualRecovery
+import Combinatorics.Progressions.Linear.BufferedKernelFamily
+import Combinatorics.Progressions.Polynomial.PolynomialPatchRankPadding
+import Combinatorics.Progressions.Sampling.BufferedScalarScoreBound
+import Combinatorics.Progressions.Sampling.BufferedScoreDiscount
 
 namespace OAI
 

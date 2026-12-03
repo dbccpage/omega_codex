@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSheetRoom
-import hierarchy.DescentNamedFrontDimensions
-import hierarchy.DescentScheduledContactRoom
+import Hierarchy.DescentNamedSheetRoom
+import Hierarchy.DescentNamedFrontDimensions
+import Hierarchy.DescentScheduledContactRoom
 
 namespace OAI
 /-! # The original public schedules pay the full contact, peer and private-mask address ranges -/

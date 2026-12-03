@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.InverseLimitExact
+import AlgebraicGeometry.Crystalline.Cohomology.PD.InverseLimitExact
 
 /-! # PD Inverse Limit Exact -/
 

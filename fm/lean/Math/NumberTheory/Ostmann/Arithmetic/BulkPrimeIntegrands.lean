@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkIntegrands
-import number_theory.ostmann.construction.PrimeLogCellMeasure
+import NumberTheory.Ostmann.Arithmetic.BulkIntegrands
+import NumberTheory.Ostmann.Construction.PrimeLogCellMeasure
 
 namespace OAI
 

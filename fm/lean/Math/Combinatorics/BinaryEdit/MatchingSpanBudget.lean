@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.BlockPairCount
+import Combinatorics.BinaryEdit.BlockPairCount
 
 namespace OAI
 

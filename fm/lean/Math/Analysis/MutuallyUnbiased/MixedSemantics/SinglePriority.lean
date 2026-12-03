@@ -1,19 +1,19 @@
-import analysis.mutually_unbiased.mixed_semantics.GroupedColumns
-import analysis.mutually_unbiased.mixed_semantics.Nodes6
-import analysis.mutually_unbiased.mixed_semantics.Nodes7
-import analysis.mutually_unbiased.mixed_semantics.SingleRules
-import analysis.mutually_unbiased.pair_semantics.Canonical123
-import analysis.mutually_unbiased.pair_semantics.Canonical128
-import analysis.mutually_unbiased.pair_semantics.Canonical160
-import analysis.mutually_unbiased.pair_semantics.Canonical161
-import analysis.mutually_unbiased.pair_semantics.Canonical162
-import analysis.mutually_unbiased.pair_semantics.Canonical240
-import analysis.mutually_unbiased.pair_semantics.Canonical249
-import analysis.mutually_unbiased.pair_semantics.Canonical25
-import analysis.mutually_unbiased.pair_semantics.Canonical28
-import analysis.mutually_unbiased.pair_semantics.Canonical281
-import analysis.mutually_unbiased.pair_semantics.Sound0
-import analysis.mutually_unbiased.pair_semantics.Sound3
+import Analysis.MutuallyUnbiased.MixedSemantics.GroupedColumns
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes6
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes7
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleRules
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical123
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical128
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical160
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical161
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical162
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical240
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical249
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical25
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical28
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical281
+import Analysis.MutuallyUnbiased.PairSemantics.Sound0
+import Analysis.MutuallyUnbiased.PairSemantics.Sound3
 
 namespace OAI
 

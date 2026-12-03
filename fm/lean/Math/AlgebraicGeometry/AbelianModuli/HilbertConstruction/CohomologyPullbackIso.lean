@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardCohomologyFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionAdjunction
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardCohomologyFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionAdjunction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
 
 /-! # Cohomology Pullback Iso -/
 

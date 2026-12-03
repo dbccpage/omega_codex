@@ -1,5 +1,5 @@
-import hierarchy.DescentArgumentRowVolume
-import hierarchy.DescentOrdinarySharedLedger
+import Hierarchy.DescentArgumentRowVolume
+import Hierarchy.DescentOrdinarySharedLedger
 
 namespace OAI
 /-! # Amortizing a full registered ordinary argument calendar at the original number of input sites -/

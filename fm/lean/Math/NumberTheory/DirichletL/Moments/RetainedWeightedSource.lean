@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.OriginalReflectionApproximation
-import number_theory.dirichlet_l.moments.ReflectedNormalization
-import number_theory.dirichlet_l.moments.ReflectionWeightedEnergy
+import NumberTheory.DirichletL.Moments.OriginalReflectionApproximation
+import NumberTheory.DirichletL.Moments.ReflectedNormalization
+import NumberTheory.DirichletL.Moments.ReflectionWeightedEnergy
 
 namespace OAI
 

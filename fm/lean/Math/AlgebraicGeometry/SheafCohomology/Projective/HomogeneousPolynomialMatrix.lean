@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.IntegerPolynomialGrading
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedPolynomialModules
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerPolynomialGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedPolynomialModules
 
 /-! # Homogeneous Polynomial Matrix -/
 

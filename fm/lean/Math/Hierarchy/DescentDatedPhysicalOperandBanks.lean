@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResolvedOrdinary
-import hierarchy.DescentDatedOperandBanks
+import Hierarchy.DescentDatedResolvedOrdinary
+import Hierarchy.DescentDatedOperandBanks
 
 namespace OAI
 /-! # The public ordinary receiver at the actual seven-field vector allocator -/

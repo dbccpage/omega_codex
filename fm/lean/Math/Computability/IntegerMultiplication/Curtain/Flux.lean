@@ -1,4 +1,4 @@
-import computability.integer_multiplication.curtain.Lace
+import Computability.IntegerMultiplication.Curtain.Lace
 
 namespace OAI
 namespace Computability

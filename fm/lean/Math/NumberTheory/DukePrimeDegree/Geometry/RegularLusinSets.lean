@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.LeafRegularSet
-import number_theory.duke_prime_degree.geometry.LeafLusinGoodSet
+import NumberTheory.DukePrimeDegree.Geometry.LeafRegularSet
+import NumberTheory.DukePrimeDegree.Geometry.LeafLusinGoodSet
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramRow
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramInitializeLift
-import algorithms.subexponential_sat.sqrt_log.LayoutSourcePlanLookupFound
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramZero
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramRow
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramInitializeLift
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourcePlanLookupFound
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramZero
 
 namespace OAI.Algorithms
 

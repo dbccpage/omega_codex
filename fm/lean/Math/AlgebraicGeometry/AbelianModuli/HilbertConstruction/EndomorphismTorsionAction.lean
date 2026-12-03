@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismPointAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismPointAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismScalars
 
 /-! # Endomorphism Torsion Action -/
 

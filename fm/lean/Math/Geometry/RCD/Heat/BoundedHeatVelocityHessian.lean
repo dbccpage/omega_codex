@@ -1,5 +1,5 @@
-import geometry.rcd.heat.BoundedHeatLogarithmicHessian
-import geometry.rcd.sobolev.HessianScaledVelocity
+import Geometry.RCD.Heat.BoundedHeatLogarithmicHessian
+import Geometry.RCD.Sobolev.HessianScaledVelocity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.CouplingAffine
-import probability.perceptron.variational.ContactFatou
+import Probability.Perceptron.Variational.CouplingAffine
+import Probability.Perceptron.Variational.ContactFatou
 
 namespace OAI
 

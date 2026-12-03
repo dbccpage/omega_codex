@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.assembly.reset.ports.Eval
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.batch_descent.phase.ResetRate
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.mixer.Apply
-import linear_algebra.matrix_exponent.batch_descent.Plan
-import linear_algebra.matrix_exponent.batch_descent.beat.Rule
-import linear_algebra.matrix_exponent.batch_descent.beat.HeaderCost
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Phase.ResetRate
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.Mixer.Apply
+import LinearAlgebra.MatrixExponent.BatchDescent.Plan
+import LinearAlgebra.MatrixExponent.BatchDescent.Beat.Rule
+import LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
 
 /-! # The common template and label capacity for a reset -/
 

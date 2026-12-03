@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ZeroPicardKernelExactness
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.Map
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.Image
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ZeroPicardKernelExactness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.Map
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.Image
 
 /-! # Char Zero Picard Image -/
 

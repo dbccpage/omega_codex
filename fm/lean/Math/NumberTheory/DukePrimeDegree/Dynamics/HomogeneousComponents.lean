@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.HaarFromHomogeneousComponent
+import NumberTheory.DukePrimeDegree.Dynamics.HaarFromHomogeneousComponent
 import Mathlib.MeasureTheory.Measure.GiryMonad
 
 namespace OAI

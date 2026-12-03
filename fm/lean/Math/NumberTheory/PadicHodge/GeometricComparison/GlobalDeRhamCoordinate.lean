@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineCechCoordinateUnit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.TruncatedSections
-import number_theory.padic_hodge.geometric_comparison.affine.BaseChangeCover
-import number_theory.padic_hodge.geometric_comparison.ScalarEquivTransportNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Coordinate
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarTotal
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineCechCoordinateUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.TruncatedSections
+import NumberTheory.PadicHodge.GeometricComparison.Affine.BaseChangeCover
+import NumberTheory.PadicHodge.GeometricComparison.ScalarEquivTransportNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Coordinate
 
 /-! # Global De Rham Coordinate -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularTripleHessian
-import geometry.rcd.sobolev.HessianActionCoreIntegral
+import Geometry.RCD.Coordinates.RegularTripleHessian
+import Geometry.RCD.Sobolev.HessianActionCoreIntegral
 
 namespace OAI
 

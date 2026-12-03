@@ -1,4 +1,4 @@
-import computability.scheduling.CostBounds
+import Computability.Scheduling.CostBounds
 
 namespace OAI
 

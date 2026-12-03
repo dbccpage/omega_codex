@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.CharacterProjectors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.CharacterProjectors
 
 /-! # Character Projection Range -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.radial.RadialFailureMass
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Radial.RadialFailureMass
 
 namespace OAI
 

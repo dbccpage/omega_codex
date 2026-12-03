@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.ShellGridScales
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ShellGridScales
 
 namespace OAI
 

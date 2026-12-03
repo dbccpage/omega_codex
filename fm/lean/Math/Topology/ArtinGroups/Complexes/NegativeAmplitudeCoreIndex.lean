@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.CotestPlacement
-import topology.artin_groups.complexes.ActedIndex
+import Topology.ArtinGroups.Quivers.CotestPlacement
+import Topology.ArtinGroups.Complexes.ActedIndex
 
 namespace OAI
 

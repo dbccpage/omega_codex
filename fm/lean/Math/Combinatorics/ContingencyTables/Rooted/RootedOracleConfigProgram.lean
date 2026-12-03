@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.RootedLabelWeightProgram
-import combinatorics.contingency_tables.counting.CountingOracleScheduleProgram
-import combinatorics.contingency_tables.machines.ScalarScheduleProgram
-import combinatorics.contingency_tables.dense.DenseWordProgram
+import Combinatorics.ContingencyTables.Rooted.RootedLabelWeightProgram
+import Combinatorics.ContingencyTables.Counting.CountingOracleScheduleProgram
+import Combinatorics.ContingencyTables.Machines.ScalarScheduleProgram
+import Combinatorics.ContingencyTables.Dense.DenseWordProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.ProfileDetectionLimit
-import combinatorics.balanced_ryser.profiles.ProfileEmpiricalSupport
+import Combinatorics.BalancedRyser.Profiles.ProfileDetectionLimit
+import Combinatorics.BalancedRyser.Profiles.ProfileEmpiricalSupport
 
 namespace OAI
 

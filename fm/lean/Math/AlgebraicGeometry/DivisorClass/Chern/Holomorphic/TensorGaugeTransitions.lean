@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.RepresentativeAddition
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RepresentativeAddition
 
 /-! # Tensor Gauge Transitions -/
 

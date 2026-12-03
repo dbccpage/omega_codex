@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SpectatorBulkComparison
-import number_theory.ostmann.characters.NormalizedMixedFourier
+import NumberTheory.Ostmann.Construction.SpectatorBulkComparison
+import NumberTheory.Ostmann.Characters.NormalizedMixedFourier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.ScaledPlanYoung
+import Geometry.WeakHessian.Transport.ScaledPlanYoung
 
 namespace OAI
 

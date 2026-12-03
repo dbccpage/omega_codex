@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeSkeleton
-import algebra.auslander_reiten.complete.ProjectiveCompleteResolution
+import Algebra.AuslanderReiten.Cones.TwoConeSkeleton
+import Algebra.AuslanderReiten.Complete.ProjectiveCompleteResolution
 
 namespace OAI
 

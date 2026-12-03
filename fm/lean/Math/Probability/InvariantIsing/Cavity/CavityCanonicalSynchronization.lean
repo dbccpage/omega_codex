@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCanonicalLabels
-import probability.invariant_ising.spectral.SpectralCanonicalIdentification
+import Probability.InvariantIsing.Cavity.CavityCanonicalLabels
+import Probability.InvariantIsing.Spectral.SpectralCanonicalIdentification
 
 namespace OAI
 

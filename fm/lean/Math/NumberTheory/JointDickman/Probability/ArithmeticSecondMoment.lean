@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ArithmeticMomentDecay
-import number_theory.joint_dickman.counting.RealPeriodicMoments
+import NumberTheory.JointDickman.Probability.ArithmeticMomentDecay
+import NumberTheory.JointDickman.Counting.RealPeriodicMoments
 
 namespace OAI
 

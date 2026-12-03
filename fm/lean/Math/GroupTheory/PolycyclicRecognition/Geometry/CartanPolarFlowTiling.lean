@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarProbeTemplates
-import group_theory.polycyclic_recognition.geometry.SequenceConeIdealFlowTiling
-import group_theory.polycyclic_recognition.geometry.ConeIdealFlowConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarProbeTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceConeIdealFlowTiling
+import GroupTheory.PolycyclicRecognition.Geometry.ConeIdealFlowConjugation
 
 namespace OAI
 

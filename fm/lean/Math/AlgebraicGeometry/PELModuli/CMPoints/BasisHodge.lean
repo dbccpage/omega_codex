@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.EmbeddedBasis
-import algebraic_geometry.pel_moduli.cm_points.PeriodCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.EmbeddedBasis
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodCoordinates
 
 /-! # Basis Hodge -/
 

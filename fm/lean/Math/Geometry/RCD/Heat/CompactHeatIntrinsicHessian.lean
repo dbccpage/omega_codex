@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatHessianL1Limit
-import geometry.rcd.sobolev.CanonicalHessianApproximation
+import Geometry.RCD.Heat.CompactHeatHessianL1Limit
+import Geometry.RCD.Sobolev.CanonicalHessianApproximation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.unitary.Basic
-import analysis.matrix.TensorMoment
+import RepresentationTheory.Unitary.Basic
+import Analysis.Matrix.TensorMoment
 
 namespace OAI
 

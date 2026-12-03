@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.DyadicMeasure
+import MeasureTheory.Falconer.Measures.DyadicMeasure
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.Data.Finset.Union
 

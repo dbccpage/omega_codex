@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileChildHeader
-import computability.near_square_root.KernelEffectiveFamilyTally
-import computability.near_square_root.KernelEffectiveFamilyProduct
-import computability.near_square_root.ScheduleRegisterSelect
+import Computability.NearSquareRoot.PhysicalWalshCompileChildHeader
+import Computability.NearSquareRoot.KernelEffectiveFamilyTally
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.ScheduleRegisterSelect
 
 /-! # Effective source specialization of the recursive descriptor command -/
 

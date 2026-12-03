@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Inclusion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Descent
-import algebraic_geometry.picard.poincare_bundle.Epi
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Inclusion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Descent
+import AlgebraicGeometry.Picard.PoincareBundle.Epi
 
 /-! # Isogeny Complement -/
 

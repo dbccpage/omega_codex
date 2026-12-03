@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.games.Recovery
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.Games.Recovery
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic
 

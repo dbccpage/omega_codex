@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryRational
+import Combinatorics.KMedian.Binary.BinaryRational
 
 namespace OAI
 

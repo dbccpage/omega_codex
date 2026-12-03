@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.excision.PureStateCarrier
-import analysis.jiang_su.c_star_algebras.StateCoefficientApproximation
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Excision.PureStateCarrier
+import Analysis.JiangSu.CStarAlgebras.StateCoefficientApproximation
 
 namespace OAI
 

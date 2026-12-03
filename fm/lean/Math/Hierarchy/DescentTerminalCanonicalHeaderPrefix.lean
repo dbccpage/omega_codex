@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalNeighborSlots
-import hierarchy.DescentTerminalPublicWidthTape
+import Hierarchy.DescentTerminalNeighborSlots
+import Hierarchy.DescentTerminalPublicWidthTape
 
 namespace OAI
 /-! # The source header offset for either endpoint is the original canonical prefix -/

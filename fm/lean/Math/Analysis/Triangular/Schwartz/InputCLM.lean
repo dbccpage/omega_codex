@@ -1,4 +1,4 @@
-import analysis.triangular.schwartz.SpectralCLM
+import Analysis.Triangular.Schwartz.SpectralCLM
 
 namespace OAI
 

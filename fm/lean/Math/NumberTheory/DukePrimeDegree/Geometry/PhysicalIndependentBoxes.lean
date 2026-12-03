@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.ConditionalRectangleProducts
-import number_theory.duke_prime_degree.geometry.PhysicalRootEmbeddings
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalRectangleProducts
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalRootEmbeddings
 
 namespace OAI
 

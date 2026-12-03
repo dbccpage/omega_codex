@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.ZeroObjective
-import combinatorics.k_median_recovery.branching.CompletionIndex
-import combinatorics.k_median_recovery.sampling.ProbabilityCompEquiv
+import Combinatorics.KMedianRecovery.Recovery.ZeroObjective
+import Combinatorics.KMedianRecovery.Branching.CompletionIndex
+import Combinatorics.KMedianRecovery.Sampling.ProbabilityCompEquiv
 
 namespace OAI
 

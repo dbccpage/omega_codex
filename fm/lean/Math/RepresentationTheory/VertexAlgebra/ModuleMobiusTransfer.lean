@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleMobiusEstimates
-import representation_theory.vertex_algebra.ModuleRoughEnergy
+import RepresentationTheory.VertexAlgebra.ModuleMobiusEstimates
+import RepresentationTheory.VertexAlgebra.ModuleRoughEnergy
 
 namespace OAI
 

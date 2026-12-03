@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkJobPrepared
-import computability.vpvnp.PairShrinkRoleMapWitness
+import Computability.VPVNP.PairShrinkJobPrepared
+import Computability.VPVNP.PairShrinkRoleMapWitness
 
 /-!
 # The native shrinking party and its selected kernel witness

@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPacking
+import ThreeFlat.Diagonal.CompressorPacking
 import Mathlib.Data.Nat.Log
 
 namespace OAI

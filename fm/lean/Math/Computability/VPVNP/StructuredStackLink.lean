@@ -1,4 +1,4 @@
-import computability.vpvnp.StructuredStacks
+import Computability.VPVNP.StructuredStacks
 
 /-! # Executing a structured routine inside its caller
 

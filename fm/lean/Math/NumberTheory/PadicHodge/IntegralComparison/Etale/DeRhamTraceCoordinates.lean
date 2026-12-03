@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.DeRhamTraceNaturality
-import number_theory.padic_hodge.integral_comparison.etale.FormScalarExtension
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DeRhamTraceNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormScalarExtension
 
 /-! # De Rham Trace Coordinates -/
 

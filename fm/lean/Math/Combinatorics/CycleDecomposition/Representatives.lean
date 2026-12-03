@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.EdgeSplitting
+import Combinatorics.CycleDecomposition.EdgeSplitting
 
 namespace OAI
 

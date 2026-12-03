@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryOriginReshape
+import Hierarchy.DescentOrdinaryOriginReshape
 
 namespace OAI
 /-! # Physical cost and last address of the ordinary-origin transpose -/

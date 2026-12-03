@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.SchrodingerPairing
+import RepresentationTheory.Weil.AdelicSplitting.SchrodingerPairing
 
 /-! # Corrected Generator Kernels -/
 

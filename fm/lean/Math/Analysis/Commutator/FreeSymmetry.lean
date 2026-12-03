@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.EndpointGNS2
-import analysis.commutator.EndpointRankOne
+import Analysis.Commutator.EndpointGNS2
+import Analysis.Commutator.EndpointRankOne
 
 namespace OAI
 

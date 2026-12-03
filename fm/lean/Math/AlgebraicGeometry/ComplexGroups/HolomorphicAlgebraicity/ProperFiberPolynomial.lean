@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialProducts
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FiberCardinality
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialProducts
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FiberCardinality
 
 /-! # Proper Fiber Polynomial -/
 

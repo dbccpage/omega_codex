@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshHookSite
-import computability.vpvnp.PairRefreshTraversalExact
-import computability.vpvnp.PairRefreshHookPacketFrame
+import Computability.VPVNP.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshTraversalExact
+import Computability.VPVNP.PairRefreshHookPacketFrame
 
 /-!
 # Exact native action of one selected refresh row

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphNormalization
-import measure_theory.falconer.recursion.BranchExponentAlgebra
+import MeasureTheory.Falconer.Graphs.GraphNormalization
+import MeasureTheory.Falconer.Recursion.BranchExponentAlgebra
 
 namespace OAI
 

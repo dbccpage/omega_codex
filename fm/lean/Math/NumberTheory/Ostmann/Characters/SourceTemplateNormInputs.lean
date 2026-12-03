@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SourceTemplateCharacterLaw
-import number_theory.ostmann.characters.SourceTemplateShells
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceScheduledData
-import number_theory.ostmann.characters.TemplateChosenPrime
+import NumberTheory.Ostmann.Characters.SourceTemplateCharacterLaw
+import NumberTheory.Ostmann.Characters.SourceTemplateShells
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceScheduledData
+import NumberTheory.Ostmann.Characters.TemplateChosenPrime
 
 namespace OAI
 

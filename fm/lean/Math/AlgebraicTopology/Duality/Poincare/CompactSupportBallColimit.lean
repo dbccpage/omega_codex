@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.CompactBallExhaustion
-import algebraic_topology.duality.poincare.CompactSupportCofinal
+import AlgebraicTopology.Duality.Poincare.CompactBallExhaustion
+import AlgebraicTopology.Duality.Poincare.CompactSupportCofinal
 
 /-! # Compact Support Ball Colimit -/
 

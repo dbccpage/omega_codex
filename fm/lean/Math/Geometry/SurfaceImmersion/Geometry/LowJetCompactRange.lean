@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LowJetPrefixBounds
+import Geometry.SurfaceImmersion.Geometry.LowJetPrefixBounds
 
 namespace OAI
 

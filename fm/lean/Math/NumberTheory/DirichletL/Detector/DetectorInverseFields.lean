@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.DetectorInverseRawField
-import number_theory.dirichlet_l.detector.DetectorInverseMarkedField
+import NumberTheory.DirichletL.Detector.DetectorInverseRawField
+import NumberTheory.DirichletL.Detector.DetectorInverseMarkedField
 
 namespace OAI
 

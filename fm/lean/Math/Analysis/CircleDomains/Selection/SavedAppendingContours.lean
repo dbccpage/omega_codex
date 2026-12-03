@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AppendingPairData
-import analysis.circle_domains.modulus.StableBarrierContours
+import Analysis.CircleDomains.Selection.AppendingPairData
+import Analysis.CircleDomains.Modulus.StableBarrierContours
 
 namespace OAI
 

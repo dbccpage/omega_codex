@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleSharpMajorant
-import representation_theory.vertex_algebra.ModuleMobiusTransfer
+import RepresentationTheory.VertexAlgebra.ModuleSharpMajorant
+import RepresentationTheory.VertexAlgebra.ModuleMobiusTransfer
 
 namespace OAI
 

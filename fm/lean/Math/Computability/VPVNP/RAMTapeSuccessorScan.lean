@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSuccessorFormat
-import computability.vpvnp.RAMTapeSuccessorTagPreserve
-import computability.vpvnp.RAMTapeStackLift
+import Computability.VPVNP.RAMTapeSuccessorFormat
+import Computability.VPVNP.RAMTapeSuccessorTagPreserve
+import Computability.VPVNP.RAMTapeStackLift
 
 /-!
 # The eight-word tag pass of a successor validator

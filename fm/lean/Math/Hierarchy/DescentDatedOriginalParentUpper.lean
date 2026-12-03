@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedOriginalParentPaths
-import hierarchy.DescentDatedOriginalParentMass
-import hierarchy.DescentOrdinaryParallelSide
-import hierarchy.DescentOrdinaryParentGroups
-import hierarchy.DescentDatedOriginalParentRecord
+import Hierarchy.DescentDatedOriginalParentPaths
+import Hierarchy.DescentDatedOriginalParentMass
+import Hierarchy.DescentOrdinaryParallelSide
+import Hierarchy.DescentOrdinaryParentGroups
+import Hierarchy.DescentDatedOriginalParentRecord
 
 namespace OAI
 /-! # Two forward ranks in the true previous donor chart determine chronological orientation -/

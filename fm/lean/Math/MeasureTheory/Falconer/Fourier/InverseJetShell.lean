@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.InverseJetCoefficient
-import measure_theory.falconer.fourier.InverseJetIntegration
-import measure_theory.falconer.fourier.JetStateBudgetOrder
+import MeasureTheory.Falconer.Fourier.InverseJetCoefficient
+import MeasureTheory.Falconer.Fourier.InverseJetIntegration
+import MeasureTheory.Falconer.Fourier.JetStateBudgetOrder
 
 namespace OAI
 

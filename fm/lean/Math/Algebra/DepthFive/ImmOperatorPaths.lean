@@ -1,6 +1,6 @@
-import algebra.depth_five.Basic
-import algebra.depth_five.MatrixPaths
-import algebra.depth_five.MixedOperator
+import Algebra.DepthFive.Basic
+import Algebra.DepthFive.MatrixPaths
+import Algebra.DepthFive.MixedOperator
 
 namespace OAI
 

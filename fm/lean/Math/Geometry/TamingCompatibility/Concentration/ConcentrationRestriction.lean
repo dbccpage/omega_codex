@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ActivationSaturationBounds
-import geometry.taming_compatibility.currents.CutoffEquation
-import geometry.taming_compatibility.differential_forms.SummableRestriction
+import Geometry.TamingCompatibility.Concentration.ActivationSaturationBounds
+import Geometry.TamingCompatibility.Currents.CutoffEquation
+import Geometry.TamingCompatibility.DifferentialForms.SummableRestriction
 
 namespace OAI
 

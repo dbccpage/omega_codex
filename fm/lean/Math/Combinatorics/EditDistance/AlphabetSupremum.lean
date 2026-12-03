@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.DistortionMonotonicity
+import Combinatorics.EditDistance.DistortionMonotonicity
 
 namespace OAI
 

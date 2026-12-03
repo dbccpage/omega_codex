@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.BinaryRestoreFrame
-import optimization.linear_programming.compression.BinaryUnpackHeader
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.BinaryRestoreFrame
+import Optimization.LinearProgramming.Compression.BinaryUnpackHeader
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 namespace OAI
 namespace Optimization

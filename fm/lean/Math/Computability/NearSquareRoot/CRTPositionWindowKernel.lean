@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionWindowRow
-import computability.near_square_root.CRTPositionRawRows
+import Computability.NearSquareRoot.CRTPositionWindowRow
+import Computability.NearSquareRoot.CRTPositionRawRows
 
 /-! # A linear-space middle-field permutation from its physical table -/
 

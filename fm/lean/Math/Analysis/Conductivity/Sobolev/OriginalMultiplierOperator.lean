@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.OriginalSmoothMultiplier
+import Analysis.Conductivity.Sobolev.OriginalSmoothMultiplier
 
 namespace OAI
 

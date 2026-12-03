@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SieveCRT
-import number_theory.two_point.bounds.FiniteAverages
+import NumberTheory.TwoPoint.Bounds.SieveCRT
+import NumberTheory.TwoPoint.Bounds.FiniteAverages
 
 namespace OAI
 

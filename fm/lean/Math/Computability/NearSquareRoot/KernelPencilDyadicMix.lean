@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPencilDescent
-import computability.near_square_root.KernelPassMatrixTable
+import Computability.NearSquareRoot.KernelPencilDescent
+import Computability.NearSquareRoot.KernelPassMatrixTable
 
 /-! # Physical row numbers and dyadic coefficients for a binary pencil
 

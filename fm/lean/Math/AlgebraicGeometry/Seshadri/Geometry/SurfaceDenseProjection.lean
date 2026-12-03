@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SurfaceAffineCover
+import AlgebraicGeometry.Seshadri.Geometry.SurfaceAffineCover
 
 namespace OAI
 

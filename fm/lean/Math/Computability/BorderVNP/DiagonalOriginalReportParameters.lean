@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOriginalReportDelivery
+import Computability.BorderVNP.DiagonalOriginalReportDelivery
 
 /-! # Original description bytes in the receiver's local report layout -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CohomologyCoverModule
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CohomologyCoverModule
 
 /-! # Cohomology Cover Monomorphism -/
 

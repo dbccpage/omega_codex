@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.stable.CanonicalCosyzygy
+import Algebra.AuslanderReiten.Stable.CanonicalCosyzygy
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.RingTheory.TensorProduct.Finite

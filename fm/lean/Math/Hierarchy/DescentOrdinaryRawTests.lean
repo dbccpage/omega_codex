@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMetaRAM
+import Hierarchy.DescentOrdinaryMetaRAM
 
 namespace OAI
 /-! # Endpoint, live and width fields of the eleven-word parent key -/

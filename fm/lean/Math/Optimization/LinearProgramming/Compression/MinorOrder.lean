@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MinorIndex
+import Optimization.LinearProgramming.Compression.MinorIndex
 import Mathlib.Data.List.Lex
 import Mathlib.Data.Nat.Pairing
 

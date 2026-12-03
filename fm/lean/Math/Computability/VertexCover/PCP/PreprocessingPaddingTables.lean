@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.VertexPadding
+import Computability.VertexCover.PCP.VertexPadding
 
 namespace OAI
 

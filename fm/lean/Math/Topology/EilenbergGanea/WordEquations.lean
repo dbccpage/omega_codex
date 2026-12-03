@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.IntegralDegree
-import topology.eilenberg_ganea.UnitaryWords
+import Topology.EilenbergGanea.IntegralDegree
+import Topology.EilenbergGanea.UnitaryWords
 
 namespace OAI
 

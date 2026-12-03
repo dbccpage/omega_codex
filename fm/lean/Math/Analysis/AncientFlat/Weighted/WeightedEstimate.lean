@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.ReferenceEstimate
-import analysis.ancient_flat.regularity.NormalizedJets
-import analysis.ancient_flat.evolution.ScaledEquation
+import Analysis.AncientFlat.Regularity.ReferenceEstimate
+import Analysis.AncientFlat.Regularity.NormalizedJets
+import Analysis.AncientFlat.Evolution.ScaledEquation
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticAmplificationBounds
-import number_theory.joint_dickman.counting.PeriodicNonnegative
+import NumberTheory.JointDickman.Amplification.ArithmeticAmplificationBounds
+import NumberTheory.JointDickman.Counting.PeriodicNonnegative
 
 namespace OAI
 

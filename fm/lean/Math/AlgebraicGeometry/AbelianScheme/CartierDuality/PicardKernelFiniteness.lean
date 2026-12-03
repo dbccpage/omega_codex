@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.LineCharacterDetection
-import algebraic_geometry.picard.homomorphisms.GeometricKernel
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
-import algebraic_geometry.picard.homomorphisms.FiniteGroupMaps
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineCharacterDetection
+import AlgebraicGeometry.Picard.Homomorphisms.GeometricKernel
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGroupMaps
 
 /-! # Picard Kernel Finiteness -/
 

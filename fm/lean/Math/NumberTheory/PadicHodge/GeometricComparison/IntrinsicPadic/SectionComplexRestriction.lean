@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionBifunctor
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
 
 /-! # Section Complex Restriction -/
 

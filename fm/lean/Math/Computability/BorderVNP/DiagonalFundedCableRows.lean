@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFragmentCables
+import Computability.BorderVNP.DiagonalExternalFragmentCables
 
 /-! # Recorded cable rows at the original edge indices -/
 

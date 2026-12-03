@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.SimplexApproximation
+import Probability.GaussianInformation.Kernel.SimplexApproximation
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

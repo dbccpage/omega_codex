@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveOperatorStability
+import Geometry.SurfaceImmersion.Primitive.PrimitiveOperatorStability
 
 namespace OAI
 

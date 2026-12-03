@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.RelativeCopyNoiseFirst
-import combinatorics.triangle_removal.embeddings.FixedEndpointPairInjective
+import Combinatorics.TriangleRemoval.Process.RelativeCopyNoiseFirst
+import Combinatorics.TriangleRemoval.Embeddings.FixedEndpointPairInjective
 
 namespace OAI
 

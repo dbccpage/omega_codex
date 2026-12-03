@@ -1,4 +1,4 @@
-import analysis.character_criterion.RepresentedLabels
+import Analysis.CharacterCriterion.RepresentedLabels
 
 namespace OAI
 

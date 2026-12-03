@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.Model
+import NumberTheory.ShortEgyptian.Model
 
 namespace OAI
 

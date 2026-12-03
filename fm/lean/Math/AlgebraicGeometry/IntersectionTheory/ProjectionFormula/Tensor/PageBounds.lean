@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SecondPage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SecondPage
 import Mathlib.Data.Finset.Prod
 
 /-! # Page Bounds -/

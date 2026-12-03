@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.ContourHomotopy
-import analysis.crouzeix.MatrixContours
+import Analysis.Crouzeix.ContourHomotopy
+import Analysis.Crouzeix.MatrixContours
 
 namespace OAI
 

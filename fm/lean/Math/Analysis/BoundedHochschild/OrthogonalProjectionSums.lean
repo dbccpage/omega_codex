@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.ProjectionSequenceLimits
-import analysis.bounded_hochschild.ProjectionJoinComparison
+import Analysis.BoundedHochschild.ProjectionSequenceLimits
+import Analysis.BoundedHochschild.ProjectionJoinComparison
 
 namespace OAI
 

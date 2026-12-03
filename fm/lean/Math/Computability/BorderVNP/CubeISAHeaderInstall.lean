@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAHeaderInstallVolume
-import computability.border_vnp.CubeISAHeaderInstallWidth
-import computability.border_vnp.CubeISAHeaderInstallWriter
+import Computability.BorderVNP.CubeISAHeaderInstallVolume
+import Computability.BorderVNP.CubeISAHeaderInstallWidth
+import Computability.BorderVNP.CubeISAHeaderInstallWriter
 
 /-! # Native installation of the static cube header -/
 

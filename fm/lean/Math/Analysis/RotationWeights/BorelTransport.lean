@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Transport
+import Analysis.RotationWeights.Transport
 
 namespace OAI
 

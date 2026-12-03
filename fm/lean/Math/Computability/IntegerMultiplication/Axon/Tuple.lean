@@ -1,4 +1,4 @@
-import computability.integer_multiplication.axon.Factor
+import Computability.IntegerMultiplication.Axon.Factor
 
 namespace OAI
 namespace Computability

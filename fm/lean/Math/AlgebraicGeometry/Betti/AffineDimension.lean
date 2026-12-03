@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.DifferentialRankLocalization
+import AlgebraicGeometry.Foundations.Scheme.DifferentialRankLocalization
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Affine Dimension -/

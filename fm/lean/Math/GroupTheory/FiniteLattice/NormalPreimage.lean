@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_lattice.PerfectPreimage
+import GroupTheory.FiniteLattice.PerfectPreimage
 
 namespace OAI
 

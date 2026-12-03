@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanNeighborCompactProfiles
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborCompactProfiles
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 

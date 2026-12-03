@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.UniformReduction
+import Computability.DirectedFeedback.Games.UniformReduction
 
 namespace OAI
 

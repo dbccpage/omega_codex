@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.ProfileExistence
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileExistence
 import Mathlib.Topology.UniformSpace.UniformConvergence
 
 namespace OAI

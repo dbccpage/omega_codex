@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevLocalContinuousFlow
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevLocalContinuousFlow
 
 namespace OAI
 

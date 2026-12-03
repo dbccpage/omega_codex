@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TwistedRetainedMoment
-import number_theory.cubic_moment.estimates.PublishedPrimitiveHecke
+import NumberTheory.CubicMoment.Estimates.TwistedRetainedMoment
+import NumberTheory.CubicMoment.Estimates.PublishedPrimitiveHecke
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentFallbackOperandRead
-import hierarchy.DescentFallbackItemSelect
-import hierarchy.DescentFallbackMeasuredWindow
-import hierarchy.DescentResetTrunkPalette
-import hierarchy.DescentMeasuredOperandKey
-import hierarchy.DescentContactReceiver
+import Hierarchy.DescentFallbackOperandRead
+import Hierarchy.DescentFallbackItemSelect
+import Hierarchy.DescentFallbackMeasuredWindow
+import Hierarchy.DescentResetTrunkPalette
+import Hierarchy.DescentMeasuredOperandKey
+import Hierarchy.DescentContactReceiver
 
 namespace OAI
 /-! # Mixed receiver and flattened operand selection from the old signed fallback packet -/

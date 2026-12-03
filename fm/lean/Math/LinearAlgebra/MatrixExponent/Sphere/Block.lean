@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.sphere.private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.sphere.Seam
-import linear_algebra.matrix_exponent.sphere.Interpolation
+import LinearAlgebra.MatrixExponent.Sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Interpolation
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.Analysis.SpecialFunctions.Exp

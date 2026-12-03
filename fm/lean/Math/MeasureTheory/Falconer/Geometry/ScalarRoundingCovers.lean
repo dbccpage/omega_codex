@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarRounding
+import MeasureTheory.Falconer.Estimates.ScalarRounding
 
 namespace OAI
 

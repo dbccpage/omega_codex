@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ResidualEnumerationBounds
-import combinatorics.contingency_tables.transport.CacheBoxBounds
+import Combinatorics.ContingencyTables.Transport.ResidualEnumerationBounds
+import Combinatorics.ContingencyTables.Transport.CacheBoxBounds
 
 namespace OAI
 

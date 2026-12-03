@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedCanonicalLogLaw
-import probability.invariant_ising.cavity.CavityDiracAverage
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalLogLaw
+import Probability.InvariantIsing.Cavity.CavityDiracAverage
 
 namespace OAI
 

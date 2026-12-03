@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ReducedTwistedTranslationBudget
+import Combinatorics.Progressions.Dynamics.ReducedTwistedTranslationBudget
 
 namespace OAI
 

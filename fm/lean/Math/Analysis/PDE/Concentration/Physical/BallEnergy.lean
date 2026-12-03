@@ -1,6 +1,6 @@
-import analysis.pde.concentration.BallEnergy
-import analysis.pde.concentration.packet.Fiber
-import analysis.pde.dirichlet.PositiveDeterminant
+import Analysis.PDE.Concentration.BallEnergy
+import Analysis.PDE.Concentration.Packet.Fiber
+import Analysis.PDE.Dirichlet.PositiveDeterminant
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

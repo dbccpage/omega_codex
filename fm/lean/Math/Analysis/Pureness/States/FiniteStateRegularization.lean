@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.FiniteCuntzFullness
-import analysis.pureness.states.FiniteRegularizationProjections
+import Analysis.Pureness.Cuntz.FiniteCuntzFullness
+import Analysis.Pureness.States.FiniteRegularizationProjections
 
 namespace OAI
 noncomputable section

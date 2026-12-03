@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.PowersOperators
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.PowersOperators
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TransportedPrincipalData
-import number_theory.padic_hodge.integral_comparison.principal_source.IntrinsicRecovery
-import number_theory.padic_hodge.integral_comparison.principal.SameSupportIntrinsic
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TransportedPrincipalData
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.IntrinsicRecovery
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SameSupportIntrinsic
 
 /-! # Intrinsic Coordinates -/
 

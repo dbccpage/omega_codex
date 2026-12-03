@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentKernelCompletion
-import group_theory.polycyclic_recognition.lattices.NilpotentCyclicHomExtension
-import group_theory.polycyclic_recognition.lattices.IntegerSemidirectLattice
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentKernelCompletion
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentCyclicHomExtension
+import GroupTheory.PolycyclicRecognition.Lattices.IntegerSemidirectLattice
 
 namespace OAI
 

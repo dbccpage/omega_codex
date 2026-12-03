@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.witt.LiftedBasis
+import NumberTheory.PadicHodge.IntegralComparison.Witt.LiftedBasis
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Base Change Naturality -/

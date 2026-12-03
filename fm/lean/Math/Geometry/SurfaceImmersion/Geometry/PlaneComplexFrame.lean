@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.NormalPlaneFrame
+import Geometry.SurfaceImmersion.Geometry.NormalPlaneFrame
 
 namespace OAI
 

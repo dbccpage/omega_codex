@@ -1,6 +1,6 @@
-import geometry.rcd.transport.MidpointSupportVolume
-import geometry.rcd.transport.PointedMidpointBalls
-import geometry.rcd.coordinates.Proper
+import Geometry.RCD.Transport.MidpointSupportVolume
+import Geometry.RCD.Transport.PointedMidpointBalls
+import Geometry.RCD.Coordinates.Proper
 
 namespace OAI
 

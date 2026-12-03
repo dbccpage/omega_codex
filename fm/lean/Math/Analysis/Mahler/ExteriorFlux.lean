@@ -1,5 +1,5 @@
-import analysis.mahler.HomogeneousFlux
-import analysis.mahler.HolomorphicRegularity
+import Analysis.Mahler.HomogeneousFlux
+import Analysis.Mahler.HolomorphicRegularity
 import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 import Mathlib.Analysis.Calculus.ContDiff.RestrictScalars
 

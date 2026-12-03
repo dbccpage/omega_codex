@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CenteredConvexPhase
+import Geometry.SurfaceImmersion.Atlas.CenteredConvexPhase
 
 namespace OAI
 

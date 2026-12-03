@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.AxialBandFlux
-import analysis.circle_domains.rigidity.AxialLineIntegral
-import analysis.circle_domains.rigidity.AxialChordGeometry
+import Analysis.CircleDomains.Rigidity.AxialBandFlux
+import Analysis.CircleDomains.Rigidity.AxialLineIntegral
+import Analysis.CircleDomains.Rigidity.AxialChordGeometry
 
 namespace OAI
 

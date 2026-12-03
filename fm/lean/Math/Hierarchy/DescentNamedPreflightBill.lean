@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPreflightAt
-import hierarchy.DescentTerminalPreflightBill
+import Hierarchy.DescentNamedPreflightAt
+import Hierarchy.DescentTerminalPreflightBill
 
 namespace OAI
 /-! # Clock and physical name bill at the actual original terminal date -/

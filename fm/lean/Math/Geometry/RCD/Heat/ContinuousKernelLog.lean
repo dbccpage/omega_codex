@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PositiveExponentialTilt
+import Geometry.RCD.Transport.PositiveExponentialTilt
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 

@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.Polarization
+import Analysis.Calculus.Quaternion.Polarization
 
 /-! Cubic symbol cancellation implies cancellation against symmetric third tensors. -/
 

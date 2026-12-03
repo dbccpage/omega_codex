@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.ThetaKernel
-import number_theory.padic_hodge.period_invariants.Nontriviality
+import NumberTheory.PadicHodge.PeriodInvariants.ThetaKernel
+import NumberTheory.PadicHodge.PeriodInvariants.Nontriviality
 
 /-! # Adic Separation -/
 

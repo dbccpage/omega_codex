@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Factorization.Basic
-import number_theory.siegel_zeros.characters.CharacterMaster
+import NumberTheory.SiegelZeros.Characters.CharacterMaster
 
 namespace OAI
 

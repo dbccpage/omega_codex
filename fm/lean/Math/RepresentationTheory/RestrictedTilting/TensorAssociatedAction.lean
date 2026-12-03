@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.TensorNumerator
-import representation_theory.restricted_tilting.TensorPlaneTilting
-import representation_theory.restricted_tilting.FormalAssociatedAction
+import RepresentationTheory.RestrictedTilting.TensorNumerator
+import RepresentationTheory.RestrictedTilting.TensorPlaneTilting
+import RepresentationTheory.RestrictedTilting.FormalAssociatedAction
 
 namespace OAI
 

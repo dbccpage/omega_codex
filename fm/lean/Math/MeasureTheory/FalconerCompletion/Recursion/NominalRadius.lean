@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.MinimalDescriptorLength
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.SharedBinSupportCollision
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.SharedBinSupportCollision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.integral.Model
+import LinearAlgebra.MatrixExponent.Integral.Model
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 

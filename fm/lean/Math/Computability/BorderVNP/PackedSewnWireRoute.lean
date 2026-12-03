@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnWireImage
-import computability.border_vnp.PackedFinalTieSewn
+import Computability.BorderVNP.PackedSewnWireImage
+import Computability.BorderVNP.PackedFinalTieSewn
 
 /-! # Retained cable fragments on a real routed terminal assignment -/
 

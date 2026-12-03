@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.WeightedTranslatedProfiles
-import analysis.lipschitz_hilbert.estimates.PlanarProfileBounds
+import Analysis.LipschitzHilbert.Estimates.WeightedTranslatedProfiles
+import Analysis.LipschitzHilbert.Estimates.PlanarProfileBounds
 
 namespace OAI
 

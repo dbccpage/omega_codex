@@ -1,11 +1,11 @@
-import hierarchy.TaggedWideCalendarAttemptAt
-import hierarchy.TaggedWideCalendarDayOuterBits
-import hierarchy.TaggedWideRankedSpillCarry
-import hierarchy.TaggedWideSelectedPreclipReads
-import hierarchy.TaggedWideSelectedSpillInput
-import hierarchy.TaggedWideSelectedSignedWidths
-import hierarchy.TaggedWideCalendarSpillShelfRoom
-import hierarchy.ProbeFixedFundedAttemptSpill
+import Hierarchy.TaggedWideCalendarAttemptAt
+import Hierarchy.TaggedWideCalendarDayOuterBits
+import Hierarchy.TaggedWideRankedSpillCarry
+import Hierarchy.TaggedWideSelectedPreclipReads
+import Hierarchy.TaggedWideSelectedSpillInput
+import Hierarchy.TaggedWideSelectedSignedWidths
+import Hierarchy.TaggedWideCalendarSpillShelfRoom
+import Hierarchy.ProbeFixedFundedAttemptSpill
 
 namespace OAI
 /-! # The emitted checked spill comparison at a chosen paid calendar attempt -/

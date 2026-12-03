@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.FormulaRanks
-import computability.integer_multiplication.code.Pace
-import computability.integer_multiplication.code.Iter
+import Computability.MultitapeWeakETH.FormulaRanks
+import Computability.IntegerMultiplication.Code.Pace
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Polynomial-time rank computation for bounded-length syntax keys -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CursorValidatorContraction
+import Computability.VPVNP.CursorValidatorContraction
 
 /-!
 # Extending arbitrary local cursor fields to physical RAM sends

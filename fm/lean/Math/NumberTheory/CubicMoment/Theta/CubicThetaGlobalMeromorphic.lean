@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaEnergyResolventTransport
-import number_theory.cubic_moment.theta.CubicThetaEnergyRegularDomain
-import number_theory.cubic_moment.theta.CubicThetaGlobalSpectralResolvent
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyResolventTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyRegularDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalSpectralResolvent
 
 namespace OAI
 

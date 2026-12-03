@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.sparse.Operator
-import analysis.fourier.restriction.sparse.Annulus
-import analysis.fourier.restriction.FiniteLp
+import Analysis.Fourier.Restriction.Sparse.Operator
+import Analysis.Fourier.Restriction.Sparse.Annulus
+import Analysis.Fourier.Restriction.FiniteLp
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalPrimitiveLog
-import combinatorics.chromatic.graded_algebra.NilpotentSeriesInverse
+import Combinatorics.Chromatic.Shuffle.GlobalPrimitiveLog
+import Combinatorics.Chromatic.GradedAlgebra.NilpotentSeriesInverse
 
 namespace OAI
 

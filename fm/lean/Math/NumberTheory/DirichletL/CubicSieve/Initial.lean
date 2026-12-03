@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.Poisson
-import number_theory.dirichlet_l.cubic_sieve.Algebra
+import NumberTheory.DirichletL.CubicSieve.Poisson
+import NumberTheory.DirichletL.CubicSieve.Algebra
 
 namespace OAI
 

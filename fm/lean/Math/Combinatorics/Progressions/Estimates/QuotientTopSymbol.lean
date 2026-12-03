@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RealAdaptedPolynomialGroup
+import Combinatorics.Progressions.Polynomial.RealAdaptedPolynomialGroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.geometric.PointCohomology
-import algebraic_geometry.formal_geometry.completion.GroupLawCohomology
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.PointCohomology
+import AlgebraicGeometry.FormalGeometry.Completion.GroupLawCohomology
 
 /-! # Axes -/
 

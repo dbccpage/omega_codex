@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCubePrimitiveScales
-import computability.border_vnp.RoutingISACubeSelectedRoom
-import computability.border_vnp.PackedRoutingWorkspace
+import Computability.BorderVNP.DiagonalCubePrimitiveScales
+import Computability.BorderVNP.RoutingISACubeSelectedRoom
+import Computability.BorderVNP.PackedRoutingWorkspace
 
 /-! # The selected native cube allocation on the real rounded terminal arrays -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.NamedPackedRate
-import computability.near_square_root.CRTControlledPrefixClock
-import computability.near_square_root.CRTControlledPrefixFlatten
-import computability.near_square_root.ScheduleNamedLiftoff
+import Computability.NearSquareRoot.NamedPackedRate
+import Computability.NearSquareRoot.CRTControlledPrefixClock
+import Computability.NearSquareRoot.CRTControlledPrefixFlatten
+import Computability.NearSquareRoot.ScheduleNamedLiftoff
 
 /-! # Charged execution of a specified command on every row of a Cartesian forest -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PrimeDyadicCover
+import NumberTheory.Ostmann.Characters.PrimeDyadicCover
 
 namespace OAI
 

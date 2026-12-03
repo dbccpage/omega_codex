@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.regularity.ParameterChords
+import Probability.SKSupport.Regularity.ParameterChords
 
 namespace OAI
 

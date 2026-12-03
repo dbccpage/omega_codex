@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarForcing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarForcing
 
 namespace OAI
 

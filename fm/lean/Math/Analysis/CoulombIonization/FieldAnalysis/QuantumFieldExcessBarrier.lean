@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CutCoreExcess
-import analysis.coulomb_ionization.variational.WeightedCauchy
-import analysis.coulomb_ionization.field_analysis.FreshFieldTower
+import Analysis.CoulombIonization.Variational.CutCoreExcess
+import Analysis.CoulombIonization.Variational.WeightedCauchy
+import Analysis.CoulombIonization.FieldAnalysis.FreshFieldTower
 
 namespace OAI
 

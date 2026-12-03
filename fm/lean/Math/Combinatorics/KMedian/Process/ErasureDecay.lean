@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.probability.ProbabilitySupport
-import combinatorics.k_median.process.PhysicalRound
-import combinatorics.k_median.process.SurvivalProbability
+import Combinatorics.KMedian.Probability.ProbabilitySupport
+import Combinatorics.KMedian.Process.PhysicalRound
+import Combinatorics.KMedian.Process.SurvivalProbability
 
 namespace OAI
 

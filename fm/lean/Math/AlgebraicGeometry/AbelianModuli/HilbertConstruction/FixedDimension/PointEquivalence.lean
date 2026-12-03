@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.Parameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.Parameters
 
 /-! # Point Equivalence -/
 

@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianMvStein
+import Analysis.FreeEntropy.GaussianMvStein
 
 namespace OAI
 

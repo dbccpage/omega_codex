@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDirectoryGuardedPaths
-import computability.border_vnp.DiagonalCompiledGuardedDirectory
+import Computability.BorderVNP.DiagonalDirectoryGuardedPaths
+import Computability.BorderVNP.DiagonalCompiledGuardedDirectory
 
 /-! # The concrete positive-core fiber of the selected signed evaluator
 

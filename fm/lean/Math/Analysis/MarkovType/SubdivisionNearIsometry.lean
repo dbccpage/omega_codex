@@ -1,5 +1,5 @@
-import analysis.markov_type.SubdivisionLimit
-import analysis.markov_type.SeminormUniformApproximation
+import Analysis.MarkovType.SubdivisionLimit
+import Analysis.MarkovType.SeminormUniformApproximation
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

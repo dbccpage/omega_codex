@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformRestrict
+import Computability.MinUncut.Estimates.UniformRestrict
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.GeometricWindowKernel
-import number_theory.joint_dickman.probability.LogSampledKernel
+import NumberTheory.JointDickman.Counting.GeometricWindowKernel
+import NumberTheory.JointDickman.Probability.LogSampledKernel
 
 namespace OAI
 

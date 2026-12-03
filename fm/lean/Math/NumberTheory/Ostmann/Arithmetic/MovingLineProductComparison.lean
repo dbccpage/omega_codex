@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingLineIntegration
+import NumberTheory.Ostmann.Arithmetic.MovingLineIntegration
 
 namespace OAI
 

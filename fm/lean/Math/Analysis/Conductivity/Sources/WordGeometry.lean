@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalOpenBlock
+import Analysis.Conductivity.Branching.PhysicalOpenBlock
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.trace_cone.StrongDensity
+import Analysis.TraceCone.StrongDensity
 import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.Tactic.Positivity

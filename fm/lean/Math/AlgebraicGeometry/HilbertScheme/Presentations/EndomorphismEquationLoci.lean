@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.Hom
-import algebraic_geometry.hilbert_scheme.presentations.proper.EndomorphismEquationPackage
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Hom
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.EndomorphismEquationPackage
 
 /-! # Endomorphism Equation Loci -/
 

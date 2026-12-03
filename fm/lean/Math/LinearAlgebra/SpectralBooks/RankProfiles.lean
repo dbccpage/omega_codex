@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Tensor
-import linear_algebra.spectral_books.RankProfileHistogram
+import LinearAlgebra.SpectralBooks.Tensor
+import LinearAlgebra.SpectralBooks.RankProfileHistogram
 
 /-!
 # Type-count expansion of bounded-rank tensors

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.dynamics.Curve
+import Probability.LogConcave.Dynamics.Curve
 
 namespace OAI
 

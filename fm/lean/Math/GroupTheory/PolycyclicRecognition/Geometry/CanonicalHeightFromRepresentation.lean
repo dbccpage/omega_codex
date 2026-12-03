@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.AdjointMatrixHeight
-import group_theory.polycyclic_recognition.geometry.CanonicalHeightIntegration
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Geometry.AdjointMatrixHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeightIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
 
 namespace OAI
 

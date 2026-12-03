@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.entropy.WindowEntropy
-import probability.ballisticity.estimates.ClosedEmbeddingWeak
-import probability.ballisticity.estimates.ReferenceFeller
-import probability.ballisticity.entropy.EntropyContinuousTests
+import Probability.Ballisticity.Entropy.WindowEntropy
+import Probability.Ballisticity.Estimates.ClosedEmbeddingWeak
+import Probability.Ballisticity.Estimates.ReferenceFeller
+import Probability.Ballisticity.Entropy.EntropyContinuousTests
 
 namespace OAI
 

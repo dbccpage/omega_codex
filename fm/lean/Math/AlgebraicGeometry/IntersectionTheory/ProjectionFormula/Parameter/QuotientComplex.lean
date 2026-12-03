@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Linear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Linear
 import Mathlib.RingTheory.Regular.Category
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

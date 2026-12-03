@@ -1,7 +1,7 @@
-import algebra.finitistic.rectification.SourceFiltrationComplex
-import algebra.finitistic.rectification.ConcreteAdjacentGraded
-import algebra.finitistic.rectification.ZeroLastColumn
-import algebra.finitistic.rectification.ColumnProperties
+import Algebra.Finitistic.Rectification.SourceFiltrationComplex
+import Algebra.Finitistic.Rectification.ConcreteAdjacentGraded
+import Algebra.Finitistic.Rectification.ZeroLastColumn
+import Algebra.Finitistic.Rectification.ColumnProperties
 
 namespace OAI
 noncomputable section

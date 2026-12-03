@@ -1,4 +1,4 @@
-import hierarchy.DescentCommonPalette
+import Hierarchy.DescentCommonPalette
 
 namespace OAI
 /-! # Calendar sizes of the original reset cable roster -/

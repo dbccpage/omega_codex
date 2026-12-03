@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.FiniteResampling
+import Combinatorics.EditApproximation.Probability.FiniteResampling
 
 namespace OAI
 

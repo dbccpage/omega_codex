@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ModuleZeroExtension
+import Analysis.Commutator.ModuleZeroExtension
 
 namespace OAI
 

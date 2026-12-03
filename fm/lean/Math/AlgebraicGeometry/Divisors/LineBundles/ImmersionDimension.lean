@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.closed.SupportImage
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportImage
 
 /-! # Immersion Dimension -/
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakFirstMoment
+import Probability.BenjaminiSchramm.PeakFirstMoment
 
 namespace OAI
 

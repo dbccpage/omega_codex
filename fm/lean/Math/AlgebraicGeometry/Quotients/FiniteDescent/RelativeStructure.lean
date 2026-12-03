@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.RelativeFunctionsIs
-import algebraic_geometry.quotients.finite_descent.LineRigidificationAt
+import AlgebraicGeometry.Quotients.FiniteDescent.RelativeFunctionsIs
+import AlgebraicGeometry.Quotients.FiniteDescent.LineRigidificationAt
 
 /-! # Relative Structure -/
 

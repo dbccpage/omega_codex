@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.assembly.ChannelPlan
-import linear_algebra.matrix_exponent.control.Ranks
-import linear_algebra.matrix_exponent.assembly.Hold
-import linear_algebra.matrix_exponent.coloring.Add
+import LinearAlgebra.MatrixExponent.Assembly.ChannelPlan
+import LinearAlgebra.MatrixExponent.Control.Ranks
+import LinearAlgebra.MatrixExponent.Assembly.Hold
+import LinearAlgebra.MatrixExponent.Coloring.Add
 import Mathlib.Algebra.Group.Fin.Basic
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.routing.control.Keys
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Routing.Control.Keys
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
 
 /-! # Pinning the unused suffix of each payload slot -/
 

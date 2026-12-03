@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternSumCoordinates
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSumCoordinates
 
 namespace OAI
 

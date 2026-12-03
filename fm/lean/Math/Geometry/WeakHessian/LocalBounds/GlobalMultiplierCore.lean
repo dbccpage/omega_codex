@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ActualCore
-import geometry.weak_hessian.calculus.DriftRadialLimit
+import Geometry.WeakHessian.LocalBounds.ActualCore
+import Geometry.WeakHessian.Calculus.DriftRadialLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.MixedReplicaIdentity
+import Probability.ParisiFinite.MixedReplicaIdentity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceArithmetic
+import Computability.VPVNP.SliceArithmetic
 
 /-!
 # Multiplication in the advised polynomial basis

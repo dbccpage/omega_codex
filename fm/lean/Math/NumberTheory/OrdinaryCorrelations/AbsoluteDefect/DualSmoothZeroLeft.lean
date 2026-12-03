@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.PhaseNatMul
-import number_theory.ordinary_correlations.absolute_defect.UnitDual
-import number_theory.ordinary_correlations.absolute_defect.SumMultiplesIoc
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseNatMul
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.UnitDual
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumMultiplesIoc
 
 namespace OAI
 

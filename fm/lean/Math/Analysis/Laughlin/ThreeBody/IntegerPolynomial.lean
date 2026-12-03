@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Eval.Degree
-import analysis.laughlin.polynomial.SourceIntegerPolynomial
+import Analysis.Laughlin.Polynomial.SourceIntegerPolynomial
 
 namespace OAI
 

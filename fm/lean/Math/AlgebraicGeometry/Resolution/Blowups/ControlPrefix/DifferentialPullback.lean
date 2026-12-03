@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
-import algebraic_geometry.resolution.blowups.global.SequenceDifferentialPullback
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceDifferentialPullback
 
 /-! # Differential Pullback -/
 

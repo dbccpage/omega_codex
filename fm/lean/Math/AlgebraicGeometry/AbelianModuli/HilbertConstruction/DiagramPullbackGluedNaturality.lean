@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramPullbackGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.DiagramGluedStructure
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramPullbackGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.DiagramGluedStructure
 
 /-! # Diagram Pullback Glued Naturality -/
 

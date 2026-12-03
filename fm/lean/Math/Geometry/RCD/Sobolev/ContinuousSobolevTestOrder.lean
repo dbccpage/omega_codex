@@ -1,5 +1,5 @@
-import analysis.rcd_heat.ExistingAnalytic
-import geometry.rcd.coordinates.EuclideanWeakHarmonicRegularity
+import Analysis.RCDHeat.ExistingAnalytic
+import Geometry.RCD.Coordinates.EuclideanWeakHarmonicRegularity
 
 namespace OAI
 

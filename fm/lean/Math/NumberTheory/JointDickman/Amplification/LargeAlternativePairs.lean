@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.LargeHighClass
-import number_theory.joint_dickman.amplification.OmissionEnvelope
-import number_theory.joint_dickman.amplification.RegularPrefixChoices
+import NumberTheory.JointDickman.Amplification.LargeHighClass
+import NumberTheory.JointDickman.Amplification.OmissionEnvelope
+import NumberTheory.JointDickman.Amplification.RegularPrefixChoices
 
 namespace OAI
 

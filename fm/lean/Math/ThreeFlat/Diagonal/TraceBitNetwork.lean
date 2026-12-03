@@ -1,7 +1,7 @@
-import three_flat.diagonal.LaneCursorCanonical
-import three_flat.diagonal.TraceRestrictPins
-import three_flat.diagonal.TraceStaticLayout
-import three_flat.diagonal.TraceStaticDescriptor
+import ThreeFlat.Diagonal.LaneCursorCanonical
+import ThreeFlat.Diagonal.TraceRestrictPins
+import ThreeFlat.Diagonal.TraceStaticLayout
+import ThreeFlat.Diagonal.TraceStaticDescriptor
 
 namespace OAI
 /-! # The uniform computation on exactly its open bit inputs -/

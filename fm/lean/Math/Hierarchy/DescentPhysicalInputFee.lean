@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredPriorRows
-import hierarchy.DescentRegisteredInputNumbers
-import hierarchy.DescentIssuedOrdinaryInvoice
+import Hierarchy.DescentRegisteredPriorRows
+import Hierarchy.DescentRegisteredInputNumbers
+import Hierarchy.DescentIssuedOrdinaryInvoice
 
 namespace OAI
 /-! # The two physical prior-field sweeps in an ordinary registered argument entry -/

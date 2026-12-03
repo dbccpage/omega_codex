@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshSourceWorker
-import computability.vpvnp.CompressorRefreshBeforeGroup
+import Computability.VPVNP.CompressorRefreshSourceWorker
+import Computability.VPVNP.CompressorRefreshBeforeGroup
 
 /-! # Mounting a refresh selector from its deterministic preparation
 

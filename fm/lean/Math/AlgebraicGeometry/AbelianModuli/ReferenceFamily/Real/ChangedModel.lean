@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.PeriodHodgeTransport
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ThetaConstructionPolarization
-import algebraic_geometry.picard.theta_construction.PositivePeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.PeriodHodgeTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ThetaConstructionPolarization
+import AlgebraicGeometry.Picard.ThetaConstruction.PositivePeriods
 
 /-! # Changed Model -/
 

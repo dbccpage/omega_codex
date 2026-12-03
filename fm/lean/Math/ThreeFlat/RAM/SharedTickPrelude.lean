@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalProcedure
-import three_flat.ram.TickFuel
-import three_flat.ram.NativeRelocate
+import ThreeFlat.RAM.PhysicalProcedure
+import ThreeFlat.RAM.TickFuel
+import ThreeFlat.RAM.NativeRelocate
 
 namespace OAI
 /-! # Sharing the native register file across the base-zero header shift -/

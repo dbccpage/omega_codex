@@ -1,4 +1,4 @@
-import probability.sle.mass.StrictPastMass
+import Probability.SLE.Mass.StrictPastMass
 
 namespace OAI
 

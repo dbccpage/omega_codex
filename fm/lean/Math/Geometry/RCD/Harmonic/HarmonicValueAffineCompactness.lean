@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.AffineMomentConvergence
-import geometry.rcd.sobolev.HarmonicValueTestCompactness
-import geometry.rcd.coordinates.ValueLimitNormalization
+import Geometry.RCD.Harmonic.AffineMomentConvergence
+import Geometry.RCD.Sobolev.HarmonicValueTestCompactness
+import Geometry.RCD.Coordinates.ValueLimitNormalization
 
 namespace OAI
 

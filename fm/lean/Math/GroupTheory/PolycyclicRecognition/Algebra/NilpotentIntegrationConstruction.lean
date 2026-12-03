@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.CommonDynkinFormula
-import group_theory.polycyclic_recognition.algebra.DynkinIntegration
-import group_theory.polycyclic_recognition.algebra.NilpotentCoordinatesInput
-import group_theory.polycyclic_recognition.geometry.LieIntegrationNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.CommonDynkinFormula
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinIntegration
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentCoordinatesInput
+import GroupTheory.PolycyclicRecognition.Geometry.LieIntegrationNaturality
 
 namespace OAI
 

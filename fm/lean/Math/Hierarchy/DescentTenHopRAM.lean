@@ -1,7 +1,7 @@
-import hierarchy.DescentFixedRowProgram
-import hierarchy.DescentTenHopFields
-import hierarchy.DescentTenHopRoster
-import hierarchy.DescentRosterExpressionPrice
+import Hierarchy.DescentFixedRowProgram
+import Hierarchy.DescentTenHopFields
+import Hierarchy.DescentTenHopRoster
+import Hierarchy.DescentRosterExpressionPrice
 
 namespace OAI
 /-! # Publishing the actual dense ten-hop receiver table from the old adjacency bank -/

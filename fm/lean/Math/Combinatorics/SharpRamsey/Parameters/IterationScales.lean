@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.CostContraction
-import combinatorics.sharp_ramsey.marking.StageBudget
-import combinatorics.sharp_ramsey.parameters.ParameterIteration
+import Combinatorics.SharpRamsey.Marking.CostContraction
+import Combinatorics.SharpRamsey.Marking.StageBudget
+import Combinatorics.SharpRamsey.Parameters.ParameterIteration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.selected.SelectedTensorComparison
+import Algebra.Finitistic.Selected.SelectedTensorComparison
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful

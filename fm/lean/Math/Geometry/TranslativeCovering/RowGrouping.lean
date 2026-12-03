@@ -1,4 +1,4 @@
-import geometry.translative_covering.BlockCount
+import Geometry.TranslativeCovering.BlockCount
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RefinedCechSliceResolution
-import number_theory.padic_hodge.geometric_comparison.bounded.CoveringSheafQuasiIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameCover
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSheafAugmentationCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RefinedCechSliceResolution
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CoveringSheafQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameCover
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSheafAugmentationCoordinates
 
 /-! # Refined Cech Sheaf Resolution -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.NoProjectedEulerSequence
-import geometry.rcd.coordinates.RelativeErrorNormalization
+import Geometry.RCD.Sobolev.NoProjectedEulerSequence
+import Geometry.RCD.Coordinates.RelativeErrorNormalization
 
 namespace OAI
 

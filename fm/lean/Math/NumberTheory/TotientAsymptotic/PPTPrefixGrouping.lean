@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTMaximalSuffix
-import number_theory.totient_asymptotic.PPTBadWitness
+import NumberTheory.TotientAsymptotic.PPTMaximalSuffix
+import NumberTheory.TotientAsymptotic.PPTBadWitness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.BinIntervalProgram
-import combinatorics.contingency_tables.machines.DependentWordProgram
+import Combinatorics.ContingencyTables.Machines.BinIntervalProgram
+import Combinatorics.ContingencyTables.Machines.DependentWordProgram
 
 namespace OAI
 

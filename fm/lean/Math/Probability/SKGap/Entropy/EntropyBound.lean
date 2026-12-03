@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.DriftSquare
-import probability.sk_gap.localization.Envelope
-import probability.sk_gap.localization.AffineUpper
+import Probability.SKGap.Localization.DriftSquare
+import Probability.SKGap.Localization.Envelope
+import Probability.SKGap.Localization.AffineUpper
 
 namespace OAI
 

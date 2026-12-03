@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeExternalAverage
+import NumberTheory.Ostmann.Construction.PrimeExternalAverage
 
 namespace OAI
 

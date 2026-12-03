@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FieldBaseChangeCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FieldBaseChangeCriterion
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 import Mathlib.AlgebraicGeometry.Pullbacks
 

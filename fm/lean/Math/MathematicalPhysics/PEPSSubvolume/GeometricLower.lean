@@ -1,8 +1,8 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.NestedLower
-import mathematical_physics.peps_subvolume.RectangleContours
-import mathematical_physics.peps_subvolume.HarmonicWeights
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.NestedLower
+import MathematicalPhysics.PEPSSubvolume.RectangleContours
+import MathematicalPhysics.PEPSSubvolume.HarmonicWeights
 
 namespace OAI
 

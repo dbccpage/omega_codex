@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetLayout
+import Computability.NearSquareRoot.CommonAlphabetLayout
 
 /-! # Whole-tape semantics of fixed-width symbol blocks
 

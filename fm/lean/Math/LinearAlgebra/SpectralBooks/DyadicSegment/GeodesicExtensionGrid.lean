@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.Basic
+import Geometry.HyperbolicGroups.Basic
 
 /-! # Dyadic subdivision by exact midpoints
 

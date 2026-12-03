@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIIInfinitesimal
-import analysis.kadison_kastler.NormalizerPathLocal
+import Analysis.KadisonKastler.TypeIIIInfinitesimal
+import Analysis.KadisonKastler.NormalizerPathLocal
 
 namespace OAI
 

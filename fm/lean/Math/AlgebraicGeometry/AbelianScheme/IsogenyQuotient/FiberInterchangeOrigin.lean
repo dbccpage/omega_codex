@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangeOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangeTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberBilinearRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangeOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangeTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberBilinearRigidity
 
 /-! # Fiber Interchange Origin -/
 

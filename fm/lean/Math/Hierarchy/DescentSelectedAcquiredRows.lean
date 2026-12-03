@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredSelectedActors
-import hierarchy.DescentReachedPaidActorTokens
-import hierarchy.DescentSelectedBoardMaterial
+import Hierarchy.DescentRegisteredSelectedActors
+import Hierarchy.DescentReachedPaidActorTokens
+import Hierarchy.DescentSelectedBoardMaterial
 
 namespace OAI
 /-! # Actual ticket values, logical descriptors and empty words of a single accepted donor board -/

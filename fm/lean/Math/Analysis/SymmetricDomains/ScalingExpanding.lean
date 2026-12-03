@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ScalingEmbeddedCharts
-import analysis.symmetric_domains.ExpandingBiholomorphismsCharts
+import Analysis.SymmetricDomains.ScalingEmbeddedCharts
+import Analysis.SymmetricDomains.ExpandingBiholomorphismsCharts
 
 namespace OAI
 

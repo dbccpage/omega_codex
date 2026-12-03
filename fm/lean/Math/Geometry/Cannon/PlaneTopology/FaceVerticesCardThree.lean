@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.FaceClosuresCover
-import geometry.cannon.plane_topology.FreeArcDeleteConnected
+import Geometry.Cannon.PlaneTopology.FaceClosuresCover
+import Geometry.Cannon.PlaneTopology.FreeArcDeleteConnected
 
 namespace OAI
 

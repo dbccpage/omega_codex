@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.ArithmeticExpressionBounds
-import algorithms.subexponential_sat.ArithmeticCalls
-import algorithms.subexponential_sat.CounterPredProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.ArithmeticExpressionBounds
+import Algorithms.SubexponentialSAT.ArithmeticCalls
+import Algorithms.SubexponentialSAT.CounterPredProgram
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.PolynomialBlocks
-import algebraic_geometry.plane_curves.ThetaCoefficients
+import AlgebraicGeometry.PlaneCurves.PolynomialBlocks
+import AlgebraicGeometry.PlaneCurves.ThetaCoefficients
 
 namespace OAI
 

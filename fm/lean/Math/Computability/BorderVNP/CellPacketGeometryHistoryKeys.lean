@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryHistoryFinal
-import computability.border_vnp.PackedInheritedWordCircuit
+import Computability.BorderVNP.CellPacketGeometryHistoryFinal
+import Computability.BorderVNP.PackedInheritedWordCircuit
 
 /-! # Gate-level site requests from the enabled, numerically encoded frozen owner columns -/
 

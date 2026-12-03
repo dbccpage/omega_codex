@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.FramePack
-import optimization.linear_programming.ram.CallHeader
-import optimization.linear_programming.ram.CallPrepared
+import Optimization.LinearProgramming.RAM.FramePack
+import Optimization.LinearProgramming.RAM.CallHeader
+import Optimization.LinearProgramming.RAM.CallPrepared
 
 /-! A single fixed RAM prelude for repeated calls on flat scalar inputs. -/
 namespace OAI

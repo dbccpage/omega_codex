@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshPassCalendar
-import computability.vpvnp.CompressorPacketPassRun
-import computability.vpvnp.CompressorNativePassRates
-import computability.vpvnp.CompressorRefreshEmitSources
-import computability.vpvnp.CompressorRefreshSelectorMount
+import Computability.VPVNP.CompressorRefreshPassCalendar
+import Computability.VPVNP.CompressorPacketPassRun
+import Computability.VPVNP.CompressorNativePassRates
+import Computability.VPVNP.CompressorRefreshEmitSources
+import Computability.VPVNP.CompressorRefreshSelectorMount
 
 /-! # The selected refresh in the physical pass calendar
 

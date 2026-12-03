@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchROM
+import Hierarchy.DescentPackedMatchROM
 
 namespace OAI
 /-! # Readback of the matcher dictionaries and the two immutable mask banks -/

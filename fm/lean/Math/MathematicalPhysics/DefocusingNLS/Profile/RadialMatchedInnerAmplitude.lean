@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialAmplitudeEquation
-import mathematical_physics.defocusing_nls.profile.RadialShootingInnerAverage
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAmplitudeEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingInnerAverage
 
 namespace OAI
 

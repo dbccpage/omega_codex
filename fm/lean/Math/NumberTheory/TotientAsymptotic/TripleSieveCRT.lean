@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TripleSieveRoots
-import number_theory.totient_asymptotic.PeriodicSieveCount
+import NumberTheory.TotientAsymptotic.TripleSieveRoots
+import NumberTheory.TotientAsymptotic.PeriodicSieveCount
 
 namespace OAI
 

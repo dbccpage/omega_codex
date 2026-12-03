@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmoothShortContinuity
+import NumberTheory.CubicMoment.Estimates.SmoothShortContinuity
 
 namespace OAI
 

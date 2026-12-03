@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.UniformGroundStateCountControl
-import analysis.coulomb_radii.packets.AtomicMesh
+import Analysis.CoulombRadii.LimitTheory.UniformGroundStateCountControl
+import Analysis.CoulombRadii.Packets.AtomicMesh
 
 namespace OAI
 

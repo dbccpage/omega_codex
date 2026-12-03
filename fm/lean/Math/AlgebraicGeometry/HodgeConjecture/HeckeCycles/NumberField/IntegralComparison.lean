@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.IntegralTranslation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralCoordinateVacuum
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TranslationFunctionalUniqueness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.FiniteIntegral
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TracePairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.IntegralTranslation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralCoordinateVacuum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TranslationFunctionalUniqueness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.FiniteIntegral
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TracePairing
 
 /-! # Integral Comparison -/
 

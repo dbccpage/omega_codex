@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBucketJoin
-import three_flat.diagonal.LaneInitialNetwork
-import three_flat.ram.HistoryCompiledRows
+import ThreeFlat.Diagonal.TraceBucketJoin
+import ThreeFlat.Diagonal.LaneInitialNetwork
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # The native four-word initial bucket uses row-major local hidden slots -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TemplateVariationEquality
-import group_theory.polycyclic_recognition.algebra.FiniteSignOrder
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateVariationEquality
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteSignOrder
 
 namespace OAI
 

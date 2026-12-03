@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentPackedMatchedInput
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedMatchedInput
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Native packing of the source and all corresponding neighbor winner fields -/

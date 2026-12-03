@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.ChernMatrixNondegenerate
-import algebraic_geometry.abelian_moduli.reference_family.Prerequisite
-import algebraic_geometry.picard.theta_construction.IntrinsicPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ChernMatrixNondegenerate
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Prerequisite
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicPolarization
 
 /-! # Theta Construction Polarization -/
 

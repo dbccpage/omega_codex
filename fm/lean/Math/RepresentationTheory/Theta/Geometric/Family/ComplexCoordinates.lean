@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.family.MarkedPeriodTransport
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingMatrixTransport
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingChernMatrix
+import RepresentationTheory.Theta.Geometric.Family.MarkedPeriodTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingMatrixTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingChernMatrix
 
 /-! # Complex Coordinates -/
 

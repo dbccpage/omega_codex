@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.jet_estimates.WireStep
-import probability.log_concave.tensor_graphs.Vertex
+import Probability.LogConcave.JetEstimates.WireStep
+import Probability.LogConcave.TensorGraphs.Vertex
 
 namespace OAI
 

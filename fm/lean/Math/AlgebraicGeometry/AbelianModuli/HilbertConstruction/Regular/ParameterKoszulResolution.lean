@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.AugmentationIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.NegativeIntervalComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.AugmentedDualProjectiveResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.AugmentationIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.NegativeIntervalComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AugmentedDualProjectiveResolution
 
 /-! # Parameter Koszul Resolution -/
 

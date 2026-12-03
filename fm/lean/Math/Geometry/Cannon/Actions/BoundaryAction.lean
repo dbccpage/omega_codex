@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.BoundaryUniformQuasiMobius
-import geometry.cannon.conformal.GeometricConformalAction
+import Geometry.Cannon.Conformal.BoundaryUniformQuasiMobius
+import Geometry.Cannon.Conformal.GeometricConformalAction
 
 namespace OAI
 

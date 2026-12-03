@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SplitGroupRelative
+import Combinatorics.Progressions.Estimates.SplitGroupRelative
 
 namespace OAI
 

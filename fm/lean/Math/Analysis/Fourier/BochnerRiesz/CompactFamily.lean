@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.maximal.BRConvergence
-import analysis.fourier.bochner_riesz.LpExtension
-import analysis.fourier.square_function.KernelHilbert
+import Analysis.Fourier.SquareFunction.Maximal.BRConvergence
+import Analysis.Fourier.BochnerRiesz.LpExtension
+import Analysis.Fourier.SquareFunction.KernelHilbert
 
 open OAI.Analysis.Fourier.Wave
 

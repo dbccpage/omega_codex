@@ -1,8 +1,8 @@
-import number_theory.two_point_correlations.HalaszWindowPerron
-import number_theory.two_point_correlations.HalaszWindowTail
-import number_theory.two_point_correlations.HalaszPrimePolynomial
-import number_theory.two_point_correlations.HalaszCoefficientBound
-import number_theory.two_point_correlations.HalaszTriplePrefix
+import NumberTheory.TwoPointCorrelations.HalaszWindowPerron
+import NumberTheory.TwoPointCorrelations.HalaszWindowTail
+import NumberTheory.TwoPointCorrelations.HalaszPrimePolynomial
+import NumberTheory.TwoPointCorrelations.HalaszCoefficientBound
+import NumberTheory.TwoPointCorrelations.HalaszTriplePrefix
 
 namespace OAI
 

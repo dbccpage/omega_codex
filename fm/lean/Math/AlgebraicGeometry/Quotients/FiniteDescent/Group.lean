@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GroupOperationsIs
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupOperationsIs
 import Mathlib.CategoryTheory.Limits.Shapes.KernelPair
 
 /-! # Group -/

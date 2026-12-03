@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WordRelations
-import number_theory.two_point.bounds.OrderedElimination
+import NumberTheory.TwoPoint.Walks.WordRelations
+import NumberTheory.TwoPoint.Bounds.OrderedElimination
 
 namespace OAI
 

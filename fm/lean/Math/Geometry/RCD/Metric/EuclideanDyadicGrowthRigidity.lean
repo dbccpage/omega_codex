@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanSubquadraticRigidity
+import Geometry.RCD.Metric.EuclideanSubquadraticRigidity
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

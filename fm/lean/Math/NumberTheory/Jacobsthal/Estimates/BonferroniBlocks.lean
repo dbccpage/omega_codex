@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Tactic
-import number_theory.jacobsthal.sieve.IntervalBoundingSieve
+import NumberTheory.Jacobsthal.Sieve.IntervalBoundingSieve
 
 namespace OAI
 

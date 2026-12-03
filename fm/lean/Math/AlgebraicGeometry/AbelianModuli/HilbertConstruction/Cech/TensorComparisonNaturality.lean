@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.TensorComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.CochainBicomplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.TensorComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.CochainBicomplex
 
 /-! # Tensor Comparison Naturality -/
 

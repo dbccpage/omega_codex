@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.RationalBicomplexHomology
-import group_theory.polycyclic_recognition.finiteness.RationalZeroCoefficientHomology
-import group_theory.polycyclic_recognition.finiteness.BicomplexRowHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalBicomplexHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalZeroCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexRowHomology
 
 namespace OAI
 

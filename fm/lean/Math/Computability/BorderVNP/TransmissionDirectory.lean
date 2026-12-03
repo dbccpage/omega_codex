@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionBit
+import Computability.BorderVNP.TransmissionBit
 
 /-! # Actual public directory reads for the routed evaluator -/
 

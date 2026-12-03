@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.FlagAveragingMatrices
-import group_theory.simple_amenable.polygon_geometry.GoodRowSeparators
+import GroupTheory.SimpleAmenable.RandomFields.FlagAveragingMatrices
+import GroupTheory.SimpleAmenable.PolygonGeometry.GoodRowSeparators
 
 namespace OAI
 

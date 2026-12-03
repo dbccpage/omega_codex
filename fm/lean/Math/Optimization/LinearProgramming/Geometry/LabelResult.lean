@@ -1,9 +1,9 @@
-import optimization.linear_programming.geometry.PivotPrefixContract
-import optimization.linear_programming.geometry.PivotBasis
-import optimization.linear_programming.geometry.FrankWolfe
-import optimization.linear_programming.geometry.Projection
-import optimization.linear_programming.price_game.Model
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Geometry.PivotPrefixContract
+import Optimization.LinearProgramming.Geometry.PivotBasis
+import Optimization.LinearProgramming.Geometry.FrankWolfe
+import Optimization.LinearProgramming.Geometry.Projection
+import Optimization.LinearProgramming.PriceGame.Model
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! Typed output of a complete or interrupted geometric price calculation. -/
 namespace OAI

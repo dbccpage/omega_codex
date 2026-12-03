@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.radial.ChartMass
-import geometry.cat0_fillings.radial.IntegralDerivative
-import geometry.cat0_fillings.radial.MeasurableBound
+import Geometry.CAT0Fillings.Radial.ChartMass
+import Geometry.CAT0Fillings.Radial.IntegralDerivative
+import Geometry.CAT0Fillings.Radial.MeasurableBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCoupledEnergy
-import probability.invariant_ising.cavity.CavityGeometricTest
-import probability.invariant_ising.cavity.CavityOriginalWeightedComparison
+import Probability.InvariantIsing.Cavity.CavityCoupledEnergy
+import Probability.InvariantIsing.Cavity.CavityGeometricTest
+import Probability.InvariantIsing.Cavity.CavityOriginalWeightedComparison
 
 namespace OAI
 

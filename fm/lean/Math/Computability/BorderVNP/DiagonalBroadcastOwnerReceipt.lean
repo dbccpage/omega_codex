@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBroadcastPreparationRestore
-import computability.border_vnp.DiagonalAllBroadcastReadback
-import computability.border_vnp.DiagonalSourceOwnedVisit
+import Computability.BorderVNP.DiagonalBroadcastPreparationRestore
+import Computability.BorderVNP.DiagonalAllBroadcastReadback
+import Computability.BorderVNP.DiagonalSourceOwnedVisit
 
 /-! # The chronological owner receipt on the inverse complete broadcast -/
 

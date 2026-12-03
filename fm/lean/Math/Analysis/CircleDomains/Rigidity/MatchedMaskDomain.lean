@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ConnectedIndexedNeighborhood
-import analysis.circle_domains.rigidity.MatchedMaskSupport
+import Analysis.CircleDomains.Topology.ConnectedIndexedNeighborhood
+import Analysis.CircleDomains.Rigidity.MatchedMaskSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCompare
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineUnaryAffineAt
+import Computability.UniqueGames.Machines.MachineCompare
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
 
 namespace OAI
 

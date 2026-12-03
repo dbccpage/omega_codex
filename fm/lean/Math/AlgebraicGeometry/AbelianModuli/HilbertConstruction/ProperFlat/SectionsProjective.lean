@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FiberModelProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberModelIntrinsicExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FiberModelProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberModelIntrinsicExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberSectionBaseChange
 
 /-! # Sections Projective -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.gaussian.ReplicaTailWeight
-import probability.sk_gap.localization.ScalarVariance
-import probability.sk_gap.localization.SeparatedCard
+import Probability.SKGap.Gaussian.ReplicaTailWeight
+import Probability.SKGap.Localization.ScalarVariance
+import Probability.SKGap.Localization.SeparatedCard
 
 namespace OAI
 

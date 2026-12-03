@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CornerEquivalences
-import analysis.bounded_hochschild.FiniteCentralDecomposition
+import Analysis.BoundedHochschild.CornerEquivalences
+import Analysis.BoundedHochschild.FiniteCentralDecomposition
 
 namespace OAI
 

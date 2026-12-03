@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.fermion.FermionCrossing
-import linear_algebra.spectral_books.Rigidity
-import linear_algebra.spectral_books.shifted_crossing.ShiftedCost
-import linear_algebra.spectral_books.WireRecursion
+import LinearAlgebra.SpectralBooks.Fermion.FermionCrossing
+import LinearAlgebra.SpectralBooks.Rigidity
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShiftedCost
+import LinearAlgebra.SpectralBooks.WireRecursion
 
 /-! # Curvature of geodesic spectral spaces from the integral crossing identity -/
 

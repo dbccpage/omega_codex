@@ -1,4 +1,4 @@
-import computability.integer_multiplication.carry.Square
+import Computability.IntegerMultiplication.Carry.Square
 
 namespace OAI
 namespace Computability

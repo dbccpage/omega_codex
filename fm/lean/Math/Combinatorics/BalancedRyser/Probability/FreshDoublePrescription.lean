@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateExposure
-import combinatorics.balanced_ryser.probability.FiniteUniformFibers
-import combinatorics.balanced_ryser.probability.FreshTupleWitness
-import combinatorics.balanced_ryser.probability.FreshWitnessConditional
+import Combinatorics.BalancedRyser.Candidates.CandidateExposure
+import Combinatorics.BalancedRyser.Probability.FiniteUniformFibers
+import Combinatorics.BalancedRyser.Probability.FreshTupleWitness
+import Combinatorics.BalancedRyser.Probability.FreshWitnessConditional
 
 namespace OAI
 

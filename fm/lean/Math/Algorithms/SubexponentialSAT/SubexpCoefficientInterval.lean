@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCoefficientEntries
-import algorithms.subexponential_sat.SubexpIntervalStartProgram
-import algorithms.subexponential_sat.SubexpIntervalStart
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCoefficientEntries
+import Algorithms.SubexponentialSAT.SubexpIntervalStartProgram
+import Algorithms.SubexponentialSAT.SubexpIntervalStart
 
 namespace OAI.Algorithms
 

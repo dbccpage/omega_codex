@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ReflectionLength
-import number_theory.dirichlet_l.moments.ReflectedTruncation
+import NumberTheory.DirichletL.Moments.ReflectionLength
+import NumberTheory.DirichletL.Moments.ReflectedTruncation
 
 namespace OAI
 

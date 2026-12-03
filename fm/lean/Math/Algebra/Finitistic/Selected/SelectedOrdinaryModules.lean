@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedOrdinaryAlgebra
-import algebra.finitistic.selection.FiniteSelectionFamily
+import Algebra.Finitistic.Selected.SelectedOrdinaryAlgebra
+import Algebra.Finitistic.Selection.FiniteSelectionFamily
 
 namespace OAI
 noncomputable section

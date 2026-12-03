@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.tensor.Semiring
-import linear_algebra.matrix_exponent.upper.tensor.Rank
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Semiring
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Rank
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

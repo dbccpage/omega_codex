@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseGraphFeatures
+import Combinatorics.KMedian.Sparse.SparseGraphFeatures
 
 namespace OAI
 

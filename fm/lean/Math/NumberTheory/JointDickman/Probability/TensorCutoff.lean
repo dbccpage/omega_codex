@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CompactTensorApproximation
+import NumberTheory.JointDickman.Probability.CompactTensorApproximation
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 

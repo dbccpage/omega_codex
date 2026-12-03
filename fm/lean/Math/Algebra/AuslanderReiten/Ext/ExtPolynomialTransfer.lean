@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.BinaryKoszul
-import algebra.auslander_reiten.ext.ExtCentralGeneration
+import Algebra.AuslanderReiten.Resolutions.BinaryKoszul
+import Algebra.AuslanderReiten.Ext.ExtCentralGeneration
 
 namespace OAI
 

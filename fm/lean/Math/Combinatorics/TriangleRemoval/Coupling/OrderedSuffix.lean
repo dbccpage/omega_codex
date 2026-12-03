@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.OrderEmbRank
+import Combinatorics.TriangleRemoval.Coupling.OrderEmbRank
 
 namespace OAI
 

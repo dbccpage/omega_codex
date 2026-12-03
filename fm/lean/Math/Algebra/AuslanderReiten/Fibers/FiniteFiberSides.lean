@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.fibers.FiniteModuleFiber
+import Algebra.AuslanderReiten.Fibers.FiniteModuleFiber
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.RingTheory.Finiteness.Prod
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentExtensionLangSplitting
-import group_theory.polycyclic_recognition.algebra.ExtensionCentralizerKernel
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentExtensionLangSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.ExtensionCentralizerKernel
 
 namespace OAI
 

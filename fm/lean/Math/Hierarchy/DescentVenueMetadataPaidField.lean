@@ -1,5 +1,5 @@
-import hierarchy.DescentStageVenueSources
-import hierarchy.DescentStageVenueDate
+import Hierarchy.DescentStageVenueSources
+import Hierarchy.DescentStageVenueDate
 
 namespace OAI
 /-! The original funded-count column used by the ordinary node checkpoint. -/

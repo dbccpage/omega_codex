@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicSlopeEnergy
+import MeasureTheory.Falconer.Estimates.DyadicSlopeEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.GridThroughSelect
-import hierarchy.GridTickLens
+import Hierarchy.GridThroughSelect
+import Hierarchy.GridTickLens
 
 namespace OAI
 /-! # The programmed grid of an actual per-rail simulation schedule -/

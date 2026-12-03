@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.Tower
-import combinatorics.sensitivity.RecursiveChildren
+import Combinatorics.Sensitivity.Tower
+import Combinatorics.Sensitivity.RecursiveChildren
 
 namespace OAI
 

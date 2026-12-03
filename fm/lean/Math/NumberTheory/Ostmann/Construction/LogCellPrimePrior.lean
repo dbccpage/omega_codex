@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.LogCellLimit
-import number_theory.ostmann.construction.LogCellPrior
-import number_theory.ostmann.construction.LogCellWeightedLimit
+import NumberTheory.Ostmann.Construction.LogCellLimit
+import NumberTheory.Ostmann.Construction.LogCellPrior
+import NumberTheory.Ostmann.Construction.LogCellWeightedLimit
 
 namespace OAI
 

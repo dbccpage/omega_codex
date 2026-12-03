@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.HigherPrimeDigits
+import NumberTheory.JointDickman.Arithmetic.HigherPrimeDigits
 
 namespace OAI
 

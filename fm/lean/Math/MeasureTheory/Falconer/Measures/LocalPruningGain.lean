@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FiniteCellwiseCollision
-import measure_theory.falconer.estimates.SourceCollisionMultiplication
+import MeasureTheory.Falconer.Estimates.FiniteCellwiseCollision
+import MeasureTheory.Falconer.Estimates.SourceCollisionMultiplication
 
 namespace OAI
 

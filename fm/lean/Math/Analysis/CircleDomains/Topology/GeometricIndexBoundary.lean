@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.GeometricRayIndex
+import Analysis.CircleDomains.Selection.GeometricRayIndex
 
 namespace OAI
 

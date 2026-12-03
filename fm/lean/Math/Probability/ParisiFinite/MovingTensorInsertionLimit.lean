@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.SecondCoefficient
+import Probability.ParisiFinite.SecondCoefficient
 
 namespace OAI
 

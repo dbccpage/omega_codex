@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.BalanceLeaves
-import representation_theory.universal_square.balance.BalanceLift
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.BalanceLeaves
+import RepresentationTheory.UniversalSquare.Balance.BalanceLift
 
 namespace OAI
 

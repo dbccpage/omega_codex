@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAdaptiveSupport
-import number_theory.ostmann.arithmetic.WeightedArithmeticSupport
+import NumberTheory.Ostmann.Arithmetic.MovingAdaptiveSupport
+import NumberTheory.Ostmann.Arithmetic.WeightedArithmeticSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineBinaryParsing
-import computability.max_cut.machines.MachineBinaryRenameLoop
+import Computability.MaxCut.Machines.MachineBinaryParsing
+import Computability.MaxCut.Machines.MachineBinaryRenameLoop
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProfileContinuation
-import computability.border_vnp.FiniteEvaluatorBoundedSequence
-import computability.border_vnp.TransmissionHeaderPreserved
+import Computability.BorderVNP.FiniteProfileContinuation
+import Computability.BorderVNP.FiniteEvaluatorBoundedSequence
+import Computability.BorderVNP.TransmissionHeaderPreserved
 
 /-! # The unique physical history prefix at a finite field team
 

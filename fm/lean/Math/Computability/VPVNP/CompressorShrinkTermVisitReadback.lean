@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkTermPackets
+import Computability.VPVNP.CompressorShrinkTermPackets
 
 /-!
 # Operand readback of the two actual shrinking term visits

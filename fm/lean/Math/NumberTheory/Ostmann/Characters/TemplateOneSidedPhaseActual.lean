@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseSplitNorm
-import number_theory.ostmann.characters.TemplateOneSidedPhaseUnary
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseSplitNorm
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseUnary
 
 namespace OAI
 

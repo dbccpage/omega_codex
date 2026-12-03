@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeOpcodeCompute
-import computability.near_square_root.InterchangeRomEquality
+import Computability.NearSquareRoot.InterchangeOpcodeCompute
+import Computability.NearSquareRoot.InterchangeRomEquality
 
 /-! # Correctness of the numeric two-wing address checker -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.HilbertDiagonal
-import analysis.commutator.TensorActions
-import analysis.commutator.FreeWordDecomposition
+import Analysis.Commutator.HilbertDiagonal
+import Analysis.Commutator.TensorActions
+import Analysis.Commutator.FreeWordDecomposition
 
 namespace OAI
 

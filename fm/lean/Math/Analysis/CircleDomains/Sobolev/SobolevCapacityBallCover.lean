@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevLengthCapacity
+import Analysis.CircleDomains.Sobolev.SobolevLengthCapacity
 
 namespace OAI
 

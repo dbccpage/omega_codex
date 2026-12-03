@@ -1,4 +1,4 @@
-import analysis.markov_type.SpreadingLimit
+import Analysis.MarkovType.SpreadingLimit
 
 namespace OAI
 

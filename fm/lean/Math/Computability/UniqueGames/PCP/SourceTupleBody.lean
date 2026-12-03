@@ -1,6 +1,6 @@
-import computability.unique_games.pcp.SourceContextClear
-import computability.unique_games.pcp.SourceHonestLemmas
-import computability.unique_games.pcp.SourceQueryOrderLemmas
+import Computability.UniqueGames.PCP.SourceContextClear
+import Computability.UniqueGames.PCP.SourceHonestLemmas
+import Computability.UniqueGames.PCP.SourceQueryOrderLemmas
 
 namespace OAI
 

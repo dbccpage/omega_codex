@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCandidateMeta
-import hierarchy.DescentResetWindowEmittedSources
-import hierarchy.DescentResetSourceClassRAM
+import Hierarchy.DescentResetCandidateMeta
+import Hierarchy.DescentResetWindowEmittedSources
+import Hierarchy.DescentResetSourceClassRAM
 
 namespace OAI
 /-! # The four native header comparisons recover the actual reset source class -/

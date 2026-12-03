@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.Simplicial
+import Algebra.GroupRing.Simplicial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnRecordEmitter
+import Computability.BorderVNP.PackedSewnRecordEmitter
 
 /-! # The exterior sewing records at each physical site
 

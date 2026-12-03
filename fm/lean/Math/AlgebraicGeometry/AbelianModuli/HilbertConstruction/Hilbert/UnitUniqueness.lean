@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.PointData
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FamilyGroupUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.PointData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FamilyGroupUniqueness
 
 /-! # Unit Uniqueness -/
 

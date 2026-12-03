@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualAffineCover
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualAffineCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
 
 /-! # Open Chart -/
 

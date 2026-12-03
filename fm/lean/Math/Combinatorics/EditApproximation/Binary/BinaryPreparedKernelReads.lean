@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.binary.BinaryLocalGroupReads
-import combinatorics.edit_approximation.binary.BinaryLocalOnlineReads
-import combinatorics.edit_approximation.binary.BinaryContinuationReads
-import combinatorics.edit_approximation.binary.BinaryRepresentativeReads
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalKernel
+import Combinatorics.EditApproximation.Binary.BinaryLocalGroupReads
+import Combinatorics.EditApproximation.Binary.BinaryLocalOnlineReads
+import Combinatorics.EditApproximation.Binary.BinaryContinuationReads
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeReads
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalKernel
 
 namespace OAI
 

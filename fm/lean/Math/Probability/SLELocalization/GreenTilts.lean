@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle_localization.LoewnerFlow
-import probability.sle.ClippedCoordinates
+import Probability.SLELocalization.LoewnerFlow
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

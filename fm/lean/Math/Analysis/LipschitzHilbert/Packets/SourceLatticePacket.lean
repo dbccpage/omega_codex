@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.UniformPlanarRawBounds
-import analysis.lipschitz_hilbert.packets.PlanarPacketFamily
-import analysis.lipschitz_hilbert.estimates.SnappedLattice
-import analysis.lipschitz_hilbert.fourier.PhysicalPlanarJet
+import Analysis.LipschitzHilbert.Estimates.UniformPlanarRawBounds
+import Analysis.LipschitzHilbert.Packets.PlanarPacketFamily
+import Analysis.LipschitzHilbert.Estimates.SnappedLattice
+import Analysis.LipschitzHilbert.Fourier.PhysicalPlanarJet
 
 namespace OAI
 

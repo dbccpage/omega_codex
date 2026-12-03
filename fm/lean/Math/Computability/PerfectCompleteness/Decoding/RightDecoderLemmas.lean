@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.DecoderContraction
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.perfect_completeness.machines.OwnInputHeavyBounds
-import computability.perfect_completeness.sampling.BoundedListSamplingLemmas
+import Computability.PerfectCompleteness.Decoding.DecoderContraction
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.PerfectCompleteness.Machines.OwnInputHeavyBounds
+import Computability.PerfectCompleteness.Sampling.BoundedListSamplingLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.CopyRound
+import Combinatorics.KMedian.Process.CopyRound
 
 namespace OAI
 

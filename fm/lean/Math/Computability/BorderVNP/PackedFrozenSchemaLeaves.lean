@@ -1,8 +1,8 @@
-import computability.border_vnp.CellPacketGeometryHistoryGateCost
-import computability.border_vnp.PackedFrozenBottomRows
-import computability.border_vnp.PackedFrozenSubdivisionTape
-import computability.border_vnp.PackedFrozenNodeProgram
-import computability.border_vnp.PackedFinalTieFrozen
+import Computability.BorderVNP.CellPacketGeometryHistoryGateCost
+import Computability.BorderVNP.PackedFrozenBottomRows
+import Computability.BorderVNP.PackedFrozenSubdivisionTape
+import Computability.BorderVNP.PackedFrozenNodeProgram
+import Computability.BorderVNP.PackedFinalTieFrozen
 
 /-! # Enumerated rows and tagged scalar arities of the actual public schemas -/
 

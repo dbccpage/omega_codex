@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.SecondDerivativeBudget
+import NumberTheory.EgyptianFractions.SecondDerivativeBudget

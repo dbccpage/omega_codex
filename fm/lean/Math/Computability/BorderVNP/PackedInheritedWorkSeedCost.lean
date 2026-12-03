@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkBottomPrep
-import computability.border_vnp.PackedInheritedWorkSelectedScanCost
+import Computability.BorderVNP.PackedInheritedWorkBottomPrep
+import Computability.BorderVNP.PackedInheritedWorkSelectedScanCost
 
 /-! # Sparse gate budget of the repeated bottom work and extent initializer -/
 

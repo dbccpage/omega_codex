@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Green
+import Analysis.PDE.Schauder.Calculus.Schauder.Green
 
 /-! Dominated convergence for smooth Newtonian regularizations. -/
 

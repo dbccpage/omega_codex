@@ -1,6 +1,6 @@
-import projection_obstruction.higher_cell.Core
-import projection_obstruction.higher_cell.Theorem41Idempotence
-import projection_obstruction.higher_cell.Theorem42Isolation
+import ProjectionObstruction.HigherCell.Core
+import ProjectionObstruction.HigherCell.Theorem41Idempotence
+import ProjectionObstruction.HigherCell.Theorem42Isolation
 
 /-!
   # HigherCell.AxiomAudit — Axiom and Sorry Totality Audit

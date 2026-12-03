@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBinFormat
+import Hierarchy.DescentTerminalBinFormat
 
 namespace OAI
 /-! Padding a finite family of terminal bin controls with the empty route. -/

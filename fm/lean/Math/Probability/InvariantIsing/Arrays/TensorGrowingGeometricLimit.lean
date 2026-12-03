@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorGrowingDepthSelection
-import probability.invariant_ising.arrays.TensorGrowingPerturbedWard
-import probability.invariant_ising.spectral.SpectralPartition
+import Probability.InvariantIsing.Arrays.TensorGrowingDepthSelection
+import Probability.InvariantIsing.Arrays.TensorGrowingPerturbedWard
+import Probability.InvariantIsing.Spectral.SpectralPartition
 
 namespace OAI
 

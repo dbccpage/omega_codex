@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePositiveCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePositiveCorrectness
 
 namespace OAI
 

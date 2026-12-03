@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockIndex
-import computability.vpvnp.CompressorShrinkSlotScheduledRuns
-import computability.vpvnp.CompressorScriptWindow
+import Computability.VPVNP.CompressorBlockIndex
+import Computability.VPVNP.CompressorShrinkSlotScheduledRuns
+import Computability.VPVNP.CompressorScriptWindow
 
 /-! # The selected slot program's exact ordinal interval in the full block -/
 

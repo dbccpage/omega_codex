@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.ConditionalBaseEmbedding
-import number_theory.duke_prime_degree.geometry.PrefixExchangeMeasures
-import number_theory.duke_prime_degree.geometry.RootRectangleMeasures
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalBaseEmbedding
+import NumberTheory.DukePrimeDegree.Geometry.PrefixExchangeMeasures
+import NumberTheory.DukePrimeDegree.Geometry.RootRectangleMeasures
 
 namespace OAI
 

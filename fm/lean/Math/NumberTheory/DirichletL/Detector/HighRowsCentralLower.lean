@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsCentralDefect
+import NumberTheory.DirichletL.Detector.HighRowsCentralDefect
 
 namespace OAI
 

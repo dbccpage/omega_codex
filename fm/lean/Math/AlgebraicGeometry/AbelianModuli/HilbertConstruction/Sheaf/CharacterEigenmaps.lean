@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CharacterAverages
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdempotentSheafSummands
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CharacterAverages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdempotentSheafSummands
 
 /-! # Character Eigenmaps -/
 

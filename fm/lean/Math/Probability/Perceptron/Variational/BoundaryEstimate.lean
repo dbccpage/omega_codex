@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.ConvexUniform
-import probability.perceptron.variational.GlobalContact
-import probability.perceptron.pressure.PatternFree
+import Probability.Perceptron.Variational.ConvexUniform
+import Probability.Perceptron.Variational.GlobalContact
+import Probability.Perceptron.Pressure.PatternFree
 
 namespace OAI
 

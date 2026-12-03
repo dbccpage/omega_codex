@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CurveCech
-import algebraic_geometry.seshadri.geometry.PencilCokernel
+import AlgebraicGeometry.Seshadri.Cohomology.CurveCech
+import AlgebraicGeometry.Seshadri.Geometry.PencilCokernel
 
 namespace OAI
 

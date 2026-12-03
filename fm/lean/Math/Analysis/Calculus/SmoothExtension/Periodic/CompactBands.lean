@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.OpenGluing
+import Analysis.Calculus.SmoothExtension.Periodic.OpenGluing
 
 /-! Compact parameter bands suffice for smooth periodic gluing on an open
 parameter region, without extending through the region's boundary. -/

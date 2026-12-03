@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicFourierAxis
-import linear_algebra.finite_fourier.DyadicWordTransport
-import linear_algebra.finite_fourier.deformation.DyadicDeformation
-import linear_algebra.finite_fourier.convolution_grid.JetOccupiedGridCircuit
-import linear_algebra.finite_fourier.IntegralGridInputs
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicFourierAxis
+import LinearAlgebra.FiniteFourier.DyadicWordTransport
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformation
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.JetOccupiedGridCircuit
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
 
 /-! # Forward and inverse tensor Fourier circuits within each dyadic sector
 

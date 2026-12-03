@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.ProductRegularOpen
-import algebraic_geometry.cycle_class.thom.AnalyticProductMaps
-import algebraic_geometry.cycle_class.thom.product.Immersion
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductRegularOpen
+import AlgebraicGeometry.CycleClass.Thom.AnalyticProductMaps
+import AlgebraicGeometry.CycleClass.Thom.Product.Immersion
 
 /-! # Product Open Analytic -/
 

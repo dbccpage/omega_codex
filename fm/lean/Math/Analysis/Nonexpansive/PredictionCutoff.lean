@@ -1,5 +1,5 @@
-import analysis.nonexpansive.CandidateLedger
-import analysis.nonexpansive.PredictionOutputs
+import Analysis.Nonexpansive.CandidateLedger
+import Analysis.Nonexpansive.PredictionOutputs
 
 namespace OAI
 

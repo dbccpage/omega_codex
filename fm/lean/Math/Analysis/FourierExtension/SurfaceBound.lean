@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.fourier_extension.GraphCharts
-import analysis.fourier_extension.AffineArea
-import analysis.fourier_extension.MeasureFourier
+import Analysis.FourierExtension.GraphCharts
+import Analysis.FourierExtension.AffineArea
+import Analysis.FourierExtension.MeasureFourier
 
 namespace OAI
 

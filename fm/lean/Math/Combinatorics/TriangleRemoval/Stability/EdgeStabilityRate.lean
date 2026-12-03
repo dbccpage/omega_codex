@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixEdgeRadius
-import combinatorics.triangle_removal.process.TriangleIndex
+import Combinatorics.TriangleRemoval.Tracking.PrefixEdgeRadius
+import Combinatorics.TriangleRemoval.Process.TriangleIndex
 
 namespace OAI
 

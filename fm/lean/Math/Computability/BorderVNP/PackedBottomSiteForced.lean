@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomBoxInterpreter
-import computability.border_vnp.PackedBottomBankLanes
+import Computability.BorderVNP.PackedBottomBoxInterpreter
+import Computability.BorderVNP.PackedBottomBankLanes
 
 /-! # A passing original site has exactly its extracted fine wire assignment
 

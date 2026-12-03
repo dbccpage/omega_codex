@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.Divergence
-import geometry.nodal_sets.waves.FiniteWaveDerivativeBounds
+import Geometry.NodalSets.Elliptic.Divergence
+import Geometry.NodalSets.Waves.FiniteWaveDerivativeBounds
 
 namespace OAI
 

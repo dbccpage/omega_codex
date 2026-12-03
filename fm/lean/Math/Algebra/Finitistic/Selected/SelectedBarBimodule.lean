@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedOrdinaryResolution
-import algebra.finitistic.bimodule.BimoduleBarTensorComparison
+import Algebra.Finitistic.Selected.SelectedOrdinaryResolution
+import Algebra.Finitistic.Bimodule.BimoduleBarTensorComparison
 
 namespace OAI
 noncomputable section

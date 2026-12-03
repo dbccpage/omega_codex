@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRoutePreservation
-import mathematical_physics.continuum_coulomb.quantum.QuantumListLatticeProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRoutePreservation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListLatticeProgram
 
 namespace OAI
 

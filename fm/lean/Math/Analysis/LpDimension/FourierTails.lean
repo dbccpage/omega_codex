@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Sampling
+import Analysis.LpDimension.Sampling
 
 namespace OAI
 

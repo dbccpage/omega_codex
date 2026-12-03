@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.SmoothCenterCriterion
-import algebraic_geometry.resolution.blowups.global.SequenceOrderComplement
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
-import algebraic_geometry.resolution.blowups.global.DifferentialFiltration
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterCriterion
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceOrderComplement
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialFiltration
 
 /-! # Smooth Intrinsic Order Drop -/
 

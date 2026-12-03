@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.CodedLayerRestrictions
-import set_theory.partition_principle.transfinite.ExternalChronologyStageLaws
+import SetTheory.PartitionPrinciple.Definability.CodedLayerRestrictions
+import SetTheory.PartitionPrinciple.Transfinite.ExternalChronologyStageLaws
 
 namespace OAI
 

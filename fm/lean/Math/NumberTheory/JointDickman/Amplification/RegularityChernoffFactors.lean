@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RegularitySievePrimes
-import number_theory.joint_dickman.amplification.DyadicTailSum
+import NumberTheory.JointDickman.Arithmetic.RegularitySievePrimes
+import NumberTheory.JointDickman.Amplification.DyadicTailSum
 
 namespace OAI
 

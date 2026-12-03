@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemIssuedGroups
-import hierarchy.DescentResetStemHalo
-import hierarchy.DescentFallbackSignedPeer
+import Hierarchy.DescentResetStemIssuedGroups
+import Hierarchy.DescentResetStemHalo
+import Hierarchy.DescentFallbackSignedPeer
 
 namespace OAI
 /-! # Reading the original source class on either side of a signed stem -/

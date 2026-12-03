@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.convexity.MovingCenterSemibound
-import analysis.biholder_transport.linear_algebra.HessianSequentialUpper
+import Analysis.BiholderTransport.Convexity.MovingCenterSemibound
+import Analysis.BiholderTransport.LinearAlgebra.HessianSequentialUpper
 
 namespace OAI
 

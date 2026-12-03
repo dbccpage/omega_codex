@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireAlignedSlots
-import hierarchy.ProtocolRAMCatalogueRows
-import hierarchy.TaggedWirePaidRead
+import Hierarchy.TaggedWireAlignedSlots
+import Hierarchy.ProtocolRAMCatalogueRows
+import Hierarchy.TaggedWirePaidRead
 
 namespace OAI
 /-! # Measured catalogue groups and original slot numbers at the terminal emission -/

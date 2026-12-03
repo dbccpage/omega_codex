@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.profiles.ProfileFiniteMarks
-import combinatorics.balanced_ryser.profiles.ProfileGridCounting
-import combinatorics.balanced_ryser.profiles.ProfileGridDetection
+import Combinatorics.BalancedRyser.Profiles.ProfileFiniteMarks
+import Combinatorics.BalancedRyser.Profiles.ProfileGridCounting
+import Combinatorics.BalancedRyser.Profiles.ProfileGridDetection
 
 namespace OAI
 

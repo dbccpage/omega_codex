@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Price
-import computability.integer_multiplication.TMModel
+import Computability.MultitapeWeakETH.Price
+import Computability.IntegerMultiplication.TMModel
 
 /-! # Exact clock transfer from absolute-position tapes to the Weak ETH machine
 

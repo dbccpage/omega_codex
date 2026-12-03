@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalLevelMap
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientComposition
 
 /-! # Level Map Composition -/
 

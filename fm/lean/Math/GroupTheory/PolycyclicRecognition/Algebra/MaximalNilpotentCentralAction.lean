@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralFiltrationAction
-import group_theory.polycyclic_recognition.algebra.MaximalNilpotentNormal
+import GroupTheory.PolycyclicRecognition.Algebra.CentralFiltrationAction
+import GroupTheory.PolycyclicRecognition.Algebra.MaximalNilpotentNormal
 
 namespace OAI
 

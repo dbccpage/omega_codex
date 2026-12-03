@@ -1,6 +1,6 @@
-import hierarchy.ProbeStagePhysicalDirectory
-import hierarchy.ProbeStageRecordOutputs
-import hierarchy.ProbeStagePhysicalChoice
+import Hierarchy.ProbeStagePhysicalDirectory
+import Hierarchy.ProbeStageRecordOutputs
+import Hierarchy.ProbeStagePhysicalChoice
 
 namespace OAI
 /-! # Reading a true endpoint input from the fixed banks and true earlier counts -/

@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.MeasurableFlow
+import Dynamics.TriangleBilliards.MeasurableFlow
 
 namespace OAI
 

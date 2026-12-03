@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualIsogenyKernel
-import representation_theory.theta.geometric.VectorPeriodDifferential
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualIsogenyKernel
+import RepresentationTheory.Theta.Geometric.VectorPeriodDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 
 /-! # Isogeny Differential -/
 

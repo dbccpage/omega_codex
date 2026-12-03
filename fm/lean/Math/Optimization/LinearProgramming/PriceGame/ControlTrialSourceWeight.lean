@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlTrialArrayTree
-import optimization.linear_programming.price_game.ControlTrialGainWire
-import optimization.linear_programming.price_game.ControlTrialSourceNode
-import optimization.linear_programming.price_game.ControlTrialSchedulePrefix
+import Optimization.LinearProgramming.PriceGame.ControlTrialArrayTree
+import Optimization.LinearProgramming.PriceGame.ControlTrialGainWire
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceNode
+import Optimization.LinearProgramming.PriceGame.ControlTrialSchedulePrefix
 
 namespace OAI
 namespace Optimization

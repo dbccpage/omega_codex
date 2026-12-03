@@ -1,4 +1,4 @@
-import analysis.hodge_theory.Integration
+import Analysis.HodgeTheory.Integration
 
 /-! # Chart Integration -/
 

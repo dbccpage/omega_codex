@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.IsomorphicCoordinateTransport
-import algebraic_geometry.picard.poincare_bundle.vertical.KernelDescent
-import algebraic_geometry.picard.poincare_bundle.FramedDescentIso
+import AlgebraicGeometry.Picard.PoincareBundle.IsomorphicCoordinateTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.KernelDescent
+import AlgebraicGeometry.Picard.PoincareBundle.FramedDescentIso
 
 /-! # Isomorphic Vertical Descent -/
 

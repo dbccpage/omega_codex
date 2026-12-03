@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.BoxMonomials
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.RationalCurveFrames
-import geometry.split_tangent.LeafPolynomialGrowth
+import Geometry.SplitTangent.BoxMonomials
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.RationalCurveFrames
+import Geometry.SplitTangent.LeafPolynomialGrowth
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.energy.NaturalInputMatches
-import number_theory.dirichlet_l.energy.OriginalHighReflectionSymmetric
-import number_theory.dirichlet_l.energy.ReferenceLivePower
-import number_theory.dirichlet_l.energy.FixedRadialReduction
-import number_theory.dirichlet_l.energy.PhysicalEntry
+import NumberTheory.DirichletL.Energy.NaturalInputMatches
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionSymmetric
+import NumberTheory.DirichletL.Energy.ReferenceLivePower
+import NumberTheory.DirichletL.Energy.FixedRadialReduction
+import NumberTheory.DirichletL.Energy.PhysicalEntry
 
 namespace OAI
 

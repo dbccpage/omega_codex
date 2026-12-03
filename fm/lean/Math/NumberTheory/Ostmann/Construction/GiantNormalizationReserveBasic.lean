@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ScaleReserves
-import number_theory.ostmann.construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Conclusion.ScaleReserves
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
 
 namespace OAI
 

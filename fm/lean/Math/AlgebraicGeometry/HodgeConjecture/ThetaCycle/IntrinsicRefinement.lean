@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalCovers
-import algebraic_geometry.complex_multiplication.hodge_comparison.AlgebraicPeriodMap
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalCovers
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AlgebraicPeriodMap
 
 /-! # Intrinsic Refinement -/
 

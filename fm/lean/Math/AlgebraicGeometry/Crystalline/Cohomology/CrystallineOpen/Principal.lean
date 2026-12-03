@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.OpenLift
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Opens
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.OpenLift
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Opens
 
 /-! # Principal -/
 

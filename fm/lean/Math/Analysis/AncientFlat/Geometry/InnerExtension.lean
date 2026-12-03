@@ -1,6 +1,6 @@
-import analysis.ancient_flat.geometry.ExtensionHolder
-import analysis.ancient_flat.evolution.FiniteScaling
-import analysis.ancient_flat.weighted.ExactXNorm
+import Analysis.AncientFlat.Geometry.ExtensionHolder
+import Analysis.AncientFlat.Evolution.FiniteScaling
+import Analysis.AncientFlat.Weighted.ExactXNorm
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledEffectiveCross
-import computability.near_square_root.CRTControlledPrefixCommand
-import computability.near_square_root.CRTPositionOpcodeCall
+import Computability.NearSquareRoot.CRTControlledEffectiveCross
+import Computability.NearSquareRoot.CRTControlledPrefixCommand
+import Computability.NearSquareRoot.CRTPositionOpcodeCall
 
 /-! # A single rectangular command template for the packed position opcode
 

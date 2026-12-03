@@ -1,4 +1,4 @@
-import computability.fourier_transform.CompilerEnvironment
+import Computability.FourierTransform.CompilerEnvironment
 
 namespace OAI
 

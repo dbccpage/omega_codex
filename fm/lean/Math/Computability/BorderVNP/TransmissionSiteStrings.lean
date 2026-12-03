@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionSources
+import Computability.BorderVNP.TransmissionSources
 
 /-!
 # The private site-description suffix in the live literal

@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PairedBranchLaws
-import geometry.rcd.transport.PairedEntropyChords
-import geometry.rcd.transport.ResolvedSubplanEntropyBounds
+import Geometry.RCD.Transport.PairedBranchLaws
+import Geometry.RCD.Transport.PairedEntropyChords
+import Geometry.RCD.Transport.ResolvedSubplanEntropyBounds
 
 namespace OAI
 

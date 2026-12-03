@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.HartogsPrincipal
+import AlgebraicGeometry.Seshadri.Blowup.HartogsPrincipal
 
 namespace OAI
 

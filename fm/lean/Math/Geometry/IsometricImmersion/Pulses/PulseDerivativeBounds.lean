@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseProfiles
+import Geometry.IsometricImmersion.Pulses.PulseProfiles
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Topology.Algebra.Order.Field

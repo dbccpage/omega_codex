@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkResidentHeaders
-import computability.vpvnp.PairShrinkPublishedSupplyWords
+import Computability.VPVNP.PairShrinkResidentHeaders
+import Computability.VPVNP.PairShrinkPublishedSupplyWords
 
 /-! # Chronological retention of a shrinking level's resident header -/
 

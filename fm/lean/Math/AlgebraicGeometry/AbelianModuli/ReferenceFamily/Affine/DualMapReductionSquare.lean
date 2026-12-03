@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftReduction
-import algebraic_geometry.abelian_moduli.reference_family.affine.SelfLiftDerivations
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartCoefficientConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.SelfLiftDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartCoefficientConormal
 
 /-! # Dual Map Reduction Square -/
 

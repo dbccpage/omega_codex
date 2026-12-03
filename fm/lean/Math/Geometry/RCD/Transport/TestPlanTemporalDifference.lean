@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MovingLinearDifference
-import analysis.rcd_heat.SobolevTestPlan
+import Geometry.RCD.Sobolev.MovingLinearDifference
+import Analysis.RCDHeat.SobolevTestPlan
 
 namespace OAI
 

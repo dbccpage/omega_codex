@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledNarrowTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledNarrowTail
 
 namespace OAI
 

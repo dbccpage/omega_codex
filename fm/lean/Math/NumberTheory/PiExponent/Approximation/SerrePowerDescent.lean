@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.ModuleLinePowerLaws
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.local_algebra.FiniteGlobalPresentation
+import NumberTheory.PiExponent.Approximation.ModuleLinePowerLaws
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.LocalAlgebra.FiniteGlobalPresentation
 
 namespace OAI
 

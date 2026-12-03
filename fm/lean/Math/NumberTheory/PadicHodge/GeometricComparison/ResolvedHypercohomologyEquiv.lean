@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.section.Hypercohomology
-import number_theory.padic_hodge.geometric_comparison.DerivedQuasiIsoNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Section.Hypercohomology
+import NumberTheory.PadicHodge.GeometricComparison.DerivedQuasiIsoNaturality
 
 /-! # Resolved Hypercohomology Equiv -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBRemoteMismatch
-import mathematical_physics.defocusing_nls.spectrum.SpectralOscillatoryData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBRemoteMismatch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOscillatoryData
 
 namespace OAI
 

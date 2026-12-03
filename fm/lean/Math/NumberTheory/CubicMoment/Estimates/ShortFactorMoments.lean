@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimaryMultiplicity
+import NumberTheory.CubicMoment.Estimates.PrimaryMultiplicity
 
 namespace OAI
 

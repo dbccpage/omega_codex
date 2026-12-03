@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshOpen
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.PhysicalWalshOpen
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Closing a finite Walsh program under a recursive call
 

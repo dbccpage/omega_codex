@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LineBundleEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LineBundleEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldCohomology
 
 /-! # Euler -/
 

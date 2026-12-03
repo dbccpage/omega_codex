@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.BandBases
-import algebraic_geometry.character_varieties.cutting.RefinedDiagram
+import AlgebraicGeometry.CharacterVarieties.Frames.BandBases
+import AlgebraicGeometry.CharacterVarieties.Cutting.RefinedDiagram
 
 namespace OAI
 

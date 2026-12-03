@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.Concrete
-import algebraic_geometry.comparison.betti.projective.ComponentPresentations
-import algebraic_geometry.comparison.betti.Component
+import AlgebraicGeometry.Comparison.Betti.Projective.Concrete
+import AlgebraicGeometry.Comparison.Betti.Projective.ComponentPresentations
+import AlgebraicGeometry.Comparison.Betti.Component
 
 /-! # Smooth Isomorphism -/
 

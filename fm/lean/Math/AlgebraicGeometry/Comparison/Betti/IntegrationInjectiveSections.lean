@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.GlobalIntegrationSheafification
-import algebraic_geometry.comparison.betti.smooth.SingularInjective
+import AlgebraicGeometry.Comparison.Betti.GlobalIntegrationSheafification
+import AlgebraicGeometry.Comparison.Betti.Smooth.SingularInjective
 
 /-! # Integration Injective Sections -/
 

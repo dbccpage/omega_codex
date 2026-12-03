@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressionHistory
-import computability.vpvnp.CompressorRecordRefreshPrepareAllocation
-import computability.vpvnp.CompressorRecordRefreshAdmitted
+import Computability.VPVNP.CompressionHistory
+import Computability.VPVNP.CompressorRecordRefreshPrepareAllocation
+import Computability.VPVNP.CompressorRecordRefreshAdmitted
 
 /-!
 # Native construction of a complete degree-refresh level

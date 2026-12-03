@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPaletteSelect
-import hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentOrdinaryPaletteSelect
+import Hierarchy.DescentPackedColumnHardware
 
 namespace OAI
 /-! Complete origin-indexed primitive books on the issued destination plate. -/

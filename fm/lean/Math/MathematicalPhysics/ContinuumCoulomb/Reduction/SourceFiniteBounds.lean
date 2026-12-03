@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.TargetHubbardParameters
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedGramSpacing
+import MathematicalPhysics.ContinuumCoulomb.Reduction.TargetHubbardParameters
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedGramSpacing
 
 namespace OAI
 

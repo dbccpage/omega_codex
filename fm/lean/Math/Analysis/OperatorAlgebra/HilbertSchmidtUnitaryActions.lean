@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ReducedDensityPredual
+import Analysis.OperatorAlgebra.ReducedDensityPredual
 
 namespace OAI
 

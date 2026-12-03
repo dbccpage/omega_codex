@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.PatchCenterIntegrable
-import analysis.coulomb_ionization.variational.FullPotentialComparison
-import analysis.coulomb_ionization.field_analysis.FreshFieldTower
+import Analysis.CoulombIonization.Variational.PatchCenterIntegrable
+import Analysis.CoulombIonization.Variational.FullPotentialComparison
+import Analysis.CoulombIonization.FieldAnalysis.FreshFieldTower
 
 namespace OAI
 

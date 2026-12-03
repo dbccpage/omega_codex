@@ -1,7 +1,7 @@
-import information_theory.quantum_circuit.Backward
-import information_theory.quantum_circuit.Asymptotics
-import information_theory.quantum_circuit.ScaleInduction
-import information_theory.quantum_circuit.DepthZero
+import InformationTheory.QuantumCircuit.Backward
+import InformationTheory.QuantumCircuit.Asymptotics
+import InformationTheory.QuantumCircuit.ScaleInduction
+import InformationTheory.QuantumCircuit.DepthZero
 
 namespace OAI
 

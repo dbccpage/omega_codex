@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashSelectTermination
-import algorithms.subexponential_sat.sqrt_log.HashSelectQueries
-import algorithms.subexponential_sat.sqrt_log.HashInput
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectTermination
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectQueries
+import Algorithms.SubexponentialSAT.SqrtLog.HashInput
 
 namespace OAI.Algorithms
 

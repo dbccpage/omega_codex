@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationExpectedDeficit
+import Analysis.CoulombRadii.Propagation.PropagationExpectedDeficit
 
 namespace OAI
 

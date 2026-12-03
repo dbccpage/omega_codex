@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassMorphism
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterPoincareSquare
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterDeformationClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterPoincareSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterDeformationClass
 
 /-! # Parameter Class Morphism -/
 

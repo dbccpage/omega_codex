@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.DyadicBochnerSmallness
-import geometry.rcd.heat.DyadicHeatMeanComparison
-import geometry.rcd.heat.EventualDyadicHeatCumulative
-import geometry.rcd.heat.HeatToleranceSelection
-import geometry.rcd.heat.UniformSupportedHeatBounds
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.DyadicBochnerSmallness
+import Geometry.RCD.Heat.DyadicHeatMeanComparison
+import Geometry.RCD.Heat.EventualDyadicHeatCumulative
+import Geometry.RCD.Heat.HeatToleranceSelection
+import Geometry.RCD.Heat.UniformSupportedHeatBounds
 
 namespace OAI
 

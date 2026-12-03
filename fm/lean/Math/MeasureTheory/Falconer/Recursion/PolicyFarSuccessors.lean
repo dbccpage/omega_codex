@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.PolicyPositiveBranches
-import measure_theory.falconer.estimates.FarCellCount
+import MeasureTheory.Falconer.Shells.PolicyPositiveBranches
+import MeasureTheory.Falconer.Estimates.FarCellCount
 
 namespace OAI
 

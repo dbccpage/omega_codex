@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.StrongReturnExclusion
-import number_theory.duke_prime_degree.dynamics.ExceptionalReturns
+import NumberTheory.DukePrimeDegree.Dynamics.StrongReturnExclusion
+import NumberTheory.DukePrimeDegree.Dynamics.ExceptionalReturns
 
 namespace OAI
 

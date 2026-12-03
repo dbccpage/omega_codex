@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big.AffineComparison
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicGeneratorSections
-import algebraic_geometry.crystalline.cohomology.affine.SectionEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.Big.AffineComparison
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicGeneratorSections
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.SectionEvaluation
 
 /-! # Affine Section Evaluation -/
 

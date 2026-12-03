@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedSewnMarkedWords
-import computability.border_vnp.DiagonalSignedSewnProgramLoad
-import computability.border_vnp.PackedBankTerminalSiteCaps
+import Computability.BorderVNP.DiagonalSignedSewnMarkedWords
+import Computability.BorderVNP.DiagonalSignedSewnProgramLoad
+import Computability.BorderVNP.PackedBankTerminalSiteCaps
 
 /-! # Compiled signed cell loads and marked operand bounds on one concrete seed -/
 

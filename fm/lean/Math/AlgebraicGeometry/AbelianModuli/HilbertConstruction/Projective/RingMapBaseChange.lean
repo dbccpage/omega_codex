@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientFunctoriality
 
 /-! # Ring Map Base Change -/
 

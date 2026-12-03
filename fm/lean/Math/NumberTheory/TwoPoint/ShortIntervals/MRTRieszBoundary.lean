@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTZetaRectangle
+import NumberTheory.TwoPoint.ShortIntervals.MRTZetaRectangle
 
 namespace OAI
 

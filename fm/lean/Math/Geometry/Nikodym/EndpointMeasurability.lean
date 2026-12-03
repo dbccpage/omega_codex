@@ -1,5 +1,5 @@
-import geometry.nikodym.CompactCurveRestricted
-import geometry.nikodym.EndpointFamily
+import Geometry.Nikodym.CompactCurveRestricted
+import Geometry.Nikodym.EndpointFamily
 
 noncomputable section
 open Set Metric _root_.MeasureTheory

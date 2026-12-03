@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.ParameterLines
-import algebraic_geometry.abelian_scheme.isogeny_quotient.StagedRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.ParameterLines
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.StagedRecovery
 
 /-! # Recovered Lines -/
 

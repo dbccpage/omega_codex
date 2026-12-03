@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.IntegralScoredKernel
+import Combinatorics.Progressions.Sampling.IntegralScoredKernel
 
 namespace OAI
 

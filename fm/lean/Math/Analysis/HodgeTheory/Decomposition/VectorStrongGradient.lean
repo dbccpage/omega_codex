@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorStrongSobolev
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongCoefficientProducts
+import Analysis.HodgeTheory.Decomposition.VectorStrongSobolev
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongCoefficientProducts
 
 /-! # Vector Strong Gradient -/
 

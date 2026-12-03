@@ -1,6 +1,6 @@
-import computability.vpvnp.SlotDemandSlices
-import computability.vpvnp.DegreeRefreshKernel
-import computability.vpvnp.ShrinkPayload
+import Computability.VPVNP.SlotDemandSlices
+import Computability.VPVNP.DegreeRefreshKernel
+import Computability.VPVNP.ShrinkPayload
 import Mathlib.Data.Fin.Tuple.Take
 
 /-!

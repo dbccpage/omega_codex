@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.PrincipalDifferentialSmoothness
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealSheaf
-import algebraic_geometry.resolution.blowups.affine.IdealSheafIdentification
+import AlgebraicGeometry.Resolution.Blowups.PrincipalDifferentialSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealSheafIdentification
 
 /-! # Principal Differential Smoothness -/
 

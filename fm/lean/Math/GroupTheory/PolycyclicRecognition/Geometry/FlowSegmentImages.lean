@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.WordChartFlowHeight
-import group_theory.polycyclic_recognition.analysis.SupportTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.WordChartFlowHeight
+import GroupTheory.PolycyclicRecognition.Analysis.SupportTemplates
 
 namespace OAI
 

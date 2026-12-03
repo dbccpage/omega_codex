@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.PreparedSeparatorRefinement
-import combinatorics.low_space_subset_sum.counting.Magnitudes
+import Combinatorics.LowSpaceSubsetSum.Separators.PreparedSeparatorRefinement
+import Combinatorics.LowSpaceSubsetSum.Counting.Magnitudes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.EmbeddingCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.OperationsIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.GroupObjectClassifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.EmbeddingCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.OperationsIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.GroupObjectClassifier
 
 /-! # Presented Group Graph Bounds -/
 

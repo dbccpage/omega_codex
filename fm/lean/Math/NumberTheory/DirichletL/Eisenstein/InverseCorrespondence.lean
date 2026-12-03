@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CubeCuspAverage
+import NumberTheory.DirichletL.Eisenstein.CubeCuspAverage
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedBlockKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientKernels
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberPolarizationType
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedBlockKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientKernels
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberPolarizationType
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberLattices
 
 /-! # Isogeny Quotient Cokernel Type -/
 

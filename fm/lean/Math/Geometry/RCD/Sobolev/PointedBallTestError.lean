@@ -1,6 +1,6 @@
-import geometry.rcd.metric.MeasuredBallSetIntegrals
-import geometry.rcd.harmonic.PointedRadialDistance
-import geometry.rcd.sobolev.BoundedSetTestError
+import Geometry.RCD.Metric.MeasuredBallSetIntegrals
+import Geometry.RCD.Harmonic.PointedRadialDistance
+import Geometry.RCD.Sobolev.BoundedSetTestError
 
 namespace OAI
 

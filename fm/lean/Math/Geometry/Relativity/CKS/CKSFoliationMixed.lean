@@ -1,5 +1,5 @@
-import geometry.relativity.cks.LogPhysicalFoliation
-import geometry.relativity.cks.CKSTensorMixed
+import Geometry.Relativity.CKS.LogPhysicalFoliation
+import Geometry.Relativity.CKS.CKSTensorMixed
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallReductionCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.DeRhamReduction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallReductionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.DeRhamReduction
 
 /-! # Small Reduction -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.MaskSolve
+import Optimization.LinearProgramming.Elimination.MaskSolve
 
 /-! Augmenting the ordered row list by the right-hand side both detects inconsistency
 and makes its Gram right-hand side available as a contiguous row in memory. -/

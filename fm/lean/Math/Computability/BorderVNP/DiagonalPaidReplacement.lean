@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCellLeaves
-import computability.border_vnp.ShortenNetworkBundle
-import computability.border_vnp.CrossingDescent
+import Computability.BorderVNP.DiagonalCellLeaves
+import Computability.BorderVNP.ShortenNetworkBundle
+import Computability.BorderVNP.CrossingDescent
 
 /-!
 # Paying for a crossing over the formal parameter ring

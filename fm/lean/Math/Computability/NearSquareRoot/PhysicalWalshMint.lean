@@ -1,5 +1,5 @@
-import computability.integer_multiplication.carry.Figure
-import computability.near_square_root.BoundedProgram
+import Computability.IntegerMultiplication.Carry.Figure
+import Computability.NearSquareRoot.BoundedProgram
 
 /-! # Expanding binary descriptor parameters to unary tape headers
 

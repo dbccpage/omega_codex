@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineConvolutionL4
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionL4
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.SpecialFunctions.Pow.Integral
 

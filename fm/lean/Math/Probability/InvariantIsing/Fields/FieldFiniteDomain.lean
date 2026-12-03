@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldMajorantFold
+import Probability.InvariantIsing.Fields.FieldMajorantFold
 
 namespace OAI
 

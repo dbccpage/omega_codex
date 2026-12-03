@@ -1,6 +1,6 @@
 import Mathlib
-import probability.unimodular_percolation.deformation.Corridors
-import probability.unimodular_percolation.two_cluster.Bounds
+import Probability.UnimodularPercolation.Deformation.Corridors
+import Probability.UnimodularPercolation.TwoCluster.Bounds
 
 namespace OAI
 

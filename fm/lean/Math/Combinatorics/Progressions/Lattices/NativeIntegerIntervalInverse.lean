@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.NativeTranslatedBoxInverse
+import Combinatorics.Progressions.Geometry.NativeTranslatedBoxInverse
 
 namespace OAI
 

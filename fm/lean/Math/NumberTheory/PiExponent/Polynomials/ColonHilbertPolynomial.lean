@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.ColonHilbertStep
-import number_theory.pi_exponent.local_algebra.PositiveDimensionalHilbert
+import NumberTheory.PiExponent.LocalAlgebra.ColonHilbertStep
+import NumberTheory.PiExponent.LocalAlgebra.PositiveDimensionalHilbert
 
 namespace OAI
 

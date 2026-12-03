@@ -1,4 +1,4 @@
-import probability.sle.loewner.CapacityRadiusBound
+import Probability.SLE.Loewner.CapacityRadiusBound
 
 namespace OAI
 

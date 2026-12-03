@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.RetainedComparison
-import analysis.laughlin.four_body.TargetResolution
+import Analysis.Laughlin.FourBody.RetainedComparison
+import Analysis.Laughlin.FourBody.TargetResolution
 
 namespace OAI
 

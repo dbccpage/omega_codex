@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalSignedTerminal
-import combinatorics.k_median.probability.BernoulliRunProgram
-import combinatorics.k_median.process.RoundingRunProgram
+import Combinatorics.KMedian.Rounding.RationalSignedTerminal
+import Combinatorics.KMedian.Probability.BernoulliRunProgram
+import Combinatorics.KMedian.Process.RoundingRunProgram
 
 namespace OAI
 

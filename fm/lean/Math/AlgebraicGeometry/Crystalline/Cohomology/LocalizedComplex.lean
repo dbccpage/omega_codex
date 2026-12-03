@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.LocalizationExactnessOf
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizationExactnessOf
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 

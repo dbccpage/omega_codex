@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.QuadSmulVec
+import Combinatorics.KMedianRecovery.Recovery.QuadSmulVec
 
 namespace OAI
 

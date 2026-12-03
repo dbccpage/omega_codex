@@ -1,4 +1,4 @@
-import dynamics.standard_map.IntensityBounds
+import Dynamics.StandardMap.IntensityBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.InteriorQuadraticDefect
+import Geometry.RCD.Harmonic.InteriorQuadraticDefect
 
 namespace OAI
 

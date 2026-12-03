@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamPresentationTo
-import number_theory.padic_hodge.integral_comparison.BilinearQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPresentationTo
+import NumberTheory.PadicHodge.IntegralComparison.BilinearQuotient
 import Lean.Elab.Tactic.Omega
 
 /-! # Wedge -/

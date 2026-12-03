@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeronSpecialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberGeneration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeronSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberGeneration
 
 /-! # Point Specialization Formula -/
 

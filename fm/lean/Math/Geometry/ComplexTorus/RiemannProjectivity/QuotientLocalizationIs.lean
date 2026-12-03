@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.GraphRegular
+import Geometry.ComplexTorus.RiemannProjectivity.GraphRegular
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.Localization.BaseChange
 

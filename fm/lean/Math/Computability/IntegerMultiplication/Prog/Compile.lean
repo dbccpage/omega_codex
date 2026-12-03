@@ -1,5 +1,5 @@
-import computability.integer_multiplication.TMProgram
-import computability.integer_multiplication.sm.Output
+import Computability.IntegerMultiplication.TMProgram
+import Computability.IntegerMultiplication.SM.Output
 import Mathlib.Data.Finset.Dedup
 import Mathlib.Data.Fintype.List
 import Mathlib.Tactic.FinCases

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
-import algebraic_topology.cohomology.singular.Contractible
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
+import AlgebraicTopology.Cohomology.Singular.Contractible
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
 
 /-! # Principal Boundary -/
 

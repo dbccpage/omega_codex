@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.OrdinaryActivation
-import geometry.periodic_tiling.CommonSeedOutputs
-import geometry.periodic_tiling.Dependence
+import Geometry.PeriodicTiling.OrdinaryActivation
+import Geometry.PeriodicTiling.CommonSeedOutputs
+import Geometry.PeriodicTiling.Dependence
 
 namespace OAI
 

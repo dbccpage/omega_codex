@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBoundsNumerics
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeCounts
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBoundsNumerics
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeCounts
 
 namespace OAI
 

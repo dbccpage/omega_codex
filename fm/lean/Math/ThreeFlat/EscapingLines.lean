@@ -1,5 +1,5 @@
-import three_flat.Horofunction
-import three_flat.EscapingRay
+import ThreeFlat.Horofunction
+import ThreeFlat.EscapingRay
 
 namespace OAI
 /-! # Lines from two escaping endpoints

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.UniformStableFine
-import algebraic_geometry.abelian_moduli.reference_family.UniformAuxiliaryParameters
-import algebraic_geometry.abelian_moduli.reference_family.pure.FineBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniformStableFine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniformAuxiliaryParameters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.FineBaseChange
 
 /-! # Concrete Auxiliary Pure Model -/
 

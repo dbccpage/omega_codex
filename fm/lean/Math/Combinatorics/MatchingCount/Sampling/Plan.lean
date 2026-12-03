@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.RankOrder
+import Combinatorics.MatchingCount.Sampling.RankOrder
 
 namespace OAI
 

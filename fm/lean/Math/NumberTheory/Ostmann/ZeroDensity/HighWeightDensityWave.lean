@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.HighWeightPeriodicMass
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightPeriodicMass
 
 namespace OAI
 

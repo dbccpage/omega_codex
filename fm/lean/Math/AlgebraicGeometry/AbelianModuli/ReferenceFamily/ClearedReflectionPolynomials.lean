@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionCongruenceCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionCongruenceCoefficients
 import Mathlib.Algebra.Ring.GeomSum
 
 /-! # Cleared Reflection Polynomials -/

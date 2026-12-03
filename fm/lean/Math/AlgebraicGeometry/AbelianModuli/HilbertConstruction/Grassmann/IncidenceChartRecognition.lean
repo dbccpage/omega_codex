@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceScheme
 
 /-! # Incidence Chart Recognition -/
 

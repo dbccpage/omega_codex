@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryTensorFiniteMatrix
-import algebra.finitistic.ordinary.OrdinaryTensorColumnAcyclic
-import algebra.finitistic.ordinary.OrdinaryIntegerResolution
+import Algebra.Finitistic.Ordinary.OrdinaryTensorFiniteMatrix
+import Algebra.Finitistic.Ordinary.OrdinaryTensorColumnAcyclic
+import Algebra.Finitistic.Ordinary.OrdinaryIntegerResolution
 
 namespace OAI
 noncomputable section

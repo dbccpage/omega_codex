@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianEntropyIntegrability
+import Analysis.FreeEntropy.GaussianEntropyIntegrability
 
 namespace OAI
 

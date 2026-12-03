@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.IndexedLimit
-import analysis.pde.nonlinear.MatrixFamily
-import analysis.pde.dirichlet.C2HolderQuaternion
+import Analysis.PDE.Nonlinear.IndexedLimit
+import Analysis.PDE.Nonlinear.MatrixFamily
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
 
 /-! The actual Moore equation improves a C²,α potential by one derivative. -/
 

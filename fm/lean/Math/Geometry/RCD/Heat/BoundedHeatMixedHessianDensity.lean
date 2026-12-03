@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.BoundedRegularMixedHessianDensity
-import geometry.rcd.heat.BoundedHeatSobolevData
-import geometry.rcd.heat.HeatGeneratorAmplitude
-import geometry.rcd.heat.HeatIteratedLaplacian
-import geometry.rcd.sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Coordinates.BoundedRegularMixedHessianDensity
+import Geometry.RCD.Heat.BoundedHeatSobolevData
+import Geometry.RCD.Heat.HeatGeneratorAmplitude
+import Geometry.RCD.Heat.HeatIteratedLaplacian
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
 
 namespace OAI
 

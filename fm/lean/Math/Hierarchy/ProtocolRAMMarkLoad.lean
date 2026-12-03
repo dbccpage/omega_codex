@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMMarkResult
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMMarkResult
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Initialize the purchase workspace from the signed tile bank and run it -/

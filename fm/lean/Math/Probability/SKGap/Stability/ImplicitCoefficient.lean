@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.stability.StableFields
-import probability.sk_gap.localization.Operation
-import probability.sk_gap.localization.PhiCoefficient
-import probability.sk_gap.stability.ImplicitLinear
+import Probability.SKGap.Stability.StableFields
+import Probability.SKGap.Localization.Operation
+import Probability.SKGap.Localization.PhiCoefficient
+import Probability.SKGap.Stability.ImplicitLinear
 
 namespace OAI
 

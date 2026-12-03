@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.tensor.Blocks
-import linear_algebra.matrix_exponent.upper.tensor.Rank
-import linear_algebra.matrix_multiplication.tensor.ComplexMatrixTensor
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Blocks
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Rank
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.LinearAlgebra.Prod

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureMeasure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureMeasure
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

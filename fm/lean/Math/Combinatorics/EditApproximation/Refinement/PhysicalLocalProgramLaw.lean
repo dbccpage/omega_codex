@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalGroupKeys
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalGroupKeys
 
 namespace OAI
 

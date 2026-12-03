@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.process.RelativeNoiseExit
-import combinatorics.triangle_removal.tracking.CodegreeNoiseRadius
-import combinatorics.triangle_removal.process.CommonNeighborsComplete
-import combinatorics.triangle_removal.asymptotics.DensityEdgeSafe
+import Combinatorics.TriangleRemoval.Process.RelativeNoiseExit
+import Combinatorics.TriangleRemoval.Tracking.CodegreeNoiseRadius
+import Combinatorics.TriangleRemoval.Process.CommonNeighborsComplete
+import Combinatorics.TriangleRemoval.Asymptotics.DensityEdgeSafe
 
 namespace OAI
 

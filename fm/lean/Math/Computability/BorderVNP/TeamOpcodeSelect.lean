@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamLocalClockPC
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.BorderVNP.TeamLocalClockPC
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-! # Selecting a private routine by its live register word
 

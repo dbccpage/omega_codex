@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChipTapes
+import Hierarchy.DescentTerminalChipTapes
 
 namespace OAI
 /-! # Literal pin views and shared tables of the terminal emitter -/

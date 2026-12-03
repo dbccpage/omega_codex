@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.PolynomialTest
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoordinateBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.PolynomialTest
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoordinateBasis
 import Mathlib.Data.Set.Finite.Range
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SetupPrimitives
-import algorithms.subexponential_sat.SubexpBlockParameterProgram
-import algorithms.subexponential_sat.sqrt_log.SparseCodeParameters
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SetupPrimitives
+import Algorithms.SubexponentialSAT.SubexpBlockParameterProgram
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeParameters
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramBounds
 
 namespace OAI.Algorithms
 

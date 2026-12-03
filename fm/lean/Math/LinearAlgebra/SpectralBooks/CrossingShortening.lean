@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.Alternative
-import linear_algebra.spectral_books.Crossing
-import linear_algebra.spectral_books.CrossingTensor
-import linear_algebra.spectral_books.AxisSites
+import LinearAlgebra.SpectralBooks.Alternative
+import LinearAlgebra.SpectralBooks.Crossing
+import LinearAlgebra.SpectralBooks.CrossingTensor
+import LinearAlgebra.SpectralBooks.AxisSites
 
 /-!
 # A fixed-format shortening from strict spectral comparison

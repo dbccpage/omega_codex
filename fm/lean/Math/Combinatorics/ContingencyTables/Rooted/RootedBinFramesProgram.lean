@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.BinVectorProgram
-import combinatorics.contingency_tables.rooted.RootedCatalogGrid
+import Combinatorics.ContingencyTables.Machines.BinVectorProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCatalogGrid
 
 namespace OAI
 

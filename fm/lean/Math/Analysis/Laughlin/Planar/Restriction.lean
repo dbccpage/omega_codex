@@ -1,5 +1,5 @@
-import analysis.laughlin.planar.DegreeRestriction
-import analysis.laughlin.fock.SharpGap
+import Analysis.Laughlin.Planar.DegreeRestriction
+import Analysis.Laughlin.Fock.SharpGap
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

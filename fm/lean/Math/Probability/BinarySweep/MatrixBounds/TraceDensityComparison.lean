@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.Whitening
+import Probability.BinarySweep.MatrixBounds.Whitening
 
 namespace OAI
 

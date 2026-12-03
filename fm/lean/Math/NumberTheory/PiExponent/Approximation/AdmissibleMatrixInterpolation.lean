@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupGeometry
-import number_theory.pi_exponent.approximation.DeterminantContradiction
-import number_theory.pi_exponent.approximation.FormalMatrixSurjectivity
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupGeometry
+import NumberTheory.PiExponent.Approximation.DeterminantContradiction
+import NumberTheory.PiExponent.Approximation.FormalMatrixSurjectivity
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ProjectorLevels
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupFunctor
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProjectorLevels
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupFunctor
 
 /-! # Prime Projector Support -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeRandomStart
+import Probability.Ballisticity.Stationary.EpisodeRandomStart
 
 namespace OAI
 

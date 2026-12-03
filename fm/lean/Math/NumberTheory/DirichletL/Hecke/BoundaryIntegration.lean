@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.Boundary
-import number_theory.dirichlet_l.hecke.Euler
-import number_theory.dirichlet_l.hecke.Operations
+import NumberTheory.DirichletL.Hecke.Boundary
+import NumberTheory.DirichletL.Hecke.Euler
+import NumberTheory.DirichletL.Hecke.Operations
 
 namespace OAI
 

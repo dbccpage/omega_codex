@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_bridges.Basic
+import Combinatorics.HoneycombBridges.Basic
 
 namespace OAI
 

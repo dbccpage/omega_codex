@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.OperatorCochainColumn
-import analysis.kadison_kastler.RectangularOperator
-import analysis.kadison_kastler.MultiplicationNewtonStep
+import Analysis.KadisonKastler.OperatorCochainColumn
+import Analysis.KadisonKastler.RectangularOperator
+import Analysis.KadisonKastler.MultiplicationNewtonStep
 
 namespace OAI
 

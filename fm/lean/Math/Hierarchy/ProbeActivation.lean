@@ -1,5 +1,5 @@
-import hierarchy.ProbeLocalFlattening
-import hierarchy.ProbePurchase
+import Hierarchy.ProbeLocalFlattening
+import Hierarchy.ProbePurchase
 
 namespace OAI
 /-! # Applying the local signed frames to the purchased probes -/

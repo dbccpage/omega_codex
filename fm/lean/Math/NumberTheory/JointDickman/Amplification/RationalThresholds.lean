@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RationalBinSmooth
+import NumberTheory.JointDickman.Arithmetic.RationalBinSmooth
 
 namespace OAI
 

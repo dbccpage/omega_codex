@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ResidueVectorNorm
-import number_theory.ostmann.preliminaries.SymmetricBlockEnergy
+import NumberTheory.Ostmann.Supply.ResidueVectorNorm
+import NumberTheory.Ostmann.Preliminaries.SymmetricBlockEnergy
 
 namespace OAI
 

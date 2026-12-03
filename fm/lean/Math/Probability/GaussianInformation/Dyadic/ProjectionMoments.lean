@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.GaussianImages
+import Probability.GaussianInformation.Dyadic.GaussianImages
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

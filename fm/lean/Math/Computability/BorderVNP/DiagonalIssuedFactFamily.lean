@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSupportedIssuedFacts
-import computability.border_vnp.DiagonalSupportedNativeCalls
+import Computability.BorderVNP.DiagonalSupportedIssuedFacts
+import Computability.BorderVNP.DiagonalSupportedNativeCalls
 
 /-! # The native source family retained together with its issued facts -/
 

@@ -1,4 +1,4 @@
-import computability.star_height.MarkerSearch
+import Computability.StarHeight.MarkerSearch
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalBatchLaw
-import combinatorics.k_median.process.ActualActions
-import combinatorics.k_median.process.QuadraticCount
+import Combinatorics.KMedian.Process.PhysicalBatchLaw
+import Combinatorics.KMedian.Process.ActualActions
+import Combinatorics.KMedian.Process.QuadraticCount
 
 namespace OAI
 

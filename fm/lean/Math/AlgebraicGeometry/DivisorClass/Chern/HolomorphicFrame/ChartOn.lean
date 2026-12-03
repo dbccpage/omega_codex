@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.NormBound
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Equivalence
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.NormBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Equivalence
 
 /-! # Chart On -/
 

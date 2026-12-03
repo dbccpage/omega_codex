@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexSiteSegments
-import computability.vpvnp.PairTreeDecodeDomain
+import Computability.VPVNP.PairVertexSiteSegments
+import Computability.VPVNP.PairTreeDecodeDomain
 
 /-! # The accepting private tapes of an actual assembled final-site burst -/
 

@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.fourier.FiniteCharacterOrderTail
-import combinatorics.progressions.probability.IntervalDivisorProbability
-import combinatorics.progressions.sampling.TranslatedPartialPeriodicGridIntegrability
+import Combinatorics.Progressions.Fourier.FiniteCharacterOrderTail
+import Combinatorics.Progressions.Probability.IntervalDivisorProbability
+import Combinatorics.Progressions.Sampling.TranslatedPartialPeriodicGridIntegrability
 
 namespace OAI
 

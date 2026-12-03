@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.UniformDegreeOrderName
-import computability.degree_rigidity.set_models.InternalHomogeneousTruth
-import computability.degree_rigidity.set_models.SetModelActionSatisfaction
+import Computability.DegreeRigidity.Effective.UniformDegreeOrderName
+import Computability.DegreeRigidity.SetModels.InternalHomogeneousTruth
+import Computability.DegreeRigidity.SetModels.SetModelActionSatisfaction
 
 namespace OAI
 

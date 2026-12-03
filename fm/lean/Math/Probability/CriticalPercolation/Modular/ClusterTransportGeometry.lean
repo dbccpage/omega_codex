@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.modular.ClusterMassInfinite
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.Modular.ClusterMassInfinite
 
 namespace OAI
 

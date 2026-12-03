@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.NormConverse
-import representation_theory.restricted_tilting.NormFree
+import RepresentationTheory.RestrictedTilting.NormConverse
+import RepresentationTheory.RestrictedTilting.NormFree
 
 namespace OAI
 

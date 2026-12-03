@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerState
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerRanges
-import number_theory.dirichlet_l.descent.SecondNormalizedEnergy
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerState
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerRanges
+import NumberTheory.DirichletL.Descent.SecondNormalizedEnergy
 
 namespace OAI
 

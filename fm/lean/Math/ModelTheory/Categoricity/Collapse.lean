@@ -1,4 +1,4 @@
-import model_theory.categoricity.Model
+import ModelTheory.Categoricity.Model
 
 namespace OAI
 

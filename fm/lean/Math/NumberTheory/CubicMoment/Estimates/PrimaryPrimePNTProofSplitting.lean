@@ -1,4 +1,4 @@
-import number_theory.cubic_gram.Reciprocity
+import NumberTheory.CubicGram.Reciprocity
 
 namespace OAI
 

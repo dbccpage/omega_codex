@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProductBoundaryRoot
+import Analysis.KadisonKastler.ProductBoundaryRoot
 
 namespace OAI
 

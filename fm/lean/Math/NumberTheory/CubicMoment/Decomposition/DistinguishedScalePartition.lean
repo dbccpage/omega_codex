@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleCutoffBoxes
-import number_theory.cubic_moment.decomposition.DistinguishedArityRows
+import NumberTheory.CubicMoment.Estimates.LargeTupleCutoffBoxes
+import NumberTheory.CubicMoment.Decomposition.DistinguishedArityRows
 
 namespace OAI
 

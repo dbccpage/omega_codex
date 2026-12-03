@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompressedEntropyConvexity
+import Geometry.RCD.Transport.CompressedEntropyConvexity
 
 namespace OAI
 

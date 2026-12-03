@@ -1,5 +1,5 @@
-import computability.border_vnp.Model
-import computability.border_vnp.DecisionTests
+import Computability.BorderVNP.Model
+import Computability.BorderVNP.DecisionTests
 import Mathlib.Algebra.MvPolynomial.Funext
 
 /-! # The affine recipes of Section 15

@@ -1,5 +1,5 @@
-import three_flat.ram.ProgramValue
-import three_flat.diagonal.TraceBitInput
+import ThreeFlat.RAM.ProgramValue
+import ThreeFlat.Diagonal.TraceBitInput
 
 namespace OAI
 /-! # One binary description carrying both executables and the common finite advice -/

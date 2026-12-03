@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CartierInjection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterPicardValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.KilledGroupEtale
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CartierInjection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterPicardValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.KilledGroupEtale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 
 /-! # Character Picard Injection -/
 

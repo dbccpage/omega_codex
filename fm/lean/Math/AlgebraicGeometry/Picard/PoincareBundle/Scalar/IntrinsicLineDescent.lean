@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.KernelUnitValues
-import algebraic_geometry.picard.poincare_bundle.pulled.VerticalUnitDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.KernelUnitValues
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.VerticalUnitDescent
 
 /-! # Intrinsic Line Descent -/
 

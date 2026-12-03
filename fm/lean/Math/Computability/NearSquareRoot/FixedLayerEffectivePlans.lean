@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedLayerEffective
-import computability.near_square_root.FixedCandidateArena
+import Computability.NearSquareRoot.FixedLayerEffective
+import Computability.NearSquareRoot.FixedCandidateArena
 
 /-! # The two effective transforms of a fixed candidate -/
 

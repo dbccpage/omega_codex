@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BicentralizerHilbertProjection
+import Analysis.KadisonKastler.BicentralizerHilbertProjection
 
 namespace OAI
 

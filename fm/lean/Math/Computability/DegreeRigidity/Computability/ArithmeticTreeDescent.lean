@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelTreeRelations
-import computability.degree_rigidity.constructibility.PersistenceWitnessTree
+import Computability.DegreeRigidity.SetModels.SetModelTreeRelations
+import Computability.DegreeRigidity.Constructibility.PersistenceWitnessTree
 
 namespace OAI
 

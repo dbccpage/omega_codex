@@ -1,4 +1,4 @@
-import group_theory.kervaire.IncidenceSpaces
+import GroupTheory.Kervaire.IncidenceSpaces
 
 namespace OAI
 

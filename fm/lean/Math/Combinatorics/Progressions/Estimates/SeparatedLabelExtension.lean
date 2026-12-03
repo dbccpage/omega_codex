@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LipschitzExtensionAlongMap
-import combinatorics.progressions.lattices.CircleResiduePartition
+import Combinatorics.Progressions.Estimates.LipschitzExtensionAlongMap
+import Combinatorics.Progressions.Lattices.CircleResiduePartition
 
 namespace OAI
 

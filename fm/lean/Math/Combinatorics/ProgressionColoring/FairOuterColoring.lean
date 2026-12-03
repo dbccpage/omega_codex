@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.OuterTestColoring
-import combinatorics.progression_coloring.FairBitProbability
+import Combinatorics.ProgressionColoring.OuterTestColoring
+import Combinatorics.ProgressionColoring.FairBitProbability
 
 namespace OAI
 

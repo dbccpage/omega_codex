@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelApproximationKernel
-import probability.sle.mass.LevelMeanMeasure
+import Probability.SLE.Mass.LevelApproximationKernel
+import Probability.SLE.Mass.LevelMeanMeasure
 
 namespace OAI
 

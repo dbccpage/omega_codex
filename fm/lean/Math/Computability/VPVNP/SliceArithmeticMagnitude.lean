@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorRadixDivision
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.EvaluatorRadixDivision
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-!
 # Reducing an arbitrary-width count to one residue limb

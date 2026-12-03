@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.probability.CellMass
+import Combinatorics.RamseyFive.Probability.CellMass
 
 namespace OAI
 

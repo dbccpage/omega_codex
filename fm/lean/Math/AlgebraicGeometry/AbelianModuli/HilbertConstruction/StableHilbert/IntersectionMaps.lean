@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.Intersection
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.MonoLocusTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NoetherianCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.Intersection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.MonoLocusTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NoetherianCharts
 
 /-! # Intersection Maps -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.CoefficientTransformations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.CoefficientTransformations
 
 /-! # Generating Section Frame Changes -/
 

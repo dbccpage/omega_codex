@@ -1,6 +1,6 @@
-import combinatorics.progressions.probability.AllocatedPhysicalPointMixture
-import combinatorics.progressions.probability.AllocatedPlateauPointMixture
-import combinatorics.progressions.sampling.AllocatedGridFamilyAccuracy
+import Combinatorics.Progressions.Probability.AllocatedPhysicalPointMixture
+import Combinatorics.Progressions.Probability.AllocatedPlateauPointMixture
+import Combinatorics.Progressions.Sampling.AllocatedGridFamilyAccuracy
 
 namespace OAI
 

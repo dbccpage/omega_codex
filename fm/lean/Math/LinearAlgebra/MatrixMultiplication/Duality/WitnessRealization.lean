@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.duality.FiniteRealization
-import linear_algebra.matrix_multiplication.duality.FiniteRates
-import linear_algebra.matrix_multiplication.duality.WitnessProgram
-import linear_algebra.matrix_multiplication.completion.HierarchyPrograms
-import linear_algebra.matrix_multiplication.completion.Termination
+import LinearAlgebra.MatrixMultiplication.Duality.FiniteRealization
+import LinearAlgebra.MatrixMultiplication.Duality.FiniteRates
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessProgram
+import LinearAlgebra.MatrixMultiplication.Completion.HierarchyPrograms
+import LinearAlgebra.MatrixMultiplication.Completion.Termination
 
 namespace OAI
 

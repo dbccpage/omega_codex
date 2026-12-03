@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroCoefficients
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupport
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroCoefficients
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupport
 
 /-! # Negative Laurent Sections -/
 

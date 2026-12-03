@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSelectedArenaDemand
-import computability.vpvnp.CompressorRecordsShrinkPreimages
+import Computability.VPVNP.CompressorRecordsSelectedArenaDemand
+import Computability.VPVNP.CompressorRecordsShrinkPreimages
 
 /-! # Two-pass native preimage directory following the selected role rows -/
 

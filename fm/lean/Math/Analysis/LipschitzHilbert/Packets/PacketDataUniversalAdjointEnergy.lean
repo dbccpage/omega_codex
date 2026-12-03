@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniversalEstimate
-import analysis.lipschitz_hilbert.packets.PacketDataAdjointEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataUniversalEstimate
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjointEnergy
 
 namespace OAI
 

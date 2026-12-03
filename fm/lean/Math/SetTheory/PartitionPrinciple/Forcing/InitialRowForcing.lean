@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Group.Subgroup.Map
-import set_theory.partition_principle.forcing.GenericPartialFunctions
-import set_theory.partition_principle.geometry.FinalRectangles
-import set_theory.partition_principle.transfinite.FinalCardinality
+import SetTheory.PartitionPrinciple.Forcing.GenericPartialFunctions
+import SetTheory.PartitionPrinciple.Geometry.FinalRectangles
+import SetTheory.PartitionPrinciple.Transfinite.FinalCardinality
 
 namespace OAI
 

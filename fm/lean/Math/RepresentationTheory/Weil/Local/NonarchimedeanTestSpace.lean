@@ -1,4 +1,4 @@
-import representation_theory.weil.local.QuadraticIntertwiner
+import RepresentationTheory.Weil.Local.QuadraticIntertwiner
 
 /-! # Nonarchimedean Test Space -/
 

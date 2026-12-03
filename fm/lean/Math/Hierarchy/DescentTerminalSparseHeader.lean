@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderGroups
+import Hierarchy.DescentTerminalHeaderGroups
 
 namespace OAI
 /-! # The native profile stream may use the received nonempty pairs and either actual cable end -/

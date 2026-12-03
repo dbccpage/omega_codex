@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.interpolation.LocalSmoothingLowFrequencyWeights
-import analysis.fourier.wave_packets.half.wave.LowKernel
-import analysis.fourier.local_smoothing.DyadicCutoff
+import Analysis.Fourier.LocalSmoothing.Interpolation.LocalSmoothingLowFrequencyWeights
+import Analysis.Fourier.WavePackets.Half.Wave.LowKernel
+import Analysis.Fourier.LocalSmoothing.DyadicCutoff
 
 open OAI.Analysis.Fourier.Wave
 

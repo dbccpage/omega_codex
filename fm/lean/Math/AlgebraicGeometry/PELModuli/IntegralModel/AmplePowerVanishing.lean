@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.TwistVanishing
-import algebraic_geometry.pel_moduli.integral_model.AmpleSectionEmbedding
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicProjectivePowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.TwistVanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleSectionEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicProjectivePowers
 
 /-! # Ample Power Vanishing -/
 

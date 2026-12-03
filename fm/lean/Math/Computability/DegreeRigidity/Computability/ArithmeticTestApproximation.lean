@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticFiniteTest
+import Computability.DegreeRigidity.Computability.ArithmeticFiniteTest
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.SourceHomogeneous
+import Analysis.Mahler.SourceHomogeneous
 
 namespace OAI
 

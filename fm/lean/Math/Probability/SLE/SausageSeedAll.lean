@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.LowerPositivity
-import probability.sle.SausageScaling
+import Probability.SLE.LowerPositivity
+import Probability.SLE.SausageScaling
 
 namespace OAI
 

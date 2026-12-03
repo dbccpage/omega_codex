@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.FiniteCofactor
+import Geometry.PrescribedRicci.FiniteCofactor
 
 namespace OAI
 

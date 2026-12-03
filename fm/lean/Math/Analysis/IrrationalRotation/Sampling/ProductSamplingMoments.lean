@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.SamplingMomentBounds
+import Analysis.IrrationalRotation.Sampling.SamplingMomentBounds
 
 namespace OAI
 

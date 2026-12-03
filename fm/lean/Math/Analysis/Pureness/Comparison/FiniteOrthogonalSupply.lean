@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.OrthogonalSupply
+import Analysis.Pureness.Comparison.OrthogonalSupply
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

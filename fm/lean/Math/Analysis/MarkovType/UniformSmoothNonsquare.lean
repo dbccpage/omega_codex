@@ -1,4 +1,4 @@
-import analysis.markov_type.JConvexityBasic
+import Analysis.MarkovType.JConvexityBasic
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Positivity
 

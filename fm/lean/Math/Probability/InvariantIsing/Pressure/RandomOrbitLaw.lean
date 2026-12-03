@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticWassersteinMain
+import Probability.InvariantIsing.Magnetic.MagneticWassersteinMain
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

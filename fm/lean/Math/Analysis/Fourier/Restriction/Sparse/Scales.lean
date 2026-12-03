@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.sparse.Cover
+import Analysis.Fourier.Restriction.Sparse.Cover
 import Mathlib.Tactic.GCongr
 
 noncomputable section

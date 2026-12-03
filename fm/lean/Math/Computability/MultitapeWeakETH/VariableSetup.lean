@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.VariableInput
-import computability.multitape_weak_eth.SparseRun
+import Computability.MultitapeWeakETH.VariableInput
+import Computability.MultitapeWeakETH.SparseRun
 
 /-! # Building the actual padded inputs from the canonical formula alone -/
 

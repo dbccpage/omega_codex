@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_component.CenterRestriction
-import algebraic_geometry.resolution.blowups.component.ChoiceBoundIdeal
-import algebraic_geometry.resolution.blowups.component.ChoiceBoundOverlap
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.CenterRestriction
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBoundIdeal
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBoundOverlap
 
 /-! # Bound Restriction -/
 

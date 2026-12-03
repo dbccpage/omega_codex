@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilComplexEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilComplexEquation
 
 namespace OAI
 

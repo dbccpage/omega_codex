@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.StrongSubadditivity
+import MathematicalPhysics.PEPSMove.StrongSubadditivity
 
 namespace OAI
 

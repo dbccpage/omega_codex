@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchGraphFiber
-import computability.border_vnp.BranchSlice
+import Computability.BorderVNP.BranchGraphFiber
+import Computability.BorderVNP.BranchSlice
 
 /-!
 # Weighted graph equations and their base locus

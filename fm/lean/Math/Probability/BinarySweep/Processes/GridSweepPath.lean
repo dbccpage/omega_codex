@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.processes.CoordinateLayerEdgeSwap
+import Probability.BinarySweep.Processes.CoordinateLayerEdgeSwap
 
 namespace OAI
 

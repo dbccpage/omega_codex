@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarBareClock
-import computability.border_vnp.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarBareClock
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
 
 /-! # The chosen windows on the charged original bare boots -/
 

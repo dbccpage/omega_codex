@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.FiniteWeightedExpansion
-import combinatorics.progressions.fourier.AffineUniformSpectrum
-import combinatorics.progressions.probability.WeightedPlateauMixture
-import combinatorics.progressions.probability.WeightedSliceFamilyLaw
+import Combinatorics.Progressions.Estimates.FiniteWeightedExpansion
+import Combinatorics.Progressions.Fourier.AffineUniformSpectrum
+import Combinatorics.Progressions.Probability.WeightedPlateauMixture
+import Combinatorics.Progressions.Probability.WeightedSliceFamilyLaw
 
 namespace OAI
 

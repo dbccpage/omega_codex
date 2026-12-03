@@ -1,4 +1,4 @@
-import analysis.pureness.states.FiniteFamilyScalarUltraproduct
+import Analysis.Pureness.States.FiniteFamilyScalarUltraproduct
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import analysis.lp_dimension.StableLaw
+import Analysis.LpDimension.StableLaw
 
 namespace OAI
 

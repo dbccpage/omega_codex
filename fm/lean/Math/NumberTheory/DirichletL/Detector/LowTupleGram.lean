@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowGramIntegrated
-import number_theory.dirichlet_l.detector.LowInverseEnergy
+import NumberTheory.DirichletL.Detector.LowGramIntegrated
+import NumberTheory.DirichletL.Detector.LowInverseEnergy
 
 namespace OAI
 

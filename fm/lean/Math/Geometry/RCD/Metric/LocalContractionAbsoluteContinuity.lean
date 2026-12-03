@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalContractionDomination
-import geometry.rcd.metric.LocalBallMeasureOrder
+import Geometry.RCD.Metric.LocalContractionDomination
+import Geometry.RCD.Metric.LocalBallMeasureOrder
 
 namespace OAI
 

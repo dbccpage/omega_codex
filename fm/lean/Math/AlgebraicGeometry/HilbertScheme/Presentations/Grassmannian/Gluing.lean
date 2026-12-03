@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.AtlasMaps
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.AtlasMaps
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Gluing -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.MasterKernel
-import analysis.coulomb_radii.field_analysis.LipschitzTestEnergy
+import Analysis.CoulombRadii.Packets.MasterKernel
+import Analysis.CoulombRadii.FieldAnalysis.LipschitzTestEnergy
 
 namespace OAI
 

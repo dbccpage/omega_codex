@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedPreflightOpenInvoice
-import hierarchy.DescentFixedReplayOpenInvoice
-import hierarchy.DescentTerminalFixedSlices
-import hierarchy.DescentNamedPreflightMachine
+import Hierarchy.DescentNamedPreflightOpenInvoice
+import Hierarchy.DescentFixedReplayOpenInvoice
+import Hierarchy.DescentTerminalFixedSlices
+import Hierarchy.DescentNamedPreflightMachine
 
 namespace OAI
 /-! # The six original dated sheets precede frozen replay and the purchased terminal preflight -/

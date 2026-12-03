@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.PairFormula
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.DetectedPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.PairFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.DetectedPolynomial
 
 /-! # Formula Operators -/
 

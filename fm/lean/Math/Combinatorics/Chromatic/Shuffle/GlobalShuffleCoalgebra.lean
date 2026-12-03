@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SlopeGridSum
-import combinatorics.chromatic.shuffle.GlobalCoproductCoassociative
-import combinatorics.chromatic.shuffle.GlobalCoproductUnits
-import combinatorics.chromatic.shuffle.GlobalTensorInduction
+import Combinatorics.Chromatic.Shuffle.SlopeGridSum
+import Combinatorics.Chromatic.Shuffle.GlobalCoproductCoassociative
+import Combinatorics.Chromatic.Shuffle.GlobalCoproductUnits
+import Combinatorics.Chromatic.Shuffle.GlobalTensorInduction
 
 namespace OAI
 

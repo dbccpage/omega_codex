@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreePerron
-import number_theory.joint_dickman.analysis.RieszHingeBounds
+import NumberTheory.JointDickman.Analysis.SquarefreePerron
+import NumberTheory.JointDickman.Analysis.RieszHingeBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.superstring.GeoCore
+import Computability.Superstring.GeoCore
 
 namespace OAI
 

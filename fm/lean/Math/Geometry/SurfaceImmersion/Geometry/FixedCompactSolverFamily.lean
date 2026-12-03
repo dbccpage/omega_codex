@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.FixedChartNonlinearSolver
-import geometry.surface_immersion.atlas.PhaseMarginCompact
-import geometry.surface_immersion.atlas.FastPhaseBounds
-import geometry.surface_immersion.correction.PolynomialInputNorm
-import geometry.surface_immersion.atlas.PhaseSupportCoordinates
+import Geometry.SurfaceImmersion.Atlas.FixedChartNonlinearSolver
+import Geometry.SurfaceImmersion.Atlas.PhaseMarginCompact
+import Geometry.SurfaceImmersion.Atlas.FastPhaseBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialInputNorm
+import Geometry.SurfaceImmersion.Atlas.PhaseSupportCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.FiniteConstraints
-import combinatorics.k_median.cook_levin.TableauLocal
+import Combinatorics.KMedian.CookLevin.FiniteConstraints
+import Combinatorics.KMedian.CookLevin.TableauLocal
 
 namespace OAI
 

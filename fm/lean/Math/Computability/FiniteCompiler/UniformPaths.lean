@@ -1,4 +1,4 @@
-import computability.finite_compiler.UniformControl
+import Computability.FiniteCompiler.UniformControl
 
 namespace OAI
 

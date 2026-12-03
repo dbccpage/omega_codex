@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.AffinePathTime
-import analysis.circle_domains.probability.ExitTimeMeasurability
+import Analysis.CircleDomains.Topology.AffinePathTime
+import Analysis.CircleDomains.Probability.ExitTimeMeasurability
 
 namespace OAI
 

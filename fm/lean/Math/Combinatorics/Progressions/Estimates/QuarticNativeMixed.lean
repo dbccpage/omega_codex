@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.CubicPrimitiveNiltest
+import Combinatorics.Progressions.Nilpotent.CubicPrimitiveNiltest
 
 namespace OAI
 

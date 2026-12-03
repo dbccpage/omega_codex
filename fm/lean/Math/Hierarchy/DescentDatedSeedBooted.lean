@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSeedCleared
-import hierarchy.DescentDatedSeedInput
+import Hierarchy.DescentDatedSeedCleared
+import Hierarchy.DescentDatedSeedInput
 
 namespace OAI
 /-! # Date-zero execution on the original extended bit tape -/

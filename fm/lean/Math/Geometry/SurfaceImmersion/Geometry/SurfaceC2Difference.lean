@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalQuadraticReplacement
+import Geometry.SurfaceImmersion.Geometry.LocalQuadraticReplacement
 
 namespace OAI
 

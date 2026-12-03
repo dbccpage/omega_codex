@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSampledProbeFrames
-import group_theory.polycyclic_recognition.geometry.GradedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSampledProbeFrames
+import GroupTheory.PolycyclicRecognition.Geometry.GradedHeight
 
 namespace OAI
 

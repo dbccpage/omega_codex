@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PacketScale
-import analysis.coulomb_ionization.variational.MasterWidth
+import Analysis.CoulombIonization.Localization.PacketScale
+import Analysis.CoulombIonization.Variational.MasterWidth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BackwardRecurrenceProbability
-import group_theory.polycyclic_recognition.analysis.BackwardRecurrenceAsymptotics
+import GroupTheory.PolycyclicRecognition.Analysis.BackwardRecurrenceProbability
+import GroupTheory.PolycyclicRecognition.Analysis.BackwardRecurrenceAsymptotics
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.SmoothRotationalAction
-import group_theory.polycyclic_recognition.geometry.FactorRotationCharacter
-import group_theory.polycyclic_recognition.geometry.TangentRotationRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothRotationalAction
+import GroupTheory.PolycyclicRecognition.Geometry.FactorRotationCharacter
+import GroupTheory.PolycyclicRecognition.Geometry.TangentRotationRepresentation
 
 namespace OAI
 

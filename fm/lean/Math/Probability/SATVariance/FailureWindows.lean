@@ -1,4 +1,4 @@
-import probability.sat_variance.BystanderVariance
+import Probability.SATVariance.BystanderVariance
 
 namespace OAI
 

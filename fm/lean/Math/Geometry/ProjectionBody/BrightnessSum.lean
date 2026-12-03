@@ -1,5 +1,5 @@
-import geometry.projection_body.FacetMeasure
-import geometry.projection_body.Arithmetic
+import Geometry.ProjectionBody.FacetMeasure
+import Geometry.ProjectionBody.Arithmetic
 import Mathlib.Basic.ENNReal.BigOperators
 
 namespace OAI

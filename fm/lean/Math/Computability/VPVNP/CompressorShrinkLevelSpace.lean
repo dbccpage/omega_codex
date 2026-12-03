@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkInputTerms
-import computability.vpvnp.CompressorRecordsSelectedPreimages
-import computability.vpvnp.CompressorShrinkOutputAllocation
-import computability.vpvnp.CompressorSliceIndexedStarts
-import computability.vpvnp.CompressorShrinkResidentLayout
+import Computability.VPVNP.CompressorShrinkInputTerms
+import Computability.VPVNP.CompressorRecordsSelectedPreimages
+import Computability.VPVNP.CompressorShrinkOutputAllocation
+import Computability.VPVNP.CompressorSliceIndexedStarts
+import Computability.VPVNP.CompressorShrinkResidentLayout
 
 /-!
 # Linear external address ranges of a selected shrinking level

@@ -1,9 +1,9 @@
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.simplicial.RealizationTopology
-import category_theory.thomason.simplicial.TopologicalDeformationTransport
-import category_theory.thomason.transfer.KanQuillenLiftingReduction
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Simplicial.RealizationTopology
+import CategoryTheory.Thomason.Simplicial.TopologicalDeformationTransport
+import CategoryTheory.Thomason.Transfer.KanQuillenLiftingReduction
 import Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat
 import Mathlib.AlgebraicTopology.SimplicialSet.PiZero
 import Mathlib.Topology.Connected.TotallyDisconnected

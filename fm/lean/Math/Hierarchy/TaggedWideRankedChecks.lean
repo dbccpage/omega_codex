@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFundedSiteCuts
-import hierarchy.TaggedWideRankedReceipt
-import hierarchy.TaggedWideFundedSelectedOutput
+import Hierarchy.TaggedWideFundedSiteCuts
+import Hierarchy.TaggedWideRankedReceipt
+import Hierarchy.TaggedWideFundedSelectedOutput
 
 namespace OAI
 /-! # Individual endpoint observations on one common paid party embedding -/

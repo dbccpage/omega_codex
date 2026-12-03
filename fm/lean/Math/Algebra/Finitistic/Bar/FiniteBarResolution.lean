@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.Bar
+import Algebra.Finitistic.Bar.Bar
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.RingTheory.TensorProduct.Finite

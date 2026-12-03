@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.RosterEdits
+import Combinatorics.KServer.RosterEdits
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.functor.SingleMapCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented_cech.AmbientTotal
-import number_theory.padic_hodge.integral_comparison.relative_cech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.AmbientTotal
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Refinement
 import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-! # Single Functor Coordinates -/

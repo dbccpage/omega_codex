@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticLongRows
+import NumberTheory.Ostmann.Quadratic.QuadraticLongRows
 
 namespace OAI
 

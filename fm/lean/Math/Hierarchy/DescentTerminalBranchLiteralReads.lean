@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedBookReads
-import hierarchy.DescentTerminalPlacedChipInit
+import Hierarchy.DescentTerminalPlacedBookReads
+import Hierarchy.DescentTerminalPlacedChipInit
 
 namespace OAI
 /-! # Five scalar literals in a single placed terminal execution -/

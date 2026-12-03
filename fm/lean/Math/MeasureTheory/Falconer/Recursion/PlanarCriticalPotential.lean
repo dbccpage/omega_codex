@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.FiniteCountingPotential
-import measure_theory.falconer.recursion.CriticalTruncatedPotential
+import MeasureTheory.Falconer.Recursion.FiniteCountingPotential
+import MeasureTheory.Falconer.Recursion.CriticalTruncatedPotential
 
 namespace OAI
 

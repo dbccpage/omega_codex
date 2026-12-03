@@ -1,4 +1,4 @@
-import analysis.free_entropy.BlockEvent
+import Analysis.FreeEntropy.BlockEvent
 
 namespace OAI
 

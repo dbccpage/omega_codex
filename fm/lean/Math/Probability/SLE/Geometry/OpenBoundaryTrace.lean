@@ -1,4 +1,4 @@
-import probability.sle.loewner.RawBoundaryReverseTrace
+import Probability.SLE.Loewner.RawBoundaryReverseTrace
 
 namespace OAI
 

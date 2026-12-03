@@ -1,5 +1,5 @@
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic

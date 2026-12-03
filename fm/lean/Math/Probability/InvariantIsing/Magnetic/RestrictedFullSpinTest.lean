@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedLinearNoiseEvaluation
-import probability.invariant_ising.cavity.CavityInnovationAtomless
+import Probability.InvariantIsing.Magnetic.RestrictedLinearNoiseEvaluation
+import Probability.InvariantIsing.Cavity.CavityInnovationAtomless
 
 namespace OAI
 

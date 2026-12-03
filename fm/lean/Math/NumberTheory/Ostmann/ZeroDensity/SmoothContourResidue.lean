@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterLogDerivativePole
-import number_theory.ostmann.zero_density.SmoothDirichletIntegral
+import NumberTheory.Ostmann.Characters.CharacterLogDerivativePole
+import NumberTheory.Ostmann.ZeroDensity.SmoothDirichletIntegral
 
 namespace OAI
 

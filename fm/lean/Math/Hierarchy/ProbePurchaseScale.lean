@@ -1,5 +1,5 @@
-import hierarchy.ProbePurchase
-import hierarchy.ProbeParameters
+import Hierarchy.ProbePurchase
+import Hierarchy.ProbeParameters
 
 namespace OAI
 /-! # Concrete paper-scale calibration and saving from a dense set of marked chains -/

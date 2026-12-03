@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedChartAgreement
-import hierarchy.DescentReachedPrivateBasis
-import hierarchy.DescentReachedAtomHalo
+import Hierarchy.DescentIssuedChartAgreement
+import Hierarchy.DescentReachedPrivateBasis
+import Hierarchy.DescentReachedAtomHalo
 
 namespace OAI
 /-! Every surviving scalar reads its true originating site in the same physical donor raster as the private-word decoder. -/

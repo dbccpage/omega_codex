@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.StinespringLeftAction
+import Analysis.BoundedHochschild.StinespringLeftAction
 
 namespace OAI
 

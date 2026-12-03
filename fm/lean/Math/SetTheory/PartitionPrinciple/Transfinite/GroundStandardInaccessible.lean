@@ -1,8 +1,8 @@
-import set_theory.partition_principle.forcing.GroundInaccessibleConditions
-import set_theory.partition_principle.geometry.GroundCantorDiagonal
-import set_theory.partition_principle.geometry.GroundOmegaOneRowModel
-import set_theory.partition_principle.models.GroundChoiceEnumerationTraces
-import set_theory.partition_principle.models.GroundSupportedEqualityChoices
+import SetTheory.PartitionPrinciple.Forcing.GroundInaccessibleConditions
+import SetTheory.PartitionPrinciple.Geometry.GroundCantorDiagonal
+import SetTheory.PartitionPrinciple.Geometry.GroundOmegaOneRowModel
+import SetTheory.PartitionPrinciple.Models.GroundChoiceEnumerationTraces
+import SetTheory.PartitionPrinciple.Models.GroundSupportedEqualityChoices
 
 namespace OAI
 

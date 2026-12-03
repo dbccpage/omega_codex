@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.TwoConeModuleTriangles
-import algebra.auslander_reiten.coordinates.FiniteShiftedMap
-import algebra.auslander_reiten.resolutions.FiniteResolutionIso
+import Algebra.AuslanderReiten.Cones.TwoConeModuleTriangles
+import Algebra.AuslanderReiten.Coordinates.FiniteShiftedMap
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionIso
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotDemandKernel
+import Computability.VPVNP.SlotDemandKernel
 
 /-!
 # Copy descriptors for the packed demand words

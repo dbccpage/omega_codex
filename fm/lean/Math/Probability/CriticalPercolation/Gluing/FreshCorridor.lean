@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEvent
-import probability.critical_percolation.gluing.RelayScales
-import probability.critical_percolation.gluing.SourceRelaySeparation
-import probability.critical_percolation.product_measure.RelayProbability
-import probability.critical_percolation.gluing.FreshCollarExact
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
+import Probability.CriticalPercolation.Gluing.RelayScales
+import Probability.CriticalPercolation.Gluing.SourceRelaySeparation
+import Probability.CriticalPercolation.ProductMeasure.RelayProbability
+import Probability.CriticalPercolation.Gluing.FreshCollarExact
 
 namespace OAI
 

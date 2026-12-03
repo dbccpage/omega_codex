@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ActiveProfileNoise
-import combinatorics.progressions.linear.AllocatedKernelScaleWithCutoff
+import Combinatorics.Progressions.Estimates.ActiveProfileNoise
+import Combinatorics.Progressions.Linear.AllocatedKernelScaleWithCutoff
 
 namespace OAI
 

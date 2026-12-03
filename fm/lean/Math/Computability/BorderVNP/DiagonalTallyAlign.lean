@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportAllocation
-import computability.border_vnp.DiagonalTallyRAMAllocatedRun
+import Computability.BorderVNP.DiagonalTallyReportAllocation
+import Computability.BorderVNP.DiagonalTallyRAMAllocatedRun
 
 /-! # Aligning the sparse records before the fixed-address residue query -/
 

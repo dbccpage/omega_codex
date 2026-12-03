@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale_line.CoefficientRefinement
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.CoefficientRefinement
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Refinement Pullback -/

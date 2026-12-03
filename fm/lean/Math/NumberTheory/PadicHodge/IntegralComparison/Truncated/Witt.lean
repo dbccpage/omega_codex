@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
-import algebraic_geometry.crystalline.cohomology.pd.Truncation
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Truncation
 
 /-! # Witt -/
 

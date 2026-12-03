@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorPhysicalKeyRow
-import three_flat.diagonal.CompressorPhysicalWidth
-import three_flat.diagonal.CompressorKeyImage
+import ThreeFlat.Diagonal.CompressorPhysicalKeyRow
+import ThreeFlat.Diagonal.CompressorPhysicalWidth
+import ThreeFlat.Diagonal.CompressorKeyImage
 
 namespace OAI
 /-! # Selected subdivision width at an absolute source-slot/lane address -/

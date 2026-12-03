@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraNilpotence
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraNilpotence
 
 namespace OAI
 

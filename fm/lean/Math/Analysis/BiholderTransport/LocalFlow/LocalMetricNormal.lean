@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.CoordinateMetricNorm
-import analysis.biholder_transport.volume.RiemannianCalibration
+import Analysis.BiholderTransport.Coordinates.CoordinateMetricNorm
+import Analysis.BiholderTransport.Volume.RiemannianCalibration
 
 namespace OAI
 

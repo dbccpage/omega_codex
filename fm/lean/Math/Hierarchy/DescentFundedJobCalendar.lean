@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedPhase
-import hierarchy.DescentFundedCalendar
+import Hierarchy.DescentFundedPhase
+import Hierarchy.DescentFundedCalendar
 
 namespace OAI
 /-! # The physical funded lookup in public calendar order -/

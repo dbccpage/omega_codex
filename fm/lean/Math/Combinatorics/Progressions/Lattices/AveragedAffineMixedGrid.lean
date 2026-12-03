@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AveragedAffineGrid
+import Combinatorics.Progressions.Lattices.AveragedAffineGrid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowCode
+import Computability.BorderVNP.CubeISALocalRowCode
 
 /-! # Writing the physical packet-tally descriptor for a local declaration row -/
 

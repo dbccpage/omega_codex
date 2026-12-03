@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.IncomingSystem
-import combinatorics.chromatic.graded_algebra.KernelTraceLog
+import Combinatorics.Chromatic.Walls.IncomingSystem
+import Combinatorics.Chromatic.GradedAlgebra.KernelTraceLog
 
 namespace OAI
 

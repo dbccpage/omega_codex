@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.cancellation.BlockPivot
-import topology.artin_groups.cancellation.ReducedDifferential
+import Topology.ArtinGroups.Cancellation.BlockPivot
+import Topology.ArtinGroups.Cancellation.ReducedDifferential
 
 namespace OAI
 

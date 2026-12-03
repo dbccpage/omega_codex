@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.PowerSeriesNe
-import algebraic_geometry.quotients.finite_descent.WeierstrassPrimeIs
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesNe
+import AlgebraicGeometry.Quotients.FiniteDescent.WeierstrassPrimeIs
 import Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
 

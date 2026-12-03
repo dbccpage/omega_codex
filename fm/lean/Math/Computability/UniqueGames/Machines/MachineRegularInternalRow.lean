@@ -1,13 +1,13 @@
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.machines.MachineCloudPadding
-import computability.unique_games.machines.MachineCloudRankLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineFixedDivMod
-import computability.unique_games.machines.MachineLookupLemmas
-import computability.unique_games.machines.MachineUnaryLessAtLemmas
-import computability.unique_games.pcp.ExpanderRowControlLemmas
-import computability.unique_games.pcp.PreprocessingInternalRows
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.Machines.MachineCloudPadding
+import Computability.UniqueGames.Machines.MachineCloudRankLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineFixedDivMod
+import Computability.UniqueGames.Machines.MachineLookupLemmas
+import Computability.UniqueGames.Machines.MachineUnaryLessAtLemmas
+import Computability.UniqueGames.PCP.ExpanderRowControlLemmas
+import Computability.UniqueGames.PCP.PreprocessingInternalRows
 
 namespace OAI
 

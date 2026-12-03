@@ -1,4 +1,4 @@
-import probability.projection_moments.WeightedCover
+import Probability.ProjectionMoments.WeightedCover
 
 namespace OAI
 

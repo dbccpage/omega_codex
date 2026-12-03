@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveVirtualPairHistograms
+import Computability.VPVNP.LiveVirtualPairHistograms
 
 /-! # Equating terminal job flushes with the canonical pair histogram
 

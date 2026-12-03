@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.WitnessPrefix
-import number_theory.totient_asymptotic.GridVolume
+import NumberTheory.TotientAsymptotic.WitnessPrefix
+import NumberTheory.TotientAsymptotic.GridVolume
 
 namespace OAI
 

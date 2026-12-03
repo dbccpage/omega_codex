@@ -1,6 +1,6 @@
 import Mathlib
-import probability.unimodular_percolation.exploration.Goodness
-import probability.unimodular_percolation.kernel.Spectral
+import Probability.UnimodularPercolation.Exploration.Goodness
+import Probability.UnimodularPercolation.Kernel.Spectral
 
 namespace OAI
 

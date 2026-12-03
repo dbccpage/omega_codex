@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRowGraph
+import Hierarchy.TaggedWireRowGraph
 
 namespace OAI
 /-! # Original commodity and permanent-edge rows of an installed graph -/

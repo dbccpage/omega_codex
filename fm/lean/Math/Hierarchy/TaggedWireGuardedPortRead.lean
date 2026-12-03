@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMStripEdgeSupport
+import Hierarchy.ProtocolRAMStripEdgeSupport
 
 namespace OAI
 /-! # Public core and original bought role operands after a native occurrence guard -/

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseWordAction
+import Topology.ArtinGroups.Complexes.InverseWordAction
 
 namespace OAI
 

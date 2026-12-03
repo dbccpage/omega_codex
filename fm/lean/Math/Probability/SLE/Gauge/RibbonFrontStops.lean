@@ -1,4 +1,4 @@
-import probability.sle.gauge.ProperRibbonCoordinates
+import Probability.SLE.Gauge.ProperRibbonCoordinates
 
 namespace OAI
 

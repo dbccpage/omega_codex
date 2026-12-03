@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.Ops
+import LinearAlgebra.SpectralBooks.SiteTensor.Ops
 
 /-! # Diagonal tensors and their direct sums -/
 

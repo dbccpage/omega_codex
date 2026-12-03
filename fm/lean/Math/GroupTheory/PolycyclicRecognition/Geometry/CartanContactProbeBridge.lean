@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCompactProbeBridge
-import group_theory.polycyclic_recognition.analysis.SequenceVolumeComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCompactProbeBridge
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceVolumeComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.high_tail.ParallelFollow
+import Probability.ThorpRouting.HighTail.ParallelFollow
 
 namespace OAI
 

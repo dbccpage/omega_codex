@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleResidualContinuity
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleActionOrder
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleResidualContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleActionOrder
 
 namespace OAI
 

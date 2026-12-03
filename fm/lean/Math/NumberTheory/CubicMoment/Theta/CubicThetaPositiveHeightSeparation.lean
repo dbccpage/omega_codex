@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHeightWindowSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaHeightWindowSeparation
 
 namespace OAI
 

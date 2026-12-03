@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.JumpBlockCodes
-import analysis.circle_domains.modulus.JoinedDomainCost
+import Analysis.CircleDomains.Selection.JumpBlockCodes
+import Analysis.CircleDomains.Modulus.JoinedDomainCost
 
 namespace OAI
 

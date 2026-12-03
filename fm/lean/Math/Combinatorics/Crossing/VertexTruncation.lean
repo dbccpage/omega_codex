@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedSegmentTransversality
-import combinatorics.crossing.ShortVertexRadius
+import Combinatorics.Crossing.TruncatedSegmentTransversality
+import Combinatorics.Crossing.ShortVertexRadius
 
 namespace OAI
 

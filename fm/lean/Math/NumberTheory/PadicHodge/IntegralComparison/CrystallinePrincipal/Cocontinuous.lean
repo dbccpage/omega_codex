@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Neighborhood
-import number_theory.padic_hodge.integral_comparison.crystalline.CoverRefinement
-import number_theory.padic_hodge.integral_comparison.SiteCocontinuity
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Neighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.SiteCocontinuity
 
 /-! # Cocontinuous -/
 

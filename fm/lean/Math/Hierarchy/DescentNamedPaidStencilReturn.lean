@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPaidSignReturn
-import hierarchy.DescentPreparedRootArrays
+import Hierarchy.DescentNamedPaidSignReturn
+import Hierarchy.DescentPreparedRootArrays
 
 namespace OAI
 /-! # The selected, measured root stencil reaches the original funded-count instruction -/

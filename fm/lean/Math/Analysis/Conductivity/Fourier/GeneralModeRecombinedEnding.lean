@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.GeneralModeEndingScalarization
-import analysis.conductivity.variational.VoltageRecombination
+import Analysis.Conductivity.Scalarization.GeneralModeEndingScalarization
+import Analysis.Conductivity.Variational.VoltageRecombination
 
 namespace OAI
 

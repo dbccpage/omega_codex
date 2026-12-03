@@ -4,7 +4,7 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GeneratingSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GeneratingSectionFiniteness
 
 /-! # Over Generator Finiteness -/
 

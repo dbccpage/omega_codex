@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagReplacementExpectation
-import number_theory.ostmann.arithmetic.HistoryUnnormalizedFlagErrorBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagReplacementExpectation
+import NumberTheory.Ostmann.Arithmetic.HistoryUnnormalizedFlagErrorBasic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.tail.Coords
+import Geometry.Convex.GeneralMahler.Scalar.Tail.Coords
 
 namespace OAI
 /-! Uniform global (after 64) certificates of value and Euler derivative bounds. -/

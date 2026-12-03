@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Tactic.FieldSimp
-import algebraic_geometry.plane_curves.ThetaExponents
+import AlgebraicGeometry.PlaneCurves.ThetaExponents
 
 namespace OAI
 

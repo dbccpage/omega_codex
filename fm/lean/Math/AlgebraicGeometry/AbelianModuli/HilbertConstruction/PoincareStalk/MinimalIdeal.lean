@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.MinimalQuotientZero
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StalkQuotientZeroSection
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuotientResiduePointZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.MinimalQuotientZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StalkQuotientZeroSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuotientResiduePointZero
 
 /-! # Minimal Ideal -/
 

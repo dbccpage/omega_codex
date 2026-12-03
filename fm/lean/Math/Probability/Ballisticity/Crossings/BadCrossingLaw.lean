@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.SuccessfulAverage
-import probability.ballisticity.entropy.EntropyVariational
+import Probability.Ballisticity.Estimates.SuccessfulAverage
+import Probability.Ballisticity.Entropy.EntropyVariational
 
 namespace OAI
 

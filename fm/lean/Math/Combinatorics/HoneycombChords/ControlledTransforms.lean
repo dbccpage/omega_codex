@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.TransformSurjectivity
+import Combinatorics.HoneycombChords.TransformSurjectivity
 
 namespace OAI
 

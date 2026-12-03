@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceScaleRestriction
+import Analysis.LipschitzHilbert.Trees.SourceScaleRestriction
 
 namespace OAI
 

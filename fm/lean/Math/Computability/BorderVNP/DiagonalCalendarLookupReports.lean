@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarLookupPublication
-import computability.border_vnp.DiagonalCalendarLookupReportCapacity
-import computability.border_vnp.DiagonalCalendarLookupReportOpening
-import computability.border_vnp.DiagonalCalendarLookupBundleDelivery
-import computability.border_vnp.DiagonalCalendarLookupReportArguments
+import Computability.BorderVNP.DiagonalCalendarLookupPublication
+import Computability.BorderVNP.DiagonalCalendarLookupReportCapacity
+import Computability.BorderVNP.DiagonalCalendarLookupReportOpening
+import Computability.BorderVNP.DiagonalCalendarLookupBundleDelivery
+import Computability.BorderVNP.DiagonalCalendarLookupReportArguments
 
 /-! # Returned reports for the actual physical lookup selected by the calendar -/
 

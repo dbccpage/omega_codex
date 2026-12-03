@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArrayDivisor
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayDivisor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineCloudPadding
-import combinatorics.independent_sets.machines.SelectAlphabet
+import Combinatorics.IndependentSets.Machines.MachineCloudPadding
+import Combinatorics.IndependentSets.Machines.SelectAlphabet
 
 namespace OAI
 

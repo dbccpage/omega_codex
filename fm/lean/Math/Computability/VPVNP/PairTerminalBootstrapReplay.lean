@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTerminalQuietFrame
+import Computability.VPVNP.PairTerminalQuietFrame
 
 /-!
 # Packed addresses in the first two terminal phases

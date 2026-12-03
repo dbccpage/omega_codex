@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.deformation.AveragedDecrease
+import Probability.UnimodularPercolation.Deformation.AveragedDecrease
 
 namespace OAI
 

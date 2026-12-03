@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCoefficientProbability
-import probability.invariant_ising.spectral.SpectralReplicaLaw
+import Probability.InvariantIsing.Cavity.CavityCoefficientProbability
+import Probability.InvariantIsing.Spectral.SpectralReplicaLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CornerSpectralWitness
-import analysis.kadison_kastler.ProjectionNormGap
+import Analysis.KadisonKastler.CornerSpectralWitness
+import Analysis.KadisonKastler.ProjectionNormGap
 
 namespace OAI
 

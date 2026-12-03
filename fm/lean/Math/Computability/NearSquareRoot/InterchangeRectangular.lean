@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeBeadRadix
+import Computability.NearSquareRoot.InterchangeBeadRadix
 
 /-!
 # Binary rectangular interchange at every exponent above one half

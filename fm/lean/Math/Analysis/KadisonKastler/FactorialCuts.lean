@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WordBounds
+import Analysis.KadisonKastler.WordBounds
 
 namespace OAI
 

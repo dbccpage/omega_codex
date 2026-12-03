@@ -1,4 +1,4 @@
-import analysis.henon_emden.PairRecovery
+import Analysis.HenonEmden.PairRecovery
 
 namespace OAI
 

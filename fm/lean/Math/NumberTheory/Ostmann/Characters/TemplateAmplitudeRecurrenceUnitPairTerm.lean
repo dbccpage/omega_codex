@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePairTerm
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitPairAlgebra
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePairTerm
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitPairAlgebra
 
 namespace OAI
 

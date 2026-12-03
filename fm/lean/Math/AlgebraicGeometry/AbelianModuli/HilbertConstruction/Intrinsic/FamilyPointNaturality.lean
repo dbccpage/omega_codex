@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyTestPoints
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.AmbientProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyTestPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.AmbientProjections
 
 /-! # Family Point Naturality -/
 

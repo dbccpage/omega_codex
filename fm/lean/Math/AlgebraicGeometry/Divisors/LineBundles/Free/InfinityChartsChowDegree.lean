@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.free.ChartsBaseChangeDegree
-import algebraic_geometry.divisors.line_bundles.affine_source.DegreeClosedSquare
+import AlgebraicGeometry.Divisors.LineBundles.Free.ChartsBaseChangeDegree
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.DegreeClosedSquare
 
 /-! # Infinity Charts Chow Degree -/
 

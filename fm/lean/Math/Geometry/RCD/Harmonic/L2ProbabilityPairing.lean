@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ProbabilityDominationL1
+import Geometry.RCD.Metric.ProbabilityDominationL1
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 
 namespace OAI

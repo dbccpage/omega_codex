@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.LabelTransport
-import combinatorics.k_median.amplification.PoweringConstruction
+import Combinatorics.KMedian.Amplification.LabelTransport
+import Combinatorics.KMedian.Amplification.PoweringConstruction
 
 namespace OAI
 

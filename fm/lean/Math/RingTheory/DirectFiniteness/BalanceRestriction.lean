@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.BalanceDetachment
+import RingTheory.DirectFiniteness.BalanceDetachment
 
 namespace OAI
 

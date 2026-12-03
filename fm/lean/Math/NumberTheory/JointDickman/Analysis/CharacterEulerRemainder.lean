@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.SquarefreeCharacterFactorization
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterFactorization
 
 namespace OAI
 

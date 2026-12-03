@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.WeightedHypersurfaceOrder
-import algebraic_geometry.resolution.blowups.coordinate.CenterPermissibility
-import algebraic_geometry.resolution.blowups.WeightedCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.WeightedHypersurfaceOrder
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterPermissibility
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientTransform
 
 /-! # Weighted Coefficient Center Lift -/
 

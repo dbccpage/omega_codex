@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.entropy.FiniteEntropy
+import Probability.SKRatio.Entropy.FiniteEntropy
 
 namespace OAI
 

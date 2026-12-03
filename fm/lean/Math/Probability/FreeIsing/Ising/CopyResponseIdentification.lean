@@ -1,8 +1,8 @@
-import probability.free_ising.brownian.MeanSquarePullback
-import probability.free_ising.ising.ContinuousRootResponse
-import probability.free_ising.ising.CopyIntegralLimits
-import probability.free_ising.ising.ObservationIndependence
-import probability.free_ising.stochastic.StoppedIntegralAssociativity
+import Probability.FreeIsing.Brownian.MeanSquarePullback
+import Probability.FreeIsing.Ising.ContinuousRootResponse
+import Probability.FreeIsing.Ising.CopyIntegralLimits
+import Probability.FreeIsing.Ising.ObservationIndependence
+import Probability.FreeIsing.Stochastic.StoppedIntegralAssociativity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicTransport
-import representation_theory.theta.geometric.family.ChartOpenImage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.Family.ChartOpenImage
 import Mathlib.Topology.Compactness.Lindelof
 
 /-! # Countable Transport Cover -/

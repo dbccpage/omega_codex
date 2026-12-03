@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.TilingBasic
-import geometry.periodic_tiling.ScalarPolynomialPeriodicity
+import Geometry.PeriodicTiling.TilingBasic
+import Geometry.PeriodicTiling.ScalarPolynomialPeriodicity
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Choose

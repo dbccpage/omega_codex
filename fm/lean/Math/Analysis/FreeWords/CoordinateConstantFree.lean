@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.CoordinateFreeExtract
+import Analysis.FreeWords.CoordinateFreeExtract
 
 namespace OAI
 

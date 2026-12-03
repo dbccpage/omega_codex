@@ -1,7 +1,7 @@
-import probability.diluted_spin.ActualNegligible
-import probability.diluted_spin.FullSelectedRegularity
-import probability.diluted_spin.SelectorPolarization
-import probability.diluted_spin.ShapeEmbedding
+import Probability.DilutedSpin.ActualNegligible
+import Probability.DilutedSpin.FullSelectedRegularity
+import Probability.DilutedSpin.SelectorPolarization
+import Probability.DilutedSpin.ShapeEmbedding
 
 namespace OAI
 

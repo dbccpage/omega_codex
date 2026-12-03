@@ -1,7 +1,7 @@
-import combinatorics.ryser.construction.FiniteOutsideAction
-import combinatorics.ryser.construction.CoverCounting
-import combinatorics.ryser.construction.CoverBudget
-import combinatorics.ryser.construction.DeletionUnionOutside
+import Combinatorics.Ryser.Construction.FiniteOutsideAction
+import Combinatorics.Ryser.Construction.CoverCounting
+import Combinatorics.Ryser.Construction.CoverBudget
+import Combinatorics.Ryser.Construction.DeletionUnionOutside
 
 namespace OAI
 

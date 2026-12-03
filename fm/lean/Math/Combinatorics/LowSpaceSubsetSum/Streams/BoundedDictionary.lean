@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.Trie
+import Combinatorics.LowSpaceSubsetSum.Streams.Trie
 
 namespace OAI
 

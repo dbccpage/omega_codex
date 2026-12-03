@@ -1,4 +1,4 @@
-import three_flat.diagonal.PackedBucketBijection
+import ThreeFlat.Diagonal.PackedBucketBijection
 import Mathlib.Data.List.OfFn
 
 namespace OAI

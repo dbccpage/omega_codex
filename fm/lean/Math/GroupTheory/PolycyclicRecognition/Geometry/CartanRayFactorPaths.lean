@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentNegativePaths
-import group_theory.polycyclic_recognition.geometry.CartanFactorHeight
-import group_theory.polycyclic_recognition.geometry.CartanWeights
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentNegativePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeights
 
 namespace OAI
 

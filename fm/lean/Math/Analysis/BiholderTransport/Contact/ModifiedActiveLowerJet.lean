@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.duality.ActualLowerJet
+import Analysis.BiholderTransport.Duality.ActualLowerJet
 
 namespace OAI
 

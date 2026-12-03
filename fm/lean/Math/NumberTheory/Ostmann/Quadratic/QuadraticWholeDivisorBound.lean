@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticDivisorDyadicPartition
-import number_theory.ostmann.quadratic.QuadraticUnitDivisor
-import number_theory.ostmann.quadratic.QuadraticUniformGauss
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorDyadicPartition
+import NumberTheory.Ostmann.Quadratic.QuadraticUnitDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticUniformGauss
 
 namespace OAI
 

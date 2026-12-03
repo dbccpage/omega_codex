@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.LinePullback
-import number_theory.pi_exponent.approximation.TensorPure
-import number_theory.pi_exponent.polynomials.FrameCoefficients
+import NumberTheory.PiExponent.Approximation.LinePullback
+import NumberTheory.PiExponent.Approximation.TensorPure
+import NumberTheory.PiExponent.Polynomials.FrameCoefficients
 
 namespace OAI
 

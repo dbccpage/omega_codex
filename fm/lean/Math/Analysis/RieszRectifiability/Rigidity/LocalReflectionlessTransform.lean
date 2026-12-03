@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.ReflectionlessAnnularBounds
-import analysis.riesz_rectifiability.kernel.LocalRenormalizedRepresentative
-import analysis.riesz_rectifiability.foundations.LocalTestConstancy
+import Analysis.RieszRectifiability.Rigidity.ReflectionlessAnnularBounds
+import Analysis.RieszRectifiability.Kernel.LocalRenormalizedRepresentative
+import Analysis.RieszRectifiability.Foundations.LocalTestConstancy
 
 namespace OAI
 

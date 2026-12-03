@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BooleanFold
-import computability.quantum_factoring.StaticPredicates
+import Computability.QuantumFactoring.BooleanFold
+import Computability.QuantumFactoring.StaticPredicates
 
 namespace OAI
 

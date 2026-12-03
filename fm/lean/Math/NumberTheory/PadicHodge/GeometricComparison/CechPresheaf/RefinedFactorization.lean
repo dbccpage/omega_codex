@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinementCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinementCoefficient
 
 /-! # Refined Factorization -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.ImageCodimension
-import algebraic_geometry.intersection_theory.projection_formula.CurveFiberCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.ImageCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveFiberCycle
 
 /-! # Divisor Cycle -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorInstalledMatrix
-import hierarchy.DescentIssuedRotorRoles
-import hierarchy.DescentFallbackGLWindow
+import Hierarchy.DescentRotorInstalledMatrix
+import Hierarchy.DescentIssuedRotorRoles
+import Hierarchy.DescentFallbackGLWindow
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

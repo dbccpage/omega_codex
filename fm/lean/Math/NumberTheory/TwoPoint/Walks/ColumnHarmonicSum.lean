@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PatternHarmonicSum
-import number_theory.two_point.bounds.SplitBadWordSum
+import NumberTheory.TwoPoint.Bounds.PatternHarmonicSum
+import NumberTheory.TwoPoint.Bounds.SplitBadWordSum
 
 namespace OAI
 

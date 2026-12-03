@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStageTwoActionInputs
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoActionInputs
 
 namespace OAI
 

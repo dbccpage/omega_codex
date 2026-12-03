@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Transport
+import Analysis.KadisonKastler.Transport
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 

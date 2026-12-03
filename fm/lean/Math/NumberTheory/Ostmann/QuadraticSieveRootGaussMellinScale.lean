@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveRootGaussCoefficients
+import NumberTheory.Ostmann.QuadraticSieveRootGaussCoefficients
 
 namespace OAI
 

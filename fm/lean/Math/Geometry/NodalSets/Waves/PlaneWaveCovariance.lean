@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.GaussianPairCovariance
-import geometry.nodal_sets.waves.NormalizedWaveRatio
+import Geometry.NodalSets.Waves.GaussianPairCovariance
+import Geometry.NodalSets.Waves.NormalizedWaveRatio
 
 namespace OAI
 

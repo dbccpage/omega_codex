@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkResidentInterval
-import computability.vpvnp.CompressorResidentPhysicalGroup
-import computability.vpvnp.CompressorResidentPhysicalFrame
-import computability.vpvnp.CompressorBlockCapacity
-import computability.vpvnp.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorShrinkResidentInterval
+import Computability.VPVNP.CompressorResidentPhysicalGroup
+import Computability.VPVNP.CompressorResidentPhysicalFrame
+import Computability.VPVNP.CompressorBlockCapacity
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
 
 /-! # Hidden and map directories on a selected shrinking branch
 

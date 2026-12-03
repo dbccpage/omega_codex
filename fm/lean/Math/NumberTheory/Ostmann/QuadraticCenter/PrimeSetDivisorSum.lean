@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.SmallPositiveQuadratic
-import number_theory.ostmann.supply.PrimeSubsetProducts
+import NumberTheory.Ostmann.QuadraticCenter.SmallPositiveQuadratic
+import NumberTheory.Ostmann.Supply.PrimeSubsetProducts
 
 namespace OAI
 

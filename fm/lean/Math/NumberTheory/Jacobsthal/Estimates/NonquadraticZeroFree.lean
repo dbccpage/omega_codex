@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.CharacterPositivity
+import NumberTheory.Jacobsthal.Harmonic.CharacterPositivity
 
 namespace OAI
 

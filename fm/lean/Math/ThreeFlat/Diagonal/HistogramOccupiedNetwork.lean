@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistogramPartyPointers
-import three_flat.diagonal.HistorySupplyPointers
+import ThreeFlat.Diagonal.HistogramPartyPointers
+import ThreeFlat.Diagonal.HistorySupplyPointers
 
 namespace OAI
 /-! # A physical ordered kernel for an occupied motif at one site -/

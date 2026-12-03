@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.spectral.Placements
-import linear_algebra.matrix_exponent.valued.Uniform
-import linear_algebra.matrix_exponent.spectral.Extra
+import LinearAlgebra.MatrixExponent.Spectral.Placements
+import LinearAlgebra.MatrixExponent.Valued.Uniform
+import LinearAlgebra.MatrixExponent.Spectral.Extra
 
 /-! # Transport of valued prices by wires over the base field -/
 

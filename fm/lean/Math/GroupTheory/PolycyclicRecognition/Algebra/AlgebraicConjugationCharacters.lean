@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialConjugationSpectrum
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialConjugationSpectrum
 import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 
 namespace OAI

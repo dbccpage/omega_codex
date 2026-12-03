@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.BoundedHomRow
+import Analysis.KadisonSimilarity.Derivation.BoundedHomRow
 
 namespace OAI
 

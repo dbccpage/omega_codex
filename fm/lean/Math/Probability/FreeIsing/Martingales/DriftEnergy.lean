@@ -1,4 +1,4 @@
-import probability.free_ising.energy.DriftSquareEnergy
+import Probability.FreeIsing.Energy.DriftSquareEnergy
 
 namespace OAI
 

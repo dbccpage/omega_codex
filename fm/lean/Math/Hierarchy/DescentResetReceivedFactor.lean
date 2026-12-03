@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarContactPolynomial
-import hierarchy.DescentResetReceivedVolume
-import hierarchy.DescentResetReceivedSourcePrice
+import Hierarchy.DescentCalendarContactPolynomial
+import Hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentResetReceivedSourcePrice
 
 namespace OAI
 /-! The dated word coefficient for a complete candidate receipt uses only fixed

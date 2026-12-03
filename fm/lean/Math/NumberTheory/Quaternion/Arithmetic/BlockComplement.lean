@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.Product
-import number_theory.quaternion.arithmetic.IntegralBlockComplement
+import NumberTheory.Quaternion.Arithmetic.Product
+import NumberTheory.Quaternion.Arithmetic.IntegralBlockComplement
 
 /-! # Block Complement -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OrderedWordRows
-import analysis.kadison_kastler.CutFactorization
+import Analysis.KadisonKastler.OrderedWordRows
+import Analysis.KadisonKastler.CutFactorization
 
 namespace OAI
 

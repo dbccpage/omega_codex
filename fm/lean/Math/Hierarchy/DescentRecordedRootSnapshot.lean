@@ -1,7 +1,7 @@
-import hierarchy.DescentFundedRootObservation
-import hierarchy.DescentPreparedFallbackWord
-import hierarchy.DescentRecordedStencilCell
-import hierarchy.DescentPreparedWindowRead
+import Hierarchy.DescentFundedRootObservation
+import Hierarchy.DescentPreparedFallbackWord
+import Hierarchy.DescentRecordedStencilCell
+import Hierarchy.DescentPreparedWindowRead
 
 namespace OAI
 /-! # The closed reset's original padded fallback chart on its actual prepared RAM -/

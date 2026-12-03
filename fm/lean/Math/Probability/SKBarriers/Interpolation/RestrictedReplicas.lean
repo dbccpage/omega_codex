@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.SmoothFamily
+import Probability.SKBarriers.Gaussian.SmoothFamily
 
 namespace OAI
 

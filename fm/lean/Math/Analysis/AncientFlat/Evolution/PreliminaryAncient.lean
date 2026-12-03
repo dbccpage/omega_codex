@@ -1,8 +1,8 @@
-import analysis.ancient_flat.spectral.SpectralCircle
-import analysis.ancient_flat.kernel.SymbolSemigroup
-import analysis.ancient_flat.evolution.SemigroupNormalize
-import analysis.ancient_flat.evolution.SemigroupSymmetry
-import analysis.ancient_flat.evolution.MildSymmetry
+import Analysis.AncientFlat.Spectral.SpectralCircle
+import Analysis.AncientFlat.Kernel.SymbolSemigroup
+import Analysis.AncientFlat.Evolution.SemigroupNormalize
+import Analysis.AncientFlat.Evolution.SemigroupSymmetry
+import Analysis.AncientFlat.Evolution.MildSymmetry
 
 namespace OAI
 noncomputable section

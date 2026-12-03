@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.Spin
+import Probability.SKRatio.FiniteChain.Spin
 
 namespace OAI
 

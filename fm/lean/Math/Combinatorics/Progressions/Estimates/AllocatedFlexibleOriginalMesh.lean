@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCommonCover
-import combinatorics.progressions.estimates.AllocatedOriginalPrescribedMesh
-import combinatorics.progressions.estimates.AllocatedUniformReferencePrescribed
+import Combinatorics.Progressions.Estimates.AllocatedCommonCover
+import Combinatorics.Progressions.Estimates.AllocatedOriginalPrescribedMesh
+import Combinatorics.Progressions.Estimates.AllocatedUniformReferencePrescribed
 
 namespace OAI
 

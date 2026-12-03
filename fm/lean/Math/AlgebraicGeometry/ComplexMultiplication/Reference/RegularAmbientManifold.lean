@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.CycleSupport
-import algebraic_geometry.complex_multiplication.OpenChartRestriction
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
-import algebraic_geometry.complex_multiplication.ManifoldDimensionBridge
+import AlgebraicGeometry.ComplexMultiplication.Reference.CycleSupport
+import AlgebraicGeometry.ComplexMultiplication.OpenChartRestriction
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
+import AlgebraicGeometry.ComplexMultiplication.ManifoldDimensionBridge
 
 /-! # Regular Ambient Manifold -/
 

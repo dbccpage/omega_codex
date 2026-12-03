@@ -1,8 +1,8 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.ConeMapEval
-import number_theory.jacobsthal.siegel.GenericNormalization
-import number_theory.jacobsthal.siegel.PolynomialLaurent
+import NumberTheory.Jacobsthal.Siegel.ConeMapEval
+import NumberTheory.Jacobsthal.Siegel.GenericNormalization
+import NumberTheory.Jacobsthal.Siegel.PolynomialLaurent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.ChargeCombinatorics
+import Combinatorics.PolynomialVacuum.Algebra.ChargeCombinatorics
 
 namespace OAI
 

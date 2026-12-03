@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PhysicalRowsCoveredL1Perturbation
-import combinatorics.progressions.sampling.AmbientL1SamplingBudget
+import Combinatorics.Progressions.Estimates.PhysicalRowsCoveredL1Perturbation
+import Combinatorics.Progressions.Sampling.AmbientL1SamplingBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.SpecializationPolynomial
+import Combinatorics.StripMass.SpecializationPolynomial
 
 namespace OAI
 

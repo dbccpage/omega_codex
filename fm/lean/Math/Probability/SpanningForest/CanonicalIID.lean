@@ -1,5 +1,5 @@
-import probability.spanning_forest.LabelNoCollision
-import probability.spanning_forest.UniformSampler
+import Probability.SpanningForest.LabelNoCollision
+import Probability.SpanningForest.UniformSampler
 
 namespace OAI
 

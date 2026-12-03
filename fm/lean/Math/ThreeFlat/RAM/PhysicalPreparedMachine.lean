@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalPrelude
-import three_flat.ram.PhysicalProcedureLink
-import three_flat.ram.PhysicalProgramValue
+import ThreeFlat.RAM.PhysicalPrelude
+import ThreeFlat.RAM.PhysicalProcedureLink
+import ThreeFlat.RAM.PhysicalProgramValue
 
 namespace OAI
 /-! # The H evaluator starting from the actual paired external memory -/

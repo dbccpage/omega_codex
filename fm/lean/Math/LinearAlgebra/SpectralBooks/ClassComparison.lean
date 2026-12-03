@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.Nonzero
-import linear_algebra.spectral_books.PriceSelection
-import linear_algebra.spectral_books.ComparisonExpansion
+import LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+import LinearAlgebra.SpectralBooks.PriceSelection
+import LinearAlgebra.SpectralBooks.ComparisonExpansion
 
 /-!
 # Strict comparison on the nonzero tensor classes

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedSingletonDepth
-import hierarchy.DescentPackedWalshRead
+import Hierarchy.DescentPackedSingletonDepth
+import Hierarchy.DescentPackedWalshRead
 
 namespace OAI
 /-! # Real one-way site transform and singleton depth on the same execution -/

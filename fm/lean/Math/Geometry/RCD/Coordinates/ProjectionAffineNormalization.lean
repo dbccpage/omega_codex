@@ -1,9 +1,9 @@
-import geometry.rcd.harmonic.ScaledHarmonicAffine
-import geometry.rcd.coordinates.ExactNormalizationComparison
-import geometry.rcd.coordinates.LinearNormalization
-import geometry.rcd.harmonic.RadialVolumeUnits
-import geometry.rcd.metric.VolumeRigidityInput
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Harmonic.ScaledHarmonicAffine
+import Geometry.RCD.Coordinates.ExactNormalizationComparison
+import Geometry.RCD.Coordinates.LinearNormalization
+import Geometry.RCD.Harmonic.RadialVolumeUnits
+import Geometry.RCD.Metric.VolumeRigidityInput
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

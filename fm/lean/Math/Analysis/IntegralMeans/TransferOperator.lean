@@ -1,4 +1,4 @@
-import analysis.integral_means.TransportBoxes
+import Analysis.IntegralMeans.TransportBoxes
 
 namespace OAI
 

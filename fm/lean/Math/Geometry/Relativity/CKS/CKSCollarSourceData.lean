@@ -1,7 +1,7 @@
-import geometry.relativity.cks.CKSFoliationMixed
-import geometry.relativity.cks.CKSLeadingBound
-import geometry.relativity.cks.CKSPhysicalRegular
-import geometry.relativity.cks.CollarLogSlices
+import Geometry.Relativity.CKS.CKSFoliationMixed
+import Geometry.Relativity.CKS.CKSLeadingBound
+import Geometry.Relativity.CKS.CKSPhysicalRegular
+import Geometry.Relativity.CKS.CollarLogSlices
 
 namespace OAI
 

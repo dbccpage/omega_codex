@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.SectionEvaluationData
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseUniformLevelConfiguration
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.LineBundleEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseDualEvaluationFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.SectionEvaluationData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseUniformLevelConfiguration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.LineBundleEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseDualEvaluationFrames
 
 /-! # Evaluation Projective Frame -/
 

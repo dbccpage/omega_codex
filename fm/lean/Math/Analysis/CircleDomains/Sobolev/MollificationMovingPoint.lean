@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.UniformLocalMollification
+import Analysis.CircleDomains.Sobolev.UniformLocalMollification
 
 namespace OAI
 

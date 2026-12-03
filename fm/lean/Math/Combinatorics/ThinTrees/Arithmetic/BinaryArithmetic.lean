@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialExplicit
-import analysis.matrix_signing.complexity.PolynomialRoots
-import analysis.matrix_signing.realization.OriginalOutputRoutine
-import combinatorics.thin_trees.BasePacking
+import Analysis.MatrixSigning.Complexity.PolynomialExplicit
+import Analysis.MatrixSigning.Complexity.PolynomialRoots
+import Analysis.MatrixSigning.Realization.OriginalOutputRoutine
+import Combinatorics.ThinTrees.BasePacking
 
 namespace OAI
 

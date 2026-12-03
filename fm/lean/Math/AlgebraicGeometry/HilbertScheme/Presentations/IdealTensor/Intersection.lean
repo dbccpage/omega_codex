@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.Obstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.Obstruction
 import Mathlib.LinearAlgebra.Prod
 
 /-! # Intersection -/

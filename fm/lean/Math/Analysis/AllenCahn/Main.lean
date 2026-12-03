@@ -1,3 +1,3 @@
-import analysis.allen_cahn.Curvature
-import analysis.allen_cahn.Profiles
-import analysis.allen_cahn.GroundState
+import Analysis.AllenCahn.Curvature
+import Analysis.AllenCahn.Profiles
+import Analysis.AllenCahn.GroundState

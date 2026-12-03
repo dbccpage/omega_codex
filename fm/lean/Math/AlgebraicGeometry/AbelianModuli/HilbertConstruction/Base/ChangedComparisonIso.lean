@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.PullbackRecoveryIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.PullbackRecoveryIso
 
 /-! # Changed Comparison Iso -/
 

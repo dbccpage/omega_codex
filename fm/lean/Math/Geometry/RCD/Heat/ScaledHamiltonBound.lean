@@ -1,4 +1,4 @@
-import geometry.rcd.heat.FisherScalarComparison
+import Geometry.RCD.Heat.FisherScalarComparison
 
 namespace OAI
 

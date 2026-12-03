@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenCandidateReportsOnReplay
-import computability.border_vnp.DiagonalSelectedOpeningHeader
-import computability.border_vnp.DiagonalSelectedReportPacking
-import computability.border_vnp.DiagonalReplayOpeningReadback
+import Computability.BorderVNP.DiagonalFrozenCandidateReportsOnReplay
+import Computability.BorderVNP.DiagonalSelectedOpeningHeader
+import Computability.BorderVNP.DiagonalSelectedReportPacking
+import Computability.BorderVNP.DiagonalReplayOpeningReadback
 
 /-! # From the issued opener to the actual selected report source -/
 

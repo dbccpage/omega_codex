@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedModularGeneralProductivityEarlyGain
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralProductivityEarlyGain
 
 namespace OAI
 

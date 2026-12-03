@@ -1,8 +1,8 @@
-import hierarchy.DescentCanvasFrameBasics
-import hierarchy.DescentEstimatorCalendarFrame
-import hierarchy.DescentEstimatorAny
-import hierarchy.DescentEstimatorArenaExtent
-import hierarchy.DescentGLPhysicalFrame
+import Hierarchy.DescentCanvasFrameBasics
+import Hierarchy.DescentEstimatorCalendarFrame
+import Hierarchy.DescentEstimatorAny
+import Hierarchy.DescentEstimatorArenaExtent
+import Hierarchy.DescentGLPhysicalFrame
 
 namespace OAI
 /-! # Mutable addresses of the complete installed estimator on arbitrary incoming data -/

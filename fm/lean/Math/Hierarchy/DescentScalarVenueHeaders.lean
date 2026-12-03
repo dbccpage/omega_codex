@@ -1,6 +1,6 @@
-import hierarchy.DescentScalarVenueDirectoryROM
-import hierarchy.DescentPackedHostLookupROM
-import hierarchy.DescentScalarVenueMask
+import Hierarchy.DescentScalarVenueDirectoryROM
+import Hierarchy.DescentPackedHostLookupROM
+import Hierarchy.DescentScalarVenueMask
 
 namespace OAI
 /-! # All donor return tables and their shared packed query ROM in one memory -/

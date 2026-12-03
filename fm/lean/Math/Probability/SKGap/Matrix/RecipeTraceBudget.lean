@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.StableFields
-import probability.sk_gap.localization.RecipeMarked
+import Probability.SKGap.Stability.StableFields
+import Probability.SKGap.Localization.RecipeMarked
 
 namespace OAI
 

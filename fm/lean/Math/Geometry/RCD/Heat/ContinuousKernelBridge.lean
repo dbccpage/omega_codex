@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactKernelFactor
-import geometry.rcd.coordinates.KernelBridgeNormalization
+import Geometry.RCD.Heat.CompactKernelFactor
+import Geometry.RCD.Coordinates.KernelBridgeNormalization
 
 namespace OAI
 

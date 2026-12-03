@@ -1,4 +1,4 @@
-import computability.rational_hitting.BinaryFactorial
+import Computability.RationalHitting.BinaryFactorial
 
 namespace OAI
 

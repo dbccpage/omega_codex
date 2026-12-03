@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.LocalUniversal
-import algebraic_geometry.seshadri.blowup.ReesSections
+import AlgebraicGeometry.Seshadri.Blowup.LocalUniversal
+import AlgebraicGeometry.Seshadri.Blowup.ReesSections
 
 namespace OAI
 

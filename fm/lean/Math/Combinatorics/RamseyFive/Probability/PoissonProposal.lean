@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.probability.MeasurePreservingSplitSchedule
-import combinatorics.ramsey_five.probability.SumPoissonPow
-import combinatorics.ramsey_five.probability.PoissonLikelihood
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Probability.MeasurePreservingSplitSchedule
+import Combinatorics.RamseyFive.Probability.SumPoissonPow
+import Combinatorics.RamseyFive.Probability.PoissonLikelihood
 
 namespace OAI
 

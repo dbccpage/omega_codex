@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.proper.FiberComponents
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FiberComponents
 
 /-! # Component Section -/
 

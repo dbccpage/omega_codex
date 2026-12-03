@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewVolume
-import computability.border_vnp.PackedTerminalPhysical
+import Computability.BorderVNP.DiagonalExternalSewVolume
+import Computability.BorderVNP.PackedTerminalPhysical
 
 /-! # Accounting for every cable that crosses a physical cell boundary -/
 

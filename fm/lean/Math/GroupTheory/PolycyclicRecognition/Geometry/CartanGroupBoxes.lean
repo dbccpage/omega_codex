@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
 
 namespace OAI
 

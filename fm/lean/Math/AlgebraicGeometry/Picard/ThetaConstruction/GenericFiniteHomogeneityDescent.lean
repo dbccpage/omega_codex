@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.GenericHomogeneityNaturality
-import algebraic_geometry.picard.theta_construction.DoubleFamilyIsoDescent
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericHomogeneityNaturality
+import AlgebraicGeometry.Picard.ThetaConstruction.DoubleFamilyIsoDescent
 
 /-! # Generic Finite Homogeneity Descent -/
 

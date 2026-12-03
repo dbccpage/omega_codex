@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealDiagonalFresnel
-import representation_theory.weil.local.RealFresnelNormalization
+import RepresentationTheory.Weil.Local.RealDiagonalFresnel
+import RepresentationTheory.Weil.Local.RealFresnelNormalization
 
 /-! # Real Diagonal Normalization -/
 

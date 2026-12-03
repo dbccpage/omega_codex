@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PrimalityCorrectness
-import computability.quantum_factoring.BooleanFold
-import computability.quantum_factoring.RootCircuit
+import Computability.QuantumFactoring.PrimalityCorrectness
+import Computability.QuantumFactoring.BooleanFold
+import Computability.QuantumFactoring.RootCircuit
 
 namespace OAI
 

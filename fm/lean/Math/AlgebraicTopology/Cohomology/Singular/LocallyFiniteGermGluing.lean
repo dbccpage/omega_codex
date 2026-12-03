@@ -1,5 +1,5 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.FiniteGermGluing
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.FiniteGermGluing
 import Mathlib.Topology.LocallyFinite
 
 /-! # Locally Finite Germ Gluing -/

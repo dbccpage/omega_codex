@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FlatTripleCount
-import number_theory.cubic_moment.estimates.LargeTuplePieceWitness
+import NumberTheory.CubicMoment.Estimates.FlatTripleCount
+import NumberTheory.CubicMoment.Estimates.LargeTuplePieceWitness
 
 namespace OAI
 

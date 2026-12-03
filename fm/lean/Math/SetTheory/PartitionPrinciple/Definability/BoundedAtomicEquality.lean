@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundFixedPoints
-import set_theory.partition_principle.geometry.RawEqualitySteps
+import SetTheory.PartitionPrinciple.Forcing.GroundFixedPoints
+import SetTheory.PartitionPrinciple.Geometry.RawEqualitySteps
 
 namespace OAI
 

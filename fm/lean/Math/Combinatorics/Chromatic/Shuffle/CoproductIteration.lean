@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorSymbolSwap
-import combinatorics.chromatic.shuffle.NormalizedTripleSymbol
+import Combinatorics.Chromatic.Shuffle.TensorSymbolSwap
+import Combinatorics.Chromatic.Shuffle.NormalizedTripleSymbol
 
 namespace OAI
 

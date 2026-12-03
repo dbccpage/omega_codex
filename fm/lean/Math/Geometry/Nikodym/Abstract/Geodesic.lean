@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.ChartMetric
-import geometry.nikodym.chart.GeodesicSegment
+import Geometry.Nikodym.Abstract.ChartMetric
+import Geometry.Nikodym.Chart.GeodesicSegment
 
 open OAI.Analysis.Fourier.Wave
 

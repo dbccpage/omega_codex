@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.EvolveStrips
-import probability.sk_value.equations.TestGenerator
-import probability.sk_value.evolution.TestEvolution
+import Probability.SKValue.Evolution.EvolveStrips
+import Probability.SKValue.Equations.TestGenerator
+import Probability.SKValue.Evolution.TestEvolution
 
 namespace OAI
 

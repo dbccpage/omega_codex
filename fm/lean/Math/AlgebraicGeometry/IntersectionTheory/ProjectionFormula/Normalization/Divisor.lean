@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.Colength
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalLength
-import algebraic_geometry.intersection_theory.projection_formula.finite.Normalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Colength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Normalization
 
 /-! # Divisor -/
 

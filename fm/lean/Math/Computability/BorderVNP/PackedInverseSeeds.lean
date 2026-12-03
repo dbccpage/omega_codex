@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBandLookup
+import Computability.BorderVNP.PackedBandLookup
 
 /-! # Public inverse-permutation reads for hook destinations
 

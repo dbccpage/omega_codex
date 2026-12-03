@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.Domain
-import representation_theory.theta.geometric.torus.Data
+import RepresentationTheory.Theta.Geometric.Reference.Domain
+import RepresentationTheory.Theta.Geometric.Torus.Data
 
 /-! # Tangent -/
 

@@ -1,5 +1,5 @@
-import probability.spanning_forest.FiniteUSTRelabel
-import probability.spanning_forest.FUSFLawUnique
+import Probability.SpanningForest.FiniteUSTRelabel
+import Probability.SpanningForest.FUSFLawUnique
 
 namespace OAI
 

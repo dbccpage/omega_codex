@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.OracleBudgetAlgebra
-import optimization.linear_programming.geometry.PivotBudgets
-import optimization.linear_programming.geometry.PivotPrefixContract
+import Optimization.LinearProgramming.Geometry.OracleBudgetAlgebra
+import Optimization.LinearProgramming.Geometry.PivotBudgets
+import Optimization.LinearProgramming.Geometry.PivotPrefixContract
 
 /-! Polynomial runtime and additive rational-register budgets for the pivot prefix
 and the subsequent geometric label computation. -/

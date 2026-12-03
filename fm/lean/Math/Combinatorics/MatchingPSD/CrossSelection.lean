@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.TableGeometry
+import Combinatorics.MatchingPSD.TableGeometry
 
 namespace OAI
 

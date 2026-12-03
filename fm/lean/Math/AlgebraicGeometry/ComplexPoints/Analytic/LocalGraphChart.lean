@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.PolynomialImplicit
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialImplicit
 import Mathlib.Topology.OpenPartialHomeomorph.Basic
 
 /-! # Local Graph Chart -/

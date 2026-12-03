@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.PathObjectiveFirst
+import Analysis.MatrixSigning.Potential.PathObjectiveFirst
 
 namespace OAI
 

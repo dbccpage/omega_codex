@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexPairingMatrixTensor
-import linear_algebra.matrix_multiplication.entropy.ComplexHierarchySeparationRates
-import linear_algebra.matrix_multiplication.entropy.ComplexOrientationRates
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexPairingMatrixTensor
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexHierarchySeparationRates
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexOrientationRates
 
 namespace OAI
 

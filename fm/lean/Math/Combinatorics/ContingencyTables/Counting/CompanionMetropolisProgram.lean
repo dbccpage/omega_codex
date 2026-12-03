@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionEvaluatedWeightProgram
-import combinatorics.contingency_tables.machines.FractionMetropolisProgram
+import Combinatorics.ContingencyTables.Counting.CompanionEvaluatedWeightProgram
+import Combinatorics.ContingencyTables.Machines.FractionMetropolisProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.spanning_forest.CanonicalIID
-import probability.spanning_forest.GraphBorel
-import probability.spanning_forest.RuleExtension
+import Probability.SpanningForest.CanonicalIID
+import Probability.SpanningForest.GraphBorel
+import Probability.SpanningForest.RuleExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeReturnedHost
-import computability.border_vnp.CubeScatterReturnedPadding
+import Computability.BorderVNP.FiniteEvaluatorCubeReturnedHost
+import Computability.BorderVNP.CubeScatterReturnedPadding
 
 /-! # All four control stages on one recovered evaluator memory -/
 

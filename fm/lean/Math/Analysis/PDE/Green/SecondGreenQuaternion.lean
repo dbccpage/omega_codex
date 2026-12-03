@@ -1,5 +1,5 @@
-import analysis.pde.green.SecondGreen
-import linear_algebra.moore.Normal
+import Analysis.PDE.Green.SecondGreen
+import LinearAlgebra.Moore.Normal
 
 /-! Quaternionic second Green identity with vanishing normal cofactor. -/
 

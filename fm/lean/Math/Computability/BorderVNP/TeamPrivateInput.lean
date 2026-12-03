@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateRepresentation
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.BorderVNP.TeamPrivateRepresentation
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-! # Loading a binary string onto the input tape of a private machine
 

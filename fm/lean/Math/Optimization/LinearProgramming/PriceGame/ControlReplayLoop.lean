@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlEntryMachine
-import optimization.linear_programming.price_game.ControlReplayBox
-import optimization.linear_programming.oracle_spec.GuardedIteration
+import Optimization.LinearProgramming.PriceGame.ControlEntryMachine
+import Optimization.LinearProgramming.PriceGame.ControlReplayBox
+import Optimization.LinearProgramming.OracleSpec.GuardedIteration
 
 /-! Assemble the true stack instruction loop with input padding, chronological reply
 consumption, and public query serialization. -/

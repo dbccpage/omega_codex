@@ -1,7 +1,7 @@
-import analysis.pureness.states.FiniteFamilyBounds
-import analysis.pureness.quasitrace.QuasitraceQuotientFunctor
-import analysis.pureness.states.QuotientAWStar
-import analysis.pureness.quasitrace.QuasitraceQuotientFinite
+import Analysis.Pureness.States.FiniteFamilyBounds
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientFunctor
+import Analysis.Pureness.States.QuotientAWStar
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientFinite
 
 namespace OAI
 noncomputable section

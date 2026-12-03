@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargestPrimeSelection
-import number_theory.cubic_moment.decomposition.StoppedCoefficients
+import NumberTheory.CubicMoment.Estimates.LargestPrimeSelection
+import NumberTheory.CubicMoment.Decomposition.StoppedCoefficients
 
 namespace OAI
 

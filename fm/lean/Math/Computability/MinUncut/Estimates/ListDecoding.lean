@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.HintSoundness
+import Computability.MinUncut.Games.HintSoundness
 
 namespace OAI
 

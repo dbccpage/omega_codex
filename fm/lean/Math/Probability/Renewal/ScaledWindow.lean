@@ -1,5 +1,5 @@
-import probability.renewal.UniformLocal
-import probability.renewal.Counting
+import Probability.Renewal.UniformLocal
+import Probability.Renewal.Counting
 
 namespace OAI
 

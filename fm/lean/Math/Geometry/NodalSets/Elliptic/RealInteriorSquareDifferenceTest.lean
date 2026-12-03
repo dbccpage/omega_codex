@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactMultiplierLemmas
-import geometry.nodal_sets.elliptic.RealSquareDifferenceTest
+import Geometry.NodalSets.Elliptic.RealCompactMultiplierLemmas
+import Geometry.NodalSets.Elliptic.RealSquareDifferenceTest
 
 namespace OAI
 

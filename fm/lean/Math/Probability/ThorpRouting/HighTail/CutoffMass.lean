@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.high_tail.ColoredEmbedding
+import Probability.ThorpRouting.HighTail.ColoredEmbedding
 
 namespace OAI
 

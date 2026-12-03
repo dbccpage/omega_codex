@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPlanarBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialFinalCount
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenTapeOutputBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPlanarBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialFinalCount
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenTapeOutputBounds
 
 namespace OAI
 

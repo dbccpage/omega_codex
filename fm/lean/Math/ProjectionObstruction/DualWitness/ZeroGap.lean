@@ -1,4 +1,4 @@
-import projection_obstruction.dual_witness.DiscreteLinearSystem
+import ProjectionObstruction.DualWitness.DiscreteLinearSystem
 
 /-!
   # DualWitness.ZeroGap

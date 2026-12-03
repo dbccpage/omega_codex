@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.GroupFamilyDimension
-import algebraic_geometry.picard.homomorphisms.GroupRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import ArithmeticGeometry.Descent.CMVariety.GroupFamilyDimension
+import AlgebraicGeometry.Picard.Homomorphisms.GroupRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Dimension -/
 

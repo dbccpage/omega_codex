@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRecursiveActions
-import set_theory.partition_principle.forcing.OwnerBirthLayerTransport
+import SetTheory.PartitionPrinciple.Forcing.GroundRecursiveActions
+import SetTheory.PartitionPrinciple.Forcing.OwnerBirthLayerTransport
 
 namespace OAI
 

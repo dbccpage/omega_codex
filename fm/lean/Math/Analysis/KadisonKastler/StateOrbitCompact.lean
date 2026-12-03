@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateOrbitGap
+import Analysis.KadisonKastler.StateOrbitGap
 
 namespace OAI
 

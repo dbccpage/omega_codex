@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialTerminalUniqueness
-import mathematical_physics.defocusing_nls.profile.RadialExteriorErrorField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTerminalUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorErrorField
 
 namespace OAI
 

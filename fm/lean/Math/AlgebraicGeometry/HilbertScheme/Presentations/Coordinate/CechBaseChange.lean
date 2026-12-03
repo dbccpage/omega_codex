@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.ChartBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Terms
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.ChartBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Terms
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Cech Base Change -/

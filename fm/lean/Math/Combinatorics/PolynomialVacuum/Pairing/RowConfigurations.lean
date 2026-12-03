@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.TransferMatrix
+import Combinatorics.PolynomialVacuum.Pairing.TransferMatrix
 
 namespace OAI
 

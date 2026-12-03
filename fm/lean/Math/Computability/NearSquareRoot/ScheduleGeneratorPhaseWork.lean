@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorPhase
-import computability.near_square_root.ScheduleGeneratorOneHot
-import computability.near_square_root.ScheduleGeneratorPhaseLists
+import Computability.NearSquareRoot.ScheduleGeneratorPhase
+import Computability.NearSquareRoot.ScheduleGeneratorOneHot
+import Computability.NearSquareRoot.ScheduleGeneratorPhaseLists
 
 /-! # Numerical write, align, and rewind transitions of the one-hot simulator -/
 

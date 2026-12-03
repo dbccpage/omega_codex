@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AnalyticRealization
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicIntegrationTransport
-import algebraic_geometry.complex_multiplication.CMKnownResults
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AnalyticRealization
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicIntegrationTransport
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
 
 /-! # Intrinsic Comparison -/
 

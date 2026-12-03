@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ClippedProfile
+import NumberTheory.JointDickman.Amplification.ClippedProfile
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.fourier_circuit.Triangular
+import Computability.FourierCircuit.Triangular
 import Mathlib.Algebra.Polynomial.OfFn
 import Mathlib.Algebra.Polynomial.Reverse
 import Mathlib.RingTheory.PowerSeries.Trunc

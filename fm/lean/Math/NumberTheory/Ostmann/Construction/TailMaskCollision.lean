@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.TailDensityMask
-import number_theory.ostmann.construction.MaskedPhaseGiantMean
+import NumberTheory.Ostmann.ZeroDensity.TailDensityMask
+import NumberTheory.Ostmann.Construction.MaskedPhaseGiantMean
 
 namespace OAI
 

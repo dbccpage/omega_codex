@@ -1,5 +1,5 @@
-import hierarchy.DescentMixedPrivateRoots
-import hierarchy.DescentResetHeaderPlacement
+import Hierarchy.DescentMixedPrivateRoots
+import Hierarchy.DescentResetHeaderPlacement
 
 namespace OAI
 /-! # Private rotor and tree cables incident to a fixed post-reset receiver -/

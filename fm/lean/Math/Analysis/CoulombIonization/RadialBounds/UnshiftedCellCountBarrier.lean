@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.ActualSectorPlateau
-import analysis.coulomb_ionization.radial_bounds.CellCountAbsorptionBarrier
-import analysis.coulomb_ionization.localization.CanonicalRealPacketBarrier
+import Analysis.CoulombIonization.Variational.ActualSectorPlateau
+import Analysis.CoulombIonization.RadialBounds.CellCountAbsorptionBarrier
+import Analysis.CoulombIonization.Localization.CanonicalRealPacketBarrier
 
 namespace OAI
 

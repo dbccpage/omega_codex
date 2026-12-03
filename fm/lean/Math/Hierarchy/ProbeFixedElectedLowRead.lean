@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireElectedOperands
-import hierarchy.TaggedWireEarnedColumns
-import hierarchy.ProbeFixedWidePacketFields
+import Hierarchy.TaggedWireElectedOperands
+import Hierarchy.TaggedWireEarnedColumns
+import Hierarchy.ProbeFixedWidePacketFields
 
-import hierarchy.TaggedWidePacketWantedRead
+import Hierarchy.TaggedWidePacketWantedRead
 
 namespace OAI
 /-! # Requested and installed low widths of an elected packet at its original party -/

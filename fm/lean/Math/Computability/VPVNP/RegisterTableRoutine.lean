@@ -1,5 +1,5 @@
-import computability.vpvnp.RegisterTable
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RegisterTable
+import Computability.VPVNP.RoutineSpace
 
 /-! # Calling a register table as a returning bit-stack routine
 

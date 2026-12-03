@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughConvolution
+import NumberTheory.JointDickman.Arithmetic.RoughConvolution
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

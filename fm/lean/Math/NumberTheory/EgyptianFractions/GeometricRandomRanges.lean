@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ResidueLevels
+import NumberTheory.EgyptianFractions.ResidueLevels
 
 namespace OAI
 noncomputable section

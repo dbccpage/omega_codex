@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
-import group_theory.polycyclic_recognition.geometry.SupportFlowLegs
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Geometry.SupportFlowLegs
 
 namespace OAI
 

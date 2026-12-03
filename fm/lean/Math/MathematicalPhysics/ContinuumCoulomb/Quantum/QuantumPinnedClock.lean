@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnaryPenalty
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnaryPenalty
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.resolutions.CubicCoverSquares
-import algebra.auslander_reiten.cones.TwoConeEvaluatedBoundary
-import algebra.auslander_reiten.coordinates.IteratedShiftNaturality
+import Algebra.AuslanderReiten.Resolutions.CubicCoverSquares
+import Algebra.AuslanderReiten.Cones.TwoConeEvaluatedBoundary
+import Algebra.AuslanderReiten.Coordinates.IteratedShiftNaturality
 
 namespace OAI
 

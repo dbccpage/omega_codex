@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticRootExchange
+import Combinatorics.Progressions.Estimates.QuarticRootExchange
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CrossingComponents
+import Geometry.SurfaceImmersion.Primitive.CrossingComponents
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.BitValue
-import computability.max_cut.estimates.Divides
+import Computability.MaxCut.Encoding.BitValue
+import Computability.MaxCut.Estimates.Divides
 
 namespace OAI
 

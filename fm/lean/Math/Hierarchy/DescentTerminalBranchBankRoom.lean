@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedChip
-import hierarchy.DescentTerminalBoot
+import Hierarchy.DescentTerminalPlacedChip
+import Hierarchy.DescentTerminalBoot
 
 namespace OAI
 /-! # Capacities of the original terminal proposal and lookup banks -/

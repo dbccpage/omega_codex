@@ -1,4 +1,4 @@
-import three_flat.diagonal.ProgramDirectoryData
+import ThreeFlat.Diagonal.ProgramDirectoryData
 
 namespace OAI
 /-! # The terminal edge count determined by a physical program -/

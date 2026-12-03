@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.CobagScales
+import Combinatorics.TreewidthL1.CobagScales
 
 namespace OAI
 

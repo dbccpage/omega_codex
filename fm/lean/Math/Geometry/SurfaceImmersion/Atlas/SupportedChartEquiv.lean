@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SupportedChartTransport
+import Geometry.SurfaceImmersion.Atlas.SupportedChartTransport
 
 namespace OAI
 

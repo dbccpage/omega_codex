@@ -18,7 +18,7 @@ This file has been modified.
 
 import Mathlib.Topology.KrullDimension
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.KrullDimension
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Topology.KrullDimension
 
 namespace OAI.Topology.Dimension.Basic
 

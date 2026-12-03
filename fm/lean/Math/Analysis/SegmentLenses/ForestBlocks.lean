@@ -1,4 +1,4 @@
-import analysis.segment_lenses.DualSums
+import Analysis.SegmentLenses.DualSums
 
 namespace OAI
 

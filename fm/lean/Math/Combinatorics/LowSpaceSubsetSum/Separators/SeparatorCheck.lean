@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorExpectation
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorExpectation
 
 namespace OAI
 

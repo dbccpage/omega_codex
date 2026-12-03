@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalOrderSlots
-import computability.quantum_factoring.PhysicalCompletionOutput
-import computability.quantum_factoring.TensorWiring
-import computability.quantum_factoring.PreparedOracle
+import Computability.QuantumFactoring.PhysicalOrderSlots
+import Computability.QuantumFactoring.PhysicalCompletionOutput
+import Computability.QuantumFactoring.TensorWiring
+import Computability.QuantumFactoring.PreparedOracle
 
 namespace OAI
 

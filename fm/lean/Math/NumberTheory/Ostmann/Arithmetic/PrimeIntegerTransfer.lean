@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.TransferCauchy
-import number_theory.ostmann.construction.PrimePriorAtoms
+import NumberTheory.Ostmann.Preliminaries.TransferCauchy
+import NumberTheory.Ostmann.Construction.PrimePriorAtoms
 
 namespace OAI
 

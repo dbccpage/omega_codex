@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.IntegralComplexComparison
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralComplexComparison
 
 /-! # Embedded Complex Comparison -/
 

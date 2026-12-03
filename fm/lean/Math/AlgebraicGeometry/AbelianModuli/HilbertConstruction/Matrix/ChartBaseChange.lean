@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ChartKernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.PolynomialCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ChartKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.PolynomialCoordinates
 
 /-! # Chart Base Change -/
 

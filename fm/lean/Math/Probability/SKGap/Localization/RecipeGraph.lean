@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryRecipe
-import probability.sk_gap.localization.PrimaryDifferentiation
-import probability.sk_gap.stability.OrdinaryGraph
+import Probability.SKGap.Stability.OrdinaryRecipe
+import Probability.SKGap.Localization.PrimaryDifferentiation
+import Probability.SKGap.Stability.OrdinaryGraph
 
 namespace OAI
 

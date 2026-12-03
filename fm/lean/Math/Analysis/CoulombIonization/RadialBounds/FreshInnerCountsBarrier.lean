@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.PuncturedGreenBarrier
-import analysis.coulomb_ionization.radial_bounds.LocalCountGapBarrier
-import analysis.coulomb_ionization.field_analysis.RetainedInnerMassBarrier
+import Analysis.CoulombIonization.FieldAnalysis.PuncturedGreenBarrier
+import Analysis.CoulombIonization.RadialBounds.LocalCountGapBarrier
+import Analysis.CoulombIonization.FieldAnalysis.RetainedInnerMassBarrier
 
 namespace OAI
 

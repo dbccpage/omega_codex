@@ -1,4 +1,4 @@
-import computability.witnessed_choice.TermGraphs
+import Computability.WitnessedChoice.TermGraphs
 
 namespace OAI
 

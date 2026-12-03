@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedCorrectionGate
-import hierarchy.DescentResetSpanDispatch
-import hierarchy.DescentSelectedOperandColumns
+import Hierarchy.DescentRetainedCorrectionGate
+import Hierarchy.DescentResetSpanDispatch
+import Hierarchy.DescentSelectedOperandColumns
 
 namespace OAI
 /-! All packed selectors use the same compact actor that supplied the carried tag. -/

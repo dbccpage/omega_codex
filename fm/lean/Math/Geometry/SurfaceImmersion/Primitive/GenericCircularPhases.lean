@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularBoundaryTangencies
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryTangencies
 
 namespace OAI
 

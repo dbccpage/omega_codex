@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.TwoSidedFiberLog
-import analysis.biholder_transport.cost_geometry.BranchCost2
+import Analysis.BiholderTransport.Coordinates.TwoSidedFiberLog
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
 
 namespace OAI
 

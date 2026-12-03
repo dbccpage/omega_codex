@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.OpenFunctionField
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
 
 /-! # Function Fields -/
 

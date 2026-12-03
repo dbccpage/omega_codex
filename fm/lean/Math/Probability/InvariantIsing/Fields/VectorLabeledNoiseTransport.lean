@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.VectorTerminalLabeled
+import Probability.InvariantIsing.Fields.VectorTerminalLabeled
 
 namespace OAI
 

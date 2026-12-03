@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.NormalityGridReduction
-import number_theory.totient_asymptotic.NormalityGridEnvelope
-import number_theory.totient_asymptotic.NormalityGridMass
+import NumberTheory.TotientAsymptotic.NormalityGridReduction
+import NumberTheory.TotientAsymptotic.NormalityGridEnvelope
+import NumberTheory.TotientAsymptotic.NormalityGridMass
 
 namespace OAI
 

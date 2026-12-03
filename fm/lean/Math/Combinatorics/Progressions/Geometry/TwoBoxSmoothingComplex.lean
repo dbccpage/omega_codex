@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.DiagonalDensityTransport
+import Combinatorics.Progressions.Probability.DiagonalDensityTransport
 
 namespace OAI
 

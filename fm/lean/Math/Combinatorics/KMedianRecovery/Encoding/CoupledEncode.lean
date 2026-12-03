@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.FiniteMachine
+import Combinatorics.KMedianRecovery.Machines.FiniteMachine
 
 namespace OAI
 

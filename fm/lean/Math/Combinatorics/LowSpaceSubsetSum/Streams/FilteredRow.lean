@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.counting.BinarySlice
-import combinatorics.low_space_subset_sum.counting.SliceModular
-import combinatorics.low_space_subset_sum.streams.PairCursor
+import Combinatorics.LowSpaceSubsetSum.Counting.BinarySlice
+import Combinatorics.LowSpaceSubsetSum.Counting.SliceModular
+import Combinatorics.LowSpaceSubsetSum.Streams.PairCursor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.RestrictCurve
-import geometry.weak_hessian.transport.ActionIntervalIntegrable
+import Geometry.WeakHessian.Transport.RestrictCurve
+import Geometry.WeakHessian.Transport.ActionIntervalIntegrable
 
 namespace OAI
 

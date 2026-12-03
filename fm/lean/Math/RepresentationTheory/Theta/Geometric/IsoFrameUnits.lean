@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.QuotientIndexedFrames
-import representation_theory.theta.geometric.ModuleIsoFrameUnits
+import RepresentationTheory.Theta.Geometric.QuotientIndexedFrames
+import RepresentationTheory.Theta.Geometric.ModuleIsoFrameUnits
 
 /-! # Iso Frame Units -/
 

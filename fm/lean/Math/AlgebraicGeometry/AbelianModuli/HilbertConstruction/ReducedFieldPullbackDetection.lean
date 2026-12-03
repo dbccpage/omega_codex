@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Reduced Field Pullback Detection -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentStageMeasures
-import hierarchy.DescentColoredHost
+import Hierarchy.DescentStageMeasures
+import Hierarchy.DescentColoredHost
 
 namespace OAI
 /-! # The full local load of every native pre-layout pack -/

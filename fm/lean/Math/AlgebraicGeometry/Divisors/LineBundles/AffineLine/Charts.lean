@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.AffineSpace
-import algebraic_geometry.divisors.line_bundles.affine_space.ChartProperties
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.AffineSpace
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.ChartProperties
 
 /-! # Charts -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.LocalVelocity
-import analysis.affine_bernstein.ParametricChoiceTransport
+import Analysis.AffineBernstein.LocalVelocity
+import Analysis.AffineBernstein.ParametricChoiceTransport
 
 namespace OAI
 

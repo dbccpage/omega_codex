@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.dyadic.Average
-import analysis.fourier.square_function.dyadic.Boxes
+import Analysis.Fourier.SquareFunction.Dyadic.Average
+import Analysis.Fourier.SquareFunction.Dyadic.Boxes
 
 /-! Shrinking dyadic boxes recover continuous functions from their averages. -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ProdRectangleEvent
+import Combinatorics.SharpRamsey.Reciprocal.ProdRectangleEvent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.GeneratedNormalRange
+import Analysis.KadisonSimilarity.Representation.GeneratedNormalRange
 
 namespace OAI
 

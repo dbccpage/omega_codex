@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGaugeTransfer
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakRobinC1
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakExterior
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGaugeTransfer
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakRobinC1
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakExterior
 
 namespace OAI
 

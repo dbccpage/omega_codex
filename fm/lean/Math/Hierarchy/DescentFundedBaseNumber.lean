@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedBasePolynomial
-import hierarchy.DescentAllDateDonorWidth
+import Hierarchy.DescentFundedBasePolynomial
+import Hierarchy.DescentAllDateDonorWidth
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.NativePitch.FundedBase

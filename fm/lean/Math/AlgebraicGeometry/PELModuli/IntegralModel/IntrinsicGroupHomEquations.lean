@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicGroupHomPoints
-import algebraic_geometry.pel_moduli.integral_model.group.HomEvaluationCriterion
-import algebraic_geometry.pel_moduli.integral_model.FieldGroupPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicGroupHomPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.HomEvaluationCriterion
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldGroupPoints
 
 /-! # Intrinsic Group Hom Equations -/
 

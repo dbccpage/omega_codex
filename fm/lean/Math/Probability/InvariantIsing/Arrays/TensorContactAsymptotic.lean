@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorContactNoSequence
-import probability.invariant_ising.arrays.TensorContactCap
-import probability.invariant_ising.arrays.TensorContactZeroBoundary
+import Probability.InvariantIsing.Arrays.TensorContactNoSequence
+import Probability.InvariantIsing.Arrays.TensorContactCap
+import Probability.InvariantIsing.Arrays.TensorContactZeroBoundary
 
 namespace OAI
 

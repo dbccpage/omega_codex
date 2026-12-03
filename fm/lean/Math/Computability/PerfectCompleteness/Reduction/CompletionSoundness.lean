@@ -2,8 +2,8 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.NormNum
-import computability.perfect_completeness.reduction.OccurrenceGame
-import computability.perfect_completeness.sampling.CompletionProbability
+import Computability.PerfectCompleteness.Reduction.OccurrenceGame
+import Computability.PerfectCompleteness.Sampling.CompletionProbability
 
 namespace OAI
 

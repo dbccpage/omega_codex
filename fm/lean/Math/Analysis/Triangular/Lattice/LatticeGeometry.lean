@@ -1,5 +1,5 @@
-import analysis.triangular.energy.Mixtures
-import analysis.triangular.Basic
+import Analysis.Triangular.Energy.Mixtures
+import Analysis.Triangular.Basic
 
 namespace OAI
 

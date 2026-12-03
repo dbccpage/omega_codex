@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientMap
-import geometry.nodal_sets.coefficients.MatrixCoefficientBounds
-import geometry.nodal_sets.elliptic.RoundTensorCoordinateBounds
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientMap
+import Geometry.NodalSets.Coefficients.MatrixCoefficientBounds
+import Geometry.NodalSets.Elliptic.RoundTensorCoordinateBounds
 
 namespace OAI
 

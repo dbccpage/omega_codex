@@ -1,10 +1,10 @@
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Integral.Pi
-import combinatorics.progressions.dynamics.ProductCutoffBudget
-import combinatorics.progressions.geometry.BoxChartCutoff
-import combinatorics.progressions.geometry.SigmaAxisCoordinates
-import combinatorics.progressions.lattices.IntegerFiberUniformBound
-import combinatorics.progressions.probability.SmoothProbabilityProfile
+import Combinatorics.Progressions.Dynamics.ProductCutoffBudget
+import Combinatorics.Progressions.Geometry.BoxChartCutoff
+import Combinatorics.Progressions.Geometry.SigmaAxisCoordinates
+import Combinatorics.Progressions.Lattices.IntegerFiberUniformBound
+import Combinatorics.Progressions.Probability.SmoothProbabilityProfile
 
 namespace OAI
 

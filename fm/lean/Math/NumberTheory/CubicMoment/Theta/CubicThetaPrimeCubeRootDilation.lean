@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootHeckeIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootLiftL2
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeFiniteEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootHeckeIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootLiftL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeFiniteEnergy
 
 namespace OAI
 

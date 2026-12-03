@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.MatrixShiftBound
+import Analysis.AffineBernstein.MatrixShiftBound
 
 namespace OAI
 

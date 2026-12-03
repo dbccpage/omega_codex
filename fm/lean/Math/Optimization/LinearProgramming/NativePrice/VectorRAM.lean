@@ -1,4 +1,4 @@
-import optimization.linear_programming.native_price.RatRAM
+import Optimization.LinearProgramming.NativePrice.RatRAM
 
 /-! Decode a vector of rational prices into disjoint contiguous scalar registers. -/
 namespace OAI

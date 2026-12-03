@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.couplings.BlockedProductCoupling
-import analysis.irrational_rotation.couplings.BlockedCouplingEnergy
-import analysis.irrational_rotation.analysis.EndpointLoss
+import Analysis.IrrationalRotation.Couplings.BlockedProductCoupling
+import Analysis.IrrationalRotation.Couplings.BlockedCouplingEnergy
+import Analysis.IrrationalRotation.Analysis.EndpointLoss
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.ModelGlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorSectionNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.DifferentialKernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AugmentationInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.ModelGlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorSectionNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.DifferentialKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AugmentationInjectivity
 
 /-! # Tensor Model Sections -/
 

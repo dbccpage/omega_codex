@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorDivision
-import algebraic_geometry.seshadri.blowup.LocalEquations
+import AlgebraicGeometry.Seshadri.Sheaves.TensorDivision
+import AlgebraicGeometry.Seshadri.Blowup.LocalEquations
 
 namespace OAI
 

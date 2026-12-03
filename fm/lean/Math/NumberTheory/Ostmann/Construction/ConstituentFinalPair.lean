@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentRootCoefficient
-import number_theory.ostmann.construction.ScheduledSampleQuotient
+import NumberTheory.Ostmann.Construction.ConstituentRootCoefficient
+import NumberTheory.Ostmann.Construction.ScheduledSampleQuotient
 
 namespace OAI
 

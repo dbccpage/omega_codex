@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ResidueScalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ResidueScalar
 
 /-! # Residue Prime -/
 

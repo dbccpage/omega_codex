@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothHomLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothHomLieDifferential
 import Mathlib.Algebra.Lie.Nilpotent
 
 namespace OAI

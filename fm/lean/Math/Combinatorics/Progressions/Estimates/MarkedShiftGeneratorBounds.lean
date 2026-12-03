@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.MarkedPolynomialGenerators
-import combinatorics.progressions.polynomial.PolynomialShiftStructure
+import Combinatorics.Progressions.Polynomial.MarkedPolynomialGenerators
+import Combinatorics.Progressions.Polynomial.PolynomialShiftStructure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.section.BoundaryRemoval
-import algebraic_geometry.cycle_class.thom.cycle.OpenRegularMap
+import AlgebraicGeometry.CycleClass.Thom.Section.BoundaryRemoval
+import AlgebraicGeometry.CycleClass.Thom.Cycle.OpenRegularMap
 
 /-! # Section Restriction -/
 

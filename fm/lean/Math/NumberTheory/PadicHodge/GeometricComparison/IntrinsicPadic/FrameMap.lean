@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameData
-import number_theory.padic_hodge.geometric_comparison.smooth.WittFrameMap
-import number_theory.padic_hodge.geometric_comparison.crystalline.Postcomposition
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameData
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.WittFrameMap
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.Postcomposition
 
 /-! # Frame Map -/
 

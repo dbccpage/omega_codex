@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.FrameNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.FrameNaturality
 
 /-! # Forms Functor -/
 

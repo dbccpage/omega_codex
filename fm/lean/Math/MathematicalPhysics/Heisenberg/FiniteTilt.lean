@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinMatrixConservation
+import MathematicalPhysics.Heisenberg.SpinMatrixConservation
 
 namespace OAI
 

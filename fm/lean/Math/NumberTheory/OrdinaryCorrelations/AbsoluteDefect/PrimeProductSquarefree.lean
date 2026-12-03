@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.SelbergPrimeSubset
-import number_theory.ordinary_correlations.absolute_defect.PrimeLogReciprocalBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SelbergPrimeSubset
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeLogReciprocalBound
 
 namespace OAI
 

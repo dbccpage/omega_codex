@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ExternalDimension
-import algebraic_geometry.intersection_theory.projection_formula.affine.GeometricRank
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ScalarMaps
-import algebraic_geometry.intersection_theory.projection_formula.Grading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ExternalDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.GeometricRank
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ScalarMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
 
 /-! # Geometric Euler -/
 

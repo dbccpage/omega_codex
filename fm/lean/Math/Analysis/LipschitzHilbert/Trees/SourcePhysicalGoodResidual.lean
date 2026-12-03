@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalResidualSquare
-import analysis.lipschitz_hilbert.trees.SourceLabeledGoodEvents
-import analysis.lipschitz_hilbert.trees.SourceResidualMask
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalResidualSquare
+import Analysis.LipschitzHilbert.Trees.SourceLabeledGoodEvents
+import Analysis.LipschitzHilbert.Trees.SourceResidualMask
 
 namespace OAI
 

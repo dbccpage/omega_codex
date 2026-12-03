@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.AnalyticJordanBoundaryContinuation
-import analysis.circle_domains.uniformization.JordanCircularizationSequence
+import Analysis.CircleDomains.Reflection.AnalyticJordanBoundaryContinuation
+import Analysis.CircleDomains.Uniformization.JordanCircularizationSequence
 
 namespace OAI
 

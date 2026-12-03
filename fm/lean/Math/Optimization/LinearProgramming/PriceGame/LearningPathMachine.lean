@@ -1,7 +1,7 @@
-import computability.quantum_factoring.BitStackRationalDivision
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.price_game.LearningVecMachine
-import optimization.linear_programming.price_game.LearningRepresentatives
+import Computability.QuantumFactoring.BitStackRationalDivision
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.PriceGame.LearningVecMachine
+import Optimization.LinearProgramming.PriceGame.LearningRepresentatives
 
 /-! # A binary-stack procedure for Floyd–Warshall and the centered representative
 

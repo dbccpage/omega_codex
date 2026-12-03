@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBootedRouteDecoding
+import Computability.BorderVNP.DiagonalBootedRouteDecoding
 
 /-! # Recovering every native prefix from the prepared history decoder -/
 

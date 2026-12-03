@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialBasicConstruction
-import analysis.kadison_kastler.SharedConjugationBound
+import Analysis.KadisonKastler.TracialBasicConstruction
+import Analysis.KadisonKastler.SharedConjugationBound
 
 namespace OAI
 

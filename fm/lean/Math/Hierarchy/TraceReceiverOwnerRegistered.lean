@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverOwnerRead
-import hierarchy.TraceReceiverOwnerParents
-import hierarchy.GridReceiverDirectoryFrame
-import hierarchy.FactorOccurrences
+import Hierarchy.TraceReceiverOwnerRead
+import Hierarchy.TraceReceiverOwnerParents
+import Hierarchy.GridReceiverDirectoryFrame
+import Hierarchy.FactorOccurrences
 
 namespace OAI
 /-! # The selected interpreter's owner mount from the actual T registration -/

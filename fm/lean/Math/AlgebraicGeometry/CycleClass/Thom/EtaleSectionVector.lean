@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.EtaleCoordinateAnalytic
-import algebraic_geometry.cycle_class.thom.section.VectorHeadChange
+import AlgebraicGeometry.CycleClass.Thom.EtaleCoordinateAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Section.VectorHeadChange
 
 /-! # Etale Section Vector -/
 

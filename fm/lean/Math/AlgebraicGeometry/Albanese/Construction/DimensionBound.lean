@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.GeneratingForms
-import algebraic_geometry.albanese.construction.HolomorphicInvariant
-import algebraic_geometry.albanese.construction.FormsFinite
+import AlgebraicGeometry.Albanese.Construction.GeneratingForms
+import AlgebraicGeometry.Albanese.Construction.HolomorphicInvariant
+import AlgebraicGeometry.Albanese.Construction.FormsFinite
 
 /-! # Dimension Bound -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.AmplificationPrimeRanges
+import NumberTheory.JointDickman.Arithmetic.AmplificationPrimeRanges
 
 namespace OAI
 

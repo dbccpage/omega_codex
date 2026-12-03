@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.SmallCoefficients
+import Analysis.PDE.Schauder.Calculus.Boundary.SmallCoefficients
 
 /-! The compact full-space perturbation estimate requires no sign or
 symmetry assumption on the small coefficient error. -/

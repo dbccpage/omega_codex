@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedSpatialComplete
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedCellProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelOutput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedSpatialComplete
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedCellProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelOutput
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.TernaryCycleFourier
-import linear_algebra.finite_fourier.TernaryCycleUnits
-import linear_algebra.finite_fourier.SemilocalPivot
+import LinearAlgebra.FiniteFourier.TernaryCycleFourier
+import LinearAlgebra.FiniteFourier.TernaryCycleUnits
+import LinearAlgebra.FiniteFourier.SemilocalPivot
 
 /-! # A unit shear on three coordinates
 

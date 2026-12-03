@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ArithmeticQuadraticCoefficient
+import NumberTheory.Ostmann.Arithmetic.ArithmeticQuadraticCoefficient
 
 namespace OAI
 

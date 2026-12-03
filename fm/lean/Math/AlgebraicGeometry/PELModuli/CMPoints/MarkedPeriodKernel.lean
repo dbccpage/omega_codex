@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.MarkedRationalPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.MarkedRationalPeriods
 
 /-! # Marked Period Kernel -/
 

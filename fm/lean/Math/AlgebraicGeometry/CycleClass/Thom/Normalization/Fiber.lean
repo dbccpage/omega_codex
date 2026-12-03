@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.StalkMap
-import algebraic_geometry.cycle_class.thom.StalkResidueDegree
+import AlgebraicGeometry.CycleClass.Thom.Normalization.StalkMap
+import AlgebraicGeometry.CycleClass.Thom.StalkResidueDegree
 
 /-! # Fiber -/
 

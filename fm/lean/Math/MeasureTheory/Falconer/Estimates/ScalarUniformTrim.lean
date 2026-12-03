@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPathLevel
+import MeasureTheory.Falconer.Estimates.ScalarPathLevel
 
 namespace OAI
 

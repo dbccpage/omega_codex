@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.JetApproximation
+import Combinatorics.HoneycombChords.JetApproximation
 
 namespace OAI
 

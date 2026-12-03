@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.ClopenFiberCyclePullback
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralPrincipalRelations
-import algebraic_geometry.divisors.line_bundles.smooth.FiberReduced
-import algebraic_geometry.divisors.line_bundles.principal.PointChowAllGrades
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.ClopenFiberCyclePullback
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralPrincipalRelations
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.FiberReduced
+import AlgebraicGeometry.Divisors.LineBundles.Principal.PointChowAllGrades
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
 
 /-! # Clopen Principal Relations -/
 

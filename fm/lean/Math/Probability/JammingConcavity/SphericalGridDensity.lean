@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowRefinementCovariance
+import Probability.JammingConcavity.RowRefinementCovariance
 
 namespace OAI
 

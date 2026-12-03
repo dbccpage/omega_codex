@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.SectionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SectionCoordinates
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 
 /-! # Hom Complex Sections -/

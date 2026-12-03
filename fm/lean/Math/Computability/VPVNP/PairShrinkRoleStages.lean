@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairNodeChildLoop
 
 /-!
 # Composing the native stages of a shrinking vertex

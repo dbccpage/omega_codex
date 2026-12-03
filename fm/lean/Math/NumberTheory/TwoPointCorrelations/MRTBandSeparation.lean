@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTBandParameters
-import number_theory.two_point_correlations.MRTTypicalRamare
+import NumberTheory.TwoPointCorrelations.MRTBandParameters
+import NumberTheory.TwoPointCorrelations.MRTTypicalRamare
 
 namespace OAI
 

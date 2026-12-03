@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.UniformLipschitz
-import analysis.ancient_flat.evolution.CompactDifferenceCore
+import Analysis.AncientFlat.Evolution.UniformLipschitz
+import Analysis.AncientFlat.Evolution.CompactDifferenceCore
 
 namespace OAI
 noncomputable section

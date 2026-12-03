@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarSegments
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarActionOrder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarSegments
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarActionOrder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszGeneralMean
-import number_theory.joint_dickman.analysis.CharacterDistanceInput
+import NumberTheory.TwoPointCorrelations.HalaszGeneralMean
+import NumberTheory.JointDickman.Analysis.CharacterDistanceInput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.OuterScale
+import NumberTheory.CubicMoment.Estimates.OuterScale
 
 namespace OAI
 

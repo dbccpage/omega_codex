@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialProductCyclic
-import analysis.kadison_kastler.TwoRatioReindex
+import Analysis.KadisonKastler.SpatialProductCyclic
+import Analysis.KadisonKastler.TwoRatioReindex
 
 namespace OAI
 

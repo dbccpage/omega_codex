@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PoincareClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.MonoidUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PoincareClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.MonoidUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
 
 /-! # Picard Smooth Compatibility -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PlaneProductTo
-import algebraic_geometry.divisor_class.chern.relative.FillingCycle
+import AlgebraicGeometry.DivisorClass.Chern.PlaneProductTo
+import AlgebraicGeometry.DivisorClass.Chern.Relative.FillingCycle
 
 /-! # Plane Product Cycle -/
 

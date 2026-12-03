@@ -1,4 +1,4 @@
-import analysis.mahler.RawClosedPower
+import Analysis.Mahler.RawClosedPower
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Normed.Module.FiniteDimension

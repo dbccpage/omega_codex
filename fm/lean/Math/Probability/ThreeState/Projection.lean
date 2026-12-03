@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.DegreePosterior
+import Probability.ThreeState.DegreePosterior
 
 namespace OAI
 

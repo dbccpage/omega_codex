@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.RequestGraphTable
-import optimization.linear_programming.compression.RequestDyadic
-import optimization.linear_programming.lattice.BitClearRows
-import optimization.linear_programming.lattice.BitArithmetic
+import Optimization.LinearProgramming.Compression.RequestGraphTable
+import Optimization.LinearProgramming.Compression.RequestDyadic
+import Optimization.LinearProgramming.Lattice.BitClearRows
+import Optimization.LinearProgramming.Lattice.BitArithmetic
 
 /-! Construct both integer grid-query rows from the selected integer vector,
 and decode the returned normalized midpoint into the rational offset. -/

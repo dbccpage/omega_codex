@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingIdentifiedCompactness
-import mathematical_physics.defocusing_nls.linear.ExpandingCoordinateMap
-import mathematical_physics.defocusing_nls.linear.HomogeneousRealCoordinateEvolution
-import mathematical_physics.defocusing_nls.linear.WeakLinearCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingIdentifiedCompactness
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCoordinateMap
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRealCoordinateEvolution
+import MathematicalPhysics.DefocusingNLS.Linear.WeakLinearCoordinates
 
 namespace OAI
 

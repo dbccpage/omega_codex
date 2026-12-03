@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOwnedVisitReconstruction
-import computability.border_vnp.RoutingISASignedPrepOwnedReports
+import Computability.BorderVNP.DiagonalOwnedVisitReconstruction
+import Computability.BorderVNP.RoutingISASignedPrepOwnedReports
 
 namespace OAI
 namespace Computability

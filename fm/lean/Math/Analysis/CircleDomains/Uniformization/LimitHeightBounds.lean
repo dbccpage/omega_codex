@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.HeightEnergyModulus
-import analysis.circle_domains.topology.HomeomorphicHeightBounds
-import analysis.circle_domains.selection.ExteriorDecay
+import Analysis.CircleDomains.Sobolev.HeightEnergyModulus
+import Analysis.CircleDomains.Topology.HomeomorphicHeightBounds
+import Analysis.CircleDomains.Selection.ExteriorDecay
 import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 
 namespace OAI

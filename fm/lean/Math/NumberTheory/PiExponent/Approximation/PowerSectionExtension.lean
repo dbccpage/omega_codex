@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.FrameSections
-import number_theory.pi_exponent.approximation.IntegralLineSections
-import number_theory.pi_exponent.approximation.SectionPowerOpens
+import NumberTheory.PiExponent.Approximation.FrameSections
+import NumberTheory.PiExponent.Approximation.IntegralLineSections
+import NumberTheory.PiExponent.Approximation.SectionPowerOpens
 
 namespace OAI
 

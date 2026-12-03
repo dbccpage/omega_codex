@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MinimalRepresentedAverages
+import Analysis.BoundedHochschild.MinimalRepresentedAverages
 
 namespace OAI
 

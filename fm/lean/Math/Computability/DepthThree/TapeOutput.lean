@@ -1,4 +1,4 @@
-import computability.depth_three.TapeStoreRepresentation
+import Computability.DepthThree.TapeStoreRepresentation
 
 namespace OAI
 

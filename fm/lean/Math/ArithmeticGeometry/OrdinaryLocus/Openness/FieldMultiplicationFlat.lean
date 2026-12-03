@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.ConnectedGroupIntegral
-import arithmetic_geometry.ordinary_locus.openness.FiniteEndomorphism
-import arithmetic_geometry.ordinary_locus.openness.SchemeGenericFlatness
-import arithmetic_geometry.ordinary_locus.openness.FinitePresentation
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConnectedGroupIntegral
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteEndomorphism
+import ArithmeticGeometry.OrdinaryLocus.Openness.SchemeGenericFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.FinitePresentation
 
 /-! # Field Multiplication Flat -/
 

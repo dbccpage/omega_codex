@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPhysicalGraphRow
+import ThreeFlat.Diagonal.CompressorPhysicalGraphRow
 
 namespace OAI
 /-! # Materialized source keys for the successor width scan -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionStopMassArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionStopMassArea
 
 namespace OAI
 

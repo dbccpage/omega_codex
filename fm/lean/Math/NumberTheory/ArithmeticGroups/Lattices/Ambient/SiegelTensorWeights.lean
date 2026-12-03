@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ambient.OperatorSiegelData
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.OperatorSiegelData
 
 /-! # Siegel Tensor Weights -/
 

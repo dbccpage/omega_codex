@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.AtomicResidual
+import Analysis.Triangular.Certificate.AtomicResidual
 
 namespace OAI
 

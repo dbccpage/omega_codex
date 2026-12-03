@@ -1,5 +1,5 @@
-import probability.first_passage.EndpointProbability
-import probability.first_passage.EndpointAsymptotics
+import Probability.FirstPassage.EndpointProbability
+import Probability.FirstPassage.EndpointAsymptotics
 
 namespace OAI
 

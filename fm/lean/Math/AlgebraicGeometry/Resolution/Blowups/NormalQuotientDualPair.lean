@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.ConormalDerivationLift
-import algebraic_geometry.resolution.blowups.DualPairBlowupSmooth
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ConormalDerivationLift
+import AlgebraicGeometry.Resolution.Blowups.DualPairBlowupSmooth
 
 /-! # Normal Quotient Dual Pair -/
 

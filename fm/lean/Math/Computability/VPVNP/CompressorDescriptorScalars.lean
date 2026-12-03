@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorFormulaRow
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorRecordsCursorParameters
-import computability.vpvnp.CompressorLevelCounts
+import Computability.VPVNP.CompressorFormulaRow
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorRecordsCursorParameters
+import Computability.VPVNP.CompressorLevelCounts
 
 /-!
 # Publishing the six level scalars for the online compressor

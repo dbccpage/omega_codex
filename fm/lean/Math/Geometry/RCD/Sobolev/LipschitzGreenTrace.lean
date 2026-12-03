@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LipschitzGreenPairing
-import geometry.rcd.sobolev.SmoothTestDirectional
-import geometry.rcd.metric.EuclideanGreenIdentity
+import Geometry.RCD.Sobolev.LipschitzGreenPairing
+import Geometry.RCD.Sobolev.SmoothTestDirectional
+import Geometry.RCD.Metric.EuclideanGreenIdentity
 
 namespace OAI
 

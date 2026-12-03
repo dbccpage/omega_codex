@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IsoParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IsoParameters
 
 /-! # Iso Representation -/
 

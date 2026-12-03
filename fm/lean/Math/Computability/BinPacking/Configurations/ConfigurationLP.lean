@@ -6,7 +6,7 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Topology.Algebra.Ring.Real
 import Mathlib.Topology.Order.Compact
-import computability.bin_packing.packing.FractionWidth
+import Computability.BinPacking.Packing.FractionWidth
 
 namespace OAI
 

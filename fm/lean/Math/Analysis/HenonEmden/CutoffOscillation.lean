@@ -1,4 +1,4 @@
-import analysis.henon_emden.Cutoff
+import Analysis.HenonEmden.Cutoff
 
 namespace OAI
 

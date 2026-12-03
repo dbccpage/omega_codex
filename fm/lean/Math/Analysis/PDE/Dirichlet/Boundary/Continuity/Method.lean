@@ -1,6 +1,6 @@
 import Mathlib.Topology.UnitInterval
 import Mathlib.Topology.Sequences
-import analysis.pde.dirichlet.InitialSolution
+import Analysis.PDE.Dirichlet.InitialSolution
 
 noncomputable section
 open Set Filter Module

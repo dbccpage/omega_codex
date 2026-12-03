@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalFreeFirstLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularTailLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalFreeFirstLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularTailLimit
 
 namespace OAI
 

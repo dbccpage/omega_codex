@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.FullHomDuality
+import Algebra.AuslanderReiten.HomComplex.FullHomDuality
 
 namespace OAI
 

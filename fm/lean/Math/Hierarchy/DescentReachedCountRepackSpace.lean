@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedCountRepackBill
-import hierarchy.DescentReachedCountAreaRate
-import hierarchy.DescentVenueShapeRate
+import Hierarchy.DescentReachedCountRepackBill
+import Hierarchy.DescentReachedCountAreaRate
+import Hierarchy.DescentVenueShapeRate
 
 namespace OAI
 /-! # Translation and address width of the genuine count repacking banks -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.Filtration
-import algebraic_geometry.comparison.betti.filtered.SmoothComplex
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Filtration
+import AlgebraicGeometry.Comparison.Betti.Filtered.SmoothComplex
 
 /-! # Filtered Smooth Sheaf Map -/
 

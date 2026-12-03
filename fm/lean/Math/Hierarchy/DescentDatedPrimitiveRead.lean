@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPrimitiveUpdate
-import hierarchy.DescentOrdinaryPalettePosted
+import Hierarchy.DescentDatedPrimitiveUpdate
+import Hierarchy.DescentOrdinaryPalettePosted
 
 namespace OAI
 /-! Selected archive words from the previous primitive, donor chip, true stamp and old halo directory. -/

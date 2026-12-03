@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAdjacentProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAdjacentProgram
 
 namespace OAI
 

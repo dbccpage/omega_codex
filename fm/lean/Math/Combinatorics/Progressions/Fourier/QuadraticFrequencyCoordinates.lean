@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SmallDifferenceGraphCoordinates
+import Combinatorics.Progressions.Geometry.SmallDifferenceGraphCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackPeriodBanks
-import hierarchy.DescentHostCountMask
+import Hierarchy.DescentFallbackPeriodBanks
+import Hierarchy.DescentHostCountMask
 
 namespace OAI
 /-! # Shared count scan, per-group window gather, and private reset output in one memory -/

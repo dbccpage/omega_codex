@@ -1,7 +1,7 @@
-import representation_theory.foulkes_howe.MultilinearPolynomial
-import representation_theory.foulkes_howe.SlotDerivative
-import representation_theory.foulkes_howe.EncodingHomogeneous
-import representation_theory.foulkes_howe.BlockInjectivity
+import RepresentationTheory.FoulkesHowe.MultilinearPolynomial
+import RepresentationTheory.FoulkesHowe.SlotDerivative
+import RepresentationTheory.FoulkesHowe.EncodingHomogeneous
+import RepresentationTheory.FoulkesHowe.BlockInjectivity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TickIntervalStep
+import ThreeFlat.RAM.TickIntervalStep
 
 namespace OAI
 /-! # A fixed-ROM scan of unordered group intervals -/

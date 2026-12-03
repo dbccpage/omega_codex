@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.SupportedTensorConvergence
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.SupportedTensorConvergence
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 

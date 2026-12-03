@@ -1,5 +1,5 @@
-import hierarchy.FactorBucketRAM
-import hierarchy.GridPassageRAMState
+import Hierarchy.FactorBucketRAM
+import Hierarchy.GridPassageRAMState
 import Mathlib.Tactic.Ring
 
 namespace OAI

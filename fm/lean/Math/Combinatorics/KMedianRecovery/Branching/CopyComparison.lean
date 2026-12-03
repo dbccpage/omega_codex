@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BranchObjective
-import combinatorics.k_median_recovery.encoding.SortedRepresentative
+import Combinatorics.KMedianRecovery.Branching.BranchObjective
+import Combinatorics.KMedianRecovery.Encoding.SortedRepresentative
 
 namespace OAI
 

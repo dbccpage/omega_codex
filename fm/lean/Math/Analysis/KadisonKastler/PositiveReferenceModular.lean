@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveReferenceCone
-import analysis.kadison_kastler.PositiveConjugationUniqueness
+import Analysis.KadisonKastler.PositiveReferenceCone
+import Analysis.KadisonKastler.PositiveConjugationUniqueness
 
 namespace OAI
 

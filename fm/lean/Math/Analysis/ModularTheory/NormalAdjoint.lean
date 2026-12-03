@@ -1,5 +1,5 @@
-import analysis.modular_theory.TomitaRegularizer
-import analysis.modular_theory.WeightRightMultiplier
+import Analysis.ModularTheory.TomitaRegularizer
+import Analysis.ModularTheory.WeightRightMultiplier
 
 namespace OAI
 

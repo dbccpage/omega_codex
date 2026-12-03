@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.RecoverySupport
+import LinearAlgebra.MatrixMultiplication.Recovery.RecoverySupport
 
 namespace OAI
 

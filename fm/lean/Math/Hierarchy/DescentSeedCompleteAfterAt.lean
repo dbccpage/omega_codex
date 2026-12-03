@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedNativeCompleteCode
-import hierarchy.DescentSeedChosenLayoutCore
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentSeedNativeCompleteCode
+import Hierarchy.DescentSeedChosenLayoutCore
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # The actual startup programs and their cost at a fixed dyadic height -/

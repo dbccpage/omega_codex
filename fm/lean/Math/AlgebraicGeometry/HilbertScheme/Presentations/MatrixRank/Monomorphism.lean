@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.ParameterIntersections
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.ParameterIntersections
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Monomorphism -/

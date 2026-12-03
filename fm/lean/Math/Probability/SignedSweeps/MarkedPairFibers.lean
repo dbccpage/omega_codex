@@ -1,6 +1,6 @@
-import probability.signed_sweeps.PairConstituents
-import probability.signed_sweeps.InjectionRestriction
-import probability.signed_sweeps.MarkedWords
+import Probability.SignedSweeps.PairConstituents
+import Probability.SignedSweeps.InjectionRestriction
+import Probability.SignedSweeps.MarkedWords
 
 namespace OAI
 

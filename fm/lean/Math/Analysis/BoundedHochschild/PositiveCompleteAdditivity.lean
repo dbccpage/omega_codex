@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PositiveCompression
+import Analysis.BoundedHochschild.PositiveCompression
 
 namespace OAI
 

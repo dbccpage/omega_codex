@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.BoundedDegreeMonomials
-import geometry.smooth_yau.smoothness.WaveDeriv
+import Geometry.SmoothYau.Smoothness.BoundedDegreeMonomials
+import Geometry.SmoothYau.Smoothness.WaveDeriv
 
 namespace OAI
 

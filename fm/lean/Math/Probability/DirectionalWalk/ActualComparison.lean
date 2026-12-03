@@ -1,4 +1,4 @@
-import probability.directional_walk.SignedInformation
+import Probability.DirectionalWalk.SignedInformation
 
 namespace OAI
 

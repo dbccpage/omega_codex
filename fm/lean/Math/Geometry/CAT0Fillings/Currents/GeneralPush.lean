@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.FullRank
-import geometry.cat0_fillings.slicing.RectifiableCoarea
-import geometry.cat0_fillings.currents.PushBoundary
-import geometry.cat0_fillings.charts.Postcompose
+import Geometry.CAT0Fillings.Differentiation.FullRank
+import Geometry.CAT0Fillings.Slicing.RectifiableCoarea
+import Geometry.CAT0Fillings.Currents.PushBoundary
+import Geometry.CAT0Fillings.Charts.Postcompose
 
 namespace OAI
 

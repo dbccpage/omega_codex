@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphOriginalFubini
-import measure_theory.falconer.graphs.GraphFourTransformExpansion
+import MeasureTheory.Falconer.Graphs.GraphOriginalFubini
+import MeasureTheory.Falconer.Graphs.GraphFourTransformExpansion
 
 namespace OAI
 

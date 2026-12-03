@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.FilledScalarL2
+import Analysis.CircleDomains.Sobolev.FilledScalarL2
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 namespace OAI

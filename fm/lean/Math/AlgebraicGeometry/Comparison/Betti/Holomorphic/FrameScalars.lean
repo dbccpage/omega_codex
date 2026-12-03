@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PullbackOpenScalars
-import algebraic_geometry.comparison.betti.open.UnitFrame
+import AlgebraicGeometry.Comparison.Betti.PullbackOpenScalars
+import AlgebraicGeometry.Comparison.Betti.Open.UnitFrame
 
 /-! # Frame Scalars -/
 

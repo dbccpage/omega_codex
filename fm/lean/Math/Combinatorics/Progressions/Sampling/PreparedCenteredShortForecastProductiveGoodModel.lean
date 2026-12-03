@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PreparedModularGeneralProductivityFreeSpatialBounds
-import combinatorics.progressions.sampling.PreparedCenteredShortForecastGoodInterface
+import Combinatorics.Progressions.Geometry.PreparedModularGeneralProductivityFreeSpatialBounds
+import Combinatorics.Progressions.Sampling.PreparedCenteredShortForecastGoodInterface
 
 namespace OAI
 

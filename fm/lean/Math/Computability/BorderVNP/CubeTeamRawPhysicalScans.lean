@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamRawArenaRoles
-import computability.border_vnp.CubeTeamOwnedReturn
-import computability.border_vnp.CubeTeamRawDeclaration
+import Computability.BorderVNP.CubeTeamRawArenaRoles
+import Computability.BorderVNP.CubeTeamOwnedReturn
+import Computability.BorderVNP.CubeTeamRawDeclaration
 
 /-! # Recovering distributed selector scans from the actual returned team programs -/
 

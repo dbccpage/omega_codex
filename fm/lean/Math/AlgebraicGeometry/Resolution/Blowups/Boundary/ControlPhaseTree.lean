@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.BoundaryAuxiliaryOrder
-import algebraic_geometry.resolution.blowups.smooth.AffineEtaleControlTree
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BoundaryAuxiliaryOrder
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AffineEtaleControlTree
 
 /-! # Control Phase Tree -/
 

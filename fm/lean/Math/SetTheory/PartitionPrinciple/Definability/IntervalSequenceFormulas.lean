@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundIntervalSelection
+import SetTheory.PartitionPrinciple.Geometry.GroundIntervalSelection
 
 namespace OAI
 

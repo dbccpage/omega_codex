@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.GeometricFredholm
+import Geometry.TamingCompatibility.DifferentialForms.GeometricFredholm
 
 namespace OAI
 

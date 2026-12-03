@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.dirichlet.Padding
+import Analysis.Fourier.WavePackets.Dirichlet.Padding
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

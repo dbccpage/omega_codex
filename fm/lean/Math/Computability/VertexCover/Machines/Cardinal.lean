@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.machines.Option
-import computability.vertex_cover.machines.BoundedBinary
-import computability.vertex_cover.machines.ParseName
-import computability.vertex_cover.machines.ParseSize
+import Computability.VertexCover.Machines.Option
+import Computability.VertexCover.Machines.BoundedBinary
+import Computability.VertexCover.Machines.ParseName
+import Computability.VertexCover.Machines.ParseSize
 
 namespace OAI
 

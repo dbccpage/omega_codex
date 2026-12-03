@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitDepthSwitching
-import number_theory.two_point.circuits.CircuitRestrictionDecay
+import NumberTheory.TwoPoint.Circuits.CircuitDepthSwitching
+import NumberTheory.TwoPoint.Circuits.CircuitRestrictionDecay
 
 namespace OAI
 

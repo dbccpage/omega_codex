@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryRoundedKernel
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryRoundedKernel
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

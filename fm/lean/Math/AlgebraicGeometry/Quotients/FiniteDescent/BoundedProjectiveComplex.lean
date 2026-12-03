@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.BoundedFreeComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.BoundedFreeComplex
 import Mathlib.RingTheory.Flat.EquationalCriterion
 
 /-! # Bounded Projective Complex -/

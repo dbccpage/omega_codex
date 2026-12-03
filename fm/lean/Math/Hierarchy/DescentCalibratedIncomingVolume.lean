@@ -1,7 +1,7 @@
-import hierarchy.DescentIncomingWalshWidth
-import hierarchy.DescentIncomingPitchDensity
-import hierarchy.DescentAllDateDonorWidth
-import hierarchy.DescentSeedOriginScales
+import Hierarchy.DescentIncomingWalshWidth
+import Hierarchy.DescentIncomingPitchDensity
+import Hierarchy.DescentAllDateDonorWidth
+import Hierarchy.DescentSeedOriginScales
 
 namespace OAI
 /-! # Cofinal volume of the complete incoming packed stage on the genuine public calendar -/

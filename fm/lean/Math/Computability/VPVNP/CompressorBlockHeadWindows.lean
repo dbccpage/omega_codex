@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorPublishedHeadWindows
-import computability.vpvnp.CompressorBlockHeadReads
-import computability.vpvnp.CompressorSourceGroups
+import Computability.VPVNP.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorBlockHeadReads
+import Computability.VPVNP.CompressorSourceGroups
 
 /-! # The four DFS publication windows of a compression block
 

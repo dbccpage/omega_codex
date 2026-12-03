@@ -1,5 +1,5 @@
-import information_theory.entanglement.WeakTensorMeasurable
-import information_theory.entanglement.WeakIntegralForm
+import InformationTheory.Entanglement.WeakTensorMeasurable
+import InformationTheory.Entanglement.WeakIntegralForm
 
 namespace OAI
 

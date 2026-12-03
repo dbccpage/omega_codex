@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.TargetEvent
+import Combinatorics.SharpRamsey.Marking.TargetEvent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularCorrectedDispersionTheorem
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularTypeIMixedLogSaving
+import NumberTheory.CubicMoment.Angular.AngularCorrectedDispersionTheorem
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularTypeIMixedLogSaving
 
 namespace OAI
 

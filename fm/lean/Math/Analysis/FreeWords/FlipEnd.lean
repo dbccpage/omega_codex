@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FlipNorm
+import Analysis.FreeWords.FlipNorm
 
 namespace OAI
 

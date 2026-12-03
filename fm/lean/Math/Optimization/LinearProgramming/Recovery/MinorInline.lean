@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.OracleInline
-import optimization.linear_programming.geometry.MinorServiceExchange
+import Optimization.LinearProgramming.Recovery.OracleInline
+import Optimization.LinearProgramming.Geometry.MinorServiceExchange
 
 /-! Close the generic ordinary-RAM inliner at a genuine persistent signed-minor
 service. A physical caller query must carry its actual indexed packet and the live

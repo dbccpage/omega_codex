@@ -1,7 +1,7 @@
-import hierarchy.TraceDistributionScale
-import three_flat.diagonal.TraceBitAddresses
-import three_flat.diagonal.TraceBitRecordWord
-import three_flat.diagonal.NativeTrace
+import Hierarchy.TraceDistributionScale
+import ThreeFlat.Diagonal.TraceBitAddresses
+import ThreeFlat.Diagonal.TraceBitRecordWord
+import ThreeFlat.Diagonal.NativeTrace
 
 namespace OAI
 /-! # Word capacity of receiver keys at every sufficiently large physical width -/

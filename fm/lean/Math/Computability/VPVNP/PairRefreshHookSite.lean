@@ -1,7 +1,7 @@
-import computability.vpvnp.PairRefreshHookReader
-import computability.vpvnp.PairRefreshVertexRun
-import computability.vpvnp.PairRefreshTraversalAction
-import computability.vpvnp.PairShrinkOldHalfAddresses
+import Computability.VPVNP.PairRefreshHookReader
+import Computability.VPVNP.PairRefreshVertexRun
+import Computability.VPVNP.PairRefreshTraversalAction
+import Computability.VPVNP.PairShrinkOldHalfAddresses
 
 /-!
 # Frozen row data and the refresh role parser

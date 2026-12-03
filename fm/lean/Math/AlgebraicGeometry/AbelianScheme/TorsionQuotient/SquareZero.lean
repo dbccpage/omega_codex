@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.InfinitesimalRootsIn
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.InfinitesimalRootsIn
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import Mathlib.RingTheory.Nilpotent.Basic
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisComparison
+import Analysis.LienardCycles.AxisComparison
 
 namespace OAI
 

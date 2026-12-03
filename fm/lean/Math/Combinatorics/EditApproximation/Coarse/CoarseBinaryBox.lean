@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseCellBounds
+import Combinatorics.EditApproximation.Coarse.CoarseCellBounds
 
 namespace OAI
 

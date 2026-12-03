@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.QuadraticCutoffNe
-import representation_theory.weil.unitary_splitting.NormPolarForm
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticCutoffNe
+import RepresentationTheory.Weil.UnitarySplitting.NormPolarForm
 
 /-! # Bilinear Fourier Coordinates -/
 

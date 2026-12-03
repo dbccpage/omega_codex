@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.CoreScreenedFieldPacketIntegral
-import analysis.coulomb_radii.packets.PacketDensityReal
-import analysis.coulomb_radii.field_analysis.NearCoulombFiveHalves
+import Analysis.CoulombRadii.Packets.CoreScreenedFieldPacketIntegral
+import Analysis.CoulombRadii.Packets.PacketDensityReal
+import Analysis.CoulombRadii.FieldAnalysis.NearCoulombFiveHalves
 
 namespace OAI
 

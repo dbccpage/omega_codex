@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.RetainedBandScales
-import number_theory.ostmann.supply.UnitWeightTruncation
+import NumberTheory.Ostmann.Supply.RetainedBandScales
+import NumberTheory.Ostmann.Supply.UnitWeightTruncation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialPatchShearOrbit
+import Combinatorics.Progressions.Polynomial.PolynomialPatchShearOrbit
 
 namespace OAI
 

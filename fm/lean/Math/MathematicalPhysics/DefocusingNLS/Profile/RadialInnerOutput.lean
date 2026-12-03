@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerMap
-import mathematical_physics.defocusing_nls.profile.RadialScalarCore
-import mathematical_physics.defocusing_nls.profile.RadialScalarDifference
-import mathematical_physics.defocusing_nls.profile.RadialPotentialDifference
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerMap
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarCore
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarDifference
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialDifference
 
 namespace OAI
 

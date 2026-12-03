@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.UpperNoStopParameters
+import NumberTheory.CubicMoment.Estimates.UpperNoStopParameters
 
 namespace OAI
 

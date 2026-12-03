@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.AllocatedPolynomialUniformModel
-import combinatorics.progressions.polynomial.CoefficientPolynomialIdentity
+import Combinatorics.Progressions.Polynomial.AllocatedPolynomialUniformModel
+import Combinatorics.Progressions.Polynomial.CoefficientPolynomialIdentity
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.NormalizerLogarithm
-import analysis.kadison_kastler.TypeIIICenteredImplementer
-import analysis.kadison_kastler.TypeIIIUltraproduct
-import analysis.kadison_kastler.RestrictedInnerDerivation
-import analysis.kadison_kastler.InfinitesimalExponentiation
+import Analysis.KadisonKastler.NormalizerLogarithm
+import Analysis.KadisonKastler.TypeIIICenteredImplementer
+import Analysis.KadisonKastler.TypeIIIUltraproduct
+import Analysis.KadisonKastler.RestrictedInnerDerivation
+import Analysis.KadisonKastler.InfinitesimalExponentiation
 
 namespace OAI
 

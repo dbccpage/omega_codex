@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.path.InteriorHolder
-import analysis.pde.dirichlet.path.C1
-import analysis.pde.dirichlet.CompactLimit
+import Analysis.PDE.Dirichlet.Path.InteriorHolder
+import Analysis.PDE.Dirichlet.Path.C1
+import Analysis.PDE.Dirichlet.CompactLimit
 
 open Set Module Metric Filter
 open scoped Topology

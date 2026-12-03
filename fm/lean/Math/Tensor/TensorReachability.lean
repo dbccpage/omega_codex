@@ -1,4 +1,4 @@
-import tensor.TensorSchmidt
+import Tensor.TensorSchmidt
 import Mathlib.LinearAlgebra.Matrix.Permutation
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 

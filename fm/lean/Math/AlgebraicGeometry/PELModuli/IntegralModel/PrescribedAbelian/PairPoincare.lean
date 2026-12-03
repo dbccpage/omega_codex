@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairProduct
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.LineDescent
-import algebraic_geometry.pel_moduli.integral_model.OrdinaryLineBundleRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairProduct
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.LineDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.OrdinaryLineBundleRecovery
 
 /-! # Pair Poincare -/
 

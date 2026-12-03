@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.Upper
-import algebraic_geometry.resolution.blowups.global.CanonicalBoundaryComparison
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Upper
+import AlgebraicGeometry.Resolution.Blowups.Global.CanonicalBoundaryComparison
 
 /-! # Embedding Iso -/
 

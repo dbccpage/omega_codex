@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialGeometricAssembly
-import geometry.taming_compatibility.functional.HermitianRadialProfiles
-import geometry.taming_compatibility.differential_forms.HermitianGeometricCenter
+import Geometry.TamingCompatibility.DifferentialForms.RadialGeometricAssembly
+import Geometry.TamingCompatibility.Functional.HermitianRadialProfiles
+import Geometry.TamingCompatibility.DifferentialForms.HermitianGeometricCenter
 
 namespace OAI
 

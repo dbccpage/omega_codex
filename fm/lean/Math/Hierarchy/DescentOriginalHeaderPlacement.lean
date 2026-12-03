@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalWordReplay
-import hierarchy.DescentSeedSmallerAppendix
-import hierarchy.DescentFixedHostShell
-import hierarchy.DescentNamedSelectorCapture
+import Hierarchy.DescentOriginalWordReplay
+import Hierarchy.DescentSeedSmallerAppendix
+import Hierarchy.DescentFixedHostShell
+import Hierarchy.DescentNamedSelectorCapture
 
 namespace OAI
 /-! # The early header and paid public shelves on the original dated replay -/

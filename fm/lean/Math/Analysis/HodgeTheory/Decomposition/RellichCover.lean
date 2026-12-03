@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.LocalRellich
+import Analysis.HodgeTheory.Decomposition.LocalRellich
 
 /-! # Rellich Cover -/
 

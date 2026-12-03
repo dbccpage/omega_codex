@@ -1,4 +1,4 @@
-import probability.continuum_transition.MaskedReference
+import Probability.ContinuumTransition.MaskedReference
 
 namespace OAI
 

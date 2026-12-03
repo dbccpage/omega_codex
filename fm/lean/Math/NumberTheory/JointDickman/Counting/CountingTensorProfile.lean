@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingRamp
-import number_theory.joint_dickman.arithmetic.WeightedSmoothFeatures
-import number_theory.joint_dickman.probability.AmplificationTensorProfile
+import NumberTheory.JointDickman.Counting.CountingRamp
+import NumberTheory.JointDickman.Arithmetic.WeightedSmoothFeatures
+import NumberTheory.JointDickman.Probability.AmplificationTensorProfile
 
 namespace OAI
 

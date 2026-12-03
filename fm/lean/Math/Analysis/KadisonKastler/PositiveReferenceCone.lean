@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PositiveConeSelfDual
+import Analysis.KadisonKastler.PositiveConeSelfDual
 
 namespace OAI
 

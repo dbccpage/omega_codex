@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.LayerContradiction
-import probability.critical_percolation.modular.MainAllLightBoundary
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.LayerContradiction
+import Probability.CriticalPercolation.Modular.MainAllLightBoundary
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.UniversalIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FamilyPoincareCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.UniversalIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FamilyPoincareCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
 
 /-! # Universal Dual Isomorphism -/
 

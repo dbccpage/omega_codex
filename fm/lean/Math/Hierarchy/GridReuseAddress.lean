@@ -1,4 +1,4 @@
-import hierarchy.GridThrough
+import Hierarchy.GridThrough
 
 namespace OAI
 /-! # The parallel lines of a spliced catalyst grid

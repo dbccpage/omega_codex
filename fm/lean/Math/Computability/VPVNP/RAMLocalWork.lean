@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMLocalRun
+import Computability.VPVNP.RAMLocalRun
 
 /-!
 # Pathwise work of a local RAM call

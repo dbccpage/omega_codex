@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoefficientContinuity
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularCorrection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoefficientContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularCorrection
 
 namespace OAI
 

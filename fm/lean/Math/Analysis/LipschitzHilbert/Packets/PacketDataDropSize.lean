@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDropPackets
-import analysis.lipschitz_hilbert.packets.PacketDataSizeTest
+import Analysis.LipschitzHilbert.Packets.PacketDataDropPackets
+import Analysis.LipschitzHilbert.Packets.PacketDataSizeTest
 
 namespace OAI
 

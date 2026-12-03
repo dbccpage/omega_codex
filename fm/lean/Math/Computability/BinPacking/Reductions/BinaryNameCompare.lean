@@ -1,5 +1,5 @@
 import Mathlib.Data.List.Induction
-import computability.bin_packing.computation.MachineUnaryEqualityBit
+import Computability.BinPacking.Computation.MachineUnaryEqualityBit
 
 namespace OAI
 

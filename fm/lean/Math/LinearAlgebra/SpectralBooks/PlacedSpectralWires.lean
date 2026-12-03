@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.SiteWireClasses
-import linear_algebra.spectral_books.BinaryWirePlacement
-import linear_algebra.spectral_books.PlacementDiagonal
+import LinearAlgebra.SpectralBooks.SiteWireClasses
+import LinearAlgebra.SpectralBooks.BinaryWirePlacement
+import LinearAlgebra.SpectralBooks.PlacementDiagonal
 
 /-! # Matrix multiplication wires at an injective placement
 

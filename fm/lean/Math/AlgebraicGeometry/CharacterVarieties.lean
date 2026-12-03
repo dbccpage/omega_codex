@@ -1,8 +1,8 @@
-import algebraic_geometry.character_varieties.seams.ProducedSolution
-import algebraic_geometry.character_varieties.frames.Coordinates
-import algebraic_geometry.character_varieties.foundation.BoundaryNormalization
-import algebraic_geometry.character_varieties.foundation.ContactSlices
-import algebraic_geometry.character_varieties.foundation.DiskGauge
+import AlgebraicGeometry.CharacterVarieties.Seams.ProducedSolution
+import AlgebraicGeometry.CharacterVarieties.Frames.Coordinates
+import AlgebraicGeometry.CharacterVarieties.Foundation.BoundaryNormalization
+import AlgebraicGeometry.CharacterVarieties.Foundation.ContactSlices
+import AlgebraicGeometry.CharacterVarieties.Foundation.DiskGauge
 
 /-!
 # Marked nonseparating cuts of surface diagrams

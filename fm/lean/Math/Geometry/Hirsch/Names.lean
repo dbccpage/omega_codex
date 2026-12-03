@@ -1,4 +1,4 @@
-import geometry.hirsch.Realization
+import Geometry.Hirsch.Realization
 
 noncomputable section
 

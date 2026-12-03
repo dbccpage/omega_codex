@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.StripForest
+import AlgebraicGeometry.CharacterVarieties.Cutting.StripForest
 
 namespace OAI
 

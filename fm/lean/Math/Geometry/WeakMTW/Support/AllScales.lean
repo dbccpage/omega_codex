@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.support.FirstScale
-import geometry.weak_mtw.support.InteriorCharacterization
-import geometry.weak_mtw.support.ActiveContinuation
+import Geometry.WeakMTW.Support.FirstScale
+import Geometry.WeakMTW.Support.InteriorCharacterization
+import Geometry.WeakMTW.Support.ActiveContinuation
 
 namespace OAI
 

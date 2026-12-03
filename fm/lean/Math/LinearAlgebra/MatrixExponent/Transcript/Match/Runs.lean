@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.control.BucketNet
-import linear_algebra.matrix_exponent.packing.Suffix
-import linear_algebra.matrix_exponent.packing.Budget
-import linear_algebra.matrix_exponent.coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Control.BucketNet
+import LinearAlgebra.MatrixExponent.Packing.Suffix
+import LinearAlgebra.MatrixExponent.Packing.Budget
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
 
 section
 /-! # Matching by source and occurrence rank -/

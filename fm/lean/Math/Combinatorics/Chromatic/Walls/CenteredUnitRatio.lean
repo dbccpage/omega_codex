@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusRaySeries
-import combinatorics.chromatic.walls.RationalCutIdentity
+import Combinatorics.Chromatic.Walls.QuantumTorusRaySeries
+import Combinatorics.Chromatic.Walls.RationalCutIdentity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalArchiveJoin
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.PhysicalArchiveJoin
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # Physical terminal site order shared by the archive and the semantic schedule -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.StalkLiftFiniteness
-import algebraic_geometry.pel_moduli.integral_model.relative.LiftDerivations
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.StalkLiftFiniteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.LiftDerivations
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
 
 /-! # Stalk Lift Equivalence -/
 

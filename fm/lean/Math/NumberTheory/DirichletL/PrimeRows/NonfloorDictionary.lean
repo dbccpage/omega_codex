@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SourceAmplitudeClasses
-import number_theory.dirichlet_l.detector.CentralClassPartition
+import NumberTheory.DirichletL.Detector.SourceAmplitudeClasses
+import NumberTheory.DirichletL.Detector.CentralClassPartition
 
 namespace OAI
 

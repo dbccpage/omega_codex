@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleProjectiveSections
-import number_theory.pi_exponent.approximation.MixedSectionExtension
-import number_theory.pi_exponent.approximation.TensorMixedSection
+import NumberTheory.PiExponent.Ampleness.AmpleProjectiveSections
+import NumberTheory.PiExponent.Approximation.MixedSectionExtension
+import NumberTheory.PiExponent.Approximation.TensorMixedSection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HarmonicInteriorEnergy
-import geometry.rcd.harmonic.HarmonicAffineSequence
+import Geometry.RCD.Sobolev.HarmonicInteriorEnergy
+import Geometry.RCD.Harmonic.HarmonicAffineSequence
 
 namespace OAI
 

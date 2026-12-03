@@ -1,4 +1,4 @@
-import analysis.modular_recovery.PositiveKernels
+import Analysis.ModularRecovery.PositiveKernels
 
 namespace OAI
 

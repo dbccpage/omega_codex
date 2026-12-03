@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszExceptionalEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszExceptionalEnergy
 
 namespace OAI
 

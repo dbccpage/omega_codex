@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.encoding.PaddedLaw
-import computability.max_cut.encoding.TableKeys
-import computability.max_cut.games.ActualAdviceStochasticBridge
+import Computability.MaxCut.Encoding.PaddedLaw
+import Computability.MaxCut.Encoding.TableKeys
+import Computability.MaxCut.Games.ActualAdviceStochasticBridge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.ExteriorChangeScalars
+import AlgebraicGeometry.SurfaceCones.ExteriorChangeScalars
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.ram.CallableReturn
-import optimization.linear_programming.ram.CallPrepared
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.RAM.CallableReturn
+import Optimization.LinearProgramming.RAM.CallPrepared
 
 /-! A native program used as one statement of a structured caller. Return instructions in
 the callee are relocated to an in-line tag table, which writes the return value and jumps

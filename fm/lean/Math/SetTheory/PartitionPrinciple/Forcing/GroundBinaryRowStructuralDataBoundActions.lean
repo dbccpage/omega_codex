@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticAssignmentLabelDomainTotality
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAssignmentLabelDomainTotality
 
 namespace OAI
 

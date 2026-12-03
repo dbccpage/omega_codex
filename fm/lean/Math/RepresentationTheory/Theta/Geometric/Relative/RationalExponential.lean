@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.relative.IntrinsicPeriodSquare
+import RepresentationTheory.Theta.Geometric.Relative.IntrinsicPeriodSquare
 
 /-! # Rational Exponential -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFreeInverse
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelFamily
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalPath
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFreeInverse
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelFamily
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalPath
 
 namespace OAI
 

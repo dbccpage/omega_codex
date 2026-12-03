@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarFraction
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.ScalarPartialClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarFraction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ScalarPartialClass
 
 /-! # Fixed Point Fraction -/
 

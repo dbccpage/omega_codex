@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.arithmetic.SmoothCoefficientMinorArc
-import number_theory.joint_dickman.amplification.ComplexPartialSummation
-import number_theory.joint_dickman.counting.MinorArcSupportWindow
-import number_theory.joint_dickman.counting.DischargedCoefficientMinorArc
+import NumberTheory.JointDickman.Arithmetic.SmoothCoefficientMinorArc
+import NumberTheory.JointDickman.Amplification.ComplexPartialSummation
+import NumberTheory.JointDickman.Counting.MinorArcSupportWindow
+import NumberTheory.JointDickman.Counting.DischargedCoefficientMinorArc
 
 namespace OAI
 

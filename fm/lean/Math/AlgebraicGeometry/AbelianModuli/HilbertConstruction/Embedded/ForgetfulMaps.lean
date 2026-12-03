@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.PullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.PullbackComposition
 
 /-! # Forgetful Maps -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.escape.PositiveEscapes
+import Probability.UnimodularPercolation.Escape.PositiveEscapes
 
 namespace OAI
 

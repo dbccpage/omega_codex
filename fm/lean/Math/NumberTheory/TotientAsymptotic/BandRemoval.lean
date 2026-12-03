@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.NormalizedConcentration
-import number_theory.totient_asymptotic.ThickenedWitness
-import number_theory.totient_asymptotic.CofactorWitnessAggregation
-import number_theory.totient_asymptotic.UnionVolume
+import NumberTheory.TotientAsymptotic.NormalizedConcentration
+import NumberTheory.TotientAsymptotic.ThickenedWitness
+import NumberTheory.TotientAsymptotic.CofactorWitnessAggregation
+import NumberTheory.TotientAsymptotic.UnionVolume
 
 namespace OAI
 

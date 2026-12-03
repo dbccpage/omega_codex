@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableInput
+import Computability.NearSquareRoot.CRTTableInput
 
 /-! # Slicing the controls of one CRT routing level
 

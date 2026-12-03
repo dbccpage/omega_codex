@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.NormalJets
-import geometry.immersion.closed_surface.SecondForms
+import Geometry.Immersion.ClosedSurface.NormalJets
+import Geometry.Immersion.ClosedSurface.SecondForms
 
 namespace OAI
 

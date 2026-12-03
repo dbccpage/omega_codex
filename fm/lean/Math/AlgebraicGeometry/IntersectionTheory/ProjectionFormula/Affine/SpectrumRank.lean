@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.SpectrumRank
-import algebraic_geometry.foundations.scheme.StrictTranscendenceDrop
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SpectrumRank
+import AlgebraicGeometry.Foundations.Scheme.StrictTranscendenceDrop
 
 /-! # Spectrum Rank -/
 

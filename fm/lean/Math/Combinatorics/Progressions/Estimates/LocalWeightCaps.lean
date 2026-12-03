@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ReplacementCellPotential
+import Combinatorics.Progressions.Dynamics.ReplacementCellPotential
 
 namespace OAI
 

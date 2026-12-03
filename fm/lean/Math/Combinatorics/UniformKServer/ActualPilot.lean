@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualPartitions
-import combinatorics.uniform_k_server.ActualLevelPilot
-import combinatorics.uniform_k_server.PartitionCausal
-import combinatorics.uniform_k_server.PilotFamily
-import combinatorics.uniform_k_server.ReverseScales
+import Combinatorics.UniformKServer.ActualPartitions
+import Combinatorics.UniformKServer.ActualLevelPilot
+import Combinatorics.UniformKServer.PartitionCausal
+import Combinatorics.UniformKServer.PilotFamily
+import Combinatorics.UniformKServer.ReverseScales
 
 namespace OAI
 

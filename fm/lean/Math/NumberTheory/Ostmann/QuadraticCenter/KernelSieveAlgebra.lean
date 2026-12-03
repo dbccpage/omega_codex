@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.KernelSieveCount
-import number_theory.ostmann.QuadraticSieveHeathBrown
+import NumberTheory.Ostmann.QuadraticCenter.KernelSieveCount
+import NumberTheory.Ostmann.QuadraticSieveHeathBrown
 
 namespace OAI
 

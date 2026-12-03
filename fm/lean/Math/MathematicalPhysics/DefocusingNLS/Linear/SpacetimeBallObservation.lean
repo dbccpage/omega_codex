@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSpacetimeObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSpacetimeObservation
 
 namespace OAI
 

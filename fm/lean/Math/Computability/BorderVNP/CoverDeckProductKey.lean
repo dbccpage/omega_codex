@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverAddressCoding
-import computability.border_vnp.CoverDeckTower
-import computability.border_vnp.ParseBatchVerifierCountWords
+import Computability.BorderVNP.CoverAddressCoding
+import Computability.BorderVNP.CoverDeckTower
+import Computability.BorderVNP.ParseBatchVerifierCountWords
 
 /-!
 # Binary keys for sparse product-cover tables

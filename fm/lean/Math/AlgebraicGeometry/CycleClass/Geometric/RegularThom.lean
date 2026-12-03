@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.RegularFixedNormalPair
-import algebraic_geometry.cycle_class.geometric.Extension
-import algebraic_geometry.cycle_class.geometric.GlobalSupportPurity
-import algebraic_geometry.cycle_class.geometric.NormalSupportGerm
-import algebraic_geometry.cycle_class.geometric.ComplexThom
+import AlgebraicGeometry.CycleClass.Geometric.RegularFixedNormalPair
+import AlgebraicGeometry.CycleClass.Geometric.Extension
+import AlgebraicGeometry.CycleClass.Geometric.GlobalSupportPurity
+import AlgebraicGeometry.CycleClass.Geometric.NormalSupportGerm
+import AlgebraicGeometry.CycleClass.Geometric.ComplexThom
 import Mathlib.Topology.Metrizable.Urysohn
 
 /-! # Regular Thom -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.CompatibleMoving
-import algebraic_geometry.intersection_theory.projection_formula.finite.PairingCongruence
-import algebraic_geometry.intersection_theory.projection_formula.MovedComparison
-import algebraic_geometry.intersection_theory.projection_formula.ChowSymmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.CompatibleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PairingCongruence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovedComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowSymmetry
 
 /-! # Proper Left Descent -/
 

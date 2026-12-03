@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.AmbientChartRestriction
-import number_theory.padic_hodge.integral_comparison.AmbientLineBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AmbientChartRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AmbientLineBaseChange
 
 /-! # Ambient Principal Restriction -/
 

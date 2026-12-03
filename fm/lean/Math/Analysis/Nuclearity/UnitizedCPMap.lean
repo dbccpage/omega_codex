@@ -1,4 +1,4 @@
-import analysis.nuclearity.QuotientCPMap
+import Analysis.Nuclearity.QuotientCPMap
 
 namespace OAI
 

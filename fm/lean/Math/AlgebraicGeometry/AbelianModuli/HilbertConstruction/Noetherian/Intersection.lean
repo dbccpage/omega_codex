@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IntersectionBaseMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.AffineCoverLifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IntersectionBaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.AffineCoverLifts
 
 /-! # Intersection -/
 

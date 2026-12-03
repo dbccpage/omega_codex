@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionZeroLocalArea
-import analysis.riesz_rectifiability.restart.ActiveRegionLocalPositiveCharge
-import analysis.riesz_rectifiability.restart.ActiveRegionLocalChartArea
-import analysis.riesz_rectifiability.restart.ActiveRegionHighScaleLocalArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionZeroLocalArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionLocalPositiveCharge
+import Analysis.RieszRectifiability.Restart.ActiveRegionLocalChartArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionHighScaleLocalArea
 
 namespace OAI
 

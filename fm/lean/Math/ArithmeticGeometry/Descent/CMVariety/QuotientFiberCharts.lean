@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.FiberSliceCharts
-import arithmetic_geometry.descent.cm_variety.AnalyticAffineCharts
-import algebraic_geometry.complex_points.analytic.ClosedImmersionPointTopology
+import ArithmeticGeometry.Descent.CMVariety.FiberSliceCharts
+import ArithmeticGeometry.Descent.CMVariety.AnalyticAffineCharts
+import AlgebraicGeometry.ComplexPoints.Analytic.ClosedImmersionPointTopology
 
 /-! # Quotient Fiber Charts -/
 

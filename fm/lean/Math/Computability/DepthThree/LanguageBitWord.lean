@@ -1,4 +1,4 @@
-import computability.depth_three.AlgebraPolynomial
+import Computability.DepthThree.AlgebraPolynomial
 
 namespace OAI
 

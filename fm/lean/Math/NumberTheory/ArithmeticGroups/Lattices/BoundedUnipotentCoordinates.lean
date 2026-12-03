@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.OrderedTriangularCompatibility
+import NumberTheory.ArithmeticGroups.Lattices.OrderedTriangularCompatibility
 
 /-! # Bounded Unipotent Coordinates -/
 

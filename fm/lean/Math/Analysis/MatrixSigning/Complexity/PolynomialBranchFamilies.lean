@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialFamilies
-import analysis.matrix_signing.realization.DependentBranchRealization
+import Analysis.MatrixSigning.Complexity.PolynomialFamilies
+import Analysis.MatrixSigning.Realization.DependentBranchRealization
 
 namespace OAI
 

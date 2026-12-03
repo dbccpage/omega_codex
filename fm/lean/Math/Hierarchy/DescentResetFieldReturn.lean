@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalPlanes
-import hierarchy.DescentGLPackedResetFrame
+import Hierarchy.DescentResetOriginalPlanes
+import Hierarchy.DescentGLPackedResetFrame
 
 namespace OAI
 /-! # Running the source-field gather and basis change in the same RAM image -/

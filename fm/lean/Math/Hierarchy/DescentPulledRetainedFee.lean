@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedRelayFee
-import hierarchy.DescentResetTrunkCompactWindow
+import Hierarchy.DescentRetainedRelayFee
+import Hierarchy.DescentResetTrunkCompactWindow
 
 namespace OAI
 /-! # True relay counter at the earlier operand's compact physical host -/

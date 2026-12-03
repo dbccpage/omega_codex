@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCoreSpace
-import mathematical_physics.defocusing_nls.spectrum.SpectralPenaltyInverse
-import mathematical_physics.defocusing_nls.spectrum.SpectralPressureConvergence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCoreSpace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPenaltyInverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPressureConvergence
 
 namespace OAI
 

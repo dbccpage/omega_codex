@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.UniformInteriorSlack
-import group_theory.polycyclic_recognition.analysis.BoxWordExpansion
-import group_theory.polycyclic_recognition.analysis.CoordinateChartSampling
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.UniformInteriorSlack
+import GroupTheory.PolycyclicRecognition.Analysis.BoxWordExpansion
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateChartSampling
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
 
 namespace OAI
 

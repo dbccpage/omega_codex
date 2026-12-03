@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ScalarExtensionHomotopy
+import RingTheory.Multiplicity.ScalarExtensionHomotopy
 
 namespace OAI
 

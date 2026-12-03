@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.IdentityModeledQuotient
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.MorphismKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.TestComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.Isogenies.NeighborCounting.IdentityModeledQuotient
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.MorphismKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.TestComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Identity Quotient Kernel -/
 

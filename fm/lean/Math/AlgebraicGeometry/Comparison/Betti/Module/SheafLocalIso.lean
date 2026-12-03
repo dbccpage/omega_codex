@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.SheafLocalEpi
+import AlgebraicGeometry.Comparison.Betti.Module.SheafLocalEpi
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Localization
 
 /-! # Sheaf Local Iso -/

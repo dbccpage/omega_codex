@@ -1,4 +1,4 @@
-import analysis.tree_potential.SegmentMidpoint
+import Analysis.TreePotential.SegmentMidpoint
 
 namespace OAI
 

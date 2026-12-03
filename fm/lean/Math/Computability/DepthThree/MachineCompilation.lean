@@ -1,5 +1,5 @@
-import computability.depth_three.MachineBasic
-import computability.depth_three.MachineFiniteRestriction
+import Computability.DepthThree.MachineBasic
+import Computability.DepthThree.MachineFiniteRestriction
 import Mathlib.Data.Finset.Lattice.Fold
 
 namespace OAI

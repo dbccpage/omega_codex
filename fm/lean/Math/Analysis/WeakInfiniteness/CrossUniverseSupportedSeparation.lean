@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseUniformModels
-import analysis.weak_infiniteness.SupportedSeparation
+import Analysis.WeakInfiniteness.CrossUniverseUniformModels
+import Analysis.WeakInfiniteness.SupportedSeparation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Bicomplex
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainFunctorNaturality
-import number_theory.padic_hodge.integral_comparison.ext.ExactFunctorModule
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Bicomplex
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ExactFunctorModule
 
 /-! # Transport -/
 

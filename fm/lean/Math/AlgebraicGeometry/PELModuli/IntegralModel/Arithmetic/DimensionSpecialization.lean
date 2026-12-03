@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.group.FamilyDimension
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.FamilyDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Specialization
 
 /-! # Dimension Specialization -/
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDResidueRing
+import Algebra.Finitistic.Dimension.PDResidueRing
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.RingTheory.Artinian.Module
 import Mathlib.RingTheory.SimpleModule.WedderburnArtin

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationExt
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationOriginComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangeParameterFactors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangeParameter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationExt
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationOriginComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangeParameterFactors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangeParameter
 
 /-! # Multiplication Uniqueness -/
 

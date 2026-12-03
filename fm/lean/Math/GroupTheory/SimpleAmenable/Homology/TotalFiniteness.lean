@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.EilenbergZilber
-import group_theory.simple_amenable.homology.E2Boundary
+import GroupTheory.SimpleAmenable.Simplicial.EilenbergZilber
+import GroupTheory.SimpleAmenable.Homology.E2Boundary
 
 namespace OAI
 

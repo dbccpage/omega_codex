@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.RestrictionCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenGroupRetractions
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartGroupRetractionRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.RestrictionCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenGroupRetractions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartGroupRetractionRestriction
 
 /-! # Group Retraction Restriction -/
 

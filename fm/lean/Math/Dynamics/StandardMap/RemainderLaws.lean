@@ -1,4 +1,4 @@
-import dynamics.standard_map.ShapeLimit
+import Dynamics.StandardMap.ShapeLimit
 
 namespace OAI
 

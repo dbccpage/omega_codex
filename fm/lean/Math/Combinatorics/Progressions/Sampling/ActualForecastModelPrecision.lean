@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedFiniteModelPhysicalExpansion
-import combinatorics.progressions.sampling.ActualForecastDataNativeProductBudget
-import combinatorics.progressions.sampling.FixedSpatialKernelProgressionForecastIntegral
+import Combinatorics.Progressions.Estimates.AllocatedFiniteModelPhysicalExpansion
+import Combinatorics.Progressions.Sampling.ActualForecastDataNativeProductBudget
+import Combinatorics.Progressions.Sampling.FixedSpatialKernelProgressionForecastIntegral
 
 namespace OAI
 

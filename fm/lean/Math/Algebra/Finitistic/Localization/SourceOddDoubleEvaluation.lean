@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.SourceCornerEvaluation
-import algebra.finitistic.rectification.BiprodEvaluationSquare
+import Algebra.Finitistic.Localization.SourceCornerEvaluation
+import Algebra.Finitistic.Rectification.BiprodEvaluationSquare
 
 namespace OAI
 noncomputable section

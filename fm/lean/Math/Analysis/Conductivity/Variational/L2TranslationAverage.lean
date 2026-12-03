@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.RadialWeylScale
+import Analysis.Conductivity.Variational.RadialWeylScale
 
 namespace OAI
 

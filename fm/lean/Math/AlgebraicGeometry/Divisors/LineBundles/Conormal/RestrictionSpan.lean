@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.augmented.ConormalLocalization
-import algebraic_geometry.divisors.line_bundles.conormal.SymmetricDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ConormalLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SymmetricDiagram
 
 /-! # Restriction Span -/
 

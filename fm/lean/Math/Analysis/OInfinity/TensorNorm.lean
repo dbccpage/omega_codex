@@ -1,5 +1,5 @@
-import analysis.o_infinity.TensorApproximation
-import analysis.o_infinity.VacuumCorner
+import Analysis.OInfinity.TensorApproximation
+import Analysis.OInfinity.VacuumCorner
 
 namespace OAI
 

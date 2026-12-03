@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GaussianContraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GaussianContraction
 
 /-! # Map Blocks -/
 

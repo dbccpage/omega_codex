@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarCandidateCapture
+import Hierarchy.DescentCalendarCandidateCapture
 
 namespace OAI
 /-! Ascertain the joint registers of the actual candidate menu from the reached actor directory and original raw peer slots. -/

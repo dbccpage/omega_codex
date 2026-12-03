@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveComplementAggregateDivisors
-import number_theory.ostmann.QuadraticSieveComplementAggregateNorm
+import NumberTheory.Ostmann.QuadraticSieveComplementAggregateDivisors
+import NumberTheory.Ostmann.QuadraticSieveComplementAggregateNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.ImplicitComparison
-import probability.sk_gap.stability.StableLiteralComparison
+import Probability.SKGap.Stability.ImplicitComparison
+import Probability.SKGap.Stability.StableLiteralComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusIntermediatePowerMap
+import RingTheory.Multiplicity.FrobeniusIntermediatePowerMap
 
 namespace OAI
 

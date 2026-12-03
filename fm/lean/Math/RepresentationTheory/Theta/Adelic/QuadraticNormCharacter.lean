@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticNormIndex
-import representation_theory.theta.adelic.SplitNorm
+import RepresentationTheory.Theta.Adelic.QuadraticNormIndex
+import RepresentationTheory.Theta.Adelic.SplitNorm
 
 /-! # Quadratic Norm Character -/
 

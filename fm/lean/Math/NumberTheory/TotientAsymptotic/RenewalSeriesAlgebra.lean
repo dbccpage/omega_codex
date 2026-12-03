@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RenewalKernel
+import NumberTheory.TotientAsymptotic.RenewalKernel
 import Mathlib.RingTheory.PowerSeries.Inverse
 
 namespace OAI

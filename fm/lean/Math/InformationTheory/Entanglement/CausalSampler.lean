@@ -1,6 +1,6 @@
-import information_theory.entanglement.SequentialSampling
-import information_theory.entanglement.PublicSampler
-import information_theory.entanglement.TranscriptClassical
+import InformationTheory.Entanglement.SequentialSampling
+import InformationTheory.Entanglement.PublicSampler
+import InformationTheory.Entanglement.TranscriptClassical
 
 namespace OAI
 

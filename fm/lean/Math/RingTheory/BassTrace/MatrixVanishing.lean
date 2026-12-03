@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.SparseBounds
+import RingTheory.BassTrace.SparseBounds
 
 namespace OAI
 

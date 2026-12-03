@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.CoreCrossing
-import analysis.circle_domains.selection.DustCover
+import Analysis.CircleDomains.Transfer.CoreCrossing
+import Analysis.CircleDomains.Selection.DustCover
 
 namespace OAI
 

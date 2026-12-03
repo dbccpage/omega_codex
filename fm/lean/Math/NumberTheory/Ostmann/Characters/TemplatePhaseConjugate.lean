@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplatePhaseProduct
-import number_theory.ostmann.characters.TemplatePhaseRowNorm
+import NumberTheory.Ostmann.Characters.TemplatePhaseProduct
+import NumberTheory.Ostmann.Characters.TemplatePhaseRowNorm
 
 namespace OAI
 

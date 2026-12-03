@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.LocalSquare
-import analysis.fourier.radial.Kernel
-import analysis.fourier.square_function.CubeGeometry
+import Analysis.Fourier.SquareFunction.LocalSquare
+import Analysis.Fourier.Radial.Kernel
+import Analysis.Fourier.SquareFunction.CubeGeometry
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankLowerOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankLowerOpen
 
 /-! # Kernel Dimension Open -/
 

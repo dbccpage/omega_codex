@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourProjector
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourProjector
 
 namespace OAI
 

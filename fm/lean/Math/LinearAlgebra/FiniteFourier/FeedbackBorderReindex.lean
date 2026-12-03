@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.FeedbackReindex
+import LinearAlgebra.FiniteFourier.FeedbackReindex
 
 /-! # Changes of coordinates in the geometric feedback model
 

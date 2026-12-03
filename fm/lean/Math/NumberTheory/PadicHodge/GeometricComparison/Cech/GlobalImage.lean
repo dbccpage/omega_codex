@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cech.Image
-import number_theory.padic_hodge.geometric_comparison.cech.CoefficientComposition
-import number_theory.padic_hodge.geometric_comparison.cech.OpenCoefficientNaturality
-import algebraic_geometry.crystalline.cohomology.cech.GlobalSectionsIso
+import NumberTheory.PadicHodge.GeometricComparison.Cech.Image
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.Cech.OpenCoefficientNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.GlobalSectionsIso
 
 /-! # Global Image -/
 

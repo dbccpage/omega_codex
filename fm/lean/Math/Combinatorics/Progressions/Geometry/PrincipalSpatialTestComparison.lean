@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PrincipalTestMixture
+import Combinatorics.Progressions.Probability.PrincipalTestMixture
 
 namespace OAI
 

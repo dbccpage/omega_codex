@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.TestPatch
-import probability.sk_value.evolution.TestStrip
-import probability.sk_value.processes.EulerL1
+import Probability.SKValue.Equations.TestPatch
+import Probability.SKValue.Evolution.TestStrip
+import Probability.SKValue.Processes.EulerL1
 
 namespace OAI
 

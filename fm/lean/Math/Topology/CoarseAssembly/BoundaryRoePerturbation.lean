@@ -1,4 +1,4 @@
-import topology.coarse_assembly.MultiplierBoundaryHomotopy
+import Topology.CoarseAssembly.MultiplierBoundaryHomotopy
 
 namespace OAI
 

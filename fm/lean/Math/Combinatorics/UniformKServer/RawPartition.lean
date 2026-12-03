@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochShadow
-import combinatorics.uniform_k_server.RawBlockCharge
+import Combinatorics.UniformKServer.EpochShadow
+import Combinatorics.UniformKServer.RawBlockCharge
 
 namespace OAI
 

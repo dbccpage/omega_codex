@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalNativeValue
-import computability.border_vnp.TransmissionPinSlots
-import computability.border_vnp.TransmissionPinsComplete
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalNativeValue
+import Computability.BorderVNP.TransmissionPinSlots
+import Computability.BorderVNP.TransmissionPinsComplete
 
 /-! # The retained input of a returned geometry computation -/
 

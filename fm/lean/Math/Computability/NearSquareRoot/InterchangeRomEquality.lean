@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeRationalVerifier
+import Computability.NearSquareRoot.InterchangeRationalVerifier
 
 /-! # A complete finite equality test for two P192 address programs -/
 

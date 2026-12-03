@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceGramSchur
+import Analysis.LipschitzHilbert.Trees.SourceGramSchur
 import Mathlib.Data.Int.Interval
 
 namespace OAI

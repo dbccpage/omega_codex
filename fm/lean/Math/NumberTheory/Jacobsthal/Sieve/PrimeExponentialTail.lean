@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Field.GeomSum
-import number_theory.jacobsthal.partitions.SourceAllInverseBins
+import NumberTheory.Jacobsthal.Partitions.SourceAllInverseBins
 
 namespace OAI
 

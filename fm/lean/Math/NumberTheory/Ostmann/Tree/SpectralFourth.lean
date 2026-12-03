@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.CharacterFourthNonprincipal
-import number_theory.ostmann.tree.PairTotalMass
-import number_theory.ostmann.tree.WeightedFourierGauss
+import NumberTheory.Ostmann.Tree.CharacterFourthNonprincipal
+import NumberTheory.Ostmann.Tree.PairTotalMass
+import NumberTheory.Ostmann.Tree.WeightedFourierGauss
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FiniteRationalPoints
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteRationalPoints
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.FirstDiscrepancy
-import analysis.finite_factor.sampling.OrientedMoments
+import Analysis.FiniteFactor.Sampling.FirstDiscrepancy
+import Analysis.FiniteFactor.Sampling.OrientedMoments
 
 namespace OAI
 

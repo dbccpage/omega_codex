@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalGrainProfiles
-import hierarchy.DescentTerminalFixedHeaders
+import Hierarchy.DescentTerminalGrainProfiles
+import Hierarchy.DescentTerminalFixedHeaders
 
 namespace OAI
 /-! # Only the last row of a nonempty grain group needs a patched width profile -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.Continuation
+import NumberTheory.DirichletL.Continuation
 import Mathlib.NumberTheory.LSeries.AbstractFuncEq
 
 namespace OAI

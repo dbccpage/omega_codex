@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.OrderedCollarLift
+import Analysis.CircleDomains.Topology.OrderedCollarLift
 
 namespace OAI
 

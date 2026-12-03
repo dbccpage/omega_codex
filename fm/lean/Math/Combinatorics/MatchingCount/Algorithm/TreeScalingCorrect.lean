@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeFractionExtra
-import combinatorics.matching_count.algorithm.TreeScaling
+import Combinatorics.MatchingCount.Arithmetic.TreeFractionExtra
+import Combinatorics.MatchingCount.Algorithm.TreeScaling
 
 namespace OAI
 

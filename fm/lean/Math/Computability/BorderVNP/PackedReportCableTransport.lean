@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNamedEndpointTransport
-import computability.border_vnp.PackedRoutingPrivateViews
+import Computability.BorderVNP.PackedNamedEndpointTransport
+import Computability.BorderVNP.PackedRoutingPrivateViews
 
 /-! # Reindexing the issued report fields to the native cable rectangle
 

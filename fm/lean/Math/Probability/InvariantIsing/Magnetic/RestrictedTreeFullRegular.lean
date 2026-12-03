@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedTreeCutoffMeasurability
-import probability.invariant_ising.cavity.CavityFullSiteIdentity
-import probability.invariant_ising.cavity.CavityCutoffTotalBound
+import Probability.InvariantIsing.Magnetic.RestrictedTreeCutoffMeasurability
+import Probability.InvariantIsing.Cavity.CavityFullSiteIdentity
+import Probability.InvariantIsing.Cavity.CavityCutoffTotalBound
 
 namespace OAI
 

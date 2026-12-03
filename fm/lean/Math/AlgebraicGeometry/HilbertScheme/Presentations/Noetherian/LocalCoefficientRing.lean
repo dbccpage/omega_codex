@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.CoefficientLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.CoefficientLocalization
 import Mathlib.RingTheory.FiniteType
 import Mathlib.RingTheory.Adjoin.FG
 

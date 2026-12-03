@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CycleCompactPerturbation
+import Topology.CoarseAssembly.CycleCompactPerturbation
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 

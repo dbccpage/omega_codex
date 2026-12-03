@@ -1,6 +1,6 @@
-import hierarchy.DescentResetGateCalls
-import hierarchy.DescentRotorSliceRecords
-import hierarchy.DescentNamedRotor
+import Hierarchy.DescentResetGateCalls
+import Hierarchy.DescentRotorSliceRecords
+import Hierarchy.DescentNamedRotor
 
 namespace OAI
 /-! # Actual reusable ROM requests at the unary sites of the trivalent reset rotor -/

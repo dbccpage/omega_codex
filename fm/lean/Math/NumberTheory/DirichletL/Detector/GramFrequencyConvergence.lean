@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramCanonicalSource
-import number_theory.dirichlet_l.moments.Tail
+import NumberTheory.DirichletL.Detector.GramCanonicalSource
+import NumberTheory.DirichletL.Moments.Tail
 
 namespace OAI
 

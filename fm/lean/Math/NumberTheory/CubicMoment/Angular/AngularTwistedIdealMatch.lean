@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TwistedIdealMatch
-import number_theory.cubic_moment.angular.AngularPrimitiveDualMoments
-import number_theory.cubic_moment.estimates.SupportedIdealParts
+import NumberTheory.CubicMoment.Estimates.TwistedIdealMatch
+import NumberTheory.CubicMoment.Angular.AngularPrimitiveDualMoments
+import NumberTheory.CubicMoment.Estimates.SupportedIdealParts
 
 namespace OAI
 

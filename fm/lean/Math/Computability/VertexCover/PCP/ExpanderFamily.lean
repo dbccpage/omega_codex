@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.Expanders
-import computability.vertex_cover.pcp.GraphTransport
-import computability.vertex_cover.pcp.ZigzagSpectral
+import Computability.VertexCover.PCP.Expanders
+import Computability.VertexCover.PCP.GraphTransport
+import Computability.VertexCover.PCP.ZigzagSpectral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFreeAction
+import NumberTheory.CubicMoment.Theta.CubicThetaFreeAction
 import Mathlib.Geometry.Manifold.ChartedSpace
 
 namespace OAI

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SeparatedThinning
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Estimates.SeparatedThinning
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 
 namespace OAI
 

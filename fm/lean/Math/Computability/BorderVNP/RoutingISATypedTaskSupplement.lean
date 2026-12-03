@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATypedTaskPackets
-import computability.border_vnp.CellPacketSupplementalTyped
-import computability.border_vnp.CellPacketSourceSize
+import Computability.BorderVNP.RoutingISATypedTaskPackets
+import Computability.BorderVNP.CellPacketSupplementalTyped
+import Computability.BorderVNP.CellPacketSourceSize
 
 /-! # Owned task rows for the actual sidecar-augmented private directory -/
 

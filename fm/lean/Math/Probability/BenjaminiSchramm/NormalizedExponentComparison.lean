@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CrossingExponentContinuity
+import Probability.BenjaminiSchramm.CrossingExponentContinuity
 
 namespace OAI
 

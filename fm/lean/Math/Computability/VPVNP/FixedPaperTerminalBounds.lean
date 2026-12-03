@@ -1,5 +1,5 @@
-import computability.vpvnp.FixedPaperRatedTerminal
-import computability.vpvnp.PairVertexOrdinalLiveCosts
+import Computability.VPVNP.FixedPaperRatedTerminal
+import Computability.VPVNP.PairVertexOrdinalLiveCosts
 
 /-! # Uniformly closing the costs of the physical terminal
 

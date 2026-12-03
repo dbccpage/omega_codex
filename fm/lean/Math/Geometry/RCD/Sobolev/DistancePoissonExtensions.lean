@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistancePoissonGradient
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Sobolev.DistancePoissonGradient
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
 
 namespace OAI
 

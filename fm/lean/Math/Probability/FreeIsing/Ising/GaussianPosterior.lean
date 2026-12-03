@@ -1,7 +1,7 @@
-import probability.free_ising.gaussian.FiniteGaussianPosterior
-import probability.free_ising.gibbs.Weights
-import probability.free_ising.posterior.Smooth
-import probability.free_ising.spins.Moments
+import Probability.FreeIsing.Gaussian.FiniteGaussianPosterior
+import Probability.FreeIsing.Gibbs.Weights
+import Probability.FreeIsing.Posterior.Smooth
+import Probability.FreeIsing.Spins.Moments
 
 namespace OAI
 

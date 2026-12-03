@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SchwartzArithmeticFeatures
-import number_theory.joint_dickman.probability.WeightedPolynomialTensor
+import NumberTheory.JointDickman.Amplification.SchwartzArithmeticFeatures
+import NumberTheory.JointDickman.Probability.WeightedPolynomialTensor
 
 namespace OAI
 

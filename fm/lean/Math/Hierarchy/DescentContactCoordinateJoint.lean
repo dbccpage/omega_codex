@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMHistogram
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMHistogram
 
 namespace OAI
 /-! # Pairing a measured contact shape and its returned peer slot in each native lane -/

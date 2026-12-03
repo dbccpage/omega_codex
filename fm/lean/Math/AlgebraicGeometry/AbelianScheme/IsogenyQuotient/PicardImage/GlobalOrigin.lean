@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.BilinearOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.GlobalProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.BilinearOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.GlobalProducts
 
 /-! # Global Origin -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenColumnAbsorption
-import computability.degree_rigidity.cohen_forcing.CohenPartitionJoint
-import computability.degree_rigidity.set_models.InternalInverseIso
+import Computability.DegreeRigidity.CohenForcing.CohenColumnAbsorption
+import Computability.DegreeRigidity.CohenForcing.CohenPartitionJoint
+import Computability.DegreeRigidity.SetModels.InternalInverseIso
 
 namespace OAI
 

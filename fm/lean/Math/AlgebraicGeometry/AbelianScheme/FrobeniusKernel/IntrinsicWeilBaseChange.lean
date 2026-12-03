@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCanonicalBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierPicardBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicWeilCharacterPoints
-import algebraic_geometry.abelian_scheme.cartier_duality.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCanonicalBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierPicardBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicWeilCharacterPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TorsionBaseChange
 
 /-! # Intrinsic Weil Base Change -/
 

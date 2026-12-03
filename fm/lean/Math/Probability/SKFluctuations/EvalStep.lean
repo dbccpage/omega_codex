@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.Bounds
+import Probability.SKFluctuations.Bounds
 
 namespace OAI
 

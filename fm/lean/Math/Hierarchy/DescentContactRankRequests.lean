@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedContactOperands
+import Hierarchy.DescentReachedContactOperands
 
 namespace OAI
 /-! Actual endpoint requests at the local positive direct-contact slot. -/

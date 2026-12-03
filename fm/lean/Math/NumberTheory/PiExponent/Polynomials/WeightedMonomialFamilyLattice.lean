@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveGlobalMonomialLocal
-import number_theory.pi_exponent.polynomials.WeightedMonomialLattice
+import NumberTheory.PiExponent.Geometry.CurveGlobalMonomialLocal
+import NumberTheory.PiExponent.Polynomials.WeightedMonomialLattice
 
 namespace OAI
 

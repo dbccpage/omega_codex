@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeCharges
+import Computability.VPVNP.RAMTapeCharges
 
 /-!
 # Ports for the private interpreter's call credits and probe timestamps

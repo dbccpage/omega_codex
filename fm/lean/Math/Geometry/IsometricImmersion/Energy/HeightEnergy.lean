@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.metrics.MetricSmoothness
+import Geometry.IsometricImmersion.Metrics.MetricSmoothness
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

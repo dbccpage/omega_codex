@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverDeckPackSelection
-import computability.border_vnp.CoverDeckPackCost
-import computability.border_vnp.CoverDeckShiftBank
+import Computability.BorderVNP.CoverDeckPackSelection
+import Computability.BorderVNP.CoverDeckPackCost
+import Computability.BorderVNP.CoverDeckShiftBank
 
 /-!
 # Updating both public banks after a deterministic pack motion

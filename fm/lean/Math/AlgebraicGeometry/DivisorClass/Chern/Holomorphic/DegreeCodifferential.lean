@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.DolbeaultAdjointDegrees
-import algebraic_geometry.divisor_class.chern.holomorphic.FormPartition
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.FrameForms
+import AlgebraicGeometry.DivisorClass.Chern.Projective.DolbeaultAdjointDegrees
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormPartition
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.FrameForms
 
 /-! # Degree Codifferential -/
 

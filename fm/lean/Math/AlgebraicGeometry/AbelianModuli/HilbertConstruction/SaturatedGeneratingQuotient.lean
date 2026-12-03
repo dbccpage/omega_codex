@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.DegreeDetermination
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.QuotientRankDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.IdealBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.projective.Saturation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.DegreeDetermination
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.QuotientRankDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.IdealBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Saturation
 
 /-! # Saturated Generating Quotient -/
 

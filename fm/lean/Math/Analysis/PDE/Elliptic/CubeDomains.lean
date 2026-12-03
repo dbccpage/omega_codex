@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.CubeParents
+import Analysis.PDE.Elliptic.CubeParents
 
 open Set BoxIntegral
 noncomputable section

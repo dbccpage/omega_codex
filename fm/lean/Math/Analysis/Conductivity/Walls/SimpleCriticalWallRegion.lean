@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.PureModeWallRegion
-import analysis.conductivity.walls.SimpleCriticalWallCoordinates
-import analysis.conductivity.geometry.LocalFamilyRegionCoordinates
+import Analysis.Conductivity.Fourier.PureModeWallRegion
+import Analysis.Conductivity.Walls.SimpleCriticalWallCoordinates
+import Analysis.Conductivity.Geometry.LocalFamilyRegionCoordinates
 
 namespace OAI
 

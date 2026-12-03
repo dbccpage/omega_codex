@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OrderedTuples
-import analysis.kadison_kastler.PreservationMatrix
+import Analysis.KadisonKastler.OrderedTuples
+import Analysis.KadisonKastler.PreservationMatrix
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

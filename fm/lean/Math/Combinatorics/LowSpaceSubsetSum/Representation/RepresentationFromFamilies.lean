@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorFamilyExecution
-import combinatorics.low_space_subset_sum.search.BudgetedRepresentationTrial
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorFamilyExecution
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedRepresentationTrial
 
 namespace OAI
 

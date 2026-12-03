@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ArrivalDomain
-import analysis.vlasov_maxwell.regularity.PhysicalCutoffCoordinates
+import Analysis.VlasovMaxwell.Geometry.ArrivalDomain
+import Analysis.VlasovMaxwell.Regularity.PhysicalCutoffCoordinates
 
 namespace OAI
 

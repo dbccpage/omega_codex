@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalDomain
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

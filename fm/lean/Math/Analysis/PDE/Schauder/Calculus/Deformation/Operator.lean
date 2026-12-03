@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.deformation.Fields
-import analysis.pde.schauder.calculus.TransformedBackground
+import Analysis.PDE.Schauder.Calculus.Deformation.Fields
+import Analysis.PDE.Schauder.Calculus.TransformedBackground
 
 open Set
 open scoped ContDiff Matrix.Norms.Elementwise

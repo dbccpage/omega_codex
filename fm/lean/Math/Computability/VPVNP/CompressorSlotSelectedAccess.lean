@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotPostAccess
-import computability.vpvnp.CompressorSlotCopyLayout
+import Computability.VPVNP.CompressorSlotPostAccess
+import Computability.VPVNP.CompressorSlotCopyLayout
 
 /-!
 # Eventwise memory bounds for the full selected shrinking slot program

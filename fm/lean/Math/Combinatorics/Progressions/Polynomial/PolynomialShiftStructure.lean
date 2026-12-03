@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Lie.Derivation.Basic
 import Mathlib.Algebra.Lie.SemiDirect
 import Mathlib.LinearAlgebra.Basis.Prod
-import combinatorics.progressions.fourier.BohrNiltestBudget
+import Combinatorics.Progressions.Fourier.BohrNiltestBudget
 
 namespace OAI
 

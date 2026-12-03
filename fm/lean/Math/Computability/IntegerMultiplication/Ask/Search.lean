@@ -1,6 +1,6 @@
-import computability.integer_multiplication.bits.Small
-import computability.integer_multiplication.code.Iter
-import computability.integer_multiplication.code.Train
+import Computability.IntegerMultiplication.Bits.Small
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.IntegerMultiplication.Code.Train
 
 namespace OAI
 namespace Computability

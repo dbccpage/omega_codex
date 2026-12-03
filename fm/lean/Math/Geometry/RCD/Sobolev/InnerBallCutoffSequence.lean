@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Sobolev.NestedBallCutoff
 import Mathlib.MeasureTheory.Measure.Portmanteau
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.shell.L2
+import Analysis.Fourier.SquareFunction.Shell.L2
 
 /-! Lebesgue-measure bookkeeping for the passage from radius blocks `[1,2]`
 to the full Stein square function with measure `dr/r`. -/

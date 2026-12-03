@@ -1,4 +1,4 @@
-import analysis.strict_means.AreaTails
+import Analysis.StrictMeans.AreaTails
 
 namespace OAI
 

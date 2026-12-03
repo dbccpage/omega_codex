@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.supply.TernaryProductPolynomial
+import NumberTheory.Ostmann.Supply.TernaryProductPolynomial
 
 namespace OAI
 

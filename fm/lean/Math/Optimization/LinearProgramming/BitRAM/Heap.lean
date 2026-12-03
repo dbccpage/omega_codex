@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.oracle_spec.Machine
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.OracleSpec.Machine
 import Lean.Elab.Tactic.Omega
 
 /-! Linked binary stacks in the address bank of the ordinary RAM. Nodes are immutable.

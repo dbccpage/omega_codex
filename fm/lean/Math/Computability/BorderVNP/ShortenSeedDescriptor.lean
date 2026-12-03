@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCuts
-import computability.border_vnp.ShortenSeedDescriptorRanks
-import computability.border_vnp.ShortenSeedIntervalsBundles
+import Computability.BorderVNP.PackedCuts
+import Computability.BorderVNP.ShortenSeedDescriptorRanks
+import Computability.BorderVNP.ShortenSeedIntervalsBundles
 import Mathlib.Order.Hom.Set
 
 /-!

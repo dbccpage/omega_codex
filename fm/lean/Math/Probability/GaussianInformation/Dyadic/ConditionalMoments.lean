@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.SmallBalls
+import Probability.GaussianInformation.Dyadic.SmallBalls
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

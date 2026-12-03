@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFivePerronInversion
+import NumberTheory.TwoPointCorrelations.ModFivePerronInversion
 
 namespace OAI
 

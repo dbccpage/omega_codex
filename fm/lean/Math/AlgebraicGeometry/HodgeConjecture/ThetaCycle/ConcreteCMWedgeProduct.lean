@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteWedgeDecomposition
-import algebraic_geometry.hodge_conjecture.theta_cycle.CommonPrincipalWedges
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteWedgeDecomposition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CommonPrincipalWedges
 
 /-! # Concrete CM Wedge Product -/
 

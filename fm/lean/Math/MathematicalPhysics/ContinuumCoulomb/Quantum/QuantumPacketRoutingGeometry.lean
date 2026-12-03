@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarTapeGeometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumPacketGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarTapeGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPacketGeometry
 
 namespace OAI
 

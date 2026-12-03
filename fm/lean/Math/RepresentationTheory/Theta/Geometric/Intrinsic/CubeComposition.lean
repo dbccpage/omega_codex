@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.CubeMaps
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubeMaps
 
 /-! # Cube Composition -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.HalfScaleLemmas
-import geometry.nodal_sets.waves.LatticeGeometry
+import Geometry.NodalSets.Elliptic.HalfScaleLemmas
+import Geometry.NodalSets.Waves.LatticeGeometry
 
 namespace OAI
 

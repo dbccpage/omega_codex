@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.assembly.TensorSeriesLocality
+import Geometry.IsometricImmersion.Assembly.TensorSeriesLocality
 
 namespace OAI
 

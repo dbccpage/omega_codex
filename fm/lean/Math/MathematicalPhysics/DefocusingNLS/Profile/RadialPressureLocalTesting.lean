@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureQuotientTesting
-import mathematical_physics.defocusing_nls.profile.RadialClampedPhase
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureQuotientTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialClampedPhase
 
 namespace OAI
 

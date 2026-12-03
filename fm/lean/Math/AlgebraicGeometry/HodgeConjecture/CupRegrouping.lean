@@ -1,5 +1,5 @@
-import algebraic_topology.products.CupCohomologyAlgebra
-import algebraic_topology.products.CupGradedCommutativity
+import AlgebraicTopology.Products.CupCohomologyAlgebra
+import AlgebraicTopology.Products.CupGradedCommutativity
 
 /-! # Cup Regrouping -/
 

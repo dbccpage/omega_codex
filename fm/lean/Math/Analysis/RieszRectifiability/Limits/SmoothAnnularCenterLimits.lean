@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.PlanarPullbackMeasure
-import analysis.riesz_rectifiability.limits.CompactSmoothAnnularKernel
-import analysis.riesz_rectifiability.limits.VaryingCompactTests
-import analysis.riesz_rectifiability.foundations.SmoothAnnularIntegrability
+import Analysis.RieszRectifiability.Foundations.PlanarPullbackMeasure
+import Analysis.RieszRectifiability.Limits.CompactSmoothAnnularKernel
+import Analysis.RieszRectifiability.Limits.VaryingCompactTests
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularIntegrability
 
 namespace OAI
 

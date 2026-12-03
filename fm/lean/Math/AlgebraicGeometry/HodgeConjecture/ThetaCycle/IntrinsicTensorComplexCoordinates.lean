@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicGaussianCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicGaussianCoordinates
 
 /-! # Intrinsic Tensor Complex Coordinates -/
 

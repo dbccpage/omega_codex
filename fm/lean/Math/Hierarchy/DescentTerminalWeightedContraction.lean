@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalWeightedHost
-import hierarchy.DescentTerminalPayloadContraction
+import Hierarchy.DescentTerminalWeightedHost
+import Hierarchy.DescentTerminalPayloadContraction
 
 namespace OAI
 /-! # Contracting the physical detector with the literal short seed-bit coefficients -/

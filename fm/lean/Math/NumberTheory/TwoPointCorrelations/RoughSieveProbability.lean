@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.FiniteRoughSieve
+import NumberTheory.TwoPointCorrelations.FiniteRoughSieve
 import Mathlib.Data.Nat.Prime.Basic
 
 namespace OAI

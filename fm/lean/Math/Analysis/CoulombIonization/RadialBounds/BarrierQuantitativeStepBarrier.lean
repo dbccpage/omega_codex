@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.BarrierActualMeanFieldBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierOriginalForgettingBarrier
+import Analysis.CoulombIonization.Ionization.BarrierActualMeanFieldBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierOriginalForgettingBarrier
 
 namespace OAI
 

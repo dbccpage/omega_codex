@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighDeletion
+import NumberTheory.DirichletL.Detector.HighDeletion
 
 namespace OAI
 

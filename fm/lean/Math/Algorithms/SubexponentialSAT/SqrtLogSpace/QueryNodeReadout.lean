@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryPairCommit
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeFinish
-import algorithms.subexponential_sat.sqrt_log_space.QueryReadyConstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryPairCommit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeFinish
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReadyConstruction
 
 /-! The actual node dictionary is read into increasing Taylor coefficients,
 appended to the interpolation stream, and reclaimed before the next node.

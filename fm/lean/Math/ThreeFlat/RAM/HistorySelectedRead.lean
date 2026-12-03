@@ -1,5 +1,5 @@
-import three_flat.ram.HistorySelectedOps
-import three_flat.ram.HistoryGeneratedStore
+import ThreeFlat.RAM.HistorySelectedOps
+import ThreeFlat.RAM.HistoryGeneratedStore
 
 namespace OAI
 /-! # Leaf, join and array read equations of the actual selected interpreter -/

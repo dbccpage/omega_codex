@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialIntegralCurve
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialIntegralCurve
 import Mathlib.Geometry.Manifold.IntegralCurve.UniformTime
 
 namespace OAI

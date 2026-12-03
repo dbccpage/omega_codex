@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.ProfileLimitIncidence
-import combinatorics.balanced_ryser.profiles.ProfileEmpiricalSupport
+import Combinatorics.BalancedRyser.Incidence.ProfileLimitIncidence
+import Combinatorics.BalancedRyser.Profiles.ProfileEmpiricalSupport
 
 namespace OAI
 

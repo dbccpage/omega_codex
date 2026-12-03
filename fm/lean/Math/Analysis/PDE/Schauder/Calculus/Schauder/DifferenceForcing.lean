@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceEquation
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceEquation
 
 /-! A uniformly bounded Hölder forcing for the differentiated equation. -/
 

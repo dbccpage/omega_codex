@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixArrayFlattening
-import analysis.kadison_similarity.representation.OrthogonalColumns
+import Analysis.KadisonSimilarity.Tracial.MatrixArrayFlattening
+import Analysis.KadisonSimilarity.Representation.OrthogonalColumns
 
 namespace OAI
 

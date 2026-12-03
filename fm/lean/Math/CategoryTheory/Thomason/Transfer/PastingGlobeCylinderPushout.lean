@@ -1,8 +1,8 @@
-import category_theory.thomason.gray.GrayChainGlobeRestriction
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.gray.TopologicalConePrism
-import category_theory.thomason.transfer.StrictPushoutGeneration
-import category_theory.thomason.transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Gray.GrayChainGlobeRestriction
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Gray.TopologicalConePrism
+import CategoryTheory.Thomason.Transfer.StrictPushoutGeneration
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
 
 namespace OAI
 

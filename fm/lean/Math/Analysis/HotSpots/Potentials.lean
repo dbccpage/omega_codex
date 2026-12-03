@@ -1,4 +1,4 @@
-import analysis.hot_spots.Trace
+import Analysis.HotSpots.Trace
 
 namespace OAI
 

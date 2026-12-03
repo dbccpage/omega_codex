@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.LogarithmicBoundaryWidths
+import NumberTheory.JointDickman.Arithmetic.LogarithmicBoundaryWidths
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

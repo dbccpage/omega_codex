@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementClass
-import linear_algebra.spectral_books.BoundedPatchReplacementMaps
-import linear_algebra.spectral_books.BoundedPatchReplacementTerm
-import linear_algebra.spectral_books.planar_patch.PlanarPatchBatchCost
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementClass
+import LinearAlgebra.SpectralBooks.BoundedPatchReplacementMaps
+import LinearAlgebra.SpectralBooks.BoundedPatchReplacementTerm
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchBatchCost
 
 /-! # Replacing a bounded polygon patch by an ordinary sum of ordered trees
 

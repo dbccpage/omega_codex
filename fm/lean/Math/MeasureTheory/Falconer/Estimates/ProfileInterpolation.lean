@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.BlockLeafCounts
+import MeasureTheory.Falconer.Recursion.BlockLeafCounts
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.StageRecords
+import Computability.DegreeRigidity.Effective.StageRecords
 
 namespace OAI
 

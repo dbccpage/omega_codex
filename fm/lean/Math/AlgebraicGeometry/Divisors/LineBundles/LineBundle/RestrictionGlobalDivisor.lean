@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RestrictionGlobalFrame
-import algebraic_geometry.divisors.line_bundles.normal.RationalRestrictionResidue
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RestrictionGlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.Normal.RationalRestrictionResidue
 
 /-! # Restriction Global Divisor -/
 

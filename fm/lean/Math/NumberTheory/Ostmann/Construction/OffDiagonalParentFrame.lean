@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OffDiagonalParentCoprime
+import NumberTheory.Ostmann.Construction.OffDiagonalParentCoprime
 
 namespace OAI
 

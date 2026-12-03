@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalRunCharges
-import three_flat.diagonal.PhysicalMoveShrinkWidth
-import three_flat.diagonal.PhysicalMoveRefreshWidth
-import three_flat.diagonal.PhysicalPlaceFibers
+import ThreeFlat.Diagonal.PhysicalRunCharges
+import ThreeFlat.Diagonal.PhysicalMoveShrinkWidth
+import ThreeFlat.Diagonal.PhysicalMoveRefreshWidth
+import ThreeFlat.Diagonal.PhysicalPlaceFibers
 
 namespace OAI
 /-! # Maximum individual terminal charge in a repeated physical program -/

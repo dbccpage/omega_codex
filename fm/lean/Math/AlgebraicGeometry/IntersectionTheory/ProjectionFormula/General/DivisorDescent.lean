@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.PrincipalCycleDescent
-import algebraic_geometry.intersection_theory.projection_formula.divisor.SimultaneousMoving
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.PrincipalCycleDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.SimultaneousMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
 
 /-! # Divisor Descent -/
 

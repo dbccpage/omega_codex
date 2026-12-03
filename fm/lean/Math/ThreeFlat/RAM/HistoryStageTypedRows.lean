@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageBody
-import three_flat.diagonal.HistoryWordLayout
+import ThreeFlat.RAM.HistoryStageBody
+import ThreeFlat.Diagonal.HistoryWordLayout
 
 namespace OAI
 /-! # Source metadata for the bounded join of a physical history stage -/

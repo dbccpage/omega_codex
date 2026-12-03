@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorProgram
-import computability.quantum_factoring.BitStackDependentChoice
-import computability.quantum_factoring.BitStackBoundedUnary
-import computability.quantum_factoring.BitStackListOps
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorProgram
+import Computability.QuantumFactoring.BitStackDependentChoice
+import Computability.QuantumFactoring.BitStackBoundedUnary
+import Computability.QuantumFactoring.BitStackListOps
 
 namespace OAI
 

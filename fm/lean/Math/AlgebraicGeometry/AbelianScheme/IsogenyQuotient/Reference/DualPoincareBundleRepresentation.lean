@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.HomogeneousPicardComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
-import algebraic_geometry.picard.poincare_bundle.product.Map
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.HomogeneousPicardComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Map
 
 /-! # Dual Poincare Bundle Representation -/
 

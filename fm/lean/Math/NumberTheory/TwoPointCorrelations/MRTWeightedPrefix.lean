@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTCountMean
+import NumberTheory.TwoPointCorrelations.MRTCountMean
 import Mathlib.Algebra.BigOperators.Module
 
 namespace OAI

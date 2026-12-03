@@ -1,6 +1,6 @@
-import three_flat.ram.TickIdentity
-import three_flat.ram.TickMountedPins
-import three_flat.ram.TickBoundaryFields
+import ThreeFlat.RAM.TickIdentity
+import ThreeFlat.RAM.TickMountedPins
+import ThreeFlat.RAM.TickBoundaryFields
 
 namespace OAI
 /-! # The identity branch on the mounted physical tick pins -/

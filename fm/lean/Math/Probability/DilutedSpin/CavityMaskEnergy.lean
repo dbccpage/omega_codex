@@ -1,4 +1,4 @@
-import probability.diluted_spin.FullRootIncrement
+import Probability.DilutedSpin.FullRootIncrement
 
 namespace OAI
 

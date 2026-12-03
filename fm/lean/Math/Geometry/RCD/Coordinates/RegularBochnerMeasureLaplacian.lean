@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.BochnerMeasurePolarization
-import geometry.rcd.coordinates.RegularBochnerLocalSource
-import geometry.rcd.metric.LocalMeasureProduct
+import Geometry.RCD.Sobolev.BochnerMeasurePolarization
+import Geometry.RCD.Coordinates.RegularBochnerLocalSource
+import Geometry.RCD.Metric.LocalMeasureProduct
 
 namespace OAI
 

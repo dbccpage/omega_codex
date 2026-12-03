@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.IncidenceMoment
+import MeasureTheory.Falconer.Incidence.IncidenceMoment
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.Prod
 

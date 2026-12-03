@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.MatrixRankCounting
-import combinatorics.hadwiger_counterexample.CoordinateBlocks
-import combinatorics.hadwiger_counterexample.MomentLabelSupport
+import Combinatorics.HadwigerCounterexample.MatrixRankCounting
+import Combinatorics.HadwigerCounterexample.CoordinateBlocks
+import Combinatorics.HadwigerCounterexample.MomentLabelSupport
 
 namespace OAI
 

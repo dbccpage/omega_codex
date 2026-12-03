@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ExtremeSignedProjection
-import analysis.kadison_kastler.DerivationExtensionFactor
+import Analysis.KadisonKastler.ExtremeSignedProjection
+import Analysis.KadisonKastler.DerivationExtensionFactor
 
 namespace OAI
 

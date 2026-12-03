@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSelectedScore
-import computability.vpvnp.CompressorRecordTermScores
+import Computability.VPVNP.CompressorRecordsSelectedScore
+import Computability.VPVNP.CompressorRecordTermScores
 
 /-!
 # Native selection of the actual shrinking layout

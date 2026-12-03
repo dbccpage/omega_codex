@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import number_theory.ostmann.construction.PositiveFourierCutoff
-import number_theory.ostmann.quadratic.QuadraticLogTranslation
-import number_theory.ostmann.arithmetic.ScaledPoisson
+import NumberTheory.Ostmann.Construction.PositiveFourierCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticLogTranslation
+import NumberTheory.Ostmann.Arithmetic.ScaledPoisson
 
 namespace OAI
 

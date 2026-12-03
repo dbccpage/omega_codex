@@ -4,9 +4,9 @@ import Mathlib.Algebra.Polynomial.Taylor
 import Mathlib.Data.Fintype.Option
 import Mathlib.RingTheory.Polynomial.HilbertPoly
 import Mathlib.Tactic
-import number_theory.siegel_zeros.local_algebra.ColonSeriesTelescope
-import number_theory.siegel_zeros.local_algebra.RegularSequenceSeries
-import number_theory.siegel_zeros.local_algebra.StabilizedColonPowers
+import NumberTheory.SiegelZeros.LocalAlgebra.ColonSeriesTelescope
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularSequenceSeries
+import NumberTheory.SiegelZeros.LocalAlgebra.StabilizedColonPowers
 
 namespace OAI
 

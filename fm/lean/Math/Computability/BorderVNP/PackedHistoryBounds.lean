@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedProfiles
+import Computability.BorderVNP.PackedProfiles
 
 /-! # Resource bounds along a selected profile history
 

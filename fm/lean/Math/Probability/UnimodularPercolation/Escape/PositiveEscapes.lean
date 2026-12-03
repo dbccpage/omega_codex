@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.escape.CollisionTails
+import Probability.UnimodularPercolation.Escape.CollisionTails
 
 namespace OAI
 

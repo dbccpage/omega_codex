@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockEdges
-import mathematical_physics.continuum_coulomb.quantum.QuantumGroundComparison
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockEdges
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGroundComparison
 
 namespace OAI
 

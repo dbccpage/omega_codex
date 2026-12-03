@@ -1,9 +1,9 @@
-import computability.perfect_completeness.machines.AcceptanceStage
-import computability.perfect_completeness.machines.CellsTokensAlignmentLemmas
-import computability.perfect_completeness.machines.CircuitFinish
-import computability.perfect_completeness.machines.InitializationStageLemmas
-import computability.perfect_completeness.machines.ProducerBootstrapLemmas
-import computability.perfect_completeness.machines.VerifierFront
+import Computability.PerfectCompleteness.Machines.AcceptanceStage
+import Computability.PerfectCompleteness.Machines.CellsTokensAlignmentLemmas
+import Computability.PerfectCompleteness.Machines.CircuitFinish
+import Computability.PerfectCompleteness.Machines.InitializationStageLemmas
+import Computability.PerfectCompleteness.Machines.ProducerBootstrapLemmas
+import Computability.PerfectCompleteness.Machines.VerifierFront
 
 namespace OAI
 

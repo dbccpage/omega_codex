@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_ricci.FiniteCofactorPatch
-import geometry.prescribed_ricci.FixedCofactorStep
-import geometry.prescribed_potential.GlobalSmooth
-import geometry.prescribed_potential.NonlinearSobolevGain
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
+import Geometry.PrescribedRicci.FiniteCofactorPatch
+import Geometry.PrescribedRicci.FixedCofactorStep
+import Geometry.PrescribedPotential.GlobalSmooth
+import Geometry.PrescribedPotential.NonlinearSobolevGain
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
 
 namespace OAI
 

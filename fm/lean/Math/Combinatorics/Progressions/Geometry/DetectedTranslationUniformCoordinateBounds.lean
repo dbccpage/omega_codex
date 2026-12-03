@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.DetectedTranslationLogProjectionHeight
-import combinatorics.progressions.polynomial.DetectedTranslationPhaseBudget
-import combinatorics.progressions.polynomial.DetectedTranslationPhaseDegree
+import Combinatorics.Progressions.Linear.DetectedTranslationLogProjectionHeight
+import Combinatorics.Progressions.Polynomial.DetectedTranslationPhaseBudget
+import Combinatorics.Progressions.Polynomial.DetectedTranslationPhaseDegree
 
 namespace OAI
 

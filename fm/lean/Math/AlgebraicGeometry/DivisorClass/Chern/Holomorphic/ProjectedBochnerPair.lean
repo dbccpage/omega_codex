@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.WeakMatrix
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiTestEnergy
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.WeakMatrix
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiTestEnergy
 
 /-! # Projected Bochner Pair -/
 

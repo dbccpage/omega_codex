@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NormalRepresentationRange
+import Analysis.KadisonKastler.NormalRepresentationRange
 
 namespace OAI
 

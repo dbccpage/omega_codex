@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.UniformReciprocal
+import MathematicalPhysics.ContinuumCoulomb.Reduction.UniformReciprocal
 
 namespace OAI
 

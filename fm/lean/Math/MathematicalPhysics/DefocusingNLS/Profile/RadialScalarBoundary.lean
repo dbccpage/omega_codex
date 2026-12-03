@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialGreenBoundary
-import mathematical_physics.defocusing_nls.profile.RadialTransportBoundary
-import mathematical_physics.defocusing_nls.profile.RadialSpectralTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTransportBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralTesting
 
 namespace OAI
 

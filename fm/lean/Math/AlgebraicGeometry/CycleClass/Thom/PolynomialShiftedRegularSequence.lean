@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.PolynomialRegularSequence
+import AlgebraicGeometry.CycleClass.Thom.PolynomialRegularSequence
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Polynomial Shifted Regular Sequence -/

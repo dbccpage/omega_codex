@@ -1,14 +1,14 @@
 import Mathlib.Algebra.BigOperators.Field
-import computability.unique_games.decoding.AdviceFibersLemmas
-import computability.unique_games.decoding.DimensionSelection
-import computability.unique_games.decoding.MatrixCoordinates
-import computability.unique_games.decoding.PrivateStrategyLemmas
-import computability.unique_games.decoding.SparseLawLemmas
-import computability.unique_games.decoding.TableKeysGame
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridEnergyLemmas
-import computability.unique_games.inverse.RowErasureMatrixLemmas
-import computability.unique_games.reduction.ActualSourceLemmas
+import Computability.UniqueGames.Decoding.AdviceFibersLemmas
+import Computability.UniqueGames.Decoding.DimensionSelection
+import Computability.UniqueGames.Decoding.MatrixCoordinates
+import Computability.UniqueGames.Decoding.PrivateStrategyLemmas
+import Computability.UniqueGames.Decoding.SparseLawLemmas
+import Computability.UniqueGames.Decoding.TableKeysGame
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridEnergyLemmas
+import Computability.UniqueGames.Inverse.RowErasureMatrixLemmas
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
 
 namespace OAI
 

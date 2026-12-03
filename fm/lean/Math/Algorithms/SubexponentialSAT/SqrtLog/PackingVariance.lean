@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.TypeDistribution
-import algorithms.subexponential_sat.SubexpBlockPacking
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.TypeDistribution
+import Algorithms.SubexponentialSAT.SubexpBlockPacking
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleCreationEstimates
+import RepresentationTheory.VertexAlgebra.ModuleCreationEstimates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.selection.SplitCoordinateClosedPoint
+import NumberTheory.SiegelZeros.Selection.SplitCoordinateClosedPoint
 
 namespace OAI
 

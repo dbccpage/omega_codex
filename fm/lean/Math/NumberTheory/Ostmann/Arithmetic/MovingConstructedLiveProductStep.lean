@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingDerivedLiveProductStep
-import number_theory.ostmann.arithmetic.MovingCompensationFrequency
-import number_theory.ostmann.arithmetic.MovingAmplitudeNext
-import number_theory.ostmann.arithmetic.MovingRecursiveTemplateCaps
-import number_theory.ostmann.arithmetic.MovingOriginalLeafMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingDerivedLiveProductStep
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationFrequency
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeNext
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveTemplateCaps
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalLeafMultiplier
 
 namespace OAI
 

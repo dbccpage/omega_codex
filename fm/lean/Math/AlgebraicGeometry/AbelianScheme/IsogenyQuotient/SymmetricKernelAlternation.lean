@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricFrameDiagonal
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleIntrinsicKernelPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricFrameDiagonal
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleIntrinsicKernelPairing
 
 /-! # Symmetric Kernel Alternation -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticLogKernel
+import NumberTheory.Ostmann.Quadratic.QuadraticLogKernel
 
 namespace OAI
 

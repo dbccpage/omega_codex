@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ChainSuccessor
+import GroupTheory.PolycyclicRecognition.Analysis.ChainSuccessor
 import Mathlib.Algebra.Homology.HomotopyCofiber
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

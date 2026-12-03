@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bilinear.EuclideanCoordinates
-import number_theory.arithmetic_groups.lattices.bracket.UnitAction
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.EuclideanCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.UnitAction
 
 /-! # Diagonal Coordinates -/
 

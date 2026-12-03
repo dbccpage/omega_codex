@@ -1,6 +1,6 @@
-import probability.localization.Rewards
-import probability.localization.CountableIntegrals
-import probability.localization.EntropyChain
+import Probability.Localization.Rewards
+import Probability.Localization.CountableIntegrals
+import Probability.Localization.EntropyChain
 
 namespace OAI
 

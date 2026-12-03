@@ -1,5 +1,5 @@
-import hierarchy.DescentTenHopRoster
-import hierarchy.DescentOldHostBall
+import Hierarchy.DescentTenHopRoster
+import Hierarchy.DescentOldHostBall
 
 namespace OAI
 /-! # Identification of the reached physical roster with the named old ten-hop venue set -/

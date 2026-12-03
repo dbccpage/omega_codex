@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompactExternalAcyclicEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldEulerFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.TensorAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompactExternalAcyclicEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldEulerFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.TensorAmpleness
 
 /-! # External Positive Euler -/
 

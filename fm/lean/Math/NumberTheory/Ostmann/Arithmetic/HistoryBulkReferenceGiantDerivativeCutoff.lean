@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceGiantDerivative
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceGiantDerivativeCutoffExponent
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceGiantDerivative
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceGiantDerivativeCutoffExponent
 
 namespace OAI
 

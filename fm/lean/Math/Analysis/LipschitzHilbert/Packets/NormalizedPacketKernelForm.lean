@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.NormalizedPacketLattice
-import analysis.lipschitz_hilbert.packets.PacketDataKernelForm
+import Analysis.LipschitzHilbert.Packets.NormalizedPacketLattice
+import Analysis.LipschitzHilbert.Packets.PacketDataKernelForm
 
 namespace OAI
 

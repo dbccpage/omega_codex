@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalInputRegions
-import three_flat.ram.PhysicalTraceRows
-import three_flat.ram.PhysicalPinsInput
-import three_flat.ram.PackedTraceImage
+import ThreeFlat.RAM.PhysicalInputRegions
+import ThreeFlat.RAM.PhysicalTraceRows
+import ThreeFlat.RAM.PhysicalPinsInput
+import ThreeFlat.RAM.PackedTraceImage
 
 namespace OAI
 /-! # Data, external tape, and destination image of the physical evaluator -/

@@ -1,4 +1,4 @@
-import number_theory.power_free.MediumDegree
+import NumberTheory.PowerFree.MediumDegree
 
 namespace OAI
 

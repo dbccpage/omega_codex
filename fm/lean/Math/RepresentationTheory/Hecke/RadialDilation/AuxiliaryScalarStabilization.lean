@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.AuxiliaryScalarMatrix
-import representation_theory.hecke.radial_dilation.AuxiliaryStabilization
+import RepresentationTheory.Hecke.RadialDilation.AuxiliaryScalarMatrix
+import RepresentationTheory.Hecke.RadialDilation.AuxiliaryStabilization
 
 /-! # Auxiliary Scalar Stabilization -/
 

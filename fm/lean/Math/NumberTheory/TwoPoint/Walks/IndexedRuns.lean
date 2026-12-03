@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.RunTransitionPaths
-import number_theory.two_point.bounds.CompressedRuns
-import number_theory.two_point.bounds.RunPartitionProperties
+import NumberTheory.TwoPoint.Bounds.RunTransitionPaths
+import NumberTheory.TwoPoint.Bounds.CompressedRuns
+import NumberTheory.TwoPoint.Bounds.RunPartitionProperties
 import Mathlib.Data.List.Range
 
 namespace OAI

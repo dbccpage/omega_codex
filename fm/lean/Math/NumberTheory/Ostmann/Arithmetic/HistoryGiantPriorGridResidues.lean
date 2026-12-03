@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridBasic
-import number_theory.ostmann.arithmetic.HistorySignedResiduesLift
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesLift
 
 namespace OAI
 

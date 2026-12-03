@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedCommonPointwise
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonPointwise
 
 namespace OAI
 

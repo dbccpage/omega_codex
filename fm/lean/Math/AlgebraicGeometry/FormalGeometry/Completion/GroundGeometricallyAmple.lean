@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.GroundSymmetricSection
-import algebraic_geometry.formal_geometry.completion.geometric.LineBundleInvariance
-import algebraic_geometry.formal_geometry.completion.GeneratedAmpleBundle
+import AlgebraicGeometry.FormalGeometry.Completion.GroundSymmetricSection
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.LineBundleInvariance
+import AlgebraicGeometry.FormalGeometry.Completion.GeneratedAmpleBundle
 
 /-! # Ground Geometrically Ample -/
 

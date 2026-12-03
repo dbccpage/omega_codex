@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.IntegralTraceTangentSpan
-import number_theory.quaternion.arithmetic.ScalarExtensionProduct
-import number_theory.quaternion.arithmetic.RegularMatrixEmbedding
+import NumberTheory.Quaternion.Arithmetic.IntegralTraceTangentSpan
+import NumberTheory.Quaternion.Arithmetic.ScalarExtensionProduct
+import NumberTheory.Quaternion.Arithmetic.RegularMatrixEmbedding
 
 /-! # Trace Tangents Descent -/
 

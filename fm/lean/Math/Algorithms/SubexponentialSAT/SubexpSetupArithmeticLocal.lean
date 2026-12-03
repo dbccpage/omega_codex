@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SparsificationThresholdProgram
-import algorithms.subexponential_sat.SparsificationBudgetProgram
-import algorithms.subexponential_sat.SubexpIncidenceGuardProgram
-import algorithms.subexponential_sat.SubexpPrimeSelectRuntime
-import algorithms.subexponential_sat.SubexpFieldParameterProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SparsificationThresholdProgram
+import Algorithms.SubexponentialSAT.SparsificationBudgetProgram
+import Algorithms.SubexponentialSAT.SubexpIncidenceGuardProgram
+import Algorithms.SubexponentialSAT.SubexpPrimeSelectRuntime
+import Algorithms.SubexponentialSAT.SubexpFieldParameterProgram
 
 namespace OAI.Algorithms
 

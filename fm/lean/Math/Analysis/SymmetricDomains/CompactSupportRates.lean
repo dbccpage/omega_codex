@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.WeightedTaylorUniformlyCompact
-import analysis.symmetric_domains.FiniteUnion
+import Analysis.SymmetricDomains.WeightedTaylorUniformlyCompact
+import Analysis.SymmetricDomains.FiniteUnion
 
 namespace OAI
 

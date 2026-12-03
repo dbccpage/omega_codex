@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RoughCollisionMass
+import NumberTheory.TotientAsymptotic.RoughCollisionMass
 
 namespace OAI
 

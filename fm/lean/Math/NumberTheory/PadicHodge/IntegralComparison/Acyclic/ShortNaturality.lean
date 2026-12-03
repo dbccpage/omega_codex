@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.HomologyNaturality
-import number_theory.padic_hodge.integral_comparison.acyclic.ShiftNaturality
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.HomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ShiftNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
 
 /-! # Short Naturality -/
 

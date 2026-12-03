@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.convexity.EndpointLowerJet
-import analysis.biholder_transport.calculus.FiberJet
-import analysis.biholder_transport.cost_geometry.BranchJetSecond
+import Analysis.BiholderTransport.Convexity.EndpointLowerJet
+import Analysis.BiholderTransport.Calculus.FiberJet
+import Analysis.BiholderTransport.CostGeometry.BranchJetSecond
 
 namespace OAI
 

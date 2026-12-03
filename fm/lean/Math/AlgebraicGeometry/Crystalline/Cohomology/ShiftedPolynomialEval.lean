@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.ShiftedPolynomialDP
+import AlgebraicGeometry.Crystalline.Cohomology.ShiftedPolynomialDP
 
 /-! # Shifted Polynomial Eval -/
 

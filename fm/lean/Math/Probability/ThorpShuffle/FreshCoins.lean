@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.WalshFlow
+import Probability.ThorpShuffle.WalshFlow
 
 namespace OAI
 

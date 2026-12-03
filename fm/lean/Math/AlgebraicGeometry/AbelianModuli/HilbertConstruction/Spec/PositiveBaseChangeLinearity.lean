@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.ModelBaseChangeLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.CoefficientCechComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoverCechAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.ModelBaseChangeLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.CoefficientCechComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoverCechAcyclicity
 
 /-! # Positive Base Change Linearity -/
 

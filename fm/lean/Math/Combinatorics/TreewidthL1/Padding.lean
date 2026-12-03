@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.Annulus
+import Combinatorics.TreewidthL1.Annulus
 
 namespace OAI
 

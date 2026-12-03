@@ -1,4 +1,4 @@
-import geometry.translative_covering.PeriodicEquality
+import Geometry.TranslativeCovering.PeriodicEquality
 
 namespace OAI
 

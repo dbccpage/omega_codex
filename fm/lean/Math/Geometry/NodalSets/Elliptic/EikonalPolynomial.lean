@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.JetCoefficient
+import Geometry.NodalSets.Coefficients.JetCoefficient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorGraph
+import Computability.VPVNP.RAMProcessorGraph
 
 /-!
 # Runs to graph exits and to literal rejecting rows

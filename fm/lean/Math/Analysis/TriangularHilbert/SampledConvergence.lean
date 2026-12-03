@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.RationalSup
+import Analysis.TriangularHilbert.RationalSup
 
 namespace OAI
 

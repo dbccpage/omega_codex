@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.BooleanCanonicalLogBudget
-import combinatorics.progressions.dynamics.JointBooleanWeightBudget
+import Combinatorics.Progressions.Dynamics.BooleanCanonicalLogBudget
+import Combinatorics.Progressions.Dynamics.JointBooleanWeightBudget
 
 namespace OAI
 

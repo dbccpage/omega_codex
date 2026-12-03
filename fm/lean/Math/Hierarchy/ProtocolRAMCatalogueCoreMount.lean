@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalogueMount
-import hierarchy.ProtocolRAMCatalogueAlignment
-import hierarchy.ProtocolRAMCatalogueRows
-import hierarchy.ProtocolRAMPaidWidthCore
-import hierarchy.ProtocolRAMReserveUse
+import Hierarchy.ProtocolRAMCatalogueMount
+import Hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.ProtocolRAMCatalogueRows
+import Hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMReserveUse
 
 namespace OAI
 /-! # The permanent and purchased edges of the physical catalogue -/

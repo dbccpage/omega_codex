@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.Model
+import Probability.BinarySweep.Model
 
 namespace OAI
 

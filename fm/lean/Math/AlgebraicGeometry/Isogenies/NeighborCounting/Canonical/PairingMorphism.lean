@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityPolarizationNaturality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.RelativePairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityPolarizationNaturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.RelativePairing
 
 /-! # Pairing Morphism -/
 

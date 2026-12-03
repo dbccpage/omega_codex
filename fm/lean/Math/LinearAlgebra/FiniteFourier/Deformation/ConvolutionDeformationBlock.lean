@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationSplit
-import linear_algebra.finite_fourier.deformation.ConvolutionQuadraticIso
-import linear_algebra.finite_fourier.deformation.ConvolutionBinomialIso
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationSplit
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionQuadraticIso
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionBinomialIso
 import Mathlib.RingTheory.PiTensorProduct
 import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Basis

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackAugmentation
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameSheafResolution
 
 /-! # Pullback Sheaf Transport -/
 

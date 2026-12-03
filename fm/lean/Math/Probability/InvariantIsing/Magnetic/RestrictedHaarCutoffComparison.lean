@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedPhysicalCutoffComparison
-import probability.invariant_ising.magnetic.RestrictedPhysicalCavityHaar
-import probability.invariant_ising.cavity.CavityOrientedProjectors
-import probability.invariant_ising.magnetic.RestrictedGeometricMean
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalCutoffComparison
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalCavityHaar
+import Probability.InvariantIsing.Cavity.CavityOrientedProjectors
+import Probability.InvariantIsing.Magnetic.RestrictedGeometricMean
 
 namespace OAI
 

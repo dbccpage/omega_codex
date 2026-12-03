@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateEdgeCounter
-import hierarchy.ProtocolRAMStaticPorts
+import Hierarchy.DescentPrivateEdgeCounter
+import Hierarchy.ProtocolRAMStaticPorts
 
 namespace OAI
 /-! # Native exponent from accumulated private bits and the count of occupied private words -/

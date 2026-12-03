@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.TailGrowth
+import Probability.Ballisticity.Walk.TailGrowth
 
 namespace OAI
 

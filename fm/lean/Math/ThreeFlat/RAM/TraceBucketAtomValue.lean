@@ -1,7 +1,7 @@
-import three_flat.ram.TraceBucketOriginalArgs
-import three_flat.ram.TraceBucketComparisonArgs
-import three_flat.ram.TraceBucketEndArgs
-import three_flat.ram.TraceBucketFieldFits
+import ThreeFlat.RAM.TraceBucketOriginalArgs
+import ThreeFlat.RAM.TraceBucketComparisonArgs
+import ThreeFlat.RAM.TraceBucketEndArgs
+import ThreeFlat.RAM.TraceBucketFieldFits
 
 namespace OAI
 /-! # Value of the native original-atom metadata procedure -/

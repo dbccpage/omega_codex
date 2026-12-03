@@ -1,4 +1,4 @@
-import geometry.rcd.transport.LocalMidpointDensityComparison
+import Geometry.RCD.Transport.LocalMidpointDensityComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
-import analysis.differential_forms.manifold.PurePullback
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Cycle Forms -/
 

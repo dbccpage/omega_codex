@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.Tail
+import Dynamics.MultipleMixing.Tail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.JacobianCalculus
+import Geometry.NodalSets.Elliptic.JacobianCalculus
 
 namespace OAI
 

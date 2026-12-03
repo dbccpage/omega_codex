@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationChosenMasks
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationChosenMasks
 
 namespace OAI
 

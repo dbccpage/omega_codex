@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.ExpanderTableWords
-import combinatorics.independent_sets.machines.MachineExpanderRowProgram
+import Combinatorics.IndependentSets.Expansion.ExpanderTableWords
+import Combinatorics.IndependentSets.Machines.MachineExpanderRowProgram
 
 namespace OAI
 

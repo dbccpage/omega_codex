@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FiniteSectorPartition
-import group_theory.simple_amenable.polygon_geometry.SectorOffsetCoherence
-import group_theory.simple_amenable.polygon_geometry.TangentChartTemplates
-import group_theory.simple_amenable.polygon_geometry.ControlledPatching
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteSectorPartition
+import GroupTheory.SimpleAmenable.PolygonGeometry.SectorOffsetCoherence
+import GroupTheory.SimpleAmenable.PolygonGeometry.TangentChartTemplates
+import GroupTheory.SimpleAmenable.PolygonGeometry.ControlledPatching
 
 namespace OAI
 

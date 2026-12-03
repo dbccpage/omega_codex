@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingEnergyScaling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEnergyScaling
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

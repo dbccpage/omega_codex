@@ -1,6 +1,6 @@
-import group_theory.thompson.DyadicImages
-import group_theory.thompson.IntervalCharts
-import group_theory.thompson.StandardF
+import GroupTheory.Thompson.DyadicImages
+import GroupTheory.Thompson.IntervalCharts
+import GroupTheory.Thompson.StandardF
 
 namespace OAI
 

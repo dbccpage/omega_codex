@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.Gluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.Gluing
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Finite Type -/

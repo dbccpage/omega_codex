@@ -1,4 +1,4 @@
-import number_theory.catalan.arithmetic.OddPrimeEvenStartingZero
+import NumberTheory.Catalan.Arithmetic.OddPrimeEvenStartingZero
 
 namespace OAI
 

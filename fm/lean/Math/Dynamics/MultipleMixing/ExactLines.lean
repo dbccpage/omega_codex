@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.Tensors
+import Dynamics.MultipleMixing.Tensors
 
 namespace OAI
 

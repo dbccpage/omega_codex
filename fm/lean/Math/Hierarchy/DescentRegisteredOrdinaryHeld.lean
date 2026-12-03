@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryExecution
-import hierarchy.DescentRegisteredOrdinaryVenueRoom
+import Hierarchy.DescentRegisteredOrdinaryExecution
+import Hierarchy.DescentRegisteredOrdinaryVenueRoom
 
 namespace OAI
 /-! # Carry the measured ordinary venue and actual host count through the registered date -/

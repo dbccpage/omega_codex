@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CollisionStreamProgram
-import algorithms.subexponential_sat.SubexpScalarCellRead
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.ListRegisterProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CollisionStreamProgram
+import Algorithms.SubexponentialSAT.SubexpScalarCellRead
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.ListRegisterProgram
 
 namespace OAI.Algorithms
 

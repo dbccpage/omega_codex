@@ -1,6 +1,6 @@
-import computability.vpvnp.SpectralSectorMap
-import computability.vpvnp.SpectralSectorSeminorm
-import computability.vpvnp.SpectralSectorQuadratic
+import Computability.VPVNP.SpectralSectorMap
+import Computability.VPVNP.SpectralSectorSeminorm
+import Computability.VPVNP.SpectralSectorQuadratic
 
 /-!
 # Euclidean coordinates on a spectral sector

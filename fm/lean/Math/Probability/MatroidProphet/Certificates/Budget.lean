@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
-import probability.matroid_prophet.FiniteBits
+import Probability.MatroidProphet.FiniteBits
 
 namespace OAI
 

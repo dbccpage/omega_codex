@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.CodeRealBandTagNull
-import analysis.circle_domains.rigidity.CodeFreeTrace
-import analysis.circle_domains.rigidity.TraceBandLevel
+import Analysis.CircleDomains.Probability.CodeRealBandTagNull
+import Analysis.CircleDomains.Rigidity.CodeFreeTrace
+import Analysis.CircleDomains.Rigidity.TraceBandLevel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredReturnProgram
-import hierarchy.DescentNamedPurchasedOrdinaryBooks
+import Hierarchy.DescentRegisteredReturnProgram
+import Hierarchy.DescentNamedPurchasedOrdinaryBooks
 
 namespace OAI
 /-! # Public funded and returned native instructions at the actual ordinary cut -/

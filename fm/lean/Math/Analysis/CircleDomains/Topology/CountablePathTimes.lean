@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.AffinePathTime
+import Analysis.CircleDomains.Topology.AffinePathTime
 import Mathlib.Topology.LocallyFinite
 import Mathlib.Analysis.SpecificLimits.Basic
 

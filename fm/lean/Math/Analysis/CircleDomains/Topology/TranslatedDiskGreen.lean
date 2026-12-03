@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RoundDiskGreenProof
+import Analysis.CircleDomains.Topology.RoundDiskGreenProof
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Group.Integral
 

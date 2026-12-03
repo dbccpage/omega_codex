@@ -1,9 +1,9 @@
-import analysis.mutually_unbiased.gram_entries.Block1Data
-import analysis.mutually_unbiased.gram_functions.Block1
-import analysis.mutually_unbiased.gram_rows.Block40
-import analysis.mutually_unbiased.gram_rows.Block41
-import analysis.mutually_unbiased.gram_rows.Block42
-import analysis.mutually_unbiased.gram_rows.Block43
+import Analysis.MutuallyUnbiased.GramEntries.Block1Data
+import Analysis.MutuallyUnbiased.GramFunctions.Block1
+import Analysis.MutuallyUnbiased.GramRows.Block40
+import Analysis.MutuallyUnbiased.GramRows.Block41
+import Analysis.MutuallyUnbiased.GramRows.Block42
+import Analysis.MutuallyUnbiased.GramRows.Block43
 
 namespace OAI
 

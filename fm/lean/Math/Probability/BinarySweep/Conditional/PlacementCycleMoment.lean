@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.conditional.AugmentedBlock
-import probability.binary_sweep.matrix_bounds.HilbertBlockTrace
+import Probability.BinarySweep.Conditional.AugmentedBlock
+import Probability.BinarySweep.MatrixBounds.HilbertBlockTrace
 
 namespace OAI
 

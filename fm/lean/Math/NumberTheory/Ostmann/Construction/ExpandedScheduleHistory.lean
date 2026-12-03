@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduleAtomSystem
+import NumberTheory.Ostmann.Construction.ScheduleAtomSystem
 
 namespace OAI
 

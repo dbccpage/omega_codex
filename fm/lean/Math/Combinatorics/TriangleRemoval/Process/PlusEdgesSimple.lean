@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.BirthGraph
-import combinatorics.triangle_removal.embeddings.EmptyRootInjection
-import combinatorics.triangle_removal.process.BornEdges
+import Combinatorics.TriangleRemoval.Embeddings.BirthGraph
+import Combinatorics.TriangleRemoval.Embeddings.EmptyRootInjection
+import Combinatorics.TriangleRemoval.Process.BornEdges
 
 namespace OAI
 

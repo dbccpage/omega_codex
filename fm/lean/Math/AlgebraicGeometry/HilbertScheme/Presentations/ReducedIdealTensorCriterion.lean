@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.FlatnessCriterion
-import algebraic_geometry.hilbert_scheme.presentations.flat.ReductionTensorInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FlatnessCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ReductionTensorInjectivity
 
 /-! # Reduced Ideal Tensor Criterion -/
 

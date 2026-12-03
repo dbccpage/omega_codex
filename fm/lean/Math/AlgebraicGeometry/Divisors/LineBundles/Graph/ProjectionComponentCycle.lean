@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponentPoint
-import algebraic_geometry.divisors.line_bundles.ClopenFiberCyclePullback
-import algebraic_geometry.divisors.line_bundles.smooth.FiberReduced
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponentPoint
+import AlgebraicGeometry.Divisors.LineBundles.ClopenFiberCyclePullback
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.FiberReduced
 
 /-! # Projection Component Cycle -/
 

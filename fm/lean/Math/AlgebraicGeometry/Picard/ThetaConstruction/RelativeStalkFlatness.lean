@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.RelativeStalkParameters
-import algebraic_geometry.picard.theta_construction.RelativeStandardFlatness
-import representation_theory.theta.geometric.StalkChartProjection
-import representation_theory.theta.geometric.FlatSourceLocalizations
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeStalkParameters
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeStandardFlatness
+import RepresentationTheory.Theta.Geometric.StalkChartProjection
+import RepresentationTheory.Theta.Geometric.FlatSourceLocalizations
 
 /-! # Relative Stalk Flatness -/
 

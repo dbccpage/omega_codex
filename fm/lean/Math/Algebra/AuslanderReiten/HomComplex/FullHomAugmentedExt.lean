@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.PositiveFullHomProducts
+import Algebra.AuslanderReiten.HomComplex.PositiveFullHomProducts
 
 namespace OAI
 

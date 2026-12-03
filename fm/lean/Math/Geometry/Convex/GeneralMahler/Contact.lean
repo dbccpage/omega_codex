@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.CovHerm
-import geometry.convex.general_mahler.Qprimitive
-import geometry.convex.general_mahler.Indicator
+import Geometry.Convex.GeneralMahler.CovHerm
+import Geometry.Convex.GeneralMahler.Qprimitive
+import Geometry.Convex.GeneralMahler.Indicator
 
 namespace OAI
 /-! Layer covariances and scalar contact term. -/

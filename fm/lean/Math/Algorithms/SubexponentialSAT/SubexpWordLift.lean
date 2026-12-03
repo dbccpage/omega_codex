@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPreparedQuartic
-import algorithms.subexponential_sat.SubexpFieldNodes
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPreparedQuartic
+import Algorithms.SubexponentialSAT.SubexpFieldNodes
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.RationalModelCoordinates
-import combinatorics.progressions.polynomial.RefilteredPolynomialProjection
+import Combinatorics.Progressions.Geometry.RationalModelCoordinates
+import Combinatorics.Progressions.Polynomial.RefilteredPolynomialProjection
 
 namespace OAI
 

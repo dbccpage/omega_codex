@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.DisjointCoverModuleProjective
-import number_theory.padic_hodge.integral_comparison.EtaleGeometricObjectCovering
-import number_theory.padic_hodge.integral_comparison.Cohomology
-import number_theory.padic_hodge.period_invariants.EtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.DisjointCoverModuleProjective
+import NumberTheory.PadicHodge.IntegralComparison.EtaleGeometricObjectCovering
+import NumberTheory.PadicHodge.IntegralComparison.Cohomology
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleDegreeZero
 import Mathlib.AlgebraicGeometry.Limits
 
 /-! # Point Coproduct -/

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteDimensionHomology
-import group_theory.polycyclic_recognition.analysis.NormalInductionSupport
-import group_theory.polycyclic_recognition.algebra.SubgroupShapiro
-import group_theory.polycyclic_recognition.finiteness.PoincareTopHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteDimensionHomology
+import GroupTheory.PolycyclicRecognition.Analysis.NormalInductionSupport
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupShapiro
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareTopHomology
 
 namespace OAI
 

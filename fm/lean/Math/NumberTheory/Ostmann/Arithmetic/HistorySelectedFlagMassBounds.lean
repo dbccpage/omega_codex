@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedFlagMassBoundsCounts
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedFlagMassBoundsCounts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeRationalWeight
-import combinatorics.matching_count.algorithm.TreeObservables
+import Combinatorics.MatchingCount.Machines.TreeRationalWeight
+import Combinatorics.MatchingCount.Algorithm.TreeObservables
 
 namespace OAI
 

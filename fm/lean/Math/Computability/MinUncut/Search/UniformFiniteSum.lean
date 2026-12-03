@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformAlgebra
+import Computability.MinUncut.Estimates.UniformAlgebra
 
 namespace OAI
 

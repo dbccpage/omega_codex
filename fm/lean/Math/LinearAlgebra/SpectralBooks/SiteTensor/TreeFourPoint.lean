@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FinitePlaneCriterion
-import linear_algebra.spectral_books.site_tensor.TreeWirePacket
+import LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+import LinearAlgebra.SpectralBooks.SiteTensor.TreeWirePacket
 
 /-! # The four-point condition for finite wire prices
 

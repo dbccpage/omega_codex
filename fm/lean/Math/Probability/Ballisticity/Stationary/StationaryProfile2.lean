@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.MarkedObservables
+import Probability.Ballisticity.Estimates.MarkedObservables
 
 namespace OAI
 

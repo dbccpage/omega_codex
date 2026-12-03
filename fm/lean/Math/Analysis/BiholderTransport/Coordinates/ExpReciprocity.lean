@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.NormalLogMixed
-import analysis.biholder_transport.coordinates.LocalInverseCalculus
-import analysis.biholder_transport.regularity.ReciprocalInverses
+import Analysis.BiholderTransport.Coordinates.NormalLogMixed
+import Analysis.BiholderTransport.Coordinates.LocalInverseCalculus
+import Analysis.BiholderTransport.Regularity.ReciprocalInverses
 
 namespace OAI
 

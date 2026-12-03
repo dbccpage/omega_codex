@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassScalarOn
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassKernel
-import algebraic_geometry.abelian_moduli.reference_family.StructureComplexScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassScalarOn
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureComplexScalars
 
 /-! # Class Scalar Compatibility -/
 

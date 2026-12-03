@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMBoughtCatalogue
 
 namespace OAI
 /-! # Public directory cells used to label chronological acquired edges -/

@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.ostmann.arithmetic.HistorySignedDecodeRebuild
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeRebuild
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorBasic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SourceRangeSeparationBasic
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationBasic
 
 namespace OAI
 

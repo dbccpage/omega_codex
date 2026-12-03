@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedExternalAverage
+import NumberTheory.Ostmann.Characters.MixedExternalAverage
 
 namespace OAI
 

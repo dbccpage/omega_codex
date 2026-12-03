@@ -1,6 +1,6 @@
-import computability.depth_three.TapeHashStep
-import computability.depth_three.TapeForLoop
-import computability.depth_three.LanguageBitHashUpdates
+import Computability.DepthThree.TapeHashStep
+import Computability.DepthThree.TapeForLoop
+import Computability.DepthThree.LanguageBitHashUpdates
 
 namespace OAI
 

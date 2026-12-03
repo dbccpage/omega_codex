@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.PosteriorField
-import probability.free_ising.posterior.NormalizedPosteriorLimit
+import Probability.FreeIsing.Brownian.PosteriorField
+import Probability.FreeIsing.Posterior.NormalizedPosteriorLimit
 
 namespace OAI
 

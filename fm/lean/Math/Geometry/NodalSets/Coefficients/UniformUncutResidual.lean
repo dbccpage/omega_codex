@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.UniformResidualCore
+import Geometry.NodalSets.Coefficients.UniformResidualCore
 
 namespace OAI
 

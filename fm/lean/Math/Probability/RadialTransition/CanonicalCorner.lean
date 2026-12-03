@@ -1,4 +1,4 @@
-import probability.radial_transition.PackingLimit
+import Probability.RadialTransition.PackingLimit
 
 namespace OAI
 

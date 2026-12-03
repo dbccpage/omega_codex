@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedDilation
-import computability.near_square_root.SynchronizedPaddedSymbol
-import computability.near_square_root.SynchronizedRestoreCircuit
+import Computability.NearSquareRoot.SynchronizedDilation
+import Computability.NearSquareRoot.SynchronizedPaddedSymbol
+import Computability.NearSquareRoot.SynchronizedRestoreCircuit
 
 /-! # A short Fourier transform on borrowed coordinates
 

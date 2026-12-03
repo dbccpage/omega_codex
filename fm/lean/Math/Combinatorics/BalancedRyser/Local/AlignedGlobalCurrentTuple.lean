@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalProduct
-import combinatorics.balanced_ryser.local.AlignedProjectedExposure
+import Combinatorics.BalancedRyser.Local.AlignedGlobalProduct
+import Combinatorics.BalancedRyser.Local.AlignedProjectedExposure
 
 namespace OAI
 

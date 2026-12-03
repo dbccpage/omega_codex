@@ -1,6 +1,6 @@
 import Mathlib.Data.FinEnum
-import optimization.linear_programming.price_game.LearningCells
-import optimization.linear_programming.price_game.LearningRepresentatives
+import Optimization.LinearProgramming.PriceGame.LearningCells
+import Optimization.LinearProgramming.PriceGame.LearningRepresentatives
 
 namespace OAI
 namespace Optimization

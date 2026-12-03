@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.AffineFourier
-import number_theory.ostmann.tree.MellinTransform
+import NumberTheory.Ostmann.Tree.AffineFourier
+import NumberTheory.Ostmann.Tree.MellinTransform
 
 namespace OAI
 

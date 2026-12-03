@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateCRTNative
-import computability.near_square_root.FixedCandidateCRTEffectiveSweep
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveRetain
-import computability.near_square_root.FixedCandidateArena
+import Computability.NearSquareRoot.FixedCandidateCRTNative
+import Computability.NearSquareRoot.FixedCandidateCRTEffectiveSweep
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveRetain
+import Computability.NearSquareRoot.FixedCandidateArena
 
 /-! # Effective native-CRT stream passes with arbitrary reserve estimates -/
 

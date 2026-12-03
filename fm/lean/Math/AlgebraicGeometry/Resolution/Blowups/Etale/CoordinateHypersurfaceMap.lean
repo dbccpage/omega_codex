@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.SubsetCenter
-import algebraic_geometry.resolution.blowups.coordinate.Hypersurface
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SubsetCenter
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Hypersurface
 
 /-! # Coordinate Hypersurface Map -/
 

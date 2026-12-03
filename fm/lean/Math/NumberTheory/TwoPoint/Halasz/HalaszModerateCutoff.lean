@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszUnitRepulsion
-import number_theory.two_point.halasz.HalaszDistanceCutoff
+import NumberTheory.TwoPoint.Halasz.HalaszUnitRepulsion
+import NumberTheory.TwoPoint.Halasz.HalaszDistanceCutoff
 
 namespace OAI
 

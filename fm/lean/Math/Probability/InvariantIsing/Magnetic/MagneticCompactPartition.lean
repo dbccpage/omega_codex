@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.CompactPartitionPressure
-import probability.invariant_ising.magnetic.MagneticSpectralPartition
+import Probability.InvariantIsing.Spectral.CompactPartitionPressure
+import Probability.InvariantIsing.Magnetic.MagneticSpectralPartition
 
 namespace OAI
 

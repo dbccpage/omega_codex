@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HarmonicProductDomination
-import number_theory.ostmann.arithmetic.SingleHistorySupport
+import NumberTheory.Ostmann.Construction.HarmonicProductDomination
+import NumberTheory.Ostmann.Arithmetic.SingleHistorySupport
 
 namespace OAI
 

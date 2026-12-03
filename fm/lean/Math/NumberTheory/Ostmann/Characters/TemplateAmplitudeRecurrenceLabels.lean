@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabelsBasic
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsBasic
 
 namespace OAI
 

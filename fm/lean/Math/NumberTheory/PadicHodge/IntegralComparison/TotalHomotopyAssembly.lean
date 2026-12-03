@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.TotalComponentLift
-import number_theory.padic_hodge.integral_comparison.cochain.LowerHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TotalComponentLift
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.LowerHomotopy
 
 /-! # Total Homotopy Assembly -/
 

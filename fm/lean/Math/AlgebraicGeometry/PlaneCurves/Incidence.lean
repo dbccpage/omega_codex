@@ -1,7 +1,7 @@
-import algebraic_geometry.plane_curves.ChartJets
-import algebraic_geometry.plane_curves.ChartMultiplicityBridge
-import algebraic_geometry.plane_curves.Homogenization
-import algebraic_geometry.plane_curves.UniversalReduction
+import AlgebraicGeometry.PlaneCurves.ChartJets
+import AlgebraicGeometry.PlaneCurves.ChartMultiplicityBridge
+import AlgebraicGeometry.PlaneCurves.Homogenization
+import AlgebraicGeometry.PlaneCurves.UniversalReduction
 
 namespace OAI
 

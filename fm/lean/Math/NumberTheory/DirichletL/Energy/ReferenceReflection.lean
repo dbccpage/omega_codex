@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ReferenceState
-import number_theory.dirichlet_l.moments.UniformRadialComparison
+import NumberTheory.DirichletL.Energy.ReferenceState
+import NumberTheory.DirichletL.Moments.UniformRadialComparison
 
 namespace OAI
 

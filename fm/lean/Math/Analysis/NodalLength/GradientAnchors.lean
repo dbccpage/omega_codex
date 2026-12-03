@@ -1,4 +1,4 @@
-import analysis.nodal_length.HolomorphicLength
+import Analysis.NodalLength.HolomorphicLength
 
 namespace OAI
 

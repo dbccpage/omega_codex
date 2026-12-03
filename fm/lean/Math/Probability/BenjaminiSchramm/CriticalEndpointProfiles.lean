@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.CriticalHalfspaceProfiles
-import probability.benjamini_schramm.UpwardCeilingProfile
-import probability.benjamini_schramm.FloorDownProfile
+import Probability.BenjaminiSchramm.CriticalHalfspaceProfiles
+import Probability.BenjaminiSchramm.UpwardCeilingProfile
+import Probability.BenjaminiSchramm.FloorDownProfile
 
 namespace OAI
 

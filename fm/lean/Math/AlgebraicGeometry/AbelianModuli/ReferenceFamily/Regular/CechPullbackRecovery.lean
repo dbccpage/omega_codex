@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CechFrame
-import algebraic_geometry.abelian_moduli.reference_family.regular.CocyclePullback
-import algebraic_geometry.abelian_moduli.reference_family.local.FrameIsoRecovery
-import algebraic_geometry.abelian_moduli.reference_family.pullback.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CechFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CocyclePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.FrameIsoRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.FrameCoordinates
 
 /-! # Cech Pullback Recovery -/
 

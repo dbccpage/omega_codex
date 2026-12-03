@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.Damping
+import Geometry.HarmonicGrowth.Damping
 
 namespace OAI
 

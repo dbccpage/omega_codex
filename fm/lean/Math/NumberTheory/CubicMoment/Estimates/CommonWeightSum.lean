@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealDivisorPower
-import number_theory.cubic_moment.estimates.SieveMobius
-import number_theory.cubic_moment.estimates.NormSeries
+import NumberTheory.CubicMoment.Estimates.IdealDivisorPower
+import NumberTheory.CubicMoment.Estimates.SieveMobius
+import NumberTheory.CubicMoment.Estimates.NormSeries
 
 namespace OAI
 

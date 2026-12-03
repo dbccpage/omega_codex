@@ -1,5 +1,5 @@
-import probability.gamma_passage.OriginEscapeLower
-import probability.gamma_passage.Stationarity
+import Probability.GammaPassage.OriginEscapeLower
+import Probability.GammaPassage.Stationarity
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

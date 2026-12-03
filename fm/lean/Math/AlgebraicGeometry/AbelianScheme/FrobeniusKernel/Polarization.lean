@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizationComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardGroupMap
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Action
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizationComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardGroupMap
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Action
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Polarization -/
 

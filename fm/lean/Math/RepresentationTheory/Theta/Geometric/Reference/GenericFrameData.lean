@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.reference.GenericPELFamily
-import representation_theory.theta.geometric.reference.PELFrameLattices
-import representation_theory.theta.geometric.PELFrameTransport
-import representation_theory.theta.geometric.complex.TateBase
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientConstructedPosition
+import RepresentationTheory.Theta.Geometric.Reference.GenericPELFamily
+import RepresentationTheory.Theta.Geometric.Reference.PELFrameLattices
+import RepresentationTheory.Theta.Geometric.PELFrameTransport
+import RepresentationTheory.Theta.Geometric.Complex.TateBase
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientConstructedPosition
 
 /-! # Generic Frame Data -/
 

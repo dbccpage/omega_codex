@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.NearbyMeanGrams
-import geometry.rcd.harmonic.TransformedColumns
+import Geometry.RCD.Harmonic.NearbyMeanGrams
+import Geometry.RCD.Harmonic.TransformedColumns
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.CrystallineTwistCohomology
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 import Mathlib.CategoryTheory.Sites.Equivalence
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapBijective
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ActualCommonCenter
-import number_theory.ostmann.quadratic_center.ActualWitnessProbability
+import NumberTheory.Ostmann.QuadraticCenter.ActualCommonCenter
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessProbability
 
 namespace OAI
 

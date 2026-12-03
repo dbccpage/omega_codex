@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentDatedSeedLayout
-import hierarchy.DescentSeedNativeDirectory
-import hierarchy.DescentSeedSignedRaster
-import hierarchy.DescentSeedOperandWriter
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentDatedSeedLayout
+import Hierarchy.DescentSeedNativeDirectory
+import Hierarchy.DescentSeedSignedRaster
+import Hierarchy.DescentSeedOperandWriter
 
 namespace OAI
 /-! # Fixed public initialization for the original dated host

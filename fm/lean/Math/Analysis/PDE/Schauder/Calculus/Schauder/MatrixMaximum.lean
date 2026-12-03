@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.MaximumInfinity
-import analysis.pde.schauder.calculus.schauder.Normalization
+import Analysis.PDE.Schauder.Calculus.Schauder.MaximumInfinity
+import Analysis.PDE.Schauder.Calculus.Schauder.Normalization
 
 /-! Maximum principles for genuine pointwise positive-definite matrix coefficients. -/
 

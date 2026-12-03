@@ -1,5 +1,5 @@
-import hierarchy.ProbeFabricBoard
-import hierarchy.ProbeRoutedSocketKeys
+import Hierarchy.ProbeFabricBoard
+import Hierarchy.ProbeRoutedSocketKeys
 
 namespace OAI
 /-! # Every free join of the actual routed payload strip belongs to the public permutation fabric -/

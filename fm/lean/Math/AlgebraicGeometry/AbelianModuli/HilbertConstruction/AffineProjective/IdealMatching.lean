@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.PointLifts
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.AffineCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdealOpenMatching
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.PointLifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.AffineCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdealOpenMatching
 
 /-! # Ideal Matching -/
 

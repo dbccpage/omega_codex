@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.LocalEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.BundleTrivializationSieve
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestFamilyPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.SheafMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.LocalEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.BundleTrivializationSieve
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestFamilyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.SheafMonoid
 
 /-! # Base Bundle Triviality -/
 

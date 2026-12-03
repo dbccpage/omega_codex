@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.TruncationBounds
-import analysis.pde.schauder.calculus.schauder.TailIntegral
+import Analysis.PDE.Schauder.Calculus.Schauder.TruncationBounds
+import Analysis.PDE.Schauder.Calculus.Schauder.TailIntegral
 
 /-! The weighted L¹ derivative bound for smooth far-field kernels. -/
 

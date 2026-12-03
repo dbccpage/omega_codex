@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierFunctoriality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierFunctoriality
 
 /-! # Cartier Intrinsic Representation -/
 

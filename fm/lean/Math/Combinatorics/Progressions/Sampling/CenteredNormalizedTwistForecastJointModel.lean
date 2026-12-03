@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AveragedNormalizedTwistForecastJointModel
+import Combinatorics.Progressions.Sampling.AveragedNormalizedTwistForecastJointModel
 
 namespace OAI
 

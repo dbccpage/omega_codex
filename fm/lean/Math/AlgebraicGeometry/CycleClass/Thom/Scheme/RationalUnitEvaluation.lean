@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.SectionEvaluation
-import algebraic_geometry.cycle_class.thom.RationalFunctionBoundary
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorWinding
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionEvaluation
+import AlgebraicGeometry.CycleClass.Thom.RationalFunctionBoundary
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorWinding
 
 /-! # Rational Unit Evaluation -/
 

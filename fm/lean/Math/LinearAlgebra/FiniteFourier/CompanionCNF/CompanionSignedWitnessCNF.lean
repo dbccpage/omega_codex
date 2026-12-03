@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_graph.ChoiceTable
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.ChoiceTable
 import Mathlib.Algebra.BigOperators.Group.Finset.Pi
 
 /-! # A choice table for the signed CNF verifier

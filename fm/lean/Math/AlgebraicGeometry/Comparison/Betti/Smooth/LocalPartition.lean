@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.SheafPartition
+import AlgebraicGeometry.Comparison.Betti.Smooth.SheafPartition
 
 /-! # Local Partition -/
 

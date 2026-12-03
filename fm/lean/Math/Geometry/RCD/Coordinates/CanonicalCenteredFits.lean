@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.CanonicalDyadicCenters
-import geometry.rcd.coordinates.WeightedSquaredFitCenters
-import geometry.rcd.coordinates.DyadicFitVolumeUnits
-import geometry.rcd.harmonic.DyadicRadialSummability
+import Geometry.RCD.Harmonic.CanonicalDyadicCenters
+import Geometry.RCD.Coordinates.WeightedSquaredFitCenters
+import Geometry.RCD.Coordinates.DyadicFitVolumeUnits
+import Geometry.RCD.Harmonic.DyadicRadialSummability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.RadialLocalSobolev
+import Geometry.RCD.Sobolev.RadialLocalSobolev
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.mass.RestartRandomMassTesting
+import Probability.SLE.Mass.RestartRandomMassTesting
 
 namespace OAI
 

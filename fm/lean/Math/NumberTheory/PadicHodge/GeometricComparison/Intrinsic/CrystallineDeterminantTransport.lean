@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.PeriodInvariantsPullbackAdapter
-import number_theory.padic_hodge.geometric_comparison.integral.FrobeniusAdapter
-import number_theory.padic_hodge.geometric_comparison.SemilinearCharpolyTo
+import NumberTheory.PadicHodge.GeometricComparison.PeriodInvariantsPullbackAdapter
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FrobeniusAdapter
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearCharpolyTo
 
 /-! # Crystalline Determinant Transport -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FamilyTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FamilyTransport
 
 /-! # Projector Levels -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureFlatness
 import Mathlib.Algebra.Module.FinitePresentation
 
 /-! # Valuation Closure Relations -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.JumpInteraction
-import analysis.mumford_shah.GraphFlux
+import Analysis.MumfordShah.JumpInteraction
+import Analysis.MumfordShah.GraphFlux
 
 namespace OAI
 

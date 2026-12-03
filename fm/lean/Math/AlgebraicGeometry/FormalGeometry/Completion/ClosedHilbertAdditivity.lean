@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.ClosedHilbertNumerics
-import algebraic_geometry.formal_geometry.completion.affine.PushforwardExact
-import algebraic_geometry.formal_geometry.completion.HilbertAdditivity
-import algebraic_geometry.sheaf_cohomology.projective.CoherentQuotientFiniteType
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedHilbertNumerics
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.PushforwardExact
+import AlgebraicGeometry.FormalGeometry.Completion.HilbertAdditivity
+import AlgebraicGeometry.SheafCohomology.Projective.CoherentQuotientFiniteType
 
 /-! # Closed Hilbert Additivity -/
 

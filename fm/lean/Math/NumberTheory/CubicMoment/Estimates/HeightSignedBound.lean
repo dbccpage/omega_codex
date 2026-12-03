@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightSignedMellin
-import number_theory.cubic_moment.estimates.HeightAllFrequencyMellin
+import NumberTheory.CubicMoment.Estimates.HeightSignedMellin
+import NumberTheory.CubicMoment.Estimates.HeightAllFrequencyMellin
 
 namespace OAI
 

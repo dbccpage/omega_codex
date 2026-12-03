@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitHydrodynamicChart
+import Probability.SLE.Loewner.SlitHydrodynamicChart
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Analytic
 
 namespace OAI

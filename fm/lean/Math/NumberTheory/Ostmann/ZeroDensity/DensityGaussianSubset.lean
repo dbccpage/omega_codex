@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityCharacterFamily
+import NumberTheory.Ostmann.ZeroDensity.DensityCharacterFamily
 
 namespace OAI
 

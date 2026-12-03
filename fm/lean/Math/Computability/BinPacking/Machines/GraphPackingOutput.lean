@@ -1,7 +1,7 @@
-import computability.bin_packing.arithmetic.GraphTallyMachine
-import computability.bin_packing.packing.ExtractedCover
-import computability.bin_packing.packing.ItemEnumeration
-import computability.bin_packing.packing.PackingScalarExpression
+import Computability.BinPacking.Arithmetic.GraphTallyMachine
+import Computability.BinPacking.Packing.ExtractedCover
+import Computability.BinPacking.Packing.ItemEnumeration
+import Computability.BinPacking.Packing.PackingScalarExpression
 
 namespace OAI
 

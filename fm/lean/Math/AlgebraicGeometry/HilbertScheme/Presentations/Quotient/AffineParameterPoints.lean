@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.SectionAffineLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SectionAffineLocus
 
 /-! # Affine Parameter Points -/
 

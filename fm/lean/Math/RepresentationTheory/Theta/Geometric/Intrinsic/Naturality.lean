@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.TangentScalars
-import representation_theory.theta.geometric.OpenNaturality
-import representation_theory.theta.geometric.GroupDerivative
+import RepresentationTheory.Theta.Geometric.TangentScalars
+import RepresentationTheory.Theta.Geometric.OpenNaturality
+import RepresentationTheory.Theta.Geometric.GroupDerivative
 
 /-! # Naturality -/
 

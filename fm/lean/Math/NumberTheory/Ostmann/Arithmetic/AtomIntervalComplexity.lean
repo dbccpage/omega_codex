@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.AtomIntervalRanges
+import NumberTheory.Ostmann.Arithmetic.AtomIntervalRanges
 
 namespace OAI
 

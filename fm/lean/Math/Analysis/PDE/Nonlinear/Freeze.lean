@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Freeze
+import Analysis.PDE.Schauder.Calculus.Schauder.Freeze
 
 /-! Freezing a family at one fixed coefficient, allowing a small constant offset. -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.BorderServiceHistory
+import Optimization.LinearProgramming.Geometry.BorderServiceHistory
 
 /-! Extend the running native service by one actual call at an arbitrary physical caller
 history. Earlier calls determine the terminal native state, as well as their replies. -/

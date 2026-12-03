@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchingCell
-import hierarchy.DescentDatedOperandLookup
+import Hierarchy.DescentPackedMatchingCell
+import Hierarchy.DescentDatedOperandLookup
 
 namespace OAI
 /-! # Native bounded read of the old matched target's true donor and role -/

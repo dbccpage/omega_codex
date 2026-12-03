@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.ClockPeriodization
+import Dynamics.EntropyCounterexample.ClockPeriodization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineFittedRegion
+import Probability.SLE.Gauge.SerpentineFittedRegion
 
 namespace OAI
 

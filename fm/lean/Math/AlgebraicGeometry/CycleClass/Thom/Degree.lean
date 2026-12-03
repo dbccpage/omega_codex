@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ComplexThom
+import AlgebraicGeometry.CycleClass.Geometric.ComplexThom
 
 /-! # Degree -/
 

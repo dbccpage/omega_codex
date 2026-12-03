@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.rotation.FieldDiagonal
-import analysis.irrational_rotation.spectral.RotationDeterminant
-import analysis.irrational_rotation.product.ProductWeightBridge
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Spectral.RotationDeterminant
+import Analysis.IrrationalRotation.Product.ProductWeightBridge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CountInstantiation
-import combinatorics.k_median.sparse.SparseEnumeratedCount
+import Combinatorics.KMedian.Process.CountInstantiation
+import Combinatorics.KMedian.Sparse.SparseEnumeratedCount
 
 namespace OAI
 

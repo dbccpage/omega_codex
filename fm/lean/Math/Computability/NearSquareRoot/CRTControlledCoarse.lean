@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledFlat
+import Computability.NearSquareRoot.CRTControlledFlat
 
 /-! # Exchanging two contiguous chunks of the full binary word -/
 

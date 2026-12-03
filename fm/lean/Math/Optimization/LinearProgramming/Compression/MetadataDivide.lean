@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Division by two on a small address value without reading the bits of any scalar. -/
 namespace OAI

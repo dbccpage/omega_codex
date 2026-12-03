@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.games.Sampling
-import computability.vertex_cover.information.GamesAdapter
+import Computability.VertexCover.Games.Sampling
+import Computability.VertexCover.Information.GamesAdapter
 
 namespace OAI
 

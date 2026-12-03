@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicIntegralF
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicIntegralF
 import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-! # Holomorphic Contour F -/

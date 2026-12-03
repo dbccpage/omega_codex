@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
 import Mathlib.CategoryTheory.Sites.GlobalSections
 
 /-! # Sheaf Global Sections -/

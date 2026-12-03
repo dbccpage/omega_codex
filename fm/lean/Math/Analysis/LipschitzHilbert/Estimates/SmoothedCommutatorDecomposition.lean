@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.LineDyadicTelescoping
-import analysis.lipschitz_hilbert.geometry.DyadicNearbyInputs
-import analysis.lipschitz_hilbert.fourier.LineLowHighSum
-import analysis.lipschitz_hilbert.fourier.LineHighLowSum
+import Analysis.LipschitzHilbert.Fourier.LineDyadicTelescoping
+import Analysis.LipschitzHilbert.Geometry.DyadicNearbyInputs
+import Analysis.LipschitzHilbert.Fourier.LineLowHighSum
+import Analysis.LipschitzHilbert.Fourier.LineHighLowSum
 
 namespace OAI
 

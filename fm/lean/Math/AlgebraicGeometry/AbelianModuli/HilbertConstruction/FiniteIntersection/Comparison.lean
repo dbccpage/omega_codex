@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.ModelArrows
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Unions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.ModelArrows
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Unions
 
 /-! # Comparison -/
 

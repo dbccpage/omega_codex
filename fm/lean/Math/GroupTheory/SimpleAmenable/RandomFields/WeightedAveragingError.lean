@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.FlagSignalEnergy
-import group_theory.simple_amenable.polygon_geometry.FlagTentMass
+import GroupTheory.SimpleAmenable.RandomFields.FlagSignalEnergy
+import GroupTheory.SimpleAmenable.PolygonGeometry.FlagTentMass
 
 namespace OAI
 

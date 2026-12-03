@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.PinchingEnvelope
-import geometry.rcd.sobolev.PoissonDefectBudget
+import Geometry.RCD.Harmonic.PinchingEnvelope
+import Geometry.RCD.Sobolev.PoissonDefectBudget
 
 namespace OAI
 

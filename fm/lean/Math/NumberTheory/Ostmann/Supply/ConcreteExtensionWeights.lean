@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.IndexedMultiplierWeights
+import NumberTheory.Ostmann.Supply.IndexedMultiplierWeights
 
 namespace OAI
 

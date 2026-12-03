@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.ClosedImmersion
-import algebraic_geometry.sheaf_cohomology.API
-import algebraic_geometry.sheaf_cohomology.FlasqueVanishing
+import AlgebraicGeometry.SheafCohomology.ClosedImmersion
+import AlgebraicGeometry.SheafCohomology.API
+import AlgebraicGeometry.SheafCohomology.FlasqueVanishing
 
 /-! # Closed Immersion Cohomology -/
 

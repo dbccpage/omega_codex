@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.FinitePairTail
-import probability.sk_gap.localization.SmoothSelection
+import Probability.SKGap.Terminal.FinitePairTail
+import Probability.SKGap.Localization.SmoothSelection
 
 namespace OAI
 

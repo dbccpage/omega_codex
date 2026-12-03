@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.InfinitesimalSchemeNe
+import ArithmeticGeometry.OrdinaryLocus.Openness.InfinitesimalSchemeNe
 import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-! # Pointed Tangent At -/

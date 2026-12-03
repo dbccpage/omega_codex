@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.PrincipalCharts
-import algebraic_geometry.hilbert_scheme.presentations.localized.QuotientCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.PrincipalCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.QuotientCoordinates
 
 /-! # Quotient Matrices -/
 

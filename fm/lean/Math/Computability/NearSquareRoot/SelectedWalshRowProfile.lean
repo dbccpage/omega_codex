@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshEffectiveRoutesSelected
-import computability.near_square_root.PhysicalWalshRectangleFamily
-import computability.near_square_root.FixedLayerWalshCompiledRows
+import Computability.NearSquareRoot.PhysicalWalshEffectiveRoutesSelected
+import Computability.NearSquareRoot.PhysicalWalshRectangleFamily
+import Computability.NearSquareRoot.FixedLayerWalshCompiledRows
 
 /-! # The actual selected Walsh row on every fixed arithmetic candidate
 

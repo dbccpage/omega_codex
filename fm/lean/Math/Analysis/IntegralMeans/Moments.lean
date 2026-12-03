@@ -1,4 +1,4 @@
-import analysis.integral_means.ExpectedTransport
+import Analysis.IntegralMeans.ExpectedTransport
 
 namespace OAI
 

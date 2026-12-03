@@ -1,8 +1,8 @@
-import hierarchy.TraceRetainedRoom
-import hierarchy.TraceRecordInput
-import three_flat.diagonal.PhysicalRefreshAdmission
-import three_flat.diagonal.NavigationStageBounds
-import three_flat.diagonal.NavigationArchiveFields
+import Hierarchy.TraceRetainedRoom
+import Hierarchy.TraceRecordInput
+import ThreeFlat.Diagonal.PhysicalRefreshAdmission
+import ThreeFlat.Diagonal.NavigationStageBounds
+import ThreeFlat.Diagonal.NavigationArchiveFields
 
 namespace OAI
 /-! # Publishing a selected refresh at the width of the arithmetic trace

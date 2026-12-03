@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.UniformIndex
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.UniformIndex
+import Optimization.LinearProgramming.RAM.Array
 
 /-! A fixed rectangular table emitter. The callback supplies scalar 6, while
 the emitter handles the loop variables, the row-major write and its cost. -/

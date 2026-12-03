@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ActualFarPower
+import MeasureTheory.Falconer.Estimates.ActualFarPower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshOperandInputs
-import computability.vpvnp.CompressorRecordRegisterSetup
-import computability.vpvnp.PairRefreshDiagonalArguments
+import Computability.VPVNP.CompressorRefreshOperandInputs
+import Computability.VPVNP.CompressorRecordRegisterSetup
+import Computability.VPVNP.PairRefreshDiagonalArguments
 
 /-!
 # Native setup of the two diagonal comparisons at a refresh site

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectorRestriction
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.DualOccurrence
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.DualRadialRestriction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectorRestriction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.DualOccurrence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.DualRadialRestriction
 
 /-! # Projected Radial -/
 

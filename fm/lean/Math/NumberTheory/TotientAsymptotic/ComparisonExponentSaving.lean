@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ComparisonErrorBudget
+import NumberTheory.TotientAsymptotic.ComparisonErrorBudget
 
 namespace OAI
 

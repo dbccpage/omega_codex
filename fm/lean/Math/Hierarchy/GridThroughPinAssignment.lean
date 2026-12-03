@@ -1,5 +1,5 @@
-import hierarchy.GridThroughPinCore
-import hierarchy.FactorPinIntervals
+import Hierarchy.GridThroughPinCore
+import Hierarchy.FactorPinIntervals
 
 namespace OAI
 /-! # Placing original labelled endpoints and advice bits at a selector tick -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.AffineBaseChangeConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.FunctionSheafAffineCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.AffineBaseChangeConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FunctionSheafAffineCriterion
 
 /-! # Field Base Change Constants -/
 

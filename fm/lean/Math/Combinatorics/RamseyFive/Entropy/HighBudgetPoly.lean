@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.HighMomentBudget
+import Combinatorics.RamseyFive.Entropy.HighMomentBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CocyclePointTransport
-import algebraic_geometry.pel_moduli.integral_model.PullbackPointMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.CocyclePointTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.PullbackPointMorphism
 
 /-! # Cocycle Mapped Relation Descent -/
 

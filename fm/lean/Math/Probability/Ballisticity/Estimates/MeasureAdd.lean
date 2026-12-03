@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonOffset
-import probability.ballisticity.geometry.SumWindowDifference
+import Probability.Ballisticity.Estimates.CommonOffset
+import Probability.Ballisticity.Geometry.SumWindowDifference
 
 namespace OAI
 

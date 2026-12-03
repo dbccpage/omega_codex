@@ -1,4 +1,4 @@
-import group_theory.thompson.InvariantMean
+import GroupTheory.Thompson.InvariantMean
 import Mathlib.GroupTheory.Coset.Basic
 
 namespace OAI

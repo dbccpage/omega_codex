@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.RestrictedSectionSquare
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameScalar
-import algebraic_geometry.formal_geometry.completion.GlobalSectionHomPullback
+import RepresentationTheory.Theta.Geometric.RestrictedSectionSquare
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameScalar
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionHomPullback
 
 /-! # Restricted Axis Base Change -/
 

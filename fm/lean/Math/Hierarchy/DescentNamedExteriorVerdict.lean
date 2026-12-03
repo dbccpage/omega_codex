@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedCountReads
-import hierarchy.DescentNamedExteriorPublication
-import hierarchy.DescentPackedEpochIssuedFlag
-import hierarchy.DescentExteriorPackedSeedRun
-import hierarchy.DescentExteriorReelLayout
+import Hierarchy.DescentNamedCountReads
+import Hierarchy.DescentNamedExteriorPublication
+import Hierarchy.DescentPackedEpochIssuedFlag
+import Hierarchy.DescentExteriorPackedSeedRun
+import Hierarchy.DescentExteriorReelLayout
 
 namespace OAI
 /-! # One universal native prefix admits the true packed choice and installs its physical exterior -/

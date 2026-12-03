@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.AntiDolbeaultSheafExactness
-import algebraic_geometry.divisor_class.chern.ManifoldDolbeaultZeroKernel
-import algebraic_geometry.comparison.betti.ResolutionExactImage
+import AlgebraicGeometry.Comparison.Betti.AntiDolbeaultSheafExactness
+import AlgebraicGeometry.DivisorClass.Chern.ManifoldDolbeaultZeroKernel
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
 
 /-! # Anti Dolbeault Resolution -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentSeedEpochRoom
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentSeedEpochRoom
 
 namespace OAI
 /-! # The chunk ordinal of the role-population scan at the actual epoch cutoff -/

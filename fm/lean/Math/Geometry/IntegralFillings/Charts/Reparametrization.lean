@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.charts.Scalar
-import geometry.integral_fillings.charts.Orientation
+import Geometry.IntegralFillings.Charts.Scalar
+import Geometry.IntegralFillings.Charts.Orientation
 
 namespace OAI
 

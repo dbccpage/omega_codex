@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPrimitiveCode
-import hierarchy.DescentOrdinaryArgumentPhaseUnique
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentDatedPrimitiveCode
+import Hierarchy.DescentOrdinaryArgumentPhaseUnique
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentDatedOrdinaryCountRoof
 
 namespace OAI
 /-! The issued primitive update and its returned banks depend on the numeric operand plan. -/

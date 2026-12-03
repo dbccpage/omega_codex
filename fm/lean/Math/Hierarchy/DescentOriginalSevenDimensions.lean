@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalMoverUnits
-import hierarchy.DescentRetainedSevenFixedRate
+import Hierarchy.DescentOriginalMoverUnits
+import Hierarchy.DescentRetainedSevenFixedRate
 
 namespace OAI
 /-! # Public local dimensions of the reset operand transfer -/

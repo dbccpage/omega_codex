@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.Components
-import algebra.local_ring.HenselianLifting
-import algebraic_geometry.group_schemes.SchematicClosure
+import AlgebraicGeometry.Isogenies.NeighborCounting.Components
+import Algebra.LocalRing.HenselianLifting
+import AlgebraicGeometry.GroupSchemes.SchematicClosure
 
 /-! # Component Lifts -/
 

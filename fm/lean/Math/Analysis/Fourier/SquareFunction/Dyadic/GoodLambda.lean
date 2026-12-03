@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.dyadic.Average
-import analysis.fourier.square_function.GoodLambda
+import Analysis.Fourier.SquareFunction.Dyadic.Average
+import Analysis.Fourier.SquareFunction.GoodLambda
 
 /-! The actual good-lambda estimate for finite dyadic averaging families. -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.variational.WeakLaplacian
+import Analysis.CoulombRadii.Variational.WeakLaplacian
 
 namespace OAI
 

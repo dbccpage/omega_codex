@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.GaussianDerivativeMoments
+import Geometry.NodalSets.Waves.GaussianDerivativeMoments
 
 namespace OAI
 

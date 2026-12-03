@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.VectorPolynomialAffineDegree
+import Combinatorics.Progressions.Polynomial.VectorPolynomialAffineDegree
 
 namespace OAI
 

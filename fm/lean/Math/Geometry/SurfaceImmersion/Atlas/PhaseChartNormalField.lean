@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.OuterChartDifferential
-import geometry.surface_immersion.primitive.PhaseBoundaryProfile
-import geometry.surface_immersion.geometry.VectorReadDifferential
-import geometry.surface_immersion.geometry.PreferredNormalGluing
+import Geometry.SurfaceImmersion.Atlas.OuterChartDifferential
+import Geometry.SurfaceImmersion.Primitive.PhaseBoundaryProfile
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Geometry.PreferredNormalGluing
 
 namespace OAI
 

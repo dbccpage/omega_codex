@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchParseFamily
+import Computability.BorderVNP.BranchParseFamily
 
 /-!
 # Numbering the variables and states of the residue coefficient table

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.GeometricIsomorphisms
-import algebraic_geometry.abelian_scheme.cartier_duality.TorsionBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.Torsion
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GeometricIsomorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Torsion
 
 /-! # Relative Coprime Torsion -/
 

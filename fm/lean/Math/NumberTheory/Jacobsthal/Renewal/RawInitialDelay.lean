@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RawInitialEven
+import NumberTheory.Jacobsthal.Estimates.RawInitialEven
 
 namespace OAI
 

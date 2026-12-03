@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.NormalizedTensorSymbol
-import combinatorics.chromatic.walls.CenterCoefficientScalarLinear
+import Combinatorics.Chromatic.Shuffle.NormalizedTensorSymbol
+import Combinatorics.Chromatic.Walls.CenterCoefficientScalarLinear
 
 namespace OAI
 

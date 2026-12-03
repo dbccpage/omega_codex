@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Normalization
-import analysis.fourier.dispersion.Propagator
+import Analysis.PDE.Schauder.Calculus.Schauder.Normalization
+import Analysis.Fourier.Dispersion.Propagator
 
 open OAI.Analysis.Fourier.Wave
 

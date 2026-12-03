@@ -1,7 +1,7 @@
-import computability.vpvnp.SpectralRelabel
-import computability.vpvnp.SubpartyNormalization
-import computability.vpvnp.SpectralRealizable
-import computability.vpvnp.ConfigurationLimits
+import Computability.VPVNP.SpectralRelabel
+import Computability.VPVNP.SubpartyNormalization
+import Computability.VPVNP.SpectralRealizable
+import Computability.VPVNP.ConfigurationLimits
 import Mathlib.Logic.Equiv.Set
 
 /-! # Closure of finite wire configurations under coordinatewise limits

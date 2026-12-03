@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Machine
+import Computability.MultitapeWeakETH.Machine
 import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Algebra.Order.Floor.Div

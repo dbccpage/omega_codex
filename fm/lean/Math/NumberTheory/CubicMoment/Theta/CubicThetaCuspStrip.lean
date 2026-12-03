@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspSeparation
-import number_theory.cubic_moment.theta.CubicThetaTorusModes
-import number_theory.cubic_moment.theta.CubicThetaLocalQuotientMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaTorusModes
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalQuotientMeasure
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

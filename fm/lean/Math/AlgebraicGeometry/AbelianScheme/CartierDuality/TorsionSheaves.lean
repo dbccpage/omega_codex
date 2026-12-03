@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.Group
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafKernels
-import algebraic_geometry.abelian_scheme.cartier_duality.AnnihilatorBaseChange
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Group
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafKernels
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AnnihilatorBaseChange
 
 /-! # Torsion Sheaves -/
 

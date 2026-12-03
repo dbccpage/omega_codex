@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicSourceTotalFactorization
-import algebraic_geometry.hodge_conjecture.theta_cycle.PureTopCoefficient
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalBallForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicSourceTotalFactorization
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PureTopCoefficient
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalBallForms
 
 /-! # Ball Wedge Decomposition -/
 

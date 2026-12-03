@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceLocalLimit
-import analysis.pde.schauder.calculus.schauder.UniformEstimate
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceLocalLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformEstimate
 
 /-! The nonlinear bootstrap interface: varying finite-difference coefficients need no derivatives. -/
 

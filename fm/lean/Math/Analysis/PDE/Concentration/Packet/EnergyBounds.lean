@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Solution
-import analysis.pde.concentration.input.GreenCell
-import analysis.pde.concentration.output.Normalized
+import Analysis.PDE.Concentration.Packet.Solution
+import Analysis.PDE.Concentration.Input.GreenCell
+import Analysis.PDE.Concentration.Output.Normalized
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

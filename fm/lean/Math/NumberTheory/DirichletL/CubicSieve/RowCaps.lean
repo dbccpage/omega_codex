@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.gauss_sum.PowerfulParts
-import number_theory.dirichlet_l.mean_square.LogarithmicBins
+import NumberTheory.DirichletL.GaussSum.PowerfulParts
+import NumberTheory.DirichletL.MeanSquare.LogarithmicBins
 
 namespace OAI
 

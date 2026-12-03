@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DegreeOnePolynomialPresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.MapOverBase
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DegreeOnePolynomialPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.MapOverBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
 
 /-! # Degree One Projective Presentation -/
 

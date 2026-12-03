@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidParameterDiagonal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidParameterDiagonal
 
 /-! # Faithful Pullback Parameter -/
 

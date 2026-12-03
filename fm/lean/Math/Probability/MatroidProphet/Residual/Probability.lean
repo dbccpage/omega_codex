@@ -1,5 +1,5 @@
-import probability.matroid_prophet.ProductRestriction
-import probability.matroid_prophet.residual.Constants
+import Probability.MatroidProphet.ProductRestriction
+import Probability.MatroidProphet.Residual.Constants
 
 namespace OAI
 

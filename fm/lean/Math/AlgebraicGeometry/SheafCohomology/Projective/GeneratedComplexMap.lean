@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.AmpleComplexEmbedding
-import algebraic_geometry.sheaf_cohomology.projective.FiniteGlobalGenerators
+import AlgebraicGeometry.SheafCohomology.Projective.AmpleComplexEmbedding
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteGlobalGenerators
 
 /-! # Generated Complex Map -/
 

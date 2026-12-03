@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicSegmentHistogram
-import computability.border_vnp.ShortenPublicSegmentBudget
+import Computability.BorderVNP.ShortenPublicSegmentHistogram
+import Computability.BorderVNP.ShortenPublicSegmentBudget
 
 /-!
 # Work of the finite sequence of public shortening rounds

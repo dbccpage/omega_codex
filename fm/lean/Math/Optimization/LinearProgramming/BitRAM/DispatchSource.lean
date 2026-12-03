@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.Machine
+import Optimization.LinearProgramming.OracleSpec.Machine
 
 namespace OAI
 namespace Optimization

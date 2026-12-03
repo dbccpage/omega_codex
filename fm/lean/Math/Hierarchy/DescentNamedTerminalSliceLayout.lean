@@ -1,6 +1,6 @@
-import hierarchy.DescentArchiveSliceLayout
-import hierarchy.DescentNamedPrimitivePalette
-import hierarchy.DescentTerminalSeedRoleWords
+import Hierarchy.DescentArchiveSliceLayout
+import Hierarchy.DescentNamedPrimitivePalette
+import Hierarchy.DescentTerminalSeedRoleWords
 
 namespace OAI
 /-! # Authentic terminal operand boundaries from the named archive's seed and three later origins -/

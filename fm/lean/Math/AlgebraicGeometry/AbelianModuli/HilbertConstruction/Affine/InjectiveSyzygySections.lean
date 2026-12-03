@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FlasqueSheafCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.AdditiveSheafRestrictionExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.InjectiveCokernelSequence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FlasqueSheafCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.AdditiveSheafRestrictionExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.InjectiveCokernelSequence
 
 /-! # Injective Syzygy Sections -/
 

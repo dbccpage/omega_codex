@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.AdjointLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.AdjointLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackGenerators
 
 /-! # Adjoint Recovery -/
 

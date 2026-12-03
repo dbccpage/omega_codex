@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.BoundaryCoverageCounts
-import number_theory.ostmann.supply.BoundaryCoverageWeightScale
+import NumberTheory.Ostmann.Supply.BoundaryCoverageCounts
+import NumberTheory.Ostmann.Supply.BoundaryCoverageWeightScale
 
 namespace OAI
 

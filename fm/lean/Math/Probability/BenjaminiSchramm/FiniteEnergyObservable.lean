@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FiniteEnergyModification
-import probability.benjamini_schramm.HalfspaceRootComparison
+import Probability.BenjaminiSchramm.FiniteEnergyModification
+import Probability.BenjaminiSchramm.HalfspaceRootComparison
 
 namespace OAI
 

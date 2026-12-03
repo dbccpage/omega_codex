@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.BoundedProbabilityMean
+import GroupTheory.PolycyclicRecognition.Analysis.BoundedProbabilityMean
 
 namespace OAI
 

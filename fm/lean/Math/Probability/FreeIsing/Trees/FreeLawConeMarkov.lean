@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.Descent
-import probability.free_ising.estimates.FreeIsingMeasure
-import probability.free_ising.trees.BroadcastConeMarkov
+import Probability.FreeIsing.Conditioning.Descent
+import Probability.FreeIsing.Estimates.FreeIsingMeasure
+import Probability.FreeIsing.Trees.BroadcastConeMarkov
 
 namespace OAI
 

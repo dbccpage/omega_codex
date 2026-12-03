@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SuperlevelBounds
+import Combinatorics.HadwigerCounterexample.SuperlevelBounds
 
 namespace OAI
 

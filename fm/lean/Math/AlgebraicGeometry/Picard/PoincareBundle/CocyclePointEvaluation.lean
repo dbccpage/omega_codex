@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.finite.SymmetricCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.SymmetricCocycle
 
 /-! # Cocycle Point Evaluation -/
 

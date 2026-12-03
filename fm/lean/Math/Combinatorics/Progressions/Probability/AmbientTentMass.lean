@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Group.Integral
-import combinatorics.progressions.fourier.TorusCellBudget
+import Combinatorics.Progressions.Fourier.TorusCellBudget
 
 namespace OAI
 

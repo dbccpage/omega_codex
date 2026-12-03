@@ -1,7 +1,7 @@
 import Mathlib.Data.Int.Lemmas
 import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Fintype.Prod
-import number_theory.ostmann.quadratic.QuadraticKernelSeparation
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelSeparation
 
 namespace OAI
 

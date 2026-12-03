@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.DistinctRoleLaw
-import combinatorics.balanced_ryser.selection.LineOccupancyConcentration
+import Combinatorics.BalancedRyser.Probability.DistinctRoleLaw
+import Combinatorics.BalancedRyser.Selection.LineOccupancyConcentration
 
 namespace OAI
 

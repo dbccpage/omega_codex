@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.GeometricMonomialReduction
-import algebraic_geometry.complex_multiplication.cm.LineTransfer
-import algebraic_geometry.complex_multiplication.RealizedHodgeMaps
+import AlgebraicGeometry.ComplexMultiplication.GeometricMonomialReduction
+import AlgebraicGeometry.ComplexMultiplication.CM.LineTransfer
+import AlgebraicGeometry.ComplexMultiplication.RealizedHodgeMaps
 
 /-! # Balanced Monomials -/
 

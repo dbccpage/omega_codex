@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedRestartTrial
-import combinatorics.contingency_tables.rooted.RootedStoredHistory
-import combinatorics.contingency_tables.machines.FiniteWordPadding
+import Combinatorics.ContingencyTables.Rooted.RootedRestartTrial
+import Combinatorics.ContingencyTables.Rooted.RootedStoredHistory
+import Combinatorics.ContingencyTables.Machines.FiniteWordPadding
 
 namespace OAI
 

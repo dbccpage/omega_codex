@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.PairExpCoordinates
-import geometry.weak_mtw.geodesics.HopfRinow
-import geometry.weak_mtw.geodesics.BundleMinimizerCompactness
+import Geometry.WeakMTW.Coordinates.PairExpCoordinates
+import Geometry.WeakMTW.Geodesics.HopfRinow
+import Geometry.WeakMTW.Geodesics.BundleMinimizerCompactness
 
 namespace OAI
 

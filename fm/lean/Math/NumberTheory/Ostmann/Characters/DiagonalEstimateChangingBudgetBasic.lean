@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateNormalizationActual
-import number_theory.ostmann.characters.DiagonalEstimateTotalCount
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsTargets
+import NumberTheory.Ostmann.Characters.DiagonalEstimateNormalizationActual
+import NumberTheory.Ostmann.Characters.DiagonalEstimateTotalCount
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsTargets
 
 namespace OAI
 

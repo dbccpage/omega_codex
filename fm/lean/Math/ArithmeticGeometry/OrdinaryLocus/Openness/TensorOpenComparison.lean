@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorComposition
-import arithmetic_geometry.ordinary_locus.openness.TensorRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorComposition
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorRestriction
 
 /-! # Tensor Open Comparison -/
 

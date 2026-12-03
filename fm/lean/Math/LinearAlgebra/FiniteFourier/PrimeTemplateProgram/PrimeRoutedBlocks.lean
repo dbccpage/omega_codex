@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.prime_template_program.PrimeRoutedProgram
+import LinearAlgebra.FiniteFourier.PrimeTemplateProgram.PrimeRoutedProgram
 import Mathlib.Data.Fintype.Option
 
 /-! # Independent prime-kernel programs on a finite family of rectangular blocks -/

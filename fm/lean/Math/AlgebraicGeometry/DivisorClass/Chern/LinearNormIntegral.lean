@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.compact.NormIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Compact.NormIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-! # Linear Norm Integral -/

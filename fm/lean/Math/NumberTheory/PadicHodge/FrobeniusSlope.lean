@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.ComparisonEstablished
-import algebraic_geometry.pel_moduli.integral_model.ProjectiveModelsAlbanese
-import number_theory.padic_hodge.geometric_comparison.Public
+import AlgebraicGeometry.HodgeConjecture.ComparisonEstablished
+import AlgebraicGeometry.PELModuli.IntegralModel.ProjectiveModelsAlbanese
+import NumberTheory.PadicHodge.GeometricComparison.Public
 
 /-! # Frobenius Slope -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.active.Algebra
-import representation_theory.theta.geometric.intrinsic.Action
+import RepresentationTheory.Theta.Geometric.Active.Algebra
+import RepresentationTheory.Theta.Geometric.Intrinsic.Action
 
 /-! # Basis -/
 

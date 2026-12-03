@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.Logarithm
-import number_theory.padic_hodge.period_invariants.PeriodRing
+import NumberTheory.PadicHodge.WeakAdmissibility.Logarithm
+import NumberTheory.PadicHodge.PeriodInvariants.PeriodRing
 
 /-! # De Rham -/
 

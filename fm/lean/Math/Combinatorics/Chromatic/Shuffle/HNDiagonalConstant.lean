@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNDiagonal
-import combinatorics.chromatic.shuffle.CellLeadingSum
+import Combinatorics.Chromatic.Shuffle.HNDiagonal
+import Combinatorics.Chromatic.Shuffle.CellLeadingSum
 
 namespace OAI
 

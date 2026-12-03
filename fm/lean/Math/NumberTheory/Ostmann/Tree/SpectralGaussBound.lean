@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PrincipalSpectrum
-import number_theory.ostmann.tree.WeightedFourierGauss
+import NumberTheory.Ostmann.Tree.PrincipalSpectrum
+import NumberTheory.Ostmann.Tree.WeightedFourierGauss
 
 namespace OAI
 

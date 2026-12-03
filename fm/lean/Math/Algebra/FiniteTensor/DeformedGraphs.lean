@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.SquarefreeParameters
+import Algebra.FiniteTensor.SquarefreeParameters
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.UniformStableModel
-import algebraic_geometry.abelian_moduli.reference_family.pure.NoetherianCoverClassification
-import algebraic_geometry.abelian_moduli.reference_family.pure.FineFromNoetherianTests
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LocallyNoetherianCoverage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniformStableModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.NoetherianCoverClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.FineFromNoetherianTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LocallyNoetherianCoverage
 
 /-! # Uniform Stable Fine -/
 

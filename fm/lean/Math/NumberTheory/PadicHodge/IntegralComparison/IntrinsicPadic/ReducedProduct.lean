@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamMap
-import number_theory.padic_hodge.integral_comparison.OrdinaryReductionProduct
-import number_theory.padic_hodge.integral_comparison.principal.FrameComplexInverseProduct
-import number_theory.padic_hodge.integral_comparison.frame.DiagramProduct
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamMap
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryReductionProduct
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FrameComplexInverseProduct
+import NumberTheory.PadicHodge.IntegralComparison.Frame.DiagramProduct
 
 /-! # Reduced Product -/
 

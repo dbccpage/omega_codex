@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Sheaves
-import algebraic_geometry.divisor_class.chern.IntegralConstantSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Sheaves
+import AlgebraicGeometry.DivisorClass.Chern.IntegralConstantSheaf
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import Mathlib.Algebra.Category.Grp.AB

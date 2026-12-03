@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.spectral.CubeGadget
-import linear_algebra.matrix_exponent.spectral.Path
+import LinearAlgebra.MatrixExponent.Spectral.CubeGadget
+import LinearAlgebra.MatrixExponent.Spectral.Path
 
 /-!
 # Exact six-site and cube packets

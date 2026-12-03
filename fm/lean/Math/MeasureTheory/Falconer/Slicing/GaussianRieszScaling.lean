@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianRieszKernel
+import MeasureTheory.Falconer.Slicing.GaussianRieszKernel
 
 namespace OAI
 

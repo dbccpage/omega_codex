@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RectangleMeanOscillation
+import Analysis.CircleDomains.Modulus.RectangleMeanOscillation
 
 namespace OAI
 

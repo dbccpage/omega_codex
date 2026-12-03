@@ -1,9 +1,9 @@
-import hierarchy.DescentOperandPathPriceNumbers
-import hierarchy.DescentDatedLocalRankPages
-import hierarchy.DescentDatedSourcePathMount
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentOperandPathPriceNumbers
+import Hierarchy.DescentDatedLocalRankPages
+import Hierarchy.DescentDatedSourcePathMount
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # The actual per-host path and local-rank headers shared by every operand query -/

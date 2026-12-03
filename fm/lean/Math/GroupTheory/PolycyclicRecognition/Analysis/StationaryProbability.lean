@@ -1,4 +1,4 @@
-import group_theory.thompson.InvariantMean
+import GroupTheory.Thompson.InvariantMean
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 import Mathlib.MeasureTheory.Group.Action
 import Mathlib.Topology.Algebra.ConstMulAction

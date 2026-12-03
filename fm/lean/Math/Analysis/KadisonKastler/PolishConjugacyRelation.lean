@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StrongUnitaryEvaluation
-import analysis.kadison_kastler.MeasurableConjugacyTests
+import Analysis.KadisonKastler.StrongUnitaryEvaluation
+import Analysis.KadisonKastler.MeasurableConjugacyTests
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
 
 namespace OAI

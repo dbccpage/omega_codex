@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.GlobalSections
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.CechTotal
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechInjectiveResolution
-import algebraic_geometry.crystalline.cohomology.mapped.InjectiveAugmentation
-import algebraic_geometry.crystalline.cohomology.module.TotalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.GlobalSections
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.CechTotal
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechInjectiveResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.InjectiveAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Module.TotalComparison
 
 /-! # Cech Sections -/
 

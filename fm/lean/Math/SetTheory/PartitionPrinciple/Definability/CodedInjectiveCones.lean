@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.MapFamilyApplicationGraphs
-import set_theory.partition_principle.forcing.GroundSmallFunctionPermutations
-import set_theory.partition_principle.transfinite.GroundChronologyPairs
+import SetTheory.PartitionPrinciple.Definability.MapFamilyApplicationGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundSmallFunctionPermutations
+import SetTheory.PartitionPrinciple.Transfinite.GroundChronologyPairs
 
 namespace OAI
 

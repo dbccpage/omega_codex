@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductGaussTail
-import number_theory.cubic_moment.decomposition.StoppedProductModelTail
+import NumberTheory.CubicMoment.Decomposition.StoppedProductGaussTail
+import NumberTheory.CubicMoment.Decomposition.StoppedProductModelTail
 
 namespace OAI
 

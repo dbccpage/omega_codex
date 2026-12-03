@@ -1,6 +1,6 @@
-import probability.free_ising.ising.CopySmallLogLoss
-import probability.free_ising.ising.CopySpatialEndpoints
-import probability.free_ising.ising.CopyStrictComparison
+import Probability.FreeIsing.Ising.CopySmallLogLoss
+import Probability.FreeIsing.Ising.CopySpatialEndpoints
+import Probability.FreeIsing.Ising.CopyStrictComparison
 
 namespace OAI
 

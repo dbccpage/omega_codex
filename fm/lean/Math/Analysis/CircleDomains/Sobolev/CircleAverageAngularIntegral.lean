@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ExteriorAngularEnergy
+import Analysis.CircleDomains.Sobolev.ExteriorAngularEnergy
 
 namespace OAI
 

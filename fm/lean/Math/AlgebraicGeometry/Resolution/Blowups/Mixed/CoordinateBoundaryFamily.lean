@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.OverlapOutsideBoundary
-import algebraic_geometry.resolution.blowups.coordinate.BlowupBoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.OverlapOutsideBoundary
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BlowupBoundaryModel
 
 /-! # Coordinate Boundary Family -/
 

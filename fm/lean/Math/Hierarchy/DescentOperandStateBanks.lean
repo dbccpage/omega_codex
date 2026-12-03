@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Physical state pages for the ordinary date's aligned operand pointers -/

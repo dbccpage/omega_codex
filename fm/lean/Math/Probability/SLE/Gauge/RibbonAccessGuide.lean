@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonFrontFreshness
+import Probability.SLE.Gauge.RibbonFrontFreshness
 
 namespace OAI
 

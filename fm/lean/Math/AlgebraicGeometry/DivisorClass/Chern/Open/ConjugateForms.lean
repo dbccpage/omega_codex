@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
 
 /-! # Conjugate Forms -/
 

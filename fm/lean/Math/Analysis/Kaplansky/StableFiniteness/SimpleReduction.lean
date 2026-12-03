@@ -1,8 +1,8 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.ReducedTensor
-import analysis.kaplansky.stable_finiteness.SimpleRepresentation
-import analysis.kaplansky.regular.ReducedStable
-import analysis.kaplansky.regular.PowersSimple
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.ReducedTensor
+import Analysis.Kaplansky.StableFiniteness.SimpleRepresentation
+import Analysis.Kaplansky.Regular.ReducedStable
+import Analysis.Kaplansky.Regular.PowersSimple
 
 namespace OAI
 

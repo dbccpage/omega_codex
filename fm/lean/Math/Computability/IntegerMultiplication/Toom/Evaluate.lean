@@ -1,5 +1,5 @@
-import computability.integer_multiplication.toom.Model
-import computability.integer_multiplication.bits.Small
+import Computability.IntegerMultiplication.Toom.Model
+import Computability.IntegerMultiplication.Bits.Small
 
 namespace OAI
 namespace Computability

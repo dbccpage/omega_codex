@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarSuppliedAtRoutes
-import computability.border_vnp.DiagonalOwnerBaseOnFundedPackets
+import Computability.BorderVNP.DiagonalCalendarSuppliedAtRoutes
+import Computability.BorderVNP.DiagonalOwnerBaseOnFundedPackets
 
 /-! # The native owner table on the funded input of the calibrated reader -/
 

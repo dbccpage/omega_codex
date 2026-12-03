@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.dirichlet.Barriers
+import Analysis.Fourier.WavePackets.Dirichlet.Barriers
 
 noncomputable section
 open Set Module

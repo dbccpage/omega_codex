@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.ClosedScalars
-import number_theory.padic_hodge.integral_comparison.supported.CechLinear
-import number_theory.padic_hodge.integral_comparison.finite_etale.PresheafTrace
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedScalars
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechLinear
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.PresheafTrace
 
 /-! # Closed Supported Scalars -/
 

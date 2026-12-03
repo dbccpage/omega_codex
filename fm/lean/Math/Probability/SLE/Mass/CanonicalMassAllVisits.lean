@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassFirstVisit
-import probability.sle.loewner.TraceRestrictionContinuity
+import Probability.SLE.Mass.CanonicalMassFirstVisit
+import Probability.SLE.Loewner.TraceRestrictionContinuity
 
 namespace OAI
 

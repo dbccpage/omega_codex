@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.cartier.IdealEquation
-import algebraic_geometry.divisors.line_bundles.open.RegularOrder
-import algebraic_geometry.divisors.line_bundles.line_bundle.DivisorChow
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealEquation
+import AlgebraicGeometry.Divisors.LineBundles.Open.RegularOrder
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DivisorChow
 
 /-! # Ideal Divisor -/
 

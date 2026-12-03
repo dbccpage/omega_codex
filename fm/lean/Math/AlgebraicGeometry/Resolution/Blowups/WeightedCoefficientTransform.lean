@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.WeightedCoefficientIdeal
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Weighted Coefficient Transform -/
 

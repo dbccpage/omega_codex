@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorRouting
-import computability.vpvnp.NetworkKernel
+import Computability.VPVNP.CursorRouting
+import Computability.VPVNP.NetworkKernel
 import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!

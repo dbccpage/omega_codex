@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.PrimeBlockAlgebraEmbedding
-import number_theory.quaternion.arithmetic.RepresentedGroupOpenness
-import number_theory.quaternion.arithmetic.PrimeBlockDecomposition
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockAlgebraEmbedding
+import NumberTheory.Quaternion.Arithmetic.RepresentedGroupOpenness
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockDecomposition
 
 /-! # Prime Block Openness -/
 

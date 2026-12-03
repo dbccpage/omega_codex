@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerRowInterpolationMixture
+import Combinatorics.Progressions.Lattices.IntegerRowInterpolationMixture
 
 namespace OAI
 

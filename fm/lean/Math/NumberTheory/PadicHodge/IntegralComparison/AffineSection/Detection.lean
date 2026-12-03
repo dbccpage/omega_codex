@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_section.Isomorphism
-import number_theory.padic_hodge.integral_comparison.affine_open.LinearHom
-import algebraic_geometry.sheaf_cohomology.projective.Invertible
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.Isomorphism
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.LinearHom
+import AlgebraicGeometry.SheafCohomology.Projective.Invertible
 
 /-! # Detection -/
 

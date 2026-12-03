@@ -1,4 +1,4 @@
-import analysis.calculus.current.Wirtinger
+import Analysis.Calculus.Current.Wirtinger
 
 /-! Actual coordinate derivatives of the current's holomorphic coefficient vector. -/
 

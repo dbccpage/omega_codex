@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCohortOrder
-import hierarchy.DescentExteriorReplay
+import Hierarchy.DescentTerminalCohortOrder
+import Hierarchy.DescentExteriorReplay
 
 namespace OAI
 /-! # One ancestry computation per original slab and frozen coordinate -/

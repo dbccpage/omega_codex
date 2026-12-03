@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.SharpResidual
+import Analysis.AncientFlat.Regularity.SharpResidual
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import analysis.rotation_weights.CouplingMoments
+import Analysis.RotationWeights.CouplingMoments
 
 namespace OAI
 

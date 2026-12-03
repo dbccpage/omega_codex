@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSuffixSplit
-import hierarchy.DescentFallbackLocalPrefix
-import hierarchy.DescentRelativeContacts
+import Hierarchy.DescentResetSuffixSplit
+import Hierarchy.DescentFallbackLocalPrefix
+import Hierarchy.DescentRelativeContacts
 
 namespace OAI
 /-! # Balanced reset rows from one measured suffix of the selected basis -/

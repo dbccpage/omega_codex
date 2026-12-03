@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrefixTerminalVolume
-import number_theory.totient_asymptotic.MassMajorant
+import NumberTheory.TotientAsymptotic.PrefixTerminalVolume
+import NumberTheory.TotientAsymptotic.MassMajorant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselContinuity
+import NumberTheory.CubicMoment.Estimates.CubicBesselContinuity
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convex.FixedPoint
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.NormalizedStates
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.FixedPoint
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.NormalizedStates
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedBottomReportBundle
-import computability.border_vnp.PackedBottomReportCursors
-import computability.border_vnp.PackedSeedCoreChoices
-import computability.border_vnp.PackedBundleGroups
-import computability.border_vnp.DiagonalTallyReportChoices
+import Computability.BorderVNP.PackedBottomReportBundle
+import Computability.BorderVNP.PackedBottomReportCursors
+import Computability.BorderVNP.PackedSeedCoreChoices
+import Computability.BorderVNP.PackedBundleGroups
+import Computability.BorderVNP.DiagonalTallyReportChoices
 
 /-! # The use cursor of every bundle in its actual sorted reporting cell -/
 

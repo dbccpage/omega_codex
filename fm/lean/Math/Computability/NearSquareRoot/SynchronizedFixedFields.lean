@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedAxisProgram
-import computability.near_square_root.SynchronizedFixedWord
-import computability.near_square_root.SynchronizedSlotTable
+import Computability.NearSquareRoot.SynchronizedAxisProgram
+import Computability.NearSquareRoot.SynchronizedFixedWord
+import Computability.NearSquareRoot.SynchronizedSlotTable
 
 /-! # Opcode classification through both short-axis lowering passes -/
 

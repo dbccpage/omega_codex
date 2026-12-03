@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionEvaluatedWeightProgram
-import combinatorics.contingency_tables.machines.FractionMetropolisProgram
-import combinatorics.contingency_tables.transport.FiniteObservableReindex
+import Combinatorics.ContingencyTables.Counting.CompanionEvaluatedWeightProgram
+import Combinatorics.ContingencyTables.Machines.FractionMetropolisProgram
+import Combinatorics.ContingencyTables.Transport.FiniteObservableReindex
 
 namespace OAI
 

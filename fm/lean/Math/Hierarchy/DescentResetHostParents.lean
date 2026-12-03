@@ -1,6 +1,6 @@
-import hierarchy.DescentDenseParentColumn
-import hierarchy.DescentResetHubBits
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentDenseParentColumn
+import Hierarchy.DescentResetHubBits
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # The dense post-reset host's original parent from the surviving raw bitmap -/

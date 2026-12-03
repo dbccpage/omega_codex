@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWireSwap
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWireSwap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinarySampledSourcePort
-import combinatorics.edit_approximation.binary.BinaryCellReads
+import Combinatorics.EditApproximation.Binary.BinarySampledSourcePort
+import Combinatorics.EditApproximation.Binary.BinaryCellReads
 
 namespace OAI
 

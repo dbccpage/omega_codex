@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineIntrinsicLineDescent
-import algebraic_geometry.picard.homomorphisms.ModuleHomBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineIntrinsicLineDescent
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomBaseChange
 
 /-! # Descent Relation Morphisms -/
 

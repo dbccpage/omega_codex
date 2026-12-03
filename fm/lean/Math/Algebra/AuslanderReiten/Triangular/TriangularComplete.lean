@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.triangular.TriangularExact
-import algebra.auslander_reiten.triangular.TriangularDualExact
-import algebra.auslander_reiten.base_change.ScalarExtensionComplete
-import algebra.auslander_reiten.complete.CompleteComparison
+import Algebra.AuslanderReiten.Triangular.TriangularExact
+import Algebra.AuslanderReiten.Triangular.TriangularDualExact
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionComplete
+import Algebra.AuslanderReiten.Complete.CompleteComparison
 
 namespace OAI
 

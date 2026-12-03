@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.TotalEdge
-import algebraic_geometry.comparison.betti.TotalComplexDegreeZero
-import algebraic_geometry.comparison.betti.TotalExists
+import NumberTheory.PadicHodge.GeometricComparison.TotalEdge
+import AlgebraicGeometry.Comparison.Betti.TotalComplexDegreeZero
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 import Mathlib.Algebra.Homology.Functor
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits

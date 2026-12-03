@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityProjectedForest
-import probability.invariant_ising.cavity.CavitySpinFullLaw
-import probability.invariant_ising.cavity.CavityResidualSpinLaw
+import Probability.InvariantIsing.Cavity.CavityProjectedForest
+import Probability.InvariantIsing.Cavity.CavitySpinFullLaw
+import Probability.InvariantIsing.Cavity.CavityResidualSpinLaw
 
 namespace OAI
 

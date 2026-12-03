@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaJacobian
+import NumberTheory.CubicMoment.Theta.CubicThetaJacobian
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Group.Measure

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.VonNeumannSpectralCut
-import analysis.kadison_kastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.VonNeumannSpectralCut
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
 
 namespace OAI
 

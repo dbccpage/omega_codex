@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityTruncation
+import Probability.InvariantIsing.Cavity.CavityTruncation
 
 namespace OAI
 

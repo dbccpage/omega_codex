@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalEmitterBoot
-import hierarchy.DescentTerminalEmitterInputFrames
-import hierarchy.DescentTerminalMergedPrint
-import hierarchy.DescentTerminalChronologicalChip
+import Hierarchy.DescentTerminalEmitterBoot
+import Hierarchy.DescentTerminalEmitterInputFrames
+import Hierarchy.DescentTerminalMergedPrint
+import Hierarchy.DescentTerminalChronologicalChip
 
 namespace OAI
 /-! # Issuing the graph-row key from merged cells on the reached terminal heap -/

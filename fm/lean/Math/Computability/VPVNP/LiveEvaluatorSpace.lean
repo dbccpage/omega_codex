@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorStep
-import computability.vpvnp.RAMTapeSpaceNamed
+import Computability.VPVNP.LiveEvaluatorStep
+import Computability.VPVNP.RAMTapeSpaceNamed
 
 /-!
 # Window radius for the compiled evaluator

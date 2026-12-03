@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicMellin
+import NumberTheory.DirichletL.Hecke.DyadicMellin
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.Concentration
-import number_theory.padic_hodge.integral_comparison.functor.ConcentrationNaturality
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechZeroIntersections
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.Functor.ConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechZeroIntersections
 
 /-! # Concentration Forget -/
 

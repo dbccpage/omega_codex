@@ -1,5 +1,5 @@
-import probability.diluted_spin.RegularDepth
-import probability.diluted_spin.ShiftedTree
+import Probability.DilutedSpin.RegularDepth
+import Probability.DilutedSpin.ShiftedTree
 
 namespace OAI
 

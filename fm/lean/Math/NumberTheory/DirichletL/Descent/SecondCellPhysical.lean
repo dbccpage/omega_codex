@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.PriorityProfile
-import number_theory.dirichlet_l.inversion.SecondSourceBlocks
+import NumberTheory.DirichletL.Descent.PriorityProfile
+import NumberTheory.DirichletL.Inversion.SecondSourceBlocks
 
 namespace OAI
 

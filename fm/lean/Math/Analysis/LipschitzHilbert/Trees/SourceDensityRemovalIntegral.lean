@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityForestIntegral
-import analysis.lipschitz_hilbert.trees.SourceDensitySpatialCost
+import Analysis.LipschitzHilbert.Trees.SourceDensityForestIntegral
+import Analysis.LipschitzHilbert.Trees.SourceDensitySpatialCost
 
 namespace OAI
 

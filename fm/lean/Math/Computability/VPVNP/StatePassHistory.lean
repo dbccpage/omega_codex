@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionHistory
+import Computability.VPVNP.CompressionHistory
 
 /-!
 # Field records for the actual slots of a compression pass

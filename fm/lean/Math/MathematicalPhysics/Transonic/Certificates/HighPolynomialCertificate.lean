@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.certificates.HighPlusCertificate
-import mathematical_physics.transonic.certificates.HighMinusCertificate
-import mathematical_physics.transonic.shooting.SonicContinuationLink
+import MathematicalPhysics.Transonic.Certificates.HighPlusCertificate
+import MathematicalPhysics.Transonic.Certificates.HighMinusCertificate
+import MathematicalPhysics.Transonic.Shooting.SonicContinuationLink
 
 namespace OAI
 

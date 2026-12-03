@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.BasedHorn
-import group_theory.finite_type.SimplexSign
+import GroupTheory.FiniteType.BasedHorn
+import GroupTheory.FiniteType.SimplexSign
 
 namespace OAI
 

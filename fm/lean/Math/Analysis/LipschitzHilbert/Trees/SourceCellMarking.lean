@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SourceMarkedPrediction
+import Analysis.LipschitzHilbert.Phase.SourceMarkedPrediction
 
 namespace OAI
 

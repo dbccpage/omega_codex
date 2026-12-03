@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.HomogeneousCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SaturationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.HomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SaturationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientFunctoriality
 
 /-! # Coordinate Base Change -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.WordBallQuadraticForms
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallQuadraticForms
 
 namespace OAI
 

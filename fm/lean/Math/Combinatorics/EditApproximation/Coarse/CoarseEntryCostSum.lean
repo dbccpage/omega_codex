@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseInitialWork
-import combinatorics.edit_approximation.refinement.PhysicalCoarseSeedLaw
-import combinatorics.edit_approximation.probability.FreshCoordinateCost
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseInitialWork
+import Combinatorics.EditApproximation.Refinement.PhysicalCoarseSeedLaw
+import Combinatorics.EditApproximation.Probability.FreshCoordinateCost
 
 namespace OAI
 

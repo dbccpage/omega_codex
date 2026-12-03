@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepEndpoint
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridCoordinates
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepEndpoint
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridCoordinates
 
 namespace OAI
 

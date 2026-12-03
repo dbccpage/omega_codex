@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.Driver
+import Computability.MinUncut.Machines.Driver
 
 namespace OAI
 

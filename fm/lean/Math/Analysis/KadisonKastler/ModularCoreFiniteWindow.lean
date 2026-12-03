@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConstructedCoreFiniteWindow
-import analysis.kadison_kastler.KMSUniqueness
+import Analysis.KadisonKastler.ConstructedCoreFiniteWindow
+import Analysis.KadisonKastler.KMSUniqueness
 
 namespace OAI
 

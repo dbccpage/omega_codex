@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.UnitaryIntertwining
+import Analysis.WeakInfiniteness.UnitaryIntertwining
 
 namespace OAI
 

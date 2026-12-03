@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.AmbientLeafGerm
-import geometry.split_tangent.CurveHomogeneousSections
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.ProjectiveLineFrame
-import geometry.split_tangent.RationalCurveFrames
+import Geometry.SplitTangent.AmbientLeafGerm
+import Geometry.SplitTangent.CurveHomogeneousSections
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.ProjectiveLineFrame
+import Geometry.SplitTangent.RationalCurveFrames
 
 namespace OAI
 

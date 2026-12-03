@@ -1,9 +1,9 @@
-import combinatorics.complete_crossing.CirclePlacement
-import combinatorics.complete_crossing.Subdivision
-import combinatorics.complete_crossing.SurgeryIntersections
-import combinatorics.complete_crossing.Truncation
-import combinatorics.crossing.ReconnectedVertexAvoidance
-import combinatorics.crossing.ReducedPolygonalPresentation
+import Combinatorics.CompleteCrossing.CirclePlacement
+import Combinatorics.CompleteCrossing.Subdivision
+import Combinatorics.CompleteCrossing.SurgeryIntersections
+import Combinatorics.CompleteCrossing.Truncation
+import Combinatorics.Crossing.ReconnectedVertexAvoidance
+import Combinatorics.Crossing.ReducedPolygonalPresentation
 
 namespace OAI
 

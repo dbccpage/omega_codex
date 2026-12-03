@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.TangentIdentity
+import NumberTheory.ArithmeticGroups.Lattices.TangentIdentity
 
 /-! # Coefficient Map -/
 

@@ -1,6 +1,6 @@
-import algebra.depth_five.DegreeWeight
-import algebra.depth_five.DegreeProductBounds
-import algebra.depth_five.SmallDegreeCorrections
+import Algebra.DepthFive.DegreeWeight
+import Algebra.DepthFive.DegreeProductBounds
+import Algebra.DepthFive.SmallDegreeCorrections
 
 namespace OAI
 

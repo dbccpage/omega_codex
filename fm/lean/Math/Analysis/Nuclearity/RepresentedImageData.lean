@@ -1,4 +1,4 @@
-import analysis.nuclearity.RepresentedAlgebra
+import Analysis.Nuclearity.RepresentedAlgebra
 
 namespace OAI
 

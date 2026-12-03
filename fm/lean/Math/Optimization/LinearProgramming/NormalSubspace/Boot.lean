@@ -1,10 +1,10 @@
-import optimization.linear_programming.normal_subspace.Placement
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.recovery.NumericCall
-import optimization.linear_programming.geometry.BorderService
-import optimization.linear_programming.ram.CallableWindow
+import Optimization.LinearProgramming.NormalSubspace.Placement
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.Recovery.NumericCall
+import Optimization.LinearProgramming.Geometry.BorderService
+import Optimization.LinearProgramming.RAM.CallableWindow
 
 /-! Typed subspace initialization inside the numeric bank of the public PCG solver.
 The service initializer is invoked on its genuine three-word native header and the two

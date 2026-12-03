@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.coulomb_radii.screening.UpperDeficit
-import analysis.coulomb_radii.limit_theory.AtomicOutKinetic
-import analysis.coulomb_radii.spectral_theory.SectorBottomBridge
-import analysis.coulomb_radii.random_fields.BinaryDeletion
-import analysis.coulomb_radii.screening.CoreCount
+import Analysis.CoulombRadii.Screening.UpperDeficit
+import Analysis.CoulombRadii.LimitTheory.AtomicOutKinetic
+import Analysis.CoulombRadii.SpectralTheory.SectorBottomBridge
+import Analysis.CoulombRadii.RandomFields.BinaryDeletion
+import Analysis.CoulombRadii.Screening.CoreCount
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetainedCalendarWidths
-import hierarchy.DescentDateBillRowRatio
-import hierarchy.DescentWalshDyadicChosen
+import Hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentDateBillRowRatio
+import Hierarchy.DescentWalshDyadicChosen
 
 namespace OAI
 /-! # Actual local ROM and host scan geometry for the retained chronological canvas -/

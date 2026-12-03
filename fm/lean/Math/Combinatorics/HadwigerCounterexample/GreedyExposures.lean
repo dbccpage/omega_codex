@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SpanDeficits
+import Combinatorics.HadwigerCounterexample.SpanDeficits
 
 namespace OAI
 

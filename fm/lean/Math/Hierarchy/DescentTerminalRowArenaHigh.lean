@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRowArena
+import Hierarchy.DescentTerminalRowArena
 
 namespace OAI
 /-! # The complete terminal row allocator preserves the words beyond its workspace -/

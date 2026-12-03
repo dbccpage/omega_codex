@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.CanonicalCrossingTail
-import number_theory.jacobsthal.estimates.NonisolatedSelectedOccurrence
-import number_theory.jacobsthal.partitions.CrossingMeshRate
+import NumberTheory.Jacobsthal.Estimates.CanonicalCrossingTail
+import NumberTheory.Jacobsthal.Estimates.NonisolatedSelectedOccurrence
+import NumberTheory.Jacobsthal.Partitions.CrossingMeshRate
 
 namespace OAI
 

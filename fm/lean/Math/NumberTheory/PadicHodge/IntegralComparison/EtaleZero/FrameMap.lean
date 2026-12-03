@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.zero.FrameAlgebras
-import number_theory.padic_hodge.integral_comparison.etale.DividedLiftIdeal
-import number_theory.padic_hodge.integral_comparison.crystalline.DividedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Zero.FrameAlgebras
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DividedLiftIdeal
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.DividedCoordinates
 
 /-! # Frame Map -/
 

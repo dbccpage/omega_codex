@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingCutCircuit
-import number_theory.two_point.bounds.PositivePrimeCostComparison
+import NumberTheory.TwoPoint.Bounds.PaddingCutCircuit
+import NumberTheory.TwoPoint.Bounds.PositivePrimeCostComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.CatalystSubstitutionTrace
-import hierarchy.CatalystSubstitutionInstall
+import Hierarchy.CatalystSubstitutionTrace
+import Hierarchy.CatalystSubstitutionInstall
 
 namespace OAI
 /-! # Physical substitution of a heterogeneous list of oracle occurrences

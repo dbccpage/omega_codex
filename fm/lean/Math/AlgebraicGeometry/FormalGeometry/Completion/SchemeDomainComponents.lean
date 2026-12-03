@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.LocalDomainComponents
+import AlgebraicGeometry.FormalGeometry.Completion.LocalDomainComponents
 import Mathlib.AlgebraicGeometry.Properties
 
 /-! # Scheme Domain Components -/

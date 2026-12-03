@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTorusBessel
+import NumberTheory.TwoPoint.Halasz.HalaszTorusBessel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.MixtureBounds
+import Probability.GaussianInformation.Dyadic.MixtureBounds
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

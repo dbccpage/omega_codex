@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.boundary.IntersectionCenters
-import algebraic_geometry.resolution.blowups.boundary_model.Smooth
-import algebraic_geometry.resolution.blowups.SupportedBlowupSmoothGluing
-import algebraic_geometry.resolution.blowups.GeneratedBlowupCover
-import algebraic_geometry.resolution.blowups.affine.QuotientBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntersectionCenters
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Smooth
+import AlgebraicGeometry.Resolution.Blowups.SupportedBlowupSmoothGluing
+import AlgebraicGeometry.Resolution.Blowups.GeneratedBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.Affine.QuotientBaseChange
 
 /-! # Local Smoothness -/
 

@@ -1,5 +1,5 @@
-import dynamics.standard_map.lyapunov.ActualLyapunov
-import dynamics.standard_map.components.Definitions
+import Dynamics.StandardMap.Lyapunov.ActualLyapunov
+import Dynamics.StandardMap.Components.Definitions
 
 namespace OAI
 

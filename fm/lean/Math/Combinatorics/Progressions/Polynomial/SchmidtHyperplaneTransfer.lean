@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.LatticeGaussianHyperplane
-import combinatorics.progressions.lattices.LatticeGaussianTemperature
-import combinatorics.progressions.lattices.NormalizedLatticeSheet
+import Combinatorics.Progressions.Lattices.LatticeGaussianHyperplane
+import Combinatorics.Progressions.Lattices.LatticeGaussianTemperature
+import Combinatorics.Progressions.Lattices.NormalizedLatticeSheet
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMAddressEffective
-import computability.near_square_root.InterchangeROMExpose
-import computability.near_square_root.InterchangeROMRecursionOpen
-import computability.near_square_root.InterchangeOuterReserves
+import Computability.NearSquareRoot.InterchangeROMAddressEffective
+import Computability.NearSquareRoot.InterchangeROMExpose
+import Computability.NearSquareRoot.InterchangeROMRecursionOpen
+import Computability.NearSquareRoot.InterchangeOuterReserves
 
 /-! # Literal full-row reserve program
 

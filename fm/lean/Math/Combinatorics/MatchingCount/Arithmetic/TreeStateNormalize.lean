@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeReach
-import combinatorics.matching_count.machines.TreeStateTable
+import Combinatorics.MatchingCount.Machines.TreeReach
+import Combinatorics.MatchingCount.Machines.TreeStateTable
 
 namespace OAI
 

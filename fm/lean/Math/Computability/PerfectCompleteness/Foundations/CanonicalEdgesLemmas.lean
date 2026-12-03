@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Tactic.DeriveFintype
-import computability.perfect_completeness.foundations.CanonicalKeys
+import Computability.PerfectCompleteness.Foundations.CanonicalKeys
 
 namespace OAI
 

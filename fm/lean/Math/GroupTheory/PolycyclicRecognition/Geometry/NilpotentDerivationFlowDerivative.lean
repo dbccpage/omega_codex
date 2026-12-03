@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentDerivationFlowSmooth
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentDerivationFlowSmooth
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Mul

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.KernelActionPicardRms
-import probability.log_concave.sampling.ProbabilityEndpoint
+import Probability.LogConcave.Numerics.KernelActionPicardRms
+import Probability.LogConcave.Sampling.ProbabilityEndpoint
 
 namespace OAI
 

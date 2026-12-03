@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.AdjointPolynomials
+import NumberTheory.Quaternion.Arithmetic.AdjointPolynomials
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Adjoint Closed -/

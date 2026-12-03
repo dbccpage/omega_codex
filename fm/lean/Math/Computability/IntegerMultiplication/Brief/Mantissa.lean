@@ -1,5 +1,5 @@
-import computability.integer_multiplication.brief.Plan
-import computability.integer_multiplication.grid.Tax
+import Computability.IntegerMultiplication.Brief.Plan
+import Computability.IntegerMultiplication.Grid.Tax
 
 namespace OAI
 namespace Computability

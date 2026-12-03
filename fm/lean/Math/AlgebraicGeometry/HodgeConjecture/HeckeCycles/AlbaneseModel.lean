@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseProduct
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AbelianDimension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QadicModelMap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseProduct
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AbelianDimension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QadicModelMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeSquare
 
 /-! # Albanese Model -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.UnitBall
-import probability.sk_gap.gaussian.GaussianProductUpperTailLipschitz
+import Probability.SKGap.Localization.UnitBall
+import Probability.SKGap.Gaussian.GaussianProductUpperTailLipschitz
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.FreeAlgebra
 import Mathlib.RingTheory.TwoSidedIdeal.Operations
 import Mathlib.RingTheory.TwoSidedIdeal.Kernel
-import topology.artin_groups.quivers.ReversibleQuiver
+import Topology.ArtinGroups.Quivers.ReversibleQuiver
 
 namespace OAI
 

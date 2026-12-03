@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedIdealCoordinateLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AffineFamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyTestPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedIdealCoordinateLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AffineFamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyTestPoints
 
 /-! # Saturated Intrinsic Family Recovery -/
 

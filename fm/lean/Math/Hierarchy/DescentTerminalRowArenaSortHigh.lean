@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRowArenaSort
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentTerminalRowArenaSort
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # External words above the offset and stable sorting passes -/

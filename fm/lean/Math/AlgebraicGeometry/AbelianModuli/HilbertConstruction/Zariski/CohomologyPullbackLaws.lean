@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyPullbackMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyInverseImageLaws
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.InverseImageComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.InverseImageIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyPullbackMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyInverseImageLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.InverseImageComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.InverseImageIdentity
 
 /-! # Cohomology Pullback Laws -/
 

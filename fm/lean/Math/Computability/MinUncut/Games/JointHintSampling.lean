@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.ListDecoding
+import Computability.MinUncut.Estimates.ListDecoding
 
 namespace OAI
 

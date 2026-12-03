@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SupportedFreeLinearity
-import geometry.immersion.closed_surface.MeanDifferences
+import Geometry.SurfaceImmersion.Correction.SupportedFreeLinearity
+import Geometry.Immersion.ClosedSurface.MeanDifferences
 
 namespace OAI
 

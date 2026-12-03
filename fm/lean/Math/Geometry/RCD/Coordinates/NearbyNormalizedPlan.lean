@@ -1,5 +1,5 @@
-import geometry.rcd.transport.NearbyEndpointPlan
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Transport.NearbyEndpointPlan
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

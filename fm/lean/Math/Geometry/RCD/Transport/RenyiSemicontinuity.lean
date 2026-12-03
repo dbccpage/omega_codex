@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiDualIntegral
+import Geometry.RCD.Transport.RenyiDualIntegral
 
 namespace OAI
 

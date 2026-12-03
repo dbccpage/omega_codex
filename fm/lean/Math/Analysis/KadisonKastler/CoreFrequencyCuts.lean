@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCommutantFourier
-import analysis.kadison_kastler.FrequencyNest
+import Analysis.KadisonKastler.RegularCommutantFourier
+import Analysis.KadisonKastler.FrequencyNest
 
 namespace OAI
 

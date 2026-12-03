@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTransferSweep
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTransferSweep
 
 namespace OAI
 

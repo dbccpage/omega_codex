@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective_line.AdjointIntegration
-import algebraic_geometry.divisor_class.chern.ZeroConnectionChart
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantCurvature
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.AdjointIntegration
+import AlgebraicGeometry.DivisorClass.Chern.ZeroConnectionChart
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantCurvature
 
 /-! # Covariant Bundle Coordinates -/
 

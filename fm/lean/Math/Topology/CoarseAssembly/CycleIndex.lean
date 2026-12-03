@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ToeplitzCompression
+import Topology.CoarseAssembly.ToeplitzCompression
 import Mathlib.Topology.Connected.TotallyDisconnected
 
 namespace OAI

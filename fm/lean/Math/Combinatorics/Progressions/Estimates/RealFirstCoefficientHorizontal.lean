@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FastCoefficientImage
-import combinatorics.progressions.estimates.RealDirectionExtension
-import combinatorics.progressions.polynomial.PolynomialDerivativeBounds
+import Combinatorics.Progressions.Estimates.FastCoefficientImage
+import Combinatorics.Progressions.Estimates.RealDirectionExtension
+import Combinatorics.Progressions.Polynomial.PolynomialDerivativeBounds
 
 namespace OAI
 

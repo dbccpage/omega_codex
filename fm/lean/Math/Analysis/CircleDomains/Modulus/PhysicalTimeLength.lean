@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalSubpaths
-import analysis.circle_domains.modulus.PathLengthLocality
+import Analysis.CircleDomains.Selection.PhysicalSubpaths
+import Analysis.CircleDomains.Modulus.PathLengthLocality
 
 namespace OAI
 

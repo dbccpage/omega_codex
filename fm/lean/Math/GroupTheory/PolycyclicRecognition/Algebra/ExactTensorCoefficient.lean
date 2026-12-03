@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ProjectiveTensorCoefficient
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveTensorCoefficient
 import Mathlib.RingTheory.Flat.CategoryTheory
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 

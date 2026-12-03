@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.SourceFiltrationExact
+import Algebra.Finitistic.Rectification.SourceFiltrationExact
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits HomologicalComplex CochainComplex

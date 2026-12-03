@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineRegularLift
+import Computability.MinUncut.Machines.MachineRegularLift
 
 namespace OAI
 

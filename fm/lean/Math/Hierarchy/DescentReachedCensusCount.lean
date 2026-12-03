@@ -1,6 +1,6 @@
-import hierarchy.DescentGroupStageData
-import hierarchy.DescentPackedHistoryMass
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentGroupStageData
+import Hierarchy.DescentPackedHistoryMass
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # The stored count of history records at a reached host, group and block -/

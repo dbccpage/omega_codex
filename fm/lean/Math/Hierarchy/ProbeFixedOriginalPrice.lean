@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogueActiveBill
-import hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.ProtocolRAMCatalogueActiveBill
+import Hierarchy.ProtocolRAMCatalogueAlignment
 
 namespace OAI
 /-! # Prices on the dense physical catalogue, including inactive padding -/

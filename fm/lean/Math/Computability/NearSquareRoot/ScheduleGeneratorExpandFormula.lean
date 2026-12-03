@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorAlphabetDigits
+import Computability.NearSquareRoot.ScheduleGeneratorAlphabetDigits
 import Mathlib.Computability.Partrec
 
 /-! # Numeric transition formulas for public input expansion -/

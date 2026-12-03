@@ -1,4 +1,4 @@
-import probability.gamma_passage.FiniteTilt
+import Probability.GammaPassage.FiniteTilt
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

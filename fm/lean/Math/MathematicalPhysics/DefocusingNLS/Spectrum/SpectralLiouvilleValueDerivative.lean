@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalLiouvillePair
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalLiouvillePair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MeasuredCompactDensitySources
+import Geometry.RCD.Metric.MeasuredCompactDensitySources
 
 namespace OAI
 

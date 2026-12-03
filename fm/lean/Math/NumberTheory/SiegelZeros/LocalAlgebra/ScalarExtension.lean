@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.determinants.DeterminantBridge
+import NumberTheory.SiegelZeros.Determinants.DeterminantBridge
 
 namespace OAI
 

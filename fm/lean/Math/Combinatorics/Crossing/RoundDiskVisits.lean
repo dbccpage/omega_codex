@@ -1,4 +1,4 @@
-import combinatorics.crossing.EndpointVisits
+import Combinatorics.Crossing.EndpointVisits
 
 namespace OAI
 

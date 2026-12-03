@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SourceTemplateInitialFinite
+import NumberTheory.Ostmann.Characters.SourceTemplateInitialFinite
 
 namespace OAI
 

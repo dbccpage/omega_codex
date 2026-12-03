@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.WindowTransport
-import combinatorics.sharp_ramsey.windows.IntegerOutput
-import combinatorics.sharp_ramsey.windows.OpenOutput
+import Combinatorics.SharpRamsey.Windows.WindowTransport
+import Combinatorics.SharpRamsey.Windows.IntegerOutput
+import Combinatorics.SharpRamsey.Windows.OpenOutput
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.encoding.PrivateFourier
-import computability.max_cut.encoding.TableKeysGame
-import computability.max_cut.games.RowErasureSliceQuotient
+import Computability.MaxCut.Encoding.PrivateFourier
+import Computability.MaxCut.Encoding.TableKeysGame
+import Computability.MaxCut.Games.RowErasureSliceQuotient
 
 namespace OAI
 

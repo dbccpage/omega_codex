@@ -1,5 +1,5 @@
-import computability.fourier_transform.Layout
-import computability.fourier_transform.ProgramConstruction
+import Computability.FourierTransform.Layout
+import Computability.FourierTransform.ProgramConstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterCutInduction
-import hierarchy.DescentChronologicalFinalEvent
+import Hierarchy.DescentRegisterCutInduction
+import Hierarchy.DescentChronologicalFinalEvent
 
 namespace OAI
 /-! # The public register and physical instruction at the final issued reset -/

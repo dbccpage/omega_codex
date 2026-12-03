@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.FamilyChart
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyRegularity
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.FamilyChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyRegularity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterFiber
 
 /-! # Endpoint Fiber -/
 

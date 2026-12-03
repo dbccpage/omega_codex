@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SphereCoreExhaustion
+import Analysis.CircleDomains.Topology.SphereCoreExhaustion
 
 namespace OAI
 

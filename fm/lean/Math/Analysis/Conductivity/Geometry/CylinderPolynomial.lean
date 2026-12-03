@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.CylinderJetOrthogonal
+import Analysis.Conductivity.Geometry.CylinderJetOrthogonal
 
 namespace OAI
 

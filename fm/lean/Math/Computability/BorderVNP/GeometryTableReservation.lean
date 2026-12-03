@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryAdvicePipeline
-import computability.vpvnp.CircuitComposition
+import Computability.BorderVNP.GeometryAdvicePipeline
+import Computability.VPVNP.CircuitComposition
 
 /-! # Reserving a fixed gate count for a geometry program
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseScaleMatrixProgram
-import combinatorics.contingency_tables.machines.ScaledWordProgram
-import combinatorics.contingency_tables.dense.DenseBooleanOffsets
+import Combinatorics.ContingencyTables.Dense.DenseScaleMatrixProgram
+import Combinatorics.ContingencyTables.Machines.ScaledWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseBooleanOffsets
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.DiagonalCostConvexity
-import analysis.biholder_transport.coordinates.ShortLocalMinimum
-import analysis.biholder_transport.linear_algebra.OuterDisplacementJetBound
+import Analysis.BiholderTransport.LinearAlgebra.DiagonalCostConvexity
+import Analysis.BiholderTransport.Coordinates.ShortLocalMinimum
+import Analysis.BiholderTransport.LinearAlgebra.OuterDisplacementJetBound
 
 namespace OAI
 

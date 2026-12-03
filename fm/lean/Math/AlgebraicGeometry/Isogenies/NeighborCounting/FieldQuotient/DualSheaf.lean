@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.field.PicardPresentation
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.PicardPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
 
 /-! # Dual Sheaf -/
 

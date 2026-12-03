@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.AddressInjectivity
-import measure_theory.dyadic_avoidance.RoutingPath
-import measure_theory.dyadic_avoidance.TrialAddresses
+import MeasureTheory.DyadicAvoidance.AddressInjectivity
+import MeasureTheory.DyadicAvoidance.RoutingPath
+import MeasureTheory.DyadicAvoidance.TrialAddresses
 
 namespace OAI
 

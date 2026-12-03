@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.section_fields.AlgebraicFields
-import algebraic_geometry.section_fields.GenericFiber
+import AlgebraicGeometry.SectionFields.AlgebraicFields
+import AlgebraicGeometry.SectionFields.GenericFiber
 
 namespace OAI
 

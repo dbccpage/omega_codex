@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.RawTrialFieldsEmission
-import computability.quantum_factoring.RetentionTemplateEmission
-import computability.quantum_factoring.LabelRecoveryEmission
-import computability.quantum_factoring.SamplerDecodeEmission
+import Computability.QuantumFactoring.RawTrialFieldsEmission
+import Computability.QuantumFactoring.RetentionTemplateEmission
+import Computability.QuantumFactoring.LabelRecoveryEmission
+import Computability.QuantumFactoring.SamplerDecodeEmission
 
 namespace OAI
 

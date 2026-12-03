@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CriticalSetClosed
+import Geometry.SurfaceImmersion.Geometry.CriticalSetClosed
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

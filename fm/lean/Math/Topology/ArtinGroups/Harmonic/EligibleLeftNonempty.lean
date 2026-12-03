@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.EligibleFactor
+import Topology.ArtinGroups.Harmonic.EligibleFactor
 
 namespace OAI
 

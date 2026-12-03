@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeIndicatorCollection
-import number_theory.cubic_moment.estimates.RepeatedPrimeCutoffMoments
+import NumberTheory.CubicMoment.Estimates.PrimeIndicatorCollection
+import NumberTheory.CubicMoment.Estimates.RepeatedPrimeCutoffMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.garden.Walk
+import Computability.IntegerMultiplication.Garden.Walk
 
 namespace OAI
 namespace Computability

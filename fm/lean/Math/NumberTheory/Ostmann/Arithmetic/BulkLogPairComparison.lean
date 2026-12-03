@@ -1,6 +1,6 @@
 import Mathlib.Topology.ContinuousMap.Bounded.Star
-import number_theory.ostmann.arithmetic.BulkPairPrimeComparison
-import number_theory.ostmann.arithmetic.BulkLogJointComparison
+import NumberTheory.Ostmann.Arithmetic.BulkPairPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.BulkLogJointComparison
 
 namespace OAI
 

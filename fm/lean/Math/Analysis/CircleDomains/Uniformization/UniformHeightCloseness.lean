@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.HeightVanishingConvergence
+import Analysis.CircleDomains.Uniformization.HeightVanishingConvergence
 
 namespace OAI
 

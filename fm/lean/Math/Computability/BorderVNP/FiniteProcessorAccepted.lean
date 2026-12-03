@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorRegions
-import computability.border_vnp.TeamSiteProcessorRowSupply
+import Computability.BorderVNP.FiniteProcessorRegions
+import Computability.BorderVNP.TeamSiteProcessorRowSupply
 
 /-! # Field output after all checks of a successful real processor row
 

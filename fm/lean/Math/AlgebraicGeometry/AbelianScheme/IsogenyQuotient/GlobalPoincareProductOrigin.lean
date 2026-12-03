@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormalizedProductOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.HorizontalProduct
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.VerticalProduct
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormalizedProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.HorizontalProduct
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.VerticalProduct
 
 /-! # Global Poincare Product Origin -/
 

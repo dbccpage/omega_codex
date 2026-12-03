@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasJetCoordinateRelation
-import geometry.surface_immersion.atlas.TensorChartRead
+import Geometry.SurfaceImmersion.Atlas.AtlasJetCoordinateRelation
+import Geometry.SurfaceImmersion.Atlas.TensorChartRead
 
 namespace OAI
 

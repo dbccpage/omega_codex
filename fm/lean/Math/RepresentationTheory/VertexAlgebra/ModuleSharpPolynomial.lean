@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSharpContraction
+import RepresentationTheory.VertexAlgebra.ModuleSharpContraction
 
 namespace OAI
 

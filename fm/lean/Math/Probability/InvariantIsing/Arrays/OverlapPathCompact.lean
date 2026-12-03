@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.Variational
+import Probability.InvariantIsing.Core.Variational
 
 namespace OAI
 

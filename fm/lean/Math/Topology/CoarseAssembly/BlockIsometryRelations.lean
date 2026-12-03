@@ -1,5 +1,5 @@
-import topology.coarse_assembly.ProjectionBlocks
-import topology.coarse_assembly.CoefficientDecomposition
+import Topology.CoarseAssembly.ProjectionBlocks
+import Topology.CoarseAssembly.CoefficientDecomposition
 
 namespace OAI
 

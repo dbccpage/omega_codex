@@ -1,4 +1,4 @@
-import analysis.cotype.BinaryCoordinates
+import Analysis.Cotype.BinaryCoordinates
 
 namespace OAI
 

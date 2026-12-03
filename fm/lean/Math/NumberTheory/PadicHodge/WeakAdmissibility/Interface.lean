@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.GeometricFiltration
-import number_theory.padic_hodge.weak_admissibility.ValuationStructure
+import NumberTheory.PadicHodge.WeakAdmissibility.GeometricFiltration
+import NumberTheory.PadicHodge.WeakAdmissibility.ValuationStructure
 
 /-! # Interface -/
 

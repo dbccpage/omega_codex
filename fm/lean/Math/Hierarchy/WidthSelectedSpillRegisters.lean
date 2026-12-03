@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedSelectedReturn
-import hierarchy.WidthSelectedSpillInputs
+import Hierarchy.TaggedWideFundedSelectedReturn
+import Hierarchy.WidthSelectedSpillInputs
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.JetPolynomial
-import geometry.relativity.cks.CollarExpansionInputNorm
+import Geometry.Relativity.CKS.JetPolynomial
+import Geometry.Relativity.CKS.CollarExpansionInputNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Regular Chart Restriction -/
 

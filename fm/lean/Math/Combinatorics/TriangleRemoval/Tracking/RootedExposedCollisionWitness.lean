@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.BirthGraph
+import Combinatorics.TriangleRemoval.Embeddings.BirthGraph
 
 namespace OAI
 

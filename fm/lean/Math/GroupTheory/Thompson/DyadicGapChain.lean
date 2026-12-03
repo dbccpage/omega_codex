@@ -1,4 +1,4 @@
-import group_theory.thompson.BasicInterval
+import GroupTheory.Thompson.BasicInterval
 
 namespace OAI
 

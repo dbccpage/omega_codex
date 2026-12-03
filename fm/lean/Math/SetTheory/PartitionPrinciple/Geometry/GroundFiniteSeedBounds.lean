@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundHistoryUnionBounds
+import SetTheory.PartitionPrinciple.Transfinite.GroundHistoryUnionBounds
 
 namespace OAI
 

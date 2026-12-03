@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPolynomialLaplacian
+import Probability.InvariantIsing.Haar.HaarPolynomialLaplacian
 
 namespace OAI
 

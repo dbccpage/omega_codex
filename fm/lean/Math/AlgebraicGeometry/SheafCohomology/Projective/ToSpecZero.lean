@@ -5,7 +5,7 @@ Authors: Chris Birkbeck
 This file has been modified.
 -/
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
-import algebraic_geometry.sheaf_cohomology.projective.AwayCongr
+import AlgebraicGeometry.SheafCohomology.Projective.AwayCongr
 
 /-! # To Spec Zero -/
 

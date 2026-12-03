@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.HullRouting
+import MathematicalPhysics.Heisenberg.HullRouting
 
 namespace OAI
 

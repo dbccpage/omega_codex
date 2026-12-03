@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseOrdinaryCoordinates
-import geometry.surface_immersion.atlas.PhaseTransitionRegularity
+import Geometry.SurfaceImmersion.Atlas.PhaseOrdinaryCoordinates
+import Geometry.SurfaceImmersion.Atlas.PhaseTransitionRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.Local
-import algebraic_geometry.resolution.blowups.ChartFlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Local
+import AlgebraicGeometry.Resolution.Blowups.ChartFlatBaseChange
 
 /-! # Reduced Global Blowup Lift -/
 

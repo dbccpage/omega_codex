@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.CaccioppoliSourceMass
+import Geometry.RCD.Harmonic.CaccioppoliSourceMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ChartNonstationary
-import measure_theory.falconer.angular.InverseStationaryCutoff
+import MeasureTheory.Falconer.Geometry.ChartNonstationary
+import MeasureTheory.Falconer.Angular.InverseStationaryCutoff
 
 namespace OAI
 

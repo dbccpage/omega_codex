@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.StalkMap
-import algebraic_geometry.intersection_theory.projection_formula.NormalizedStalkDivisor
-import algebraic_geometry.intersection_theory.projection_formula.generic.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.StalkMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalizedStalkDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Fields
 
 /-! # Stalk Fields -/
 

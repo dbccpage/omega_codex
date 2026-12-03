@@ -1,6 +1,6 @@
-import algebra.finitistic.rectification.VertexTensorLinear
-import algebra.finitistic.localization.TensorEvaluationFunctor
-import algebra.finitistic.rectification.ColumnProperties
+import Algebra.Finitistic.Rectification.VertexTensorLinear
+import Algebra.Finitistic.Localization.TensorEvaluationFunctor
+import Algebra.Finitistic.Rectification.ColumnProperties
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectedPackets
+import Analysis.LipschitzHilbert.Packets.SourceSelectedPackets
 import Mathlib.Data.List.Pairwise
 
 namespace OAI

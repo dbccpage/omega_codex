@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeSelection
-import computability.border_vnp.RoutingISABroadcastProof
+import Computability.BorderVNP.DiagonalNativeSelection
+import Computability.BorderVNP.RoutingISABroadcastProof
 
 /-! # Actual broadcast dispatch on the unit branch
 

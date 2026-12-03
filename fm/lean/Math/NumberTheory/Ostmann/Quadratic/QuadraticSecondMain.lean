@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSecondDyadic
-import number_theory.ostmann.quadratic.QuadraticFresnelArithmetic
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondDyadic
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelArithmetic
 
 namespace OAI
 

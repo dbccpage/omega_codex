@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.selection.SelectionBridge
+import NumberTheory.SiegelZeros.Selection.SelectionBridge
 
 namespace OAI
 

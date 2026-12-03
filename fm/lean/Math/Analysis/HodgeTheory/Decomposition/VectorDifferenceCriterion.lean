@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.VectorDifferences
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceCriterion
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevInv
+import Analysis.HodgeTheory.Decomposition.VectorDifferences
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceCriterion
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevInv
 
 /-! # Vector Difference Criterion -/
 

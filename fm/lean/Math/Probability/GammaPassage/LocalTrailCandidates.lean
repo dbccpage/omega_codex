@@ -1,6 +1,6 @@
-import probability.gamma_passage.CheapPathCounting
-import probability.gamma_passage.LoopErasure
-import probability.first_passage.CoordinateTails
+import Probability.GammaPassage.CheapPathCounting
+import Probability.GammaPassage.LoopErasure
+import Probability.FirstPassage.CoordinateTails
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

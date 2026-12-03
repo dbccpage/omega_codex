@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.integral.TateNaturality
-import algebraic_geometry.abelian_scheme.tate_comparison.TateAction
-import number_theory.padic_hodge.geometric_comparison.TateEndomorphismTransport
-import number_theory.padic_hodge.integral_comparison.DeterminantPolynomialResultant
+import NumberTheory.PadicHodge.IntegralComparison.Integral.TateNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateAction
+import NumberTheory.PadicHodge.GeometricComparison.TateEndomorphismTransport
+import NumberTheory.PadicHodge.IntegralComparison.DeterminantPolynomialResultant
 import Mathlib.RingTheory.TensorProduct.Finite
 
 /-! # Algebraic Tate Polynomial Action -/

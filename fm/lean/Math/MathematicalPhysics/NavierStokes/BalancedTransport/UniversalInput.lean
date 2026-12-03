@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.FiniteSimulator
+import MathematicalPhysics.NavierStokes.BalancedTransport.FiniteSimulator
 
 namespace OAI
 

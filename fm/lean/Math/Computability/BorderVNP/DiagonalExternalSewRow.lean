@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewIntervals
+import Computability.BorderVNP.DiagonalExternalSewIntervals
 
 /-! # Four arithmetic candidates for a low-team exterior cable record
 

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AnisotropicDyadic
-import geometry.heilbronn_triangle.WeightedNormalReduction
+import Geometry.HeilbronnTriangle.AnisotropicDyadic
+import Geometry.HeilbronnTriangle.WeightedNormalReduction
 
 namespace OAI
 

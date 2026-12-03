@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CompactTransfer
+import Analysis.IrrationalRotation.Model.CompactTransfer
 import Mathlib.Algebra.Order.Module.Field
 import Mathlib.Data.EReal.Inv
 import Mathlib.Tactic.Measurability

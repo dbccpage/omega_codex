@@ -1,4 +1,4 @@
-import algebra.determinantal.Multigraded
+import Algebra.Determinantal.Multigraded
 
 namespace OAI
 namespace PermanentBorder.Multigraded

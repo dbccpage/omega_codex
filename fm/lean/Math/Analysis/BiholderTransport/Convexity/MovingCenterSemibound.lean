@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.CoordinateMatrices
-import analysis.biholder_transport.regularity.JointMovingPrefix
-import analysis.biholder_transport.convexity.ShortPullbackSemibound
+import Analysis.BiholderTransport.Coordinates.CoordinateMatrices
+import Analysis.BiholderTransport.Regularity.JointMovingPrefix
+import Analysis.BiholderTransport.Convexity.ShortPullbackSemibound
 
 namespace OAI
 

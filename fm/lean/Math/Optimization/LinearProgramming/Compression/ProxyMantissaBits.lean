@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.ProxyMantissaProgram
-import optimization.linear_programming.compression.ProxyBoundedRun
-import optimization.linear_programming.compression.ProxySeriesBits
-import optimization.linear_programming.compression.ProxyGridBits
+import Optimization.LinearProgramming.Compression.ProxyMantissaProgram
+import Optimization.LinearProgramming.Compression.ProxyBoundedRun
+import Optimization.LinearProgramming.Compression.ProxySeriesBits
+import Optimization.LinearProgramming.Compression.ProxyGridBits
 
 /-! Polynomial rational encoding lengths throughout the full normalized
 small-logarithm computation, including its series and grid stages. -/

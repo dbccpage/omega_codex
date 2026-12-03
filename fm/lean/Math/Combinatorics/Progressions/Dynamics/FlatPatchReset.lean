@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DependentPatchValue
-import combinatorics.progressions.fourier.AffineTorusDensityIncrement
+import Combinatorics.Progressions.Estimates.DependentPatchValue
+import Combinatorics.Progressions.Fourier.AffineTorusDensityIncrement
 
 namespace OAI
 

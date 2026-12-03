@@ -1,5 +1,5 @@
-import analysis.markov_type.OrderedNormConstruction
-import analysis.markov_type.JamesEnflo
+import Analysis.MarkovType.OrderedNormConstruction
+import Analysis.MarkovType.JamesEnflo
 
 namespace OAI
 

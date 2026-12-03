@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedAmbientLogBounds
+import Combinatorics.Progressions.Estimates.AllocatedAmbientLogBounds
 
 namespace OAI
 

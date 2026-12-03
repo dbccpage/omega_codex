@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OverSpec
-import number_theory.padic_hodge.geometric_comparison.affine.CechSectionEpi
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OverSpec
+import NumberTheory.PadicHodge.GeometricComparison.Affine.CechSectionEpi
 
 /-! # Chart Section Epi -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.CrystallineRestrictionCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineRestrictionCoherence
 
 /-! # Crystalline Sheaf Coherence -/
 

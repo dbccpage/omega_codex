@@ -1,6 +1,6 @@
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.simplicial.SingularCounitSurjectivity
-import category_theory.thomason.transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Simplicial.SingularCounitSurjectivity
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
 
 namespace OAI
 

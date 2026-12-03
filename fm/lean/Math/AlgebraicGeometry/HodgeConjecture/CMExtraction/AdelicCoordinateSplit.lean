@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import algebraic_geometry.abelian_moduli.reference_family.AdelicData
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicIntegralInclusion
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicData
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicIntegralInclusion
 
 /-! # Adelic Coordinate Split -/
 

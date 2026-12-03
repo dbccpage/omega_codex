@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.EmbeddedOpenSubset
+import Geometry.SurfaceImmersion.Geometry.EmbeddedOpenSubset
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

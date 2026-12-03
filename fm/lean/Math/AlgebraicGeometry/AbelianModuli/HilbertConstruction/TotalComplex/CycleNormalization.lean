@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.RowElimination
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.RowElimination
 
 /-! # Cycle Normalization -/
 

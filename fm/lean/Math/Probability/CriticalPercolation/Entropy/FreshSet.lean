@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.entropy.Uniform01
-import probability.critical_percolation.entropy.EndpointKernel
+import Probability.CriticalPercolation.Entropy.Uniform01
+import Probability.CriticalPercolation.Entropy.EndpointKernel
 
 namespace OAI
 

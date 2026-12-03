@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.NonemptyAffineProjectionIncrement
-import analysis.riesz_rectifiability.projections.AffineProjectionCloseness
-import analysis.riesz_rectifiability.flatness.NeighborCellPlaneDirections
+import Analysis.RieszRectifiability.Projections.NonemptyAffineProjectionIncrement
+import Analysis.RieszRectifiability.Projections.AffineProjectionCloseness
+import Analysis.RieszRectifiability.Flatness.NeighborCellPlaneDirections
 
 namespace OAI
 

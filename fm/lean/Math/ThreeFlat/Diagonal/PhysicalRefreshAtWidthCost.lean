@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshTableWords
-import three_flat.diagonal.HistoryPhysicalStages
+import ThreeFlat.Diagonal.PhysicalRefreshTableWords
+import ThreeFlat.Diagonal.HistoryPhysicalStages
 
 namespace OAI
 /-! # Root width and typed cost of the refresh at its installed successor width -/

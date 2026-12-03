@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.NestedFiltration
-import number_theory.padic_hodge.geometric_comparison.SplitFiltration
-import number_theory.padic_hodge.geometric_comparison.SplitDeterminant
+import NumberTheory.PadicHodge.GeometricComparison.NestedFiltration
+import NumberTheory.PadicHodge.GeometricComparison.SplitFiltration
+import NumberTheory.PadicHodge.GeometricComparison.SplitDeterminant
 
 /-! # Weak Admissibility Split -/
 

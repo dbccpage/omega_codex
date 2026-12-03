@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedRecenteredL1Source
-import combinatorics.progressions.estimates.PhysicalL1SourceAccuracy
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredL1Source
+import Combinatorics.Progressions.Estimates.PhysicalL1SourceAccuracy
 
 namespace OAI
 

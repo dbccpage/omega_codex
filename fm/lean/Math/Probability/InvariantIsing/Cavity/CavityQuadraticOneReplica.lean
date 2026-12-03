@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOneReplicaGaussian
-import probability.invariant_ising.cavity.CavityInnovationCovariancePositive
+import Probability.InvariantIsing.Cavity.CavityOneReplicaGaussian
+import Probability.InvariantIsing.Cavity.CavityInnovationCovariancePositive
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFlowWalsh
-import hierarchy.DescentResetOriginalPlanes
-import hierarchy.DescentResetFlowColumns
+import Hierarchy.DescentPackedFlowWalsh
+import Hierarchy.DescentResetOriginalPlanes
+import Hierarchy.DescentResetFlowColumns
 
 namespace OAI
 /-! # The original packed old-census and signed-cable fields of a measured reset -/

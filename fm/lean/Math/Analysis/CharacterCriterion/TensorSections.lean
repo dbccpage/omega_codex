@@ -1,4 +1,4 @@
-import analysis.character_criterion.PrimeSpectrum
+import Analysis.CharacterCriterion.PrimeSpectrum
 
 namespace OAI
 

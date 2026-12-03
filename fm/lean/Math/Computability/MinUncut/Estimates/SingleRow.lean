@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.games.JointCoefficient
-import computability.min_uncut.analysis.Hermite
+import Computability.MinUncut.Games.JointCoefficient
+import Computability.MinUncut.Analysis.Hermite
 
 namespace OAI
 

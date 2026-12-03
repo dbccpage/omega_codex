@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.QuotientLocalClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.QuotientLocalClassification
 
 /-! # Quotient Family Uniqueness -/
 

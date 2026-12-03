@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedOrdinaryLongPhysicalTerminalConclusion
-import combinatorics.progressions.polynomial.AllocatedNestedDegreeInduction
+import Combinatorics.Progressions.Estimates.AllocatedOrdinaryLongPhysicalTerminalConclusion
+import Combinatorics.Progressions.Polynomial.AllocatedNestedDegreeInduction
 
 namespace OAI
 

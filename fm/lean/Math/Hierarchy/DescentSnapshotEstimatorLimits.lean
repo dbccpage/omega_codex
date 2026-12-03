@@ -1,8 +1,8 @@
-import hierarchy.DescentResetEstimatorWordRoom
-import hierarchy.DescentResetWalshScaleNumbers
-import hierarchy.DescentRoundQuota
-import hierarchy.DescentGlobalControlRoom
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentResetEstimatorWordRoom
+import Hierarchy.DescentResetWalshScaleNumbers
+import Hierarchy.DescentRoundQuota
+import Hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Uniform word bounds for the exact reset Walsh score and stencil header -/

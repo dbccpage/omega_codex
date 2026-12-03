@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.HyperplanePullbackAmpleness
-import representation_theory.theta.geometric.CanonicalPowerIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import RepresentationTheory.Theta.Geometric.HyperplanePullbackAmpleness
+import RepresentationTheory.Theta.Geometric.CanonicalPowerIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 
 /-! # Quotient Ampleness -/
 

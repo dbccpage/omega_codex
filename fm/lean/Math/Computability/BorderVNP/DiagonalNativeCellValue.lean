@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCallState
-import computability.border_vnp.RoutingISASparseCells
+import Computability.BorderVNP.DiagonalNativeCallState
+import Computability.BorderVNP.RoutingISASparseCells
 
 /-! # Native weighted cell calls with a state-dependent continuation
 

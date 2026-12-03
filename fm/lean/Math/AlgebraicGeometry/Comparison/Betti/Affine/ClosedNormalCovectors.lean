@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.affine.PointDerivationRealization
-import algebraic_geometry.comparison.betti.PointDerivationDescent
-import algebraic_geometry.comparison.betti.affine.TangentDerivation
-import algebraic_geometry.comparison.betti.affine.ChartCotangentRealization
+import AlgebraicGeometry.Comparison.Betti.Affine.PointDerivationRealization
+import AlgebraicGeometry.Comparison.Betti.PointDerivationDescent
+import AlgebraicGeometry.Comparison.Betti.Affine.TangentDerivation
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartCotangentRealization
 
 /-! # Closed Normal Covectors -/
 

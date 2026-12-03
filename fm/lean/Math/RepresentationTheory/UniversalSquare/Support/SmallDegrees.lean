@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.finite.DegreeFive
-import representation_theory.universal_square.finite.DegreeSeven
-import representation_theory.universal_square.finite.DegreeEight
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Finite.DegreeFive
+import RepresentationTheory.UniversalSquare.Finite.DegreeSeven
+import RepresentationTheory.UniversalSquare.Finite.DegreeEight
 
 namespace OAI
 

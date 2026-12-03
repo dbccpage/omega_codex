@@ -1,4 +1,4 @@
-import probability.sle.angle.AngleSpectralPairing
+import Probability.SLE.Angle.AngleSpectralPairing
 import Mathlib.Topology.ContinuousMap.Weierstrass
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TorsionBlockSubgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.TorsionBlockSubgroups
 
 /-! # Chosen Torsion Kernel -/
 

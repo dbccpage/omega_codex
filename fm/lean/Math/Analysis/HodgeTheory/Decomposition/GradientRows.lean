@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.VectorGradient
+import Analysis.HodgeTheory.Decomposition.VectorGradient
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-! # Gradient Rows -/

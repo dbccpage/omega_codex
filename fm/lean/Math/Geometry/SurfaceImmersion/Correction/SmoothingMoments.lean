@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Vandermonde
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import geometry.surface_immersion.geometry.LowJetChainRule
+import Geometry.SurfaceImmersion.Geometry.LowJetChainRule
 
 namespace OAI
 

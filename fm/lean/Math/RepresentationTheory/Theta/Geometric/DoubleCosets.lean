@@ -1,5 +1,5 @@
-import algebra.modules.ElementaryDivisors
-import representation_theory.theta.geometric.Lattices
+import Algebra.Modules.ElementaryDivisors
+import RepresentationTheory.Theta.Geometric.Lattices
 
 /-! # Double Cosets -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SlicedRemainderDensityFamily
+import Combinatorics.Progressions.Probability.SlicedRemainderDensityFamily
 
 namespace OAI
 

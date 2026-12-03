@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostFanBK
+import Probability.BenjaminiSchramm.GhostFanBK
 
 namespace OAI
 

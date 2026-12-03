@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.DyadicPrecision
-import combinatorics.independent_sets.geometry.CoordinateAverage
+import Combinatorics.IndependentSets.Reduction.DyadicPrecision
+import Combinatorics.IndependentSets.Geometry.CoordinateAverage
 
 namespace OAI
 

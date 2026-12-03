@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMHistogram
 
 namespace OAI
 /-! # Physical operand bounds of the native bounded-multiplication expression -/

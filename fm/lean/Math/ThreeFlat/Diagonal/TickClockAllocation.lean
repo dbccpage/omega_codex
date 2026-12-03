@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickChronology
-import three_flat.diagonal.GroupCount
+import ThreeFlat.Diagonal.TickChronology
+import ThreeFlat.Diagonal.GroupCount
 
 namespace OAI
 /-! # The seven-phase clock at the diagonal theorem's dyadic parameters -/

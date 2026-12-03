@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FiniteProductCellMean
+import Combinatorics.Progressions.Estimates.FiniteProductCellMean
 
 namespace OAI
 

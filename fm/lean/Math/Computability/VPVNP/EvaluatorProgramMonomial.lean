@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorMonomialSchedule
-import computability.vpvnp.EvaluatorProgramRawInput
+import Computability.VPVNP.EvaluatorMonomialSchedule
+import Computability.VPVNP.EvaluatorProgramRawInput
 
 /-!
 # The monomial scheduler on binary advice and exponents

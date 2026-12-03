@@ -1,6 +1,6 @@
-import analysis.triangular.construction.TailJetVector
-import analysis.triangular.envelope.TailEnvelopeSeries
-import analysis.triangular.envelope.EnvelopeSums
+import Analysis.Triangular.Construction.TailJetVector
+import Analysis.Triangular.Envelope.TailEnvelopeSeries
+import Analysis.Triangular.Envelope.EnvelopeSums
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PortGraph
+import Combinatorics.VariableWL.PortGraph
 
 namespace OAI
 

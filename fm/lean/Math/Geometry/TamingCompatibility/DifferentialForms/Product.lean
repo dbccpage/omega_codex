@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.MemSobolevSum
+import Geometry.TamingCompatibility.Elliptic.MemSobolevSum
 
 namespace OAI
 

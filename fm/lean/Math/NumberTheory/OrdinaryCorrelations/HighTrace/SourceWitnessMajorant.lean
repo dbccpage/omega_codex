@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.SourceManyWitnessTests
-import number_theory.ordinary_correlations.high_trace.SourceWitnessError
-import number_theory.ordinary_correlations.high_trace.AvgFintypeChange
-import number_theory.ordinary_correlations.high_trace.NumericalLine
-import number_theory.ordinary_correlations.high_trace.CylinderBudget
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceManyWitnessTests
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceWitnessError
+import NumberTheory.OrdinaryCorrelations.HighTrace.AvgFintypeChange
+import NumberTheory.OrdinaryCorrelations.HighTrace.NumericalLine
+import NumberTheory.OrdinaryCorrelations.HighTrace.CylinderBudget
 
 namespace OAI
 

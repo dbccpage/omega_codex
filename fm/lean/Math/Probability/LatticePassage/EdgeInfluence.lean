@@ -1,4 +1,4 @@
-import probability.lattice_passage.LocalPassage
+import Probability.LatticePassage.LocalPassage
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

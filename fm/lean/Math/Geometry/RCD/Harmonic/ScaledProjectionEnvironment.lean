@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.RegularProjectionEnvironment
-import geometry.rcd.coordinates.ScaledRegularData
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.RegularProjectionEnvironment
+import Geometry.RCD.Coordinates.ScaledRegularData
 
 namespace OAI
 

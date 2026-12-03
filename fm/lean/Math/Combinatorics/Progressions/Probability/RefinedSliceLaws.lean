@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueRefinementBudgets
+import Combinatorics.Progressions.Lattices.ResidueRefinementBudgets
 
 namespace OAI
 

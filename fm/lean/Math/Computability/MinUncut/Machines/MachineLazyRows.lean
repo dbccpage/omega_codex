@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.MachineRegularLift
-import computability.min_uncut.machines.MachinePortReindex
-import computability.min_uncut.pcp.PreprocessingLazyWords
+import Computability.MinUncut.Machines.MachineRegularLift
+import Computability.MinUncut.Machines.MachinePortReindex
+import Computability.MinUncut.PCP.PreprocessingLazyWords
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.batch_descent.Transform
+import LinearAlgebra.MatrixExponent.BatchDescent.Transform
 
 /-!
 # Matching active rows with multiplicity

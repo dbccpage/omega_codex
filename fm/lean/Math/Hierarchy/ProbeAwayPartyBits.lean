@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireChosenPackets
+import Hierarchy.TaggedWireChosenPackets
 
 namespace OAI
 /-! # Every inactive party contributes a scalar one and a singleton wire state -/

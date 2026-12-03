@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.ValueFeasible
-import analysis.matrix_signing.potential.StationaryPairing
-import analysis.matrix_signing.potential.DerivPathObjective
+import Analysis.MatrixSigning.Potential.ValueFeasible
+import Analysis.MatrixSigning.Potential.StationaryPairing
+import Analysis.MatrixSigning.Potential.DerivPathObjective
 
 namespace OAI
 

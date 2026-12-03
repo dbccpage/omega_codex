@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.ReflectedChoiceEnergy
-import number_theory.dirichlet_l.moments.UniformReflectionApproximation
-import number_theory.dirichlet_l.energy.ReferenceLowWindow
-import number_theory.dirichlet_l.energy.ReferenceDivisors
+import NumberTheory.DirichletL.Moments.ReflectedChoiceEnergy
+import NumberTheory.DirichletL.Moments.UniformReflectionApproximation
+import NumberTheory.DirichletL.Energy.ReferenceLowWindow
+import NumberTheory.DirichletL.Energy.ReferenceDivisors
 
 namespace OAI
 

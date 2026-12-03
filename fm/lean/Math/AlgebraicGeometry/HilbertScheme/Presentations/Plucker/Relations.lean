@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.Ideal
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.Ideal
 
 /-! # Relations -/
 

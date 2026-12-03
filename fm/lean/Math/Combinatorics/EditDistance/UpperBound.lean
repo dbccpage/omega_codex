@@ -1,7 +1,7 @@
-import combinatorics.edit_distance.UpperRecursion
-import combinatorics.edit_distance.UpperParameters
-import combinatorics.edit_distance.CutRealization
-import combinatorics.edit_distance.DistortionMonotonicity
+import Combinatorics.EditDistance.UpperRecursion
+import Combinatorics.EditDistance.UpperParameters
+import Combinatorics.EditDistance.CutRealization
+import Combinatorics.EditDistance.DistortionMonotonicity
 
 namespace OAI
 

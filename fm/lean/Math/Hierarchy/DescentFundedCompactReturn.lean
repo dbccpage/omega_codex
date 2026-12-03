@@ -1,7 +1,7 @@
-import hierarchy.DescentFundedStageReturn
-import hierarchy.DescentFundedCensusInvoice
-import hierarchy.DescentIssuedQuantityPlanes
-import hierarchy.DescentVenueQuantityState
+import Hierarchy.DescentFundedStageReturn
+import Hierarchy.DescentFundedCensusInvoice
+import Hierarchy.DescentIssuedQuantityPlanes
+import Hierarchy.DescentVenueQuantityState
 
 namespace OAI
 /-! # The consecutive native reset and compact per-block census -/

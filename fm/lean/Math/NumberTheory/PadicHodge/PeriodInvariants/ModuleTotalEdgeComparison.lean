@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalComparison
-import algebraic_geometry.comparison.betti.TotalComplexEdge
-import algebraic_geometry.comparison.betti.TotalAdditiveFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalComparison
+import AlgebraicGeometry.Comparison.Betti.TotalComplexEdge
+import AlgebraicGeometry.Comparison.Betti.TotalAdditiveFunctor
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Limits
 import Mathlib.Algebra.Category.ModuleCat.Colimits

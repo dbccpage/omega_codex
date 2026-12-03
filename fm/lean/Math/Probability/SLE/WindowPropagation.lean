@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.PhysicalMeshPast
+import Probability.SLE.PhysicalMeshPast
 
 namespace OAI
 

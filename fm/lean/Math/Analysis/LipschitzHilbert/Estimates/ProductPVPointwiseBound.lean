@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValue
-import analysis.lipschitz_hilbert.fourier.SchwartzGlobalLipschitz
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValue
+import Analysis.LipschitzHilbert.Fourier.SchwartzGlobalLipschitz
 
 namespace OAI
 

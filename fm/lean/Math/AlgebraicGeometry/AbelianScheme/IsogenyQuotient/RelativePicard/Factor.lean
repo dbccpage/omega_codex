@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.Factor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.Factor
 
 /-! # Factor -/
 

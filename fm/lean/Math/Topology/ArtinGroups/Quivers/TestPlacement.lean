@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.cancellation.ScalarPivot
-import topology.artin_groups.quivers.TestIndex
+import Topology.ArtinGroups.Cancellation.ScalarPivot
+import Topology.ArtinGroups.Quivers.TestIndex
 
 namespace OAI
 

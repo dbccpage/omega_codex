@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineExpanderFamilyTransferLemmas
+import Computability.UniqueGames.Machines.MachineExpanderFamilyTransferLemmas
 
 namespace OAI
 

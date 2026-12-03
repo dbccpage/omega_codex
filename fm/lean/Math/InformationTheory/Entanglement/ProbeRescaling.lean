@@ -1,5 +1,5 @@
-import information_theory.entanglement.NormalizedProbe
-import information_theory.entanglement.ConditionedLaw
+import InformationTheory.Entanglement.NormalizedProbe
+import InformationTheory.Entanglement.ConditionedLaw
 
 namespace OAI
 

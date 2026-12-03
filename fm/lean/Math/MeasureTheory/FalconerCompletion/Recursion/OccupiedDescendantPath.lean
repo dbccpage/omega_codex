@@ -1,13 +1,13 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.BranchCounts
-import measure_theory.falconer.recursion.BranchTransitions
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.estimates.ResidualFullChildNearFar
-import measure_theory.falconer_completion.graphs.PairAmbientGoodRadialIffDistanceGood
-import measure_theory.falconer_completion.recursion.Extend
-import measure_theory.falconer_completion.recursion.ProfileLipschitz
-import measure_theory.falconer_completion.recursion.RecursiveEnvironment
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.BranchCounts
+import MeasureTheory.Falconer.Recursion.BranchTransitions
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Estimates.ResidualFullChildNearFar
+import MeasureTheory.FalconerCompletion.Graphs.PairAmbientGoodRadialIffDistanceGood
+import MeasureTheory.FalconerCompletion.Recursion.Extend
+import MeasureTheory.FalconerCompletion.Recursion.ProfileLipschitz
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveEnvironment
 
 namespace OAI
 

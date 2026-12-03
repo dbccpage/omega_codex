@@ -1,4 +1,4 @@
-import computability.integer_multiplication.hook.Swap
+import Computability.IntegerMultiplication.Hook.Swap
 
 namespace OAI
 namespace Computability

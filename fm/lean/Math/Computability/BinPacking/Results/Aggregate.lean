@@ -1,2 +1,2 @@
-import computability.bin_packing.machines.PackingCountMachine
-import computability.bin_packing.results.AlgorithmEquivalence
+import Computability.BinPacking.Machines.PackingCountMachine
+import Computability.BinPacking.Results.AlgorithmEquivalence

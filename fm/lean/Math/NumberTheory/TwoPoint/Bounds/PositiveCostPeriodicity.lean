@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.EndpointResidueAverage
-import number_theory.two_point.bounds.PaddingDeletionIdentity
+import NumberTheory.TwoPoint.Bounds.EndpointResidueAverage
+import NumberTheory.TwoPoint.Bounds.PaddingDeletionIdentity
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpDenseProgram
-import algorithms.subexponential_sat.SubexpCoefficientLookup
-import algorithms.subexponential_sat.SubexpCanonicalWords
-import algorithms.subexponential_sat.SubexpCanonicalDense
-import algorithms.subexponential_sat.SubexpDenseSerialization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpDenseProgram
+import Algorithms.SubexponentialSAT.SubexpCoefficientLookup
+import Algorithms.SubexponentialSAT.SubexpCanonicalWords
+import Algorithms.SubexponentialSAT.SubexpCanonicalDense
+import Algorithms.SubexponentialSAT.SubexpDenseSerialization
 
 namespace OAI.Algorithms
 

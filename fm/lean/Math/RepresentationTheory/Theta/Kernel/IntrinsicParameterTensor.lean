@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicFrameAnalytic
-import representation_theory.theta.kernel.IntrinsicAmbientRegularity
-import representation_theory.theta.kernel.IntrinsicTensorAnalytic
+import RepresentationTheory.Theta.Kernel.IntrinsicFrameAnalytic
+import RepresentationTheory.Theta.Kernel.IntrinsicAmbientRegularity
+import RepresentationTheory.Theta.Kernel.IntrinsicTensorAnalytic
 
 /-! # Intrinsic Parameter Tensor -/
 

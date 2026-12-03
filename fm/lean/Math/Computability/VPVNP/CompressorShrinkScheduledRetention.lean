@@ -1,10 +1,10 @@
-import computability.vpvnp.CompressorSourceGroups
-import computability.vpvnp.CompressorShrinkOldFieldTransfer
-import computability.vpvnp.CompressorShrinkReadbackTransfer
-import computability.vpvnp.CompressorShrinkSlotPhysicalSpace
-import computability.vpvnp.CompressorShrinkTablesPhysical
-import computability.vpvnp.CompressorSlotCopiedTables
-import computability.vpvnp.CompressorShrinkResidentFinal
+import Computability.VPVNP.CompressorSourceGroups
+import Computability.VPVNP.CompressorShrinkOldFieldTransfer
+import Computability.VPVNP.CompressorShrinkReadbackTransfer
+import Computability.VPVNP.CompressorShrinkSlotPhysicalSpace
+import Computability.VPVNP.CompressorShrinkTablesPhysical
+import Computability.VPVNP.CompressorSlotCopiedTables
+import Computability.VPVNP.CompressorShrinkResidentFinal
 
 /-! # Readbacks after the shrinking slot packets and the canonical incidence copy
 

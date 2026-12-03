@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothArcParameterExtension
+import Geometry.SurfaceImmersion.Whitney.SmoothArcParameterExtension
 
 namespace OAI
 

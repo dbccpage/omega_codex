@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryGroupReadCosts
-import combinatorics.edit_approximation.binary.BinaryCellReads
+import Combinatorics.EditApproximation.Binary.BinaryGroupReadCosts
+import Combinatorics.EditApproximation.Binary.BinaryCellReads
 
 namespace OAI
 

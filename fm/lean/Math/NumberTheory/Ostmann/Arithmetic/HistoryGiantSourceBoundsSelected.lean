@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantSourceBoundsBasic
-import number_theory.ostmann.construction.ActualAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantSourceBoundsBasic
+import NumberTheory.Ostmann.Construction.ActualAmplitude
 
 namespace OAI
 

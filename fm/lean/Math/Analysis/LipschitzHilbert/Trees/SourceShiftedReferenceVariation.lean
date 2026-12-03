@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceSelectedVariation
-import analysis.lipschitz_hilbert.trees.SourceResidualGeometry
+import Analysis.LipschitzHilbert.Trees.SourceReferenceSelectedVariation
+import Analysis.LipschitzHilbert.Trees.SourceResidualGeometry
 
 namespace OAI
 

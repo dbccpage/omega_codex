@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.ValuativeCriterion
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.StructureProperties
-import algebraic_geometry.hilbert_scheme.presentations.relative.GrassmannianProjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.ValuativeCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.StructureProperties
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.GrassmannianProjectivity
 
 /-! # Proper -/
 

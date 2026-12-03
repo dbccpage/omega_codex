@@ -1,4 +1,4 @@
-import analysis.strict_means.HorizontalLength
+import Analysis.StrictMeans.HorizontalLength
 
 namespace OAI
 

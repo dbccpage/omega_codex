@@ -1,4 +1,4 @@
-import hierarchy.ProbeAperturePackedChord
+import Hierarchy.ProbeAperturePackedChord
 
 namespace OAI
 /-! # The same fixed packer with explicit zero guards for all padded private bits -/

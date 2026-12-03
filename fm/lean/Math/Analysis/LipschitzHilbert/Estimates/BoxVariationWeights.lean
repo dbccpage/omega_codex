@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.TransverseBoxDecay
-import analysis.lipschitz_hilbert.estimates.TileLatticeEnvelope
-import analysis.lipschitz_hilbert.estimates.VariationSum
+import Analysis.LipschitzHilbert.Geometry.TransverseBoxDecay
+import Analysis.LipschitzHilbert.Estimates.TileLatticeEnvelope
+import Analysis.LipschitzHilbert.Estimates.VariationSum
 
 namespace OAI
 

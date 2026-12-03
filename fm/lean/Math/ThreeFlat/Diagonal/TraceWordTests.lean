@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProgram
-import three_flat.diagonal.TraceFetchCircuit
+import Computability.VPVNP.RAMProgram
+import ThreeFlat.Diagonal.TraceFetchCircuit
 
 namespace OAI
 /-! # Local bit tests on a RAM register -/

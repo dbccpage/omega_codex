@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Prod
-import number_theory.ostmann.preliminaries.PhaseDistance
+import NumberTheory.Ostmann.Preliminaries.PhaseDistance
 
 namespace OAI
 

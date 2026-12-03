@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.RecursiveProfiles
-import combinatorics.sensitivity.Tournament
+import Combinatorics.Sensitivity.RecursiveProfiles
+import Combinatorics.Sensitivity.Tournament
 
 namespace OAI
 

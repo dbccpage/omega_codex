@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCoreCatalogueHeader
-import hierarchy.ProtocolRAMPurchaseCTShape
-import hierarchy.ProbeStageRegularization
+import Hierarchy.ProtocolRAMCoreCatalogueHeader
+import Hierarchy.ProtocolRAMPurchaseCTShape
+import Hierarchy.ProbeStageRegularization
 
 namespace OAI
 /-! # Native CT operands of a positive core catalogue row -/

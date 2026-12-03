@@ -1,4 +1,4 @@
-import computability.fourier_circuit.ToeplitzCross
+import Computability.FourierCircuit.ToeplitzCross
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorUnitCoefficient
-import arithmetic_geometry.ordinary_locus.openness.ProjectivePolynomialQuotient
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveChartScalars
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorUnitCoefficient
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectivePolynomialQuotient
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveChartScalars
 
 /-! # Projective Normalized Sections -/
 

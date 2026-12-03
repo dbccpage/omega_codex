@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.SmallCircleHomology
+import AlgebraicGeometry.CycleClass.Geometric.SmallCircleHomology
 
 /-! # Circle Equator Orientation -/
 

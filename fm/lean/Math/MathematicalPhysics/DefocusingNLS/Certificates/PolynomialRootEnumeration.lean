@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.PolynomialDisk
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialDisk
 import Mathlib.Algebra.Polynomial.Roots
 
 namespace OAI

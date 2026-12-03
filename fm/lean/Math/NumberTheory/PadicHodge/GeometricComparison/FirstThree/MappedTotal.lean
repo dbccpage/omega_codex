@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.MappedTotalOne
-import number_theory.padic_hodge.geometric_comparison.NaturalTotalImage
-import number_theory.padic_hodge.geometric_comparison.ComplexMap
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.MappedTotalOne
+import NumberTheory.PadicHodge.GeometricComparison.NaturalTotalImage
+import NumberTheory.PadicHodge.GeometricComparison.ComplexMap
 
 /-! # Mapped Total -/
 

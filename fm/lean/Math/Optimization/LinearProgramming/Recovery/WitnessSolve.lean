@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.WitnessSolveCall
-import optimization.linear_programming.recovery.WitnessExport
+import Optimization.LinearProgramming.Recovery.WitnessSolveCall
+import Optimization.LinearProgramming.Recovery.WitnessExport
 
 /-! Invoke rectangular elimination on a caller-supplied augmented tape and keep
 the resulting vector in the caller's designated high scalar window. -/

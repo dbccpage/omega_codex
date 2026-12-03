@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ImageChartsIn
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeCharts
+import Geometry.ComplexTorus.RiemannProjectivity.ImageChartsIn
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeCharts
 
 /-! # Cone Image -/
 

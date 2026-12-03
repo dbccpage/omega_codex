@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.TrajectoryStages
+import GroupTheory.SimpleAmenable.Configurations.TrajectoryStages
 
 namespace OAI
 

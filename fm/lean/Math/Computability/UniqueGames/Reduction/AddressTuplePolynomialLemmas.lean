@@ -1,9 +1,9 @@
-import computability.unique_games.machines.MachineTupleOdometer
-import computability.unique_games.pcp.SourceLoopInitLemmas
-import computability.unique_games.pcp.SourceRuntimeSpace
-import computability.unique_games.reduction.AddressMachineSpace
-import computability.unique_games.reduction.AddressTupleBody
-import computability.unique_games.reduction.AddressTupleBudget
+import Computability.UniqueGames.Machines.MachineTupleOdometer
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
+import Computability.UniqueGames.PCP.SourceRuntimeSpace
+import Computability.UniqueGames.Reduction.AddressMachineSpace
+import Computability.UniqueGames.Reduction.AddressTupleBody
+import Computability.UniqueGames.Reduction.AddressTupleBudget
 
 namespace OAI
 

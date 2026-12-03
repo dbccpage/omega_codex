@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateInitialPhase
-import number_theory.ostmann.characters.TemplateOutgoingProduct
-import number_theory.ostmann.characters.TemplatePivotCollapse
+import NumberTheory.Ostmann.Characters.TemplateInitialPhase
+import NumberTheory.Ostmann.Characters.TemplateOutgoingProduct
+import NumberTheory.Ostmann.Characters.TemplatePivotCollapse
 
 namespace OAI
 

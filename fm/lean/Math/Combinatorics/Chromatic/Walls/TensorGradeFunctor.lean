@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalTensorGradeInclusion
+import Combinatorics.Chromatic.Shuffle.UnitalTensorGradeInclusion
 
 namespace OAI
 

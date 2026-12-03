@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.AnnularSchwartzResolution
-import analysis.lipschitz_hilbert.fourier.VerticalProjectionAlgebra
+import Analysis.LipschitzHilbert.Fourier.AnnularSchwartzResolution
+import Analysis.LipschitzHilbert.Fourier.VerticalProjectionAlgebra
 
 namespace OAI
 

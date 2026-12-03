@@ -1,5 +1,5 @@
-import analysis.o_infinity.NegativeGlobal
-import analysis.o_infinity.CentralBuffer
+import Analysis.OInfinity.NegativeGlobal
+import Analysis.OInfinity.CentralBuffer
 
 namespace OAI
 

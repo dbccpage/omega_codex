@@ -1,4 +1,4 @@
-import probability.classical_on.AmplitudeSplit
+import Probability.ClassicalON.AmplitudeSplit
 
 namespace OAI
 

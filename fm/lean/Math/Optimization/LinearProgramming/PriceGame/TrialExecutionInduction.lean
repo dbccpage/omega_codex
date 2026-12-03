@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialExecutionChildren
+import Optimization.LinearProgramming.PriceGame.TrialExecutionChildren
 
 /-! Structural induction on actual executions of the trial. -/
 

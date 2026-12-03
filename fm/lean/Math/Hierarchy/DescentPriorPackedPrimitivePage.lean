@@ -1,5 +1,5 @@
-import hierarchy.DescentArchivePaddedNodes
-import hierarchy.DescentPreviousPrimitiveCensus
+import Hierarchy.DescentArchivePaddedNodes
+import Hierarchy.DescentPreviousPrimitiveCensus
 
 namespace OAI
 /-! # The physical predecessor primitive roster at the padded reset entrance -/

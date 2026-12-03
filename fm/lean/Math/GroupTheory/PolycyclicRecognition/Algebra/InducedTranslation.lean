@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.InductionSemilinear
+import GroupTheory.PolycyclicRecognition.Algebra.InductionSemilinear
 import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 
 namespace OAI

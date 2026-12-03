@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ClosedStalkDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ClosedStalkDetection
 
 /-! # Closed Stalk Containment -/
 

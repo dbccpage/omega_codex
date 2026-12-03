@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortOneStageModel
-import computability.vpvnp.RAMTapeSortLayerRows
+import Computability.VPVNP.RAMTapeSortOneStageModel
+import Computability.VPVNP.RAMTapeSortLayerRows
 
 /-! # Executing one sorting stage of the transcript validator
 

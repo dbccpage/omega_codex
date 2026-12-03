@@ -1,6 +1,6 @@
-import probability.first_passage.SquareLoops
-import probability.first_passage.OrientedCompactness
-import probability.first_passage.SeparatedSelection
+import Probability.FirstPassage.SquareLoops
+import Probability.FirstPassage.OrientedCompactness
+import Probability.FirstPassage.SeparatedSelection
 
 namespace OAI
 

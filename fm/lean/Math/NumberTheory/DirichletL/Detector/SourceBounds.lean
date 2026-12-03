@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SourceCoefficient
-import number_theory.dirichlet_l.cubic_sieve.GaussNorm
+import NumberTheory.DirichletL.Detector.SourceCoefficient
+import NumberTheory.DirichletL.CubicSieve.GaussNorm
 
 namespace OAI
 

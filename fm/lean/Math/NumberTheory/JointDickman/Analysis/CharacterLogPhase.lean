@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.LogPhaseUniform
-import number_theory.joint_dickman.analysis.CharacterFourierExpansion
+import NumberTheory.JointDickman.Analysis.LogPhaseUniform
+import NumberTheory.JointDickman.Analysis.CharacterFourierExpansion
 
 namespace OAI
 

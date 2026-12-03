@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.ModuleBarTensorHom
-import algebra.auslander_reiten.hom_complex.NativeHomExtAction
-import algebra.auslander_reiten.resolutions.MapResolutionExtConjugate
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorHom
+import Algebra.AuslanderReiten.HomComplex.NativeHomExtAction
+import Algebra.AuslanderReiten.Resolutions.MapResolutionExtConjugate
 
 namespace OAI
 

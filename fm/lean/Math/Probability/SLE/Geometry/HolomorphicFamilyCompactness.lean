@@ -1,4 +1,4 @@
-import probability.sle.geometry.HolomorphicFamilyEquicontinuity
+import Probability.SLE.Geometry.HolomorphicFamilyEquicontinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.OpenFunctionField
-import algebraic_geometry.cycle_class.thom.GenericFieldComposition
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenFunctionField
+import AlgebraicGeometry.CycleClass.Thom.GenericFieldComposition
 
 /-! # Source Field Map -/
 

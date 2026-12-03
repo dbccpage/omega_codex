@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelScaleStream
-import computability.integer_multiplication.Partial
+import Computability.NearSquareRoot.KernelScaleStream
+import Computability.IntegerMultiplication.Partial
 
 /-! # Physical address order of a normalized scale pass -/
 

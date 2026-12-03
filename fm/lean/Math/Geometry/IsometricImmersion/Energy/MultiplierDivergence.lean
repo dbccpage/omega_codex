@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.WeightedMultiplier
+import Geometry.IsometricImmersion.Energy.WeightedMultiplier
 
 namespace OAI
 

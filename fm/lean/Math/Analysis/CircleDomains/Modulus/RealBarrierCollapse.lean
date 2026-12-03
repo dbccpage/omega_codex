@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.RealBarrierVanishing
-import analysis.circle_domains.selection.VerticalRealSequence
-import analysis.circle_domains.selection.VerticalRealRetention
-import analysis.circle_domains.modulus.FiniteCircleBarrierCollapse
+import Analysis.CircleDomains.Modulus.RealBarrierVanishing
+import Analysis.CircleDomains.Selection.VerticalRealSequence
+import Analysis.CircleDomains.Selection.VerticalRealRetention
+import Analysis.CircleDomains.Modulus.FiniteCircleBarrierCollapse
 
 namespace OAI
 

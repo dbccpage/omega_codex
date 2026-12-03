@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PreparedDetectedCanonicalNativeSourceScaleBudget
+import Combinatorics.Progressions.Dynamics.PreparedDetectedCanonicalNativeSourceScaleBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.UniformPolarizedError
-import geometry.rcd.heat.HarmonicBochnerHeatSource
+import Geometry.RCD.Coordinates.UniformPolarizedError
+import Geometry.RCD.Heat.HarmonicBochnerHeatSource
 
 namespace OAI
 

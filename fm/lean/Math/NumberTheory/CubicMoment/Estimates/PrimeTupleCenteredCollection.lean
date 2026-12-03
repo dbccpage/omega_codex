@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeTupleRegrouping
-import number_theory.cubic_moment.estimates.CenteredPrimeKernel
-import number_theory.cubic_moment.estimates.GramStructuredRows
+import NumberTheory.CubicMoment.Estimates.PrimeTupleRegrouping
+import NumberTheory.CubicMoment.Estimates.CenteredPrimeKernel
+import NumberTheory.CubicMoment.Estimates.GramStructuredRows
 
 namespace OAI
 

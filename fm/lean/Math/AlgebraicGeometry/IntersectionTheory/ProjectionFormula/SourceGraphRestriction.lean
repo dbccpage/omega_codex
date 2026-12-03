@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.ProductRestriction
-import algebraic_geometry.intersection_theory.projection_formula.clopen.SmoothPullback
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Chow
-import algebraic_geometry.intersection_theory.projection_formula.divisor.GraphChowValue
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.SmoothPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Chow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.GraphChowValue
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardComposition
 
 /-! # Source Graph Restriction -/
 

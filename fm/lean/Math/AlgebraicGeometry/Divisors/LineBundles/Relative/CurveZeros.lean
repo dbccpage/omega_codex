@@ -1,11 +1,11 @@
-import algebraic_geometry.divisors.line_bundles.normal.LocalValuation
-import algebraic_geometry.divisors.line_bundles.relative.DedekindExtension
-import algebraic_geometry.divisors.line_bundles.relative.ZeroCover
-import algebraic_geometry.divisors.line_bundles.ValuationModelOrd
-import algebraic_geometry.divisors.line_bundles.PushforwardCompareCongr
-import algebraic_geometry.divisors.line_bundles.ParameterScalarsTower
-import algebraic_geometry.divisors.line_bundles.ParameterResidue
-import algebraic_geometry.divisors.line_bundles.RegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.Normal.LocalValuation
+import AlgebraicGeometry.Divisors.LineBundles.Relative.DedekindExtension
+import AlgebraicGeometry.Divisors.LineBundles.Relative.ZeroCover
+import AlgebraicGeometry.Divisors.LineBundles.ValuationModelOrd
+import AlgebraicGeometry.Divisors.LineBundles.PushforwardCompareCongr
+import AlgebraicGeometry.Divisors.LineBundles.ParameterScalarsTower
+import AlgebraicGeometry.Divisors.LineBundles.ParameterResidue
+import AlgebraicGeometry.Divisors.LineBundles.RegularFunction
 
 /-! # Curve Zeros -/
 

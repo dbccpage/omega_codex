@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PullbackFrameComposition
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackFrameComposition
 
 /-! # Unit Composition -/
 

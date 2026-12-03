@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FrequencyNest
-import analysis.kadison_kastler.NestAveraging
+import Analysis.KadisonKastler.FrequencyNest
+import Analysis.KadisonKastler.NestAveraging
 
 namespace OAI
 

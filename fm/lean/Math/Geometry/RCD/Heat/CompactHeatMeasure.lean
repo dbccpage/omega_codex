@@ -1,4 +1,4 @@
-import geometry.rcd.heat.BoundedHeatOrder
+import Geometry.RCD.Heat.BoundedHeatOrder
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 
 namespace OAI

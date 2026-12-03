@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.endomorphism.FiniteReduction
-import algebraic_geometry.formal_geometry.completion.QuadraticHeightDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.FiniteReduction
+import AlgebraicGeometry.FormalGeometry.Completion.QuadraticHeightDescent
 import Mathlib.RingTheory.TensorProduct.Finite
 
 /-! # Height Descent -/

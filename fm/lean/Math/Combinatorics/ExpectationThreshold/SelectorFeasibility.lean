@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorDefinitionsLemmas
+import Combinatorics.ExpectationThreshold.SelectorDefinitionsLemmas
 import Mathlib.Data.Nat.Find
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

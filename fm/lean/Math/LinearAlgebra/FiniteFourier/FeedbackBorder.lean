@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Feedback
+import LinearAlgebra.FiniteFourier.Feedback
 
 /-! # Geometric border of binary feedback systems
 

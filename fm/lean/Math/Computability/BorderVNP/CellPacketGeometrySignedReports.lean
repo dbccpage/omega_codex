@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySignedFields
-import computability.border_vnp.CellPacketGeometryTerminalFeeds
+import Computability.BorderVNP.CellPacketGeometrySignedFields
+import Computability.BorderVNP.CellPacketGeometryTerminalFeeds
 
 /-! # The signed private packet's genuine count slots on the terminal network -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
 
 /-! # Underlying Descent On Over -/
 

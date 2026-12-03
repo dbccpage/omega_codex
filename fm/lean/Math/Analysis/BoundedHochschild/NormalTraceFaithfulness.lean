@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.FiniteNormalTrace
-import analysis.bounded_hochschild.FiniteNormalState
+import Analysis.BoundedHochschild.FiniteNormalTrace
+import Analysis.BoundedHochschild.FiniteNormalState
 
 namespace OAI
 

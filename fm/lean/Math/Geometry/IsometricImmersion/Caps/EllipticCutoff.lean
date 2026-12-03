@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.WeightedMultiplier
-import geometry.isometric_immersion.calculus.QuotientCalculus
+import Geometry.IsometricImmersion.Energy.WeightedMultiplier
+import Geometry.IsometricImmersion.Calculus.QuotientCalculus
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Deriv

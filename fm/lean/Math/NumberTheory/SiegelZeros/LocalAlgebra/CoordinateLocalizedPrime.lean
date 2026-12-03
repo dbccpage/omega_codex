@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.local_algebra.PolynomialBox
-import number_theory.siegel_zeros.structure.Homogenize
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialBox
+import NumberTheory.SiegelZeros.Structure.Homogenize
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.SquareSide
-import geometry.cannon.planar_graphs.NetJoined
+import Geometry.Cannon.PlaneTopology.SquareSide
+import Geometry.Cannon.PlanarGraphs.NetJoined
 
 namespace OAI
 

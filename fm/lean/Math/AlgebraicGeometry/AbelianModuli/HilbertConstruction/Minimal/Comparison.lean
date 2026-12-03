@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.CycleLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.CohomologyRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.CycleLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.CohomologyRigidity
 
 /-! # Comparison -/
 

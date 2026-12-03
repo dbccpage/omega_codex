@@ -1,4 +1,4 @@
-import probability.diluted_spin.MatrixNormalization
+import Probability.DilutedSpin.MatrixNormalization
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryDenseReady
-import computability.border_vnp.PackedHistoryRouteRows
-import computability.border_vnp.PackedTerminalMoveFrame
-import computability.border_vnp.PackedTerminalSiteFrame
+import Computability.BorderVNP.PackedHistoryDenseReady
+import Computability.BorderVNP.PackedHistoryRouteRows
+import Computability.BorderVNP.PackedTerminalMoveFrame
+import Computability.BorderVNP.PackedTerminalSiteFrame
 
 /-!
 # Stable route rows for a candidate terminal motion

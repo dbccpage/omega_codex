@@ -1,4 +1,4 @@
-import analysis.henon_emden.SourceMass
+import Analysis.HenonEmden.SourceMass
 
 namespace OAI
 

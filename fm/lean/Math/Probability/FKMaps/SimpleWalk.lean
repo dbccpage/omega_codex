@@ -1,4 +1,4 @@
-import probability.fk_maps.HeightTightness
+import Probability.FKMaps.HeightTightness
 
 namespace OAI
 

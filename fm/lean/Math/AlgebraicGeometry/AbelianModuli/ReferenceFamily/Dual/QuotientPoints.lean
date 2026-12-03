@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.PolynomialDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PolynomialDifferential
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Quotient Points -/

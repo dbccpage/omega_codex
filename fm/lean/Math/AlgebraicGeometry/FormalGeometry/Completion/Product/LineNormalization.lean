@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.RelativePicard
-import algebraic_geometry.quotients.finite_descent.PicardNormalizationEq
+import AlgebraicGeometry.FormalGeometry.Completion.RelativePicard
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardNormalizationEq
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Line Normalization -/

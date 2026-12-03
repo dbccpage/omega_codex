@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBaseChange
-import number_theory.padic_hodge.integral_comparison.cech.PairingNaturality
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PairingNaturality
 
 /-! # Product Base Change Cup -/
 

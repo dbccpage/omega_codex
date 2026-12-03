@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricIsogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
 
 /-! # Preimage Quotient -/
 

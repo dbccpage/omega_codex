@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SelectedSingletonSmoothIndexLaw
+import Combinatorics.Progressions.Probability.SelectedSingletonSmoothIndexLaw
 
 namespace OAI
 

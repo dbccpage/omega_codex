@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalExactRun
-import hierarchy.GridOrderedRowRAM
-import hierarchy.GridWiringNetwork
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.GridOrderedRowRAM
+import Hierarchy.GridWiringNetwork
 
 namespace OAI
 /-! # Native assembly of the physical table of the programmed wiring -/

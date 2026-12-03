@@ -1,7 +1,7 @@
-import probability.spanning_forest.BorelFUSFKernel
-import probability.spanning_forest.FUSFRelabelMeasure
-import probability.spanning_forest.GraphDomain
-import probability.spanning_forest.Relabeling
+import Probability.SpanningForest.BorelFUSFKernel
+import Probability.SpanningForest.FUSFRelabelMeasure
+import Probability.SpanningForest.GraphDomain
+import Probability.SpanningForest.Relabeling
 
 namespace OAI
 

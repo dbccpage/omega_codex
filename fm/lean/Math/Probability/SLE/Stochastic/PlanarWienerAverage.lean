@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarKernelMean
-import probability.sle.stochastic.PlanarWienerFiltration
+import Probability.SLE.Stochastic.PlanarKernelMean
+import Probability.SLE.Stochastic.PlanarWienerFiltration
 
 namespace OAI
 

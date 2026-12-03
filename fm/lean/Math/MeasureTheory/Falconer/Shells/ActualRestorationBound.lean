@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.RestoredMaskCoverage
-import measure_theory.falconer.shells.RestoredShellCandidates
+import MeasureTheory.Falconer.Shells.RestoredMaskCoverage
+import MeasureTheory.Falconer.Shells.RestoredShellCandidates
 
 namespace OAI
 

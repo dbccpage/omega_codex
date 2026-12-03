@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.currents.Pushforward
+import Geometry.IntegralFillings.Currents.Pushforward
 
 namespace OAI
 

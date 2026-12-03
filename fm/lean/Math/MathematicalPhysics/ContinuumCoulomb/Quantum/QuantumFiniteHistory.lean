@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumQuadratic
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumQuadratic
 
 namespace OAI
 

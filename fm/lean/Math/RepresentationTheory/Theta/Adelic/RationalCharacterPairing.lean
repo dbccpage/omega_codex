@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GlobalCharacterNontrivial
-import representation_theory.weil.adelic_splitting.ArchimedeanDualLattice
+import RepresentationTheory.Theta.Adelic.GlobalCharacterNontrivial
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanDualLattice
 
 /-! # Rational Character Pairing -/
 

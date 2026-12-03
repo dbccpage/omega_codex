@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.VectorSiteBudget
-import combinatorics.progressions.linear.SmoothSpatialKernelRegularity
+import Combinatorics.Progressions.Dynamics.VectorSiteBudget
+import Combinatorics.Progressions.Linear.SmoothSpatialKernelRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalOrdinaryMap
-import number_theory.padic_hodge.integral_comparison.truncated_model.Residue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalOrdinaryMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Residue
 
 /-! # Principal Fraction -/
 

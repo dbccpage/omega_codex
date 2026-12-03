@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
-import algebraic_geometry.sheaf_cohomology.projective.ModuleRestrictLimits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleRestrictLimits
 
 /-! # Module Mono Cover -/
 

@@ -1,4 +1,4 @@
-import probability.sle.loewner.TargetJointMeasurability
+import Probability.SLE.Loewner.TargetJointMeasurability
 
 namespace OAI
 

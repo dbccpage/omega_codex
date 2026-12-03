@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FiniteTensorUnitary
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryHomeomorph
-import algebraic_geometry.hodge_conjecture.cm_extraction.SpecialUnitaryBaseChange
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryLinear
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FiniteTensorUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryHomeomorph
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SpecialUnitaryBaseChange
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryLinear
 
 /-! # Finite PEL Homeomorph -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.ExpSum
+import Probability.SKRatio.Matrices.ExpSum
 
 namespace OAI
 

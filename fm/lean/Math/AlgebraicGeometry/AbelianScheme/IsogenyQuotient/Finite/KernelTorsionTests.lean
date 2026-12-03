@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 
 /-! # Kernel Torsion Tests -/
 

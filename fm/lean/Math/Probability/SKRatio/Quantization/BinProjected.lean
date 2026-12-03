@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinProcess
-import probability.sk_ratio.variational.ReducedForm
+import Probability.SKRatio.Quantization.BinProcess
+import Probability.SKRatio.Variational.ReducedForm
 
 namespace OAI
 

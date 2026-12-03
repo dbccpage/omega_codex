@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CompactPhaseSolvers
-import geometry.surface_immersion.geometry.SplitSupportedBounds
-import geometry.surface_immersion.correction.PolynomialInputNorm
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseSolvers
+import Geometry.SurfaceImmersion.Geometry.SplitSupportedBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialInputNorm
 
 namespace OAI
 

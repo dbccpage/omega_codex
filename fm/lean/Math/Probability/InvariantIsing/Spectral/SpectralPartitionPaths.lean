@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralPartition
-import probability.invariant_ising.spectral.SpectralQuantileMoments
+import Probability.InvariantIsing.Spectral.SpectralPartition
+import Probability.InvariantIsing.Spectral.SpectralQuantileMoments
 
 namespace OAI
 

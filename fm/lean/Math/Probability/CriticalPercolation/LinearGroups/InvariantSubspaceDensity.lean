@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.FullSpanAlternative
-import probability.critical_percolation.linear_groups.BurnsideDensity
+import Probability.CriticalPercolation.LinearGroups.FullSpanAlternative
+import Probability.CriticalPercolation.LinearGroups.BurnsideDensity
 
 namespace OAI
 

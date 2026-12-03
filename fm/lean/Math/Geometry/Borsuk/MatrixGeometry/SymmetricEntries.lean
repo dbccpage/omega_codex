@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.SymmetricCoordinates
+import Geometry.Borsuk.MatrixGeometry.SymmetricCoordinates
 
 namespace OAI
 

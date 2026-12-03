@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedInitialTotal
+import NumberTheory.Ostmann.Construction.SelectedInitialTotal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SinglePhysicalDisk
+import Analysis.CircleDomains.Topology.SinglePhysicalDisk
 
 namespace OAI
 

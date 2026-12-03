@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.TwoFrozenPairingVariation
-import geometry.rcd.harmonic.WeightedAffineComposition
-import geometry.rcd.sobolev.GammaL2ContinuousAt
-import geometry.rcd.harmonic.NonlinearPairingVariation
+import Geometry.RCD.Coordinates.TwoFrozenPairingVariation
+import Geometry.RCD.Harmonic.WeightedAffineComposition
+import Geometry.RCD.Sobolev.GammaL2ContinuousAt
+import Geometry.RCD.Harmonic.NonlinearPairingVariation
 
 namespace OAI
 

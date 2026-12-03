@@ -1,4 +1,4 @@
-import analysis.lp_dimension.ElectricalProjection
+import Analysis.LpDimension.ElectricalProjection
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListExtras
-import combinatorics.k_median.preparation.RationalPreparedScan
-import combinatorics.k_median.programs.OriginalMaskProgram
-import combinatorics.k_median.process.RoundCountsProgram
+import Combinatorics.KMedian.Binary.BinaryListExtras
+import Combinatorics.KMedian.Preparation.RationalPreparedScan
+import Combinatorics.KMedian.Programs.OriginalMaskProgram
+import Combinatorics.KMedian.Process.RoundCountsProgram
 
 namespace OAI
 

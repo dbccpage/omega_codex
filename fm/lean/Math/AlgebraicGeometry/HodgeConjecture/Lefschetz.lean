@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ComponentProjectiveSpan
-import algebraic_geometry.hodge_conjecture.degree_two.Chern
+import AlgebraicGeometry.DivisorClass.Chern.ComponentProjectiveSpan
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Chern
 
 /-! # Lefschetz -/
 

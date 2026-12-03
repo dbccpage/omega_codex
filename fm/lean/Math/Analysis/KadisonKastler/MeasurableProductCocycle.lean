@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProductBoundaryCocycle
-import analysis.kadison_kastler.OperatorMeanEquivariance
-import analysis.kadison_kastler.HilbertCoefficientMeasurable
+import Analysis.KadisonKastler.ProductBoundaryCocycle
+import Analysis.KadisonKastler.OperatorMeanEquivariance
+import Analysis.KadisonKastler.HilbertCoefficientMeasurable
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

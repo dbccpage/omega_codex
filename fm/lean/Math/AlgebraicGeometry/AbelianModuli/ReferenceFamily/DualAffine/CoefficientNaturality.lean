@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.SectionCoefficients
-import representation_theory.theta.geometric.complex.PointsDetectSections
-import algebraic_geometry.abelian_moduli.reference_family.dual.ConstantPointNaturality
-import algebraic_geometry.abelian_moduli.reference_family.complex.TopSectionValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.SectionCoefficients
+import RepresentationTheory.Theta.Geometric.Complex.PointsDetectSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ConstantPointNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.TopSectionValues
 
 /-! # Coefficient Naturality -/
 

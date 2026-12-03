@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathRelabelingProperties
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathRelabelingProperties
 
 namespace OAI
 

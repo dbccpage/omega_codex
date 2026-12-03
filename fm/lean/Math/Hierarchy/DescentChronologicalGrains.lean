@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicStepKinds
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentPublicStepKinds
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # The public bit quantum on every selected chronological ordinary step -/

@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshArchiveLayout
-import three_flat.diagonal.RefreshStageRuns
+import ThreeFlat.Diagonal.RefreshArchiveLayout
+import ThreeFlat.Diagonal.RefreshStageRuns
 
 namespace OAI
 /-! # Successor image of the complete native refresh publication program -/

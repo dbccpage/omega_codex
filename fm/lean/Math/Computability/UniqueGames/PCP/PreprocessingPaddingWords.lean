@@ -1,6 +1,6 @@
 import Mathlib.Data.List.OfFn
-import computability.unique_games.machines.MachinePaddingRowsLemmas
-import computability.unique_games.pcp.PreprocessingPaddingTables
+import Computability.UniqueGames.Machines.MachinePaddingRowsLemmas
+import Computability.UniqueGames.PCP.PreprocessingPaddingTables
 
 namespace OAI
 

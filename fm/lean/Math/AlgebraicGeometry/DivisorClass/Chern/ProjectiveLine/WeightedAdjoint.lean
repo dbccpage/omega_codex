@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.WeightedAdjoint
-import algebraic_geometry.divisor_class.chern.projective_line.MetricCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Line.WeightedAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.MetricCoordinates
 
 /-! # Weighted Adjoint -/
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationWellSlope
+import Geometry.NodalSets.Elliptic.CorrugationWellSlope
 
 namespace OAI
 

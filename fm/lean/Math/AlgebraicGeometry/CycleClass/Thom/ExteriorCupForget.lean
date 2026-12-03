@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupForget
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExtensionNaturality
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupForget
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExtensionNaturality
 
 /-! # Exterior Cup Forget -/
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.StableHom
-import algebra.auslander_reiten.complete.CompleteResolution
+import Algebra.AuslanderReiten.Stable.StableHom
+import Algebra.AuslanderReiten.Complete.CompleteResolution
 
 namespace OAI
 

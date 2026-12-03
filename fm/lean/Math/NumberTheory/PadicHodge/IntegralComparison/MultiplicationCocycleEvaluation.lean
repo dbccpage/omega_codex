@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.MultiplicationOverlapCocycles
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationOverlapCocycles
 
 /-! # Multiplication Cocycle Evaluation -/
 

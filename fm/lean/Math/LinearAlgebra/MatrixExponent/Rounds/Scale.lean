@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.rounds.Bins
+import LinearAlgebra.MatrixExponent.Rounds.Bins
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Data.Nat.Log
-import linear_algebra.matrix_exponent.packing.RestoreCost
-import linear_algebra.matrix_exponent.packing.TetherHost
-import linear_algebra.matrix_exponent.shaving.Design
-import linear_algebra.matrix_exponent.rounds.Local
+import LinearAlgebra.MatrixExponent.Packing.RestoreCost
+import LinearAlgebra.MatrixExponent.Packing.TetherHost
+import LinearAlgebra.MatrixExponent.Shaving.Design
+import LinearAlgebra.MatrixExponent.Rounds.Local
 import Mathlib.Analysis.Real.Sqrt
-import linear_algebra.matrix_exponent.packing.Projection
+import LinearAlgebra.MatrixExponent.Packing.Projection
 
 /-! # Weighted expansions with independent exterior positions -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppingFailedStage
+import NumberTheory.CubicMoment.Decomposition.StoppingFailedStage
 
 namespace OAI
 

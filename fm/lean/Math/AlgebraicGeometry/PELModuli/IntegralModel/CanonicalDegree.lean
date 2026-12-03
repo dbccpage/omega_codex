@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationDegree
 import Lean.Util.CollectAxioms
 
 /-! # Canonical Degree -/

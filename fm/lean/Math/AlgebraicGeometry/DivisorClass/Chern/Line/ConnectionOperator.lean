@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionSymbols
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionSymbols
 
 /-! # Connection Operator -/
 

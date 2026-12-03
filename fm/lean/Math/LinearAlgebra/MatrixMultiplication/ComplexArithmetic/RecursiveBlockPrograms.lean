@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexExpressionFamily
-import linear_algebra.matrix_multiplication.complex_arithmetic.ProgramComposition
-import linear_algebra.matrix_multiplication.tensor.ComplexMatrixTensor
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexExpressionFamily
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.ProgramComposition
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.Ring
 

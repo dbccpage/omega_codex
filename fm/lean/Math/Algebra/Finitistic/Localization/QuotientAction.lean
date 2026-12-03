@@ -1,6 +1,6 @@
 import Mathlib.CategoryTheory.Linear.Basic
-import algebra.finitistic.encoding.QuadraticEncoding
-import algebra.finitistic.encoding.QuadraticPresentation
+import Algebra.Finitistic.Encoding.QuadraticEncoding
+import Algebra.Finitistic.Encoding.QuadraticPresentation
 
 namespace OAI
 

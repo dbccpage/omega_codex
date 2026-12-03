@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.ExpanderCompiler
-import combinatorics.k_median.machines.RawCSP
+import Combinatorics.KMedian.Expanders.ExpanderCompiler
+import Combinatorics.KMedian.Machines.RawCSP
 
 namespace OAI
 

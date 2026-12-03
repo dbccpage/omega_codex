@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherReads
-import computability.vpvnp.PairSimulationFieldReadSafety
-import computability.vpvnp.PairTerminalGatherGeometry
+import Computability.VPVNP.PairSimulationTerminalRootGatherReads
+import Computability.VPVNP.PairSimulationFieldReadSafety
+import Computability.VPVNP.PairTerminalGatherGeometry
 
 /-! # External read bounds of the terminal root gather
 

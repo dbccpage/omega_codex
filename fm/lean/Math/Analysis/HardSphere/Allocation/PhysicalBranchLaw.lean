@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalDisintegration
+import Analysis.HardSphere.Allocation.PhysicalDisintegration
 
 namespace OAI
 

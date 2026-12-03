@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.SectionRetainedFourier
+import Combinatorics.Progressions.Fourier.SectionRetainedFourier
 
 namespace OAI
 

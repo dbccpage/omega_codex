@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RepresentativeIndexSteps
+import SetTheory.PartitionPrinciple.Geometry.RepresentativeIndexSteps
 
 namespace OAI
 

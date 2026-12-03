@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarRobinError
-import mathematical_physics.defocusing_nls.spectrum.SpectralGreenBranchBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarRobinError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGreenBranchBounds
 
 namespace OAI
 

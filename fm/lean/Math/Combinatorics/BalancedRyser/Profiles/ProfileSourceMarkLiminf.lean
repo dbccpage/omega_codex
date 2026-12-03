@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.profiles.ProfileSourceMarkLimit
+import Combinatorics.BalancedRyser.Profiles.ProfileSourceMarkLimit
 
 namespace OAI
 

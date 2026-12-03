@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.StochasticIntegrals
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

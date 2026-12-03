@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterSelectedBulk
-import number_theory.ostmann.construction.SelectedFinalPermutation
+import NumberTheory.Ostmann.Characters.CharacterSelectedBulk
+import NumberTheory.Ostmann.Construction.SelectedFinalPermutation
 
 namespace OAI
 

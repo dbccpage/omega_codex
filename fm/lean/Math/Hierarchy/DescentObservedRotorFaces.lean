@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedFallbackFaces
-import hierarchy.DescentPublicOperandFlatTap
+import Hierarchy.DescentObservedFallbackFaces
+import Hierarchy.DescentPublicOperandFlatTap
 
 namespace OAI
 /-! # True signed faces of both kinds of public rotor socket -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveWordCapacity
+import Computability.VPVNP.LiveWordCapacity
 
 /-!
 # Site-count powers in the live program's workspace layout

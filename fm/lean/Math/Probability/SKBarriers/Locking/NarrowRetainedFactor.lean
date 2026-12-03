@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleBaseFactor
-import probability.sk_barriers.scalar.VectorAverageAlgebra
-import probability.sk_barriers.locking.NarrowSchedule
+import Probability.SKBarriers.Replicas.TripleBaseFactor
+import Probability.SKBarriers.Scalar.VectorAverageAlgebra
+import Probability.SKBarriers.Locking.NarrowSchedule
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACellBankPhysical
-import computability.border_vnp.RoutingISACubeArenaPreserveGroups
+import Computability.BorderVNP.RoutingISACellBankPhysical
+import Computability.BorderVNP.RoutingISACubeArenaPreserveGroups
 
 /-! # Physical layouts of the two directories preceding the data writer -/
 

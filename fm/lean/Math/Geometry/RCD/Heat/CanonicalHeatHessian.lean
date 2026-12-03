@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactLipschitzHeatHessian
-import geometry.rcd.sobolev.HessianL1LimitUniqueness
-import geometry.rcd.sobolev.HessianActionRepresentatives
+import Geometry.RCD.Heat.CompactLipschitzHeatHessian
+import Geometry.RCD.Sobolev.HessianL1LimitUniqueness
+import Geometry.RCD.Sobolev.HessianActionRepresentatives
 
 namespace OAI
 

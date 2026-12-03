@@ -1,8 +1,8 @@
-import number_theory.arithmetic_groups.lattices.DifferentialHullNormal
-import number_theory.arithmetic_groups.lattices.DifferentialHullSolvable
-import number_theory.arithmetic_groups.lattices.finite.DifferentialHull
-import number_theory.arithmetic_groups.lattices.ExponentialNormal
-import number_theory.arithmetic_groups.lattices.RationalGeometricEquiv
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullNormal
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullSolvable
+import NumberTheory.ArithmeticGroups.Lattices.Finite.DifferentialHull
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialNormal
+import NumberTheory.ArithmeticGroups.Lattices.RationalGeometricEquiv
 
 /-! # Algebraic Lie Radical -/
 

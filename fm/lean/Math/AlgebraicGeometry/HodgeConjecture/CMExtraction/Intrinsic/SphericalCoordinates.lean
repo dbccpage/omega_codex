@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SphericalRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.AwayFixedRadialExpansion
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SphericalRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AwayFixedRadialExpansion
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Spherical Coordinates -/
 

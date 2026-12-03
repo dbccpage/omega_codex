@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.IsomorphismComparison
-import algebraic_geometry.hilbert_scheme.presentations.proper.RelativeIsomorphismLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.IsomorphismComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.RelativeIsomorphismLocus
 
 /-! # Isomorphism Open -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.PrimeLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.PrimeLogDerivative
 
 namespace OAI
 

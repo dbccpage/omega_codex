@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.DyadicOverlap
-import analysis.fourier.bochner_riesz.LittlewoodPaleyIntegral
+import Analysis.Fourier.BochnerRiesz.DyadicOverlap
+import Analysis.Fourier.BochnerRiesz.LittlewoodPaleyIntegral
 
 open OAI.Analysis.Fourier.Wave
 

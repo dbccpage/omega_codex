@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionSeparation
-import number_theory.ostmann.conclusion.BulkPositionShape
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionSeparation
+import NumberTheory.Ostmann.Conclusion.BulkPositionShape
 
 namespace OAI
 

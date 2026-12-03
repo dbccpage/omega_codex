@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.Experts
-import optimization.linear_programming.price_game.Market
-import optimization.linear_programming.price_game.MomentRational
-import optimization.linear_programming.price_game.StatesOracle
-import optimization.linear_programming.price_game.Charging
+import Optimization.LinearProgramming.PriceGame.Experts
+import Optimization.LinearProgramming.PriceGame.Market
+import Optimization.LinearProgramming.PriceGame.MomentRational
+import Optimization.LinearProgramming.PriceGame.StatesOracle
+import Optimization.LinearProgramming.PriceGame.Charging
 
 /-! Public records and snapshots for a recursive price-game trial. -/
 

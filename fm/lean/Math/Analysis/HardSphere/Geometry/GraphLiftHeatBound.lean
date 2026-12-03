@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.AllowedProjection
-import analysis.hard_sphere.cutoffs.RegularizationWeight
+import Analysis.HardSphere.Geometry.AllowedProjection
+import Analysis.HardSphere.Cutoffs.RegularizationWeight
 
 namespace OAI
 

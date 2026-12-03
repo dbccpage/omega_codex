@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.finite.PrincipalBoundary
-import algebraic_geometry.divisors.line_bundles.finite.WholeSupport
-import algebraic_geometry.divisors.line_bundles.RegularDivisor
-import algebraic_geometry.cycle_class.thom.GlobalSectionUnitEvaluation
-import algebraic_geometry.cycle_class.thom.GlobalSectionBasicOpen
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PrincipalBoundary
+import AlgebraicGeometry.Divisors.LineBundles.Finite.WholeSupport
+import AlgebraicGeometry.Divisors.LineBundles.RegularDivisor
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionUnitEvaluation
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionBasicOpen
 
 /-! # Regular Principal Support -/
 

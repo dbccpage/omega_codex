@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalCommonSource
-import combinatorics.edit_approximation.geometry.LocalOnlineMassBound
-import combinatorics.edit_approximation.geometry.LocalSeedSchedule
-import combinatorics.edit_approximation.geometry.CommonSeedTrace
+import Combinatorics.EditApproximation.Refinement.PhysicalCommonSource
+import Combinatorics.EditApproximation.Geometry.LocalOnlineMassBound
+import Combinatorics.EditApproximation.Geometry.LocalSeedSchedule
+import Combinatorics.EditApproximation.Geometry.CommonSeedTrace
 
 namespace OAI
 

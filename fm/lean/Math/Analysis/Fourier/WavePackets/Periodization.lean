@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Spacetime
+import Analysis.Fourier.WavePackets.Spacetime
 
 namespace OAI.Analysis.Fourier.WavePackets
 

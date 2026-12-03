@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATypedHistoryBounds
-import computability.border_vnp.CellPrivateTranslate
-import computability.border_vnp.CellPacketGlobalClock
+import Computability.BorderVNP.RoutingISATypedHistoryBounds
+import Computability.BorderVNP.CellPrivateTranslate
+import Computability.BorderVNP.CellPacketGlobalClock
 
 /-! # The native cell procedure on the sparse typed source packet
 

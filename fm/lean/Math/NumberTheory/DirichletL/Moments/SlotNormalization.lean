@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.WholeSlotDeletion
+import NumberTheory.DirichletL.Moments.WholeSlotDeletion
 
 namespace OAI
 

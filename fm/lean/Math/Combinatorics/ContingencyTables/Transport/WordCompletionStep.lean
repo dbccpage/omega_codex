@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.CompletionStepApproximation
-import combinatorics.contingency_tables.machines.FiniteFairBits
-import combinatorics.contingency_tables.machines.FiniteWordDependent
+import Combinatorics.ContingencyTables.Transport.CompletionStepApproximation
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Machines.FiniteWordDependent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.scalar_limits.InteriorScalar
+import Geometry.Cannon.ScalarLimits.InteriorScalar
 
 namespace OAI
 

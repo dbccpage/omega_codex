@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockHeaderFootprint
-import computability.vpvnp.CompressorSourceSequence
+import Computability.VPVNP.CompressorBlockHeaderFootprint
+import Computability.VPVNP.CompressorSourceSequence
 
 /-! # Native header packets at their actual script occurrences -/
 

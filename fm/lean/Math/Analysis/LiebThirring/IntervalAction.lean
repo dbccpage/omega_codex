@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.ConnectingPath
+import Analysis.LiebThirring.ConnectingPath
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.SelectionBounds
+import NumberTheory.ShortEgyptian.SelectionBounds
 
 namespace OAI
 

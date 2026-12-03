@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWCompleteStatistics
-import linear_algebra.matrix_multiplication.entropy.LeafRates
-import linear_algebra.matrix_multiplication.field_construction.ZeroLeafRateFormula
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWCompleteStatistics
+import LinearAlgebra.MatrixMultiplication.Entropy.LeafRates
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ZeroLeafRateFormula
 import Mathlib.SetTheory.Cardinal.Finite
 
 namespace OAI

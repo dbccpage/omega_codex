@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryGeometryInput
-import computability.border_vnp.PackedHistoryGeometryTable
+import Computability.BorderVNP.PackedHistoryGeometryInput
+import Computability.BorderVNP.PackedHistoryGeometryTable
 
 /-! # Executing the guarded history and its public row emitter on the real geometry table
 

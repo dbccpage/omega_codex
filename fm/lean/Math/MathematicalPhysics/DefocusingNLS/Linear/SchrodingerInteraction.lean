@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SobolevPolynomialBounds
-import mathematical_physics.defocusing_nls.linear.SchrodingerFlow
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevPolynomialBounds
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerFlow
 
 namespace OAI
 

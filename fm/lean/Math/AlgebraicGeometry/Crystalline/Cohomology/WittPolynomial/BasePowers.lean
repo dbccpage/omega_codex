@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
-import algebraic_geometry.crystalline.cohomology.pd.GeneratorTransfer
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
+import AlgebraicGeometry.Crystalline.Cohomology.PD.GeneratorTransfer
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.RingTheory.DividedPowers.DPMorphism
 

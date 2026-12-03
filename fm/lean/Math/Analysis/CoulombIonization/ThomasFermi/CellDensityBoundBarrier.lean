@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.CellScaleBarrier
-import analysis.coulomb_ionization.radial_bounds.FreshInnerCountsBarrier
+import Analysis.CoulombIonization.RadialBounds.CellScaleBarrier
+import Analysis.CoulombIonization.RadialBounds.FreshInnerCountsBarrier
 
 namespace OAI
 

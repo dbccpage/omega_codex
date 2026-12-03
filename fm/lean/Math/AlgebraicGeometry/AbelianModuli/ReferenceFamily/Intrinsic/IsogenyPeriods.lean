@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.ComplexFibers
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.ComplexFibers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 
 /-! # Isogeny Periods -/
 

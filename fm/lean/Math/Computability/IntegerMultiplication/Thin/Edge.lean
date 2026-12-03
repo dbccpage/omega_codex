@@ -1,5 +1,5 @@
-import computability.integer_multiplication.thin.Wisp
-import computability.integer_multiplication.earth.Charge
+import Computability.IntegerMultiplication.Thin.Wisp
+import Computability.IntegerMultiplication.Earth.Charge
 
 namespace OAI
 namespace Computability

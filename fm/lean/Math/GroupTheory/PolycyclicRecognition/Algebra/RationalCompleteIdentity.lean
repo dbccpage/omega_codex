@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RationalCoefficientSequence
-import group_theory.polycyclic_recognition.finiteness.CompletedCohomologyColimitKernel
-import group_theory.polycyclic_recognition.finiteness.CompletedIdentityTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.RationalCoefficientSequence
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedCohomologyColimitKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedIdentityTorsion
 
 namespace OAI
 

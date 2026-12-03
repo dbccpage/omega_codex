@@ -1,4 +1,4 @@
-import hierarchy.DescentResetAtlasPrefix
+import Hierarchy.DescentResetAtlasPrefix
 
 namespace OAI
 /-! # The original wire operands of a reset date -/

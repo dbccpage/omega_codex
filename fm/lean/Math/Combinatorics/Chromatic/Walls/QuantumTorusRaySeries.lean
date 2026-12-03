@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.QuantumTorusTrace
-import combinatorics.chromatic.walls.WallUnits
+import Combinatorics.Chromatic.Shuffle.QuantumTorusTrace
+import Combinatorics.Chromatic.Walls.WallUnits
 
 namespace OAI
 

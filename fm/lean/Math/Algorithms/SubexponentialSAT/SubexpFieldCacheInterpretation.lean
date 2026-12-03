@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldCacheProgram
-import algorithms.subexponential_sat.SubexpFieldCacheAlgebra
-import algorithms.subexponential_sat.SubexpNodeLiftData
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldCacheProgram
+import Algorithms.SubexponentialSAT.SubexpFieldCacheAlgebra
+import Algorithms.SubexponentialSAT.SubexpNodeLiftData
 
 namespace OAI.Algorithms
 

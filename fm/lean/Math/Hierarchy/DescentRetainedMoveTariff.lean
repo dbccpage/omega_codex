@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentResetRetainedMixer
-import hierarchy.DescentFundedSetupInvoice
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentResetRetainedMixer
+import Hierarchy.DescentFundedSetupInvoice
 
 namespace OAI
 /-! # Physical cost of the elected basis on the genuine previous retained channels -/

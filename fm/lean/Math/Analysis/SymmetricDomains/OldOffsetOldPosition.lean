@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.GoodNashBoundary
+import Analysis.SymmetricDomains.GoodNashBoundary
 
 namespace OAI
 

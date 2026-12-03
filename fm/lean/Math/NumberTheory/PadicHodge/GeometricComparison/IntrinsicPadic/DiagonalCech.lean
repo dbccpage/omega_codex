@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RowRestriction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechDiagram
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechChange
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RowRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechChange
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSectionMap
 
 /-! # Diagonal Cech -/
 

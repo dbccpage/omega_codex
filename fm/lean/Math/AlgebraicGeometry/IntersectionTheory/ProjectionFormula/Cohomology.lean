@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.Definitions
-import algebraic_topology.products.CupCohomologyAlgebra
-import algebraic_topology.products.CupGradedCommutativity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Definitions
+import AlgebraicTopology.Products.CupCohomologyAlgebra
+import AlgebraicTopology.Products.CupGradedCommutativity
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Cohomology -/

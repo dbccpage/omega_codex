@@ -1,7 +1,7 @@
-import geometry.perimeter.regularity.FiberCompactness
-import geometry.perimeter.regularity.FiberAveraging
-import geometry.perimeter.regularity.WindowAverage
-import geometry.perimeter.regularity.HeightCompactness
+import Geometry.Perimeter.Regularity.FiberCompactness
+import Geometry.Perimeter.Regularity.FiberAveraging
+import Geometry.Perimeter.Regularity.WindowAverage
+import Geometry.Perimeter.Regularity.HeightCompactness
 
 namespace OAI
 

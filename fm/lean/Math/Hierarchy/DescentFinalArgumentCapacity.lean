@@ -1,5 +1,5 @@
-import hierarchy.DescentPrefixArgumentCapacity
-import hierarchy.DescentNamedHistoryShape
+import Hierarchy.DescentPrefixArgumentCapacity
+import Hierarchy.DescentNamedHistoryShape
 
 namespace OAI
 /-! # Original operand capacity at the last node of a named branch -/

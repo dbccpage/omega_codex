@@ -1,8 +1,8 @@
-import combinatorics.complete_crossing.Truncation
-import combinatorics.crossing.CircleOffsetLine
-import combinatorics.crossing.FiniteMovingPoints
-import combinatorics.crossing.PolygonalWalks
-import combinatorics.crossing.TangentTrackIdentity
+import Combinatorics.CompleteCrossing.Truncation
+import Combinatorics.Crossing.CircleOffsetLine
+import Combinatorics.Crossing.FiniteMovingPoints
+import Combinatorics.Crossing.PolygonalWalks
+import Combinatorics.Crossing.TangentTrackIdentity
 
 namespace OAI
 

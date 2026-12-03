@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ActualPointSlopes
+import NumberTheory.Jacobsthal.Estimates.ActualPointSlopes
 
 namespace OAI
 

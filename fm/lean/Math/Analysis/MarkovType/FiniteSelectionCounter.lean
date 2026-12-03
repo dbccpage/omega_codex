@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteStoppingTime
+import Analysis.MarkovType.FiniteStoppingTime
 import Mathlib.Data.Nat.Nth
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Tactic.SplitIfs

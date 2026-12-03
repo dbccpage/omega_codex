@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.Homogenization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.Homogenization
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Dehomogenization Kernel -/

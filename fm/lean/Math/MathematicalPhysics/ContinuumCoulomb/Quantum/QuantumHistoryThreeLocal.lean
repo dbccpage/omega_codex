@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistorySampling
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedTwoStage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistorySampling
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedTwoStage
 
 namespace OAI
 

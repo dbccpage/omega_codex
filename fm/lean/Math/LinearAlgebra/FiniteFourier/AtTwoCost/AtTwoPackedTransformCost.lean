@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.at_two_cost.AtTwoCost
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointCost
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridSectorCircuit
+import LinearAlgebra.FiniteFourier.AtTwoCost.AtTwoCost
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointCost
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridSectorCircuit
 
 /-! # Uniform costs for the packed two-local transform
 

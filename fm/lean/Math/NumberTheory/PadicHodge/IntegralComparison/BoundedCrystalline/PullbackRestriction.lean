@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.PullbackConstants
-import number_theory.padic_hodge.integral_comparison.ext.LinearTransportComposition
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.PullbackConstants
+import NumberTheory.PadicHodge.IntegralComparison.Ext.LinearTransportComposition
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 
 /-! # Pullback Restriction -/
 

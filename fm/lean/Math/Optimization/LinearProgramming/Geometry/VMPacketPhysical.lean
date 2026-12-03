@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.IndexScript
-import optimization.linear_programming.ram.StrideCopy
-import optimization.linear_programming.ram.UniformFootprint
+import Optimization.LinearProgramming.BitRAM.IndexScript
+import Optimization.LinearProgramming.RAM.StrideCopy
+import Optimization.LinearProgramming.RAM.UniformFootprint
 
 /-! A 2-stride to 4-stride scalar copy between the nested RAM banks.
 Physical address 75 holds the odd-encoded length. Registers 150 and 174 are

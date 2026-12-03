@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
-import algebraic_geometry.intersection_theory.projection_formula.projective.Dimension
-import algebraic_geometry.intersection_theory.projection_formula.proper.TorLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Dimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.TorLength
 
 /-! # Truncation -/
 

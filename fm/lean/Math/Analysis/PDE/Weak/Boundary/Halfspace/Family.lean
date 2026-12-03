@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.halfspace.LocalSmooth
-import analysis.pde.weak.boundary.LocalFamily
+import Analysis.PDE.Weak.Boundary.Halfspace.LocalSmooth
+import Analysis.PDE.Weak.Boundary.LocalFamily
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

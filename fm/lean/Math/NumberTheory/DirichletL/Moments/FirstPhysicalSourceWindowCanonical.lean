@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceWindowColumns
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceWindowColumns
 
 namespace OAI
 

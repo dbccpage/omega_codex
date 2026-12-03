@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.GroupRegularRepresentation
-import analysis.pureness.operators.SimpleStateGNS
-import analysis.pureness.traces.TracialStates
+import Analysis.Pureness.GroupAlgebra.GroupRegularRepresentation
+import Analysis.Pureness.Operators.SimpleStateGNS
+import Analysis.Pureness.Traces.TracialStates
 
 namespace OAI
 noncomputable section

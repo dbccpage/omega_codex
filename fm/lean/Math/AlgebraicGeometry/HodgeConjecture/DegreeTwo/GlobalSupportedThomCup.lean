@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTopPullback
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSupportedSourceThom
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTopPullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSupportedSourceThom
 
 /-! # Global Supported Thom Cup -/
 

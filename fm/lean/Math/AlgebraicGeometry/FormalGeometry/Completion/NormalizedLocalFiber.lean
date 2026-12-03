@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NormalizedLocalFunctions
-import algebraic_geometry.formal_geometry.completion.infinitesimal.Neighborhoods
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedLocalFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.Neighborhoods
 import Mathlib.AlgebraicGeometry.Fiber
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Pasting
 

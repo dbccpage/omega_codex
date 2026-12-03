@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterImage
+import Computability.BorderVNP.CubeScatterImage
 
 /-! # Native singleton scatter over a runtime-sized interval
 

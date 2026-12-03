@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.FermionicDensity
-import analysis.coulomb_ionization.variational.FullCoulomb
+import Analysis.CoulombIonization.FormDomain.FermionicDensity
+import Analysis.CoulombIonization.Variational.FullCoulomb
 
 namespace OAI
 

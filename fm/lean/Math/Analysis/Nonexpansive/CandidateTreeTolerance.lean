@@ -1,5 +1,5 @@
-import analysis.nonexpansive.CandidateLabels
-import analysis.nonexpansive.CandidateTolerance
+import Analysis.Nonexpansive.CandidateLabels
+import Analysis.Nonexpansive.CandidateTolerance
 
 namespace OAI
 

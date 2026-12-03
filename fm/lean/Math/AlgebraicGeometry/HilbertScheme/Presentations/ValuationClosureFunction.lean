@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureFlatness
-import algebraic_geometry.hilbert_scheme.presentations.ContractedIdealLocalization
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.ContractedIdealLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Valuation Closure Function -/

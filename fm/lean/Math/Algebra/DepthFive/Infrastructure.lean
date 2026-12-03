@@ -1,13 +1,13 @@
-import algebra.depth_five.UpperConstruction
-import algebra.depth_five.UpperBoundArithmetic
-import algebra.depth_five.CharacteristicZeroTransfer
-import algebra.depth_five.LowerInfrastructure
-import algebra.depth_five.ParameterGrowth
-import algebra.depth_five.ParameterCutoff
-import algebra.depth_five.BetaRefinements
-import algebra.depth_five.LowerMoments
-import algebra.depth_five.LowerCircuit
-import algebra.depth_five.WordInfrastructure
-import algebra.depth_five.MomentAssemblyInterfaces
+import Algebra.DepthFive.UpperConstruction
+import Algebra.DepthFive.UpperBoundArithmetic
+import Algebra.DepthFive.CharacteristicZeroTransfer
+import Algebra.DepthFive.LowerInfrastructure
+import Algebra.DepthFive.ParameterGrowth
+import Algebra.DepthFive.ParameterCutoff
+import Algebra.DepthFive.BetaRefinements
+import Algebra.DepthFive.LowerMoments
+import Algebra.DepthFive.LowerCircuit
+import Algebra.DepthFive.WordInfrastructure
+import Algebra.DepthFive.MomentAssemblyInterfaces
 
 /-! Circuit constructions, field transfer, and rank estimates. -/

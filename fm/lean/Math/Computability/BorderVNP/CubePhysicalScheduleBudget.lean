@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalDeclarationWords
-import computability.border_vnp.CubePhysicalDeclarationBudget
+import Computability.BorderVNP.CubePhysicalDeclarationWords
+import Computability.BorderVNP.CubePhysicalDeclarationBudget
 
 /-! # Bound on the lengths actually read from the broadcast
 

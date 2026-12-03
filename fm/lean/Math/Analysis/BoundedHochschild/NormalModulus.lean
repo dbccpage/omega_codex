@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.PrimitiveAverages
+import Analysis.BoundedHochschild.PrimitiveAverages
 
 namespace OAI
 

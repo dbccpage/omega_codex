@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Coefficient Composition -/
 

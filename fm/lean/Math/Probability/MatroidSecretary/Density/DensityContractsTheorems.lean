@@ -1,5 +1,5 @@
-import probability.matroid_secretary.density.DensityContractsModel
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Density.DensityContractsModel
+import Probability.MatroidProphet.Main
 
 namespace OAI
 

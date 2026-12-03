@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingTimeJetBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateJetBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingTimeJetBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateJetBounds
 
 namespace OAI
 

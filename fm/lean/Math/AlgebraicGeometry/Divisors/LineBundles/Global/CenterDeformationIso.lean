@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.CenterDeformationCharts
+import AlgebraicGeometry.Divisors.LineBundles.CenterDeformationCharts
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
-import algebraic_geometry.divisors.line_bundles.graph.OpenAmbient
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenAmbient
 
 /-! # Center Deformation Iso -/
 

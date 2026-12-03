@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Interior
+import Combinatorics.ThinTrees.Continuation.Interior
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.o_infinity.JointRohlin
-import analysis.o_infinity.RohlinShift
-import analysis.o_infinity.MixedTower
+import Analysis.OInfinity.JointRohlin
+import Analysis.OInfinity.RohlinShift
+import Analysis.OInfinity.MixedTower
 
 namespace OAI
 

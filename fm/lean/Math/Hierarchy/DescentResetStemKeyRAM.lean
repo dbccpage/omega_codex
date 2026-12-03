@@ -1,7 +1,7 @@
-import hierarchy.DescentResetStemKeyKernel
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentZipBook
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentResetStemKeyKernel
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentZipBook
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # One shared public key book for every signed reset slot -/

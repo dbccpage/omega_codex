@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingOracleScheduleBounds
-import combinatorics.contingency_tables.counting.CompanionEstimatorAmplification
-import combinatorics.contingency_tables.counting.CountingTerminalSchedule
+import Combinatorics.ContingencyTables.Counting.CountingOracleScheduleBounds
+import Combinatorics.ContingencyTables.Counting.CompanionEstimatorAmplification
+import Combinatorics.ContingencyTables.Counting.CountingTerminalSchedule
 
 namespace OAI
 

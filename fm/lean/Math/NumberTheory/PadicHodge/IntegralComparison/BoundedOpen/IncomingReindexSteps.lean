@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.IncomingMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.IncomingMap
 
 /-! # Incoming Reindex Steps -/
 

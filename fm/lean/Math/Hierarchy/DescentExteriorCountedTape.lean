@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorAppendedWords
-import hierarchy.DescentExteriorPackedRoot
+import Hierarchy.DescentExteriorAppendedWords
+import Hierarchy.DescentExteriorPackedRoot
 
 namespace OAI
 /-! # Consecutive original input words after both exterior proposals -/

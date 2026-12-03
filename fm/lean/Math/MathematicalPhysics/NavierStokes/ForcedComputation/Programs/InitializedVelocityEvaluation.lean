@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.InitializedEffective
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InitializedEffective
 
 namespace OAI
 

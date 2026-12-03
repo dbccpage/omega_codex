@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PrimitiveInitialMean
-import geometry.surface_immersion.geometry.LowJetCompactRange
+import Geometry.SurfaceImmersion.Correction.PrimitiveInitialMean
+import Geometry.SurfaceImmersion.Geometry.LowJetCompactRange
 
 namespace OAI
 

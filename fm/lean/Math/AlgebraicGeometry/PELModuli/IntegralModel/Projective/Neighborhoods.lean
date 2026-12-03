@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.Projective
+import ArithmeticGeometry.Models.SpreadingOut.Projective
 import Mathlib.Algebra.Module.Submodule.Union
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Lean.Util.CollectAxioms

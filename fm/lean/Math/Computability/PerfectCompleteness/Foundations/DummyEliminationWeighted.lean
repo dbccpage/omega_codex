@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Positivity
-import computability.perfect_completeness.sampling.CommonProductVariationLemmas
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Sampling.CommonProductVariationLemmas
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorWeakCutoff
-import analysis.hodge_theory.decomposition.VectorCutoffDifferenceBounds
+import Analysis.HodgeTheory.Decomposition.VectorWeakCutoff
+import Analysis.HodgeTheory.Decomposition.VectorCutoffDifferenceBounds
 
 /-! # Vector Local Elliptic -/
 

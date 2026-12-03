@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.OpenMap
-import number_theory.padic_hodge.geometric_comparison.bounded.GlobalSectionRestriction
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.OpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.GlobalSectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionRestriction
 
 /-! # Large Open Map -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBoughtCataloguePaid
-import hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProtocolRAMBoughtCataloguePaid
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
 
 namespace OAI
 /-! # Paid public directories on the installed arena's actual event order -/

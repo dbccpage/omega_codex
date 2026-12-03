@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.Basic
-import geometry.split_tangent.TwistedCurveTensor
-import geometry.split_tangent.HolomorphicManifoldProduct
-import geometry.split_tangent.ManifoldLeafJets
-import geometry.split_tangent.ManifoldJetAnalytic
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.TwistedCurveTensor
+import Geometry.SplitTangent.HolomorphicManifoldProduct
+import Geometry.SplitTangent.ManifoldLeafJets
+import Geometry.SplitTangent.ManifoldJetAnalytic
 
 namespace OAI
 

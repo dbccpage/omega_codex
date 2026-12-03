@@ -1,5 +1,5 @@
-import analysis.markov_type.TriangularArrays
-import analysis.markov_type.OrderedSequences
+import Analysis.MarkovType.TriangularArrays
+import Analysis.MarkovType.OrderedSequences
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fin.Rev

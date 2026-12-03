@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WedgeEnergy
+import Analysis.CircleDomains.Sobolev.WedgeEnergy
 
 namespace OAI
 

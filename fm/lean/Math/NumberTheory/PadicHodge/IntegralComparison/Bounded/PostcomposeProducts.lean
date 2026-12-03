@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeLifts
-import number_theory.padic_hodge.integral_comparison.incoming.ProductPreservation
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeLifts
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.ProductPreservation
 
 /-! # Postcompose Products -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPhysicalGG
-import probability.invariant_ising.fields.PriorFixedMinimumLimit
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalGG
+import Probability.InvariantIsing.Fields.PriorFixedMinimumLimit
 
 namespace OAI
 

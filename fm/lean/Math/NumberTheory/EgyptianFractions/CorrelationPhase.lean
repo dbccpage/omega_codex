@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ForwardDifference
-import number_theory.egyptian_fractions.IteratedDifferencing
+import NumberTheory.EgyptianFractions.ForwardDifference
+import NumberTheory.EgyptianFractions.IteratedDifferencing
 
 namespace OAI
 noncomputable section

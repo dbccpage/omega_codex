@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DenominatorNeighborhoodLe
-import algebraic_geometry.formal_geometry.completion.GroundStalkFactorial
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorNeighborhoodLe
+import AlgebraicGeometry.FormalGeometry.Completion.GroundStalkFactorial
 
 /-! # Ground Denominator -/
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.product.ProductTailTrimming
-import analysis.irrational_rotation.analysis.BlockReciprocalSum
-import analysis.irrational_rotation.analysis.GeometricTails
-import analysis.irrational_rotation.sampling.SamplingHorizon
+import Analysis.IrrationalRotation.Product.ProductTailTrimming
+import Analysis.IrrationalRotation.Analysis.BlockReciprocalSum
+import Analysis.IrrationalRotation.Analysis.GeometricTails
+import Analysis.IrrationalRotation.Sampling.SamplingHorizon
 import Mathlib.Basic.ENNReal.BigOperators
 
 namespace OAI

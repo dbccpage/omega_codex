@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameFine
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameCharacteristicZero
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineSwap
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameFine
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameCharacteristicZero
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineSwap
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineComparison
 
 /-! # Common Frame Comparison -/
 

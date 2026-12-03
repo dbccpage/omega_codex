@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverSelector
-import three_flat.diagonal.NavigationTerminalWindow
+import Hierarchy.TraceReceiverSelector
+import ThreeFlat.Diagonal.NavigationTerminalWindow
 
 namespace OAI
 /-! # The original selector words in a receiver's initialized archive -/

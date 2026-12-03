@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.OrdinaryDivision
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.picard.homomorphisms.FrobeniusPoints
-import algebraic_geometry.picard.homomorphisms.GeometricKernel
+import AlgebraicGeometry.Picard.Homomorphisms.OrdinaryDivision
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusPoints
+import AlgebraicGeometry.Picard.Homomorphisms.GeometricKernel
 
 /-! # Ordinary Dual Count -/
 

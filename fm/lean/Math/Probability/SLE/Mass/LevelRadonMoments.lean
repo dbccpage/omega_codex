@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelRandomRadon
-import probability.sle.mass.ConvexMomentLimits
+import Probability.SLE.Mass.LevelRandomRadon
+import Probability.SLE.Mass.ConvexMomentLimits
 
 namespace OAI
 

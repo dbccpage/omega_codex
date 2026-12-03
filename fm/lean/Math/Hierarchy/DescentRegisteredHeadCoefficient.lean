@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandHeadRows
-import hierarchy.DescentDatedOrdinaryRasterExtent
-import hierarchy.DescentSelectorWordScale
-import hierarchy.DescentMouthNumericBounds
+import Hierarchy.DescentDatedOperandHeadRows
+import Hierarchy.DescentDatedOrdinaryRasterExtent
+import Hierarchy.DescentSelectorWordScale
+import Hierarchy.DescentMouthNumericBounds
 
 namespace OAI
 /-! One height-independent exponent for both authentic pre-selector head transfers. -/

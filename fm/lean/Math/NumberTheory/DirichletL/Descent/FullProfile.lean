@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.RootWindows
+import NumberTheory.DirichletL.Descent.RootWindows
 
 namespace OAI
 

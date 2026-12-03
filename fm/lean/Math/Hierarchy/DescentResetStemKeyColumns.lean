@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemKeyRAM
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetStemKeyRAM
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Materialize the old physical actor's key once, before new-host reindexing -/

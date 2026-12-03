@@ -1,5 +1,5 @@
-import category_theory.thick_closure.CyclicShift
-import category_theory.thick_closure.DerivedHom
+import CategoryTheory.ThickClosure.CyclicShift
+import CategoryTheory.ThickClosure.DerivedHom
 
 namespace OAI
 

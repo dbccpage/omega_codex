@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CountingPositiveProgram
-import combinatorics.contingency_tables.counting.CountingAdaptiveInputSemantics
-import combinatorics.contingency_tables.counting.CompanionUniformPhaseBounds
-import combinatorics.contingency_tables.counting.CountingAdaptiveReserve
+import Combinatorics.ContingencyTables.Counting.CountingPositiveProgram
+import Combinatorics.ContingencyTables.Counting.CountingAdaptiveInputSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionUniformPhaseBounds
+import Combinatorics.ContingencyTables.Counting.CountingAdaptiveReserve
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.AmbientDeletionProcess
-import combinatorics.ryser.construction.PoolThinProbability
-import combinatorics.ryser.selection.PoolLaw
+import Combinatorics.Ryser.Construction.AmbientDeletionProcess
+import Combinatorics.Ryser.Construction.PoolThinProbability
+import Combinatorics.Ryser.Selection.PoolLaw
 
 namespace OAI
 

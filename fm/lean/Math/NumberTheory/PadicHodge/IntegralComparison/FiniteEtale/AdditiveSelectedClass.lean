@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.AdditiveResidue
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.AdditiveResidue
 
 /-! # Additive Selected Class -/
 

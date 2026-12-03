@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import number_theory.arithmetic_groups.CongruenceLevelL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryDivisors
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDuality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import NumberTheory.ArithmeticGroups.CongruenceLevelL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryDivisors
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDuality
 
 /-! # Established Auxiliary -/
 

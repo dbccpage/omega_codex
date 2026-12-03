@@ -1,4 +1,4 @@
-import combinatorics.automata.Model
+import Combinatorics.Automata.Model
 
 namespace OAI
 

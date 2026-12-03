@@ -1,5 +1,5 @@
-import probability.free_ising.ising.OrientedGaussianTail
-import probability.free_ising.ising.StemRerootAverage
+import Probability.FreeIsing.Ising.OrientedGaussianTail
+import Probability.FreeIsing.Ising.StemRerootAverage
 
 namespace OAI
 

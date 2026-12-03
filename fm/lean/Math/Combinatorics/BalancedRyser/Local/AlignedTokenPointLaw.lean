@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedPointExposure
-import combinatorics.balanced_ryser.local.LocalDirectionAssignments
+import Combinatorics.BalancedRyser.Local.AlignedPointExposure
+import Combinatorics.BalancedRyser.Local.LocalDirectionAssignments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SurfaceBoundaryCollar
+import Geometry.SurfaceImmersion.Whitney.SurfaceBoundaryCollar
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.Basic
 

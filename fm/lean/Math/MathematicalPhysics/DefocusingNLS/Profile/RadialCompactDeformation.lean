@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCompactEvaluation
-import mathematical_physics.defocusing_nls.profile.RadialExteriorVelocity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactEvaluation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorVelocity
 
 namespace OAI
 

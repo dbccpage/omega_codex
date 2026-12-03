@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.Instance
-import combinatorics.k_median.probability.NonnegativeRounding
+import Combinatorics.KMedian.Instance
+import Combinatorics.KMedian.Probability.NonnegativeRounding
 
 namespace OAI
 

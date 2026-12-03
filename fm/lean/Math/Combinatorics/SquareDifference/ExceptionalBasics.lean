@@ -1,4 +1,4 @@
-import combinatorics.square_difference.IntervalContraction
+import Combinatorics.SquareDifference.IntervalContraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundIndexedValueLifts
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitCoverageGraph
+import SetTheory.PartitionPrinciple.Geometry.GroundIndexedValueLifts
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitCoverageGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchSpecializationRelations
+import Computability.BorderVNP.BranchSpecializationRelations
 import Mathlib.Algebra.Order.Antidiag.FinsuppEquiv
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Data.Nat.Log

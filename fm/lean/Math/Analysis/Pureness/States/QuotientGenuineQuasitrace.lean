@@ -1,5 +1,5 @@
-import analysis.pureness.states.QuotientCommutingAdditivity
-import analysis.pureness.quasitrace.QuasitraceFamily
+import Analysis.Pureness.States.QuotientCommutingAdditivity
+import Analysis.Pureness.Quasitrace.QuasitraceFamily
 
 namespace OAI
 noncomputable section

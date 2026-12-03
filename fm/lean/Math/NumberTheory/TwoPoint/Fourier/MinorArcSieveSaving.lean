@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcParameters
-import number_theory.two_point.bounds.SievePrimeEnergy
+import NumberTheory.TwoPoint.Fourier.MinorArcParameters
+import NumberTheory.TwoPoint.Bounds.SievePrimeEnergy
 
 namespace OAI
 

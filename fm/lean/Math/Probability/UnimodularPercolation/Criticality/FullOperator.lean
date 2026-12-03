@@ -1,7 +1,7 @@
 import Mathlib
-import probability.unimodular_percolation.Main
-import probability.unimodular_percolation.criticality.FullFiniteness
-import probability.unimodular_percolation.transport.InvariantRoot
+import Probability.UnimodularPercolation.Main
+import Probability.UnimodularPercolation.Criticality.FullFiniteness
+import Probability.UnimodularPercolation.Transport.InvariantRoot
 
 namespace OAI
 

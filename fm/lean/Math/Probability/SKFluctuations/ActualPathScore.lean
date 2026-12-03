@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScoreMGF
+import Probability.SKFluctuations.ScoreMGF
 
 namespace OAI
 

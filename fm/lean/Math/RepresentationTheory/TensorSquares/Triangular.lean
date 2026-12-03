@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.saxl.Main
+import RepresentationTheory.Saxl.Main
 
 namespace OAI
 

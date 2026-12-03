@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOrdinaryArchiveTags
-import hierarchy.DescentNamedResetArchiveTags
-import hierarchy.DescentSeedArchiveTags
+import Hierarchy.DescentNamedOrdinaryArchiveTags
+import Hierarchy.DescentNamedResetArchiveTags
+import Hierarchy.DescentSeedArchiveTags
 
 namespace OAI
 /-! # The archived tag pages at each original cut of the paid trajectory -/

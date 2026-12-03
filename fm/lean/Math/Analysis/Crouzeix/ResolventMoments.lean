@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.PhysicalCalculus
+import Analysis.Crouzeix.PhysicalCalculus
 
 namespace OAI
 

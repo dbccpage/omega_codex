@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularBinSelection
+import MeasureTheory.Falconer.Angular.AngularBinSelection
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 namespace OAI

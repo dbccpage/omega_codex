@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.DicksonRow
+import Analysis.KadisonSimilarity.Derivation.DicksonRow
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 

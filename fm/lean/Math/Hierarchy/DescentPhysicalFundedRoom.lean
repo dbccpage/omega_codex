@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRoleRooms
-import hierarchy.DescentResetPrefixRoom
+import Hierarchy.DescentPhysicalRoleRooms
+import Hierarchy.DescentResetPrefixRoom
 
 namespace OAI
 /-! # The issued funded census reads only the reached actor, signed and root pages -/

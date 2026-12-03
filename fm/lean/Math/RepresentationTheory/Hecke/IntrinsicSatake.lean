@@ -1,5 +1,5 @@
-import representation_theory.hecke.GaloisValuationIntrinsic
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeBaseChange
+import RepresentationTheory.Hecke.GaloisValuationIntrinsic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeBaseChange
 
 /-! # Intrinsic Satake -/
 

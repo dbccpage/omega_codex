@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.complexity.TreePolynomialCollections
+import Combinatorics.MatchingCount.Complexity.TreePolynomialCollections
 
 namespace OAI
 

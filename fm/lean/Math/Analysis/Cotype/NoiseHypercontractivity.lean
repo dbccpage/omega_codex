@@ -1,4 +1,4 @@
-import analysis.cotype.CubeNoise
+import Analysis.Cotype.CubeNoise
 
 namespace OAI
 

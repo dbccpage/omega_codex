@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeBitRectangles
+import LinearAlgebra.FiniteFourier.PrimeBitRectangles
 import Mathlib.Data.Finset.Powerset
 
 /-! # Charged rectangles on bit labels

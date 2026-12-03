@@ -1,4 +1,4 @@
-import hierarchy.DescentFullHostOrdinal
+import Hierarchy.DescentFullHostOrdinal
 
 namespace OAI
 /-! # Public predecessor and hub eligibility at a rectangular ordinary host ordinal -/

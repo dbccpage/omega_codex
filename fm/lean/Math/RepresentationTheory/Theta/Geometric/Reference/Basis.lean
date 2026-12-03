@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.Lattice
+import RepresentationTheory.Theta.Geometric.Period.Lattice
 
 /-! # Basis -/
 

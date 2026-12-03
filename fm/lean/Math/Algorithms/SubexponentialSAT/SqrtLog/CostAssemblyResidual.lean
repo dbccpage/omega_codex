@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CostAssemblySupport
-import algorithms.subexponential_sat.sqrt_log.AsymptoticResidualJet
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblySupport
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticResidualJet
 
 namespace OAI.Algorithms
 

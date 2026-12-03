@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IteratedGroupPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IteratedGroupPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductBaseChange
 
 /-! # Arithmetic Product Points -/
 

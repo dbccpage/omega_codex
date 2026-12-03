@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCharacterLSeries
-import number_theory.two_point.short_intervals.MRTCharacterPrimeTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterLSeries
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterPrimeTail
 
 namespace OAI
 

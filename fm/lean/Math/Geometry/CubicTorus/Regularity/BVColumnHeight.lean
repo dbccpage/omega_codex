@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVGraphEnergy
+import Geometry.CubicTorus.Estimates.BVGraphEnergy
 
 namespace OAI
 

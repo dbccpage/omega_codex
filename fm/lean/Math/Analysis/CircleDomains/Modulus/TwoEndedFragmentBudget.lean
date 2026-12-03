@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.TwoEndedFragmentGeometry
-import analysis.circle_domains.modulus.RestrictedFragmentCosts
+import Analysis.CircleDomains.Selection.TwoEndedFragmentGeometry
+import Analysis.CircleDomains.Modulus.RestrictedFragmentCosts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCells
+import Computability.BorderVNP.PackedCells
 import Mathlib.Data.Fin.Embedding
 
 /-! # Uniform directed neighbor cables in Proposition 7.2

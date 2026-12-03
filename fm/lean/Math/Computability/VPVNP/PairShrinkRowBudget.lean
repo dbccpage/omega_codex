@@ -1,5 +1,5 @@
-import computability.vpvnp.PairMapSuccessBudget
-import computability.vpvnp.PairSimulationShrinkRowAction
+import Computability.VPVNP.PairMapSuccessBudget
+import Computability.VPVNP.PairSimulationShrinkRowAction
 
 /-! # Native costs of a selected shrinking map row
 

@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.FiniteIndexPlane
-import geometry.heilbronn_triangle.PlaneTripleCount
-import geometry.heilbronn_triangle.PlaneLineMatrices
+import Geometry.HeilbronnTriangle.FiniteIndexPlane
+import Geometry.HeilbronnTriangle.PlaneTripleCount
+import Geometry.HeilbronnTriangle.PlaneLineMatrices
 
 namespace OAI
 

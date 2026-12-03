@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.CenteredProjectionPairing
-import number_theory.ostmann.supply.BalancedKernelBlocks
-import number_theory.ostmann.construction.ResidueBlockEnergy
+import NumberTheory.Ostmann.Supply.CenteredProjectionPairing
+import NumberTheory.Ostmann.Supply.BalancedKernelBlocks
+import NumberTheory.Ostmann.Construction.ResidueBlockEnergy
 
 namespace OAI
 

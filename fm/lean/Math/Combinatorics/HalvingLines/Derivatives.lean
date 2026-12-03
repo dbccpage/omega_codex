@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.MeasureBounds
+import Combinatorics.HalvingLines.MeasureBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentMatchLaneNumbers
-import hierarchy.DescentPackedMatchExecution
-import hierarchy.DescentPackedMatchPolynomial
-import hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentMatchLaneNumbers
+import Hierarchy.DescentPackedMatchExecution
+import Hierarchy.DescentPackedMatchPolynomial
+import Hierarchy.DescentPackedPayloadBudget
 
 namespace OAI
 /-! # One common lane width and a word-bit price for the entire matcher -/

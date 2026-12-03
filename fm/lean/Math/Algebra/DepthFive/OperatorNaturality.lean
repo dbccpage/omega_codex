@@ -1,5 +1,5 @@
-import algebra.depth_five.MixedOperator
-import algebra.depth_five.IntegerRank
+import Algebra.DepthFive.MixedOperator
+import Algebra.DepthFive.IntegerRank
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalFourEvents
+import Combinatorics.BalancedRyser.Local.LocalFourEvents
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointHeight
-import group_theory.polycyclic_recognition.geometry.ExponentialBasisSection
-import group_theory.polycyclic_recognition.geometry.ExponentialHeightKernel
-import group_theory.polycyclic_recognition.geometry.HeightLipschitz
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointHeight
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBasisSection
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHeightKernel
+import GroupTheory.PolycyclicRecognition.Geometry.HeightLipschitz
 
 namespace OAI
 

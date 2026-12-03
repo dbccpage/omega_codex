@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaLaplaceSum
-import number_theory.cubic_moment.estimates.ThetaHeatKernelBound
+import NumberTheory.CubicMoment.Theta.CubicThetaLaplaceSum
+import NumberTheory.CubicMoment.Estimates.ThetaHeatKernelBound
 
 namespace OAI
 

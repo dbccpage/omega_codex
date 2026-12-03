@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.ArithmeticBase
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsReductionAdapter
-import algebraic_geometry.isogenies.neighbor_counting.Lifts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.ArithmeticBase
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsReductionAdapter
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifts
 
 /-! # Frobenius Kernel Lifts -/
 

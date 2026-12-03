@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.SelectionRealization
-import analysis.matrix_signing.realization.CurvatureRealization
-import analysis.matrix_signing.realization.EndpointRealization
+import Analysis.MatrixSigning.Realization.SelectionRealization
+import Analysis.MatrixSigning.Realization.CurvatureRealization
+import Analysis.MatrixSigning.Realization.EndpointRealization
 
 namespace OAI
 

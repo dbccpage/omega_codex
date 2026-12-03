@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.FiniteActionAverage
+import NumberTheory.Ostmann.Tree.FiniteActionAverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionCells
-import analysis.riesz_rectifiability.restart.CappedStoppingDistance
+import Analysis.RieszRectifiability.Restart.ActiveRegionCells
+import Analysis.RieszRectifiability.Restart.CappedStoppingDistance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.BarycentricIncidence
-import analysis.sphere_isometry.SubdivisionData
+import Analysis.SphereIsometry.BarycentricIncidence
+import Analysis.SphereIsometry.SubdivisionData
 
 namespace OAI
 

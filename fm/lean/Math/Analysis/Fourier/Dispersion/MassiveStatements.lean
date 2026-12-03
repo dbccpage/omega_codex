@@ -1,4 +1,4 @@
-import analysis.fourier.dispersion.Massive
+import Analysis.Fourier.Dispersion.Massive
 
 open OAI.Analysis.Fourier.Wave
 

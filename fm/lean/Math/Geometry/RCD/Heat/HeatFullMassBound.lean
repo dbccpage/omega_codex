@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.FullBochnerMassBound
-import geometry.rcd.heat.HeatMixedGramEnergy
+import Geometry.RCD.Sobolev.FullBochnerMassBound
+import Geometry.RCD.Heat.HeatMixedGramEnergy
 
 namespace OAI
 

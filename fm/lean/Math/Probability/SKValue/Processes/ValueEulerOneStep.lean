@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.ThirdOrderRemainderBound
+import Probability.SKValue.Equations.ThirdOrderRemainderBound
 
 namespace OAI
 

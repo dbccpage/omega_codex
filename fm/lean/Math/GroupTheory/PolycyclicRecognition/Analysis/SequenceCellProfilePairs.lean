@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SequenceCellProfiles
-import group_theory.polycyclic_recognition.algebra.SequenceSubsequences
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCellProfiles
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubsequences
 
 namespace OAI
 

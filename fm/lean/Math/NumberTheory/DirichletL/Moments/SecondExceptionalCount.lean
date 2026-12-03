@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondCanonicalLedger
-import number_theory.dirichlet_l.moments.HeckeExceptionalEnergy
-import number_theory.dirichlet_l.moments.SecondHeightFamily
+import NumberTheory.DirichletL.Moments.SecondCanonicalLedger
+import NumberTheory.DirichletL.Moments.HeckeExceptionalEnergy
+import NumberTheory.DirichletL.Moments.SecondHeightFamily
 
 namespace OAI
 

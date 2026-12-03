@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.WeightedPhaseExpressions
-import geometry.surface_immersion.correction.JetPolynomialVector
-import geometry.surface_immersion.primitive.LocalPeriodicFastEvaluation
+import Geometry.SurfaceImmersion.Atlas.WeightedPhaseExpressions
+import Geometry.SurfaceImmersion.Correction.JetPolynomialVector
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicFastEvaluation
 
 namespace OAI
 

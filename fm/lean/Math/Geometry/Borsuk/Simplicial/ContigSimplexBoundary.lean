@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.LinearMapSupport
-import geometry.borsuk.simplicial.DoubleEraseSumFun
+import Geometry.Borsuk.Simplicial.LinearMapSupport
+import Geometry.Borsuk.Simplicial.DoubleEraseSumFun
 
 namespace OAI
 

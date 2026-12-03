@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.LocalizedLengthEquivalence
-import number_theory.pi_exponent.local_algebra.WeightedBezout
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedLengthEquivalence
+import NumberTheory.PiExponent.LocalAlgebra.WeightedBezout
 
 namespace OAI
 

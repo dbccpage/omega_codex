@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactLocalBounds
-import geometry.immersion.closed_surface.ModeBounds
+import Geometry.SurfaceImmersion.Geometry.CompactLocalBounds
+import Geometry.Immersion.ClosedSurface.ModeBounds
 
 namespace OAI
 

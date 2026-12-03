@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SATRates
+import Combinatorics.ParityLifts.SATRates
 
 namespace OAI
 

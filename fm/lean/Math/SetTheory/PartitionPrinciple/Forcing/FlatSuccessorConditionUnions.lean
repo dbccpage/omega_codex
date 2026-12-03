@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundStageThreeSuccessorLaws
-import set_theory.partition_principle.transfinite.RefinementFlatSuccessorUnions
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageThreeSuccessorLaws
+import SetTheory.PartitionPrinciple.Transfinite.RefinementFlatSuccessorUnions
 
 namespace OAI
 

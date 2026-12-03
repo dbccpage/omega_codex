@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.Descent
+import AlgebraicGeometry.AbelianScheme.CentralAction.Descent
 
 /-! # Tensor Kernel Pair -/
 

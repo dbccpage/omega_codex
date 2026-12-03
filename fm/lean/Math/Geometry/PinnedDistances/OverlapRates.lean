@@ -1,4 +1,4 @@
-import geometry.pinned_distances.ArithmeticGraphs
+import Geometry.PinnedDistances.ArithmeticGraphs
 
 namespace OAI
 

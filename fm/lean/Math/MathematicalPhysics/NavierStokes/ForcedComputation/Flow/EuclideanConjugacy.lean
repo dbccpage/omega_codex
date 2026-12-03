@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.EuclideanReverseVariations
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarVariations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.EuclideanReverseVariations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarVariations
 
 namespace OAI
 

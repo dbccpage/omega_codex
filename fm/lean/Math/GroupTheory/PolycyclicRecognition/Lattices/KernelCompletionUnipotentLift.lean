@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentKernelCompletion
-import group_theory.polycyclic_recognition.lattices.LatticeAutomorphismUnipotent
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentKernelCompletion
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeAutomorphismUnipotent
 
 namespace OAI
 

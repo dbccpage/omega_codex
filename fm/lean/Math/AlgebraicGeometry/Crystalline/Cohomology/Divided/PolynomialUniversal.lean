@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialOneForms
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialOneForms
 
 /-! # Polynomial Universal -/
 

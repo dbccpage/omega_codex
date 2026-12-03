@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.RealScalarOperator
+import AlgebraicGeometry.DivisorClass.Chern.RealScalarOperator
 import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-! # Real Scalar Curvature Hessian -/

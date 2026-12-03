@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalNodeStoredPath
-import three_flat.diagonal.PhysicalNodeWordFits
+import ThreeFlat.Diagonal.PhysicalNodeStoredPath
+import ThreeFlat.Diagonal.PhysicalNodeWordFits
 
 namespace OAI
 /-! # Intermediate true charge and pair values in the chronological publisher's memory -/

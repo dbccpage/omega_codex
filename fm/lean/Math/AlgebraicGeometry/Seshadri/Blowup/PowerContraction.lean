@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.PointSmoothness
-import algebraic_geometry.seshadri.blowup.OrderContraction
+import AlgebraicGeometry.Seshadri.Blowup.PointSmoothness
+import AlgebraicGeometry.Seshadri.Blowup.OrderContraction
 
 namespace OAI
 

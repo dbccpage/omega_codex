@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import geometry.projection_volume.Extrusion
+import Geometry.ProjectionVolume.Extrusion
 
 namespace OAI
 

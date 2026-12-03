@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSignFreeGrid
-import computability.border_vnp.PackedGridSeedTape
+import Computability.BorderVNP.PackedSignFreeGrid
+import Computability.BorderVNP.PackedGridSeedTape
 
 /-! # The initial physical verifier batch stores only positive factors -/
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ToeplitzProductIndex
+import Topology.CoarseAssembly.ToeplitzProductIndex
 
 namespace OAI
 

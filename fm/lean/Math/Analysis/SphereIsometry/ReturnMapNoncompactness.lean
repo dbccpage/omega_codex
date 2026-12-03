@@ -1,6 +1,6 @@
-import analysis.sphere_isometry.KuratowskiBasic
-import analysis.sphere_isometry.ReturnMapBounds
-import analysis.sphere_isometry.ScalarBins
+import Analysis.SphereIsometry.KuratowskiBasic
+import Analysis.SphereIsometry.ReturnMapBounds
+import Analysis.SphereIsometry.ScalarBins
 import Mathlib.Data.Fintype.Prod
 
 namespace OAI

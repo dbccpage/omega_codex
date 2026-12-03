@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.ScalarAffineExceptions
-import measure_theory.falconer.estimates.ScalarEnergyRefinement
+import MeasureTheory.Falconer.Radial.ScalarAffineExceptions
+import MeasureTheory.Falconer.Estimates.ScalarEnergyRefinement
 
 namespace OAI
 

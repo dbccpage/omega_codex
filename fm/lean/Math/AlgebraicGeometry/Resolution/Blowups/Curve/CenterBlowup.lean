@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.curve.DifferentialCenter
-import algebraic_geometry.resolution.blowups.locally.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.Curve.DifferentialCenter
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalBlowup
 
 /-! # Center Blowup -/
 

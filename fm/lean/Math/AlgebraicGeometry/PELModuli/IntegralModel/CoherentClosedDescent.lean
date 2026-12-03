@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.ClosedModuleDescent
-import algebraic_geometry.pel_moduli.integral_model.finite.TypePullback
-import algebraic_geometry.pel_moduli.integral_model.IdealSheafNilpotence
+import AlgebraicGeometry.PELModuli.IntegralModel.ClosedModuleDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.TypePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.IdealSheafNilpotence
 import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 
 /-! # Coherent Closed Descent -/

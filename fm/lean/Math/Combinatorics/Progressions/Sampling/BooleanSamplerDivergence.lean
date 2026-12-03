@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.BudgetedOpenImageComparison
+import Combinatorics.Progressions.Dynamics.BudgetedOpenImageComparison
 
 namespace OAI
 

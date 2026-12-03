@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.probability.ConfigurationStructure
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Probability.ConfigurationStructure
 
 namespace OAI
 

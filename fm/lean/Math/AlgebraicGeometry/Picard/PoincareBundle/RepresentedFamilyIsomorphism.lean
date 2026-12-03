@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.NormalizedComparison
-import algebraic_geometry.picard.poincare_bundle.HomogeneousSectionEquality
-import algebraic_geometry.picard.poincare_bundle.poincare.FamilyNormalization
-import algebraic_geometry.picard.poincare_bundle.SharedRepresentation
-import algebraic_geometry.picard.poincare_bundle.product.Homomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.NormalizedComparison
+import AlgebraicGeometry.Picard.PoincareBundle.HomogeneousSectionEquality
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.FamilyNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.SharedRepresentation
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Homomorphism
 
 /-! # Represented Family Isomorphism -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.Flags
+import AlgebraicGeometry.CharacterVarieties.Foundation.Flags
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 namespace OAI

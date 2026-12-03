@@ -1,7 +1,7 @@
-import geometry.perimeter.regularity.NormalizedHeight
-import geometry.perimeter.regularity.PlaneFiberCompactness
-import geometry.perimeter.regularity.CompactLpExtension
-import geometry.perimeter.regularity.NormalWindowTest
+import Geometry.Perimeter.Regularity.NormalizedHeight
+import Geometry.Perimeter.Regularity.PlaneFiberCompactness
+import Geometry.Perimeter.Regularity.CompactLpExtension
+import Geometry.Perimeter.Regularity.NormalWindowTest
 
 namespace OAI
 

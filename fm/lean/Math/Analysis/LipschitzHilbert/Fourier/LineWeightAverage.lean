@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.FiniteLineAverage
-import analysis.lipschitz_hilbert.phase.LineGridPrediction
-import analysis.lipschitz_hilbert.estimates.TopWeight
-import analysis.lipschitz_hilbert.estimates.WeightedAverage
+import Analysis.LipschitzHilbert.Fourier.FiniteLineAverage
+import Analysis.LipschitzHilbert.Phase.LineGridPrediction
+import Analysis.LipschitzHilbert.Estimates.TopWeight
+import Analysis.LipschitzHilbert.Estimates.WeightedAverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ExpectedFromCentralLine
-import analysis.kadison_kastler.NormalizeCentralLine
-import analysis.kadison_kastler.CentralLineApproximation
+import Analysis.KadisonKastler.ExpectedFromCentralLine
+import Analysis.KadisonKastler.NormalizeCentralLine
+import Analysis.KadisonKastler.CentralLineApproximation
 
 namespace OAI
 

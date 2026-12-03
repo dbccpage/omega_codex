@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.FiniteInduced
-import probability.critical_percolation.graph_geometry.GraphBalls
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.WeightedPlancherel
+import Analysis.HodgeTheory.Decomposition.WeightedPlancherel
 
 /-! # Fourier Moment -/
 

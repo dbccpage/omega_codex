@@ -1,5 +1,5 @@
-import computability.bin_packing.pcp.RawInitialMachineBody
-import computability.bin_packing.pcp.RawInitialMachineFinish
+import Computability.BinPacking.PCP.RawInitialMachineBody
+import Computability.BinPacking.PCP.RawInitialMachineFinish
 
 namespace OAI
 

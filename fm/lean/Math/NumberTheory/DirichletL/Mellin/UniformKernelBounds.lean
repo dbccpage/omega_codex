@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mellin.InverseContour
+import NumberTheory.DirichletL.Mellin.InverseContour
 
 namespace OAI
 

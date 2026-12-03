@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedOriginalEarnedSites
-import hierarchy.DescentNamedArchivedRole
-import hierarchy.DescentFinalArgumentCapacity
-import hierarchy.DescentOrdinaryRegisteredWordRoom
-import hierarchy.DescentTerminalRegisteredRange
-import hierarchy.DescentTerminalArchivedSliceChart
-import hierarchy.DescentTerminalPrintedFieldRoom
+import Hierarchy.DescentNamedOriginalEarnedSites
+import Hierarchy.DescentNamedArchivedRole
+import Hierarchy.DescentFinalArgumentCapacity
+import Hierarchy.DescentOrdinaryRegisteredWordRoom
+import Hierarchy.DescentTerminalRegisteredRange
+import Hierarchy.DescentTerminalArchivedSliceChart
+import Hierarchy.DescentTerminalPrintedFieldRoom
 
 namespace OAI
 /-! The selected reset's role fields on the primitive scanner's actual input. -/

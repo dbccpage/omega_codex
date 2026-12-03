@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.SheafQuasiIso
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
 import Mathlib.Topology.Sheaves.Flasque
 import Mathlib.Topology.Sheaves.Functors
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing

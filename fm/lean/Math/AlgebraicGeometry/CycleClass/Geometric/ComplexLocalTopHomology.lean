@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RealComplexNormalModel
-import algebraic_geometry.cycle_class.geometric.SphereHomologyInduction
-import algebraic_geometry.cycle_class.geometric.Point
+import AlgebraicGeometry.CycleClass.Geometric.RealComplexNormalModel
+import AlgebraicGeometry.CycleClass.Geometric.SphereHomologyInduction
+import AlgebraicGeometry.CycleClass.Geometric.Point
 
 /-! # Complex Local Top Homology -/
 

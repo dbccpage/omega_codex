@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CoisometryShiftConvergence
+import Analysis.KadisonKastler.CoisometryShiftConvergence
 
 namespace OAI
 

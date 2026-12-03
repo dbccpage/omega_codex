@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Hom Open Cover Detection -/

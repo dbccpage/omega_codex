@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.BorrowedComposition
-import linear_algebra.finite_fourier.CirculantWord
-import linear_algebra.finite_fourier.OccupiedWord
-import linear_algebra.finite_fourier.PaddingWords
+import LinearAlgebra.FiniteFourier.BorrowedComposition
+import LinearAlgebra.FiniteFourier.CirculantWord
+import LinearAlgebra.FiniteFourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.PaddingWords
 
 /-! # Adding a Toeplitz product with occupied workspace
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleCoupling
-import analysis.irrational_rotation.couplings.CircleCouplingParameters
-import analysis.irrational_rotation.rotation.CircleRawTagEvent
+import Analysis.IrrationalRotation.Model.CircleCoupling
+import Analysis.IrrationalRotation.Couplings.CircleCouplingParameters
+import Analysis.IrrationalRotation.Rotation.CircleRawTagEvent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.angle.TargetDiskPotential
-import probability.sle.geometry.WeightedCompactTerminal
-import probability.sle.geometry.RestartHalfPlaneGreen
+import Probability.SLE.Angle.TargetDiskPotential
+import Probability.SLE.Geometry.WeightedCompactTerminal
+import Probability.SLE.Geometry.RestartHalfPlaneGreen
 
 namespace OAI
 

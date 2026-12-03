@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Injective
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricResolution
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Injective
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroResolution
 
 /-! # To Global Resolution -/
 

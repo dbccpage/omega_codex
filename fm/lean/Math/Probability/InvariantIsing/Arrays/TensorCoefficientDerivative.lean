@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorFiniteWard
-import probability.invariant_ising.arrays.NSpinTensorFrozen
+import Probability.InvariantIsing.Arrays.TensorFiniteWard
+import Probability.InvariantIsing.Arrays.NSpinTensorFrozen
 
 namespace OAI
 

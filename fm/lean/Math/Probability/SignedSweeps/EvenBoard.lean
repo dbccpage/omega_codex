@@ -1,6 +1,6 @@
-import probability.signed_sweeps.SweepBlockLayers
-import probability.signed_sweeps.SpectralConj
-import probability.signed_sweeps.EvenMean
+import Probability.SignedSweeps.SweepBlockLayers
+import Probability.SignedSweeps.SpectralConj
+import Probability.SignedSweeps.EvenMean
 
 namespace OAI
 

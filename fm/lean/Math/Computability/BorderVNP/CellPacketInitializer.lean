@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketLoop
-import computability.border_vnp.CellPacketFinish
+import Computability.BorderVNP.CellPacketLoop
+import Computability.BorderVNP.CellPacketFinish
 
 /-! # A native sparse private-cell packet initializer -/
 

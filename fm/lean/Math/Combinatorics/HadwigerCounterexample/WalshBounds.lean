@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteAffineLaws
+import Combinatorics.HadwigerCounterexample.FiniteAffineLaws
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

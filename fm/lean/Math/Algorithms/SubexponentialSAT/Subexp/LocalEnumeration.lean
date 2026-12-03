@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.BlockwiseEnumeration
-import algorithms.subexponential_sat.subexp.BlockSearch
-import algorithms.subexponential_sat.subexp.SubspaceDimension
-import algorithms.subexponential_sat.subexp.ElementaryMatrix
-import algorithms.subexponential_sat.subexp.FiberEnumeration
-import algorithms.subexponential_sat.subexp.CoefficientSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.BlockwiseEnumeration
+import Algorithms.SubexponentialSAT.Subexp.BlockSearch
+import Algorithms.SubexponentialSAT.Subexp.SubspaceDimension
+import Algorithms.SubexponentialSAT.Subexp.ElementaryMatrix
+import Algorithms.SubexponentialSAT.Subexp.FiberEnumeration
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearch
 
 namespace OAI.Algorithms
 

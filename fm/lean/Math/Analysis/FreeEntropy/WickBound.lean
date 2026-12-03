@@ -1,4 +1,4 @@
-import analysis.free_entropy.GeometricTail
+import Analysis.FreeEntropy.GeometricTail
 
 namespace OAI
 

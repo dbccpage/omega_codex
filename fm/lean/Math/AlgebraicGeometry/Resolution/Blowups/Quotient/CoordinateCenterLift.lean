@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NormalQuotientFrameBlowup
-import algebraic_geometry.resolution.blowups.retracted.FrameCenterPermissibility
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientFrameBlowup
+import AlgebraicGeometry.Resolution.Blowups.Retracted.FrameCenterPermissibility
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Coordinate Center Lift -/

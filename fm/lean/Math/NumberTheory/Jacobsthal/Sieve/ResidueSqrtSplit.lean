@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.harmonic.AllCharacterLogPower
-import number_theory.jacobsthal.primes.IntervalPrimesDefinition
-import number_theory.jacobsthal.primes.PrimeCountAbel
+import NumberTheory.Jacobsthal.Harmonic.AllCharacterLogPower
+import NumberTheory.Jacobsthal.Primes.IntervalPrimesDefinition
+import NumberTheory.Jacobsthal.Primes.PrimeCountAbel
 
 namespace OAI
 

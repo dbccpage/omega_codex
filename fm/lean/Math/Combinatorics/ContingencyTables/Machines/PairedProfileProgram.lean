@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.NaturalBlockProgram
-import combinatorics.contingency_tables.machines.PairedCatalogProgram
+import Combinatorics.ContingencyTables.Machines.NaturalBlockProgram
+import Combinatorics.ContingencyTables.Machines.PairedCatalogProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeReportBindingReadback
-import computability.border_vnp.RoutingISASignedPrepSourceRows
-import computability.border_vnp.RoutingISASignedPrepReportAllocation
+import Computability.BorderVNP.DiagonalNativeReportBindingReadback
+import Computability.BorderVNP.RoutingISASignedPrepSourceRows
+import Computability.BorderVNP.RoutingISASignedPrepReportAllocation
 
 /-! # Actual signed report visits on the source's immutable directory -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWShapeLeaves
-import linear_algebra.matrix_multiplication.tensor.ExactStatisticWords
-import linear_algebra.matrix_multiplication.recovery.ExactRecovery
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWShapeLeaves
+import LinearAlgebra.MatrixMultiplication.Tensor.ExactStatisticWords
+import LinearAlgebra.MatrixMultiplication.Recovery.ExactRecovery
 
 namespace OAI
 

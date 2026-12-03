@@ -1,4 +1,4 @@
-import analysis.rotation_weights.EndpointMoments
+import Analysis.RotationWeights.EndpointMoments
 
 namespace OAI
 

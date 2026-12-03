@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMFailureWords
+import Hierarchy.ProtocolRAMFailureWords
 
 namespace OAI
 /-! # Public data layouts for the strip price table and aggregate test -/

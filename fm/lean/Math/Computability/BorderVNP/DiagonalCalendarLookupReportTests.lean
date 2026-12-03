@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarSelectedReportState
+import Computability.BorderVNP.DiagonalCalendarSelectedReportState
 
 /-! # Observations of the report processor on the selected header lookup -/
 

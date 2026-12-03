@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BilateralCocycle
-import analysis.kadison_kastler.CountableUnitaryL2
+import Analysis.KadisonKastler.BilateralCocycle
+import Analysis.KadisonKastler.CountableUnitaryL2
 
 namespace OAI
 

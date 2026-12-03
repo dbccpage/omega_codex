@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.CylinderJointMass
-import combinatorics.progressions.probability.ProductDensityRepresentative
+import Combinatorics.Progressions.Probability.CylinderJointMass
+import Combinatorics.Progressions.Probability.ProductDensityRepresentative
 
 namespace OAI
 

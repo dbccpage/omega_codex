@@ -1,4 +1,4 @@
-import three_flat.BitNetwork
+import ThreeFlat.BitNetwork
 
 namespace OAI
 /-! # Pin restrictions of a bit network

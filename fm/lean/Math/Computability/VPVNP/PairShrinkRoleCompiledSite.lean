@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkCanonicalSite
-import computability.vpvnp.PairShrinkRolePackedHidden
-import computability.vpvnp.PairShrinkRoleChildDescriptor
-import computability.vpvnp.PairShrinkRolePackedRow
-import computability.vpvnp.PairSimulationShrinkMapCompiledSource
+import Computability.VPVNP.PairShrinkCanonicalSite
+import Computability.VPVNP.PairShrinkRolePackedHidden
+import Computability.VPVNP.PairShrinkRoleChildDescriptor
+import Computability.VPVNP.PairShrinkRolePackedRow
+import Computability.VPVNP.PairSimulationShrinkMapCompiledSource
 
 /-!
 # The physical data of a shrinking site in the selected compressor image

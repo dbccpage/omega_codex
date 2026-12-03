@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PullbackTrivialLineTorsion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ProperGroupParameterFunctions
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterKernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PullbackTrivialLineTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProperGroupParameterFunctions
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterKernelPoints
 
 /-! # Pullback Kernel Torsion -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.SingleSameSupport
-import number_theory.padic_hodge.integral_comparison.principal_source.IntrinsicCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.SupportConditions
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SingleSameSupport
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.IntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.SupportConditions
 
 /-! # Same Support Intrinsic -/
 

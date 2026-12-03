@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMBatch
+import Hierarchy.ProtocolRAMBatch
 
 namespace OAI
 /-! # Uniform work of a native row program over fixed finite operand families -/

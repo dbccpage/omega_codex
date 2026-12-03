@@ -1,5 +1,5 @@
-import analysis.mahler.SpecialLeadingTerm
-import analysis.mahler.StripGeometry
+import Analysis.Mahler.SpecialLeadingTerm
+import Analysis.Mahler.StripGeometry
 
 namespace OAI
 

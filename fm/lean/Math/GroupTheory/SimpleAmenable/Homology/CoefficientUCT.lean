@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.AlternatingH2
-import group_theory.simple_amenable.homology.TotalFiniteness
-import group_theory.simple_amenable.homology.FreeChains
+import GroupTheory.SimpleAmenable.Homology.AlternatingH2
+import GroupTheory.SimpleAmenable.Homology.TotalFiniteness
+import GroupTheory.SimpleAmenable.Homology.FreeChains
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.InverseSum
+import Geometry.CylinderCovering.Rational.InverseSum
 
 namespace OAI
 

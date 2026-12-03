@@ -1,8 +1,8 @@
-import hierarchy.TaggedData
-import computability.vpvnp.LiveHeaderBits
-import three_flat.routing.BitonicSortNetwork
-import three_flat.routing.CompareWord
-import three_flat.routing.TypedWiring
+import Hierarchy.TaggedData
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Routing.BitonicSortNetwork
+import ThreeFlat.Routing.CompareWord
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # An exact network for the exposed tagged permutation

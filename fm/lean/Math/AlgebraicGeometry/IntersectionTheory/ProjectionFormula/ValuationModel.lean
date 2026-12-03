@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.ValuativeCenterFields
-import algebraic_geometry.intersection_theory.projection_formula.BirationalLocalSection
-import algebraic_geometry.intersection_theory.projection_formula.divisor.StalkIso
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ValuativeCenterFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalLocalSection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.StalkIso
 
 /-! # Valuation Model -/
 

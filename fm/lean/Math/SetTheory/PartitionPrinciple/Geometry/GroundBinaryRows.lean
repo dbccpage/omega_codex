@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRowGenerics
+import SetTheory.PartitionPrinciple.Forcing.GroundRowGenerics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.StateJetSegment
-import geometry.isometric_immersion.darboux.SixVariableLinearization
+import Geometry.IsometricImmersion.Calculus.StateJetSegment
+import Geometry.IsometricImmersion.Darboux.SixVariableLinearization
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

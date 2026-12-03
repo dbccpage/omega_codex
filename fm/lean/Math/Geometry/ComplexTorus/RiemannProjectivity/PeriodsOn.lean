@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.cm.PeriodSpace
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodSpace
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-! # Periods On -/

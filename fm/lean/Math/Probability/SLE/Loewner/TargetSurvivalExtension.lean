@@ -1,4 +1,4 @@
-import probability.sle.loewner.TargetCutoffTrajectory
+import Probability.SLE.Loewner.TargetCutoffTrajectory
 
 namespace OAI
 

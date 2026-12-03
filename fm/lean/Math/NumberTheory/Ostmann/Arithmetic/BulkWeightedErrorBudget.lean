@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IndexedBulkCellError
-import number_theory.ostmann.zero_density.BulkProgressionRate
+import NumberTheory.Ostmann.Arithmetic.IndexedBulkCellError
+import NumberTheory.Ostmann.ZeroDensity.BulkProgressionRate
 
 namespace OAI
 

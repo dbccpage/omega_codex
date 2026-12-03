@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.BucketMatrixResampling
-import computability.perfect_completeness.decoding.CollisionAveragingLemmas
-import computability.perfect_completeness.decoding.RepresentativeBucketCollisionLemmas
-import computability.perfect_completeness.foundations.QuarterBalanceLemmas
+import Computability.PerfectCompleteness.Algebra.BucketMatrixResampling
+import Computability.PerfectCompleteness.Decoding.CollisionAveragingLemmas
+import Computability.PerfectCompleteness.Decoding.RepresentativeBucketCollisionLemmas
+import Computability.PerfectCompleteness.Foundations.QuarterBalanceLemmas
 
 namespace OAI
 

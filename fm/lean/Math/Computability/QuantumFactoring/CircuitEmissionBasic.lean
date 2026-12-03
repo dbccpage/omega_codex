@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.NetworkEmissionProcedures
-import computability.quantum_factoring.BitStackListFlatten
-import computability.quantum_factoring.CircuitBooleanEmission
-import computability.quantum_factoring.CircuitEmissionEncoding
-import computability.quantum_factoring.BitStackListMapIdx
+import Computability.QuantumFactoring.NetworkEmissionProcedures
+import Computability.QuantumFactoring.BitStackListFlatten
+import Computability.QuantumFactoring.CircuitBooleanEmission
+import Computability.QuantumFactoring.CircuitEmissionEncoding
+import Computability.QuantumFactoring.BitStackListMapIdx
 
 namespace OAI
 

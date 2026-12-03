@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.QuantitativeDecay
+import MathematicalPhysics.RapidForcing.QuantitativeDecay
 
 namespace OAI
 

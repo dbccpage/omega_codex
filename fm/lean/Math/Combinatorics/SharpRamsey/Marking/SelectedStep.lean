@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.ClassStep
-import combinatorics.sharp_ramsey.marking.ExcessCost
+import Combinatorics.SharpRamsey.Marking.ClassStep
+import Combinatorics.SharpRamsey.Marking.ExcessCost
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderShapes
+import CategoryTheory.Globular.CylinderShapes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.AnnularEnvelopes
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Jets.AnnularEnvelopes
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

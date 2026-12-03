@@ -1,5 +1,5 @@
-import probability.sle.stochastic.WienerCoefficientLimit
-import probability.sle.loewner.TargetOuterMeasurability
+import Probability.SLE.Stochastic.WienerCoefficientLimit
+import Probability.SLE.Loewner.TargetOuterMeasurability
 
 namespace OAI
 

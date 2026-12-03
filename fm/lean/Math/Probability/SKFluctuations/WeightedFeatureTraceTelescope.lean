@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.Diagonal
+import Probability.SKFluctuations.Diagonal
 
 namespace OAI
 

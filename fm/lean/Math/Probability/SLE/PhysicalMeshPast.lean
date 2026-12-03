@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.PhysicalMeshWindowCore
-import probability.sle.WindowBGeometry
+import Probability.SLE.PhysicalMeshWindowCore
+import Probability.SLE.WindowBGeometry
 
 namespace OAI
 

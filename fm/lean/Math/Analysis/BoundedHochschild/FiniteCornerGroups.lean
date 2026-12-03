@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.FiniteColumnCorners
-import analysis.bounded_hochschild.CornerUnitaryExtension
+import Analysis.BoundedHochschild.FiniteColumnCorners
+import Analysis.BoundedHochschild.CornerUnitaryExtension
 
 namespace OAI
 

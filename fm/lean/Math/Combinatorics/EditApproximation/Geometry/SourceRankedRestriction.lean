@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.SourceRankedProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.SourceRankedProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

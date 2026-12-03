@@ -4,8 +4,8 @@ import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Tactic.Ring
-import computability.bin_packing.packing.K4Graph
-import computability.bin_packing.trees.IntegerTreeGeometry
+import Computability.BinPacking.Packing.K4Graph
+import Computability.BinPacking.Trees.IntegerTreeGeometry
 
 namespace OAI
 

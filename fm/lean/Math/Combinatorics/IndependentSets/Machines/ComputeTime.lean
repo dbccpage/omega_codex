@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularOwnerProgram
-import combinatorics.independent_sets.machines.Machine2
-import combinatorics.independent_sets.machines.Basic
+import Combinatorics.IndependentSets.Machines.MachineRegularOwnerProgram
+import Combinatorics.IndependentSets.Machines.Machine2
+import Combinatorics.IndependentSets.Machines.Basic
 
 namespace OAI
 

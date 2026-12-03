@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.AffineStripArea
-import analysis.affine_bernstein.OrthantGeometry
+import Analysis.AffineBernstein.AffineStripArea
+import Analysis.AffineBernstein.OrthantGeometry
 
 namespace OAI
 

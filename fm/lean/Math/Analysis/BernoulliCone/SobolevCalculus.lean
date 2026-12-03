@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.Model
+import Analysis.BernoulliCone.Model
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.OldSiteEmbedding
-import linear_algebra.spectral_books.TensorGroupCompose
-import linear_algebra.spectral_books.RawLogPrice
+import LinearAlgebra.SpectralBooks.OldSiteEmbedding
+import LinearAlgebra.SpectralBooks.TensorGroupCompose
+import LinearAlgebra.SpectralBooks.RawLogPrice
 
 /-! # Old placements after adjoining a site
 

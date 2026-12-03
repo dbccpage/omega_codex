@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.FinishReduction
+import Computability.DirectedFeedback.Games.FinishReduction
 
 namespace OAI
 

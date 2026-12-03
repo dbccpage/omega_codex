@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CechLowDegreeRestrictions
+import AlgebraicGeometry.Quotients.FiniteDescent.CechLowDegreeRestrictions
 
 /-! # Cech Low Degree Differentials -/
 

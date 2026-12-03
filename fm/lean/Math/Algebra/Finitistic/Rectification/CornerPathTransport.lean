@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.AdjacentArrowSum
-import algebra.finitistic.encoding.RelationMatrixSequence
+import Algebra.Finitistic.Rectification.AdjacentArrowSum
+import Algebra.Finitistic.Encoding.RelationMatrixSequence
 
 namespace OAI
 noncomputable section

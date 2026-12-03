@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.GaussianPacking
-import analysis.hard_sphere.bridges.GroundBridge
-import analysis.hard_sphere.conditioning.ProductExpose
+import Analysis.HardSphere.Bridges.GaussianPacking
+import Analysis.HardSphere.Bridges.GroundBridge
+import Analysis.HardSphere.Conditioning.ProductExpose
 
 namespace OAI
 

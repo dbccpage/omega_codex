@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CutoffImageTest
+import Combinatorics.Progressions.Estimates.CutoffImageTest
 
 namespace OAI
 

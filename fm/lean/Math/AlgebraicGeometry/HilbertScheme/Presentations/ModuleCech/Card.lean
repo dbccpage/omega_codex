@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.ChartCompatibility
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Cech
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.ChartCompatibility
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Cech
 
 /-! # Card -/
 

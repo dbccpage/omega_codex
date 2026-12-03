@@ -1,6 +1,6 @@
-import probability.sle.loewner.ActualApproach
-import probability.sle.loewner.ActualRadiusStopsRegular
-import probability.sle.gauge.ExtendedExperimentStop
+import Probability.SLE.Loewner.ActualApproach
+import Probability.SLE.Loewner.ActualRadiusStopsRegular
+import Probability.SLE.Gauge.ExtendedExperimentStop
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.RetractionCarrier
-import algebraic_geometry.abelian_moduli.reference_family.PoincareCompatibilityComposition
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.RetractionCarrier
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareCompatibilityComposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductData
 
 /-! # Product Normalization From Poincare -/
 

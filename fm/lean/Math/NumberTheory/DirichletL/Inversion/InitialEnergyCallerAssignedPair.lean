@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerSupport
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerOpposite
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerSupport
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerOpposite
 
 namespace OAI
 

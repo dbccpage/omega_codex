@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.SupportedExtension
+import Analysis.DifferentialForms.Manifold.SupportedExtension
 
 /-! # Relative Extension -/
 

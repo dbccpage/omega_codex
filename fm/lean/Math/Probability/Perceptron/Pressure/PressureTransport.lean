@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.HeightWord
-import probability.perceptron.variational.GaussianWordStability
+import Probability.Perceptron.Variational.HeightWord
+import Probability.Perceptron.Variational.GaussianWordStability
 
 namespace OAI
 

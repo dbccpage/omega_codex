@@ -1,10 +1,10 @@
-import geometry.rcd.harmonic.DyadicCenteredRadial
-import geometry.rcd.coordinates.FramedRadialEnergy
-import geometry.rcd.sobolev.CenteredAffineSobolev
-import geometry.rcd.coordinates.NormalizedFitEnergy
-import geometry.rcd.sobolev.RadialEnergyVolume
-import geometry.rcd.coordinates.FramedRadialValue
-import geometry.rcd.harmonic.RadialValueVolume
+import Geometry.RCD.Harmonic.DyadicCenteredRadial
+import Geometry.RCD.Coordinates.FramedRadialEnergy
+import Geometry.RCD.Sobolev.CenteredAffineSobolev
+import Geometry.RCD.Coordinates.NormalizedFitEnergy
+import Geometry.RCD.Sobolev.RadialEnergyVolume
+import Geometry.RCD.Coordinates.FramedRadialValue
+import Geometry.RCD.Harmonic.RadialValueVolume
 
 namespace OAI
 

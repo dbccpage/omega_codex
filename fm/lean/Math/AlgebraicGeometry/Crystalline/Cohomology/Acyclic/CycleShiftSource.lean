@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.ExtSource
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionShift
+import AlgebraicGeometry.Crystalline.Cohomology.ExtSource
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionShift
 
 /-! # Cycle Shift Source -/
 

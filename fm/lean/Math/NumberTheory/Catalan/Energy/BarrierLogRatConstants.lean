@@ -8,11 +8,11 @@ import Mathlib.Tactic.Ring
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 import Mathlib.Topology.Algebra.InfiniteSum.Ring
-import number_theory.catalan.analysis.RealEnergyLogSeries
-import number_theory.catalan.energy.BarrierAtanArgument
-import number_theory.catalan.energy.BarrierComplexOctantRange
-import number_theory.catalan.energy.BarrierTailPairRational
-import number_theory.catalan.first_barrier.BarrierCaseOnePointLogInputs
+import NumberTheory.Catalan.Analysis.RealEnergyLogSeries
+import NumberTheory.Catalan.Energy.BarrierAtanArgument
+import NumberTheory.Catalan.Energy.BarrierComplexOctantRange
+import NumberTheory.Catalan.Energy.BarrierTailPairRational
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOnePointLogInputs
 
 namespace OAI
 

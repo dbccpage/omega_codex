@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PermutationSiegelPoint
-import number_theory.arithmetic_groups.lattices.QRCommutingDiagonalScaling
+import NumberTheory.ArithmeticGroups.Lattices.PermutationSiegelPoint
+import NumberTheory.ArithmeticGroups.Lattices.QRCommutingDiagonalScaling
 
 /-! # Permutation Approximation QR Bound -/
 

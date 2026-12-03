@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CompactCoefficientMargins
-import geometry.immersion.closed_surface.ImmersionJets
-import geometry.surface_immersion.atlas.PhaseSupportCoordinates
+import Geometry.SurfaceImmersion.Geometry.CompactCoefficientMargins
+import Geometry.Immersion.ClosedSurface.ImmersionJets
+import Geometry.SurfaceImmersion.Atlas.PhaseSupportCoordinates
 
 namespace OAI
 

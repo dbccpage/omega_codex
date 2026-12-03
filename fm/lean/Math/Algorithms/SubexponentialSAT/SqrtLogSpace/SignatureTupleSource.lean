@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleState
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleLoader
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleState
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleLoader
 
 /-! Shared actual produced input data for the tuple controller and visitor.
 The record contains source words, native readiness and paid cache semantics;

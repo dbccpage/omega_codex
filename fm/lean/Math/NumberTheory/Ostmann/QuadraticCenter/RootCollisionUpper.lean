@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.RootCollisionUpperBasic
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionUpperBasic
 
 namespace OAI
 

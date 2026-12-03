@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationDFSDecode
-import computability.vpvnp.PairSimulationPrivateSlices
+import Computability.VPVNP.PairSimulationDFSDecode
+import Computability.VPVNP.PairSimulationPrivateSlices
 
 /-!
 # Dispatching an ordered history visit by its recorded role

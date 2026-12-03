@@ -1,9 +1,9 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.SmallCirclePositiveCycle
-import algebraic_geometry.divisor_class.chern.CircleArcWinding
-import algebraic_geometry.cycle_class.geometric.BinarySmallInclusion
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.duality.poincare.RelativeCochainDual
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.SmallCirclePositiveCycle
+import AlgebraicGeometry.DivisorClass.Chern.CircleArcWinding
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallInclusion
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.RelativeCochainDual
 
 /-! # Circle Ordinary Cycle -/
 

@@ -1,12 +1,12 @@
-import analysis.markov_type.OrderedJColumns
-import analysis.markov_type.OrderedBoundedCubes
-import analysis.markov_type.JamesCubeImprovement
-import analysis.markov_type.CubeNotJConvex
-import analysis.markov_type.SpreadingConstruction
-import analysis.markov_type.SubdivisionOrderedNorm
-import analysis.markov_type.FinitelyRepresentableEmbedding
-import analysis.markov_type.JConvexityFiniteRepresentability
-import analysis.markov_type.TriangularRepresentability
+import Analysis.MarkovType.OrderedJColumns
+import Analysis.MarkovType.OrderedBoundedCubes
+import Analysis.MarkovType.JamesCubeImprovement
+import Analysis.MarkovType.CubeNotJConvex
+import Analysis.MarkovType.SpreadingConstruction
+import Analysis.MarkovType.SubdivisionOrderedNorm
+import Analysis.MarkovType.FinitelyRepresentableEmbedding
+import Analysis.MarkovType.JConvexityFiniteRepresentability
+import Analysis.MarkovType.TriangularRepresentability
 
 namespace OAI
 

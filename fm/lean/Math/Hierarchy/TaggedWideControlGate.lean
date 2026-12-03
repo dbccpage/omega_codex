@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterControlHistory
-import three_flat.bit_network.UsedHidden
+import Hierarchy.TaggedShorterControlHistory
+import ThreeFlat.BitNetwork.UsedHidden
 
 namespace OAI
 /-! # Binary pins and physical price of one native control verifier -/

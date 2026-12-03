@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CommonDependentPolynomialIntersections
+import Combinatorics.Progressions.Polynomial.CommonDependentPolynomialIntersections
 
 namespace OAI
 

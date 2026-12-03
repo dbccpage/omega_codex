@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeProjectiveEquations
-import algebraic_geometry.picard.theta_construction.RelativeFrameClassification
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeProjectiveEquations
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameClassification
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Reduced Local Fiber Triviality -/

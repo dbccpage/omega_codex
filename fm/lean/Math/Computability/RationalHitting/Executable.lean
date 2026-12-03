@@ -1,4 +1,4 @@
-import computability.rational_hitting.Determinant
+import Computability.RationalHitting.Determinant
 
 namespace OAI
 

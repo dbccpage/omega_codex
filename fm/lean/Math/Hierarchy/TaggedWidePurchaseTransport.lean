@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideStack
-import hierarchy.TaggedWideReadoutPurchases
+import Hierarchy.TaggedWideStack
+import Hierarchy.TaggedWideReadoutPurchases
 
 namespace OAI
 /-! # Reindexing the purchased far compactor and its physical input pins -/

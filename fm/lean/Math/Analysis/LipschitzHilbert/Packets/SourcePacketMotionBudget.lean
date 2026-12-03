@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictablePacketMotion
+import Analysis.LipschitzHilbert.Phase.SourcePredictablePacketMotion
 
 namespace OAI
 

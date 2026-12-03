@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteIndexTraceRetract
-import group_theory.polycyclic_recognition.algebra.NormalQuotientCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexTraceRetract
+import GroupTheory.PolycyclicRecognition.Algebra.NormalQuotientCoordinates
 
 namespace OAI
 

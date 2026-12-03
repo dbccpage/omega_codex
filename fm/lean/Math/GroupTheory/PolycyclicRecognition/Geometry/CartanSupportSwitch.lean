@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RootSupportSwitch
-import group_theory.polycyclic_recognition.geometry.CartanWordModel
+import GroupTheory.PolycyclicRecognition.Geometry.RootSupportSwitch
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordModel
 
 namespace OAI
 

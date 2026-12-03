@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.BorrowBit
+import Combinatorics.KMedianRecovery.Recovery.BorrowBit
 
 namespace OAI
 

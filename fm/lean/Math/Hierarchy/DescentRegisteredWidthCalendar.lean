@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryBookMouthRate
-import hierarchy.DescentRegisteredArgumentScale
-import hierarchy.DescentSeedTokenWidths
-import hierarchy.DescentRegisteredTailCalendar
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentOrdinaryBookMouthRate
+import Hierarchy.DescentRegisteredArgumentScale
+import Hierarchy.DescentSeedTokenWidths
+import Hierarchy.DescentRegisteredTailCalendar
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! # One width for the actual stored book and the printed operand selectors -/

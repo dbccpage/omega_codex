@@ -1,6 +1,6 @@
-import hierarchy.DescentResetHaloBroadcast
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetHaloBroadcast
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Host-independent packed columns selected by one actual resident control word -/

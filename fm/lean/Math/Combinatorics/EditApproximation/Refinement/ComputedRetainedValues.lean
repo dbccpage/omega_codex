@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.ComputedPhysicalWork
-import combinatorics.edit_approximation.refinement.PhysicalLocalValueBits
-import combinatorics.edit_approximation.refinement.ComputedCacheWords
-import combinatorics.edit_approximation.geometry.RankedMemoStorage
-import combinatorics.edit_approximation.numerics.RationalIntermediateBits
+import Combinatorics.EditApproximation.Refinement.ComputedPhysicalWork
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalValueBits
+import Combinatorics.EditApproximation.Refinement.ComputedCacheWords
+import Combinatorics.EditApproximation.Geometry.RankedMemoStorage
+import Combinatorics.EditApproximation.Numerics.RationalIntermediateBits
 
 namespace OAI
 

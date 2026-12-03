@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.OracleRows
+import Optimization.LinearProgramming.Lattice.OracleRows
 
 /-! Clearing a common denominator before integer lattice reduction (Appendix A). -/
 

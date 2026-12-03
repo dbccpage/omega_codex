@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.AdjacentSurgery
+import Combinatorics.CompleteCrossing.AdjacentSurgery
 
 namespace OAI
 

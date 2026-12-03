@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.HighShellLeibnizSymbols
+import MeasureTheory.Falconer.Shells.HighShellLeibnizSymbols
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnPatternRecovery
-import number_theory.two_point.walks.ColumnBudget
+import NumberTheory.TwoPoint.Walks.ColumnPatternRecovery
+import NumberTheory.TwoPoint.Walks.ColumnBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.LossIntegrability
-import mathematical_physics.boltzmann.collision.AngularPairTests
-import mathematical_physics.boltzmann.compactness.NormalizedCollisionRates
+import MathematicalPhysics.Boltzmann.Branching.LossIntegrability
+import MathematicalPhysics.Boltzmann.Collision.AngularPairTests
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedCollisionRates
 
 namespace OAI
 

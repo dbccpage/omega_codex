@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.TriangularTestedVariation
+import Analysis.IrrationalRotation.Analysis.TriangularTestedVariation
 
 namespace OAI
 

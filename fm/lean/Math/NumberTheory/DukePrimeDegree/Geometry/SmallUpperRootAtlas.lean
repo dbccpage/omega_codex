@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TransverseReturnCoordinates
+import NumberTheory.DukePrimeDegree.Dynamics.TransverseReturnCoordinates
 import Mathlib.Topology.Compactness.Lindelof
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.BandLetters
-import representation_theory.universal_square.band.BandGroups
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.BandLetters
+import RepresentationTheory.UniversalSquare.Band.BandGroups
 
 namespace OAI
 

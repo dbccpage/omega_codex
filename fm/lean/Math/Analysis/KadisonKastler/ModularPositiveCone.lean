@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CentralDefectMultiplication
+import Analysis.KadisonKastler.CentralDefectMultiplication
 import Mathlib.Analysis.Convex.Cone.Closure
 
 namespace OAI

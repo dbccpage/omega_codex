@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.BoundaryCoefficientSequenceLift
-import algebraic_geometry.resolution.blowups.global.NormalPowerAuxiliary
-import algebraic_geometry.resolution.blowups.InitialRetractedCoefficientCover
-import algebraic_geometry.resolution.blowups.global_boundary.AuxiliarySequence
+import AlgebraicGeometry.Resolution.Blowups.Global.BoundaryCoefficientSequenceLift
+import AlgebraicGeometry.Resolution.Blowups.Global.NormalPowerAuxiliary
+import AlgebraicGeometry.Resolution.Blowups.InitialRetractedCoefficientCover
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.AuxiliarySequence
 
 /-! # Carrier Clearance -/
 

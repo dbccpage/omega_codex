@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.InitialMax
+import Probability.SKValue.Equations.InitialMax
 
 namespace OAI
 

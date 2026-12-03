@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CauchyCharacter
-import analysis.kadison_kastler.MeasurablePoisson
+import Analysis.KadisonKastler.CauchyCharacter
+import Analysis.KadisonKastler.MeasurablePoisson
 
 namespace OAI
 

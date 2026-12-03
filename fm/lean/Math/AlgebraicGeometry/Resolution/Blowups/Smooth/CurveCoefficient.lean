@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.IntegralOpenCover
-import algebraic_geometry.resolution.blowups.retracted.CurveCoefficient
+import AlgebraicGeometry.Resolution.Blowups.Smooth.IntegralOpenCover
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CurveCoefficient
 
 /-! # Curve Coefficient -/
 

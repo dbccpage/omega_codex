@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FockDensityTensor
-import mathematical_physics.continuum_coulomb.many_body.HubbardFermionSpectrum
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockDensityTensor
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardFermionSpectrum
 
 namespace OAI
 

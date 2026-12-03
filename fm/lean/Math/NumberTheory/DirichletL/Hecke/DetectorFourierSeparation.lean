@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorFourier
+import NumberTheory.DirichletL.Hecke.DetectorFourier
 
 namespace OAI
 

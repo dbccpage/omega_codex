@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.SupportedQuadraticFamily
-import geometry.surface_immersion.geometry.ScaledQuadraticTargets
-import geometry.surface_immersion.geometry.ScaledMetricQuadraticTargets
+import Geometry.SurfaceImmersion.Geometry.SupportedQuadraticFamily
+import Geometry.SurfaceImmersion.Geometry.ScaledQuadraticTargets
+import Geometry.SurfaceImmersion.Geometry.ScaledMetricQuadraticTargets
 
 namespace OAI
 

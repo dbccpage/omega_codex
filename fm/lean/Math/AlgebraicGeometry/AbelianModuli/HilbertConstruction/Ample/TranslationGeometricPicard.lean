@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.TranslationPicardInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharZeroFibers
-import algebraic_geometry.picard.theta_construction.GeometricAmpleDifferenceSurjectivity
-import algebraic_geometry.picard.theta_construction.HomogeneousBaseChangeForgetting
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.TranslationPicardInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharZeroFibers
+import AlgebraicGeometry.Picard.ThetaConstruction.GeometricAmpleDifferenceSurjectivity
+import AlgebraicGeometry.Picard.ThetaConstruction.HomogeneousBaseChangeForgetting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Translation Geometric Picard -/
 

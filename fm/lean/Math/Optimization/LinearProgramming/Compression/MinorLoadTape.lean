@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MinorLoadInput
+import Optimization.LinearProgramming.Compression.MinorLoadInput
 
 /-! Ordinary finite input tapes for a minor request. The scalar tape is shared for all
 requests on D and E. Only the address tape changes when a different minor is requested. -/

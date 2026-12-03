@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.MultiplierCompatibility
+import Analysis.Fourier.BochnerRiesz.MultiplierCompatibility
 import Mathlib.Analysis.Fourier.FourierTransformDeriv
 
 open OAI.Analysis.Fourier.Wave

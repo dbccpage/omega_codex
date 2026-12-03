@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedExternalCandidateRefilteredSupportedStep
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateRefilteredSupportedStep
 
 namespace OAI
 

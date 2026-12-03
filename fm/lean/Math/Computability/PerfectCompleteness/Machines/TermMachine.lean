@@ -1,9 +1,9 @@
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.machines.PositionLemmas
-import computability.perfect_completeness.machines.TransitionTemplate
-import computability.unique_games.machines.MachineProductGatherBoundsLemmas
-import computability.unique_games.machines.MachineUnaryLessAtLemmas
+import Computability.PerfectCompleteness.Machines.PositionLemmas
+import Computability.PerfectCompleteness.Machines.TransitionTemplate
+import Computability.UniqueGames.Machines.MachineProductGatherBoundsLemmas
+import Computability.UniqueGames.Machines.MachineUnaryLessAtLemmas
 
 namespace OAI
 

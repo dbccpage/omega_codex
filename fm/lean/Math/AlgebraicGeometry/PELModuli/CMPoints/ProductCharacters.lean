@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.BaseCharacters
-import algebraic_geometry.pel_moduli.cm_points.FlattenTorsionFactors
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupSheaf
+import AlgebraicGeometry.PELModuli.CMPoints.BaseCharacters
+import AlgebraicGeometry.PELModuli.CMPoints.FlattenTorsionFactors
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupSheaf
 
 /-! # Product Characters -/
 

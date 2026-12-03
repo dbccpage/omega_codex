@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.FreeRadialProfile
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeRadialProfile
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
-import algebraic_geometry.resolution.blowups.relative.DifferentialBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBaseChange
 
 /-! # Homogenization Base Change -/
 

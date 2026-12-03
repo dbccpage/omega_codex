@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.StationaryPhase
+import NumberTheory.Jacobsthal.Harmonic.StationaryPhase
 
 namespace OAI
 

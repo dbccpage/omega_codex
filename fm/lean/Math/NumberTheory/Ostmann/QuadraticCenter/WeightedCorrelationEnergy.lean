@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCorrelationExpansion
-import number_theory.ostmann.quadratic_center.DivisorCorrelationEuler
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrelationExpansion
+import NumberTheory.Ostmann.QuadraticCenter.DivisorCorrelationEuler
 
 namespace OAI
 

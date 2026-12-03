@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.Definitions
+import AlgebraicGeometry.ComplexMultiplication.Definitions
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

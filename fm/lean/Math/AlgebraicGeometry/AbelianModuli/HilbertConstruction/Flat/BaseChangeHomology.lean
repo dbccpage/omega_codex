@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangeTensorHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ModuleTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangeTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ModuleTensorHomology
 
 /-! # Base Change Homology -/
 

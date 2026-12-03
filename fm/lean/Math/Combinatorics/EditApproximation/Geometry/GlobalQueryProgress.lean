@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalBoundedQuery
-import combinatorics.edit_approximation.refinement.PhysicalQueryProgress
+import Combinatorics.EditApproximation.Refinement.PhysicalBoundedQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalQueryProgress
 
 namespace OAI
 

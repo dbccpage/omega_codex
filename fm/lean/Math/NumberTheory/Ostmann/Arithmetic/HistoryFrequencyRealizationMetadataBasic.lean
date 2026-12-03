@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyExposure
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyExposure
 
 namespace OAI
 

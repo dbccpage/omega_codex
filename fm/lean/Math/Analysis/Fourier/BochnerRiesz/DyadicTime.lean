@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.Weighted
+import Analysis.Fourier.BochnerRiesz.Weighted
 
 open OAI.Analysis.Fourier.Wave
 

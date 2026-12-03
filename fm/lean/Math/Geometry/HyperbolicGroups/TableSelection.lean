@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.Test
-import geometry.hyperbolic_groups.SixCounts
-import geometry.hyperbolic_groups.FiniteSelection
+import Geometry.HyperbolicGroups.Test
+import Geometry.HyperbolicGroups.SixCounts
+import Geometry.HyperbolicGroups.FiniteSelection
 
 namespace OAI
 

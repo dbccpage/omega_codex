@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.sphere.SphereBridge
-import probability.perceptron.sphere.SphereHeat
+import Probability.Perceptron.Sphere.SphereBridge
+import Probability.Perceptron.Sphere.SphereHeat
 
 namespace OAI
 

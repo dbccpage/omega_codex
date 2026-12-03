@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.DenseRatMatrix
-import analysis.matrix_signing.matrices.PivotHistory
+import Analysis.MatrixSigning.Matrices.DenseRatMatrix
+import Analysis.MatrixSigning.Matrices.PivotHistory
 
 namespace OAI
 

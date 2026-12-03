@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedRangeAtPublicActor
-import hierarchy.DescentVacantRangeControls
-import hierarchy.DescentResetRecordedPrimary
+import Hierarchy.DescentNamedRangeAtPublicActor
+import Hierarchy.DescentVacantRangeControls
+import Hierarchy.DescentResetRecordedPrimary
 
 namespace OAI
 /-! # Posted range words at empty physical reset coordinates -/

@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWideSpillRankDates
+import Hierarchy.ProbeFixedWideSpillRankDates
 
 namespace OAI
 /-! # The selected ballot table before reading the corresponding corrected control -/

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualFlaggedCompact
+import NumberTheory.Jacobsthal.Paths.ActualFlaggedCompact
 
 namespace OAI
 

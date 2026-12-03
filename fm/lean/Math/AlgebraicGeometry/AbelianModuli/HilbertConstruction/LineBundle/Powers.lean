@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.PowerSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.TensorRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.PowerSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.TensorRestriction
 
 /-! # Powers -/
 

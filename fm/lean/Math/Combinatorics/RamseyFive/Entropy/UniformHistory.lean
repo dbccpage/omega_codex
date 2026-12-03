@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.RevealDomains
-import combinatorics.ramsey_five.entropy.FiniteKernels
+import Combinatorics.RamseyFive.Entropy.RevealDomains
+import Combinatorics.RamseyFive.Entropy.FiniteKernels
 
 namespace OAI
 

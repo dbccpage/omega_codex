@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.BandMeasure
-import analysis.circle_domains.uniformization.BandLimits
-import analysis.circle_domains.uniformization.Conformal
-import analysis.circle_domains.selection.LocalBandTransitions
+import Analysis.CircleDomains.Probability.BandMeasure
+import Analysis.CircleDomains.Uniformization.BandLimits
+import Analysis.CircleDomains.Uniformization.Conformal
+import Analysis.CircleDomains.Selection.LocalBandTransitions
 
 namespace OAI
 

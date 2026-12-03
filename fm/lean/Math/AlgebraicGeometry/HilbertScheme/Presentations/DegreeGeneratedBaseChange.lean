@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedIdeal
-import algebraic_geometry.hilbert_scheme.presentations.RelationsBaseChangeMap
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.RelationsBaseChangeMap
 
 /-! # Degree Generated Base Change -/
 

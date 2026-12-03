@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.FiniteAdelicMatrices
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicMatrices
 
 /-! # Adelic Lattice Local Coordinates -/
 

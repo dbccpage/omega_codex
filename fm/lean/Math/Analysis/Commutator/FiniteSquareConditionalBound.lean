@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.LittleGrothendieckSequence
-import analysis.commutator.MatrixVectorTrace
-import analysis.commutator.MatrixFreeSymmetry
-import analysis.commutator.NormalCopiesAverage
+import Analysis.Commutator.LittleGrothendieckSequence
+import Analysis.Commutator.MatrixVectorTrace
+import Analysis.Commutator.MatrixFreeSymmetry
+import Analysis.Commutator.NormalCopiesAverage
 
 namespace OAI
 

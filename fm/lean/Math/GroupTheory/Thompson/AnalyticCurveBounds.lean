@@ -1,5 +1,5 @@
-import group_theory.thompson.AnalyticCurve
-import group_theory.thompson.AnalyticNormalization
+import GroupTheory.Thompson.AnalyticCurve
+import GroupTheory.Thompson.AnalyticNormalization
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

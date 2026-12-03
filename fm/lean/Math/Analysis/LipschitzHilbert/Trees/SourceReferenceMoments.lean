@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceLattice
-import analysis.lipschitz_hilbert.packets.UniformAnalyzedLine
-import analysis.lipschitz_hilbert.fourier.SquareLineConcentration
-import analysis.lipschitz_hilbert.estimates.PlanarHorizontalRescale
+import Analysis.LipschitzHilbert.Trees.SourceReferenceLattice
+import Analysis.LipschitzHilbert.Packets.UniformAnalyzedLine
+import Analysis.LipschitzHilbert.Fourier.SquareLineConcentration
+import Analysis.LipschitzHilbert.Estimates.PlanarHorizontalRescale
 
 namespace OAI
 

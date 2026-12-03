@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Algebra
+import Analysis.DifferentialForms.Manifold.Algebra
 import Mathlib.Topology.Sets.Opens
 
 /-! # Open -/

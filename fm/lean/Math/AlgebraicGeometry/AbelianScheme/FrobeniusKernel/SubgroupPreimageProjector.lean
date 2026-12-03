@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SubgroupPreimage
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FixedGroupCover
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SubgroupPreimage
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FixedGroupCover
 
 /-! # Subgroup Preimage Projector -/
 

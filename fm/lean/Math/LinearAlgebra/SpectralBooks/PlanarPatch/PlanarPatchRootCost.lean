@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPruneCost
-import linear_algebra.spectral_books.planar_patch.PlanarPatchTreeRoot
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTreeRoot
 
 /-! # Arithmetic input cost and height of a rooted triangulation
 

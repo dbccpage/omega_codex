@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowAddress
-import computability.border_vnp.CubePhysicalDeclarationWords
+import Computability.BorderVNP.CubeISALocalRowAddress
+import Computability.BorderVNP.CubePhysicalDeclarationWords
 
 /-! # Address separation and arithmetic bounds for the physical per-role tally -/
 

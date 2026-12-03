@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.DyadicLineGrid
-import analysis.lipschitz_hilbert.geometry.SeparatedPacking
+import Analysis.LipschitzHilbert.Trees.DyadicLineGrid
+import Analysis.LipschitzHilbert.Geometry.SeparatedPacking
 
 namespace OAI
 

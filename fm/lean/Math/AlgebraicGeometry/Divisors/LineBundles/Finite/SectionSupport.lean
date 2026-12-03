@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.BaseImageClass
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphEquationSupport
-import algebraic_geometry.cycle_class.thom.affine.GraphSectionEquation
+import AlgebraicGeometry.Divisors.LineBundles.Finite.BaseImageClass
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphEquationSupport
+import AlgebraicGeometry.CycleClass.Thom.Affine.GraphSectionEquation
 
 /-! # Section Support -/
 

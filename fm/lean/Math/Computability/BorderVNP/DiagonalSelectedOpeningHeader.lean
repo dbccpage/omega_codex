@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenCandidateReportsOnReplay
-import computability.border_vnp.PackedFrozenBundleShape
-import computability.border_vnp.PackedCableOrderCast
+import Computability.BorderVNP.DiagonalFrozenCandidateReportsOnReplay
+import Computability.BorderVNP.PackedFrozenBundleShape
+import Computability.BorderVNP.PackedCableOrderCast
 
 /-! # The emitted original header in the selected native cable coordinates -/
 

@@ -1,5 +1,5 @@
-import analysis.mahler.PlanarIntegralRegularity
-import analysis.mahler.GlobalVerticalGeometry
+import Analysis.Mahler.PlanarIntegralRegularity
+import Analysis.Mahler.GlobalVerticalGeometry
 
 namespace OAI
 

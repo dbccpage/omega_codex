@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.RationalFourier
+import RepresentationTheory.Weil.AdelicSplitting.RationalFourier
 
 /-! # Any Rank Fourier -/
 

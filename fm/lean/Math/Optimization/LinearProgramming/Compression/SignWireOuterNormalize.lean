@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.bit_ram.Ops
-import optimization.linear_programming.ram.CallableBase
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.BitRAM.Ops
+import Optimization.LinearProgramming.RAM.CallableBase
 
 /-! Normalize the low even address registers of the bit controller before a nested
 numeric call. Physical index `4*j` is an inner native cell and `4*j+2` is an inner

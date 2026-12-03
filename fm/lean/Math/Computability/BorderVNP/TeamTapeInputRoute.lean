@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputRouteCut
+import Computability.BorderVNP.TeamTapeInputRouteCut
 
 /-! # Extracting the Batcher and boundary fields of the virtual blocks at a real owner
 

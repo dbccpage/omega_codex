@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RealFlowMixture
+import Combinatorics.UniformKServer.RealFlowMixture
 
 namespace OAI
 

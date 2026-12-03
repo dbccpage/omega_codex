@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootCoactionT
+import RingTheory.Multiplicity.RootCoactionT
 
 namespace OAI
 

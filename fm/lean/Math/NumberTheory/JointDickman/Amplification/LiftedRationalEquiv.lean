@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ReducedRationalEquiv
+import NumberTheory.JointDickman.Amplification.ReducedRationalEquiv
 
 namespace OAI
 

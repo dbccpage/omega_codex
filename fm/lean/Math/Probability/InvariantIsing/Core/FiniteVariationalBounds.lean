@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldBounds
-import probability.invariant_ising.spectral.SpectralEnergy
+import Probability.InvariantIsing.Fields.FieldBounds
+import Probability.InvariantIsing.Spectral.SpectralEnergy
 
 namespace OAI
 

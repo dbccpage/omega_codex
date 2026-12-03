@@ -1,4 +1,4 @@
-import analysis.cotype.TypeExtrapolationParameters
+import Analysis.Cotype.TypeExtrapolationParameters
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

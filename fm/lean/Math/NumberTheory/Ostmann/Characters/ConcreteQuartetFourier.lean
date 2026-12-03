@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.PairFourierMass
+import NumberTheory.Ostmann.Tree.PairFourierMass
 
 namespace OAI
 

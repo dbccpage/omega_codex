@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPublishedBanks
+import Computability.BorderVNP.DiagonalCalendarPublishedBanks
 
 /-! # Apply a retained publication at one native prefix -/
 

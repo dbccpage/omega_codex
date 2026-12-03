@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.charts.Extensions
-import geometry.integral_fillings.charts.CurrentAxioms
+import Geometry.IntegralFillings.Charts.Extensions
+import Geometry.IntegralFillings.Charts.CurrentAxioms
 
 namespace OAI
 

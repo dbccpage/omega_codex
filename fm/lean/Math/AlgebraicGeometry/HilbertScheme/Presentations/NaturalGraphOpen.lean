@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.GraphTupleOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.GraphTupleOpen
 
 /-! # Natural Graph Open -/
 

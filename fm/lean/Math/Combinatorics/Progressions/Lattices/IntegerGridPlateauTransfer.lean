@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NormalizedSupportPlateau
-import combinatorics.progressions.probability.WeightedModeratePointMass
+import Combinatorics.Progressions.Geometry.NormalizedSupportPlateau
+import Combinatorics.Progressions.Probability.WeightedModeratePointMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.Eval
-import combinatorics.chromatic.walls.HNGeometry
+import Combinatorics.Chromatic.GradedAlgebra.Eval
+import Combinatorics.Chromatic.Walls.HNGeometry
 
 namespace OAI
 

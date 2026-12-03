@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.snapshot.Measure
+import Analysis.FourierLLogL.Snapshot.Measure
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

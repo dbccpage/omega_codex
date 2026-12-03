@@ -1,4 +1,4 @@
-import analysis.strict_means.InfinityEscape
+import Analysis.StrictMeans.InfinityEscape
 
 namespace OAI
 

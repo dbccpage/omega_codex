@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.BoundFreeCompression
-import combinatorics.k_median.compression.AffineListCompiler
-import combinatorics.k_median.programs.PivotListProgram
-import combinatorics.k_median.binary.BinaryGuard
+import Combinatorics.KMedian.Geometry.BoundFreeCompression
+import Combinatorics.KMedian.Compression.AffineListCompiler
+import Combinatorics.KMedian.Programs.PivotListProgram
+import Combinatorics.KMedian.Binary.BinaryGuard
 
 namespace OAI
 

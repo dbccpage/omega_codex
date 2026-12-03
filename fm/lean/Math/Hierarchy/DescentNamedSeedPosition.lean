@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedHeaderLayout
-import hierarchy.DescentSeedRegisterPorts
-import hierarchy.DescentRegisterTimelineCore
+import Hierarchy.DescentSeedHeaderLayout
+import Hierarchy.DescentSeedRegisterPorts
+import Hierarchy.DescentRegisterTimelineCore
 
 namespace OAI
 /-! # The original registered position at the end of initialization -/

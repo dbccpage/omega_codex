@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LieTreeMultidegree
+import Combinatorics.Progressions.Estimates.LieTreeMultidegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CollapseRelation
-import analysis.circle_domains.selection.Nonseparation
+import Analysis.CircleDomains.Selection.CollapseRelation
+import Analysis.CircleDomains.Selection.Nonseparation
 import Mathlib.Topology.Compactification.OnePoint.Sphere
 
 namespace OAI

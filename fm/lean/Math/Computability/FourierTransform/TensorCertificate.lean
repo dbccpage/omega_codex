@@ -1,4 +1,4 @@
-import computability.fourier_transform.NetworkStages
+import Computability.FourierTransform.NetworkStages
 
 namespace OAI
 

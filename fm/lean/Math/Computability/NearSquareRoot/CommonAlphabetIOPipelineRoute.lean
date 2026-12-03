@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonTapes
+import Computability.NearSquareRoot.CommonTapes
 
 /-! # Effective routing for the literal input and output adapters
 

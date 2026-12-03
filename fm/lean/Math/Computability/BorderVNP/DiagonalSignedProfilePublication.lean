@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalChosenPinPublication
-import computability.border_vnp.DiagonalSignedPublishedInputs
-import computability.border_vnp.DiagonalSignedDemandPublication
-import computability.border_vnp.DiagonalSignedPublicationFields
-import computability.border_vnp.FiniteProfilePublishedLabels
+import Computability.BorderVNP.DiagonalChosenPinPublication
+import Computability.BorderVNP.DiagonalSignedPublishedInputs
+import Computability.BorderVNP.DiagonalSignedDemandPublication
+import Computability.BorderVNP.DiagonalSignedPublicationFields
+import Computability.BorderVNP.FiniteProfilePublishedLabels
 
 /-! # The real signed profile reaches the labelled routing directory on the same pin -/
 

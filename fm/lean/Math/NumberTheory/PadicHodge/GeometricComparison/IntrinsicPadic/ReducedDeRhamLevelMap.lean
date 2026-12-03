@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReductionLevelSquare
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamMap
-import number_theory.padic_hodge.geometric_comparison.OrdinaryDeRhamLevel
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReductionLevelSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamMap
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryDeRhamLevel
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Reduced De Rham Level Map -/
 

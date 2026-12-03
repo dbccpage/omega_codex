@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.SmallPositiveSection
-import number_theory.duke_prime_degree.entropy.SmallFineReturnObservation
+import NumberTheory.DukePrimeDegree.Geometry.SmallPositiveSection
+import NumberTheory.DukePrimeDegree.Entropy.SmallFineReturnObservation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.StokesF
 import Mathlib.Data.Finsupp.Weight
 
 /-! # Cubical Degeneracies -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalPlain
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementBounds
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTermSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalPlain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTermSelected
 
 namespace OAI
 

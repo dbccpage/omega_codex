@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TorsionStabilizers
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TorsionStabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
 
 /-! # Level Stabilizers -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongSobolevOperators
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothCoefficientDerivatives
-import algebraic_geometry.complex_multiplication.hodge_comparison.EllipticDifferenceEstimate
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongSobolevOperators
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothCoefficientDerivatives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EllipticDifferenceEstimate
 
 /-! # Strong Coefficient Products -/
 

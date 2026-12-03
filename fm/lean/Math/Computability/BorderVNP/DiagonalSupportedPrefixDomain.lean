@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPhysicalPinStart
+import Computability.BorderVNP.DiagonalPhysicalPinStart
 
 /-! # The public domain of jointly returning native preparations -/
 

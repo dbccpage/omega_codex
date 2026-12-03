@@ -1,6 +1,6 @@
-import hierarchy.DescentResetIngressSelectedPrice
-import hierarchy.DescentResetRootPitchRows
-import hierarchy.DescentResetRootHeaderScale
+import Hierarchy.DescentResetIngressSelectedPrice
+import Hierarchy.DescentResetRootPitchRows
+import Hierarchy.DescentResetRootHeaderScale
 
 namespace OAI
 /-! # Row, retile and lookup prices at the original selected root -/

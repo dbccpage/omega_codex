@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.ExternalNetMaskedScores
-import combinatorics.progressions.sampling.FiniteWeightedScorePerturbation
+import Combinatorics.Progressions.Sampling.ExternalNetMaskedScores
+import Combinatorics.Progressions.Sampling.FiniteWeightedScorePerturbation
 
 namespace OAI
 

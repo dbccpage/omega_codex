@@ -2,11 +2,11 @@ import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.GroupTheory.QuotientGroup.Defs
 import Mathlib.LinearAlgebra.Basis.Submodule
 import Mathlib.Tactic
-import combinatorics.progressions.estimates.GaussianScaledShortVectorBound
-import combinatorics.progressions.estimates.IntegralHyperplaneCorrection
-import combinatorics.progressions.geometry.EmptyLayerChartBounds
-import combinatorics.progressions.geometry.SignedSplitCoordinates
-import combinatorics.progressions.linear.BasisSurjectionSection
+import Combinatorics.Progressions.Estimates.GaussianScaledShortVectorBound
+import Combinatorics.Progressions.Estimates.IntegralHyperplaneCorrection
+import Combinatorics.Progressions.Geometry.EmptyLayerChartBounds
+import Combinatorics.Progressions.Geometry.SignedSplitCoordinates
+import Combinatorics.Progressions.Linear.BasisSurjectionSection
 
 namespace OAI
 

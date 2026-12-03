@@ -1,7 +1,7 @@
-import hierarchy.DescentPriorOrdinaryHostCount
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentOrdinaryVenueProof
-import hierarchy.DescentDatedRecordedOrdinaryVenue
+import Hierarchy.DescentPriorOrdinaryHostCount
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentOrdinaryVenueProof
+import Hierarchy.DescentDatedRecordedOrdinaryVenue
 
 namespace OAI
 /-! # Both parts of the retained ordinary venue on the original issued date -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFamilyDerivative
+import Probability.InvariantIsing.Magnetic.MagneticFamilyDerivative
 
 namespace OAI
 

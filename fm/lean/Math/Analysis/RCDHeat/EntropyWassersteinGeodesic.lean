@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.MetricDescentSlope
+import Analysis.RCDHeat.MetricDescentSlope
 
 namespace OAI
 

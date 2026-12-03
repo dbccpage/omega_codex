@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailHeightBlocks
-import number_theory.cubic_moment.estimates.SmallBHeightPowers
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailHeightBlocks
+import NumberTheory.CubicMoment.Estimates.SmallBHeightPowers
 
 namespace OAI
 

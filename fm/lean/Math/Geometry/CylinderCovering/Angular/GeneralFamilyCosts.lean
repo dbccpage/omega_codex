@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.GeneralVolume
+import Geometry.CylinderCovering.Angular.GeneralVolume
 
 namespace OAI
 

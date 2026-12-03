@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.SlopeApprox
+import Geometry.WeakHessian.LocalBounds.SlopeApprox
 
 namespace OAI
 

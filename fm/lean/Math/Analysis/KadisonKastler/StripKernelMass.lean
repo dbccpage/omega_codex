@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StripAverageKernel
+import Analysis.KadisonKastler.StripAverageKernel
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

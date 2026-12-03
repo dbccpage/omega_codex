@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.FiniteResolutionIso
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionIso
 
 namespace OAI
 

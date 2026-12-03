@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundUnionSizeWitnesses
-import set_theory.partition_principle.geometry.GroundInitialCompressionOrigin
+import SetTheory.PartitionPrinciple.Forcing.GroundUnionSizeWitnesses
+import SetTheory.PartitionPrinciple.Geometry.GroundInitialCompressionOrigin
 
 namespace OAI
 

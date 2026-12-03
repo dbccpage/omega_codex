@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityAffineFamily
-import probability.invariant_ising.cavity.CavityAffineWindows
-import probability.invariant_ising.cavity.CavityRationalAuxiliary
-import probability.invariant_ising.cavity.CavityWindowMinimumLower
+import Probability.InvariantIsing.Cavity.CavityAffineFamily
+import Probability.InvariantIsing.Cavity.CavityAffineWindows
+import Probability.InvariantIsing.Cavity.CavityRationalAuxiliary
+import Probability.InvariantIsing.Cavity.CavityWindowMinimumLower
 
 namespace OAI
 

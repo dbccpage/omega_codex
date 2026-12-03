@@ -1,6 +1,6 @@
-import probability.sle.geometry.RestartFutureGreen
-import probability.sle.geometry.CanonicalGreenPast
-import probability.sle.mass.StoppedInverseMass
+import Probability.SLE.Geometry.RestartFutureGreen
+import Probability.SLE.Geometry.CanonicalGreenPast
+import Probability.SLE.Mass.StoppedInverseMass
 
 namespace OAI
 

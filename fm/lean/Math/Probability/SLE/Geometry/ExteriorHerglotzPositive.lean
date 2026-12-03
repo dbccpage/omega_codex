@@ -1,5 +1,5 @@
-import probability.sle.geometry.ExteriorHerglotzAnalytic
-import probability.sle.geometry.PositiveRealDiskEstimate
+import Probability.SLE.Geometry.ExteriorHerglotzAnalytic
+import Probability.SLE.Geometry.PositiveRealDiskEstimate
 
 namespace OAI
 

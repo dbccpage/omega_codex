@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.radial.ChartMass
-import geometry.cat0_fillings.radial.IntrinsicSlope
+import Geometry.CAT0Fillings.Radial.ChartMass
+import Geometry.CAT0Fillings.Radial.IntrinsicSlope
 
 namespace OAI
 

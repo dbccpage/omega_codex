@@ -1,6 +1,6 @@
-import representation_theory.weil.local.FrameGaussianAction
-import representation_theory.weil.local.GeneralSchur
-import representation_theory.weil.local.BareGeneration
+import RepresentationTheory.Weil.Local.FrameGaussianAction
+import RepresentationTheory.Weil.Local.GeneralSchur
+import RepresentationTheory.Weil.Local.BareGeneration
 
 /-! # Real Standard Bare Kernel -/
 

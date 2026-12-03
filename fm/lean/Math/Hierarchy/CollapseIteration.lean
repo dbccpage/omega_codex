@@ -1,6 +1,6 @@
-import hierarchy.CollapseEnvelopes
-import hierarchy.CollapseNetworks
-import hierarchy.GridReuse
+import Hierarchy.CollapseEnvelopes
+import Hierarchy.CollapseNetworks
+import Hierarchy.GridReuse
 
 namespace OAI
 /-! # The size, open-bit, and price invariants for the dominant collapse iteration -/

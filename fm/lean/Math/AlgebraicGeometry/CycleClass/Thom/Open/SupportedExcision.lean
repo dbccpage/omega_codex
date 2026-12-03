@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.NormalPairRestriction
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExcision
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalPairRestriction
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExcision
 
 /-! # Supported Excision -/
 

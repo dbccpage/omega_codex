@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMDisjointPassReads
-import hierarchy.ProtocolRAMCalendarInventory
-import hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMDisjointPassReads
+import Hierarchy.ProtocolRAMCalendarInventory
+import Hierarchy.ProtocolRAMPurchaseInventory
 
 namespace OAI
 /-! # Native calendar feed columns and the retained and discharged bits they write -/

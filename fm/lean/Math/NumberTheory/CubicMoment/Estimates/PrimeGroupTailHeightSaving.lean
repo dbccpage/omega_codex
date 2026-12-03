@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailHeightPowers
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailHeightPowers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseIndexedChildren
-import combinatorics.edit_approximation.coarse.CoarseDescriptorWork
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedChildren
+import Combinatorics.EditApproximation.Coarse.CoarseDescriptorWork
 
 namespace OAI
 

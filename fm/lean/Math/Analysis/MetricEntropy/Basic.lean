@@ -1,4 +1,4 @@
-import analysis.metric_entropy.Model
+import Analysis.MetricEntropy.Model
 
 namespace OAI
 

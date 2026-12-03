@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFlatLift
-import algorithms.subexponential_sat.SubexpNodeLiftData
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFlatLift
+import Algorithms.SubexponentialSAT.SubexpNodeLiftData
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
 
 namespace OAI.Algorithms
 

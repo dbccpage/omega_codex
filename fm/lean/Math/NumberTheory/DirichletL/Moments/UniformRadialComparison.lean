@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.UniformOriginalComparison
-import number_theory.dirichlet_l.moments.OriginalRadialComparison
+import NumberTheory.DirichletL.Moments.UniformOriginalComparison
+import NumberTheory.DirichletL.Moments.OriginalRadialComparison
 
 namespace OAI
 

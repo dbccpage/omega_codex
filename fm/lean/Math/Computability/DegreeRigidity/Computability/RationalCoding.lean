@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.Cuts
+import Computability.DegreeRigidity.Computability.Cuts
 import Mathlib.Computability.Primrec.List
 
 namespace OAI

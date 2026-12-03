@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.CountableProjectiveAbelianModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.RecoveredLines
-import algebraic_geometry.pel_moduli.integral_model.GeometricAmpleNeighborhood
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import AlgebraicGeometry.Picard.ThetaConstruction.CountableProjectiveAbelianModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.RecoveredLines
+import AlgebraicGeometry.PELModuli.IntegralModel.GeometricAmpleNeighborhood
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Countable Ample Line -/
 

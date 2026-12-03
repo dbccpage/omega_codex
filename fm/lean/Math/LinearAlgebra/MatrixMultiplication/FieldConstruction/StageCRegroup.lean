@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.arithmetic.CommonDimensions
+import LinearAlgebra.MatrixMultiplication.Arithmetic.CommonDimensions
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

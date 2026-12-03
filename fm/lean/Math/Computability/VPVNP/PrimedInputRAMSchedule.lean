@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMCopy
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.PrimedInputRAMCopy
+import Computability.VPVNP.RAMChain
 
 /-!
 # A cursor-controlled burst RAM for the two primed input passes

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.BaseFamilyAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FlatAffineDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.BaseFamilyAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FlatAffineDescent
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Finite Flat Cover Descent -/

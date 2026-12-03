@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.EuclideanVariations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.EuclideanVariations
 
 namespace OAI
 

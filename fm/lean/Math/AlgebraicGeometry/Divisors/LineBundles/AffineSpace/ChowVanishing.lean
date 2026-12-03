@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.SpaceChow
-import algebraic_geometry.divisors.line_bundles.affine_line.ChowZero
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SpaceChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ChowZero
 
 /-! # Chow Vanishing -/
 

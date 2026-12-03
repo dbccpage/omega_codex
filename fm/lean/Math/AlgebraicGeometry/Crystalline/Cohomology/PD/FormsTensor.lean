@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.OrderedPD
-import algebraic_geometry.crystalline.cohomology.koszul.Tensor
+import AlgebraicGeometry.Crystalline.Cohomology.OrderedPD
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.Tensor
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Basic
 

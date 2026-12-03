@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.IdealMatching
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.IdealMatching
 
 /-! # Ideal Gluing -/
 

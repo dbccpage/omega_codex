@@ -1,6 +1,6 @@
-import hierarchy.DescentContactLateMass
-import hierarchy.DescentResetSignedHaloLate
-import hierarchy.DescentContactPostTrunkPitch
+import Hierarchy.DescentContactLateMass
+import Hierarchy.DescentResetSignedHaloLate
+import Hierarchy.DescentContactPostTrunkPitch
 
 namespace OAI
 /-! # The complete post-trunk direct contact count and complementary old halo -/

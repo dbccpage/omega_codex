@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevChain
-import analysis.conductivity.variational.CrossingProfiles
+import Analysis.Conductivity.Sobolev.SobolevChain
+import Analysis.Conductivity.Variational.CrossingProfiles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProfileChainConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.ProfileChainConcentration
 import Mathlib.Order.Filter.Finite
 
 namespace OAI

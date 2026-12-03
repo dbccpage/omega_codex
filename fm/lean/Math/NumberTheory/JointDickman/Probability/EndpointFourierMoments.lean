@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.EndpointFourierBounds
-import number_theory.joint_dickman.counting.EndpointScaleWindow
+import NumberTheory.JointDickman.Amplification.EndpointFourierBounds
+import NumberTheory.JointDickman.Counting.EndpointScaleWindow
 
 namespace OAI
 

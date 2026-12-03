@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicCompletionData
+import RepresentationTheory.Theta.Kernel.IntrinsicCompletionData
 
 /-! # Intrinsic Core -/
 

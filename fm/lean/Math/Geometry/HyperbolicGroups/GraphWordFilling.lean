@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WordDisk
-import geometry.hyperbolic_groups.GraphGroupWalk
+import Geometry.HyperbolicGroups.WordDisk
+import Geometry.HyperbolicGroups.GraphGroupWalk
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenTangentDifferences
-import algebraic_geometry.abelian_moduli.reference_family.TangentDerivationProduct
-import algebraic_geometry.abelian_moduli.reference_family.product.TransitionLinearComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenTangentDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentDerivationProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.TransitionLinearComparison
 
 /-! # Common Open Products -/
 

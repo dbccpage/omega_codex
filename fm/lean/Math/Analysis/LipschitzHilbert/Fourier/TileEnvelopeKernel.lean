@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TwoPointEnvelope
-import analysis.lipschitz_hilbert.fourier.PlanarPositiveConvolution
+import Analysis.LipschitzHilbert.Estimates.TwoPointEnvelope
+import Analysis.LipschitzHilbert.Fourier.PlanarPositiveConvolution
 
 namespace OAI
 

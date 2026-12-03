@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.SelectedPairCosts
+import NumberTheory.TwoPoint.Walks.SelectedPairCosts
 
 namespace OAI
 

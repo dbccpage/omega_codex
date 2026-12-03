@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.irrational_rotation.product.IndependentAngles
-import analysis.irrational_rotation.analysis.ModuloIntervalMeasure
+import Analysis.IrrationalRotation.Product.IndependentAngles
+import Analysis.IrrationalRotation.Analysis.ModuloIntervalMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeCenterBody
+import Computability.NearSquareRoot.InterchangeCenterBody
 
 /-! # Local entry into a mixed-volume recursive interchange
 

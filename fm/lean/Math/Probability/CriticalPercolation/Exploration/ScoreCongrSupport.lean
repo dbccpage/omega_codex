@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.Score
-import probability.critical_percolation.product_measure.CoordinateNeDensity
+import Probability.CriticalPercolation.Exploration.Score
+import Probability.CriticalPercolation.ProductMeasure.CoordinateNeDensity
 
 namespace OAI
 

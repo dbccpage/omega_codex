@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.KaplanskyTransform
-import analysis.kadison_similarity.representation.SelfAdjointStrongDensity
-import analysis.kadison_similarity.derivation.CyclicApproximation
+import Analysis.KadisonSimilarity.Representation.KaplanskyTransform
+import Analysis.KadisonSimilarity.Representation.SelfAdjointStrongDensity
+import Analysis.KadisonSimilarity.Derivation.CyclicApproximation
 
 namespace OAI
 

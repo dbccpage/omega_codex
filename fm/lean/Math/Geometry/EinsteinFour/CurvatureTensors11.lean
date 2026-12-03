@@ -1,10 +1,10 @@
-import geometry.einstein_four.FlatDirichletThreshold
-import geometry.einstein_four.GeodesicGeometry04
-import geometry.einstein_four.GeodesicGeometry11
-import geometry.einstein_four.HodgeTheory08
-import geometry.einstein_four.JacobiCurvatureCap
-import geometry.einstein_four.JacobiFiniteLower
-import geometry.einstein_four.JacobiFullCurvatureNorm
+import Geometry.EinsteinFour.FlatDirichletThreshold
+import Geometry.EinsteinFour.GeodesicGeometry04
+import Geometry.EinsteinFour.GeodesicGeometry11
+import Geometry.EinsteinFour.HodgeTheory08
+import Geometry.EinsteinFour.JacobiCurvatureCap
+import Geometry.EinsteinFour.JacobiFiniteLower
+import Geometry.EinsteinFour.JacobiFullCurvatureNorm
 
 namespace OAI
 

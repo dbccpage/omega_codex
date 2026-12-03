@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.projectors.ChartSurgery
-import geometry.borsuk.matrix_geometry.CenterApproximation
+import Geometry.Borsuk.Projectors.ChartSurgery
+import Geometry.Borsuk.MatrixGeometry.CenterApproximation
 
 namespace OAI
 

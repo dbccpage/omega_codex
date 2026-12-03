@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.CochainAugmentation
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import AlgebraicGeometry.Crystalline.Cohomology.CochainAugmentation
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 
 /-! # Resolution Bicomplex -/
 

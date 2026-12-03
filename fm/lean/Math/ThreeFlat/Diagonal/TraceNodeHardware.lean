@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceNodeBankLayout
-import three_flat.diagonal.TraceNodeCompactCode
-import three_flat.diagonal.PhysicalNodeHardware
+import ThreeFlat.Diagonal.TraceNodeBankLayout
+import ThreeFlat.Diagonal.TraceNodeCompactCode
+import ThreeFlat.Diagonal.PhysicalNodeHardware
 
 namespace OAI
 /-! # Exact native hardware for compact node publication at the trace layout -/

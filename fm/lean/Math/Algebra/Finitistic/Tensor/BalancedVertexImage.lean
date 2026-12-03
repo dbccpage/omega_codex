@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BimoduleTensorFunctor
-import algebra.finitistic.localization.AdditiveSplitImage
-import algebra.finitistic.tensor.IdempotentTensor
+import Algebra.Finitistic.Bimodule.BimoduleTensorFunctor
+import Algebra.Finitistic.Localization.AdditiveSplitImage
+import Algebra.Finitistic.Tensor.IdempotentTensor
 
 namespace OAI
 noncomputable section

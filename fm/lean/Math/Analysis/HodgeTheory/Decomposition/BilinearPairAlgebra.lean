@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.BilinearMetricInner
-import analysis.hodge_theory.decomposition.BilinearSymbolAdjoint
+import Analysis.HodgeTheory.Decomposition.BilinearMetricInner
+import Analysis.HodgeTheory.Decomposition.BilinearSymbolAdjoint
 
 /-! # Bilinear Pair Algebra -/
 

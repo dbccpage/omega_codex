@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldGaussianVarianceDerivative
+import Probability.InvariantIsing.Fields.FieldGaussianVarianceDerivative
 
 namespace OAI
 

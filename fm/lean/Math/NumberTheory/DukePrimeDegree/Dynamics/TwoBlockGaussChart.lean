@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TwoBlockGauss
+import NumberTheory.DukePrimeDegree.Dynamics.TwoBlockGauss
 import Mathlib.Analysis.Normed.Ring.Units
 
 namespace OAI

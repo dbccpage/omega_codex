@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeMixedCubeResiduals
+import Combinatorics.Progressions.Estimates.NativeMixedCubeResiduals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamContractionWires
-import computability.border_vnp.TeamTapeInputRouteProcessor
+import Computability.BorderVNP.TeamContractionWires
+import Computability.BorderVNP.TeamTapeInputRouteProcessor
 
 /-! # Unique physical interior bits for a fixed chronological path and register handoffs -/
 

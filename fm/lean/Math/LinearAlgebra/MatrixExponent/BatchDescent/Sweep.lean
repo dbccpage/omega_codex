@@ -1,14 +1,14 @@
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
-import linear_algebra.matrix_exponent.packing.Projection
-import linear_algebra.matrix_exponent.batch_descent.Observed
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.packing.Budget
-import linear_algebra.matrix_exponent.batch_descent.trail.TraceNet
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+import LinearAlgebra.MatrixExponent.Packing.Projection
+import LinearAlgebra.MatrixExponent.BatchDescent.Observed
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Packing.Budget
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
 
 /-!
 # Moving a block prefix into the host coordinate

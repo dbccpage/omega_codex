@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.FirstJetNonvanishing
-import geometry.nodal_sets.elliptic.SeedCoordinateField
-import geometry.nodal_sets.waves.LocalWaveEnvelopeTransfer
-import geometry.nodal_sets.waves.PlacedEnvelopeWaves
+import Geometry.NodalSets.Elliptic.FirstJetNonvanishing
+import Geometry.NodalSets.Elliptic.SeedCoordinateField
+import Geometry.NodalSets.Waves.LocalWaveEnvelopeTransfer
+import Geometry.NodalSets.Waves.PlacedEnvelopeWaves
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarFunctor
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.ZeroRelation
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.InverseRelation
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.PairSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.ZeroRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.InverseRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.PairSpace
 
 /-! # Dual Scalar Group Operations -/
 

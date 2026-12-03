@@ -1,7 +1,7 @@
-import analysis.fourier.bochner_riesz.Annular
-import analysis.fourier.bessel_potential.AnnularLog
-import analysis.fourier.restriction.FourierProduct
-import analysis.fourier.bochner_riesz.Cutoff
+import Analysis.Fourier.BochnerRiesz.Annular
+import Analysis.Fourier.BesselPotential.AnnularLog
+import Analysis.Fourier.Restriction.FourierProduct
+import Analysis.Fourier.BochnerRiesz.Cutoff
 
 open OAI.Analysis.Fourier.Wave
 

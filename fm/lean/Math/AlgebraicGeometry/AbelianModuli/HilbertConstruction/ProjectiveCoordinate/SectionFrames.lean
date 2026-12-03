@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.SectionCoordinateValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GeneratorNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.FromSectionValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.SectionCoordinateValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GeneratorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.FromSectionValue
 
 /-! # Section Frames -/
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.RelationBasisCoefficients
+import Algebra.Finitistic.Encoding.RelationBasisCoefficients
 
 namespace OAI
 noncomputable section

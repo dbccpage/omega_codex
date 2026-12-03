@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.hermite.Dense
+import Geometry.Convex.GeneralMahler.Hermite.Dense
 
 namespace OAI
 /-! Scalar coefficient calculus. -/

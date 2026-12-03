@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.PotentialWeightedWitness
-import analysis.circle_domains.sobolev.PartitionGradientEnergy
+import Analysis.CircleDomains.Modulus.PotentialWeightedWitness
+import Analysis.CircleDomains.Sobolev.PartitionGradientEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeCatalystArchiveRows
+import Hierarchy.ProbeCatalystArchiveRows
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

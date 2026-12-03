@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.UnipotentGlobalExponential
-import number_theory.arithmetic_groups.lattices.weight.RaisingExponentialInjective
-import number_theory.arithmetic_groups.lattices.KillingSplit
-import number_theory.arithmetic_groups.lattices.OperatorExponentialUnits
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentGlobalExponential
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingExponentialInjective
+import NumberTheory.ArithmeticGroups.Lattices.KillingSplit
+import NumberTheory.ArithmeticGroups.Lattices.OperatorExponentialUnits
 
 /-! # Unipotent Exponential Equiv -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPreflightProgramRoom
+import Hierarchy.DescentTerminalPreflightProgramRoom
 
 namespace OAI
 /-! # Single clock and instruction bill for the original terminal address allocation -/

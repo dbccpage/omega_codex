@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BlockAmplification
-import analysis.kadison_kastler.Intertwiner
+import Analysis.KadisonKastler.BlockAmplification
+import Analysis.KadisonKastler.Intertwiner
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 namespace OAI

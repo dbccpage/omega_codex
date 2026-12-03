@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamContractionLayout
-import computability.border_vnp.TransmissionExteriorSlots
+import Computability.BorderVNP.TeamContractionLayout
+import Computability.BorderVNP.TransmissionExteriorSlots
 
 /-! # The signed contraction's actual literal, exterior and pin memory -/
 

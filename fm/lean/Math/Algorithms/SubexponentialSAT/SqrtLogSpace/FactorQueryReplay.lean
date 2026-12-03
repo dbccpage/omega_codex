@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentProgram
-import algorithms.subexponential_sat.sqrt_log_space.QuerySourceReplay
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySourceReplay
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
 
 /-! The actual assignment program neither reads nor writes collector tapes320
 and322. Certificates include the cache constructor, dispatcher peeks, source

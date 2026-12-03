@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.SpatialSuspension
-import mathematical_physics.navier_stokes.shear_flows.ExpressionCompiler
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SpatialSuspension
+import MathematicalPhysics.NavierStokes.ShearFlows.ExpressionCompiler
 
 namespace OAI
 

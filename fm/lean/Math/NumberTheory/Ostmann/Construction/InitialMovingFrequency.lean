@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingProductFrequency
-import number_theory.ostmann.construction.SpectatorBulkScale
-import number_theory.ostmann.construction.SmoothGiantActiveSupport
-import number_theory.ostmann.construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Arithmetic.MovingProductFrequency
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Construction.SmoothGiantActiveSupport
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
 
 namespace OAI
 

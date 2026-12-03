@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
-import algebraic_geometry.abelian_moduli.reference_family.Datum
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
 
 /-! # PEL Adapters -/
 

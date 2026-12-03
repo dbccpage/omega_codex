@@ -1,4 +1,4 @@
-import geometry.pinned_distances.Main
+import Geometry.PinnedDistances.Main
 
 namespace OAI
 

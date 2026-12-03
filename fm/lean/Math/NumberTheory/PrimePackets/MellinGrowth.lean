@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.AnalyticLogarithms
+import NumberTheory.PrimePackets.AnalyticLogarithms
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredPrimitiveCheckpoint
-import hierarchy.DescentOrdinaryFullRoleCells
-import hierarchy.DescentOrdinaryRegisteredRoleBank
+import Hierarchy.DescentRegisteredPrimitiveCheckpoint
+import Hierarchy.DescentOrdinaryFullRoleCells
+import Hierarchy.DescentOrdinaryRegisteredRoleBank
 
 namespace OAI
 /-! Identify the registered ordinary primitive hardware chart with the true original

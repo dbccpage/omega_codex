@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireWidthRebase
-import hierarchy.ProtocolRAMPruneUnordered
-import hierarchy.TaggedWireCoreMatrix
-import hierarchy.TaggedWireReportOrder
+import Hierarchy.TaggedWireWidthRebase
+import Hierarchy.ProtocolRAMPruneUnordered
+import Hierarchy.TaggedWireCoreMatrix
+import Hierarchy.TaggedWireReportOrder
 
 namespace OAI
 /-! # The specific core routing gates on the actually emitted terminal link rows -/

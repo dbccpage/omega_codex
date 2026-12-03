@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.reset.raw.Local
-import linear_algebra.matrix_exponent.assembly.reset.Repost
-import linear_algebra.matrix_exponent.assembly.reset.Move
-import linear_algebra.matrix_exponent.assembly.reset.Routes
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Raw.Local
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Repost
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Move
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Routes
 
 /-! # Transporting the equality checks of exceptional paths -/
 

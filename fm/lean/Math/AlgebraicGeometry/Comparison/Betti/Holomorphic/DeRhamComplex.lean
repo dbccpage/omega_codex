@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ManifoldDolbeaultIdentities
-import analysis.differential_forms.manifold.ManifoldDeRham
+import AlgebraicTopology.DeRham.Comparison.ManifoldDolbeaultIdentities
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
 
 /-! # De Rham Complex -/
 

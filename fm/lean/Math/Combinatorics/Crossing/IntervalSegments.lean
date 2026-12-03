@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingDefinition
+import Combinatorics.Crossing.DrawingDefinition
 import Mathlib.Tactic.Linarith
 
 namespace OAI

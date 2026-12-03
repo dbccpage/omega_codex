@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SequentialConjugacyTests
+import Analysis.KadisonKastler.SequentialConjugacyTests
 
 namespace OAI
 

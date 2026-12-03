@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.PlanarFlow
+import Analysis.PeriodicLattice.PlanarFlow
 
 namespace OAI
 

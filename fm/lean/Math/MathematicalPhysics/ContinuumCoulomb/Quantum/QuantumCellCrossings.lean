@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellMatching
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellMatching
 
 namespace OAI
 

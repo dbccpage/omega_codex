@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.CylinderAutomorphism
-import probability.free_ising.trees.ConnectedHull
-import probability.free_ising.trees.RootCovariance
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Estimates.CylinderAutomorphism
+import Probability.FreeIsing.Trees.ConnectedHull
+import Probability.FreeIsing.Trees.RootCovariance
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

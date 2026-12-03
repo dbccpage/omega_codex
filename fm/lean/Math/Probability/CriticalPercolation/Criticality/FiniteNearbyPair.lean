@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.product_measure.FiniteInterpolationMeasure
-import probability.critical_percolation.graph_geometry.DeletedTailGeometry
-import probability.critical_percolation.criticality.BandScale
+import Probability.CriticalPercolation.ProductMeasure.FiniteInterpolationMeasure
+import Probability.CriticalPercolation.GraphGeometry.DeletedTailGeometry
+import Probability.CriticalPercolation.Criticality.BandScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledResetFromPorts
-import hierarchy.DescentScheduledSelectedReady
+import Hierarchy.DescentScheduledResetFromPorts
+import Hierarchy.DescentScheduledSelectedReady
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

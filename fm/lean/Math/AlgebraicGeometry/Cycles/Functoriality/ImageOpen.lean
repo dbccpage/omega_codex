@@ -1,7 +1,7 @@
-import algebraic_geometry.cycles.functoriality.RestrictionDegree
-import algebraic_geometry.cycles.functoriality.DimensionDrop
-import algebraic_geometry.cycles.functoriality.IntrinsicEtale
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.Cycles.Functoriality.RestrictionDegree
+import AlgebraicGeometry.Cycles.Functoriality.DimensionDrop
+import AlgebraicGeometry.Cycles.Functoriality.IntrinsicEtale
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Image Open -/
 

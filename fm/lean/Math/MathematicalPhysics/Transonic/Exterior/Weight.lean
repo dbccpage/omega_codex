@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.Parameters
-import mathematical_physics.transonic.exterior.Step
+import MathematicalPhysics.Transonic.Exterior.Parameters
+import MathematicalPhysics.Transonic.Exterior.Step
 
 namespace OAI
 

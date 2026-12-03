@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.ProductChartPullback
+import Geometry.NodalSets.Charts.ProductChartPullback
 
 namespace OAI
 

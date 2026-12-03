@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ConcentratedPrefix
-import number_theory.totient_asymptotic.NaturalCoordinateUpper
+import NumberTheory.TotientAsymptotic.ConcentratedPrefix
+import NumberTheory.TotientAsymptotic.NaturalCoordinateUpper
 
 namespace OAI
 

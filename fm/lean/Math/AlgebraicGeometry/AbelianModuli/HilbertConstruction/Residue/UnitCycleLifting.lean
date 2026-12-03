@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientUnitExactness
-import algebraic_geometry.quotients.finite_descent.CohomologySectionLifting
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientUnitExactness
+import AlgebraicGeometry.Quotients.FiniteDescent.CohomologySectionLifting
 
 /-! # Unit Cycle Lifting -/
 

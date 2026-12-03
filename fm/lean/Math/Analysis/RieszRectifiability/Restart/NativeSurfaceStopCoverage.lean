@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.NativeSurfaceArea
-import analysis.riesz_rectifiability.restart.ProjectionStopShadowMass
-import analysis.riesz_rectifiability.projections.ProjectedAreaSelection
+import Analysis.RieszRectifiability.Surfaces.NativeSurfaceArea
+import Analysis.RieszRectifiability.Restart.ProjectionStopShadowMass
+import Analysis.RieszRectifiability.Projections.ProjectedAreaSelection
 
 namespace OAI
 

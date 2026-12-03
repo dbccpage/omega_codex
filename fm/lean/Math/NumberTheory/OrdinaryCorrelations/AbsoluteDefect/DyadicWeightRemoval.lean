@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.SharpSmoothingNumeric
-import number_theory.ordinary_correlations.absolute_defect.SharpWeightTermError
-import number_theory.ordinary_correlations.absolute_defect.SharpWindowZeroHigh
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpSmoothingNumeric
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpWeightTermError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpWindowZeroHigh
 
 namespace OAI
 

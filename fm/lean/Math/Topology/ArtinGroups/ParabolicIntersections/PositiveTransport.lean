@@ -1,4 +1,4 @@
-import topology.artin_groups.cancellation.SphericalPositiveCancelLeft
+import Topology.ArtinGroups.Cancellation.SphericalPositiveCancelLeft
 
 namespace OAI
 

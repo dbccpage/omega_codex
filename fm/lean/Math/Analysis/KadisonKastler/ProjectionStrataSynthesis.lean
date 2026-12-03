@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.L2ProjectionAnalysis
-import analysis.kadison_kastler.L2PartitionCoordinates
-import analysis.kadison_kastler.HilbertSumIsometryMap
-import analysis.kadison_kastler.ProjectionStrataPartition
+import Analysis.KadisonKastler.L2ProjectionAnalysis
+import Analysis.KadisonKastler.L2PartitionCoordinates
+import Analysis.KadisonKastler.HilbertSumIsometryMap
+import Analysis.KadisonKastler.ProjectionStrataPartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.Rotation
-import analysis.irrational_rotation.analysis.ScalarMultiplier
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Rotation.Rotation
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplier
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
 
 namespace OAI
 

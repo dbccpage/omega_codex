@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.holomorphic.ManifoldSelection
-import representation_theory.theta.geometric.projective.IntrinsicEmbedding
+import RepresentationTheory.Theta.Geometric.Holomorphic.ManifoldSelection
+import RepresentationTheory.Theta.Geometric.Projective.IntrinsicEmbedding
 
 /-! # Model Selection -/
 

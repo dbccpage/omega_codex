@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ImmersedAtlasNormal
-import geometry.surface_immersion.primitive.ExteriorProfileBounds
+import Geometry.SurfaceImmersion.Atlas.ImmersedAtlasNormal
+import Geometry.SurfaceImmersion.Primitive.ExteriorProfileBounds
 
 namespace OAI
 

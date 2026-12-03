@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.LimitEvaluation
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.TermLimit
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialOperators
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.LimitEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.TermLimit
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialOperators
 
 /-! # Section Differential -/
 

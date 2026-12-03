@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestFiberAction
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MarkedAction
-import representation_theory.theta.geometric.family.FieldActions
-import representation_theory.theta.geometric.rational.LiftIntertwining
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestFiberAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MarkedAction
+import RepresentationTheory.Theta.Geometric.Family.FieldActions
+import RepresentationTheory.Theta.Geometric.Rational.LiftIntertwining
 
 /-! # Test Rational Marking -/
 

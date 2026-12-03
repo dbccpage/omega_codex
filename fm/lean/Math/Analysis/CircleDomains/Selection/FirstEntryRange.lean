@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FirstEntryRestriction
+import Analysis.CircleDomains.Selection.FirstEntryRestriction
 
 namespace OAI
 

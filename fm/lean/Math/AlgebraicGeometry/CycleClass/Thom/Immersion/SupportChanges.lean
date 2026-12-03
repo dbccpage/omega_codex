@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.ClosedSupportResolution
-import algebraic_geometry.hodge_conjecture.degree_two.SupportSectionChanges
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.ClosedSupportResolution
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportSectionChanges
 
 /-! # Support Changes -/
 

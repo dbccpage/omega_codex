@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinBulk
+import MathematicalPhysics.Heisenberg.SpinBulk
 
 namespace OAI
 

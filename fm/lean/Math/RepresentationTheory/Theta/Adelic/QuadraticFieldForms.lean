@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.QuadraticLocalField
-import representation_theory.weil.unitary_splitting.QuadraticNorm
-import representation_theory.weil.adelic_splitting.TensorSpace
+import RepresentationTheory.Theta.Adelic.QuadraticLocalField
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticNorm
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
 
 /-! # Quadratic Field Forms -/
 

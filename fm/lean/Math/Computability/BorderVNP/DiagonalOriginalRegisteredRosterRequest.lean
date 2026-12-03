@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRegistrationAtNativeNext
-import computability.border_vnp.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalCalendarRegistrationAtNativeNext
+import Computability.BorderVNP.DiagonalProducedRoster
 
 /-! # The roster requested by an original calendar registration
 

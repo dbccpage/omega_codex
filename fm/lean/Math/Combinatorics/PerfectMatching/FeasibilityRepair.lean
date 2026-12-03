@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.CompletePairs
+import Combinatorics.PerfectMatching.CompletePairs
 
 namespace OAI
 

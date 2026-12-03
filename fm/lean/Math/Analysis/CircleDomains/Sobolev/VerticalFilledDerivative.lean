@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.FilledScalarSliceDerivative
-import analysis.circle_domains.modulus.VerticalCirclePayment
-import analysis.circle_domains.topology.VerticalFrontierCrossings
+import Analysis.CircleDomains.Sobolev.FilledScalarSliceDerivative
+import Analysis.CircleDomains.Modulus.VerticalCirclePayment
+import Analysis.CircleDomains.Topology.VerticalFrontierCrossings
 
 namespace OAI
 

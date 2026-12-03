@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ForceMean
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ForceMean
 
 namespace OAI
 

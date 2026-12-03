@@ -1,4 +1,4 @@
-import analysis.strict_means.DerivativeDistortion
+import Analysis.StrictMeans.DerivativeDistortion
 
 namespace OAI
 

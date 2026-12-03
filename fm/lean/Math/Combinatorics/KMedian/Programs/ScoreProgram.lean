@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryAutoExtras
-import combinatorics.k_median.programs.FinsetMaskProgram
-import combinatorics.k_median.geometry.RationalCompletedCost
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
+import Combinatorics.KMedian.Programs.FinsetMaskProgram
+import Combinatorics.KMedian.Geometry.RationalCompletedCost
 
 namespace OAI
 

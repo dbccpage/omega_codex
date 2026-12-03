@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.SurfaceNormalReverse
+import Geometry.CubicTorus.Regularity.SurfaceNormalReverse
 
 namespace OAI
 

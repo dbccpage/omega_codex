@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.triple_total.Differential
-import number_theory.padic_hodge.integral_comparison.triple_total.RightDifferential
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.Differential
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.RightDifferential
 
 /-! # Association -/
 

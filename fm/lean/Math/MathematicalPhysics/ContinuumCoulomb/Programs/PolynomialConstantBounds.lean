@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombCalibration
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombCalibration
 
 namespace OAI
 

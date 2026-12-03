@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffPointwiseBound
-import mathematical_physics.defocusing_nls.profile.RadialProfileDerivativeBounds
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffPointwiseBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialProfileDerivativeBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
 
 namespace OAI
 

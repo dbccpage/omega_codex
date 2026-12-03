@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.GeneralColumns
+import MeasureTheory.Falconer.Estimates.GeneralColumns
 
 namespace OAI
 

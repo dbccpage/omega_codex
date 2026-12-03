@@ -1,5 +1,5 @@
-import geometry.rcd.metric.EuclideanGreenIdentity
-import geometry.rcd.coordinates.GevreyCutoffConstruction
+import Geometry.RCD.Metric.EuclideanGreenIdentity
+import Geometry.RCD.Coordinates.GevreyCutoffConstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskMotion
-import analysis.lipschitz_hilbert.estimates.CarrierSlopeMotion
-import analysis.lipschitz_hilbert.phase.SourcePredictableLength
+import Analysis.LipschitzHilbert.Trees.SourceMaskMotion
+import Analysis.LipschitzHilbert.Estimates.CarrierSlopeMotion
+import Analysis.LipschitzHilbert.Phase.SourcePredictableLength
 
 namespace OAI
 

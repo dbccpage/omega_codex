@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.modeled.UniformCarrierAtlasProgram
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformCarrierAtlasProgram
 
 /-! # Uniform Atlas Finite Refinement -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCutAssignments
-import computability.vpvnp.LiveEvaluatorTail
+import Computability.VPVNP.LiveCutAssignments
+import Computability.VPVNP.LiveEvaluatorTail
 
 /-! # Contracting the evaluation mode of the live chain
 

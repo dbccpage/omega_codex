@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualThresholdArrival
+import NumberTheory.Jacobsthal.Paths.ActualThresholdArrival
 
 namespace OAI
 

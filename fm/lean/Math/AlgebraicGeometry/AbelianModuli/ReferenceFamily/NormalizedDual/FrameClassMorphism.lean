@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.FrameCechMorphism
-import algebraic_geometry.abelian_moduli.reference_family.dual.MorphismFrameCover
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.DeformationClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.FrameCechMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.MorphismFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.DeformationClass
 
 /-! # Frame Class Morphism -/
 

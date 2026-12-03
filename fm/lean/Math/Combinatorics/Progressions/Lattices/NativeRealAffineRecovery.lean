@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeRoundedHomModel
+import Combinatorics.Progressions.Estimates.NativeRoundedHomModel
 
 namespace OAI
 

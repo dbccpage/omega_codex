@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PairedEventBounds
+import Combinatorics.HadwigerCounterexample.PairedEventBounds
 
 namespace OAI
 

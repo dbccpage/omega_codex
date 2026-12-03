@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.ClosedPoints
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Complex Closed Image Disjointness -/
 

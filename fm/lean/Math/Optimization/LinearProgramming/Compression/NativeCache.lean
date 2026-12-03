@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MinorNative
+import Optimization.LinearProgramming.Compression.MinorNative
 
 /-! One cached vector of generator magnitudes followed by the requested magnitude serves
 the epoch commitment and the request computation. An epoch query ignores the final entry

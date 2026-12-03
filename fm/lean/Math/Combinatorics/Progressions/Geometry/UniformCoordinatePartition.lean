@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialCoordinatePartition
+import Combinatorics.Progressions.Polynomial.PolynomialCoordinatePartition
 
 namespace OAI
 

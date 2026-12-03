@@ -1,5 +1,5 @@
-import probability.sat_computability.IncidentMasks
-import probability.sat_computability.DeletionEnergy
+import Probability.SATComputability.IncidentMasks
+import Probability.SATComputability.DeletionEnergy
 
 namespace OAI
 

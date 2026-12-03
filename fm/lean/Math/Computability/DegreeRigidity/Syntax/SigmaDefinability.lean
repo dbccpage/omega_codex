@@ -1,7 +1,7 @@
-import computability.degree_rigidity.syntax.BoundedCertificate
-import computability.degree_rigidity.set_models.InternalNameValidity
-import computability.degree_rigidity.syntax.SigmaSyntax
-import computability.degree_rigidity.cohen_forcing.SigmaForcing
+import Computability.DegreeRigidity.Syntax.BoundedCertificate
+import Computability.DegreeRigidity.SetModels.InternalNameValidity
+import Computability.DegreeRigidity.Syntax.SigmaSyntax
+import Computability.DegreeRigidity.CohenForcing.SigmaForcing
 
 namespace OAI
 

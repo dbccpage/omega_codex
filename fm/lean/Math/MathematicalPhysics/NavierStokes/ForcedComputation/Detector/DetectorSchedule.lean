@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorTiming
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorTiming
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.DiagonalEstimatePivotHeight
-import number_theory.ostmann.characters.DiagonalEstimateSourceHistory
-import number_theory.ostmann.characters.OneSidedScaleGapAsymptotics
-import number_theory.ostmann.characters.TemplateOneSidedSourceSyntax
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingBudgetBasic
+import NumberTheory.Ostmann.Characters.DiagonalEstimatePivotHeight
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceHistory
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapAsymptotics
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSourceSyntax
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingBudgetBasic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityNormalizedEquation
+import NumberTheory.Ostmann.ZeroDensity.DensityNormalizedEquation
 
 namespace OAI
 

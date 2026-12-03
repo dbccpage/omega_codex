@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeDispatchReceivingOwners
-import computability.border_vnp.DiagonalFrozenIssuedReportReadback
+import Computability.BorderVNP.DiagonalNativeDispatchReceivingOwners
+import Computability.BorderVNP.DiagonalFrozenIssuedReportReadback
 
 /-! # The actual original and submitted rosters at one reached dispatch -/
 

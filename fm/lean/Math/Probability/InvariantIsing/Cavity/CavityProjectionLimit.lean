@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityGaussianProjection
-import probability.invariant_ising.cavity.CavityGaussianContinuity
-import probability.invariant_ising.cavity.CavityFrameMeasurable
+import Probability.InvariantIsing.Cavity.CavityGaussianProjection
+import Probability.InvariantIsing.Cavity.CavityGaussianContinuity
+import Probability.InvariantIsing.Cavity.CavityFrameMeasurable
 
 namespace OAI
 

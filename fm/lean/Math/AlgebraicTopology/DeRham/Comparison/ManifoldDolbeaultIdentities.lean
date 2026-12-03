@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.DolbeaultSecondSum
-import algebraic_topology.de_rham.comparison.BidegreeIndependence
-import algebraic_topology.de_rham.comparison.IncomingDerivativeTransport
+import AlgebraicTopology.DeRham.Comparison.DolbeaultSecondSum
+import AlgebraicTopology.DeRham.Comparison.BidegreeIndependence
+import AlgebraicTopology.DeRham.Comparison.IncomingDerivativeTransport
 
 /-! # Manifold Dolbeault Identities -/
 

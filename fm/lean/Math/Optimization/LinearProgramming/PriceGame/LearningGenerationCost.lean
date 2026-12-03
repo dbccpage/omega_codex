@@ -1,8 +1,8 @@
-import computability.quantum_factoring.BitStackGCD
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
-import computability.quantum_factoring.BitStackTabulate
-import optimization.linear_programming.price_game.LearningExperts
+import Computability.QuantumFactoring.BitStackGCD
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
+import Computability.QuantumFactoring.BitStackTabulate
+import Optimization.LinearProgramming.PriceGame.LearningExperts
 
 /-! Finite binary-stack programs for the historical-cell product. All list parsing,
 copying, indexing and output growth are charged by the BitStack procedures. -/

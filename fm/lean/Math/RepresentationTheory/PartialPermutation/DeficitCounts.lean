@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.DiagramCounts
+import RepresentationTheory.PartialPermutation.DiagramCounts
 
 namespace OAI
 

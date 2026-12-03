@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.SchemeLineFrame
-import representation_theory.theta.geometric.SchemeSectionNaturality
-import algebraic_geometry.divisor_class.chern.LogCech
+import RepresentationTheory.Theta.Geometric.SchemeLineFrame
+import RepresentationTheory.Theta.Geometric.SchemeSectionNaturality
+import AlgebraicGeometry.DivisorClass.Chern.LogCech
 
 /-! # Scheme Line Cocycle -/
 

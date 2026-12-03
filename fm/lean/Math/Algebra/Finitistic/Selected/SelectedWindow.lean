@@ -1,4 +1,4 @@
-import algebra.finitistic.selected.SelectedRectification
+import Algebra.Finitistic.Selected.SelectedRectification
 
 namespace OAI
 noncomputable section

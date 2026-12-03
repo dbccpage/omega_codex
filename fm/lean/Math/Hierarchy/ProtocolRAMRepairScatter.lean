@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMRepairOrdinal
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMWeightedScatter
+import Hierarchy.ProtocolRAMRepairOrdinal
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMWeightedScatter
 
 namespace OAI
 /-! # Native signed occurrence scatter for commodity and physical edge banks -/

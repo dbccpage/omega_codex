@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CovarianceLimit
-import probability.free_ising.posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Conditioning.CovarianceLimit
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericDualRelation
-import algebraic_geometry.pel_moduli.integral_model.FieldCartesianFamilyRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericDualRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldCartesianFamilyRelation
 
 /-! # Dual Relation -/
 

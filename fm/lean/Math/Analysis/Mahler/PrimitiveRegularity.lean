@@ -1,5 +1,5 @@
-import analysis.mahler.HomogeneousSmoothForms
-import analysis.mahler.WedgeDecomposition
+import Analysis.Mahler.HomogeneousSmoothForms
+import Analysis.Mahler.WedgeDecomposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingBulkLogWeight
-import number_theory.ostmann.arithmetic.BulkSmoothRootCuts
+import NumberTheory.Ostmann.Arithmetic.MovingBulkLogWeight
+import NumberTheory.Ostmann.Arithmetic.BulkSmoothRootCuts
 
 namespace OAI
 

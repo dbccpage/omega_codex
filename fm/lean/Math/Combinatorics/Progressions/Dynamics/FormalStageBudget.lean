@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.BracketStepBudget
-import combinatorics.progressions.nilpotent.ControlledBracketToCurrentLayer
+import Combinatorics.Progressions.Nilpotent.BracketStepBudget
+import Combinatorics.Progressions.Nilpotent.ControlledBracketToCurrentLayer
 
 namespace OAI
 

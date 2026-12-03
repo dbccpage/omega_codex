@@ -1,4 +1,4 @@
-import probability.diluted_spin.OverlapDepthAverage
+import Probability.DilutedSpin.OverlapDepthAverage
 
 namespace OAI
 

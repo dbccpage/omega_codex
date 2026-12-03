@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.boundary.HalfballBootstrap
-import analysis.pde.dirichlet.moore.Matrix
-import analysis.pde.schauder.calculus.TransformedValue
+import Analysis.PDE.Dirichlet.Rough.Boundary.HalfballBootstrap
+import Analysis.PDE.Dirichlet.Moore.Matrix
+import Analysis.PDE.Schauder.Calculus.TransformedValue
 
 noncomputable section
 open Set Filter

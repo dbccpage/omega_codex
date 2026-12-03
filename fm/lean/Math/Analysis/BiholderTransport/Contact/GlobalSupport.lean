@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.duality.CompactDual
-import analysis.biholder_transport.cost_geometry.ProjectionContinuation
+import Analysis.BiholderTransport.Duality.CompactDual
+import Analysis.BiholderTransport.CostGeometry.ProjectionContinuation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.IntersectionHolomorphy
-import algebraic_geometry.comparison.betti.holomorphic.HomeomorphCohomology
-import algebraic_geometry.comparison.betti.ProductHolomorphicAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionHolomorphy
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HomeomorphCohomology
+import AlgebraicGeometry.Comparison.Betti.ProductHolomorphicAcyclicity
 
 /-! # Intersection Acyclicity -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.GaussianPathFiniteLawSingleton
-import probability.ballisticity.renewal.PositiveOpenTest
+import Probability.Ballisticity.Walk.GaussianPathFiniteLawSingleton
+import Probability.Ballisticity.Renewal.PositiveOpenTest
 
 namespace OAI
 

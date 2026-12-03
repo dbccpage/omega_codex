@@ -1,8 +1,8 @@
-import analysis.coulomb_transport.BranchCoupling
-import analysis.coulomb_transport.CouplingSupport
-import analysis.coulomb_transport.ContactObstruction
-import analysis.coulomb_transport.CertificateAttainment
-import analysis.coulomb_transport.SplittingConstruction
+import Analysis.CoulombTransport.BranchCoupling
+import Analysis.CoulombTransport.CouplingSupport
+import Analysis.CoulombTransport.ContactObstruction
+import Analysis.CoulombTransport.CertificateAttainment
+import Analysis.CoulombTransport.SplittingConstruction
 
 namespace OAI
 

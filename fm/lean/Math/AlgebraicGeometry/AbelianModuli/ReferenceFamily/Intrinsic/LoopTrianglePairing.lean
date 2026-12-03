@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralLoopTriangles
-import algebraic_geometry.abelian_moduli.reference_family.HomologyPairingAntisymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralLoopTriangles
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomologyPairingAntisymmetry
 
 /-! # Loop Triangle Pairing -/
 

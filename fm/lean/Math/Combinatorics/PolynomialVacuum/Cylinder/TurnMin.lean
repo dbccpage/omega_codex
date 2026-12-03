@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.BottomTurn
-import combinatorics.honeycomb_corridor.CollisionCancellation
+import Combinatorics.PolynomialVacuum.Cylinder.BottomTurn
+import Combinatorics.HoneycombCorridor.CollisionCancellation
 
 namespace OAI
 

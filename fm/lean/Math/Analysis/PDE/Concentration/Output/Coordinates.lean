@@ -1,4 +1,4 @@
-import analysis.pde.concentration.packet.Coordinates
+import Analysis.PDE.Concentration.Packet.Coordinates
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

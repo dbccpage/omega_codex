@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenTopClass
-import number_theory.padic_hodge.integral_comparison.principal.DifferentialSymbolRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResidueFraction
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenTopClass
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DifferentialSymbolRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResidueFraction
 
 /-! # Ordinary Fraction Restriction -/
 

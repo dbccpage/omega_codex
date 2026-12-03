@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedFullGridRecenteredCover
+import Combinatorics.Progressions.Sampling.AllocatedFullGridRecenteredCover
 
 namespace OAI
 

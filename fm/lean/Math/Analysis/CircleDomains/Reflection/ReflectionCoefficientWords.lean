@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.ReflectionTileAction
+import Analysis.CircleDomains.Reflection.ReflectionTileAction
 import Mathlib.MeasureTheory.Function.Piecewise
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 

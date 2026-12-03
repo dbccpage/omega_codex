@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBAllFrequency
-import number_theory.cubic_moment.estimates.UniformHeightMellin
+import NumberTheory.CubicMoment.Estimates.SmallBAllFrequency
+import NumberTheory.CubicMoment.Estimates.UniformHeightMellin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.abelian.ManifoldIntegration
-import algebraic_geometry.divisor_class.chern.AugmentedCochainZeroIso
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.ManifoldIntegration
+import AlgebraicGeometry.DivisorClass.Chern.AugmentedCochainZeroIso
 
 /-! # Smooth Zero Resolution -/
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.RankOne
+import Combinatorics.PolynomialVacuum.Cylinder.RankOne
 
 namespace OAI
 

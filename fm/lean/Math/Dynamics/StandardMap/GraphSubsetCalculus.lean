@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphDistortion
+import Dynamics.StandardMap.GraphDistortion
 
 namespace OAI
 

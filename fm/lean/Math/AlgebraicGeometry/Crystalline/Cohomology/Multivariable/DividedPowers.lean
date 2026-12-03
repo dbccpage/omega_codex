@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.DividedAlgebra
-import algebraic_geometry.crystalline.cohomology.pd.GeneratorTransfer
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.DividedAlgebra
+import AlgebraicGeometry.Crystalline.Cohomology.PD.GeneratorTransfer
 import Mathlib.RingTheory.DividedPowers.DPMorphism
 
 /-! # Divided Powers -/

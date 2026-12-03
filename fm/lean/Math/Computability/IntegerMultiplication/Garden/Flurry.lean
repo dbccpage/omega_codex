@@ -1,4 +1,4 @@
-import computability.integer_multiplication.garden.Germ
+import Computability.IntegerMultiplication.Garden.Germ
 
 namespace OAI
 namespace Computability

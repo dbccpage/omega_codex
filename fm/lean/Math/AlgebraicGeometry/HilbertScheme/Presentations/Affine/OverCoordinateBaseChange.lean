@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.HomogeneousCoordinateBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffineQuotientPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.HomogeneousCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffineQuotientPoint
 
 /-! # Over Coordinate Base Change -/
 

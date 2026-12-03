@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ClippedAverage
-import analysis.lipschitz_hilbert.geometry.LaceyLiPacking
+import Analysis.LipschitzHilbert.Estimates.ClippedAverage
+import Analysis.LipschitzHilbert.Geometry.LaceyLiPacking
 
 namespace OAI
 

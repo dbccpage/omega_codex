@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GiantEmpirical
+import NumberTheory.Ostmann.Construction.GiantEmpirical
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.VectorTerminalTransition
+import Probability.InvariantIsing.Fields.VectorTerminalTransition
 
 namespace OAI
 

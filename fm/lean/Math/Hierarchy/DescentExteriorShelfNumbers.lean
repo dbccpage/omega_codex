@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorTableBits
+import Hierarchy.DescentExteriorTableBits
 import Mathlib.Data.Nat.Log
 
 namespace OAI

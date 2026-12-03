@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.NestedSeparatedNets
+import Analysis.RieszRectifiability.Nets.NestedSeparatedNets
 
 namespace OAI
 

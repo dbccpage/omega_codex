@@ -1,6 +1,6 @@
-import hierarchy.DescentVenueQuantityState
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentPaidResetCensus
+import Hierarchy.DescentVenueQuantityState
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentPaidResetCensus
 
 namespace OAI
 /-! # Compact reset count columns from the actual charged applications and retained rows -/

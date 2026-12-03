@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskArcBoundary
-import analysis.circle_domains.topology.CircleQuantileArcs
+import Analysis.CircleDomains.Topology.DiskArcBoundary
+import Analysis.CircleDomains.Topology.CircleQuantileArcs
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Function.Floor
 

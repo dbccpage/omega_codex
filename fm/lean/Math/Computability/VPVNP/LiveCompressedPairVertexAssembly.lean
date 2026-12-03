@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveCompressedPairTerminalAssembly
-import computability.vpvnp.PairSimulationPhysicalScanData
-import computability.vpvnp.PairVertexOrdinalPhase
-import computability.vpvnp.PairVertexAscendingCosts
+import Computability.VPVNP.LiveCompressedPairTerminalAssembly
+import Computability.VPVNP.PairSimulationPhysicalScanData
+import Computability.VPVNP.PairVertexOrdinalPhase
+import Computability.VPVNP.PairVertexAscendingCosts
 
 /-!
 # Building a terminal branch from the actual wire scan and site table

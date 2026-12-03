@@ -1,5 +1,5 @@
-import computability.bin_packing.inventory.EdgeLongConsumption
-import computability.bin_packing.packing.ExtractedCover
+import Computability.BinPacking.Inventory.EdgeLongConsumption
+import Computability.BinPacking.Packing.ExtractedCover
 
 namespace OAI
 

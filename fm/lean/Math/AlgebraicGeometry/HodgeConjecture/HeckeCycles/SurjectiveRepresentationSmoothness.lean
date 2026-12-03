@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SurjectiveRepresentationDescent
-import representation_theory.theta.adelic.TensorProjective
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SurjectiveRepresentationDescent
+import RepresentationTheory.Theta.Adelic.TensorProjective
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Surjective Representation Smoothness -/
 

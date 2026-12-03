@@ -1,10 +1,10 @@
-import analysis.mutually_unbiased.gram_assembly.Combined
-import analysis.mutually_unbiased.gram_assembly.Block0Semantics
-import analysis.mutually_unbiased.gram_assembly.Block1Semantics
-import analysis.mutually_unbiased.gram_assembly.Block2Semantics
-import analysis.mutually_unbiased.gram_assembly.Block3Semantics
-import analysis.mutually_unbiased.gram_assembly.Block4Semantics
-import analysis.mutually_unbiased.gram_assembly.Block5Semantics
+import Analysis.MutuallyUnbiased.GramAssembly.Combined
+import Analysis.MutuallyUnbiased.GramAssembly.Block0Semantics
+import Analysis.MutuallyUnbiased.GramAssembly.Block1Semantics
+import Analysis.MutuallyUnbiased.GramAssembly.Block2Semantics
+import Analysis.MutuallyUnbiased.GramAssembly.Block3Semantics
+import Analysis.MutuallyUnbiased.GramAssembly.Block4Semantics
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Semantics
 
 namespace OAI
 

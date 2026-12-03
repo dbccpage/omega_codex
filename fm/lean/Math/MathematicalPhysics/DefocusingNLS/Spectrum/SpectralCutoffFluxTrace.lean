@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedFluxTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedFluxTrace
 
 namespace OAI
 

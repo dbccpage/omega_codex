@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.AnisotropicAdjointNilpotents
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicAdjointNilpotents
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Univ
 import Mathlib.Topology.Algebra.MvPolynomial
 

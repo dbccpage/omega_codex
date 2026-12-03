@@ -1,5 +1,5 @@
-import computability.bin_packing.inventory.InventoryScores
-import computability.bin_packing.trees.TreeColorCounts
+import Computability.BinPacking.Inventory.InventoryScores
+import Computability.BinPacking.Trees.TreeColorCounts
 
 namespace OAI
 

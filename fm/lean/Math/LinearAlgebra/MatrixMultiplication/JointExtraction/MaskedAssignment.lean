@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.MaskedSelection
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MaskedSelection
 
 namespace OAI
 

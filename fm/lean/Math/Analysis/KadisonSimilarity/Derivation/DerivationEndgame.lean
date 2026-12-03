@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.derivation.CyclicSummandColumns
-import analysis.kadison_similarity.representation.ScalarKaplansky
-import analysis.kadison_similarity.representation.SpectralSteps
+import Analysis.KadisonSimilarity.Derivation.CyclicSummandColumns
+import Analysis.KadisonSimilarity.Representation.ScalarKaplansky
+import Analysis.KadisonSimilarity.Representation.SpectralSteps
 
 namespace OAI
 

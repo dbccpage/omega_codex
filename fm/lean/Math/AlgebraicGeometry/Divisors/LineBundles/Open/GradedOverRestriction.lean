@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.CycleRestriction
-import algebraic_geometry.divisors.line_bundles.open.SupportOver
+import AlgebraicGeometry.Divisors.LineBundles.Open.CycleRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportOver
 
 /-! # Graded Over Restriction -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic.QuadraticWholeLowGrowth
-import number_theory.ostmann.quadratic.QuadraticWholeHighGrowth
-import number_theory.ostmann.quadratic.QuadraticWholeMiddleGrowth
-import number_theory.ostmann.quadratic.QuadraticRoundedCorrectionGeometry
+import NumberTheory.Ostmann.Quadratic.QuadraticWholeLowGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticWholeHighGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticWholeMiddleGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticRoundedCorrectionGeometry
 
 namespace OAI
 

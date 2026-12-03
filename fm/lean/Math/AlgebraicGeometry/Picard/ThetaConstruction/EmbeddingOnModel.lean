@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.PeriodModel
-import algebraic_geometry.picard.theta_construction.PolarizedModel
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodModel
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizedModel
 
 /-! # Embedding On Model -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.JointMaskedSelection
+import LinearAlgebra.MatrixFields.Extraction.JointMaskedSelection
 
 namespace OAI
 

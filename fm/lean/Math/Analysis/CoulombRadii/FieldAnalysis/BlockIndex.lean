@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.localization.ConfigSupported
+import Analysis.CoulombRadii.Localization.ConfigSupported
 
 namespace OAI
 

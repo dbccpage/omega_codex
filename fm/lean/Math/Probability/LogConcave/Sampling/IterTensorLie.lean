@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.complexity.ProductEnergyBudgetScaled
-import probability.log_concave.jet_estimates.Slice
+import Probability.LogConcave.Complexity.ProductEnergyBudgetScaled
+import Probability.LogConcave.JetEstimates.Slice
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Neighborhoods
-import number_theory.padic_hodge.integral_comparison.NeighborhoodColimit
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Neighborhoods
+import NumberTheory.PadicHodge.IntegralComparison.NeighborhoodColimit
 
 /-! # Neighborhood Values -/
 

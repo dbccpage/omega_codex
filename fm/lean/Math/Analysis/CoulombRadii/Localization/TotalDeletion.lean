@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.WeightedExterior
-import analysis.coulomb_radii.random_fields.WeightedDeletion
+import Analysis.CoulombRadii.FieldAnalysis.WeightedExterior
+import Analysis.CoulombRadii.RandomFields.WeightedDeletion
 
 namespace OAI
 

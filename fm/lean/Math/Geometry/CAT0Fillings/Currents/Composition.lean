@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.charts.ChainRule
+import Geometry.CAT0Fillings.Charts.ChainRule
 
 namespace OAI
 

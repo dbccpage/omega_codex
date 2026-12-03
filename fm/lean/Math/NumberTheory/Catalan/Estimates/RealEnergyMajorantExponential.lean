@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.RealEnergySupDual
+import NumberTheory.Catalan.Estimates.RealEnergySupDual
 
 namespace OAI
 

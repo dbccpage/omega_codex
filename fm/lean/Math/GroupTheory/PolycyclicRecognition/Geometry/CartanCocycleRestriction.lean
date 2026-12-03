@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanContractedRoots
-import group_theory.polycyclic_recognition.geometry.NilpotentLieGroupNilpotent
-import group_theory.polycyclic_recognition.finiteness.NilpotentReducedCohomology
+import GroupTheory.PolycyclicRecognition.Geometry.CartanContractedRoots
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLieGroupNilpotent
+import GroupTheory.PolycyclicRecognition.Finiteness.NilpotentReducedCohomology
 
 namespace OAI
 

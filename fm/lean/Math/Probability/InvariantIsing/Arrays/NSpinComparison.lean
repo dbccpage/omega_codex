@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinCascade
-import probability.invariant_ising.pressure.Concentration
+import Probability.InvariantIsing.Arrays.NSpinCascade
+import Probability.InvariantIsing.Pressure.Concentration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.radial_transition.StarIntegral
+import Probability.RadialTransition.StarIntegral
 
 namespace OAI
 

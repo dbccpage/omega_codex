@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.Commit
-import optimization.linear_programming.lattice.Oracle
+import Optimization.LinearProgramming.Compression.Commit
+import Optimization.LinearProgramming.Lattice.Oracle
 
 /-! ## Computing a committed vector from affine comparisons
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.GrowthAlternatives
-import probability.critical_percolation.criticality.SubexponentialVolumes
-import probability.critical_percolation.modular.GraphModular
+import Probability.CriticalPercolation.Criticality.GrowthAlternatives
+import Probability.CriticalPercolation.Criticality.SubexponentialVolumes
+import Probability.CriticalPercolation.Modular.GraphModular
 
 namespace OAI
 

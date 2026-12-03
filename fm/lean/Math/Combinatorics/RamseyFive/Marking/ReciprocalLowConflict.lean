@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ReciprocalBands
-import combinatorics.ramsey_five.marking.Collisions
+import Combinatorics.RamseyFive.Marking.ReciprocalBands
+import Combinatorics.RamseyFive.Marking.Collisions
 
 namespace OAI
 

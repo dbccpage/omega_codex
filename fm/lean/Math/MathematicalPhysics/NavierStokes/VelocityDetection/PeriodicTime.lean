@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicSpaceOfPeriodicCurve
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicSpaceOfPeriodicCurve
 
 namespace OAI
 

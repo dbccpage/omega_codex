@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedSpatialIdealCoverExpansion
-import combinatorics.progressions.probability.AllocatedProbabilityWindowMesh
+import Combinatorics.Progressions.Geometry.AllocatedSpatialIdealCoverExpansion
+import Combinatorics.Progressions.Probability.AllocatedProbabilityWindowMesh
 
 namespace OAI
 

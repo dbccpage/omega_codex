@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.comparison.FDerivIntegral
-import analysis.hard_sphere.path_bounds.ConfigurationTailLp
-import analysis.hard_sphere.geometry.CoordinateLineConsSucc
+import Analysis.HardSphere.Comparison.FDerivIntegral
+import Analysis.HardSphere.PathBounds.ConfigurationTailLp
+import Analysis.HardSphere.Geometry.CoordinateLineConsSucc
 
 namespace OAI
 

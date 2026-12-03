@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.projection.SupportEnlargement
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
+import AlgebraicGeometry.CycleClass.Thom.Projection.SupportEnlargement
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
 
 /-! # Projected Image Support Change -/
 

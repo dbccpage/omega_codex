@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CoprimeSquarefreeMass
-import number_theory.cubic_moment.estimates.DispersionAbsoluteModel
+import NumberTheory.CubicMoment.Estimates.CoprimeSquarefreeMass
+import NumberTheory.CubicMoment.Estimates.DispersionAbsoluteModel
 
 namespace OAI
 

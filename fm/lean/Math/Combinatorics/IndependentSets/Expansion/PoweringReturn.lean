@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.SpectralReturn
-import combinatorics.independent_sets.expansion.PoweringDecoding
+import Combinatorics.IndependentSets.Expansion.SpectralReturn
+import Combinatorics.IndependentSets.Expansion.PoweringDecoding
 
 namespace OAI
 

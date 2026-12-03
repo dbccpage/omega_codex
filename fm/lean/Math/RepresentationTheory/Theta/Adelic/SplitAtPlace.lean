@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.SplitLocalSplitting
-import representation_theory.theta.adelic.GeneralSplitGaussian
-import representation_theory.theta.adelic.FiniteCharacterNontrivial
-import representation_theory.weil.adelic_splitting.LocalKernel
+import RepresentationTheory.Theta.Adelic.SplitLocalSplitting
+import RepresentationTheory.Theta.Adelic.GeneralSplitGaussian
+import RepresentationTheory.Theta.Adelic.FiniteCharacterNontrivial
+import RepresentationTheory.Weil.AdelicSplitting.LocalKernel
 
 /-! # Split At Place -/
 

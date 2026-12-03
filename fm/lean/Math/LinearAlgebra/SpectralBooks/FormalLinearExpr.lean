@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalCircuit
-import linear_algebra.matrix_multiplication.arithmetic.RecursiveBlockPrograms
+import LinearAlgebra.SpectralBooks.FormalCircuit
+import LinearAlgebra.MatrixMultiplication.Arithmetic.RecursiveBlockPrograms
 
 /-! # Formal polynomials computed by families of linear expressions -/
 

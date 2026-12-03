@@ -1,4 +1,4 @@
-import geometry.translative_covering.Periodization
+import Geometry.TranslativeCovering.Periodization
 
 namespace OAI
 

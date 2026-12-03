@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.material.Energy
+import MathematicalPhysics.NavierStokes.Material.Energy
 
 namespace OAI
 

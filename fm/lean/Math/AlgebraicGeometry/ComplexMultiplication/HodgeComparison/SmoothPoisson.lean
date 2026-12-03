@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DerivativeKernel
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalWeakSolver
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DerivativeKernel
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalWeakSolver
 
 /-! # Smooth Poisson -/
 

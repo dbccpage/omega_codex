@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.GroundFieldComparison
+import LinearAlgebra.SpectralBooks.GroundFieldComparison
 
 namespace OAI
 /-! # Finite-list tensor comparison with a sublinear selector cost -/

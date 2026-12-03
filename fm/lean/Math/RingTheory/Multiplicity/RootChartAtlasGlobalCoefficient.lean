@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechSignedUnit
+import RingTheory.Multiplicity.LechSignedUnit
 
 namespace OAI
 

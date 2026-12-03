@@ -1,5 +1,5 @@
-import probability.sat_computability.SATModel
-import probability.diluted_spin.PoissonVariance
+import Probability.SATComputability.SATModel
+import Probability.DilutedSpin.PoissonVariance
 
 namespace OAI
 

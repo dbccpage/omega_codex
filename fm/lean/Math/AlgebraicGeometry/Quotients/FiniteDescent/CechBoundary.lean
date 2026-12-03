@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.HomologyInjective
+import AlgebraicGeometry.Quotients.FiniteDescent.HomologyInjective
 
 /-! # Cech Boundary -/
 

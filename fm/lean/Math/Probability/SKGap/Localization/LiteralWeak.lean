@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.BufferedComparisonBound
+import Probability.SKGap.Localization.BufferedComparisonBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralReducedBaseIso
-import number_theory.padic_hodge.geometric_comparison.IdealQuotientOf
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralReducedBaseIso
+import NumberTheory.PadicHodge.GeometricComparison.IdealQuotientOf
 
 /-! # Reduced Base Coefficient Level -/
 

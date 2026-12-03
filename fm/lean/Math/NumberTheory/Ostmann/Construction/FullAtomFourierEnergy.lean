@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FullAtomWeightSupport
+import NumberTheory.Ostmann.Construction.FullAtomWeightSupport
 
 namespace OAI
 

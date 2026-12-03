@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexActiveOccurrence
-import computability.vpvnp.PairVertexOrdinalPhase
+import Computability.VPVNP.PairVertexActiveOccurrence
+import Computability.VPVNP.PairVertexOrdinalPhase
 
 /-!
 # Accepted vertex paths of a selected compressor execution

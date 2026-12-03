@@ -1,4 +1,4 @@
-import measure_theory.compact_factors.RelativeProducts
+import MeasureTheory.CompactFactors.RelativeProducts
 
 namespace OAI
 

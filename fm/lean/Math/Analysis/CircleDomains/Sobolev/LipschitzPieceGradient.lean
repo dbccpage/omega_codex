@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.LocalPartialMeasurability
-import analysis.circle_domains.sobolev.PhysicalLineDifferentiation
-import analysis.circle_domains.sobolev.LineDerivativeLocality
+import Analysis.CircleDomains.Probability.LocalPartialMeasurability
+import Analysis.CircleDomains.Sobolev.PhysicalLineDifferentiation
+import Analysis.CircleDomains.Sobolev.LineDerivativeLocality
 import Mathlib.Analysis.Calculus.Rademacher
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 

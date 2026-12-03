@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.GcdFrequencyTree
+import NumberTheory.Ostmann.Characters.GcdFrequencyTree
 
 namespace OAI
 

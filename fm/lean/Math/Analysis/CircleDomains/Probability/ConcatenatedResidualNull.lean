@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ConcatenatedTags
+import Analysis.CircleDomains.Selection.ConcatenatedTags
 
 namespace OAI
 

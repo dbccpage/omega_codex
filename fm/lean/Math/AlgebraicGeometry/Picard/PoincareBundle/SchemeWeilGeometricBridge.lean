@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SchemeWeilCanonicalIsotropy
-import algebraic_geometry.picard.poincare_bundle.geometric.WeilIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeWeilCanonicalIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.WeilIsotropy
 
 /-! # Scheme Weil Geometric Bridge -/
 

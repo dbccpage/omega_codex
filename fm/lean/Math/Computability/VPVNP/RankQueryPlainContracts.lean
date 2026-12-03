@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryPlainScalar
-import computability.vpvnp.RankQueryDescribeSpace
-import computability.vpvnp.RegisterTable
+import Computability.VPVNP.RankQueryPlainScalar
+import Computability.VPVNP.RankQueryDescribeSpace
+import Computability.VPVNP.RegisterTable
 
 /-! # Signed scalar contracts for the Cramer minor reader -/
 

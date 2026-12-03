@@ -1,7 +1,7 @@
-import computability.near_square_root.PhaseProgramRelease
-import computability.near_square_root.InterchangeSignMachine
-import computability.near_square_root.SynchronizedRadixAddress
-import computability.integer_multiplication.bits.Word
+import Computability.NearSquareRoot.PhaseProgramRelease
+import Computability.NearSquareRoot.InterchangeSignMachine
+import Computability.NearSquareRoot.SynchronizedRadixAddress
+import Computability.IntegerMultiplication.Bits.Word
 
 /-! # Short-address queries for the synchronized radix layers
 

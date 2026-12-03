@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.PhaseMarginal
-import analysis.finite_factor.IndependentCount
-import analysis.finite_factor.crossed_product.StageCoupling
+import Analysis.FiniteFactor.CrossedProduct.PhaseMarginal
+import Analysis.FiniteFactor.IndependentCount
+import Analysis.FiniteFactor.CrossedProduct.StageCoupling
 
 namespace OAI
 

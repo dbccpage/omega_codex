@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterUniformSublog
+import NumberTheory.JointDickman.Analysis.CharacterUniformSublog
 
 namespace OAI
 

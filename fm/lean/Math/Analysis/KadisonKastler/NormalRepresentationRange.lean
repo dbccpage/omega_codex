@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FaithfulCyclicConstruction
+import Analysis.KadisonKastler.FaithfulCyclicConstruction
 
 namespace OAI
 

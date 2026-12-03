@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.Evaluation
-import number_theory.arithmetic_groups.lattices.DifferentialConstants
-import number_theory.arithmetic_groups.lattices.GenericPoint
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Evaluation
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialConstants
+import NumberTheory.ArithmeticGroups.Lattices.GenericPoint
 
 /-! # Polynomial Constants -/
 

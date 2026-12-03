@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SourceReplacement
-import geometry.relativity.cks.TransferDefinitions
+import Geometry.Relativity.CKS.SourceReplacement
+import Geometry.Relativity.CKS.TransferDefinitions
 
 namespace OAI
 

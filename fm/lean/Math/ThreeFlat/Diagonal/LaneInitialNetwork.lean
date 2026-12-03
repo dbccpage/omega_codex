@@ -1,6 +1,6 @@
-import three_flat.bit_network.OrderedPair
-import three_flat.bit_network.PinMap
-import three_flat.diagonal.LaneRelayNetwork
+import ThreeFlat.BitNetwork.OrderedPair
+import ThreeFlat.BitNetwork.PinMap
+import ThreeFlat.Diagonal.LaneRelayNetwork
 
 namespace OAI
 /-! # The entire initial lane cursor cell on its actual pin and half-port bits -/

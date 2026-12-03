@@ -1,4 +1,4 @@
-import geometry.relativity.cks.JointJets
+import Geometry.Relativity.CKS.JointJets
 
 namespace OAI
 

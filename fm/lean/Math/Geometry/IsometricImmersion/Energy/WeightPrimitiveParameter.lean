@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.FinitePrimitive
+import Geometry.IsometricImmersion.Calculus.FinitePrimitive
 
 namespace OAI
 

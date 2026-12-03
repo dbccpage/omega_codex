@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramTruncation
+import NumberTheory.DirichletL.Detector.GramTruncation
 
 namespace OAI
 

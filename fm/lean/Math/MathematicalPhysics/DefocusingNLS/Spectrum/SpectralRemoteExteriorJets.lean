@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteExteriorGrowth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteExteriorGrowth
 
 namespace OAI
 

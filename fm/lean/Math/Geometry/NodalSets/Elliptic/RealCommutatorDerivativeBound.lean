@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.RealFiniteCoefficientL2Bound
-import geometry.nodal_sets.elliptic.RealInteriorWeakAddLemmas
+import Geometry.NodalSets.Coefficients.RealFiniteCoefficientL2Bound
+import Geometry.NodalSets.Elliptic.RealInteriorWeakAddLemmas
 
 namespace OAI
 

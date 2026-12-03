@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DivisorGrowth
-import number_theory.ostmann.QuadraticSieveGcdSeparationQuotient
+import NumberTheory.Ostmann.Arithmetic.DivisorGrowth
+import NumberTheory.Ostmann.QuadraticSieveGcdSeparationQuotient
 
 namespace OAI
 

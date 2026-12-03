@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideMountedBill
-import hierarchy.TaggedWideControlJoin
-import hierarchy.TaggedWideControlDense
-import hierarchy.TaggedWideAdmission
-import hierarchy.TaggedWideCPUBill
-import hierarchy.TaggedWideHeader
+import Hierarchy.TaggedWideMountedBill
+import Hierarchy.TaggedWideControlJoin
+import Hierarchy.TaggedWideControlDense
+import Hierarchy.TaggedWideAdmission
+import Hierarchy.TaggedWideCPUBill
+import Hierarchy.TaggedWideHeader
 
 namespace OAI
 /-! # Actual calendar admission and paid bytecode on the dual CPU board -/

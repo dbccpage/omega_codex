@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceQuestionCutSplit
-import computability.perfect_completeness.foundations.SourceProjectedTag
+import Computability.PerfectCompleteness.Construction.SourceQuestionCutSplit
+import Computability.PerfectCompleteness.Foundations.SourceProjectedTag
 
 namespace OAI
 

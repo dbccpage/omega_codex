@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.Rectangles
-import group_theory.simple_amenable.central_covers.CoverUniformBridges
+import GroupTheory.SimpleAmenable.Configurations.Rectangles
+import GroupTheory.SimpleAmenable.CentralCovers.CoverUniformBridges
 
 namespace OAI
 

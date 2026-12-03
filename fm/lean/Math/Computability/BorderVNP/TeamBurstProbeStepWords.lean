@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorRadixDivision
-import computability.vpvnp.RAMTapeUnaryWordValue
+import Computability.VPVNP.EvaluatorRadixDivision
+import Computability.VPVNP.RAMTapeUnaryWordValue
 
 /-! # Fixed-width address and tick increments for a team's burst probe -/
 

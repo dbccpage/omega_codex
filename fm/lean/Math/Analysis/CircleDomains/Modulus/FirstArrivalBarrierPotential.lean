@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RawGatedBarrier
-import analysis.circle_domains.topology.FiniteGatedCollarSeparation
+import Analysis.CircleDomains.Modulus.RawGatedBarrier
+import Analysis.CircleDomains.Topology.FiniteGatedCollarSeparation
 
 namespace OAI
 

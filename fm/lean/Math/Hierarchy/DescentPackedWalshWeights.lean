@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshSquare
-import hierarchy.DescentWeightColumnRAM
+import Hierarchy.DescentPackedWalshSquare
+import Hierarchy.DescentWeightColumnRAM
 
 namespace OAI
 /-! # Weight true local correlations and select their measured depth in one native pass -/

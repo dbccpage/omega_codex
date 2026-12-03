@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshQuiver
+import Topology.ArtinGroups.ParabolicIntersections.MeshQuiver
 
 namespace OAI
 

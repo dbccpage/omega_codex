@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.PolygonApproxIdentity
-import group_theory.simple_amenable.random_fields.AffineDensityDerivative
+import GroupTheory.SimpleAmenable.RandomFields.PolygonApproxIdentity
+import GroupTheory.SimpleAmenable.RandomFields.AffineDensityDerivative
 
 namespace OAI
 

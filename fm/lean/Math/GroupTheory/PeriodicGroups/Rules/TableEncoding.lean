@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.rules.HeadTour
+import GroupTheory.PeriodicGroups.Rules.HeadTour
 
 namespace OAI
 

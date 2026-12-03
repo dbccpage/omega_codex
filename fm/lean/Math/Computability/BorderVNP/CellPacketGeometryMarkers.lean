@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryRanges
+import Computability.BorderVNP.CellPacketGeometryRanges
 
 /-! # Public marker and data rows in a power-of-two geometry rectangle
 

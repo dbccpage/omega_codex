@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.FormulaEncoding
+import Computability.MaxCut.Encoding.FormulaEncoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.LogProfile
+import Geometry.PolarProducts.LogProfile
 
 namespace OAI
 

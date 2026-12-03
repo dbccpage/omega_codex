@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SectionClassPullback
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.ParentClass
-import algebraic_geometry.divisors.line_bundles.finite.GlobalSectionClassRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SectionClassPullback
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.ParentClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GlobalSectionClassRestriction
 
 /-! # Support Section Cup -/
 

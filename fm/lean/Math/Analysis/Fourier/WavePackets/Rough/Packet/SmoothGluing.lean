@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.CompactExtension
-import analysis.calculus.smooth_extension.SpatialPeriodicBands
+import Analysis.Fourier.WavePackets.Rough.Packet.CompactExtension
+import Analysis.Calculus.SmoothExtension.SpatialPeriodicBands
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

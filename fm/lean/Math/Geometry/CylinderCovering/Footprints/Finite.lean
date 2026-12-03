@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.footprints.FiniteDefinitions
-import geometry.cylinder_covering.footprints.QuadraticPhysicalFootprints
-import geometry.cylinder_covering.footprints.Convergence
-import geometry.cylinder_covering.footprints.Bridge
-import geometry.cylinder_covering.radial.PartitionCover
+import Geometry.CylinderCovering.Footprints.FiniteDefinitions
+import Geometry.CylinderCovering.Footprints.QuadraticPhysicalFootprints
+import Geometry.CylinderCovering.Footprints.Convergence
+import Geometry.CylinderCovering.Footprints.Bridge
+import Geometry.CylinderCovering.Radial.PartitionCover
 
 namespace OAI
 

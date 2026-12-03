@@ -1,5 +1,5 @@
-import combinatorics.clique_free.VertexSplitting
-import combinatorics.clique_free.Peeling
+import Combinatorics.CliqueFree.VertexSplitting
+import Combinatorics.CliqueFree.Peeling
 
 namespace OAI
 

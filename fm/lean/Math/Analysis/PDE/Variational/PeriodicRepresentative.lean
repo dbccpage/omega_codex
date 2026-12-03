@@ -1,5 +1,5 @@
-import analysis.pde.variational.CoordinateWrap
-import analysis.pde.variational.CellIsometry
+import Analysis.PDE.Variational.CoordinateWrap
+import Analysis.PDE.Variational.CellIsometry
 
 open Set Filter _root_.MeasureTheory
 noncomputable section

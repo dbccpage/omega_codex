@@ -1,5 +1,5 @@
-import topology.coarse_assembly.SigmaCycleRestriction
-import topology.coarse_assembly.UniformCycleNormalization
+import Topology.CoarseAssembly.SigmaCycleRestriction
+import Topology.CoarseAssembly.UniformCycleNormalization
 
 namespace OAI
 

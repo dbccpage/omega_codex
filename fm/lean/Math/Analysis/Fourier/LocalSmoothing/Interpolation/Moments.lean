@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.WeakInterpolation
+import Analysis.Fourier.Restriction.WeakInterpolation
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.spectral_theory.BindingCut
-import analysis.coulomb_radii.form_domain.H1EnergyLimit
+import Analysis.CoulombRadii.SpectralTheory.BindingCut
+import Analysis.CoulombRadii.FormDomain.H1EnergyLimit
 
 namespace OAI
 

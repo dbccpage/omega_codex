@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.RepresentedFamilyIsomorphism
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.SecondUnitFrame
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Map
+import AlgebraicGeometry.Picard.PoincareBundle.RepresentedFamilyIsomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.SecondUnitFrame
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Map
 
 /-! # Family Iso -/
 

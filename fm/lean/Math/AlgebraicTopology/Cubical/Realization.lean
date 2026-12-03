@@ -1,5 +1,5 @@
-import algebraic_topology.cubical.Descending
-import group_theory.right_angled_artin.CubeDescents
+import AlgebraicTopology.Cubical.Descending
+import GroupTheory.RightAngledArtin.CubeDescents
 import Mathlib.Topology.CWComplex.Classical.Finite
 import Mathlib.Topology.Covering.Quotient
 

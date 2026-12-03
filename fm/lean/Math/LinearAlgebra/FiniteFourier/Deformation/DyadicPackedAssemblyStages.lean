@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.DyadicDeformationCircuits
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationCircuits
 
 /-! # The two coordinate transforms for multiplication on one active sector -/
 

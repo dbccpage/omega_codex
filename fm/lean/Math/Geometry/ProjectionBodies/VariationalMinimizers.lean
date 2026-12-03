@@ -1,4 +1,4 @@
-import geometry.projection_bodies.RelativeGauges
+import Geometry.ProjectionBodies.RelativeGauges
 
 namespace OAI
 

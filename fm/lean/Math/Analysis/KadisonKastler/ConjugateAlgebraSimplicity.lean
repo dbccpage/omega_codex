@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConjugationFunctionalCalculus
-import analysis.kadison_kastler.PublishedSimpleDerivation
+import Analysis.KadisonKastler.ConjugationFunctionalCalculus
+import Analysis.KadisonKastler.PublishedSimpleDerivation
 
 namespace OAI
 

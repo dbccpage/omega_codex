@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.GCD.BigOperators
 import Mathlib.RingTheory.Coprime.Lemmas
-import number_theory.ostmann.characters.TemplateAmplitudePriorDefs
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorDefs
 
 namespace OAI
 

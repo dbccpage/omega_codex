@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPositiveExteriorRoutes
+import Computability.BorderVNP.DiagonalPositiveExteriorRoutes
 
 /-! # Common header positions across different scheduled relay widths -/
 

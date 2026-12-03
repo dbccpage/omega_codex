@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundInvariantSuccessors
+import SetTheory.PartitionPrinciple.Transfinite.GroundInvariantSuccessors
 
 namespace OAI
 

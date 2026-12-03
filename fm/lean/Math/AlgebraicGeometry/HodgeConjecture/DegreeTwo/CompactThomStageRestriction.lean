@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SourceThomOpenNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.RegularCompactThomStage
-import algebraic_geometry.hodge_conjecture.degree_two.CompactImageOpenRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceThomOpenNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularCompactThomStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactImageOpenRestriction
 
 /-! # Compact Thom Stage Restriction -/
 

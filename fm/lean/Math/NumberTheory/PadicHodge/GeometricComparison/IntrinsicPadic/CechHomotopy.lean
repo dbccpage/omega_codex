@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjectiveHomotopy
-import number_theory.padic_hodge.geometric_comparison.cech.TotalHomotopySquare
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedHomotopy
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.OneHomotopySquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjectiveHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalHomotopySquare
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.OneHomotopySquare
 
 /-! # Cech Homotopy -/
 

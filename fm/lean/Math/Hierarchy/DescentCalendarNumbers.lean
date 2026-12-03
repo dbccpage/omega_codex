@@ -1,8 +1,8 @@
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.DescentCompilerSlack
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentHostDegree
-import hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentCompilerSlack
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentHostDegree
+import Hierarchy.DescentSixPartyGadget
 
 namespace OAI
 /-! # Physical directory sizes fixed before the compiler chooses a branch -/

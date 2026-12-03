@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsogenyComplement
-import algebraic_geometry.quotients.finite_descent.Scheme
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsogenyComplement
+import AlgebraicGeometry.Quotients.FiniteDescent.Scheme
 
 /-! # Descent -/
 

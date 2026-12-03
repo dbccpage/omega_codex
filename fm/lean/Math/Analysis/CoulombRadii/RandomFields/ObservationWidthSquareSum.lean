@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationProductDensity
+import Analysis.CoulombRadii.RandomFields.ObservationProductDensity
 
 namespace OAI
 

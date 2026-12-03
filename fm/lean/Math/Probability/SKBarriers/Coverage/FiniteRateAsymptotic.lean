@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.coverage.FiniteRate
+import Probability.SKBarriers.Coverage.FiniteRate
 
 namespace OAI
 

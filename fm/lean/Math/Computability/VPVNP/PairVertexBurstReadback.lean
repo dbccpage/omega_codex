@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.PairVertexSiteReport
-import computability.vpvnp.PairVertexOccurrence
-import computability.vpvnp.PairSimulationTerminalSiteRun
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.PairVertexSiteReport
+import Computability.VPVNP.PairVertexOccurrence
+import Computability.VPVNP.PairSimulationTerminalSiteRun
 
 /-!
 # Returning one terminal vertex at the burst cutoff

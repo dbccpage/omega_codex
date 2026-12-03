@@ -1,5 +1,5 @@
-import hierarchy.ProbeReportPlacement
-import hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeReportPlacement
+import Hierarchy.ProbeCoreBoard
 
 namespace OAI
 /-! # The fixed global site at each physical positive transport address -/

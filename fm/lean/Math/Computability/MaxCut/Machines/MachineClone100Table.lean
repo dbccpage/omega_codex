@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineSequential
-import computability.max_cut.encoding.ThreeBitTest
-import computability.max_cut.pcp.Folding
+import Computability.MaxCut.Machines.MachineSequential
+import Computability.MaxCut.Encoding.ThreeBitTest
+import Computability.MaxCut.PCP.Folding
 
 namespace OAI
 

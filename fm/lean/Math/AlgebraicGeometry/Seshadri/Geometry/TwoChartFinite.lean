@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.LaurentCech
-import algebraic_geometry.seshadri.geometry.ChartPolynomial
+import AlgebraicGeometry.Seshadri.Cohomology.LaurentCech
+import AlgebraicGeometry.Seshadri.Geometry.ChartPolynomial
 
 namespace OAI
 

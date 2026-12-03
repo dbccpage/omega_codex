@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.FrameFrobeniusCompatibility
-import number_theory.padic_hodge.period_invariants.SemilinearBaseChange
-import algebraic_geometry.crystalline.cohomology.semilinear.HomologyBijective
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.FrameFrobeniusCompatibility
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearBaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.HomologyBijective
 
 /-! # Rational Frame Frobenius -/
 

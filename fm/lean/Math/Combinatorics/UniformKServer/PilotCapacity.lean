@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotConcentration
+import Combinatorics.UniformKServer.PilotConcentration
 
 namespace OAI
 

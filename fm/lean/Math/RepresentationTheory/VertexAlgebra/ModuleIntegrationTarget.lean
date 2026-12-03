@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSmearedFields
+import RepresentationTheory.VertexAlgebra.ModuleSmearedFields
 
 namespace OAI
 

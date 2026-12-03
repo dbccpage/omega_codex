@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamPrivateInput
-import computability.border_vnp.TeamSiteLayout
-import computability.border_vnp.TeamClockedProgram
+import Computability.BorderVNP.TeamPrivateInput
+import Computability.BorderVNP.TeamSiteLayout
+import Computability.BorderVNP.TeamClockedProgram
 
 /-! # Restoring the physical private clock at the beginning of each call
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.CascadeBlockLaw
-import probability.sk_barriers.hierarchy.RootCalculus
+import Probability.SKBarriers.Hierarchy.CascadeBlockLaw
+import Probability.SKBarriers.Hierarchy.RootCalculus
 
 namespace OAI
 

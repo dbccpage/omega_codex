@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RawTrialFields
-import computability.quantum_factoring.NetworkAt
+import Computability.QuantumFactoring.RawTrialFields
+import Computability.QuantumFactoring.NetworkAt
 
 namespace OAI
 

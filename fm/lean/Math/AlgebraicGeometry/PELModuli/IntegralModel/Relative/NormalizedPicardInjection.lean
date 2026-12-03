@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.NormalizedPicardDescent
-import algebraic_geometry.pel_moduli.integral_model.picard.AffineComparison
-import algebraic_geometry.picard.homomorphisms.SchemePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.NormalizedPicardDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.AffineComparison
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Normalized Picard Injection -/

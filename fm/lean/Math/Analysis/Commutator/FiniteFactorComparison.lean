@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FactorComparison
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.FactorComparison
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

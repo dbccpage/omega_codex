@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPrivatePathRead
+import Computability.BorderVNP.DiagonalPrivatePathRead
 
 /-! # Recovering one fully tagged mathematical assignment from the checked private banks -/
 

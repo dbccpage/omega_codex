@@ -1,7 +1,7 @@
-import hierarchy.ProbeStageHeapAgreement
-import hierarchy.ProbeStageNativeCorrect
-import hierarchy.ProbeStagePhysicalOrdinal
-import hierarchy.ProtocolRAMBelow
+import Hierarchy.ProbeStageHeapAgreement
+import Hierarchy.ProbeStageNativeCorrect
+import Hierarchy.ProbeStagePhysicalOrdinal
+import Hierarchy.ProtocolRAMBelow
 
 namespace OAI
 /-! # The subdivision heap is independent of every high private selector -/

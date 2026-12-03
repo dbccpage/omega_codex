@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LargeLowClass
-import number_theory.joint_dickman.amplification.LargeAlternativePairs
+import NumberTheory.JointDickman.Amplification.LargeLowClass
+import NumberTheory.JointDickman.Amplification.LargeAlternativePairs
 
 namespace OAI
 

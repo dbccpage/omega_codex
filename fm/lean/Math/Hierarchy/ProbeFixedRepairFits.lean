@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedRepairSlot
-import hierarchy.ProbeFixedNativeStrips
-import hierarchy.ProbeFixedStripSizes
+import Hierarchy.ProbeFixedRepairSlot
+import Hierarchy.ProbeFixedNativeStrips
+import Hierarchy.ProbeFixedStripSizes
 
 namespace OAI
 /-! # Deriving the fitted row board of each paid attempt from the installed words -/

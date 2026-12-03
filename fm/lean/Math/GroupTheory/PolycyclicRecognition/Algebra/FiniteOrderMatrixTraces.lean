@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.IrreducibleFiniteTrace
+import GroupTheory.PolycyclicRecognition.Algebra.IrreducibleFiniteTrace
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import Mathlib.Data.Finset.Sym

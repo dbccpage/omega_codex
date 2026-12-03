@@ -1,5 +1,5 @@
-import hierarchy.DescentSparseBinLookup
-import hierarchy.DescentSparseBinMatch
+import Hierarchy.DescentSparseBinLookup
+import Hierarchy.DescentSparseBinMatch
 import Mathlib.Order.Interval.Finset.Fin
 
 namespace OAI

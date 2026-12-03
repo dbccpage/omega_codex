@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.VelocityCoordinateData
-import geometry.surface_immersion.primitive.VelocitySpatialDerivative
+import Geometry.SurfaceImmersion.Primitive.VelocityCoordinateData
+import Geometry.SurfaceImmersion.Primitive.VelocitySpatialDerivative
 
 namespace OAI
 

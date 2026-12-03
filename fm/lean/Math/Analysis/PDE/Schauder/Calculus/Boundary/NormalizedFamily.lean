@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.Coefficient
+import Analysis.PDE.Schauder.Calculus.Boundary.Coefficient
 
 /-! A uniform normalized Hölder coefficient family, preserving the boundary. -/
 

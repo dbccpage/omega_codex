@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.SourceProfileMass
-import number_theory.dirichlet_l.moments.SourceRow
-import number_theory.dirichlet_l.moments.DivisorRowEnergy
-import number_theory.dirichlet_l.moments.SourceLiveColumn
+import NumberTheory.DirichletL.Moments.SourceProfileMass
+import NumberTheory.DirichletL.Moments.SourceRow
+import NumberTheory.DirichletL.Moments.DivisorRowEnergy
+import NumberTheory.DirichletL.Moments.SourceLiveColumn
 
 namespace OAI
 

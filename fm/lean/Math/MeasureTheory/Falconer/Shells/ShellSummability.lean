@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.SourceSpatialEnergy
-import measure_theory.falconer.estimates.SignedConvolution
+import MeasureTheory.Falconer.Graphs.SourceSpatialEnergy
+import MeasureTheory.Falconer.Estimates.SignedConvolution
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 
 namespace OAI

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 import Mathlib.Logic.Equiv.Sum
 import Mathlib.Logic.Equiv.Prod
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.axon.Rad
+import Computability.IntegerMultiplication.Axon.Rad
 
 namespace OAI
 namespace Computability

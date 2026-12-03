@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ContinuousBranchTrace
-import representation_theory.theta.geometric.intrinsic.ClearedBranchFibers
-import representation_theory.theta.geometric.ComponentFormFaithfulness
+import RepresentationTheory.Theta.Geometric.ContinuousBranchTrace
+import RepresentationTheory.Theta.Geometric.Intrinsic.ClearedBranchFibers
+import RepresentationTheory.Theta.Geometric.ComponentFormFaithfulness
 
 /-! # Branch Trace Models -/
 

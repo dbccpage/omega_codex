@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongPrimeContext
-import number_theory.cubic_moment.estimates.LongPrimeContext
-import number_theory.cubic_moment.estimates.GeometricPrimeIntervals
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeContext
+import NumberTheory.CubicMoment.Estimates.LongPrimeContext
+import NumberTheory.CubicMoment.Estimates.GeometricPrimeIntervals
 
 namespace OAI
 

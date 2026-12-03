@@ -3,11 +3,11 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Data.Prod.Lex
 import Mathlib.Algebra.Ring.Parity
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.Batcher
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.lookup.Scan
-import linear_algebra.matrix_exponent.control.Named
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Batcher
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Lookup.Scan
+import LinearAlgebra.MatrixExponent.Control.Named
 
 section
 /-!

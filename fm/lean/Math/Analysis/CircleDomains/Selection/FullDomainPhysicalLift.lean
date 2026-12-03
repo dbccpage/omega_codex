@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.DomainPhysicalOccupation
-import analysis.circle_domains.probability.PhysicalOccupationPushforward
+import Analysis.CircleDomains.Probability.DomainPhysicalOccupation
+import Analysis.CircleDomains.Probability.PhysicalOccupationPushforward
 
 namespace OAI
 

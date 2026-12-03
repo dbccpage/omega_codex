@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialConstantComponent
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialConstantComponent
 import Mathlib.RingTheory.Finiteness.Nakayama
 
 /-! # Graded Nakayama -/

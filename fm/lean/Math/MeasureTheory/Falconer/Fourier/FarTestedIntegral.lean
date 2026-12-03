@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.JetStateFarSupport
-import measure_theory.falconer.estimates.FourPointPartition
-import measure_theory.falconer.geometry.FarNormalization
+import MeasureTheory.Falconer.Fourier.JetStateFarSupport
+import MeasureTheory.Falconer.Estimates.FourPointPartition
+import MeasureTheory.Falconer.Geometry.FarNormalization
 
 namespace OAI
 

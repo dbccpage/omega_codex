@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 /-!

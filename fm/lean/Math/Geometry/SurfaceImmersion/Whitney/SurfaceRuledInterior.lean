@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.CoordinateModelGerm
-import geometry.surface_immersion.whitney.SupportedRuledInterior
-import geometry.surface_immersion.atlas.IntervalInteriorCutoff
+import Geometry.SurfaceImmersion.Correction.CoordinateModelGerm
+import Geometry.SurfaceImmersion.Whitney.SupportedRuledInterior
+import Geometry.SurfaceImmersion.Atlas.IntervalInteriorCutoff
 
 namespace OAI
 

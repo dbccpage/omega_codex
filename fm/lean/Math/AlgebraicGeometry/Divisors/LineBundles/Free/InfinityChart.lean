@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveInfinityChart
-import algebraic_geometry.divisors.line_bundles.projective.ModuleLocalBasis
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Localization
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveInfinityChart
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ModuleLocalBasis
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Localization
 import Mathlib.RingTheory.Localization.Module
 
 /-! # Infinity Chart -/

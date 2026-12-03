@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RegularizedPrecomposition
-import topology.coarse_assembly.RegularizedRipsFamily
-import topology.coarse_assembly.ControlledRipsCoarsening
+import Topology.CoarseAssembly.RegularizedPrecomposition
+import Topology.CoarseAssembly.RegularizedRipsFamily
+import Topology.CoarseAssembly.ControlledRipsCoarsening
 
 namespace OAI
 

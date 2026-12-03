@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarScheduledOriginal
-import computability.border_vnp.DiagonalOriginalReportParameters
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarScheduledOriginal
+import Computability.BorderVNP.DiagonalOriginalReportParameters
 
 /-! # Original source descriptions on the selected frame's actual delivery -/
 

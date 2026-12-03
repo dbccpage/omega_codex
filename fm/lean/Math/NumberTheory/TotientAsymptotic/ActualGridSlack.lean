@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.SurvivingSlack
-import number_theory.totient_asymptotic.GoodSlackBudget
-import number_theory.totient_asymptotic.ComparisonExponentSaving
+import NumberTheory.TotientAsymptotic.SurvivingSlack
+import NumberTheory.TotientAsymptotic.GoodSlackBudget
+import NumberTheory.TotientAsymptotic.ComparisonExponentSaving
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedModularGeneralDetectorSamplingBounds
+import Combinatorics.Progressions.Sampling.PreparedModularGeneralDetectorSamplingBounds
 
 namespace OAI
 

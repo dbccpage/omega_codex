@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLargeTupleTripleTransition
-import number_theory.cubic_moment.estimates.TripleKernelScale
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleTripleTransition
+import NumberTheory.CubicMoment.Estimates.TripleKernelScale
 
 namespace OAI
 

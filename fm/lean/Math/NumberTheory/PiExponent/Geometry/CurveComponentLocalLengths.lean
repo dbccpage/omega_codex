@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveLocalAssociativity
-import number_theory.pi_exponent.geometry.CurveLocalMultiplicity
+import NumberTheory.PiExponent.Geometry.CurveLocalAssociativity
+import NumberTheory.PiExponent.Geometry.CurveLocalMultiplicity
 
 namespace OAI
 

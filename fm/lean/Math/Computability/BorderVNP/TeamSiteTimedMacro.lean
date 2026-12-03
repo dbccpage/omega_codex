@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateTimeoutReplay
-import computability.border_vnp.TeamSitePrivate
+import Computability.BorderVNP.TeamPrivateTimeoutReplay
+import Computability.BorderVNP.TeamSitePrivate
 
 /-! # Timed private macro calls on the physically gathered RAM words -/
 

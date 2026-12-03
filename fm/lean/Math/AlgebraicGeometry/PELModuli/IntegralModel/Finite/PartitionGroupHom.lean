@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.PartitionBaseMaps
-import algebraic_geometry.pel_moduli.integral_model.group.HomEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.PartitionBaseMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.HomEquations
 
 /-! # Partition Group Hom -/
 

@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.TracialExtendedTrace
+import Analysis.Pureness.Comparison.TracialExtendedTrace
 
 namespace OAI
 noncomputable section

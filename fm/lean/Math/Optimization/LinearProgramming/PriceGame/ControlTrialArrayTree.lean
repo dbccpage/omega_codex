@@ -1,9 +1,9 @@
-import optimization.linear_programming.price_game.ControlTrialWeightWire
-import optimization.linear_programming.price_game.TrialRecursiveWeightBounds
-import optimization.linear_programming.price_game.TrialWireBound
-import optimization.linear_programming.price_game.TrialCachedGrid
-import optimization.linear_programming.price_game.ControlTrialPrepare
-import optimization.linear_programming.price_game.ControlTrialScan
+import Optimization.LinearProgramming.PriceGame.ControlTrialWeightWire
+import Optimization.LinearProgramming.PriceGame.TrialRecursiveWeightBounds
+import Optimization.LinearProgramming.PriceGame.TrialWireBound
+import Optimization.LinearProgramming.PriceGame.TrialCachedGrid
+import Optimization.LinearProgramming.PriceGame.ControlTrialPrepare
+import Optimization.LinearProgramming.PriceGame.ControlTrialScan
 
 namespace OAI
 namespace Optimization

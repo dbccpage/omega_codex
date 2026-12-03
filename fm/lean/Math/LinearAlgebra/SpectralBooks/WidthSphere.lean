@@ -1,4 +1,4 @@
-import analysis.affine_bernstein.SphereIsometry
+import Analysis.AffineBernstein.SphereIsometry
 
 /-! # Surface measure in the flat diagonal law
 

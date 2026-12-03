@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
-import algebraic_geometry.abelian_scheme.tate_comparison.LatticeTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
+import AlgebraicGeometry.AbelianScheme.TateComparison.LatticeTransport
 
 /-! # Relative Position Transport -/
 

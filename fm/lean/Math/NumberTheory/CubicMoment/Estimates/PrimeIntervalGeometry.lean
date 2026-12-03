@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeStoppingSplit
+import NumberTheory.CubicMoment.Estimates.PrimeStoppingSplit
 
 namespace OAI
 

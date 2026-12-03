@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalOppositeSheaf
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicSheafAnnihilatorPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalOppositeSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicSheafAnnihilatorPoints
 
 /-! # Canonical Chosen Annihilator Points -/
 

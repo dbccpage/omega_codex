@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ModelDerivative
-import representation_theory.theta.geometric.VectorPeriodDualPoints
-import representation_theory.theta.geometric.dual.FamilyTranslationPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ModelDerivative
+import RepresentationTheory.Theta.Geometric.VectorPeriodDualPoints
+import RepresentationTheory.Theta.Geometric.Dual.FamilyTranslationPoints
 
 /-! # Infinitesimal Period -/
 

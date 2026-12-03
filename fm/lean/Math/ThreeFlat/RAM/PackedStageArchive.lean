@@ -1,5 +1,5 @@
-import three_flat.ram.PackWordBoot
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.PackWordBoot
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Native unpacking of the common histogram and static compressor archives

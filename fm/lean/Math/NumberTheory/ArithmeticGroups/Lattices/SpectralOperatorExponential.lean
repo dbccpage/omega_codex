@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.BasisSpectralOperator
-import number_theory.arithmetic_groups.lattices.ContinuousOperatorExponentialDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.BasisSpectralOperator
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousOperatorExponentialDeterminant
 import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 
 /-! # Spectral Operator Exponential -/

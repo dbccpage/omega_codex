@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.MomentSuperlevel
+import Analysis.LipschitzHilbert.Estimates.MomentSuperlevel
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 namespace OAI

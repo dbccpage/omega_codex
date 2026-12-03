@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Parity
+import InformationTheory.QuantumCircuit.Parity
 
 namespace OAI
 

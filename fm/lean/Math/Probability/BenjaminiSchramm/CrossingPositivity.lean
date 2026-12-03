@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CrossingExponent
+import Probability.BenjaminiSchramm.CrossingExponent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousFilteredImage
-import algebraic_geometry.sheaf_cohomology.projective.FilteredModuleFg
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousFilteredImage
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredModuleFg
 
 /-! # Homogeneous Generator Image -/
 

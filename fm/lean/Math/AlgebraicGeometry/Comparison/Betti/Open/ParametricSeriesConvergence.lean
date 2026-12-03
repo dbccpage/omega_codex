@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.open.CorrectedParametricJetBounds
+import AlgebraicGeometry.Comparison.Betti.Open.CorrectedParametricJetBounds
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 
 /-! # Parametric Series Convergence -/

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchProfileRAM
+import Hierarchy.DescentPackedMatchProfileRAM
 
 namespace OAI
 /-! # Prefixing packed survivor counts and issuing the globally dense profile tape -/

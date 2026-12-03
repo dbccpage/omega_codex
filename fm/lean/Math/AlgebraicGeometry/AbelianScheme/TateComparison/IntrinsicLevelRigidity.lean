@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicPositiveQuadratic
-import algebraic_geometry.abelian_scheme.tate_comparison.PositiveLatticeRigidity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LevelStabilizers
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicPositiveQuadratic
+import AlgebraicGeometry.AbelianScheme.TateComparison.PositiveLatticeRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LevelStabilizers
 
 /-! # Intrinsic Level Rigidity -/
 

@@ -1,5 +1,5 @@
-import hierarchy.GridDiagonal
-import hierarchy.PointwiseCollapse
+import Hierarchy.GridDiagonal
+import Hierarchy.PointwiseCollapse
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.CubeClass
-import representation_theory.theta.geometric.intrinsic.CubeComposition
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubeClass
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubeComposition
 
 /-! # Class Pullback -/
 

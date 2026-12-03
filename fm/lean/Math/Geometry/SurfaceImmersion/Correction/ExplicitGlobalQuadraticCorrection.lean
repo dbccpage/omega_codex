@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CardinalityQuadraticCancellation
-import geometry.surface_immersion.geometry.ExplicitQuadraticSolverInput
-import geometry.surface_immersion.geometry.QuadraticInputBudgets
+import Geometry.SurfaceImmersion.Geometry.CardinalityQuadraticCancellation
+import Geometry.SurfaceImmersion.Geometry.ExplicitQuadraticSolverInput
+import Geometry.SurfaceImmersion.Geometry.QuadraticInputBudgets
 
 namespace OAI
 

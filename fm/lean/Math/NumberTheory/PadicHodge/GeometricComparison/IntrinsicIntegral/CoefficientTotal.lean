@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalOne
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalOne
 
 /-! # Coefficient Total -/
 

@@ -1,5 +1,5 @@
-import geometry.bundle_tests.Multiplicities
-import geometry.complex_bundle.ProjectionBundle
+import Geometry.BundleTests.Multiplicities
+import Geometry.ComplexBundle.ProjectionBundle
 import Mathlib.Topology.VectorBundle.Constructions
 
 namespace OAI

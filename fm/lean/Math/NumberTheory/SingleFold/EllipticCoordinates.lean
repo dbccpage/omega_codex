@@ -1,4 +1,4 @@
-import number_theory.single_fold.RationalCodes
+import NumberTheory.SingleFold.RationalCodes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalCorrectedFamily
-import number_theory.ostmann.arithmetic.HistoryBulkPatternIntegralReplacementBackground
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalCorrectedFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPatternIntegralReplacementBackground
 
 namespace OAI
 

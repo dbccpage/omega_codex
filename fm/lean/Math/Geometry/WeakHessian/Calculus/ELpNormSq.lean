@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.L2GradientGraph
-import geometry.weak_hessian.local_bounds.SlopeApprox
+import Geometry.WeakHessian.Sobolev.L2GradientGraph
+import Geometry.WeakHessian.LocalBounds.SlopeApprox
 
 namespace OAI
 

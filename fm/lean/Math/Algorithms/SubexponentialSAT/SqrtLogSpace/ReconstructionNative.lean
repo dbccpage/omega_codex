@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.ReconstructionSpace
-import algorithms.subexponential_sat.sqrt_log.LeafProgramCountCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ReconstructionSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramCountCorrect
 
 /-! One concrete lower-workspace recovery tail: native Hermite reconstruction,
 canonical complete binary readback, and paid cache reclamation. All retained

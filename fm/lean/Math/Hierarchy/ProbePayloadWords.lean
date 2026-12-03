@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripScore
-import hierarchy.ProbeSortedPayload
+import Hierarchy.ProbeStripScore
+import Hierarchy.ProbeSortedPayload
 
 namespace OAI
 /-! # Resident discrepancy words for every original payload row -/

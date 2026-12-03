@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.BlockSearchBounds
-import algorithms.subexponential_sat.subexp.BlockSearchDimensionBounds
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
-import algorithms.subexponential_sat.subexp.BlockSearchPredicate
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchBounds
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchDimensionBounds
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPredicate
 
 namespace OAI.Algorithms
 

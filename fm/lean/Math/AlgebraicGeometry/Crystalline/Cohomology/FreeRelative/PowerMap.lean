@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.ScalarComparison
-import algebraic_geometry.crystalline.cohomology.free_relative.Universal
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.ScalarComparison
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Universal
 
 /-! # Power Map -/
 

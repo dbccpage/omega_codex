@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.IntegralHomologyCoefficients
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicTopology.Duality.Poincare.IntegralHomologyCoefficients
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 import Mathlib.Basic.Complex.Basic
 
 /-! # Relative Coefficients -/

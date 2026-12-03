@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.NormalizedOuterShell
-import measure_theory.falconer.recursion.ProfileBlockRefinement
+import MeasureTheory.Falconer.Shells.NormalizedOuterShell
+import MeasureTheory.Falconer.Recursion.ProfileBlockRefinement
 
 namespace OAI
 

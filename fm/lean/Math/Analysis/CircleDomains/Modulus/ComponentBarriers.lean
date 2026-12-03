@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ComponentControl
-import analysis.circle_domains.modulus.BarrierCollapse
+import Analysis.CircleDomains.Topology.ComponentControl
+import Analysis.CircleDomains.Modulus.BarrierCollapse
 
 namespace OAI
 

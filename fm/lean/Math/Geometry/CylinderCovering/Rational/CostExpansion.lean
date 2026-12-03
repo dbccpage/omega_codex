@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.Taylor
+import Geometry.CylinderCovering.Angular.Taylor
 
 namespace OAI
 

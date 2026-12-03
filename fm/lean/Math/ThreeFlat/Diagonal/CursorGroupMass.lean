@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRegisterSpace
-import three_flat.diagonal.TickBucketChronology
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.TickBucketChronology
 
 namespace OAI
 /-! # Group mass of the clipped initial cursor lanes -/

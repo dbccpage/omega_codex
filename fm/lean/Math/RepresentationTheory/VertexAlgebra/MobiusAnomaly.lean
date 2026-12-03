@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.MobiusGeometry
+import RepresentationTheory.VertexAlgebra.MobiusGeometry
 
 namespace OAI
 

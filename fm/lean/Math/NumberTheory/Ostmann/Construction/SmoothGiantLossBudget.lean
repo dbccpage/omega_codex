@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SmoothLogCellProfile
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Construction.SmoothLogCellProfile
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

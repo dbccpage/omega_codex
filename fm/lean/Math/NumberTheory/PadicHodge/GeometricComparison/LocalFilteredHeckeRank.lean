@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.AlgebraicHeckeComparisons
-import number_theory.padic_hodge.geometric_comparison.ScalarTower
-import number_theory.padic_hodge.geometric_comparison.FilteredHeckeDimensionTransport
-import number_theory.padic_hodge.geometric_comparison.HeckeCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicHeckeComparisons
+import NumberTheory.PadicHodge.GeometricComparison.ScalarTower
+import NumberTheory.PadicHodge.GeometricComparison.FilteredHeckeDimensionTransport
+import NumberTheory.PadicHodge.GeometricComparison.HeckeCoefficient
 
 /-! # Local Filtered Hecke Rank -/
 

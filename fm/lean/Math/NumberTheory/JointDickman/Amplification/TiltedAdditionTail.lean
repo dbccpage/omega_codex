@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.RequiredSubsetTail
-import number_theory.joint_dickman.amplification.WeightedRemainderLaw
-import number_theory.joint_dickman.amplification.AuxiliaryOdds
-import number_theory.joint_dickman.amplification.PrefixOmissions
+import NumberTheory.JointDickman.Amplification.RequiredSubsetTail
+import NumberTheory.JointDickman.Amplification.WeightedRemainderLaw
+import NumberTheory.JointDickman.Amplification.AuxiliaryOdds
+import NumberTheory.JointDickman.Amplification.PrefixOmissions
 
 namespace OAI
 

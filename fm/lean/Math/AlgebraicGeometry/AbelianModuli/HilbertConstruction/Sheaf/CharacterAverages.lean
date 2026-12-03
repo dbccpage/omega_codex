@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SheafCoefficientAlgebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharacterAverageIdempotents
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.CharacterAverageSum
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SheafCoefficientAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharacterAverageIdempotents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.CharacterAverageSum
 
 /-! # Character Averages -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageEndpoint
-import hierarchy.ProbeStageRecordChoice
+import Hierarchy.ProbeStageEndpoint
+import Hierarchy.ProbeStageRecordChoice
 
 namespace OAI
 /-! # The three native output words and their two actual lookup charges -/

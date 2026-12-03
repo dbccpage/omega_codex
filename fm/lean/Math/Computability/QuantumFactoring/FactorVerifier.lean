@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.AKSBounds
-import computability.quantum_factoring.WordResize
-import computability.quantum_factoring.FactorEncoding
+import Computability.QuantumFactoring.AKSBounds
+import Computability.QuantumFactoring.WordResize
+import Computability.QuantumFactoring.FactorEncoding
 
 namespace OAI
 

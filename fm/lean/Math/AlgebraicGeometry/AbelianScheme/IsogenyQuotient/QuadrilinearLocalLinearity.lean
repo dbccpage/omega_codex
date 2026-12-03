@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearLocalHom
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearLocalHom
 
 /-! # Quadrilinear Local Linearity -/
 

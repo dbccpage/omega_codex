@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CoefficientNormalHomology
-import group_theory.polycyclic_recognition.finiteness.RationalHomologyDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.CoefficientNormalHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalHomologyDimension
 
 namespace OAI
 

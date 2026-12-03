@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.recorder_boxes.Boxes
-import computability.solenoidal_recorder.Rules
+import Geometry.RecorderBoxes.Boxes
+import Computability.SolenoidalRecorder.Rules
 
 namespace OAI
 

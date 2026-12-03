@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.WitnessWalk
+import Computability.MultitapeWeakETH.WitnessWalk
 
 /-! # Exact recognition of depth-first witness forests -/
 

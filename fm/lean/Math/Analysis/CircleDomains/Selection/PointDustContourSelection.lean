@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SubordinateDustCover
-import analysis.circle_domains.transfer.PointDustModels
-import analysis.circle_domains.topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Selection.SubordinateDustCover
+import Analysis.CircleDomains.Transfer.PointDustModels
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler.BaseRadialMeasure
+import Geometry.Kahler.BaseRadialMeasure
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.PrescribedSchemeDescentDenominator
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.DualRelation
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.FamilyExtension
-import algebraic_geometry.pel_moduli.integral_model.prescribed.DualQuotient
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.Pair
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.PrescribedSchemeDescentDenominator
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.DualRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.FamilyExtension
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.DualQuotient
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.Pair
 
 /-! # Abelian Pair -/
 

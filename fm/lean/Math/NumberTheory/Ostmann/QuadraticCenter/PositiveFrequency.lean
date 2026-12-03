@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PositiveFrequencyFinite
-import number_theory.ostmann.quadratic_center.PositiveFrequencyMoebius
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyFinite
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyMoebius
 
 namespace OAI
 

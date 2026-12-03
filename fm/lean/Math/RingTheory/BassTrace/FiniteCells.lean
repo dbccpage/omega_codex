@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.Coning
+import RingTheory.BassTrace.Coning
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ElectricConeBoundary
-import analysis.vlasov_maxwell.retarded.ReceiverQ
+import Analysis.VlasovMaxwell.Retarded.ElectricConeBoundary
+import Analysis.VlasovMaxwell.Retarded.ReceiverQ
 
 namespace OAI
 

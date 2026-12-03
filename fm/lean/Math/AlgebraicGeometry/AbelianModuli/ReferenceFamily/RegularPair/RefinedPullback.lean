@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassPullback
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Refinement
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.AdditivePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Refinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.AdditivePullback
 
 /-! # Refined Pullback -/
 

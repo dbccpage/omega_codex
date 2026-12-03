@@ -1,8 +1,8 @@
-import probability.diluted_spin.CavityAllocatedMean
-import probability.diluted_spin.CavitySiteMean
-import probability.diluted_spin.CavityTrialIdentity
-import probability.diluted_spin.CountBridgeTools
-import probability.diluted_spin.FullRootIncrement
+import Probability.DilutedSpin.CavityAllocatedMean
+import Probability.DilutedSpin.CavitySiteMean
+import Probability.DilutedSpin.CavityTrialIdentity
+import Probability.DilutedSpin.CountBridgeTools
+import Probability.DilutedSpin.FullRootIncrement
 
 namespace OAI
 

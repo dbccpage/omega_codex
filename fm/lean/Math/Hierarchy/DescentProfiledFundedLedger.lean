@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledResetInvoice
-import hierarchy.DescentRegisteredCalendarPurchase
+import Hierarchy.DescentProfiledResetInvoice
+import Hierarchy.DescentRegisteredCalendarPurchase
 
 namespace OAI
 /-! Charge the complete original compiler dates to the uniform public purchase. -/

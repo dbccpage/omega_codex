@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.field.Compatibility
-import algebraic_geometry.picard.poincare_bundle.CartierTorsionRepresentative
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.Field.Compatibility
+import AlgebraicGeometry.Picard.PoincareBundle.CartierTorsionRepresentative
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
 
 /-! # Torsion Character Point -/
 

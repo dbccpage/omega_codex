@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarMetricRealization
-import geometry.relativity.cks.AreaCuts
+import Geometry.Relativity.CKS.CollarMetricRealization
+import Geometry.Relativity.CKS.AreaCuts
 
 namespace OAI
 

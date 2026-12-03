@@ -1,6 +1,6 @@
-import geometry.rcd.transport.DimensionalCutoff
-import geometry.rcd.sobolev.DimensionalCutoffLimit
-import geometry.rcd.sobolev.RealCutoffConvergence
+import Geometry.RCD.Transport.DimensionalCutoff
+import Geometry.RCD.Sobolev.DimensionalCutoffLimit
+import Geometry.RCD.Sobolev.RealCutoffConvergence
 
 namespace OAI
 

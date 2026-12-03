@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitCompletion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitCompletion
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Rational Split Completion -/

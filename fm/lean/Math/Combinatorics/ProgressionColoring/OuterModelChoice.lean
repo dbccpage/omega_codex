@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.OuterChoiceDefinitions
-import combinatorics.progression_coloring.ConstructionWordFamily
-import combinatorics.progression_coloring.EligibleOuterColoring
-import combinatorics.progression_coloring.OuterBudget
+import Combinatorics.ProgressionColoring.OuterChoiceDefinitions
+import Combinatorics.ProgressionColoring.ConstructionWordFamily
+import Combinatorics.ProgressionColoring.EligibleOuterColoring
+import Combinatorics.ProgressionColoring.OuterBudget
 
 namespace OAI
 

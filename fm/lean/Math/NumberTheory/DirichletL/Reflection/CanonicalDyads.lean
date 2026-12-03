@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CanonicalEnergy
-import number_theory.dirichlet_l.reflection.DyadCompletionEnergy
+import NumberTheory.DirichletL.Reflection.CanonicalEnergy
+import NumberTheory.DirichletL.Reflection.DyadCompletionEnergy
 
 namespace OAI
 

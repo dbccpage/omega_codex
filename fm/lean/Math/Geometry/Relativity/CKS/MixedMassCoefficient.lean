@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CKSMassCoefficient
-import geometry.relativity.cks.MixedMatrixJets
-import geometry.relativity.cks.MixedJetPolynomial
+import Geometry.Relativity.CKS.CKSMassCoefficient
+import Geometry.Relativity.CKS.MixedMatrixJets
+import Geometry.Relativity.CKS.MixedJetPolynomial
 
 namespace OAI
 

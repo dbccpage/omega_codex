@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.RationalTorusFaithful
-import combinatorics.chromatic.graded_algebra.NonpRegradeFaithful
+import Combinatorics.Chromatic.QuantumTorus.RationalTorusFaithful
+import Combinatorics.Chromatic.GradedAlgebra.NonpRegradeFaithful
 
 namespace OAI
 

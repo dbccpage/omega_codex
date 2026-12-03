@@ -1,7 +1,7 @@
-import computability.vpvnp.PermanentWeighted
-import computability.vpvnp.ExactOneFamily
-import computability.vpvnp.CompletePolynomials
-import computability.vpvnp.CompleteFieldDescent
+import Computability.VPVNP.PermanentWeighted
+import Computability.VPVNP.ExactOneFamily
+import Computability.VPVNP.CompletePolynomials
+import Computability.VPVNP.CompleteFieldDescent
 
 /-!
 # Permanent hardness and the transfer in Corollary 1.2

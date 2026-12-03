@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.TensorExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberScalar
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Extension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.TensorExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberScalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Extension
 import Mathlib.Algebra.Category.ModuleCat.Descent
 
 /-! # Fiber Residue Model Exactness -/

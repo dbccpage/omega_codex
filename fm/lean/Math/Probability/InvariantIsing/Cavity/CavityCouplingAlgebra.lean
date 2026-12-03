@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySpecialBlocks
-import probability.invariant_ising.cavity.CavityMeasurableComplement
-import probability.invariant_ising.cavity.CavityFrameRotation
+import Probability.InvariantIsing.Cavity.CavitySpecialBlocks
+import Probability.InvariantIsing.Cavity.CavityMeasurableComplement
+import Probability.InvariantIsing.Cavity.CavityFrameRotation
 
 namespace OAI
 

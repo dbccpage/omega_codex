@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.AxisInput
+import MathematicalPhysics.Boltzmann.Branching.AxisInput
 
 namespace OAI
 

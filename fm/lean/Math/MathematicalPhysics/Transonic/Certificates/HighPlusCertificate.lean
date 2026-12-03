@@ -1,7 +1,7 @@
 import Mathlib.Tactic.IntervalCases
-import mathematical_physics.transonic.certificates.FixedHighJet
-import mathematical_physics.transonic.certificates.FixedHighPlusBarrier
-import mathematical_physics.transonic.certificates.FixedHighPlusPositive
+import MathematicalPhysics.Transonic.Certificates.FixedHighJet
+import MathematicalPhysics.Transonic.Certificates.FixedHighPlusBarrier
+import MathematicalPhysics.Transonic.Certificates.FixedHighPlusPositive
 
 namespace OAI
 

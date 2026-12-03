@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.Printer
-import computability.max_cut.estimates.Anchor
+import Computability.MaxCut.Machines.Printer
+import Computability.MaxCut.Estimates.Anchor
 
 namespace OAI
 

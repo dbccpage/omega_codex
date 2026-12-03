@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.Variance
-import probability.critical_percolation.product_measure.TailProduct
+import Probability.CriticalPercolation.ProductMeasure.Variance
+import Probability.CriticalPercolation.ProductMeasure.TailProduct
 
 namespace OAI
 

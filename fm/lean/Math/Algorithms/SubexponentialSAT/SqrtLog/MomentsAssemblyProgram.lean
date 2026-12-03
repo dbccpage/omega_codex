@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyProgramModel
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramWeightedCore
-import algorithms.subexponential_sat.sqrt_log.MomentsProjectionProgramBridge
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyProgramModel
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramWeightedCore
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProjectionProgramBridge
 
 namespace OAI.Algorithms
 

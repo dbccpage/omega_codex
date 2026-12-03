@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.SubsolutionUnitMean
-import geometry.rcd.metric.RescaledBallVolume
-import geometry.rcd.sobolev.GeometricMeanBootstrap
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Sobolev.SubsolutionUnitMean
+import Geometry.RCD.Metric.RescaledBallVolume
+import Geometry.RCD.Sobolev.GeometricMeanBootstrap
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

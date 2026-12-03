@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.OuterDyadicSum
-import number_theory.cubic_moment.estimates.OuterPoissonAnnulus
+import NumberTheory.CubicMoment.Estimates.OuterDyadicSum
+import NumberTheory.CubicMoment.Estimates.OuterPoissonAnnulus
 
 namespace OAI
 

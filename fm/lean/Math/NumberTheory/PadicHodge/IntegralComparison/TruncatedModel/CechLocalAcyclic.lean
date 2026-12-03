@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechLocal
-import number_theory.padic_hodge.integral_comparison.truncated_model.SubchartResolution
-import number_theory.padic_hodge.integral_comparison.acyclic.ToInjectiveQuasiIso
-import number_theory.padic_hodge.integral_comparison.QuasiIsoFunctorIso
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechLocal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SubchartResolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ToInjectiveQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.QuasiIsoFunctorIso
 
 /-! # Cech Local Acyclic -/
 

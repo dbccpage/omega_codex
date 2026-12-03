@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPrimeTariff
-import hierarchy.DescentResetSelectedAtlasTraffic
+import Hierarchy.DescentResetPrimeTariff
+import Hierarchy.DescentResetSelectedAtlasTraffic
 
 namespace OAI
 /-! The selected input pointers are exactly the readdressed previous venue

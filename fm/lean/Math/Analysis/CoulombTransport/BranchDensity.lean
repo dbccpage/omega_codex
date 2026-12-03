@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.DisjointSquares
-import analysis.coulomb_transport.BranchCoupling
+import Analysis.CoulombTransport.DisjointSquares
+import Analysis.CoulombTransport.BranchCoupling
 
 namespace OAI
 

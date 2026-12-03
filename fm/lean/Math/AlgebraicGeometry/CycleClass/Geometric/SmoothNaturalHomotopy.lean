@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SmoothSimplexModels
-import algebraic_geometry.cycle_class.geometric.SmoothSimplexFillings
+import AlgebraicGeometry.CycleClass.Geometric.SmoothSimplexModels
+import AlgebraicGeometry.CycleClass.Geometric.SmoothSimplexFillings
 import Mathlib.Algebra.Homology.Homotopy
 
 /-! # Smooth Natural Homotopy -/

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.FiniteWeightCofactorWindow
+import NumberTheory.JointDickman.Counting.FiniteWeightCofactorWindow
 
 namespace OAI
 

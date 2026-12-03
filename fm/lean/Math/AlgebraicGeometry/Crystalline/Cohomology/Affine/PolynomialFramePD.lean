@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialFrameDerivatives
-import algebraic_geometry.crystalline.cohomology.SurjectivePD
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialFrameDerivatives
+import AlgebraicGeometry.Crystalline.Cohomology.SurjectivePD
 
 /-! # Polynomial Frame PD -/
 

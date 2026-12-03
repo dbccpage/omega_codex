@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.BackwardScore
-import probability.perceptron.variational.FieldRounding
+import Probability.Perceptron.Variational.BackwardScore
+import Probability.Perceptron.Variational.FieldRounding
 
 namespace OAI
 

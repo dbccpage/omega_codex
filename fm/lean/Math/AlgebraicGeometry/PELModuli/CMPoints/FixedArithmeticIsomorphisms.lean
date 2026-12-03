@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.GenericProjectionMaps
+import AlgebraicGeometry.PELModuli.CMPoints.GenericProjectionMaps
 
 /-! # Fixed Arithmetic Isomorphisms -/
 

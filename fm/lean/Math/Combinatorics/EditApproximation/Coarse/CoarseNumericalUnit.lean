@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseRootWork
-import combinatorics.edit_approximation.geometry.HeightPowerWork
+import Combinatorics.EditApproximation.Coarse.CoarseRootWork
+import Combinatorics.EditApproximation.Geometry.HeightPowerWork
 
 namespace OAI
 

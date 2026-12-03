@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RootOverlaps
+import NumberTheory.PrimePackets.RootOverlaps
 
 namespace OAI
 

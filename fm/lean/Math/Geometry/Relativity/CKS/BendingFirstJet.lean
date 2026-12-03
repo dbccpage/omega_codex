@@ -1,4 +1,4 @@
-import geometry.relativity.cks.BendingDerivative
+import Geometry.Relativity.CKS.BendingDerivative
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianQuadraticSupComparison
-import probability.sk_gap.localization.DiagonalSqrt
-import probability.sk_gap.gaussian.GaussianQuadratic
+import Probability.SKGap.Gaussian.GaussianQuadraticSupComparison
+import Probability.SKGap.Localization.DiagonalSqrt
+import Probability.SKGap.Gaussian.GaussianQuadratic
 
 namespace OAI
 

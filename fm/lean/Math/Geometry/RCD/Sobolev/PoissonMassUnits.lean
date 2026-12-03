@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonDefectBudget
+import Geometry.RCD.Sobolev.PoissonDefectBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedLimitValueBound
+import Geometry.RCD.Metric.PointedLimitValueBound
 
 namespace OAI
 

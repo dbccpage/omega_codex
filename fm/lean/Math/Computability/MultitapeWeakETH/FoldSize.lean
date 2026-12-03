@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.RetainedSupply
+import Computability.MultitapeWeakETH.RetainedSupply
 
 /-! # Fixed fold ratio and the positive entropy margin -/
 

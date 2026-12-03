@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.BallNatural
-import representation_theory.theta.adelic.AnnihilatorFrame
+import RepresentationTheory.Theta.Adelic.BallNatural
+import RepresentationTheory.Theta.Adelic.AnnihilatorFrame
 
 /-! # Ball Frame Positivity -/
 

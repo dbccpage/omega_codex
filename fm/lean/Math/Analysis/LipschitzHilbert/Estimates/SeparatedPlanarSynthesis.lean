@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PlanarFixedScaleEnergy
-import analysis.lipschitz_hilbert.estimates.PlanarSeparatedEnergy
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarizationSpectrum
+import Analysis.LipschitzHilbert.Estimates.PlanarFixedScaleEnergy
+import Analysis.LipschitzHilbert.Estimates.PlanarSeparatedEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarizationSpectrum
 
 namespace OAI
 

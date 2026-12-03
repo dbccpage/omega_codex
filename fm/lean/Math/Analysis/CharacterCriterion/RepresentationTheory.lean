@@ -1,4 +1,4 @@
-import analysis.character_criterion.BalancedLimit
+import Analysis.CharacterCriterion.BalancedLimit
 
 namespace OAI
 

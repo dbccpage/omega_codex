@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SurjectiveLocalRingMap
-import algebraic_geometry.cycle_class.thom.LocalizedModuleLength
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveLocalRingMap
+import AlgebraicGeometry.CycleClass.Thom.LocalizedModuleLength
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Surjective Local Length -/

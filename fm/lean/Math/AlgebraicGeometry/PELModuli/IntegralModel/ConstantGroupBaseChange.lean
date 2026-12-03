@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ConstantBaseChange
-import algebraic_geometry.pel_moduli.integral_model.group.PointsBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstantBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.PointsBaseChange
 
 /-! # Constant Group Base Change -/
 

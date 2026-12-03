@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTerminalSlabRead
-import hierarchy.TaggedWireAlignedEmitter
+import Hierarchy.TaggedWireTerminalSlabRead
+import Hierarchy.TaggedWireAlignedEmitter
 
 namespace OAI
 /-! # Reading a paid barrel pin from the actual original group and slot registers -/

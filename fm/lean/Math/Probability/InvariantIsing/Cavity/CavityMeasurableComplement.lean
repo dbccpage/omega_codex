@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCompletion
-import probability.invariant_ising.cavity.CavityComplement
-import probability.invariant_ising.cavity.CavityFrameMeasurable
+import Probability.InvariantIsing.Cavity.CavityCompletion
+import Probability.InvariantIsing.Cavity.CavityComplement
+import Probability.InvariantIsing.Cavity.CavityFrameMeasurable
 
 namespace OAI
 

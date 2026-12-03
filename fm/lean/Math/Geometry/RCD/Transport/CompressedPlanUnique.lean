@@ -1,5 +1,5 @@
-import geometry.rcd.transport.CompressedInitialInverse
-import geometry.rcd.metric.InverseMeasureUnique
+import Geometry.RCD.Transport.CompressedInitialInverse
+import Geometry.RCD.Metric.InverseMeasureUnique
 
 namespace OAI
 

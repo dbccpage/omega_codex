@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DivisorEdgeEndpoints
+import NumberTheory.JointDickman.Arithmetic.DivisorEdgeEndpoints
 
 namespace OAI
 

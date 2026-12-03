@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusMorphism
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistPullbackLifts
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PowerCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusMorphism
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistPullbackLifts
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PowerCoordinates
 
 /-! # Frobenius Lifts -/
 

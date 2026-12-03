@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.LocalHermitianMatrix
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.SplitImage
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.LocalHermitianMatrix
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.SplitImage
 
 /-! # Local Split Image -/
 

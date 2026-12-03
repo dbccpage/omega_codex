@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.potentials.IntermediateGradient
+import Geometry.WeakMTW.Potentials.IntermediateGradient
 
 namespace OAI
 

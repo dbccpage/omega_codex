@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.PrimeHashCollision
-import combinatorics.low_space_subset_sum.counting.ProductHash
+import Combinatorics.LowSpaceSubsetSum.Counting.PrimeHashCollision
+import Combinatorics.LowSpaceSubsetSum.Counting.ProductHash
 
 namespace OAI
 

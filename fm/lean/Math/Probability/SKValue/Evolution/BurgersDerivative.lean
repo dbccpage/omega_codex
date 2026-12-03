@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.HeatKernelBound
-import probability.sk_value.evolution.EvolutionDifferentiation
+import Probability.SKValue.Evolution.HeatKernelBound
+import Probability.SKValue.Evolution.EvolutionDifferentiation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.GammaCoordinateForm
+import Geometry.RCD.Coordinates.GammaCoordinateForm
 
 namespace OAI
 

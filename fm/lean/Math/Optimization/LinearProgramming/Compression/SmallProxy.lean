@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyBounds
-import optimization.linear_programming.compression.AffineRAMInput
+import Optimization.LinearProgramming.Compression.ProxyBounds
+import Optimization.LinearProgramming.Compression.AffineRAMInput
 
 /-! In the all-small branch the sign is obtained from an integer dot product
 after clearing the common dyadic denominator. -/

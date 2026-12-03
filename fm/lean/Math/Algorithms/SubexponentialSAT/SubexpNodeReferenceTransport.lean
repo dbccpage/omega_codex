@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpConcreteSourceProvenance
-import algorithms.subexponential_sat.SubexpMainPhysicalLayoutFields
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpConcreteSourceProvenance
+import Algorithms.SubexponentialSAT.SubexpMainPhysicalLayoutFields
 
 namespace OAI.Algorithms
 

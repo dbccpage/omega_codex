@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.DefectCoboundary
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.PulledTangentDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.DefectCoboundary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.PulledTangentDifference
 
 /-! # Morphism Local Formula -/
 

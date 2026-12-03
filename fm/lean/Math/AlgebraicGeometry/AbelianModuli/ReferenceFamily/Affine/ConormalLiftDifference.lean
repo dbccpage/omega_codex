@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConormalLift
-import algebraic_geometry.abelian_moduli.reference_family.regular.CoefficientConormalLinearity
-import algebraic_geometry.abelian_moduli.reference_family.regular.ConormalCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConormalLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CoefficientConormalLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.ConormalCocycle
 
 /-! # Conormal Lift Difference -/
 

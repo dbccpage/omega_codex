@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.ManifoldOpenIntegration
+import AlgebraicTopology.DeRham.Comparison.ManifoldOpenIntegration
 
 /-! # Sheaf Integration -/
 

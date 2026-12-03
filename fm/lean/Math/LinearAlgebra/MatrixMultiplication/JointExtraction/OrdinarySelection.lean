@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CoarseHashing
-import linear_algebra.matrix_multiplication.joint_extraction.ExtractionRates
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CoarseHashing
+import LinearAlgebra.MatrixMultiplication.JointExtraction.ExtractionRates
 
 namespace OAI
 

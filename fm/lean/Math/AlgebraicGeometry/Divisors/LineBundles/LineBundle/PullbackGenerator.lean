@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.module.PullbackUnitSections
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalFrame
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.Module.PullbackUnitSections
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalCoefficient
 
 /-! # Pullback Generator -/
 

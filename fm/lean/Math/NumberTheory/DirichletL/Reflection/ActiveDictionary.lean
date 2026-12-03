@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.MarkedActiveSets
+import NumberTheory.DirichletL.Reflection.MarkedActiveSets
 
 namespace OAI
 

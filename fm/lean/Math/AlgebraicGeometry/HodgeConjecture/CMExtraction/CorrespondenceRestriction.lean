@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Correspondences
-import algebraic_geometry.pel_moduli.integral_model.GenericIdentities
+import AlgebraicGeometry.AbelianScheme.TateComparison.Correspondences
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericIdentities
 
 /-! # Correspondence Restriction -/
 

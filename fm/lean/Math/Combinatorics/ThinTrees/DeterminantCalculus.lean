@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Barrier
+import Combinatorics.ThinTrees.Barrier
 
 namespace OAI
 

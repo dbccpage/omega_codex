@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularVolumeNonpositive
-import geometry.rcd.metric.LowerCurvatureVolume
-import geometry.rcd.coordinates.HausdorffMeasureRegularity
+import Geometry.RCD.Coordinates.RegularVolumeNonpositive
+import Geometry.RCD.Metric.LowerCurvatureVolume
+import Geometry.RCD.Coordinates.HausdorffMeasureRegularity
 
 namespace OAI
 

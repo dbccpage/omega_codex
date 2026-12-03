@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNodeSchedule
-import computability.border_vnp.PackedFrozenSharedNode
-import computability.border_vnp.PackedFrozenSelectedMeasures
+import Computability.BorderVNP.PackedFrozenNodeSchedule
+import Computability.BorderVNP.PackedFrozenSharedNode
+import Computability.BorderVNP.PackedFrozenSelectedMeasures
 
 /-! # Gate budget for the complete tree of immutable command writers
 

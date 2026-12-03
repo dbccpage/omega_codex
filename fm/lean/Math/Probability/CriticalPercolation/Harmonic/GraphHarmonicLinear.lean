@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.growth.HomogeneousDimension
-import probability.critical_percolation.growth.HomogeneousPolynomialSpace
-import probability.critical_percolation.graph_geometry.FiniteActionAverage
-import probability.critical_percolation.harmonic.GraphHarmonicCompactness
-import probability.critical_percolation.harmonic.HarmonicFunctionSpace
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Growth.HomogeneousDimension
+import Probability.CriticalPercolation.Growth.HomogeneousPolynomialSpace
+import Probability.CriticalPercolation.GraphGeometry.FiniteActionAverage
+import Probability.CriticalPercolation.Harmonic.GraphHarmonicCompactness
+import Probability.CriticalPercolation.Harmonic.HarmonicFunctionSpace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleLifts
-import analysis.circle_domains.transfer.PeriodicFilling
+import Analysis.CircleDomains.Topology.CircleLifts
+import Analysis.CircleDomains.Transfer.PeriodicFilling
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Topology.Order.Monotone
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationRegularity
+import Analysis.CoulombRadii.Propagation.PropagationRegularity
 
 namespace OAI
 

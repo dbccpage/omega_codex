@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.calculus.Piecewise
-import geometry.cat0_fillings.calculus.ClosedLevel
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Calculus.Piecewise
+import Geometry.CAT0Fillings.Calculus.ClosedLevel
 
 namespace OAI
 

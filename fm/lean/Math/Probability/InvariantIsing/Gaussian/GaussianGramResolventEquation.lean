@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianLeaveOneColumn
+import Probability.InvariantIsing.Gaussian.GaussianLeaveOneColumn
 
 namespace OAI
 

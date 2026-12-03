@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteResidual
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.RationalSplitting
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.Sl
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteResidual
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.RationalSplitting
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.Sl
 
 /-! # Rational Residual -/
 

@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramEntryBank
-import algorithms.subexponential_sat.sqrt_log.LayoutFiberSumProgram
-import algorithms.subexponential_sat.sqrt_log.LayoutMatrixProgramCompatibility
-import algorithms.subexponential_sat.sqrt_log.BucketProgramPreprocessBounds
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramBoundsPrepare
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramFrame
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramEntryBank
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutFiberSumProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutMatrixProgramCompatibility
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramPreprocessBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramBoundsPrepare
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramFrame
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! The fixed head-loader table uses the actual integer entry program. Its
 physical matrix view follows LeafHeadSetupProgramHead/MatrixRun exactly, while

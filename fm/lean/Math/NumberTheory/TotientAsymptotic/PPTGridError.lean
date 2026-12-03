@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTTopSlack
-import number_theory.totient_asymptotic.ComparisonErrorBudget
+import NumberTheory.TotientAsymptotic.PPTTopSlack
+import NumberTheory.TotientAsymptotic.ComparisonErrorBudget
 
 namespace OAI
 

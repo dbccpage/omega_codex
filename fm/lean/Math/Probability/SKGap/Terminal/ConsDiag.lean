@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.Ordinary
+import Probability.SKGap.Stability.Ordinary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.gamma_passage.AnalyticEndgame
-import probability.gamma_passage.MeanNormSwap
+import Probability.GammaPassage.AnalyticEndgame
+import Probability.GammaPassage.MeanNormSwap
 
 namespace OAI
 

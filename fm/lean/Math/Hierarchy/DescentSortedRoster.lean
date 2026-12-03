@@ -1,6 +1,6 @@
-import hierarchy.DescentUniqueAperture
-import hierarchy.DescentApertureExpressions
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentUniqueAperture
+import Hierarchy.DescentApertureExpressions
+import Hierarchy.DescentPackedPorts
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.ValuationBirational
-import algebraic_geometry.intersection_theory.projection_formula.divisor.DivisorRestriction
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ValuationBirational
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ResidueDegree
 import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 
 /-! # Birational Stalk -/

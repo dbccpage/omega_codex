@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceQuestionKernelJoint
-import computability.perfect_completeness.sampling.WholeArrayHiddenLaw
+import Computability.PerfectCompleteness.Construction.SourceQuestionKernelJoint
+import Computability.PerfectCompleteness.Sampling.WholeArrayHiddenLaw
 
 namespace OAI
 

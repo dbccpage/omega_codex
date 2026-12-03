@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidatePlannerReturnTerm
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarCandidateSites
+import Computability.BorderVNP.DiagonalCandidatePlannerReturnTerm
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarCandidateSites
 
 /-! # The returned native candidate on the report planner’s cube -/
 

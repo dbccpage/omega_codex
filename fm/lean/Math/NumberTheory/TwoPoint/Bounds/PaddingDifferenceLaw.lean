@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingCharacteristic
-import number_theory.two_point.bounds.FiniteProbability
+import NumberTheory.TwoPoint.Bounds.PaddingCharacteristic
+import NumberTheory.TwoPoint.Bounds.FiniteProbability
 import Mathlib.Analysis.Complex.Trigonometric
 
 namespace OAI

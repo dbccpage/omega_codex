@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorInput
-import computability.near_square_root.ScheduleGeneratorROMPipeline
+import Computability.NearSquareRoot.ScheduleGeneratorInput
+import Computability.NearSquareRoot.ScheduleGeneratorROMPipeline
 
 /-!
 # Starting the generator and interpreter from an ordinary unary tape

@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.Augmentation
-import algebraic_topology.cohomology.singular.StalkExactness
-import algebraic_topology.cohomology.singular.SheafQuasiIso
+import AlgebraicTopology.Cohomology.Singular.Augmentation
+import AlgebraicTopology.Cohomology.Singular.StalkExactness
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.CategoryTheory.Sites.LeftExact
 import Mathlib.Topology.Sheaves.Sheafify

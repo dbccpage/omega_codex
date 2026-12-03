@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineSubdivisionDynamicRows
+import Computability.MaxCut.Machines.MachineSubdivisionDynamicRows
 
 namespace OAI
 

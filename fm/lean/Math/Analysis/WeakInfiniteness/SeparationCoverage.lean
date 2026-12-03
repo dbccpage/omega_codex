@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.PolarCFC
+import Analysis.WeakInfiniteness.PolarCFC
 
 namespace OAI
 

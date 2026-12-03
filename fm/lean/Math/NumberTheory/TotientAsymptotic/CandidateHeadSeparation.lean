@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TailProductBounds
-import number_theory.totient_asymptotic.HeadPrimeCount
+import NumberTheory.TotientAsymptotic.TailProductBounds
+import NumberTheory.TotientAsymptotic.HeadPrimeCount
 
 namespace OAI
 

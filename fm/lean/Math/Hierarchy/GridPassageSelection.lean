@@ -1,4 +1,4 @@
-import hierarchy.GridLensSites
+import Hierarchy.GridLensSites
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

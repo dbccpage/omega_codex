@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ParameterSum
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ParameterSum
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 
 /-! # Locally Constant Base Partition -/
 

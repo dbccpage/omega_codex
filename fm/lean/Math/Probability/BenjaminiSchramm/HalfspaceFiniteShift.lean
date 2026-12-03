@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CeilingDownCrudeProfile
+import Probability.BenjaminiSchramm.CeilingDownCrudeProfile
 
 namespace OAI
 

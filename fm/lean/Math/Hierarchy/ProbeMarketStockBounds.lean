@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCalendarStripSeen
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCalendarStripSeen
 
 namespace OAI
 /-! # The first, committed and chronological stock addresses of the native sampler -/

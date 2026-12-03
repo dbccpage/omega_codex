@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.banach.Composition
-import analysis.pde.dirichlet.HolderCompactness
+import Analysis.Normed.Function.Holder.Banach.Composition
+import Analysis.PDE.Dirichlet.HolderCompactness
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-! Quantitative endpoint bounds for the actual segment average of a smooth coefficient. -/

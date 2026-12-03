@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalGradientIntegrability
+import Analysis.CircleDomains.Sobolev.LocalGradientIntegrability
 
 namespace OAI
 

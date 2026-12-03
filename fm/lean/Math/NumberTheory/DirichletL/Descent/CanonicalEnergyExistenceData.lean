@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalRankEnergyMonotone
+import NumberTheory.DirichletL.Descent.CanonicalRankEnergyMonotone
 
 namespace OAI
 

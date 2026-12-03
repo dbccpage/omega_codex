@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Lie.Prod
-import combinatorics.progressions.estimates.QuotientInducedMark
-import combinatorics.progressions.linear.RealifiedTripleProjections
-import combinatorics.progressions.nilpotent.BCHUniformQuotientCharts
+import Combinatorics.Progressions.Estimates.QuotientInducedMark
+import Combinatorics.Progressions.Linear.RealifiedTripleProjections
+import Combinatorics.Progressions.Nilpotent.BCHUniformQuotientCharts
 
 namespace OAI
 

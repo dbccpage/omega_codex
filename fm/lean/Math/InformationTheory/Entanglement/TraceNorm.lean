@@ -1,5 +1,5 @@
-import information_theory.entanglement.MatrixPolar
-import information_theory.entanglement.SecretDefinitions
+import InformationTheory.Entanglement.MatrixPolar
+import InformationTheory.Entanglement.SecretDefinitions
 
 namespace OAI
 

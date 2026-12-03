@@ -1,5 +1,5 @@
-import probability.spanning_forest.FactorAssembly
-import probability.spanning_forest.SlopeReadout
+import Probability.SpanningForest.FactorAssembly
+import Probability.SpanningForest.SlopeReadout
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizationHomologySimilitude
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicPELHomology
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizationHomologySimilitude
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicPELHomology
 
 /-! # Polarization Period Similitude -/
 

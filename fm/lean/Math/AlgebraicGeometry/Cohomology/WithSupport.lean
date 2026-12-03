@@ -14,11 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.support.CohomologyFlasqueRestrict
-import algebraic_geometry.cohomology.AmbientInjectiveResolution
-import algebraic_geometry.cohomology.SupportedSingularModel
-import algebraic_geometry.cycle.TransportCohomologySheaf
-import algebra.homology.Notation
+import AlgebraicTopology.Support.CohomologyFlasqueRestrict
+import AlgebraicGeometry.Cohomology.AmbientInjectiveResolution
+import AlgebraicGeometry.Cohomology.SupportedSingularModel
+import AlgebraicGeometry.Cycle.TransportCohomologySheaf
+import Algebra.Homology.Notation
 
 /-! # With Support -/
 

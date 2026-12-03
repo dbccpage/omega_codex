@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.WeightedExchangeAlgebra
+import Analysis.CoulombRadii.FieldAnalysis.WeightedExchangeAlgebra
 
 namespace OAI
 

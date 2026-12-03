@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.PhaseConjugacy
+import Geometry.NearbyLagrangian.PhaseConjugacy
 
 namespace OAI
 

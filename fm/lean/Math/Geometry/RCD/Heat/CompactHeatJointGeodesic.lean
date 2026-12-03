@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatJointConcentration
-import geometry.rcd.heat.CompactHeatJointSlack
-import geometry.rcd.heat.CompactHeatDualSaturation
+import Geometry.RCD.Heat.CompactHeatJointConcentration
+import Geometry.RCD.Heat.CompactHeatJointSlack
+import Geometry.RCD.Heat.CompactHeatDualSaturation
 
 namespace OAI
 

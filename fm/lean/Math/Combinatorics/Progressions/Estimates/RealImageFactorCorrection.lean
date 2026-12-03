@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PetalComparisonTree
+import Combinatorics.Progressions.Estimates.PetalComparisonTree
 
 namespace OAI
 

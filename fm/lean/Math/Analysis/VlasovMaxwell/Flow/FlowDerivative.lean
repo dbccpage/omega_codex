@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.Variational
+import Analysis.VlasovMaxwell.Maxwell.Variational
 
 namespace OAI
 

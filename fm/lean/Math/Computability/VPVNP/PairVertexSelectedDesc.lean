@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSelectedPacketGeometry
-import computability.vpvnp.PairSelectedRowShape
-import computability.vpvnp.PairVertexSelectedControl
+import Computability.VPVNP.PairSelectedPacketGeometry
+import Computability.VPVNP.PairSelectedRowShape
+import Computability.VPVNP.PairVertexSelectedControl
 
 /-! # The common descendant count for all calls on a selected branch -/
 

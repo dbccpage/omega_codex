@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ExtendedDensityNorm
+import MeasureTheory.Falconer.Measures.ExtendedDensityNorm
 
 namespace OAI
 

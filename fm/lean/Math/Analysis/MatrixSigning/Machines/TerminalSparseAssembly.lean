@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.encoding.WireAppend
-import analysis.matrix_signing.optimization.TerminalWitnessTapes
+import Analysis.MatrixSigning.Encoding.WireAppend
+import Analysis.MatrixSigning.Optimization.TerminalWitnessTapes
 
 namespace OAI
 

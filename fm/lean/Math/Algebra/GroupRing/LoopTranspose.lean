@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.LoopTracks
+import Algebra.GroupRing.LoopTracks
 
 namespace OAI
 

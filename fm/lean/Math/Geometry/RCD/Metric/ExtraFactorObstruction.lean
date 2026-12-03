@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanDimensionGap
+import Geometry.RCD.Metric.EuclideanDimensionGap
 
 namespace OAI
 

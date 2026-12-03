@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moments.RadialSlopes
+import Geometry.BallPacking.Moments.RadialSlopes
 
 namespace OAI
 

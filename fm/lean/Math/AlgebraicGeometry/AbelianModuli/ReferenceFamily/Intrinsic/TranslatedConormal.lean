@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IdentityConormalLinear
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupPointSubtraction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IdentityConormalLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupPointSubtraction
 
 /-! # Translated Conormal -/
 

@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.PolicyEnergySteps
-import measure_theory.falconer.recursion.PolicyTerminal
-import measure_theory.falconer.recursion.DimensionalBranchBounds
-import measure_theory.falconer.recursion.WeightedBranchInduction
+import MeasureTheory.Falconer.Estimates.PolicyEnergySteps
+import MeasureTheory.Falconer.Recursion.PolicyTerminal
+import MeasureTheory.Falconer.Recursion.DimensionalBranchBounds
+import MeasureTheory.Falconer.Recursion.WeightedBranchInduction
 
 namespace OAI
 

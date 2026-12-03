@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ActualBandInverseBarrier
-import analysis.coulomb_ionization.radial_bounds.OwnProbabilityRareCapBarrier
+import Analysis.CoulombIonization.RadialBounds.ActualBandInverseBarrier
+import Analysis.CoulombIonization.RadialBounds.OwnProbabilityRareCapBarrier
 
 namespace OAI
 

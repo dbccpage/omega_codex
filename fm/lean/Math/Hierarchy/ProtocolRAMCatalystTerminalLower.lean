@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystArchivePrefix
-import hierarchy.ProtocolRAMCoreRouteDirectory
-import hierarchy.ProtocolRAMCatalystOwnerLedger
-import hierarchy.ProtocolRAMPaidWidthPrefixFrame
+import Hierarchy.ProtocolRAMCatalystArchivePrefix
+import Hierarchy.ProtocolRAMCoreRouteDirectory
+import Hierarchy.ProtocolRAMCatalystOwnerLedger
+import Hierarchy.ProtocolRAMPaidWidthPrefixFrame
 
 namespace OAI
 /-! # Reading earlier archive words after the reserve and route settlement -/

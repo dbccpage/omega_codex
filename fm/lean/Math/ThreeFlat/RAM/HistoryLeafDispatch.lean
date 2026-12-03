@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStaticArchive
-import three_flat.ram.StableCompactROMProgram
+import ThreeFlat.RAM.HistoryStaticArchive
+import ThreeFlat.RAM.StableCompactROMProgram
 
 namespace OAI
 /-! # The three numerical descriptor formats at selected leaves -/

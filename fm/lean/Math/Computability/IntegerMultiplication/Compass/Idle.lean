@@ -1,5 +1,5 @@
-import computability.integer_multiplication.compass.Screen
-import computability.integer_multiplication.olive.Market
+import Computability.IntegerMultiplication.Compass.Screen
+import Computability.IntegerMultiplication.Olive.Market
 
 namespace OAI
 namespace Computability

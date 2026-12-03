@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorShelfOperands
-import hierarchy.DescentExteriorLookup
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorShelfOperands
+import Hierarchy.DescentExteriorLookup
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # A cheap native row read and within-row permutation for each exterior chunk -/

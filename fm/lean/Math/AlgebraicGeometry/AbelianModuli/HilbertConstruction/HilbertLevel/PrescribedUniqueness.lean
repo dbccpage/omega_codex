@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.MarkedUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedLevelAmbientParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SectionEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.MarkedUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedLevelAmbientParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SectionEquations
 
 /-! # Prescribed Uniqueness -/
 

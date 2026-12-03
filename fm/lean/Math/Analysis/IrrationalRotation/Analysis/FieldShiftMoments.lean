@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.OperatorProperties
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.analysis.FieldPowerBounds
-import analysis.irrational_rotation.rotation.WeightedShiftPowers
-import analysis.irrational_rotation.spectral.QuasinilpotentSeries
+import Analysis.IrrationalRotation.Model.OperatorProperties
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Analysis.FieldPowerBounds
+import Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentSeries
 
 namespace OAI
 

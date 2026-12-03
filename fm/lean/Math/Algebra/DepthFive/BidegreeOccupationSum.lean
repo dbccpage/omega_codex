@@ -1,4 +1,4 @@
-import algebra.depth_five.ExponentCardinality
+import Algebra.DepthFive.ExponentCardinality
 
 namespace OAI
 

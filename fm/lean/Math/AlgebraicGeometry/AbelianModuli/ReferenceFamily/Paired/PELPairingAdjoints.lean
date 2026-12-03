@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotients
-import algebraic_geometry.abelian_moduli.reference_family.polarization.PairingCrossAdjoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PolarizationAdapter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.UnbundledPicardComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.PairingCrossAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.UnbundledPicardComparison
 
 /-! # PEL Pairing Adjoints -/
 

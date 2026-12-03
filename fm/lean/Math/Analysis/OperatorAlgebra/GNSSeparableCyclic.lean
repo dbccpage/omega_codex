@@ -1,4 +1,4 @@
-import analysis.operator_algebra.GNSCyclicRepresentation
+import Analysis.OperatorAlgebra.GNSCyclicRepresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.UniformizerSupport
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Purity
+import AlgebraicGeometry.CycleClass.Thom.Scheme.UniformizerSupport
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Purity
 
 /-! # Prime Neighborhood -/
 

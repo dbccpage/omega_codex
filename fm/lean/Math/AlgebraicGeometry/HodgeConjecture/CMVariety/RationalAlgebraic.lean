@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicBetti
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicBetti
 import Mathlib.RingTheory.Finiteness.Descent
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicForms
-import algebraic_topology.cohomology.singular.ContinuousFormulas
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicForms
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
 
 /-! # Rational Algebraic -/
 

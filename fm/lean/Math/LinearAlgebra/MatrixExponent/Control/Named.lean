@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.Batcher
-import linear_algebra.matrix_exponent.BitonicMerge
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.control.Address
-import linear_algebra.matrix_exponent.lookup.Scan
-import linear_algebra.matrix_exponent.network.Dense
-import linear_algebra.matrix_exponent.install.Weight
+import LinearAlgebra.MatrixExponent.Batcher
+import LinearAlgebra.MatrixExponent.BitonicMerge
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Control.Address
+import LinearAlgebra.MatrixExponent.Lookup.Scan
+import LinearAlgebra.MatrixExponent.Network.Dense
+import LinearAlgebra.MatrixExponent.Install.Weight
 
 section
 /-!

@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.AffineTimeMeasure
-import analysis.circle_domains.selection.AffineTagRestriction
-import analysis.circle_domains.modulus.PathLengthLocality
+import Analysis.CircleDomains.Probability.AffineTimeMeasure
+import Analysis.CircleDomains.Selection.AffineTagRestriction
+import Analysis.CircleDomains.Modulus.PathLengthLocality
 
 namespace OAI
 

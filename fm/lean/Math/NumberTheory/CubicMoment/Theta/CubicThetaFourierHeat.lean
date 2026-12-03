@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierConstant
-import number_theory.cubic_moment.estimates.GaussianDuality
-import number_theory.cubic_moment.estimates.RieszHeatKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierConstant
+import NumberTheory.CubicMoment.Estimates.GaussianDuality
+import NumberTheory.CubicMoment.Estimates.RieszHeatKernel
 
 namespace OAI
 

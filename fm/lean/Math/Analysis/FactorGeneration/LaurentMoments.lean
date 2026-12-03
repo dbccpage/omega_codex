@@ -1,5 +1,5 @@
-import analysis.factor_generation.HaarIndependence
-import analysis.factor_generation.Words
+import Analysis.FactorGeneration.HaarIndependence
+import Analysis.FactorGeneration.Words
 
 namespace OAI
 

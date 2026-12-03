@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointInteractionShells
+import Probability.SLE.Multipoint.MultipointInteractionShells
 
 namespace OAI
 

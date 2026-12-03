@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.CyclicRing
+import LinearAlgebra.CirculantHadamard.CyclicRing
 
 namespace OAI
 

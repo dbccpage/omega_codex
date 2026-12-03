@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TensorBoundary
-import algebraic_topology.cohomology.singular.ChainRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.TensorBoundary
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
 
 /-! # Disk Tensor Cycle -/
 

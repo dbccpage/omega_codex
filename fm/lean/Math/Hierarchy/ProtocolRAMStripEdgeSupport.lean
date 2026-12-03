@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripPorts
-import hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMCalendarStripPorts
+import Hierarchy.ProtocolRAMBoughtCatalogue
 
 namespace OAI
 /-! # A repair occurrence may refer only to core edges or its own originating purchase -/

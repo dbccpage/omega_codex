@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.Green
-import analysis.pde.green.CellCofactor
+import Analysis.PDE.Concentration.Lattice.Green
+import Analysis.PDE.Green.CellCofactor
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

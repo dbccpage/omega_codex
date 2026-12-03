@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
-import representation_theory.theta.geometric.AutomorphyBundleMetric
-import representation_theory.theta.geometric.holomorphic.AutomorphyBundle
-import representation_theory.theta.geometric.DoubleLatticeAutomorphy
-import representation_theory.theta.geometric.DoubleLatticeCosets
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
+import RepresentationTheory.Theta.Geometric.AutomorphyBundleMetric
+import RepresentationTheory.Theta.Geometric.Holomorphic.AutomorphyBundle
+import RepresentationTheory.Theta.Geometric.DoubleLatticeAutomorphy
+import RepresentationTheory.Theta.Geometric.DoubleLatticeCosets
 
 /-! # Polarization Factor -/
 

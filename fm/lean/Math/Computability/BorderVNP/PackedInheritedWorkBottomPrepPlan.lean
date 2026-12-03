@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkBottomPrepSeed
+import Computability.BorderVNP.PackedInheritedWorkBottomPrepSeed
 
 /-! # A public width initializer shared by all private wired witnesses -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleHistory
-import hierarchy.DescentLaneCover
+import Hierarchy.DescentBundleHistory
+import Hierarchy.DescentLaneCover
 
 namespace OAI
 /-! # Ordered bank and exceptional-gate scalar requests on whole payloads -/

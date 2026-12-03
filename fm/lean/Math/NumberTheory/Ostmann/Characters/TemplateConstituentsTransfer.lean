@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateConstituents
+import NumberTheory.Ostmann.Characters.TemplateConstituents
 
 namespace OAI
 

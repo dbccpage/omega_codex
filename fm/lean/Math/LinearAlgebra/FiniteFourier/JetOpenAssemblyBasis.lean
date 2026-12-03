@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.JetOpenAssemblyLift
-import linear_algebra.finite_fourier.JetOpenAssemblyScale
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyLift
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyScale
 
 /-! # The operand basis of a quadratic jet algebra
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.OpenTotal
-import number_theory.padic_hodge.integral_comparison.open.SectionCechIsomorphicResolution
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexPostcompose
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.OpenTotal
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionCechIsomorphicResolution
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexPostcompose
 
 /-! # Resolution Quasi Iso -/
 

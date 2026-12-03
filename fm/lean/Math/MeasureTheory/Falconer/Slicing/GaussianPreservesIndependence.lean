@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianSpanRows
+import MeasureTheory.Falconer.Slicing.GaussianSpanRows
 
 namespace OAI
 

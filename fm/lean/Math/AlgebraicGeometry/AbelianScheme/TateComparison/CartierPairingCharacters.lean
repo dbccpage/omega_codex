@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CartierEvaluationRefinement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.WeilPairing
+import AlgebraicGeometry.AbelianScheme.TateComparison.CartierEvaluationRefinement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.WeilPairing
 
 /-! # Cartier Pairing Characters -/
 

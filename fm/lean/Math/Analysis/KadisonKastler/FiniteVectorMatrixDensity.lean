@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteTraceTransfer
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonKastler.ConcreteTraceTransfer
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.plane_spectrum.ConditionalSpectrum
-import measure_theory.compact_factors.RelativeCenters
+import Analysis.PlaneSpectrum.ConditionalSpectrum
+import MeasureTheory.CompactFactors.RelativeCenters
 
 namespace OAI
 

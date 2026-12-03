@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedSlottedNetwork
-import computability.border_vnp.PackedHistoryDemandPublication
+import Computability.BorderVNP.DiagonalSignedSlottedNetwork
+import Computability.BorderVNP.PackedHistoryDemandPublication
 
 /-! # The actual signed demand publication and its slotted writer -/
 

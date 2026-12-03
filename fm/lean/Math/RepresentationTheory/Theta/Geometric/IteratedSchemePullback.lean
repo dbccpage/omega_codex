@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FormConstants
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormConstants
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Iterated Scheme Pullback -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
-import number_theory.padic_hodge.geometric_comparison.crystalline.CoefficientAdapter
-import number_theory.padic_hodge.geometric_comparison.SemilinearTensor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.CoefficientAdapter
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearTensor
 
 /-! # Crystalline Pullback Coordinates -/
 

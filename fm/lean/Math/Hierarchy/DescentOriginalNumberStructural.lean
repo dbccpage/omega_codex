@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalNumberVolume
+import Hierarchy.DescentOriginalNumberVolume
 
 namespace OAI
 /-! # A structural polynomial for the original donor and number sheets -/

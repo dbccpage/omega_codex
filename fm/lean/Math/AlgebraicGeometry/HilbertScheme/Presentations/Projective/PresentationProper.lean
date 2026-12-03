@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ConstructionProjectivePresentationComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ConstructionProjectivePresentationComparison
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Presentation Proper -/

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.TwoPowerRatioLimit
-import number_theory.ordinary_correlations.absolute_defect.MassPowerBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TwoPowerRatioLimit
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MassPowerBound
 
 namespace OAI
 

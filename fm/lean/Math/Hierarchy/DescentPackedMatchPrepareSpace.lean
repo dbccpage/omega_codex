@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchPrepareIssued
-import hierarchy.DescentPackedMatchROMGeometry
+import Hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentPackedMatchROMGeometry
 
 namespace OAI
 /-! # Address and frame for the ordinary predecessor's stamped local operands -/

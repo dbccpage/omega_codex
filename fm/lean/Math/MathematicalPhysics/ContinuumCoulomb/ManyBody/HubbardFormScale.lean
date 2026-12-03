@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedHubbardForm
-import mathematical_physics.continuum_coulomb.one_particle.OneBodyScaleBudget
-import mathematical_physics.continuum_coulomb.one_particle.ScalarScaleBudgets
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedHubbardForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneBodyScaleBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ScalarScaleBudgets
 
 namespace OAI
 

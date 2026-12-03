@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.BaseLinearSectionPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.BaseLinearSectionPullback
 
 /-! # Base Linear Section Iso -/
 

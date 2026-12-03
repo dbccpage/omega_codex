@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PowerMetricInverse
+import Analysis.FreeWords.PowerMetricInverse
 
 namespace OAI
 

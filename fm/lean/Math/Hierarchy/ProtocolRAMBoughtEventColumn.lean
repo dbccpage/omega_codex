@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStripColumnPrograms
-import hierarchy.ProtocolRAMBoughtPositionColumn
+import Hierarchy.ProtocolRAMStripColumnPrograms
+import Hierarchy.ProtocolRAMBoughtPositionColumn
 
 namespace OAI
 /-! # Reading an internal tile of a previously purchased path at its fixed birth -/

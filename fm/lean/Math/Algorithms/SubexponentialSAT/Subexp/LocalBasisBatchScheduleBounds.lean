@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchBounds
-import algorithms.subexponential_sat.DyadicParameterBounds
-import algorithms.subexponential_sat.SubexpBlockSizeBounds
-import algorithms.subexponential_sat.SubexpFiniteSearch
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchBounds
+import Algorithms.SubexponentialSAT.DyadicParameterBounds
+import Algorithms.SubexponentialSAT.SubexpBlockSizeBounds
+import Algorithms.SubexponentialSAT.SubexpFiniteSearch
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

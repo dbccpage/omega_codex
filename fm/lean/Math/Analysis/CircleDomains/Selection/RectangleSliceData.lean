@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.RectangleSobolev
+import Analysis.CircleDomains.Sobolev.RectangleSobolev
 
 namespace OAI
 

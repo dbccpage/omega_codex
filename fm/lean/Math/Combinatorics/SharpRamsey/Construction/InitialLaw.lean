@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.construction.InitialTools
+import Combinatorics.SharpRamsey.Construction.InitialTools
 
 namespace OAI
 

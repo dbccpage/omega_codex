@@ -1,5 +1,5 @@
-import three_flat.ExpanderCloudEnergy
-import three_flat.ExpanderCloudMatching
+import ThreeFlat.ExpanderCloudEnergy
+import ThreeFlat.ExpanderCloudMatching
 
 namespace OAI
 /-! # The regular multigraph obtained by cloud replacement -/

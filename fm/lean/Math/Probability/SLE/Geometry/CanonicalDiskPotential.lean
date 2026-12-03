@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetDiskMass
-import probability.sle.geometry.CanonicalCompactPotential
+import Probability.SLE.Angle.TargetDiskMass
+import Probability.SLE.Geometry.CanonicalCompactPotential
 
 namespace OAI
 

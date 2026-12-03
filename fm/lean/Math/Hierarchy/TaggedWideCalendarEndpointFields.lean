@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarEvaluates
-import hierarchy.TaggedWideRankedChecks
-import hierarchy.TaggedWideFundedHistoryMask
-import hierarchy.TaggedWidePathFirstNetwork
+import Hierarchy.TaggedWideCalendarEvaluates
+import Hierarchy.TaggedWideRankedChecks
+import Hierarchy.TaggedWideFundedHistoryMask
+import Hierarchy.TaggedWidePathFirstNetwork
 
 namespace OAI
 /-! # All four selected native observations use the same fixed party placement -/

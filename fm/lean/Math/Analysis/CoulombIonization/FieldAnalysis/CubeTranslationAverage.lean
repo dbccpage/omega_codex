@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.CubeTiling
+import Analysis.CoulombIonization.FieldAnalysis.CubeTiling
 
 namespace OAI
 

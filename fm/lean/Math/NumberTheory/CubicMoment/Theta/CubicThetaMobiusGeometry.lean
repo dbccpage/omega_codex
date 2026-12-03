@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaInversionInvolutive
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionInvolutive
 import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 namespace OAI

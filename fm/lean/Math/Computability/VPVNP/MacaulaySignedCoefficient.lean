@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulaySignedLeaf
-import computability.vpvnp.AffinePinCoefficient
+import Computability.VPVNP.MacaulaySignedLeaf
+import Computability.VPVNP.AffinePinCoefficient
 
 /-! # Original-equation coefficients on the native matrix-reader bus -/
 

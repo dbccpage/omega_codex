@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.QuarterPowerBudget
-import number_theory.totient_asymptotic.CoordinateUniformBudget
+import NumberTheory.TotientAsymptotic.QuarterPowerBudget
+import NumberTheory.TotientAsymptotic.CoordinateUniformBudget
 
 namespace OAI
 

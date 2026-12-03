@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.oracle_programs.MeanSize
-import probability.log_concave.sampling.LogMeshCountRate
+import Probability.LogConcave.OraclePrograms.MeanSize
+import Probability.LogConcave.Sampling.LogMeshCountRate
 
 namespace OAI
 

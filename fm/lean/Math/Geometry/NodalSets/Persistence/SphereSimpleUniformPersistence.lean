@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Basic
-import geometry.nodal_sets.charts.SphereFiniteNormIntrinsicCompactness
-import geometry.nodal_sets.charts.SphereNormalizedSimpleUniqueness
+import Geometry.NodalSets.Charts.SphereFiniteNormIntrinsicCompactness
+import Geometry.NodalSets.Charts.SphereNormalizedSimpleUniqueness
 
 namespace OAI
 

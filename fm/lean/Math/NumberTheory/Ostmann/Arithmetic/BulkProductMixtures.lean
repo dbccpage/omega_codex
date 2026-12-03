@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Pi
-import number_theory.ostmann.arithmetic.BulkCellMixtures
+import NumberTheory.Ostmann.Arithmetic.BulkCellMixtures
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Prod
-import number_theory.ostmann.construction.FiniteFormulaRenaming
+import NumberTheory.Ostmann.Construction.FiniteFormulaRenaming
 
 namespace OAI
 

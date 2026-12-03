@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.AmpleCommonDegree
-import number_theory.pi_exponent.approximation.GlueGlobalGenerators
-import number_theory.pi_exponent.approximation.TwistGlobalExtension
-import number_theory.pi_exponent.local_algebra.FiniteGlobalPresentation
+import NumberTheory.PiExponent.Ampleness.AmpleCommonDegree
+import NumberTheory.PiExponent.Approximation.GlueGlobalGenerators
+import NumberTheory.PiExponent.Approximation.TwistGlobalExtension
+import NumberTheory.PiExponent.LocalAlgebra.FiniteGlobalPresentation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegralLineBundleMonomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.QuotientFiniteType
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CohomologyEulerAdditivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EulerShifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegralLineBundleMonomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.QuotientFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CohomologyEulerAdditivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EulerShifts
 
 /-! # Section Cokernel Euler -/
 

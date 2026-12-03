@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedNaturality
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResidueTransport
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedResidue
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedSection
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResidueTransport
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedResidue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedSection
 
 /-! # Supported Residue Naturality -/
 

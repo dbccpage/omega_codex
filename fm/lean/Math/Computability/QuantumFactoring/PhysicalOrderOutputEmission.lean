@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.NetworkFoldChoiceEmission
-import computability.quantum_factoring.PhysicalOrderEmission
-import computability.quantum_factoring.RawTrialDecoderEmission
+import Computability.QuantumFactoring.NetworkFoldChoiceEmission
+import Computability.QuantumFactoring.PhysicalOrderEmission
+import Computability.QuantumFactoring.RawTrialDecoderEmission
 
 namespace OAI
 

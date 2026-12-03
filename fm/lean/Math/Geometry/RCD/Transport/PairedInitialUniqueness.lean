@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PairedInitialObstruction
-import geometry.rcd.metric.SeparatedPairRestriction
+import Geometry.RCD.Transport.PairedInitialObstruction
+import Geometry.RCD.Metric.SeparatedPairRestriction
 
 namespace OAI
 

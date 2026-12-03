@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentCovariance
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FiniteAway
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentCovariance
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FiniteAway
 
 /-! # Rational Test -/
 

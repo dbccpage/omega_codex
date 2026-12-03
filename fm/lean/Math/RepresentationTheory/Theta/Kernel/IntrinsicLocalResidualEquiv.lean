@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicPlaceCotangent
-import representation_theory.theta.kernel.IntrinsicMomentumProjection
-import representation_theory.theta.kernel.IntrinsicResidualEquiv
+import RepresentationTheory.Theta.Kernel.IntrinsicPlaceCotangent
+import RepresentationTheory.Theta.Kernel.IntrinsicMomentumProjection
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualEquiv
 
 /-! # Intrinsic Local Residual Equiv -/
 

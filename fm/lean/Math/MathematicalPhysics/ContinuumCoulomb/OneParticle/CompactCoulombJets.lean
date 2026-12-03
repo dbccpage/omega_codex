@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactCoulombSmooth
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactCoulombSmooth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialSchwartz
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialSchwartz
 import Mathlib.Data.Fin.Rev
 
 namespace OAI

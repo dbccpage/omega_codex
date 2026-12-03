@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.PullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.PullbackUnits
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.PullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.PullbackUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
 
 /-! # Power Base Change -/
 

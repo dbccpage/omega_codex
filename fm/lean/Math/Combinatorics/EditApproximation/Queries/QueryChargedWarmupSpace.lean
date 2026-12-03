@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QueryInitialConeSpace
-import combinatorics.edit_approximation.queries.QueryIndexedSpace
-import combinatorics.edit_approximation.queries.QueryChargedSeedSpace
-import combinatorics.edit_approximation.queries.QueryWarmupSpace
-import combinatorics.edit_approximation.queries.QueryChargedWarmup
+import Combinatorics.EditApproximation.Queries.QueryInitialConeSpace
+import Combinatorics.EditApproximation.Queries.QueryIndexedSpace
+import Combinatorics.EditApproximation.Queries.QueryChargedSeedSpace
+import Combinatorics.EditApproximation.Queries.QueryWarmupSpace
+import Combinatorics.EditApproximation.Queries.QueryChargedWarmup
 
 namespace OAI
 

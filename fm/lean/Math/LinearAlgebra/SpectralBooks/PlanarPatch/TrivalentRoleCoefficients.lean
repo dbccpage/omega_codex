@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentPortTree
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentPortTree
 
 /-! # Local tables at the internal addresses of a trivalent tree -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorReindex
+import Computability.VPVNP.LiveEvaluatorReindex
 
 /-!
 # Memory invariant for the evaluator's exponent scatter

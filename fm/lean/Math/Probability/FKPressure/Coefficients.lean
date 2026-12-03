@@ -1,4 +1,4 @@
-import probability.fk_pressure.Taylor
+import Probability.FKPressure.Taylor
 
 namespace OAI
 

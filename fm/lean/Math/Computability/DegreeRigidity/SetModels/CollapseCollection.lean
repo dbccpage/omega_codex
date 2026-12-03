@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.CollapseCertificate
-import computability.degree_rigidity.syntax.SigmaSeparationName
+import Computability.DegreeRigidity.SetModels.CollapseCertificate
+import Computability.DegreeRigidity.Syntax.SigmaSeparationName
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.RelativeSequence
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
 
 /-! # Relative Cochain Triple -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.GramAlgorithm
-import optimization.linear_programming.geometry.RationalSubspace
-import optimization.linear_programming.recovery.Kernel
+import Optimization.LinearProgramming.Geometry.GramAlgorithm
+import Optimization.LinearProgramming.Geometry.RationalSubspace
+import Optimization.LinearProgramming.Recovery.Kernel
 
 /-! The support oracle's fixed-matrix implementation needs only an independent row scan,
 Gram projection, subtraction from the identity, and a second row scan. This interface

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationBasic
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationModuli
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationModuli
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationSelected
 
 namespace OAI
 

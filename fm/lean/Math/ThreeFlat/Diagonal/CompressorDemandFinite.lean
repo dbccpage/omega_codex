@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorDemandRank
-import three_flat.diagonal.CompressorDemandOrdinal
+import ThreeFlat.Diagonal.CompressorDemandRank
+import ThreeFlat.Diagonal.CompressorDemandOrdinal
 
 namespace OAI
 /-! # Natural-valued reference computations for the physical AB/CD record -/

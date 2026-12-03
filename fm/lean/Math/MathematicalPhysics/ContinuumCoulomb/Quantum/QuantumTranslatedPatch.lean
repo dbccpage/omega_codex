@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPatch
-import mathematical_physics.continuum_coulomb.quantum.QuantumPatchSeparation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPatch
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPatchSeparation
 
 namespace OAI
 

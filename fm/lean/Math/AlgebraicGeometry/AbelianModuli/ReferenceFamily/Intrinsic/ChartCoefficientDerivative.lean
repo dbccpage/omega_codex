@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CoefficientAffineLift
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartCoefficientConormal
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.SchemeDualTangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CoefficientAffineLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartCoefficientConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.SchemeDualTangent
 
 /-! # Chart Coefficient Derivative -/
 

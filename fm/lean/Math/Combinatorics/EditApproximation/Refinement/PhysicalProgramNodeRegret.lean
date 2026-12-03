@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalProgramRefreshWiring
-import combinatorics.edit_approximation.geometry.UnskippedRegretBudget
+import Combinatorics.EditApproximation.Refinement.PhysicalProgramRefreshWiring
+import Combinatorics.EditApproximation.Geometry.UnskippedRegretBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryConeQuasiIso
+import Algebra.Finitistic.Ordinary.OrdinaryConeQuasiIso
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.SourceSignedPacketPacking
-import analysis.lipschitz_hilbert.trees.SourceInteractionGeometry
-import analysis.lipschitz_hilbert.packets.SourceSelectedPackets
+import Analysis.LipschitzHilbert.Geometry.SourceSignedPacketPacking
+import Analysis.LipschitzHilbert.Trees.SourceInteractionGeometry
+import Analysis.LipschitzHilbert.Packets.SourceSelectedPackets
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.SplitStationary
-import analysis.biholder_transport.coordinates.SplitPairing
+import Analysis.BiholderTransport.CostGeometry.SplitStationary
+import Analysis.BiholderTransport.Coordinates.SplitPairing
 
 namespace OAI
 

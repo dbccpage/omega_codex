@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.HyperbolaRounding
-import number_theory.joint_dickman.arithmetic.NaturalPrimeRectangle
+import NumberTheory.JointDickman.Amplification.HyperbolaRounding
+import NumberTheory.JointDickman.Arithmetic.NaturalPrimeRectangle
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.FiniteCommutantSpatialSplit
-import analysis.kadison_kastler.ReducingSpatialLift
-import analysis.kadison_kastler.GeneralCornerFactor
-import analysis.kadison_kastler.SpatialProjectionPinching
+import Analysis.KadisonKastler.FiniteCommutantSpatialSplit
+import Analysis.KadisonKastler.ReducingSpatialLift
+import Analysis.KadisonKastler.GeneralCornerFactor
+import Analysis.KadisonKastler.SpatialProjectionPinching
 
 namespace OAI
 

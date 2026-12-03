@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.sampling.ExactIntegerRetry
-import combinatorics.contingency_tables.machines.OnlineIntegerRetry
-import combinatorics.contingency_tables.machines.FiniteWordExecution
-import combinatorics.contingency_tables.machines.IntegerMatrixProgram
-import combinatorics.contingency_tables.dense.DenseWordProgram
+import Combinatorics.ContingencyTables.Sampling.ExactIntegerRetry
+import Combinatorics.ContingencyTables.Machines.OnlineIntegerRetry
+import Combinatorics.ContingencyTables.Machines.FiniteWordExecution
+import Combinatorics.ContingencyTables.Machines.IntegerMatrixProgram
+import Combinatorics.ContingencyTables.Dense.DenseWordProgram
 
 namespace OAI
 

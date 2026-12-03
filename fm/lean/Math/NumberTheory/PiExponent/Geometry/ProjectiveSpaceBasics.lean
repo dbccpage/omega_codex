@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.geometry.ProjectiveO1ChartMap
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.Geometry.ProjectiveO1ChartMap
 
 namespace OAI
 

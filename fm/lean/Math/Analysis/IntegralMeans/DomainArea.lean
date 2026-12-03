@@ -1,4 +1,4 @@
-import analysis.integral_means.PositiveArea
+import Analysis.IntegralMeans.PositiveArea
 
 namespace OAI
 

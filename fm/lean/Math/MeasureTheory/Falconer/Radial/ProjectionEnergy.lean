@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularIntegrability
+import MeasureTheory.Falconer.Angular.AngularIntegrability
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 

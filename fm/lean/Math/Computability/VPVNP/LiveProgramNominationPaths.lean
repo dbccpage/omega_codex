@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramNominationCalls
+import Computability.VPVNP.LiveProgramNominationCalls
 
 /-! # Bijection between histogram nominations and native stage histories -/
 

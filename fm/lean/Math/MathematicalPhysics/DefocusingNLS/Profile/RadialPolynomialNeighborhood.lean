@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialCircleBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialCircleBound
 
 namespace OAI
 

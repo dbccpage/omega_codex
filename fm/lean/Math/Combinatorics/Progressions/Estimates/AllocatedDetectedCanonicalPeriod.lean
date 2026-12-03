@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.ContainedSupportedProgressionReference
-import combinatorics.progressions.linear.AllocatedSlicedDenseKernelSource
-import combinatorics.progressions.linear.ScalarKernelDenseSliceStride
-import combinatorics.progressions.nilpotent.AllocatedNiltestSupportedSlicedDetection
+import Combinatorics.Progressions.Geometry.ContainedSupportedProgressionReference
+import Combinatorics.Progressions.Linear.AllocatedSlicedDenseKernelSource
+import Combinatorics.Progressions.Linear.ScalarKernelDenseSliceStride
+import Combinatorics.Progressions.Nilpotent.AllocatedNiltestSupportedSlicedDetection
 
 namespace OAI
 

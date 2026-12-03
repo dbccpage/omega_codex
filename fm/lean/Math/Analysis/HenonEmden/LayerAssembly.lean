@@ -1,4 +1,4 @@
-import analysis.henon_emden.LayerSplit
+import Analysis.HenonEmden.LayerSplit
 
 namespace OAI
 

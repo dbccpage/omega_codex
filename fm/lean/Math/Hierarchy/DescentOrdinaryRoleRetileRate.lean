@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryRoleRetile
-import hierarchy.DescentDatedOverlapAperture
-import hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentOrdinaryRoleRetile
+import Hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentOrdinaryOverlapReserve
 
 namespace OAI
 /-! Shared roster conversion charges its one dictionary once across all physical panels. -/

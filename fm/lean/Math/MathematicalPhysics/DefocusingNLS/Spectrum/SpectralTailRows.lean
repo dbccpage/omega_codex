@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingRadialRows
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailEulerPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingRadialRows
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailEulerPhysical
 
 namespace OAI
 

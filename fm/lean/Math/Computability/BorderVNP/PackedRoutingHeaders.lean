@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoutingImage
-import computability.border_vnp.RoutingISABoot
-import computability.border_vnp.RoutingISAExtendedFrame
+import Computability.BorderVNP.PackedRoutingImage
+import Computability.BorderVNP.RoutingISABoot
+import Computability.BorderVNP.RoutingISAExtendedFrame
 
 /-! # Frame fields for the routing result arrays
 

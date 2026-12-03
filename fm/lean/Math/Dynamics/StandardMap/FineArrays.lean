@@ -1,4 +1,4 @@
-import dynamics.standard_map.CappedTests
+import Dynamics.StandardMap.CappedTests
 
 namespace OAI
 

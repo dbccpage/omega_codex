@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.PlacedTotalResidual
-import geometry.nodal_sets.elliptic.SeedDeviationCoordinates
+import Geometry.NodalSets.Coefficients.PlacedTotalResidual
+import Geometry.NodalSets.Elliptic.SeedDeviationCoordinates
 
 namespace OAI
 

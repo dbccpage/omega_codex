@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.walls.EndingJoinCutoff
-import analysis.conductivity.flux.DelayedPairFlux
-import analysis.conductivity.branching.EndingJoinOverlap
+import Analysis.Conductivity.Walls.EndingJoinCutoff
+import Analysis.Conductivity.Flux.DelayedPairFlux
+import Analysis.Conductivity.Branching.EndingJoinOverlap
 
 namespace OAI
 

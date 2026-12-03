@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.LeafGibbsMarginal
-import probability.perceptron.variational.LabelReferenceValue
-import probability.perceptron.cavity.LabelFreshLog
+import Probability.Perceptron.Variational.LeafGibbsMarginal
+import Probability.Perceptron.Variational.LabelReferenceValue
+import Probability.Perceptron.Cavity.LabelFreshLog
 
 namespace OAI
 

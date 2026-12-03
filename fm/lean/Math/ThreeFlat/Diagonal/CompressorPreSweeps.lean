@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorSplitImage
-import three_flat.diagonal.CompressorGreedyRows
+import ThreeFlat.Diagonal.CompressorSplitImage
+import ThreeFlat.Diagonal.CompressorGreedyRows
 
 namespace OAI
 /-! # Clear and populate each of the two evolving vertex tables in the actual chronological pass -/

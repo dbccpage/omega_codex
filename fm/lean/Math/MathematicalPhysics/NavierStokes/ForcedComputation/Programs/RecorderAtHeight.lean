@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.HeightShift
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.HeightShift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderLoader
 
 namespace OAI
 

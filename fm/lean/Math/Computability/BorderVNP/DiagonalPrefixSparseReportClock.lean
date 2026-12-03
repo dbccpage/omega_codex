@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPrefixSparseLauncher
-import computability.border_vnp.DiagonalLocalSparseReportLaunch
-import computability.border_vnp.DiagonalVisitedReportArguments
-import computability.border_vnp.DiagonalReachedReportCells
-import computability.border_vnp.DiagonalVisitedReportWidths
+import Computability.BorderVNP.DiagonalPrefixSparseLauncher
+import Computability.BorderVNP.DiagonalLocalSparseReportLaunch
+import Computability.BorderVNP.DiagonalVisitedReportArguments
+import Computability.BorderVNP.DiagonalReachedReportCells
+import Computability.BorderVNP.DiagonalVisitedReportWidths
 
 /-! # The sparse argument and funded report source on the very same native prefix -/
 

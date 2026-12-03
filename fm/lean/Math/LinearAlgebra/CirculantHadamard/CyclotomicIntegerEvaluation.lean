@@ -1,6 +1,6 @@
-import linear_algebra.circulant_hadamard.CyclicEvaluation
-import linear_algebra.circulant_hadamard.CyclicPolynomial
-import linear_algebra.circulant_hadamard.RamifiedConjugation
+import LinearAlgebra.CirculantHadamard.CyclicEvaluation
+import LinearAlgebra.CirculantHadamard.CyclicPolynomial
+import LinearAlgebra.CirculantHadamard.RamifiedConjugation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.smooth.ExteriorFrames
-import algebraic_geometry.comparison.betti.LocalFormAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Smooth.ExteriorFrames
+import AlgebraicGeometry.Comparison.Betti.LocalFormAcyclicity
 
 /-! # Affine Acyclicity -/
 

@@ -1,10 +1,10 @@
 import Mathlib
-import measure_theory.falconer.fourier.MeasureKernelConvolution
-import measure_theory.falconer.fourier.SchwartzLpTests
-import measure_theory.falconer.graphs.SourceSpatialEnergy
-import measure_theory.falconer.Model
-import measure_theory.falconer.shells.ShellKernels
-import measure_theory.falconer_completion.fourier.BandTermSubOfLe
+import MeasureTheory.Falconer.Fourier.MeasureKernelConvolution
+import MeasureTheory.Falconer.Fourier.SchwartzLpTests
+import MeasureTheory.Falconer.Graphs.SourceSpatialEnergy
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Shells.ShellKernels
+import MeasureTheory.FalconerCompletion.Fourier.BandTermSubOfLe
 
 namespace OAI
 

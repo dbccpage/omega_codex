@@ -1,4 +1,4 @@
-import algebra.determinantal.SmoothSlices
+import Algebra.Determinantal.SmoothSlices
 
 namespace OAI
 

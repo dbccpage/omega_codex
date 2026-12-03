@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.GapSemantics
+import Computability.MaxCut.Games.GapSemantics
 
 namespace OAI
 

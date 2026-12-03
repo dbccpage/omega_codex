@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueMapData
-import number_theory.padic_hodge.integral_comparison.principal.DualRefinementMap
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueMapData
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DualRefinementMap
 
 /-! # Residue Refinement Data -/
 

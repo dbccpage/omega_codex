@@ -1,5 +1,5 @@
-import topology.coarse_assembly.OrthogonalBlock
-import topology.coarse_assembly.PartitionIntertwining
+import Topology.CoarseAssembly.OrthogonalBlock
+import Topology.CoarseAssembly.PartitionIntertwining
 
 namespace OAI
 

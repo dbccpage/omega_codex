@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.ProjectionTraceContinuity
-import analysis.kadison_similarity.tracial.ConcreteGNSNormality
+import Analysis.KadisonSimilarity.Tracial.ProjectionTraceContinuity
+import Analysis.KadisonSimilarity.Tracial.ConcreteGNSNormality
 
 namespace OAI
 

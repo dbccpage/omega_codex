@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.MovingSlots
+import Analysis.LipschitzEquivalence.MovingSlots
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
 import Mathlib.AlgebraicTopology.ModelCategory.Basic
 import Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic

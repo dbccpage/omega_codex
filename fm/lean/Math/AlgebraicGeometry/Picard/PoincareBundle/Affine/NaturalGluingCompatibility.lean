@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.GluingMorphismTransfer
-import algebraic_geometry.picard.poincare_bundle.geometric.NaturalGluingCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.GluingMorphismTransfer
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.NaturalGluingCompatibility
 
 /-! # Natural Gluing Compatibility -/
 

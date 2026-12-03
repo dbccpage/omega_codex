@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMeasuredChannels
-import hierarchy.DescentResetDatedControls
+import Hierarchy.DescentResetMeasuredChannels
+import Hierarchy.DescentResetDatedControls
 
 namespace OAI
 /-! # From true selected basis rows to every remixed reset operand on the same RAM -/

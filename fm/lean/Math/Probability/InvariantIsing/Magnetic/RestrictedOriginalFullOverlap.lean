@@ -1,9 +1,9 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalOverlapLimit
-import probability.invariant_ising.magnetic.RestrictedSplitOverlapTest
-import probability.invariant_ising.magnetic.RestrictedPhysicalOverlapCutoff
-import probability.invariant_ising.cavity.CavitySpectralCutoffRadii
-import probability.invariant_ising.cavity.CavityCompressionLimitGeometry
-import probability.invariant_ising.cavity.CavitySplitOverlapTest
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalOverlapLimit
+import Probability.InvariantIsing.Magnetic.RestrictedSplitOverlapTest
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalOverlapCutoff
+import Probability.InvariantIsing.Cavity.CavitySpectralCutoffRadii
+import Probability.InvariantIsing.Cavity.CavityCompressionLimitGeometry
+import Probability.InvariantIsing.Cavity.CavitySplitOverlapTest
 
 namespace OAI
 

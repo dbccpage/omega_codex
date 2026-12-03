@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.CechComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FiniteProjectiveComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.CechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FiniteProjectiveComplex
 
 /-! # Cech Finite Model -/
 

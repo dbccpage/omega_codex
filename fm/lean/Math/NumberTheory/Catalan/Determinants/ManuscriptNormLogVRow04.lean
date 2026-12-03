@@ -1,8 +1,8 @@
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup017
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup018
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup019
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup020
-import number_theory.catalan.analysis.ManuscriptNormLogVGroup021
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup017
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup018
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup019
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup020
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogVGroup021
 
 namespace OAI
 

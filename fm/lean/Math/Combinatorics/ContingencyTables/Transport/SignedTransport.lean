@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.QuadraticTransport
+import Combinatorics.ContingencyTables.Transport.QuadraticTransport
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

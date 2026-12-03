@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticTreeDefinability
-import computability.degree_rigidity.ordinal_codes.OmegaModelArithmetic
+import Computability.DegreeRigidity.Computability.ArithmeticTreeDefinability
+import Computability.DegreeRigidity.OrdinalCodes.OmegaModelArithmetic
 
 namespace OAI
 

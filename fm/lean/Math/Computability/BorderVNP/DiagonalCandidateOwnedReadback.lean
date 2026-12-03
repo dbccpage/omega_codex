@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidateSignedBootReadback
-import computability.border_vnp.DiagonalBootLookupOwnership
-import computability.border_vnp.DiagonalTallySignedHeaderRoute
+import Computability.BorderVNP.DiagonalCandidateSignedBootReadback
+import Computability.BorderVNP.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoute
 
 /-! # The owned lookup and copied subtotal from the candidate's actual signed publisher -/
 

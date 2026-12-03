@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationTopCounts
-import combinatorics.low_space_subset_sum.representation.RepresentationLeafDomains
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTopCounts
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLeafDomains
 
 namespace OAI
 

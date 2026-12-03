@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.ErgodicTransitivity
+import Analysis.BackwardIntertwiners.ErgodicTransitivity
 
 namespace OAI
 

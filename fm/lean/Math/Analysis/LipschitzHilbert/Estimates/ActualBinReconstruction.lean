@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.ShortSlopeLinearity
-import analysis.lipschitz_hilbert.estimates.PhysicalBinAdjoint
-import analysis.lipschitz_hilbert.estimates.TotalBinErrorScale
+import Analysis.LipschitzHilbert.Fourier.ShortSlopeLinearity
+import Analysis.LipschitzHilbert.Estimates.PhysicalBinAdjoint
+import Analysis.LipschitzHilbert.Estimates.TotalBinErrorScale
 
 namespace OAI
 

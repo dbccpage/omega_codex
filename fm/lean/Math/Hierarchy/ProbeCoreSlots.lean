@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreBoard
-import hierarchy.ProbeStageWidthRatio
+import Hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeStageWidthRatio
 
 namespace OAI
 /-! # The fixed communication slots for the core links -/

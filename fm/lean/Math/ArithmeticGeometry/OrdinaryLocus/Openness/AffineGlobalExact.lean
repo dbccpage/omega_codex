@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineEpiCover
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineEpiCover
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 

@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarSource
-import combinatorics.edit_approximation.geometry.LocalGroupSourceQuery
-import combinatorics.edit_approximation.refinement.PhysicalRawGroupProgram
-import combinatorics.edit_approximation.refinement.PhysicalRawOnlineProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarSource
+import Combinatorics.EditApproximation.Geometry.LocalGroupSourceQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRawGroupProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalRawOnlineProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

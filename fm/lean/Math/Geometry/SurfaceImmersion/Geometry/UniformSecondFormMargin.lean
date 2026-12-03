@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.GoodPhaseC2Stability
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseC2Stability
 
 namespace OAI
 

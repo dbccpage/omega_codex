@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedTensorMap
+import Algebra.AuslanderReiten.Tensor.BalancedTensorMap
 import Mathlib.Algebra.Module.Projective
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildLoop
-import computability.vpvnp.PairSimulationInlineLiteral
-import computability.vpvnp.PairSimulationLeafScalarStartup
+import Computability.VPVNP.PairNodeChildLoop
+import Computability.VPVNP.PairSimulationInlineLiteral
+import Computability.VPVNP.PairSimulationLeafScalarStartup
 
 /-!
 # Hosted operand handoffs from the traversal-level locator

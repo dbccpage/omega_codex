@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.AffineWeights
+import Analysis.LipschitzFree.AffineWeights
 
 namespace OAI
 

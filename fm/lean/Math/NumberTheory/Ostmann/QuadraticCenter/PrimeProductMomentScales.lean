@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PrimeProductMoment
-import number_theory.ostmann.quadratic_center.PrimeProductMomentScalesBounds
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductMoment
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductMomentScalesBounds
 
 namespace OAI
 

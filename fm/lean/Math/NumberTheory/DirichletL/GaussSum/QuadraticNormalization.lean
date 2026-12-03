@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.QuadraticTrace
+import NumberTheory.DirichletL.GaussSum.QuadraticTrace
 
 namespace OAI
 

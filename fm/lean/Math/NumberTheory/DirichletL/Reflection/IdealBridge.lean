@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Branch
+import NumberTheory.DirichletL.Reflection.Branch
 
 namespace OAI
 

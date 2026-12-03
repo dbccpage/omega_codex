@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.GroupedCharactersExpBound
-import number_theory.ostmann.supply.GroupedCharactersFamily
-import number_theory.ostmann.supply.GroupedPrimitiveCharacters
+import NumberTheory.Ostmann.Supply.GroupedCharactersExpBound
+import NumberTheory.Ostmann.Supply.GroupedCharactersFamily
+import NumberTheory.Ostmann.Supply.GroupedPrimitiveCharacters
 
 namespace OAI
 

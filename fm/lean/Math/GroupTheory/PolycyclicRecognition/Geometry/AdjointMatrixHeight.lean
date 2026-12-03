@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.AdjointExponentialRepresentation
-import group_theory.polycyclic_recognition.geometry.TriangularMatrixExponential
-import group_theory.polycyclic_recognition.geometry.TriangularHeight
+import GroupTheory.PolycyclicRecognition.Geometry.AdjointExponentialRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularMatrixExponential
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularHeight
 
 namespace OAI
 

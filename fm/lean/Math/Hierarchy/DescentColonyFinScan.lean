@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyScanLeaves
+import Hierarchy.DescentColonyScanLeaves
 
 namespace OAI
 /-! # Executable colony scoring on addressed finite site arrays -/

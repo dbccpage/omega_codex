@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.ProfileMatrixMajorant
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileMatrixMajorant
 
 namespace OAI
 

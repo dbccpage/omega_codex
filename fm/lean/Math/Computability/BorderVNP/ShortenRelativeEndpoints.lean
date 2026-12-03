@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverRelativePlacement
-import computability.border_vnp.CoverLorentzSubdivision
-import computability.border_vnp.ShortenEpochSegments
+import Computability.BorderVNP.CoverRelativePlacement
+import Computability.BorderVNP.CoverLorentzSubdivision
+import Computability.BorderVNP.ShortenEpochSegments
 
 /-!
 # Finite relative point and segment catalogs

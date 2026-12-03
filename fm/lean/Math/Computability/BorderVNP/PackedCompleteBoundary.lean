@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedCompleteRouteSubdivision
-import computability.border_vnp.PackedCompleteInnerHistory
-import computability.border_vnp.PackedHistoryNormalizedProcessor
-import computability.border_vnp.PackedHistoryBounds
+import Computability.BorderVNP.PackedCompleteRouteSubdivision
+import Computability.BorderVNP.PackedCompleteInnerHistory
+import Computability.BorderVNP.PackedHistoryNormalizedProcessor
+import Computability.BorderVNP.PackedHistoryBounds
 
 /-! # The actual crossing widths of every returned compiled boundary -/
 

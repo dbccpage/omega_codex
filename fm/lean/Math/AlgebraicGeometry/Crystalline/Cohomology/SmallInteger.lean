@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.lifted.IntegerSheaves
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.IntegerSheaves
 
 /-! # Small Integer -/
 

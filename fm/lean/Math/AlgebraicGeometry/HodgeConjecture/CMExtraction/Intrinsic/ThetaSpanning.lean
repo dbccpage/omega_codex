@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SparseFirst
-import algebraic_geometry.hodge_conjecture.cm_extraction.FrameProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SparseFirst
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FrameProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentTheta
 
 /-! # Theta Spanning -/
 

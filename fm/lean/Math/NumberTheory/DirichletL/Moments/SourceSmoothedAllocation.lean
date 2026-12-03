@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceAllocationEnergy
-import number_theory.dirichlet_l.moments.SmoothedWindowEnergy
+import NumberTheory.DirichletL.Moments.SourceAllocationEnergy
+import NumberTheory.DirichletL.Moments.SmoothedWindowEnergy
 
 namespace OAI
 

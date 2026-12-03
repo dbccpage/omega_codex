@@ -1,4 +1,4 @@
-import analysis.henon_emden.SphereMean
+import Analysis.HenonEmden.SphereMean
 
 namespace OAI
 

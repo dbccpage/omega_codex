@@ -1,5 +1,5 @@
-import analysis.mahler.ExteriorPower
-import analysis.mahler.NormSquareForm
+import Analysis.Mahler.ExteriorPower
+import Analysis.Mahler.NormSquareForm
 
 namespace OAI
 

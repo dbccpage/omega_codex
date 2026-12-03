@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.SupportedNeighborhoods
-import geometry.isometric_immersion.pulses.PulseDerivativeBounds
+import Geometry.IsometricImmersion.Assembly.SupportedNeighborhoods
+import Geometry.IsometricImmersion.Pulses.PulseDerivativeBounds
 
 namespace OAI
 

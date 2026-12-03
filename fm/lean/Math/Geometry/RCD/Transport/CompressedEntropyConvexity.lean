@@ -1,4 +1,4 @@
-import geometry.rcd.transport.StrongEntropyMeasure
+import Geometry.RCD.Transport.StrongEntropyMeasure
 
 namespace OAI
 

@@ -1,1 +1,1 @@
-import probability.three_state.Region
+import Probability.ThreeState.Region

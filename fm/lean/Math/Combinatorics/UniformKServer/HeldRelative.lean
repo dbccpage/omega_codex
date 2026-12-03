@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.Epochs
-import combinatorics.uniform_k_server.AllocationSchedule
+import Combinatorics.UniformKServer.Epochs
+import Combinatorics.UniformKServer.AllocationSchedule
 
 namespace OAI
 

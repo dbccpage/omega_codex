@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ParallelNumerics
+import MeasureTheory.Falconer.Estimates.ParallelNumerics
 
 namespace OAI
 

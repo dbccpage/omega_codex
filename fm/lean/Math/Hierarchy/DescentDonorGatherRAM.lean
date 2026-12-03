@@ -1,4 +1,4 @@
-import hierarchy.DescentDonorWindow
+import Hierarchy.DescentDonorWindow
 
 namespace OAI
 /-! # Native donor-window assembly, fixed lookup, and flat priced-register readback -/

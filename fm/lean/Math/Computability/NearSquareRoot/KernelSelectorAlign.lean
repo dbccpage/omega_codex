@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Decompose
-import computability.near_square_root.ShortWordCall
+import Computability.IntegerMultiplication.Code.Decompose
+import Computability.NearSquareRoot.ShortWordCall
 import Mathlib.Tactic.Ring
 
 /-!

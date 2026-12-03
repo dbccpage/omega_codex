@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ATwistExt
-import algebra.auslander_reiten.bar.ModuleBarTensorEndpointCoordinates
-import algebra.auslander_reiten.evaluation.TensorTwistEvaluation
+import Algebra.AuslanderReiten.Ext.ATwistExt
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorEndpointCoordinates
+import Algebra.AuslanderReiten.Evaluation.TensorTwistEvaluation
 
 namespace OAI
 

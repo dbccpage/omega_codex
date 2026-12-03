@@ -1,6 +1,6 @@
-import combinatorics.crossing.IntervalSegments
-import combinatorics.crossing.OffsetTrack
-import combinatorics.crossing.SegmentContinuity
+import Combinatorics.Crossing.IntervalSegments
+import Combinatorics.Crossing.OffsetTrack
+import Combinatorics.Crossing.SegmentContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateRecursiveParameter
-import combinatorics.progressions.estimates.AllocatedExternalCandidateStepZero
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateRecursiveParameter
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateStepZero
 
 namespace OAI
 

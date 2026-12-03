@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialFiniteAtlasMean
-import geometry.surface_immersion.correction.PolynomialTensorMean
-import geometry.surface_immersion.correction.TensorSymmetricMean
+import Geometry.SurfaceImmersion.Correction.PolynomialFiniteAtlasMean
+import Geometry.SurfaceImmersion.Correction.PolynomialTensorMean
+import Geometry.SurfaceImmersion.Correction.TensorSymmetricMean
 
 namespace OAI
 

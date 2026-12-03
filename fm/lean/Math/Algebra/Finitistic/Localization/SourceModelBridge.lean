@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.SourceQuotientAction
-import algebra.finitistic.localization.CompletedOddDoubleEvaluation
+import Algebra.Finitistic.Localization.SourceQuotientAction
+import Algebra.Finitistic.Localization.CompletedOddDoubleEvaluation
 
 namespace OAI
 noncomputable section

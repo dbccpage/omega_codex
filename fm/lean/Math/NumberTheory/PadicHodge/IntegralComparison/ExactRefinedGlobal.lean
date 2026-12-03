@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.integral_comparison.RefinedInferred
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.RefinedInferred
 
 /-! # Exact Refined Global -/
 

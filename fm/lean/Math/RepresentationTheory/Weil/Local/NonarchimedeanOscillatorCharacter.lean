@@ -1,5 +1,5 @@
-import representation_theory.weil.local.OscillatorFourierCharacter
-import representation_theory.weil.local.CharacterExtension
+import RepresentationTheory.Weil.Local.OscillatorFourierCharacter
+import RepresentationTheory.Weil.Local.CharacterExtension
 
 /-! # Nonarchimedean Oscillator Character -/
 

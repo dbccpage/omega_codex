@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystPostExtent
-import hierarchy.ProtocolRAMCalendarFeedLayout
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMCatalystPostExtent
+import Hierarchy.ProtocolRAMCalendarFeedLayout
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! # Upper frame of the complete original priced calendar -/

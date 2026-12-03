@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_gap.localization.LocalVolumeFull
-import probability.sk_gap.stability.FieldLogDet
-import probability.sk_gap.stability.FieldIntegralMeasure
-import probability.sk_gap.entropy.BadIntegralEndpoints
-import probability.sk_gap.localization.SmallOverlap
+import Probability.SKGap.Localization.LocalVolumeFull
+import Probability.SKGap.Stability.FieldLogDet
+import Probability.SKGap.Stability.FieldIntegralMeasure
+import Probability.SKGap.Entropy.BadIntegralEndpoints
+import Probability.SKGap.Localization.SmallOverlap
 
 namespace OAI
 

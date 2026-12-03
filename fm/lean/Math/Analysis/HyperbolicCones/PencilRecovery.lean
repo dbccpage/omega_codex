@@ -1,6 +1,6 @@
-import analysis.hyperbolic_cones.PencilLimit
-import analysis.hyperbolic_cones.PositiveMaps
-import analysis.hyperbolic_cones.StrictBlock
+import Analysis.HyperbolicCones.PencilLimit
+import Analysis.HyperbolicCones.PositiveMaps
+import Analysis.HyperbolicCones.StrictBlock
 
 namespace OAI
 

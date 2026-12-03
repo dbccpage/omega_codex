@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeSmoothTransition
+import NumberTheory.CubicMoment.Estimates.PrimeSmoothTransition
 
 namespace OAI
 

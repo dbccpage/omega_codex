@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticCubeScaling
-import number_theory.cubic_moment.theta.CubicThetaArithmeticPrimeSupport
-import number_theory.cubic_moment.theta.CubicThetaCuspCoefficients
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticCubeScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticPrimeSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspCoefficients
 
 namespace OAI
 

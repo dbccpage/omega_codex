@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionImageReturns
-import computability.border_vnp.TransmissionSenderStable
+import Computability.BorderVNP.TransmissionImageReturns
+import Computability.BorderVNP.TransmissionSenderStable
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-! # Counting histories when the physical sender words are read-only -/

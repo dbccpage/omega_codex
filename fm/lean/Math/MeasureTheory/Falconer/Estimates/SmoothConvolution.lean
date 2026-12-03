@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SmoothKernel
+import MeasureTheory.Falconer.Fourier.SmoothKernel
 
 namespace OAI
 

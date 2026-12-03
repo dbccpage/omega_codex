@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionRestartProgram
-import combinatorics.contingency_tables.counting.CompanionRestartInitializer
-import combinatorics.contingency_tables.counting.CompanionPhaseFinishProgram
+import Combinatorics.ContingencyTables.Counting.CompanionRestartProgram
+import Combinatorics.ContingencyTables.Counting.CompanionRestartInitializer
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseFinishProgram
 
 namespace OAI
 

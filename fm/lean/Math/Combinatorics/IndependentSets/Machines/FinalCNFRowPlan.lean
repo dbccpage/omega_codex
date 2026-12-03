@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.FinalCNFPattern
-import combinatorics.independent_sets.machines.AmbientRelation
-import combinatorics.independent_sets.pcp.FinalCNFTemplate
+import Combinatorics.IndependentSets.PCP.FinalCNFPattern
+import Combinatorics.IndependentSets.Machines.AmbientRelation
+import Combinatorics.IndependentSets.PCP.FinalCNFTemplate
 
 namespace OAI
 

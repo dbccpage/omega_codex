@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.SelectedComplexJetMatrixScale
-import geometry.smooth_yau.smoothness.UniformJetZeroDifference
+import Geometry.SmoothYau.Smoothness.SelectedComplexJetMatrixScale
+import Geometry.SmoothYau.Smoothness.UniformJetZeroDifference
 
 namespace OAI
 

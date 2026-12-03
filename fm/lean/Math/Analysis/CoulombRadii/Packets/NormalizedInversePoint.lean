@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.InverseGeometry
-import analysis.coulomb_radii.random_fields.PhysicalPosteriorInverse
-import analysis.coulomb_radii.packets.NormalizedBandModulus
+import Analysis.CoulombRadii.Packets.InverseGeometry
+import Analysis.CoulombRadii.RandomFields.PhysicalPosteriorInverse
+import Analysis.CoulombRadii.Packets.NormalizedBandModulus
 
 namespace OAI
 

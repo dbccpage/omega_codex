@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressAffineEstimate
-import computability.near_square_root.InterchangeROMAddressAffineProgram
+import Computability.NearSquareRoot.InterchangeROMAddressAffineEstimate
+import Computability.NearSquareRoot.InterchangeROMAddressAffineProgram
 
 /-! # The affine controller's full-stream bound
 

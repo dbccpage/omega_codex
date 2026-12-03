@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagReplacementExact
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagReplacementSelectedBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagReplacementExact
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagReplacementSelectedBudget
 
 namespace OAI
 

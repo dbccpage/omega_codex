@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.SheafExactness
+import AlgebraicGeometry.Seshadri.Cohomology.SheafExactness
 
 namespace OAI
 

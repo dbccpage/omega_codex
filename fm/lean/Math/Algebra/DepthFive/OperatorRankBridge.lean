@@ -1,6 +1,6 @@
-import algebra.depth_five.BidegreeBridge
-import algebra.depth_five.FiniteOperator
-import algebra.depth_five.IntermediateFactorization
+import Algebra.DepthFive.BidegreeBridge
+import Algebra.DepthFive.FiniteOperator
+import Algebra.DepthFive.IntermediateFactorization
 
 namespace OAI
 

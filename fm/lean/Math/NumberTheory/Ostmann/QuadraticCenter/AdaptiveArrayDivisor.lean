@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArrayContinuity
-import number_theory.ostmann.quadratic_center.PositiveFrequencyDivisor
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayContinuity
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyDivisor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.PoissonGradientBochner
-import geometry.rcd.sobolev.PoissonGradientInput
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.PoissonGradientBochner
+import Geometry.RCD.Sobolev.PoissonGradientInput
 
 namespace OAI
 

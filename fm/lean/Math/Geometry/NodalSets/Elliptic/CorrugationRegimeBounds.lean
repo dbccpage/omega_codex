@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import geometry.nodal_sets.elliptic.CorrugationFrequencyScale
+import Geometry.NodalSets.Elliptic.CorrugationFrequencyScale
 
 namespace OAI
 

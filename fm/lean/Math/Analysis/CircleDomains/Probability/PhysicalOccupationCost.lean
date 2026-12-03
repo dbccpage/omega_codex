@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.PhysicalOccupationCode
-import analysis.circle_domains.selection.SquareVisitTolls
+import Analysis.CircleDomains.Probability.PhysicalOccupationCode
+import Analysis.CircleDomains.Selection.SquareVisitTolls
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

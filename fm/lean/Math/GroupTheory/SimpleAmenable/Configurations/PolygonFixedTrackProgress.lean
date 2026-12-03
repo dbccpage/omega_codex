@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.WholeCoverCentrality
-import group_theory.simple_amenable.amenability.SubgroupTestReiter
+import GroupTheory.SimpleAmenable.CentralCovers.WholeCoverCentrality
+import GroupTheory.SimpleAmenable.Amenability.SubgroupTestReiter
 
 namespace OAI
 

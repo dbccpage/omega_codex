@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.DiscreteLineBundle
-import algebraic_geometry.seshadri.cohomology.CohomologyIso
-import algebraic_geometry.seshadri.intersection.IntersectionEuler
-import algebraic_geometry.seshadri.local_algebra.FiniteStalkSum
+import AlgebraicGeometry.Seshadri.Sheaves.DiscreteLineBundle
+import AlgebraicGeometry.Seshadri.Cohomology.CohomologyIso
+import AlgebraicGeometry.Seshadri.Intersection.IntersectionEuler
+import AlgebraicGeometry.Seshadri.LocalAlgebra.FiniteStalkSum
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.CubeBlock
-import probability.memory_precision.CubeCaps
-import probability.memory_precision.RealContinuation
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.CubeBlock
+import Probability.MemoryPrecision.CubeCaps
+import Probability.MemoryPrecision.RealContinuation
 
 namespace OAI
 

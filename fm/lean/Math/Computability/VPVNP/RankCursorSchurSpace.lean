@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorSchur
-import computability.vpvnp.RankQueryStackEngineSpace
+import Computability.VPVNP.RankCursorSchur
+import Computability.VPVNP.RankQueryStackEngineSpace
 
 /-! # Rank-cursor queries with separate time and space for scalar entries
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerJointAuxReads
+import Hierarchy.DescentResetPeerJointAuxReads
 
 namespace OAI
 /-! # The actual four scalar origin words retained before the packed broadcast -/

@@ -1,5 +1,5 @@
-import probability.switch_chain.PairSwapFlip
-import probability.switch_chain.ProposalLaplacian
+import Probability.SwitchChain.PairSwapFlip
+import Probability.SwitchChain.ProposalLaplacian
 
 namespace OAI
 

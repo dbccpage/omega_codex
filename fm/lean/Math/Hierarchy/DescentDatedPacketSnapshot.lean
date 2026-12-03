@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicOperandDateRead
-import hierarchy.DescentOperandInputsBeforePair
+import Hierarchy.DescentPublicOperandDateRead
+import Hierarchy.DescentOperandInputsBeforePair
 
 namespace OAI
 /-! # Original dated operand setup and post-packet read snapshots -/

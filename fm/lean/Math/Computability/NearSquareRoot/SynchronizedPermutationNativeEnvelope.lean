@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReservePack
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.ScheduleRegisterLoomDeck
+import Computability.NearSquareRoot.CRTControlledReservePack
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterLoomDeck
 
 /-! # Unrestricted and reserve-priced runs of the same native mask frames -/
 

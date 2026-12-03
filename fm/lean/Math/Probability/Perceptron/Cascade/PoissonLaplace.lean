@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.FiniteOverlap
+import Probability.Perceptron.Interpolation.FiniteOverlap
 
 namespace OAI
 

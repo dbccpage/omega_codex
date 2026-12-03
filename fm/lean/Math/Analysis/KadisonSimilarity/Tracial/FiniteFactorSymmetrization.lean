@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.CompactHaarIntegrability
+import Analysis.KadisonSimilarity.FreeProduct.CompactHaarIntegrability
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span

@@ -1,4 +1,4 @@
-import analysis.character_criterion.FourLegSymmetries
+import Analysis.CharacterCriterion.FourLegSymmetries
 
 namespace OAI
 

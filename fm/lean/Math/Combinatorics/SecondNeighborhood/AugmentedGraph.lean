@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.PruningDefinitions
-import combinatorics.second_neighborhood.Matching
+import Combinatorics.SecondNeighborhood.PruningDefinitions
+import Combinatorics.SecondNeighborhood.Matching
 import Mathlib.Data.Fintype.Sum
 
 namespace OAI

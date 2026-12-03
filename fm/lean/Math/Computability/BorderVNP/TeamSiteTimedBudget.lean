@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamPrivateMeterCallCost
-import computability.border_vnp.TeamSiteProcessorRowClock
-import computability.border_vnp.TeamSiteTrustedClock
+import Computability.BorderVNP.TeamPrivateMeterCallCost
+import Computability.BorderVNP.TeamSiteProcessorRowClock
+import Computability.BorderVNP.TeamSiteTrustedClock
 
 /-! # Physical site time with per-call trusted clock reset and cleanup
 

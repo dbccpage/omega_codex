@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStripEdgeIDs
-import hierarchy.ProbeStripBroadcastTree
+import Hierarchy.ProtocolRAMStripEdgeIDs
+import Hierarchy.ProbeStripBroadcastTree
 
 namespace OAI
 /-! # Original reporter endpoints of each admitted native catalogue role -/

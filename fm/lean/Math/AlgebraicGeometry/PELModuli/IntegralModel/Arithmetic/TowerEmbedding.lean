@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Tower
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Tower
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
 
 /-! # Tower Embedding -/
 

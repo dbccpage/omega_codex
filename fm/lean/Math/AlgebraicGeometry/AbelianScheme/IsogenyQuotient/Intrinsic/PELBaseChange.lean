@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntrinsicFineTargetData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntrinsicFineTargetData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
 
 /-! # PEL Base Change -/
 

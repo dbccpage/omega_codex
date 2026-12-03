@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceIntegrableCompatible
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicSpace
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceIntegrableCompatible
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicSpace
 
 namespace OAI
 

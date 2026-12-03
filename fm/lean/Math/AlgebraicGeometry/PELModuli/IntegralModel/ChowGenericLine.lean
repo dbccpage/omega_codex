@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.ChowLinePushforward
+import AlgebraicGeometry.PELModuli.IntegralModel.ChowLinePushforward
 
 /-! # Chow Generic Line -/
 

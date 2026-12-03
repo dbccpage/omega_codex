@@ -1,4 +1,4 @@
-import probability.diluted_spin.CountedSpinMean
+import Probability.DilutedSpin.CountedSpinMean
 
 namespace OAI
 

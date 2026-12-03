@@ -1,4 +1,4 @@
-import combinatorics.automata.Wiring
+import Combinatorics.Automata.Wiring
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.rational_hitting.StackWords
+import Computability.RationalHitting.StackWords
 
 namespace OAI
 

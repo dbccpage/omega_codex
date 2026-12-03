@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.UndoAngularProperties
-import analysis.conductivity.geometry.TorusLeadingDecomposition
-import analysis.conductivity.variational.RankProjectionFirst
+import Analysis.Conductivity.Fourier.UndoAngularProperties
+import Analysis.Conductivity.Geometry.TorusLeadingDecomposition
+import Analysis.Conductivity.Variational.RankProjectionFirst
 
 namespace OAI
 

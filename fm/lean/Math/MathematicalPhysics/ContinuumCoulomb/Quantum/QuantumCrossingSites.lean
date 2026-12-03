@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellCrossings
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortSpinCoverage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellCrossings
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortSpinCoverage
 
 namespace OAI
 

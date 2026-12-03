@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.radius.Scalar
+import Analysis.Fourier.SquareFunction.Radius.Scalar
 import Mathlib.MeasureTheory.Integral.Prod
 
 open OAI.Analysis.Fourier.Wave

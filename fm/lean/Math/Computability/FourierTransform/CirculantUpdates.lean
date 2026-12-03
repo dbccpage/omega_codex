@@ -1,4 +1,4 @@
-import computability.fourier_transform.BinaryFFT
+import Computability.FourierTransform.BinaryFFT
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinateCover
-import algebraic_geometry.foundations.scheme.SmoothProjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinateCover
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjective
 import Mathlib.Algebra.Module.Submodule.Union
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspWindowCore
-import number_theory.cubic_moment.theta.CubicThetaIncomingSmooth
-import number_theory.cubic_moment.theta.CubicThetaSmoothTests
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspWindowCore
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothTests
 
 namespace OAI
 

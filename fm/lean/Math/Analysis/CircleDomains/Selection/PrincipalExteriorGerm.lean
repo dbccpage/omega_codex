@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PrincipalNormalization
+import Analysis.CircleDomains.Modulus.PrincipalNormalization
 import Mathlib.Analysis.Complex.RemovableSingularity
 
 namespace OAI

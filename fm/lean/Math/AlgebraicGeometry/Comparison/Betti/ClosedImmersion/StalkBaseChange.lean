@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed_immersion.StalkKernel
-import algebraic_geometry.comparison.betti.SurjectiveRingPushout
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.StalkKernel
+import AlgebraicGeometry.Comparison.Betti.SurjectiveRingPushout
 
 /-! # Stalk Base Change -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientDiagram
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientDiagram
 import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.CategoryTheory.Limits.Opposites

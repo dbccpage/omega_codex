@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FormBasis
-import number_theory.padic_hodge.integral_comparison.crystalline.FreePresheafBiproduct
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FormBasis
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FreePresheafBiproduct
 
 /-! # Form Presheaf -/
 

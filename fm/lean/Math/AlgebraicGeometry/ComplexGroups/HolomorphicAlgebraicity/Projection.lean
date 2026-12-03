@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCone
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCone
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated

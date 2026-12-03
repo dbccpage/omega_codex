@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EquivariantBlockIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActiveSplittingSourceTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EquivariantBlockIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActiveSplittingSourceTransport
 
 /-! # Equivariant Active Inclusions -/
 

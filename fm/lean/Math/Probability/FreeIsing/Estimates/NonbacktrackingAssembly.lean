@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.NonbacktrackingComplement
-import probability.free_ising.spectral.OrthogonalBlocks
+import Probability.FreeIsing.Estimates.NonbacktrackingComplement
+import Probability.FreeIsing.Spectral.OrthogonalBlocks
 
 namespace OAI
 

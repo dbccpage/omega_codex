@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityHaarCorrection
+import Probability.InvariantIsing.Cavity.CavityHaarCorrection
 
 namespace OAI
 

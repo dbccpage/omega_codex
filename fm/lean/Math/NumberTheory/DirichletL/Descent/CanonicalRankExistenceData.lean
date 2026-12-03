@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.CanonicalCompleteRankNormalized
-import number_theory.dirichlet_l.descent.CanonicalCompleteBudget
-import number_theory.dirichlet_l.descent.CanonicalRankPuncture
+import NumberTheory.DirichletL.Descent.CanonicalCompleteRankNormalized
+import NumberTheory.DirichletL.Descent.CanonicalCompleteBudget
+import NumberTheory.DirichletL.Descent.CanonicalRankPuncture
 
 namespace OAI
 

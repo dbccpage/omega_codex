@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.NormalizedJetBounds
-import geometry.nodal_sets.waves.NetProbability
+import Geometry.NodalSets.Elliptic.NormalizedJetBounds
+import Geometry.NodalSets.Waves.NetProbability
 
 namespace OAI
 

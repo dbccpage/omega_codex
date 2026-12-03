@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.AssociatedNumerator
-import representation_theory.restricted_tilting.LatticeLocalProjectivity
+import RepresentationTheory.RestrictedTilting.AssociatedNumerator
+import RepresentationTheory.RestrictedTilting.LatticeLocalProjectivity
 
 namespace OAI
 

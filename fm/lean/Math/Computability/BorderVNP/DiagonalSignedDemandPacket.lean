@@ -1,10 +1,10 @@
-import computability.border_vnp.FiniteCandidateSewnRows
-import computability.border_vnp.PackedHistorySeedPlan
-import computability.border_vnp.PackedHistoryNormalizedGridBirth
-import computability.border_vnp.PackedOriginalDescriptionRows
-import computability.border_vnp.DiagonalExternalSewEnrichedLayout
-import computability.border_vnp.PackedNativeDemandPacket
-import computability.border_vnp.DiagonalNumberedTape
+import Computability.BorderVNP.FiniteCandidateSewnRows
+import Computability.BorderVNP.PackedHistorySeedPlan
+import Computability.BorderVNP.PackedHistoryNormalizedGridBirth
+import Computability.BorderVNP.PackedOriginalDescriptionRows
+import Computability.BorderVNP.DiagonalExternalSewEnrichedLayout
+import Computability.BorderVNP.PackedNativeDemandPacket
+import Computability.BorderVNP.DiagonalNumberedTape
 
 /-! # A single signed packet family on the public evaluator histories -/
 

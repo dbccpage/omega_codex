@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedFlow
-import mathematical_physics.defocusing_nls.profile.RadialPotentialSymbols
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedFlow
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialSymbols
 
 namespace OAI
 

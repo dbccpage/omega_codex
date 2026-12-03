@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.SmallChartWeakRadial
-import measure_theory.falconer.estimates.BadTripleRelation
-import measure_theory.falconer.geometry.ChartPairPower
+import MeasureTheory.Falconer.Radial.SmallChartWeakRadial
+import MeasureTheory.Falconer.Estimates.BadTripleRelation
+import MeasureTheory.Falconer.Geometry.ChartPairPower
 
 namespace OAI
 

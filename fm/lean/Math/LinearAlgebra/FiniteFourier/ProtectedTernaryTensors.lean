@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ProtectedTensorSynthesis
-import linear_algebra.finite_fourier.LocalKernelEmbedding
+import LinearAlgebra.FiniteFourier.ProtectedTensorSynthesis
+import LinearAlgebra.FiniteFourier.LocalKernelEmbedding
 
 /-! # Heterogeneous tensors from the ternary kernel protecting two -/
 

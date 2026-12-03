@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PrimeComponentCircuit
-import computability.quantum_factoring.RetrospectiveResidues
+import Computability.QuantumFactoring.PrimeComponentCircuit
+import Computability.QuantumFactoring.RetrospectiveResidues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.FarCollisionIntegral
-import measure_theory.falconer.recursion.FarProfileNormalization
+import MeasureTheory.Falconer.Fourier.FarCollisionIntegral
+import MeasureTheory.Falconer.Recursion.FarProfileNormalization
 
 namespace OAI
 

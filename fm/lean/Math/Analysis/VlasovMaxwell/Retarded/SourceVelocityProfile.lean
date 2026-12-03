@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SourceJointFlux
+import Analysis.VlasovMaxwell.Population.SourceJointFlux
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.log_concave.sampling.MaterialScalar
-import probability.log_concave.jet_estimates.Mdir
-import probability.log_concave.sampling.SmoothTimeLocalization
-import probability.log_concave.analysis.GaussianMarginalLowerTail
-import probability.log_concave.sampling.DirectionalBasisSum
+import Probability.LogConcave.Sampling.MaterialScalar
+import Probability.LogConcave.JetEstimates.Mdir
+import Probability.LogConcave.Sampling.SmoothTimeLocalization
+import Probability.LogConcave.Analysis.GaussianMarginalLowerTail
+import Probability.LogConcave.Sampling.DirectionalBasisSum
 
 namespace OAI
 

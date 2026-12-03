@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.BirationalValuationComp
-import algebraic_geometry.divisors.line_bundles.NormalizationFunctorTo
+import AlgebraicGeometry.Divisors.LineBundles.BirationalValuationComp
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationFunctorTo
 
 /-! # Generic Fiber Ess -/
 

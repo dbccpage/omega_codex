@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.AlgebraicForms
+import AlgebraicGeometry.Crystalline.Cohomology.AlgebraicForms
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.ChangeOfRings
 import Mathlib.Basic.Complex.Basic
 

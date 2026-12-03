@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SymmetricTruncate
+import Probability.Ballisticity.Estimates.SymmetricTruncate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicTargetHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetEdge
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicTargetHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetEdge
 
 /-! # Intrinsic Target Edge Applied -/
 

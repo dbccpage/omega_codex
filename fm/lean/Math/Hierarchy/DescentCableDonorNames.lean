@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentSIMDLookup
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentSIMDLookup
 import Mathlib.Data.Nat.Log
 import Mathlib.Data.Finset.Sort
 

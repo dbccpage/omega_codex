@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ExteriorJordanCore
+import Analysis.CircleDomains.Topology.ExteriorJordanCore
 
 namespace OAI
 

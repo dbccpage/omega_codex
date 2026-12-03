@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionStraight
-import computability.border_vnp.RoutingISAScheduleClockLocalRoles
-import computability.border_vnp.CubeTeamOwnedReturn
+import Computability.BorderVNP.TransmissionStraight
+import Computability.BorderVNP.RoutingISAScheduleClockLocalRoles
+import Computability.BorderVNP.CubeTeamOwnedReturn
 
 /-! # Local clocks on the chronological owned-row history
 

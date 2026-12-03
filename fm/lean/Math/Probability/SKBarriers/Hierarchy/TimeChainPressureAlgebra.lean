@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.TimeChainSplit
-import probability.sk_barriers.spin_glass.FinitePrefix
+import Probability.SKBarriers.Hierarchy.TimeChainSplit
+import Probability.SKBarriers.SpinGlass.FinitePrefix
 
 namespace OAI
 

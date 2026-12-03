@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPrices
-import hierarchy.ProtocolRAMBinarySpan
-import hierarchy.ProtocolRAMStaticSlabs
+import Hierarchy.ProtocolRAMPrices
+import Hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMStaticSlabs
 
 namespace OAI
 /-! # Finite width lookup for scalar phase-price entries -/

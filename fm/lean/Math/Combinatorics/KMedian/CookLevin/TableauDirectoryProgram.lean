@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TableauDirectories
+import Combinatorics.KMedian.CookLevin.TableauDirectories
 
 namespace OAI
 

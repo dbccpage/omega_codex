@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientRootCauchy
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientRootCauchy
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic
 
 namespace OAI

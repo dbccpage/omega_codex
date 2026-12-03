@@ -1,6 +1,6 @@
-import probability.free_ising.cavity.Array
-import probability.free_ising.ising.ConditionalCopyBounds
-import probability.free_ising.ising.ObservationFactor
+import Probability.FreeIsing.Cavity.Array
+import Probability.FreeIsing.Ising.ConditionalCopyBounds
+import Probability.FreeIsing.Ising.ObservationFactor
 
 namespace OAI
 

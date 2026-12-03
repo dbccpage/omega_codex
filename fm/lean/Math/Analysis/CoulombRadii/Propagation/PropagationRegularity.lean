@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationMaximum
+import Analysis.CoulombRadii.Propagation.PropagationMaximum
 
 namespace OAI
 

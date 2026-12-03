@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.UniformSphericalCap
+import Analysis.AffineBernstein.UniformSphericalCap
 
 namespace OAI
 

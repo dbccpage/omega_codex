@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.capture.Mask
-import analysis.fourier_l_log_l.plateau.Local
+import Analysis.FourierLLogL.Capture.Mask
+import Analysis.FourierLLogL.Plateau.Local
 
 /-! # Criteria and their polarized tests -/
 

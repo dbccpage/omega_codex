@@ -4,7 +4,7 @@ import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Logic.Function.Iterate
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.differentials.InvariantDerivation
+import NumberTheory.SiegelZeros.Differentials.InvariantDerivation
 
 namespace OAI
 

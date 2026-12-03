@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticModels
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticModels
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
 
 /-! # Models -/
 

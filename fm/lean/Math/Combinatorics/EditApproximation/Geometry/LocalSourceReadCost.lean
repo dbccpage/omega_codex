@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalRandomQueryKeys
-import combinatorics.edit_approximation.probability.FiniteQueryCostOrder
+import Combinatorics.EditApproximation.Geometry.LocalRandomQueryKeys
+import Combinatorics.EditApproximation.Probability.FiniteQueryCostOrder
 
 namespace OAI
 

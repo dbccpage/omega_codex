@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalPriorDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalPriorDefs
 
 namespace OAI
 

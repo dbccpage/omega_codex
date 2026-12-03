@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.SharedMatrixBridge
-import analysis.jiang_su.trace_cone.MatrixBlockNorm
-import analysis.jiang_su.cuntz_semigroup.CuntzOrder
-import analysis.jiang_su.matrix_algebras.CompletedCornerRange
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.SharedMatrixBridge
+import Analysis.JiangSu.TraceCone.MatrixBlockNorm
+import Analysis.JiangSu.CuntzSemigroup.CuntzOrder
+import Analysis.JiangSu.MatrixAlgebras.CompletedCornerRange
 
 namespace OAI
 

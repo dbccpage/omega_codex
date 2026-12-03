@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinWeightedEnergy
+import NumberTheory.JointDickman.Analysis.MellinWeightedEnergy
 
 namespace OAI
 

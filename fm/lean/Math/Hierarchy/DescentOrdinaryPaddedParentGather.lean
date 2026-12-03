@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPaddedWalk
-import hierarchy.DescentDatedSignedHome
-import hierarchy.DescentOrdinaryMaterialShelf
+import Hierarchy.DescentOrdinaryPaddedWalk
+import Hierarchy.DescentDatedSignedHome
+import Hierarchy.DescentOrdinaryMaterialShelf
 
 namespace OAI
 /-! An unoccupied normalized host can receive no parent from a genuine old donor. -/

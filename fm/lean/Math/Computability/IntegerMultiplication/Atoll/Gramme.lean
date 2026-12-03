@@ -1,4 +1,4 @@
-import computability.integer_multiplication.atoll.Rank
+import Computability.IntegerMultiplication.Atoll.Rank
 
 namespace OAI
 namespace Computability

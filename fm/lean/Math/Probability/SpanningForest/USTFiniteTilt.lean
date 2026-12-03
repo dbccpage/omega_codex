@@ -1,4 +1,4 @@
-import probability.spanning_forest.USTResponse
+import Probability.SpanningForest.USTResponse
 
 namespace OAI
 

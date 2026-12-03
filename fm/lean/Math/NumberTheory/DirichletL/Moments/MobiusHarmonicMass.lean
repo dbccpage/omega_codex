@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.WholeDivisorShell
-import number_theory.dirichlet_l.moments.DivisorBoundary
+import NumberTheory.DirichletL.Moments.WholeDivisorShell
+import NumberTheory.DirichletL.Moments.DivisorBoundary
 
 namespace OAI
 

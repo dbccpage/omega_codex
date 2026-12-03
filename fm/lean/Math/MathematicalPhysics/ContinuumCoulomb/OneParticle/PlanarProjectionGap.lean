@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSpectralInput
-import mathematical_physics.continuum_coulomb.one_particle.PlanarNormalized
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSpectralInput
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarNormalized
 
 namespace OAI
 

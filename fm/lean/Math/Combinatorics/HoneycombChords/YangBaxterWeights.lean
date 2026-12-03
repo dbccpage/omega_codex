@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.YangBaxterDefinitions
+import Combinatorics.HoneycombChords.YangBaxterDefinitions
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith

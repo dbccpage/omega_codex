@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SphericalBound
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.Smoothness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SmoothExtensionElimination
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductFixedVectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SphericalBound
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.Smoothness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SmoothExtensionElimination
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductFixedVectors
 
 /-! # Spherical -/
 

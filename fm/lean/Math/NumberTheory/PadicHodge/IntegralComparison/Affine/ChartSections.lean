@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.InternalHom
-import number_theory.padic_hodge.integral_comparison.affine.ModuleExactSections
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleExactSections
 
 /-! # Chart Sections -/
 

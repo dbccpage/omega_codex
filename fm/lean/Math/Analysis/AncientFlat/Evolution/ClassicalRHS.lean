@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.RowIntegral
-import analysis.ancient_flat.evolution.TraceFour
+import Analysis.AncientFlat.Evolution.RowIntegral
+import Analysis.AncientFlat.Evolution.TraceFour
 
 namespace OAI
 noncomputable section

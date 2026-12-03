@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentEnergyTransport
-import number_theory.ostmann.construction.ConstituentPartitionAssignment
+import NumberTheory.Ostmann.Construction.ConstituentEnergyTransport
+import NumberTheory.Ostmann.Construction.ConstituentPartitionAssignment
 
 namespace OAI
 

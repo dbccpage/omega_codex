@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.currents.Restriction
-import geometry.taming_compatibility.hodge.HodgeAntiL2Cross
-import geometry.taming_compatibility.hodge.HodgePositiveCrossLower
+import Geometry.TamingCompatibility.Currents.Restriction
+import Geometry.TamingCompatibility.Hodge.HodgeAntiL2Cross
+import Geometry.TamingCompatibility.Hodge.HodgePositiveCrossLower
 
 namespace OAI
 

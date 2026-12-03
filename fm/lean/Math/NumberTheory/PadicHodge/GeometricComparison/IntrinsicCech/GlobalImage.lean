@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.GlobalSectionNormalization
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ImageNaturality
-import number_theory.padic_hodge.geometric_comparison.cech.GlobalImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.GlobalSectionNormalization
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ImageNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.GlobalImage
 
 /-! # Global Image -/
 

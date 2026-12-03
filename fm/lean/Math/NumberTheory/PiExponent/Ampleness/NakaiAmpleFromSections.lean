@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.ampleness.AmpleCurveDegreePositive
-import number_theory.pi_exponent.ampleness.FinitePullbackAmple
-import number_theory.pi_exponent.ampleness.NakaiEffectivity
-import number_theory.pi_exponent.approximation.ConstantPullbackDegree
-import number_theory.pi_exponent.geometry.FiniteOfNoContractedCurves
-import number_theory.pi_exponent.geometry.ProjectiveEmbeddingCharts
+import NumberTheory.PiExponent.Ampleness.AmpleCurveDegreePositive
+import NumberTheory.PiExponent.Ampleness.FinitePullbackAmple
+import NumberTheory.PiExponent.Ampleness.NakaiEffectivity
+import NumberTheory.PiExponent.Approximation.ConstantPullbackDegree
+import NumberTheory.PiExponent.Geometry.FiniteOfNoContractedCurves
+import NumberTheory.PiExponent.Geometry.ProjectiveEmbeddingCharts
 
 namespace OAI
 

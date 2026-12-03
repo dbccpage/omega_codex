@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SurfaceArcTimeCoordinates
+import Geometry.SurfaceImmersion.Whitney.SurfaceArcTimeCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.MemPairRank
+import Combinatorics.RamseyFive.Geometry.MemPairRank
 
 namespace OAI
 

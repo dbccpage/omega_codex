@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.PacketSpan
-import computability.vpvnp.PairResidentFrameColumn
+import Computability.MultitapeWeakETH.PacketSpan
+import Computability.VPVNP.PairResidentFrameColumn
 
 /-! # Pointwise simulation of an interval copy on the operand tapes -/
 

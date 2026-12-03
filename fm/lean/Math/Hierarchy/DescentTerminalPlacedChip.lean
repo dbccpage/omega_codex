@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedRead
-import hierarchy.DescentTerminalChipBootExtent
+import Hierarchy.DescentTerminalPlacedRead
+import Hierarchy.DescentTerminalChipBootExtent
 
 namespace OAI
 /-! # Actual addresses for the final five scans and both original hidden proposals -/

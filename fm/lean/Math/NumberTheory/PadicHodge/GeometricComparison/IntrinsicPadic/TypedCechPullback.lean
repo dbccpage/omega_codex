@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedSectionPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CommonHomologyMaps
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.OneHomotopySquare
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CohomologyNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedSectionPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CommonHomologyMaps
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.OneHomotopySquare
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CohomologyNaturality
 
 /-! # Typed Cech Pullback -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACubeSelectedSize
+import Computability.BorderVNP.RoutingISACubeSelectedSize
 
 /-! # A uniform numerical room theorem for the selected native cube arena -/
 

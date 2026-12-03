@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.DensityLayers
+import Analysis.Fourier.Restriction.DensityLayers
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring

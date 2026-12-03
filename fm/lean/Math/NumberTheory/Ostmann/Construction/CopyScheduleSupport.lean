@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GraphCopySchedule
+import NumberTheory.Ostmann.Construction.GraphCopySchedule
 
 namespace OAI
 

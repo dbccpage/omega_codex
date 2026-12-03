@@ -1,4 +1,4 @@
-import probability.classical_on.UpperEndpoint
+import Probability.ClassicalON.UpperEndpoint
 
 namespace OAI
 

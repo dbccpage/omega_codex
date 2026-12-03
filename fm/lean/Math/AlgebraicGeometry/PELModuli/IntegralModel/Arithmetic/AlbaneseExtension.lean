@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Albanese
-import algebraic_geometry.pel_moduli.integral_model.ConstructionCapstone
-import algebraic_geometry.quotients.finite_descent.MultiplicationQuotient
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Albanese
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstructionCapstone
+import AlgebraicGeometry.Quotients.FiniteDescent.MultiplicationQuotient
 
 /-! # Albanese Extension -/
 

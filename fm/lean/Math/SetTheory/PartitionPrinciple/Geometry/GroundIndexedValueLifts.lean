@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.IndexedValueLiftCodes
+import SetTheory.PartitionPrinciple.Definability.IndexedValueLiftCodes
 
 namespace OAI
 

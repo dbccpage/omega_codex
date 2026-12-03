@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.parameter.MooreOperator
+import Analysis.PDE.Schauder.Calculus.Parameter.MooreOperator
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise

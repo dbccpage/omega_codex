@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingSigns
-import algebraic_geometry.abelian_moduli.reference_family.ImaginaryHermitianWeights
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingSigns
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ImaginaryHermitianWeights
 
 /-! # Compact Hermitian -/
 

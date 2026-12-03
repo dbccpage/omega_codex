@@ -1,4 +1,4 @@
-import computability.bin_packing.reductions.BinaryLiteralMachine
+import Computability.BinPacking.Reductions.BinaryLiteralMachine
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.OccupiedAxes
+import LinearAlgebra.FiniteFourier.OccupiedAxes
 
 /-! # Grouping the axes of a large tensor product
 

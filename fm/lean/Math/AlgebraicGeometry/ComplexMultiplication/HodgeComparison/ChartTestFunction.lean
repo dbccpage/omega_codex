@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothScalarConstruction
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartAlmostEverywhere
-import algebraic_geometry.complex_multiplication.hodge_comparison.ScalarChartLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothScalarConstruction
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartAlmostEverywhere
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ScalarChartLocalization
 
 /-! # Chart Test Function -/
 

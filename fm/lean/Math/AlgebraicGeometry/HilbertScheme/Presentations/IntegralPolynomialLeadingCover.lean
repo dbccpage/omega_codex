@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.PolynomialLeadingCover
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.LocalizationNumerator
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.PolynomialLeadingCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.LocalizationNumerator
 import Mathlib.RingTheory.Localization.FractionRing
 
 /-! # Integral Polynomial Leading Cover -/

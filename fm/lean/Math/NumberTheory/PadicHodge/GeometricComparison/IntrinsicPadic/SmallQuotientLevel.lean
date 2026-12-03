@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedBaseLevel
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedBaseLevel
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientNaturality
 
 /-! # Small Quotient Level -/
 

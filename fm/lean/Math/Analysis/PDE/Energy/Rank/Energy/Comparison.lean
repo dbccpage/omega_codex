@@ -1,7 +1,7 @@
-import analysis.pde.energy.rank.energy.Formula
-import analysis.pde.energy.rank.energy.Properties
-import analysis.pde.energy.rank.energy.RankSign
-import linear_algebra.mixed_discriminant.GreenNonnegative
+import Analysis.PDE.Energy.Rank.Energy.Formula
+import Analysis.PDE.Energy.Rank.Energy.Properties
+import Analysis.PDE.Energy.Rank.Energy.RankSign
+import LinearAlgebra.MixedDiscriminant.GreenNonnegative
 
 /-! The rank-dependent energy comparison, with the mixed positivity, rank
 truncation, sign, and integration by parts all derived from the actual data. -/

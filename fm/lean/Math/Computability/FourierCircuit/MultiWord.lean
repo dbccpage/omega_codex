@@ -1,4 +1,4 @@
-import computability.fourier_circuit.ParameterAlgebra
+import Computability.FourierCircuit.ParameterAlgebra
 
 namespace OAI
 

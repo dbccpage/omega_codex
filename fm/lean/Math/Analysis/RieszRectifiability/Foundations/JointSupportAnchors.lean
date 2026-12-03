@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.GreedyAffineAnchors
-import analysis.riesz_rectifiability.flatness.JointPlaneGoodSet
-import analysis.riesz_rectifiability.foundations.LargeSubsetEscape
+import Analysis.RieszRectifiability.Flatness.GreedyAffineAnchors
+import Analysis.RieszRectifiability.Flatness.JointPlaneGoodSet
+import Analysis.RieszRectifiability.Foundations.LargeSubsetEscape
 
 namespace OAI
 

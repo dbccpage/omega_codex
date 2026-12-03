@@ -1,4 +1,4 @@
-import probability.continuum_transition.FreeGrand
+import Probability.ContinuumTransition.FreeGrand
 
 namespace OAI
 

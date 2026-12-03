@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.DescentReindex
-import algebraic_geometry.picard.poincare_bundle.recovered.OrdinaryDatum
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.DescentReindex
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OrdinaryDatum
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
 
 /-! # Over Fiber Composition -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeLineCocycle
-import algebraic_geometry.picard.poincare_bundle.FiberFrameProducts
-import algebraic_geometry.picard.poincare_bundle.FiberFrameRatios
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeLineCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.FiberFrameProducts
+import AlgebraicGeometry.Picard.PoincareBundle.FiberFrameRatios
 
 /-! # Natural Product Frames -/
 

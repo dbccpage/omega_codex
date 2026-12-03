@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TruncatedProductMoment
-import number_theory.cubic_moment.estimates.FirstSmoothNeighborhood
+import NumberTheory.CubicMoment.Estimates.TruncatedProductMoment
+import NumberTheory.CubicMoment.Estimates.FirstSmoothNeighborhood
 
 namespace OAI
 

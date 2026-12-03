@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.PositiveLiftedCell
+import Topology.ArtinGroups.Realizations.PositiveLiftedCell
 
 namespace OAI
 

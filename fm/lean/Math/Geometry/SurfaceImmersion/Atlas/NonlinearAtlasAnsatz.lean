@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SupportedChartPullback
-import geometry.surface_immersion.primitive.AtlasPeriodicAnsatz
-import geometry.surface_immersion.primitive.AtlasPrimitiveMapBound
+import Geometry.SurfaceImmersion.Atlas.SupportedChartPullback
+import Geometry.SurfaceImmersion.Primitive.AtlasPeriodicAnsatz
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveMapBound
 
 namespace OAI
 

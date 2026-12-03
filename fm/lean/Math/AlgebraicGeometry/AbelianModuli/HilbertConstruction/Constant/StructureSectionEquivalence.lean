@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.StructureCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.OpenCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.StructureCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.OpenCoefficients
 
 /-! # Structure Section Equivalence -/
 

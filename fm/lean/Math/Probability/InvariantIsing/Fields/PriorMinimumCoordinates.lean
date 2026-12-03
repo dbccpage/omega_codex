@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorTensorMinimum
-import probability.invariant_ising.fields.PriorTensorNamespace
+import Probability.InvariantIsing.Fields.PriorTensorMinimum
+import Probability.InvariantIsing.Fields.PriorTensorNamespace
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FilterItem
-import combinatorics.k_median_recovery.encoding.RationalBest
-import combinatorics.k_median_recovery.branching.CategoricalScore
+import Combinatorics.KMedianRecovery.Recovery.FilterItem
+import Combinatorics.KMedianRecovery.Encoding.RationalBest
+import Combinatorics.KMedianRecovery.Branching.CategoricalScore
 
 namespace OAI
 

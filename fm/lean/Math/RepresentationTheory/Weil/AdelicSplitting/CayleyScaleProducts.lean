@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CayleyMatrixBaseChange
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.CayleyMatrixBaseChange
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Cayley Scale Products -/
 

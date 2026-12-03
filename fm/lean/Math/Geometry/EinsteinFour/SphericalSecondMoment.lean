@@ -1,4 +1,4 @@
-import geometry.einstein_four.SphericalMeasureInvariance
+import Geometry.EinsteinFour.SphericalMeasureInvariance
 
 namespace OAI
 

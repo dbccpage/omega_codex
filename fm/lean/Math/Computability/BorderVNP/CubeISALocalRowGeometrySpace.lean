@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowSpace
-import computability.border_vnp.CubeISAHeaderInstallBoot
+import Computability.BorderVNP.CubeISALocalRowSpace
+import Computability.BorderVNP.CubeISAHeaderInstallBoot
 
 /-! # Native row workspace and arithmetic bounds from the actual geometric arena -/
 

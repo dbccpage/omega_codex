@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.RieszDenominatorBounds
+import NumberTheory.JointDickman.Analysis.RieszDenominatorBounds
 import PrimeNumberTheoremAnd.PerronFormula
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity

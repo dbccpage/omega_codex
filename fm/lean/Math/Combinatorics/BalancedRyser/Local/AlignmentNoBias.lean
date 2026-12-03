@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.AlignmentNormalization
+import Combinatorics.BalancedRyser.Local.AlignmentNormalization
 
 namespace OAI
 

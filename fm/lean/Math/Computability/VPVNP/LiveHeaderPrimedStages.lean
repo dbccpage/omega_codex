@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderPrefix
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PairedChain
+import Computability.VPVNP.LiveHeaderPrefix
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PairedChain
 
 /-!
 # Native primed index stages in the live header program

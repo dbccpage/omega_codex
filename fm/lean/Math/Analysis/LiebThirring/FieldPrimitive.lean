@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FieldRegularity
+import Analysis.LiebThirring.FieldRegularity
 
 namespace OAI
 

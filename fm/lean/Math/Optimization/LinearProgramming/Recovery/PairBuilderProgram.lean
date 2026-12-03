@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.PairBuilderLayout
-import optimization.linear_programming.recovery.PairBuilderHeaders
-import optimization.linear_programming.recovery.PairBuilderBounds
-import optimization.linear_programming.recovery.BankRead
+import Optimization.LinearProgramming.Recovery.PairBuilderLayout
+import Optimization.LinearProgramming.Recovery.PairBuilderHeaders
+import Optimization.LinearProgramming.Recovery.PairBuilderBounds
+import Optimization.LinearProgramming.Recovery.BankRead
 
 /-! Register layout and fixed instruction sequence for both orderings of a complementary basis pair. -/
 namespace OAI

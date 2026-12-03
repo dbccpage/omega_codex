@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global.PureSectionClass
-import number_theory.padic_hodge.integral_comparison.cech.ConcentratedCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureSectionClass
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentratedCohomology
 
 /-! # Pure Intrinsic Coordinates -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.traceless.TracelessFiniteScalarExcision
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Traceless.TracelessFiniteScalarExcision
 
 namespace OAI
 

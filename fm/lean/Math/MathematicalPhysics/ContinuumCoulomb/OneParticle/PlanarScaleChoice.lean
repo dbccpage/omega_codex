@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarPolynomialScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarPolynomialScale
 
 namespace OAI
 

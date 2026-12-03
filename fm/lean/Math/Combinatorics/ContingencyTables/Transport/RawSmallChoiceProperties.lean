@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ChoiceContextEnumeration
+import Combinatorics.ContingencyTables.Transport.ChoiceContextEnumeration
 
 namespace OAI
 

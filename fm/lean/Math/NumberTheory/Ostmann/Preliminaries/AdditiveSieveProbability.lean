@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.PublishedAdditiveSieve
-import number_theory.ostmann.supply.NaturalResidueAverage
+import NumberTheory.Ostmann.Preliminaries.PublishedAdditiveSieve
+import NumberTheory.Ostmann.Supply.NaturalResidueAverage
 
 namespace OAI
 

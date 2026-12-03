@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MaskedModelTerminalBranches
-import analysis.circle_domains.rigidity.AssembledMaskedModel
-import analysis.circle_domains.transfer.TerminalTransfer
+import Analysis.CircleDomains.Rigidity.MaskedModelTerminalBranches
+import Analysis.CircleDomains.Rigidity.AssembledMaskedModel
+import Analysis.CircleDomains.Transfer.TerminalTransfer
 
 namespace OAI
 

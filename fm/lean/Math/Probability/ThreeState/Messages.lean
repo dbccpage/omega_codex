@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.Expectations
+import Probability.ThreeState.Expectations
 
 namespace OAI
 

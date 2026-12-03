@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramCore
-import algorithms.subexponential_sat.sqrt_log.LayoutOwnerFiberProgram
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramFrame
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.SubexpDenseLiteralPadding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramCore
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutOwnerFiberProgram
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramFrame
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SubexpDenseLiteralPadding
 
 namespace OAI.Algorithms
 

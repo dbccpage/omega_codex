@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.CasimirOperatorPowBound
-import measure_theory.falconer_completion.fourier.StationaryInverseUnit3
-import measure_theory.falconer_completion.sphere.AngularDerivativeBound3
+import MeasureTheory.FalconerCompletion.Estimates.CasimirOperatorPowBound
+import MeasureTheory.FalconerCompletion.Fourier.StationaryInverseUnit3
+import MeasureTheory.FalconerCompletion.Sphere.AngularDerivativeBound3
 
 namespace OAI
 

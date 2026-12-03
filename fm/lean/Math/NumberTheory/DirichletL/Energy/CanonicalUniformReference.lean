@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.CanonicalReferencePaid
-import number_theory.dirichlet_l.energy.BandSubtypeTransport
+import NumberTheory.DirichletL.Energy.CanonicalReferencePaid
+import NumberTheory.DirichletL.Energy.BandSubtypeTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.SingleCover
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.SingleCover
 
 /-! # Cech Sections -/
 

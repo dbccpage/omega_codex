@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalLocalPortNames
-import hierarchy.DescentTerminalRouteRows
-import hierarchy.DescentTerminalLocalPortGather
+import Hierarchy.DescentTerminalLocalPortNames
+import Hierarchy.DescentTerminalRouteRows
+import Hierarchy.DescentTerminalLocalPortGather
 
 namespace OAI
 /-! # Agreement of the issued local tokens with the actual two orders in every occupied bin -/

@@ -1,8 +1,8 @@
-import hierarchy.DescentExteriorRelocatedContents
-import hierarchy.DescentExteriorShelf
-import hierarchy.DescentPublicExteriorRelocation
-import hierarchy.DescentExteriorContent
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorRelocatedContents
+import Hierarchy.DescentExteriorShelf
+import Hierarchy.DescentPublicExteriorRelocation
+import Hierarchy.DescentExteriorContent
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 

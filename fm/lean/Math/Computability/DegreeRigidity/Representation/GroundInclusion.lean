@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalContainer
-import computability.degree_rigidity.set_models.InternalCheckRecursion
+import Computability.DegreeRigidity.SetModels.InternalContainer
+import Computability.DegreeRigidity.SetModels.InternalCheckRecursion
 
 namespace OAI
 

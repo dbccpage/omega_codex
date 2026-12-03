@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.SmallSum
+import NumberTheory.DirichletL.PrimeRows.SmallSum
 
 namespace OAI
 

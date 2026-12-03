@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.CountableShannonInformation
-import number_theory.duke_prime_degree.entropy.RefinedReturnPartition
+import NumberTheory.DukePrimeDegree.Entropy.CountableShannonInformation
+import NumberTheory.DukePrimeDegree.Entropy.RefinedReturnPartition
 
 namespace OAI
 

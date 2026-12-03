@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarFiniteOverlap
-import probability.invariant_ising.cavity.CavityPhysicalSpinCutoff
+import Probability.InvariantIsing.Cavity.CavityHaarFiniteOverlap
+import Probability.InvariantIsing.Cavity.CavityPhysicalSpinCutoff
 
 namespace OAI
 

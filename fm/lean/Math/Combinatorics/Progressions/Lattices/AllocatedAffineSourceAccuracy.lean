@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedCanonicalBudget
+import Combinatorics.Progressions.Dynamics.AllocatedCanonicalBudget
 
 namespace OAI
 

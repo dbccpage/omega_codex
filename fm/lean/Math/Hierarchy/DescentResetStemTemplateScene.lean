@@ -1,8 +1,8 @@
-import hierarchy.DescentResetStemMaskedPorts
-import hierarchy.DescentResetStemShapeTemplate
-import hierarchy.DescentResetStemTicketBook
-import hierarchy.DescentResetStemLiveDescriptor
-import hierarchy.DescentOrdinaryMetaRAM
+import Hierarchy.DescentResetStemMaskedPorts
+import Hierarchy.DescentResetStemShapeTemplate
+import Hierarchy.DescentResetStemTicketBook
+import Hierarchy.DescentResetStemLiveDescriptor
+import Hierarchy.DescentOrdinaryMetaRAM
 
 namespace OAI
 /-! # The measured public stem template resolves to the physical row emitted at every occupied host -/

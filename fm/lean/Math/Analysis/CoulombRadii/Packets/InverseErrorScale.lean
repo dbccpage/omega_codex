@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.UniformGroundStateCountControl
-import analysis.coulomb_radii.field_analysis.AtomicGapScale
-import analysis.coulomb_radii.field_analysis.PoissonInterior
+import Analysis.CoulombRadii.LimitTheory.UniformGroundStateCountControl
+import Analysis.CoulombRadii.FieldAnalysis.AtomicGapScale
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
 
 namespace OAI
 

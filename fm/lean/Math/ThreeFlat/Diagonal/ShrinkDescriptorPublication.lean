@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkDescriptorReadback
+import ThreeFlat.Diagonal.ShrinkDescriptorReadback
 
 namespace OAI
 /-! # Word equations for the six persistent shrinking-stage site tables -/

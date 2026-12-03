@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.NormalizationProgram
-import mathematical_physics.continuum_coulomb.programs.GaussianFrequencyProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.NormalizationProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.GaussianFrequencyProgram
 
 namespace OAI
 

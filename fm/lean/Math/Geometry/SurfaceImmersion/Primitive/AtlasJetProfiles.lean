@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasPhaseStability
-import geometry.surface_immersion.geometry.LowJetCompactRange
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseStability
+import Geometry.SurfaceImmersion.Geometry.LowJetCompactRange
 
 namespace OAI
 

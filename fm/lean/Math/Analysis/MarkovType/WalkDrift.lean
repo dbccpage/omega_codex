@@ -8,8 +8,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import analysis.markov_type.WordReduction
-import analysis.markov_type.WeightedEvents
+import Analysis.MarkovType.WordReduction
+import Analysis.MarkovType.WeightedEvents
 
 namespace OAI
 

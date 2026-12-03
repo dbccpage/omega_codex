@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerFormParallel
-import algebraic_geometry.complex_multiplication.hodge_comparison.Powers
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerFormParallel
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Powers
 
 /-! # Kahler Powers Parallel -/
 

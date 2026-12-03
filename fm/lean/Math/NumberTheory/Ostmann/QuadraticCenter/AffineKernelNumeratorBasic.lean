@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.BiasSelectionWindows
-import number_theory.ostmann.quadratic_center.KernelFunctions
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionWindows
+import NumberTheory.Ostmann.QuadraticCenter.KernelFunctions
 
 namespace OAI
 

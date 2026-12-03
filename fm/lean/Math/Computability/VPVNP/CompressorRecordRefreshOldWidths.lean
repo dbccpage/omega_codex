@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRefreshExternal
-import computability.vpvnp.DegreeRefreshPass
+import Computability.VPVNP.CompressorRecordRefreshExternal
+import Computability.VPVNP.DegreeRefreshPass
 
 /-!
 # Gathering the old actual widths in source-port order

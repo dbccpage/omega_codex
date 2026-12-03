@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import combinatorics.progressions.estimates.RationalRowReduction
-import combinatorics.progressions.estimates.ScalarExtensionSubstitution
+import Combinatorics.Progressions.Estimates.RationalRowReduction
+import Combinatorics.Progressions.Estimates.ScalarExtensionSubstitution
 
 namespace OAI
 

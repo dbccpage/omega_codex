@@ -1,7 +1,7 @@
-import information_theory.boolean_noise.EndpointLimits
-import information_theory.boolean_noise.EntropyBounds
-import information_theory.boolean_noise.InverseScalars
-import information_theory.soft_channel.Thinning
+import InformationTheory.BooleanNoise.EndpointLimits
+import InformationTheory.BooleanNoise.EntropyBounds
+import InformationTheory.BooleanNoise.InverseScalars
+import InformationTheory.SoftChannel.Thinning
 
 namespace OAI
 

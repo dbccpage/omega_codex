@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.TypeIMatrixColumns
-import analysis.bounded_hochschild.CentralSupportCuts
-import analysis.bounded_hochschild.FiniteProjectionExtension
+import Analysis.BoundedHochschild.TypeIMatrixColumns
+import Analysis.BoundedHochschild.CentralSupportCuts
+import Analysis.BoundedHochschild.FiniteProjectionExtension
 
 namespace OAI
 

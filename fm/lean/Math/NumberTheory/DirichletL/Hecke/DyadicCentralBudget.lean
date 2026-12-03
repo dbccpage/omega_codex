@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DyadicScale
-import number_theory.dirichlet_l.hecke.DyadicTailBudget
+import NumberTheory.DirichletL.Hecke.DyadicScale
+import NumberTheory.DirichletL.Hecke.DyadicTailBudget
 
 namespace OAI
 

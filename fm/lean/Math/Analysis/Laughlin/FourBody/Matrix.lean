@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.Basic
-import analysis.laughlin.operators.RationalPSD
+import Analysis.Laughlin.FourBody.Basic
+import Analysis.Laughlin.Operators.RationalPSD
 
 namespace OAI
 

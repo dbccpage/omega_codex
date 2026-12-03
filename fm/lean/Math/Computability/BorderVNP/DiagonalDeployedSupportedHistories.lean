@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
-import computability.border_vnp.DiagonalDeployedFrozenBoots
-import computability.border_vnp.DiagonalFrozenSignedInstallation
-import computability.border_vnp.DiagonalChosenSupportedHistories
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalDeployedFrozenBoots
+import Computability.BorderVNP.DiagonalFrozenSignedInstallation
+import Computability.BorderVNP.DiagonalChosenSupportedHistories
 
 /-! # Physical profile recognition on the deployed frozen sites -/
 

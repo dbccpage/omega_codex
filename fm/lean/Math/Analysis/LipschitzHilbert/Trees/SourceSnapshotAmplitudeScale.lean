@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSnapshotSize
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotSize
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
 
 namespace OAI
 

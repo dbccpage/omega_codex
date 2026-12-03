@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireReplayAdmission
-import hierarchy.TaggedWireReachable
+import Hierarchy.TaggedWireReplayAdmission
+import Hierarchy.TaggedWireReachable
 
 namespace OAI
 /-! # The original full private input realizing each reachable physical state -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstReferenceBlock
-import number_theory.dirichlet_l.moments.FirstPhysicalActiveDictionary
-import number_theory.dirichlet_l.moments.FirstNonexceptionalLocalWeightSum
+import NumberTheory.DirichletL.Moments.FirstReferenceBlock
+import NumberTheory.DirichletL.Moments.FirstPhysicalActiveDictionary
+import NumberTheory.DirichletL.Moments.FirstNonexceptionalLocalWeightSum
 
 namespace OAI
 

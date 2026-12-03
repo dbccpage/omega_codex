@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReaderInputs
-import computability.border_vnp.RateCrossing
+import Computability.BorderVNP.DiagonalReaderInputs
+import Computability.BorderVNP.RateCrossing
 
 /-! # Simultaneous asymptotic room for the native reader
 

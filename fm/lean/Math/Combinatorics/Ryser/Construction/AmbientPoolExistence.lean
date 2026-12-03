@@ -1,8 +1,8 @@
-import combinatorics.ryser.construction.AmbientDeletionPoolLaw
-import combinatorics.ryser.construction.GroupSelection
-import combinatorics.ryser.construction.PoolThinAsymptotic
-import combinatorics.ryser.line_cover.Main
-import combinatorics.ryser.selection.Main
+import Combinatorics.Ryser.Construction.AmbientDeletionPoolLaw
+import Combinatorics.Ryser.Construction.GroupSelection
+import Combinatorics.Ryser.Construction.PoolThinAsymptotic
+import Combinatorics.Ryser.LineCover.Main
+import Combinatorics.Ryser.Selection.Main
 
 namespace OAI
 

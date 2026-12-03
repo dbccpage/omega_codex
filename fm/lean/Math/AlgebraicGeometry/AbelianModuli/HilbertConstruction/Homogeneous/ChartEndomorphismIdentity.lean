@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.SubalgebraChartEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.AwayEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.SubalgebraChartEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.AwayEvaluation
 
 /-! # Chart Endomorphism Identity -/
 

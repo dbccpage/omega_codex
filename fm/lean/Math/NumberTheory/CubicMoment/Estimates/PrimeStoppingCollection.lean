@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeStoppingPairs
+import NumberTheory.CubicMoment.Estimates.PrimeStoppingPairs
 
 namespace OAI
 

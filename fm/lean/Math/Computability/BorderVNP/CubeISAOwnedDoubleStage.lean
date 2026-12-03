@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedSingleStage
+import Computability.BorderVNP.CubeISAOwnedSingleStage
 
 /-! # Both oriented singleton scatters on an unordered group row -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DehomogenizedExponent
-import combinatorics.progressions.lattices.AffineCoefficientSubspace
+import Combinatorics.Progressions.Estimates.DehomogenizedExponent
+import Combinatorics.Progressions.Lattices.AffineCoefficientSubspace
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.signed_program.SignedFrameCircuit
-import linear_algebra.spectral_books.signed_program.SignedFrameRun
-import linear_algebra.spectral_books.signed_program.SignedProgramHotLookup
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameCircuit
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameRun
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramHotLookup
 
 /-! # A signed-machine tick on the packed verifier registers
 

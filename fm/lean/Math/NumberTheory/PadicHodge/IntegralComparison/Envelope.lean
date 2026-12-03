@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.PowerEnvelope
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PowerEnvelope
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
 
 /-! # Envelope -/
 

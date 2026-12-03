@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.energy.CircularEnergy
+import Geometry.BallPacking.Energy.CircularEnergy
 
 namespace OAI
 

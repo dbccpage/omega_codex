@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentPhysicalMixedCapture
 
 namespace OAI
 /-! # The earlier compact-directory registers at the native rank-port entry -/

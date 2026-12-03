@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedSharedCountBank
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentInitialRolePages
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentSeedNodeChart
-import hierarchy.DescentSeedPrintedPitch
+import Hierarchy.DescentSeedSharedCountBank
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentInitialRolePages
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentSeedNodeChart
+import Hierarchy.DescentSeedPrintedPitch
 
 namespace OAI
 /-! # The seed's actual node, argument, role, and host count addresses -/

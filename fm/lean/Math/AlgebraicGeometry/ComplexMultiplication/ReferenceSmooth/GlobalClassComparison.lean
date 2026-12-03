@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.CanonicalSingularGlobalClasses
-import algebraic_geometry.complex_multiplication.reference.SingularConstantCohomologyNaturality
-import algebraic_geometry.complex_multiplication.reference.ComparisonHyperSquare
-import algebraic_topology.cohomology.singular.GlobalSmoothComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.CanonicalSingularGlobalClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularConstantCohomologyNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.ComparisonHyperSquare
+import AlgebraicTopology.Cohomology.Singular.GlobalSmoothComparison
 
 /-! # Global Class Comparison -/
 

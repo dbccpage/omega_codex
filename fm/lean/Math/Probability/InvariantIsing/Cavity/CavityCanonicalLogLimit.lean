@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPhysicalLogLimit
-import probability.invariant_ising.cavity.CavityCanonicalHaarLog
+import Probability.InvariantIsing.Cavity.CavityPhysicalLogLimit
+import Probability.InvariantIsing.Cavity.CavityCanonicalHaarLog
 
 namespace OAI
 

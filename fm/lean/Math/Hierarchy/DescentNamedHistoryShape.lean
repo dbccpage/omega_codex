@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSeedInitialShape
-import hierarchy.DescentNamedEpochs
-import hierarchy.DescentChronologicalBundle
-import hierarchy.DescentBundleSeedEpoch
+import Hierarchy.DescentNamedSeedInitialShape
+import Hierarchy.DescentNamedEpochs
+import Hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentBundleSeedEpoch
 
 namespace OAI
 /-! # Aligned bundles for the physical seed and its actual chosen ordinary/reset chronology -/

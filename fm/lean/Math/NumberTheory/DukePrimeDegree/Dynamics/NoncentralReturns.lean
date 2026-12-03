@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ExceptionalSetExclusion
-import number_theory.duke_prime_degree.dynamics.ShearingSelectedConvergence
+import NumberTheory.DukePrimeDegree.Arithmetic.ExceptionalSetExclusion
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingSelectedConvergence
 
 namespace OAI
 

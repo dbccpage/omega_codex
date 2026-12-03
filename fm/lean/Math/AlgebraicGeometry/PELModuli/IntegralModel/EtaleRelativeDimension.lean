@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.DimensionUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.DimensionUniqueness
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Etale Relative Dimension -/

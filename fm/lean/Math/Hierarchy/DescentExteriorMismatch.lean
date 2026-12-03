@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorKeyRAM
-import hierarchy.DescentExteriorHeader
-import hierarchy.ProtocolRAMStackSlice
+import Hierarchy.DescentExteriorKeyRAM
+import Hierarchy.DescentExteriorHeader
+import Hierarchy.ProtocolRAMStackSlice
 
 namespace OAI
 /-! # A native zero bin rejects every incorrectly proposed exterior array -/

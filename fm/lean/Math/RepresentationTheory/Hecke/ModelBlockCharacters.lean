@@ -1,5 +1,5 @@
-import representation_theory.hecke.ModelLieRanks
-import representation_theory.hecke.BlockCharacters
+import RepresentationTheory.Hecke.ModelLieRanks
+import RepresentationTheory.Hecke.BlockCharacters
 
 /-! # Model Block Characters -/
 

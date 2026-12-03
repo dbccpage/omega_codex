@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticNegativeEstimate
-import number_theory.cubic_moment.transform.MetaplecticRetainedPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticNegativeEstimate
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedPowers
 
 namespace OAI
 

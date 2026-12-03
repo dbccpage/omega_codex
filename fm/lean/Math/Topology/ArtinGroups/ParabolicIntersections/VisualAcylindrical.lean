@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.TreeBranchingHyperbolic
-import topology.artin_groups.parabolic_intersections.VisualInfiniteBranching
+import Topology.ArtinGroups.ParabolicIntersections.TreeBranchingHyperbolic
+import Topology.ArtinGroups.ParabolicIntersections.VisualInfiniteBranching
 
 namespace OAI
 

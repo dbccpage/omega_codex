@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.InitialChoiceProgram
-import combinatorics.contingency_tables.counting.CompanionArithmeticProposal
-import combinatorics.matching_count.machines.TreeFiniteCollections
+import Combinatorics.ContingencyTables.Machines.InitialChoiceProgram
+import Combinatorics.ContingencyTables.Counting.CompanionArithmeticProposal
+import Combinatorics.MatchingCount.Machines.TreeFiniteCollections
 import Mathlib.Data.List.NodupEquivFin
 
 namespace OAI

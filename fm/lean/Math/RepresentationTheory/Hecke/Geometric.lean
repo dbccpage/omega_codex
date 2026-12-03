@@ -1,5 +1,5 @@
-import representation_theory.hecke.GeometricFamily
-import representation_theory.hecke.IntrinsicConclusion
+import RepresentationTheory.Hecke.GeometricFamily
+import RepresentationTheory.Hecke.IntrinsicConclusion
 
 /-! # Geometric -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.Encoding
+import MathematicalPhysics.AlternatingFlow.Encoding
 
 namespace OAI
 

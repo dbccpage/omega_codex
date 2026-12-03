@@ -1,5 +1,5 @@
-import geometry.relativity.cks.VolumeMeasurable
-import geometry.relativity.cks.VolumeTransition
+import Geometry.Relativity.CKS.VolumeMeasurable
+import Geometry.Relativity.CKS.VolumeTransition
 
 namespace OAI
 

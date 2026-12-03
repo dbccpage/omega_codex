@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportMixedGuarded
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportSourceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportMixedGuarded
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportSourceBasic
 
 namespace OAI
 

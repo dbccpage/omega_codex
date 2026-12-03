@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorPublishedHeadPackets
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorSourceScanned
+import Computability.VPVNP.CompressorPublishedHeadPackets
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorSourceScanned
 
 /-! # Installing consecutive header writes at their block ordinals
 

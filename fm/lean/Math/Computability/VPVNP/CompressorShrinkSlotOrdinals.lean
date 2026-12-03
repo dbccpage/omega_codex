@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkSlotScheduledRuns
-import computability.vpvnp.CompressorRecordsOrdinalRun
-import computability.vpvnp.CompressorSourceTransport
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.CompressorShrinkSlotScheduledRuns
+import Computability.VPVNP.CompressorRecordsOrdinalRun
+import Computability.VPVNP.CompressorSourceTransport
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # Guarded cursors of the shrinking slot program

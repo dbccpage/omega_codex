@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TransportedBall
-import representation_theory.theta.geometric.KernelLineStability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TransportedBall
+import RepresentationTheory.Theta.Geometric.KernelLineStability
 
 /-! # Intrinsic Periods -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicChernComparison
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.GlobalGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.GlobalGluing
 
 /-! # Holomorphic Iso Class -/
 

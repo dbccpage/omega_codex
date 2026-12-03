@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.projection.SliceThom
-import algebraic_geometry.cycle_class.thom.projection.SliceFiberEquiv
-import algebraic_geometry.cycle_class.thom.LocalExt
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceThom
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceFiberEquiv
+import AlgebraicGeometry.CycleClass.Thom.LocalExt
 
 /-! # Projection -/
 

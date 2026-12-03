@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.HighRankEntropy
+import Combinatorics.SharpRamsey.Entropy.HighRankEntropy
 
 namespace OAI
 

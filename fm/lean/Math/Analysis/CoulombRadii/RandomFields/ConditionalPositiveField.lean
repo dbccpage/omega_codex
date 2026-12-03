@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PositiveField
-import analysis.coulomb_radii.screening.ScreeningNormalization
+import Analysis.CoulombRadii.FieldAnalysis.PositiveField
+import Analysis.CoulombRadii.Screening.ScreeningNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.FunctionNetwork
-import linear_algebra.matrix_exponent.Network
+import LinearAlgebra.MatrixExponent.FunctionNetwork
+import LinearAlgebra.MatrixExponent.Network
 
 section
 /-!

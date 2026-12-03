@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteCascadeSpinAverage
-import probability.invariant_ising.cavity.CavityGaussianCappedNumerator
+import Probability.InvariantIsing.Cavity.CavityFiniteCascadeSpinAverage
+import Probability.InvariantIsing.Cavity.CavityGaussianCappedNumerator
 
 namespace OAI
 

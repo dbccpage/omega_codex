@@ -1,6 +1,6 @@
-import geometry.einstein_four.FiniteRadialComparison
-import geometry.einstein_four.ScalarNormalizer
-import geometry.einstein_four.SineModeLimit
+import Geometry.EinsteinFour.FiniteRadialComparison
+import Geometry.EinsteinFour.ScalarNormalizer
+import Geometry.EinsteinFour.SineModeLimit
 
 namespace OAI
 

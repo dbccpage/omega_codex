@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PulledMultiplicationUnits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PulledMultiplicationUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberProductOrigin
 
 /-! # Frame Reference Unit -/
 

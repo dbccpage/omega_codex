@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.LastEntryCuts
+import Analysis.CircleDomains.Selection.LastEntryCuts
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 
 namespace OAI

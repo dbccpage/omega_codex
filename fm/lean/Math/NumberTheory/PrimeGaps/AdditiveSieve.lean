@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.CharacterErrors
+import NumberTheory.PrimeGaps.CharacterErrors
 
 namespace OAI
 

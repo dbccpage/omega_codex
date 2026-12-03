@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.NoncomparableOriginalPointwise
+import MeasureTheory.Falconer.Estimates.NoncomparableOriginalPointwise
 
 namespace OAI
 

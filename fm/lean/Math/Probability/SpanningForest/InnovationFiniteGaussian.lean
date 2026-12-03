@@ -1,7 +1,7 @@
-import probability.spanning_forest.InnovationGaussianProcess
-import probability.spanning_forest.InnovationMartingale
-import probability.spanning_forest.BrownianFamilyPast
-import probability.spanning_forest.GaussianSum
+import Probability.SpanningForest.InnovationGaussianProcess
+import Probability.SpanningForest.InnovationMartingale
+import Probability.SpanningForest.BrownianFamilyPast
+import Probability.SpanningForest.GaussianSum
 
 namespace OAI
 

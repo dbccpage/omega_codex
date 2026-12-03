@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ChosenBasisGeometryBounds
+import Combinatorics.Progressions.Linear.ChosenBasisGeometryBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.crossing.ConnectorSupportingLines
+import Combinatorics.Crossing.ConnectorSupportingLines
 
 namespace OAI
 

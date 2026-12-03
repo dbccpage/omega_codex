@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ShiftedLogarithmPairing
+import Geometry.RCD.Heat.ShiftedLogarithmPairing
 
 namespace OAI
 

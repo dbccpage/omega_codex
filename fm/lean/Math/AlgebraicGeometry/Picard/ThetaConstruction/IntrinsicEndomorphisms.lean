@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DefinitionsIntegral
-import arithmetic_geometry.descent.cm_variety.MarkedPeriodClassification
+import AlgebraicGeometry.Picard.ThetaConstruction.DefinitionsIntegral
+import ArithmeticGeometry.Descent.CMVariety.MarkedPeriodClassification
 
 /-! # Intrinsic Endomorphisms -/
 

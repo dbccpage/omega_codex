@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.Objects
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Objects
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Models -/
 

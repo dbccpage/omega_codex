@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedPhysicalNormalizer
+import Combinatorics.ContingencyTables.Rooted.RootedPhysicalNormalizer
 
 namespace OAI
 

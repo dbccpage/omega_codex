@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedFlatnessSpectatorFacade
-import number_theory.ostmann.construction.InitialEtaConstructionInterface
+import NumberTheory.Ostmann.Characters.MixedFlatnessSpectatorFacade
+import NumberTheory.Ostmann.Construction.InitialEtaConstructionInterface
 
 namespace OAI
 

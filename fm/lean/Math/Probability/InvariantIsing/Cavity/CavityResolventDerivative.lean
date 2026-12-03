@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityProjectedInnovation
+import Probability.InvariantIsing.Cavity.CavityProjectedInnovation
 
 namespace OAI
 

@@ -1,11 +1,11 @@
 import Mathlib
-import computability.finite_compiler.Quotients
-import computability.finite_compiler.SelfReference
-import computability.finite_compiler.UniformPaths
-import group_theory.boone_higman.Basic
-import group_theory.boone_higman.PartialAffine
-import group_theory.boone_higman.WordProblem
-import group_theory.simple_overgroups.TruncatedAlgebra
+import Computability.FiniteCompiler.Quotients
+import Computability.FiniteCompiler.SelfReference
+import Computability.FiniteCompiler.UniformPaths
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.BooneHigman.PartialAffine
+import GroupTheory.BooneHigman.WordProblem
+import GroupTheory.SimpleOvergroups.TruncatedAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.coxeter.BraidCoreFirstTarget
+import Topology.ArtinGroups.Coxeter.BraidCoreFirstTarget
 
 namespace OAI
 

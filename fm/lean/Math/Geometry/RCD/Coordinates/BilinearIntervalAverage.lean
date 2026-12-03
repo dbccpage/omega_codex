@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.IntervalBilinearEnergy
+import Geometry.RCD.Coordinates.IntervalBilinearEnergy
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

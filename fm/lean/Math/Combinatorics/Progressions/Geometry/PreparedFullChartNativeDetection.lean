@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeMajorCorrelationFamily
-import combinatorics.progressions.estimates.PreparedCenteredModelMarginalData
-import combinatorics.progressions.estimates.ProductiveFrozenLocalMajorFamily
+import Combinatorics.Progressions.Estimates.NativeMajorCorrelationFamily
+import Combinatorics.Progressions.Estimates.PreparedCenteredModelMarginalData
+import Combinatorics.Progressions.Estimates.ProductiveFrozenLocalMajorFamily
 
 namespace OAI
 

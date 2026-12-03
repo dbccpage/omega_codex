@@ -1,4 +1,4 @@
-import probability.fk_maps.MetricLimit
+import Probability.FKMaps.MetricLimit
 
 namespace OAI
 

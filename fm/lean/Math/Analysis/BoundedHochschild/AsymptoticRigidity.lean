@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.FirstLetter
-import analysis.bounded_hochschild.Ultrapowers
+import Analysis.BoundedHochschild.FirstLetter
+import Analysis.BoundedHochschild.Ultrapowers
 
 namespace OAI
 

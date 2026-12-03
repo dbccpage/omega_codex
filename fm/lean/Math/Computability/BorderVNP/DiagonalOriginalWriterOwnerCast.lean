@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPinnedRouteObservation
+import Computability.BorderVNP.DiagonalPinnedRouteObservation
 
 /-! # The original writer's matching selector under equal team assignments -/
 

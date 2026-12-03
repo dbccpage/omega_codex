@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.LocallyFiniteGermGluing
-import algebraic_topology.cohomology.singular.GlobalSheafificationRepresentatives
-import algebraic_topology.de_rham.comparison.ParacompactShrinkingCover
+import AlgebraicTopology.Cohomology.Singular.LocallyFiniteGermGluing
+import AlgebraicTopology.Cohomology.Singular.GlobalSheafificationRepresentatives
+import AlgebraicTopology.DeRham.Comparison.ParacompactShrinkingCover
 
 /-! # Paracompact Sheafification Representatives -/
 

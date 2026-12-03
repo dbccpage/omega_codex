@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.PrimeTestCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PrimeTestCells
 
 namespace OAI
 

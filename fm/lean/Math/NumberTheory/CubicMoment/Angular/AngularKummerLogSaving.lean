@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeLogSavingPowers
-import number_theory.cubic_moment.angular.AngularKummerWeightVariation
+import NumberTheory.CubicMoment.Estimates.PrimeLogSavingPowers
+import NumberTheory.CubicMoment.Angular.AngularKummerWeightVariation
 
 namespace OAI
 

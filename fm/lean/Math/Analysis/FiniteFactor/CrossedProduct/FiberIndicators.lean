@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.RotationCommutant
-import analysis.finite_factor.crossed_product.VacuumFunctional
+import Analysis.FiniteFactor.CrossedProduct.RotationCommutant
+import Analysis.FiniteFactor.CrossedProduct.VacuumFunctional
 
 namespace OAI
 

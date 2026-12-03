@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.BlockRegularization
-import measure_theory.falconer.recursion.PrefixCounting
+import MeasureTheory.Falconer.Recursion.BlockRegularization
+import MeasureTheory.Falconer.Recursion.PrefixCounting
 
 namespace OAI
 

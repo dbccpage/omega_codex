@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.modules.TInductionHomology
+import Algebra.AuslanderReiten.Modules.TInductionHomology
 import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 

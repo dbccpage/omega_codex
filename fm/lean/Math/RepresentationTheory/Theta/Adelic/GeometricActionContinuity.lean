@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.ComplexIntrinsicAction
+import RepresentationTheory.Theta.Adelic.ComplexIntrinsicAction
 
 /-! # Geometric Action Continuity -/
 

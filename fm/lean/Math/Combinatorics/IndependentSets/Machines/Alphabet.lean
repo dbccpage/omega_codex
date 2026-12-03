@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineAffineLookup
-import combinatorics.independent_sets.machines.MachineTableRows
-import combinatorics.independent_sets.expansion.ExpanderTableWords
-import combinatorics.independent_sets.machines.MachineFixedDivMod
-import combinatorics.independent_sets.machines.MachineCloudSelect
-import combinatorics.independent_sets.expansion.PreprocessingInternalRows
+import Combinatorics.IndependentSets.Machines.MachineAffineLookup
+import Combinatorics.IndependentSets.Machines.MachineTableRows
+import Combinatorics.IndependentSets.Expansion.ExpanderTableWords
+import Combinatorics.IndependentSets.Machines.MachineFixedDivMod
+import Combinatorics.IndependentSets.Machines.MachineCloudSelect
+import Combinatorics.IndependentSets.Expansion.PreprocessingInternalRows
 
 namespace OAI
 

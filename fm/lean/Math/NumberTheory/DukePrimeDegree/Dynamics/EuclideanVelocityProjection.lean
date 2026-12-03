@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.TransferredVelocity
-import number_theory.duke_prime_degree.geometry.ProjectionFromDistances
+import NumberTheory.DukePrimeDegree.Dynamics.TransferredVelocity
+import NumberTheory.DukePrimeDegree.Geometry.ProjectionFromDistances
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

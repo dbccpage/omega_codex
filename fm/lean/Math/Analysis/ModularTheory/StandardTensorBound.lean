@@ -1,6 +1,6 @@
-import analysis.modular_theory.OperatorTensorBound
-import analysis.modular_theory.OriginalNorm
-import analysis.operator_algebra.LpTensorFunctoriality
+import Analysis.ModularTheory.OperatorTensorBound
+import Analysis.ModularTheory.OriginalNorm
+import Analysis.OperatorAlgebra.LpTensorFunctoriality
 
 namespace OAI
 

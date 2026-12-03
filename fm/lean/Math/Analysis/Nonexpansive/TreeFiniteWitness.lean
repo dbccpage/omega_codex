@@ -1,8 +1,8 @@
-import analysis.nonexpansive.SwitchingTreeData
-import analysis.nonexpansive.FiniteWitness
-import analysis.nonexpansive.TreeTerminal
-import analysis.nonexpansive.WeakCommonTerminal
-import analysis.nonexpansive.FeasibleBranch
+import Analysis.Nonexpansive.SwitchingTreeData
+import Analysis.Nonexpansive.FiniteWitness
+import Analysis.Nonexpansive.TreeTerminal
+import Analysis.Nonexpansive.WeakCommonTerminal
+import Analysis.Nonexpansive.FeasibleBranch
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CompleteVanishingExactFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.CompleteVanishingExactFunctor
 import Mathlib.Logic.Encodable.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionDilation
-import computability.near_square_root.PrecisionRecordAdjoint
+import Computability.NearSquareRoot.PrecisionDilation
+import Computability.NearSquareRoot.PrecisionRecordAdjoint
 
 /-! # Common output format for polynomial-time local phase setup -/
 

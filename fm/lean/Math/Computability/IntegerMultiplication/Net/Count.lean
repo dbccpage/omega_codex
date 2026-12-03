@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Festival
-import computability.integer_multiplication.net.Triple
+import Computability.IntegerMultiplication.Net.Festival
+import Computability.IntegerMultiplication.Net.Triple
 
 namespace OAI
 namespace Computability

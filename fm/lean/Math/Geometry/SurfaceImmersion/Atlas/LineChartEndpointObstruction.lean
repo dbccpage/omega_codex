@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.IntervalNoInteriorExtremum
-import geometry.surface_immersion.atlas.EmbeddingNeighborhoodChart
+import Geometry.SurfaceImmersion.Geometry.IntervalNoInteriorExtremum
+import Geometry.SurfaceImmersion.Atlas.EmbeddingNeighborhoodChart
 
 namespace OAI
 

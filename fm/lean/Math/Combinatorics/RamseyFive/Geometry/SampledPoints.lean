@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.probability.SumPoissonPow
-import combinatorics.ramsey_five.geometry.PencilCount
+import Combinatorics.RamseyFive.Probability.SumPoissonPow
+import Combinatorics.RamseyFive.Geometry.PencilCount
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.SectionSheaf
-import algebraic_geometry.comparison.betti.holomorphic.CoefficientRestriction
-import algebraic_geometry.comparison.betti.holomorphic.Presheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SectionSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoefficientRestriction
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Presheaf
 
 /-! # Open Domain Sheaf -/
 

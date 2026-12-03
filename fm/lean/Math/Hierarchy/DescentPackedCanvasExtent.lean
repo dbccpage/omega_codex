@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedCanvasSetup
+import Hierarchy.DescentPackedCanvasSetup
 
 namespace OAI
 /-! # Translation and total address span of every pre-estimator memory bank -/

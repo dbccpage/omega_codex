@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNExpansion
+import Combinatorics.Chromatic.Shuffle.HNExpansion
 
 namespace OAI
 

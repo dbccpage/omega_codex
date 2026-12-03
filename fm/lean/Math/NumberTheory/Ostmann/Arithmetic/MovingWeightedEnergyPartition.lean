@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingWeightedDiagonalEnergy
-import number_theory.ostmann.characters.MixedExternalPartition
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedDiagonalEnergy
+import NumberTheory.Ostmann.Characters.MixedExternalPartition
 
 namespace OAI
 

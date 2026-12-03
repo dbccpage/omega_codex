@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationModulusBoundCost
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActual
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusBoundComparison
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationModulusBoundCost
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActual
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusBoundComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_group_factor.Cocycles
+import Analysis.FreeGroupFactor.Cocycles
 
 namespace OAI
 

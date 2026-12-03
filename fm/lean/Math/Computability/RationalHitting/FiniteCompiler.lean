@@ -1,4 +1,4 @@
-import computability.rational_hitting.StackSimulation
+import Computability.RationalHitting.StackSimulation
 
 namespace OAI
 

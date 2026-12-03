@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.PhysicalSlaterReadout
-import analysis.laughlin.operators.LocalFourIndexEquiv
-import analysis.laughlin.operators.SymmetricPairSum
+import Analysis.Laughlin.FourBody.PhysicalSlaterReadout
+import Analysis.Laughlin.Operators.LocalFourIndexEquiv
+import Analysis.Laughlin.Operators.SymmetricPairSum
 
 namespace OAI
 

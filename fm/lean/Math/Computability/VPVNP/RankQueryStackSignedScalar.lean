@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackField
-import computability.vpvnp.SliceArithmeticConstantEmit
-import computability.vpvnp.SliceArithmeticRound
+import Computability.VPVNP.RankQueryStackField
+import Computability.VPVNP.SliceArithmeticConstantEmit
+import Computability.VPVNP.SliceArithmeticRound
 
 /-!
 # Power-basis representation of a signed coefficient

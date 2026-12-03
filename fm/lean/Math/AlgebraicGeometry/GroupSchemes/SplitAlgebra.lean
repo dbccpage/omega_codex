@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.FiniteAlgebra
+import AlgebraicGeometry.GroupSchemes.FiniteAlgebra
 
 /-! # Split Algebra -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.FamilySmoothOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.FamilySmoothOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 
 /-! # Parameter -/
 

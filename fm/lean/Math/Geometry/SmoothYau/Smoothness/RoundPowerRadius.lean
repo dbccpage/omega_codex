@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.PlanarTangentSurjective
+import Geometry.SmoothYau.Geometry.PlanarTangentSurjective
 
 namespace OAI
 

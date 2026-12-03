@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.ModuleBarTensorCentral
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorCentral
 
 namespace OAI
 

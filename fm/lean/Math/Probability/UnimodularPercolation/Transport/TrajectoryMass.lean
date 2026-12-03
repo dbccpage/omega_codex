@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.splicing.MomentBounds
+import Probability.UnimodularPercolation.Splicing.MomentBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.AmbientTransport
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.AmbientTransport
 
 /-! # Normal Neighborhood Inverse -/
 

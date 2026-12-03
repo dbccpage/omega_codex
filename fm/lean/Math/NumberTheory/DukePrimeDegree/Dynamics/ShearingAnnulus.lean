@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.LeafClosedRadius
-import number_theory.duke_prime_degree.geometry.LeafPairSelection
+import NumberTheory.DukePrimeDegree.Geometry.LeafClosedRadius
+import NumberTheory.DukePrimeDegree.Geometry.LeafPairSelection
 
 namespace OAI
 

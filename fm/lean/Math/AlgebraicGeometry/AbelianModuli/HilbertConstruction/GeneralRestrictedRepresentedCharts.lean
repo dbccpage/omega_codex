@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubterminalOpenChartsCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.LocalRepresentability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubterminalOpenChartsCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.LocalRepresentability
 
 /-! # General Restricted Represented Charts -/
 

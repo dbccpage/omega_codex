@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.AllocatedIdealCoverRadiusBudget
-import combinatorics.progressions.dynamics.AllocatedNormalizedScaleBudget
-import combinatorics.progressions.estimates.AllocatedSeparatedGeometry
-import combinatorics.progressions.fourier.AllocatedSiteErrorFourierBudget
-import combinatorics.progressions.geometry.AllocatedInactiveSupportBudget
+import Combinatorics.Progressions.Dynamics.AllocatedIdealCoverRadiusBudget
+import Combinatorics.Progressions.Dynamics.AllocatedNormalizedScaleBudget
+import Combinatorics.Progressions.Estimates.AllocatedSeparatedGeometry
+import Combinatorics.Progressions.Fourier.AllocatedSiteErrorFourierBudget
+import Combinatorics.Progressions.Geometry.AllocatedInactiveSupportBudget
 
 namespace OAI
 

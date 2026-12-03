@@ -1,4 +1,4 @@
-import analysis.nodal_length.RegularWeights
+import Analysis.NodalLength.RegularWeights
 
 namespace OAI
 

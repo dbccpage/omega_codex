@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.Iso
-import topology.artin_groups.harmonic.FusionRest
+import Topology.ArtinGroups.Quivers.Iso
+import Topology.ArtinGroups.Harmonic.FusionRest
 
 namespace OAI
 

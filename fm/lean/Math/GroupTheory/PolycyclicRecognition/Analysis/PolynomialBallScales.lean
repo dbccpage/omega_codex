@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialTripling
-import group_theory.polycyclic_recognition.analysis.NilpotentBallVolume
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialTripling
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBallVolume
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 
 namespace OAI

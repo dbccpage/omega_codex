@@ -1,4 +1,4 @@
-import analysis.calculus.current.fiber.Quaternion
+import Analysis.Calculus.Current.Fiber.Quaternion
 
 namespace OAI.Analysis.Calculus.Current
 

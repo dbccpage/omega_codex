@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.CommonSharp
+import Analysis.Fourier.SquareFunction.CommonSharp
 
 open OAI.Analysis.Fourier.Wave
 

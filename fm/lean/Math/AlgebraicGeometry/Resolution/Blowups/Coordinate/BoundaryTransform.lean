@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
-import algebraic_geometry.resolution.blowups.TransformedHypersurfaceCoordinates
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.TransformedHypersurfaceCoordinates
 
 /-! # Boundary Transform -/
 

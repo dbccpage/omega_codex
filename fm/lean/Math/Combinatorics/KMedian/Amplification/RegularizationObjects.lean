@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.CSPMix
-import combinatorics.k_median.expanders.CloudCopies
-import combinatorics.k_median.expanders.GraphExtend
+import Combinatorics.KMedian.Amplification.CSPMix
+import Combinatorics.KMedian.Expanders.CloudCopies
+import Combinatorics.KMedian.Expanders.GraphExtend
 
 namespace OAI
 

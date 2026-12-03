@@ -1,4 +1,4 @@
-import analysis.pureness.completion.NonUnitalRoots
+import Analysis.Pureness.Completion.NonUnitalRoots
 
 namespace OAI
 noncomputable section

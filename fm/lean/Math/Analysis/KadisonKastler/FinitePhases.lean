@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SupportBounds
+import Analysis.KadisonKastler.SupportBounds
 import Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality
 
 namespace OAI

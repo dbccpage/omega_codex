@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ActualAmplifierSupport
-import number_theory.ostmann.quadratic_center.AffineKernelNumeratorBasic
+import NumberTheory.Ostmann.QuadraticCenter.ActualAmplifierSupport
+import NumberTheory.Ostmann.QuadraticCenter.AffineKernelNumeratorBasic
 
 namespace OAI
 

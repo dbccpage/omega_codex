@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.GraphRealizationDistance
+import Topology.ArtinGroups.ParabolicIntersections.GraphRealizationDistance
 
 namespace OAI
 

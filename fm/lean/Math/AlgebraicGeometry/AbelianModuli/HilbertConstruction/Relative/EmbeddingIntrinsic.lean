@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.FamilyIntrinsic
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.EmbeddingIntrinsic
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyKernelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.FamilyIntrinsic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.EmbeddingIntrinsic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyKernelRecovery
 
 /-! # Embedding Intrinsic -/
 

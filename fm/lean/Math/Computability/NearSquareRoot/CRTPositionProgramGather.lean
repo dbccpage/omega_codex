@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionProgramGates
+import Computability.NearSquareRoot.CRTPositionProgramGates
 
 /-! # Moving the two named chunk rows to the physical instruction positions -/
 

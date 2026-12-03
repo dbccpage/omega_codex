@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsDefs
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
-import number_theory.ostmann.construction.LevelZeroFrequencySupport
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsDefs
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencySupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.MultibarIndex
+import Algebra.Finitistic.Bar.MultibarIndex
 
 namespace OAI
 open scoped TensorProduct DirectSum

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.QuotientPullback
+import RepresentationTheory.Theta.Geometric.QuotientPullback
 
 /-! # Iterated Quotient Iso -/
 

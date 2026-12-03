@@ -1,7 +1,7 @@
-import algebraic_geometry.plane_curves.ChartGradients
-import algebraic_geometry.plane_curves.CubicEquations
-import algebraic_geometry.plane_curves.MarkedDisplacements
-import algebraic_geometry.plane_curves.UniversalSections
+import AlgebraicGeometry.PlaneCurves.ChartGradients
+import AlgebraicGeometry.PlaneCurves.CubicEquations
+import AlgebraicGeometry.PlaneCurves.MarkedDisplacements
+import AlgebraicGeometry.PlaneCurves.UniversalSections
 
 namespace OAI
 

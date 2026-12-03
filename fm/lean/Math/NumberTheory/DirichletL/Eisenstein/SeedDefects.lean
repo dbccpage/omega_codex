@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.DualMiddleExpansion
-import number_theory.dirichlet_l.eisenstein.SmoothCuspCutoffs
+import NumberTheory.DirichletL.QuadraticSieve.DualMiddleExpansion
+import NumberTheory.DirichletL.Eisenstein.SmoothCuspCutoffs
 
 namespace OAI
 

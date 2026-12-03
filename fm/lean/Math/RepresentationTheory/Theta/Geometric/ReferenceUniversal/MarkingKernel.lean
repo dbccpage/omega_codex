@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference_universal.FieldMarking
-import representation_theory.theta.geometric.FieldMarkingKernelRank
-import representation_theory.theta.geometric.intrinsic.IsoKernelComparison
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.FieldMarking
+import RepresentationTheory.Theta.Geometric.FieldMarkingKernelRank
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoKernelComparison
 
 /-! # Marking Kernel -/
 

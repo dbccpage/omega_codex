@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.singular.Models
-import algebraic_geometry.divisor_class.chern.singular.CrossBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Singular.Models
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CrossBoundary
 
 /-! # Point Cross Normalization -/
 

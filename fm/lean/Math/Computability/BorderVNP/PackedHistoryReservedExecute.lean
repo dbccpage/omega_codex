@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryTableReservation
-import computability.border_vnp.PackedHistoryPinGeometry
+import Computability.BorderVNP.GeometryTableReservation
+import Computability.BorderVNP.PackedHistoryPinGeometry
 
 /-! # Executing a concretely supplied table at its reserved geometry addresses
 

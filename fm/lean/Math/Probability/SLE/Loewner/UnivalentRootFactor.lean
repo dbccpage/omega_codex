@@ -1,4 +1,4 @@
-import probability.sle.loewner.UnivalentOddRoot
+import Probability.SLE.Loewner.UnivalentOddRoot
 
 namespace OAI
 

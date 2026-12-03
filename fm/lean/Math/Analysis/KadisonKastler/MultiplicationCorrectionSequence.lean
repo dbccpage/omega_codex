@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.QuadraticMultiplicationCorrection
-import analysis.kadison_kastler.GeometricCorrectionScale
+import Analysis.KadisonKastler.QuadraticMultiplicationCorrection
+import Analysis.KadisonKastler.GeometricCorrectionScale
 
 namespace OAI
 

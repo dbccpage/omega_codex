@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalJointSeedStorage
+import Computability.BorderVNP.DiagonalJointSeedStorage
 
 /-! # Physical source capacity of the actual private signed descriptions -/
 

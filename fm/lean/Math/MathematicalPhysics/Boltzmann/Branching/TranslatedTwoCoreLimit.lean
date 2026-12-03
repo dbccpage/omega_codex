@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.jets.GeometricTwoCoreUniform
+import MathematicalPhysics.Boltzmann.Jets.GeometricTwoCoreUniform
 
 namespace OAI
 

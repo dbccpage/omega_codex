@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPointFrame
+import NumberTheory.CubicMoment.Theta.CubicThetaPointFrame
 import Mathlib.LinearAlgebra.Matrix.Trace
 
 namespace OAI

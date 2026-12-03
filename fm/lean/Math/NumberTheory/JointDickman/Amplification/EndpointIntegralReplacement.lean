@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.HistogramConjugation
-import number_theory.joint_dickman.probability.HistogramIntegralIdentity
+import NumberTheory.JointDickman.Probability.HistogramConjugation
+import NumberTheory.JointDickman.Probability.HistogramIntegralIdentity
 
 namespace OAI
 

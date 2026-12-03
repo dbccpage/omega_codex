@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.PureLayerSelf
-import topology.artin_groups.harmonic.FusionColorRegion
-import topology.artin_groups.geometry.ConvexWord
+import Topology.ArtinGroups.Complexes.PureLayerSelf
+import Topology.ArtinGroups.Harmonic.FusionColorRegion
+import Topology.ArtinGroups.Geometry.ConvexWord
 
 namespace OAI
 

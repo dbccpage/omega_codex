@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.Game
-import computability.max_cut.pcp.SelectedInformation
+import Computability.MaxCut.PCP.Game
+import Computability.MaxCut.PCP.SelectedInformation
 
 namespace OAI
 

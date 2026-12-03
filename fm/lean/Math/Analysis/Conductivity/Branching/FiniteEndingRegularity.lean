@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.Ending
-import analysis.conductivity.branching.CascadeRankPieces
-import analysis.conductivity.geometry.RegularPatchTranslation
+import Analysis.Conductivity.Branching.Ending
+import Analysis.Conductivity.Branching.CascadeRankPieces
+import Analysis.Conductivity.Geometry.RegularPatchTranslation
 
 namespace OAI
 

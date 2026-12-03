@@ -1,4 +1,4 @@
-import three_flat.bit_network.CopyGraph
+import ThreeFlat.BitNetwork.CopyGraph
 
 namespace OAI
 /-! # The degree and size of the copy chains

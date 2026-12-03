@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.reduction.CompletionMaskProgram
-import combinatorics.k_median.programs.GreedyPackingProgram
+import Combinatorics.KMedian.Reduction.CompletionMaskProgram
+import Combinatorics.KMedian.Programs.GreedyPackingProgram
 
 namespace OAI
 

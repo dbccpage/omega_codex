@@ -1,4 +1,4 @@
-import geometry.hirsch.Pins
+import Geometry.Hirsch.Pins
 
 noncomputable section
 

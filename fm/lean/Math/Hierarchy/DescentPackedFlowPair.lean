@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFlowReturn
-import hierarchy.DescentPackedFlowRAM
+import Hierarchy.DescentPackedFlowReturn
+import Hierarchy.DescentPackedFlowRAM
 
 namespace OAI
 /-! # Publish both true endpoint contributions in every packed directed port word -/

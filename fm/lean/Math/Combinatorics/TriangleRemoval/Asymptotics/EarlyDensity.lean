@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.OneAddLogRpow
-import combinatorics.triangle_removal.asymptotics.RelativeScaleBudgetLog
+import Combinatorics.TriangleRemoval.Asymptotics.OneAddLogRpow
+import Combinatorics.TriangleRemoval.Asymptotics.RelativeScaleBudgetLog
 
 namespace OAI
 

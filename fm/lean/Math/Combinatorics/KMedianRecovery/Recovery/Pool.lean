@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.EntryFreeMono
+import Combinatorics.KMedianRecovery.Recovery.EntryFreeMono
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorNodeIncident
-import three_flat.diagonal.ShrinkActiveSites
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.CompressorNodeIncident
+import ThreeFlat.Diagonal.ShrinkActiveSites
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # Candidate order for the chronological incident record scan -/

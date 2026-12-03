@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.numerics.NodeLp
-import probability.log_concave.sampling.HarmonicStationaryMoment
-import probability.log_concave.analysis.GaussianAffineNormMoment
+import Probability.LogConcave.Numerics.NodeLp
+import Probability.LogConcave.Sampling.HarmonicStationaryMoment
+import Probability.LogConcave.Analysis.GaussianAffineNormMoment
 
 namespace OAI
 

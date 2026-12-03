@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkHaar
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkUnits
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkHaar
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkUnits
 
 namespace OAI
 

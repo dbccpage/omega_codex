@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealLogDirichlet
+import NumberTheory.CubicMoment.Estimates.IdealLogDirichlet
 import Mathlib.Analysis.Calculus.LogDeriv
 
 namespace OAI

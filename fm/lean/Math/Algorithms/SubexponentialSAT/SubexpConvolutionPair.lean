@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticFlatData
-import algorithms.subexponential_sat.ProgramFrames
-import algorithms.subexponential_sat.SubexpQuarticFlatMul
-import algorithms.subexponential_sat.SubexpJetCellProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatData
+import Algorithms.SubexponentialSAT.ProgramFrames
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatMul
+import Algorithms.SubexponentialSAT.SubexpJetCellProgram
 
 namespace OAI.Algorithms
 

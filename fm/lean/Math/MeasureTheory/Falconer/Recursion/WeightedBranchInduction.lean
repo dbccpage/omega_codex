@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ReachedBranchWeights
+import MeasureTheory.Falconer.Recursion.ReachedBranchWeights
 
 namespace OAI
 

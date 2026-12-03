@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialWeightWire
-import optimization.linear_programming.price_game.TrialWireBound
+import Optimization.LinearProgramming.PriceGame.ControlTrialWeightWire
+import Optimization.LinearProgramming.PriceGame.TrialWireBound
 
 /-! Actual return and completed-call records stored at every nested trial node. -/
 namespace OAI

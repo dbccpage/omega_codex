@@ -1,5 +1,5 @@
-import computability.vpvnp.IncidenceControl
-import computability.vpvnp.ProgramLength
+import Computability.VPVNP.IncidenceControl
+import Computability.VPVNP.ProgramLength
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Tactic.Ring
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.CountableTraceEnumeration
-import analysis.circle_domains.rigidity.TraceBalloonRadii
-import analysis.circle_domains.topology.ShrinkingBallNeighborhoods
+import Analysis.CircleDomains.Rigidity.CountableTraceEnumeration
+import Analysis.CircleDomains.Rigidity.TraceBalloonRadii
+import Analysis.CircleDomains.Topology.ShrinkingBallNeighborhoods
 
 namespace OAI
 

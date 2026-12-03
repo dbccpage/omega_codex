@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.WedgeNaturality
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarMap
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.WedgeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarMap
 
 /-! # Scalar Wedge -/
 

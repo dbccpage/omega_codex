@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.Positivity
-import number_theory.catalan.estimates.RealHadamard
-import number_theory.catalan.estimates.RealProjectiveVandermonde
+import NumberTheory.Catalan.Estimates.RealHadamard
+import NumberTheory.Catalan.Estimates.RealProjectiveVandermonde
 
 namespace OAI
 

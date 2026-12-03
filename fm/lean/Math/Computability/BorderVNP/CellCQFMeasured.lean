@@ -1,5 +1,5 @@
-import computability.border_vnp.CellCQFPolynomialDegree
-import computability.border_vnp.CellCQFMeterPair
+import Computability.BorderVNP.CellCQFPolynomialDegree
+import Computability.BorderVNP.CellCQFMeterPair
 
 /-! # Uniform constants for actual cell-printer calls
 

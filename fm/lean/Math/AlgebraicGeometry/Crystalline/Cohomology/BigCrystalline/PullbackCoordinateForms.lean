@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackResolution
-import algebraic_geometry.crystalline.cohomology.big_crystalline.RelativeForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackResolution
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.RelativeForms
 
 /-! # Pullback Coordinate Forms -/
 

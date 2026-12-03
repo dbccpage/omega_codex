@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAssignedNativeCompletion
+import Computability.BorderVNP.DiagonalAssignedNativeCompletion
 
 /-! # Report passing and native finish receipts indexed by the received rows -/
 

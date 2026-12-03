@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.clusters.LargeContacts
+import Probability.UnimodularPercolation.Clusters.LargeContacts
 
 namespace OAI
 

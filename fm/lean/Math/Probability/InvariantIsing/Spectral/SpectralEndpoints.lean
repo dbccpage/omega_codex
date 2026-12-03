@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralContinuity
-import probability.invariant_ising.spectral.SpectralPaths
+import Probability.InvariantIsing.Spectral.SpectralContinuity
+import Probability.InvariantIsing.Spectral.SpectralPaths
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

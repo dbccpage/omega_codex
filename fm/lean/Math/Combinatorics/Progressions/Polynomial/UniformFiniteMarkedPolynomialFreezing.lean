@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeFiniteMarkedFreezing
-import combinatorics.progressions.estimates.UniformFiniteMarkedFactorParameters
+import Combinatorics.Progressions.Estimates.NativeFiniteMarkedFreezing
+import Combinatorics.Progressions.Estimates.UniformFiniteMarkedFactorParameters
 
 namespace OAI
 

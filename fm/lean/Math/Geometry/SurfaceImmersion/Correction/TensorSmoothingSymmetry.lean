@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.TensorSmoothing
-import geometry.surface_immersion.correction.SmoothingLinearMaps
+import Geometry.SurfaceImmersion.Correction.TensorSmoothing
+import Geometry.SurfaceImmersion.Correction.SmoothingLinearMaps
 
 namespace OAI
 

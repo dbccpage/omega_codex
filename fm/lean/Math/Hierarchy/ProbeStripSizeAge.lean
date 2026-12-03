@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageAddress
+import Hierarchy.ProbeStageAddress
 
 namespace OAI
 /-! # Fitting a fixed finite catalogue and a height-dependent number of copies -/

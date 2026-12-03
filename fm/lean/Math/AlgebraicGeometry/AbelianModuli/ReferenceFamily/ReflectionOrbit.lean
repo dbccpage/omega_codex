@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionDeterminant
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionVector
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionDeterminant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionVector
 
 /-! # Reflection Orbit -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalIncomingComponents
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalIncomingComponents
 
 /-! # Principal Incoming Map -/
 

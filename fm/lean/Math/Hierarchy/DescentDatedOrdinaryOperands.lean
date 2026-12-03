@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandVectorArena
-import hierarchy.DescentDatedDonorArea
+import Hierarchy.DescentOperandVectorArena
+import Hierarchy.DescentDatedDonorArea
 
 namespace OAI
 /-! # The authentic seven-field argument vector at the end of the chosen ordinary donor pass -/

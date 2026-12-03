@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bilinear.InvariantIntegration
-import number_theory.arithmetic_groups.lattices.IntegralLattice
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.InvariantIntegration
+import NumberTheory.ArithmeticGroups.Lattices.IntegralLattice
 
 /-! # Quadratic Value -/
 

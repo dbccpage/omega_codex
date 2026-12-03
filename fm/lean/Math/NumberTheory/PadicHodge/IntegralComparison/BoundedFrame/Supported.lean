@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Augmented
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechHomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Augmented
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechHomology
 
 /-! # Supported -/
 

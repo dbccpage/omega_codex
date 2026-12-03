@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionOf
-import algebraic_geometry.formal_geometry.completion.ExtPushout
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionOf
+import AlgebraicGeometry.FormalGeometry.Completion.ExtPushout
 
 /-! # Extension Map -/
 

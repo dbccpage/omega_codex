@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.dynamics.DynamicsMeasurable
-import probability.sk_barriers.coverage.HighProbability
-import probability.sk_barriers.coverage.CoverageSchedule
-import probability.sk_barriers.dynamics.IdentityDynamics
+import Probability.SKBarriers.Dynamics.DynamicsMeasurable
+import Probability.SKBarriers.Coverage.HighProbability
+import Probability.SKBarriers.Coverage.CoverageSchedule
+import Probability.SKBarriers.Dynamics.IdentityDynamics
 
 namespace OAI
 

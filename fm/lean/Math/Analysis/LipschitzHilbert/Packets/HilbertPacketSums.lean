@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.HilbertAnnularVariation
-import analysis.lipschitz_hilbert.packets.VariationPacketL1
+import Analysis.LipschitzHilbert.Fourier.HilbertAnnularVariation
+import Analysis.LipschitzHilbert.Packets.VariationPacketL1
 
 namespace OAI
 

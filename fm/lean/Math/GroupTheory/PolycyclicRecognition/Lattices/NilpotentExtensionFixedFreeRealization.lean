@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentExtensionLangSplitting
-import group_theory.polycyclic_recognition.lattices.SmoothIntegralLatticeRealization
-import group_theory.polycyclic_recognition.algebra.SplitFactorTopology
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentExtensionLangSplitting
+import GroupTheory.PolycyclicRecognition.Lattices.SmoothIntegralLatticeRealization
+import GroupTheory.PolycyclicRecognition.Algebra.SplitFactorTopology
 
 namespace OAI
 

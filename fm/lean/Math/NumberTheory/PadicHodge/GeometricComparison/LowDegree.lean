@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.first.ZeroQuotient
-import number_theory.padic_hodge.geometric_comparison.ExtendShort
-import number_theory.padic_hodge.geometric_comparison.ConnectiveSectionFinite
-import number_theory.padic_hodge.geometric_comparison.TriangleFinitenessFinite
+import NumberTheory.PadicHodge.GeometricComparison.First.ZeroQuotient
+import NumberTheory.PadicHodge.GeometricComparison.ExtendShort
+import NumberTheory.PadicHodge.GeometricComparison.ConnectiveSectionFinite
+import NumberTheory.PadicHodge.GeometricComparison.TriangleFinitenessFinite
 import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 

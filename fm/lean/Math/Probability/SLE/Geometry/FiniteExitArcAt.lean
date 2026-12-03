@@ -1,4 +1,4 @@
-import probability.sle.mass.WaypointHarmonicMeasure
+import Probability.SLE.Mass.WaypointHarmonicMeasure
 
 namespace OAI
 

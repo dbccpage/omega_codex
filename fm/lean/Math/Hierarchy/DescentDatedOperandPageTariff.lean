@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedOperandPages
-import hierarchy.DescentRoleScansNames
-import hierarchy.DescentOrdinaryOverlapReserve
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentArgumentPageWordTariff
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentRoleScansNames
+import Hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentArgumentPageWordTariff
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentOrdinaryWordTariff
 
 namespace OAI
 /-! # Native cost of the earlier Parts-to-operand pages and their physical pitch change -/

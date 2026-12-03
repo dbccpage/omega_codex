@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.TensorModelCongruences
-import representation_theory.weil.unitary_splitting.WeightedReal
-import representation_theory.weil.unitary_splitting.Assembly
+import RepresentationTheory.Weil.UnitarySplitting.TensorModelCongruences
+import RepresentationTheory.Weil.UnitarySplitting.WeightedReal
+import RepresentationTheory.Weil.UnitarySplitting.Assembly
 
 /-! # Real Factor Splittings -/
 

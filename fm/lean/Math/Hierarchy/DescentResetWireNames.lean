@@ -1,6 +1,6 @@
-import hierarchy.DescentResetFreshWires
-import hierarchy.DescentBundleWorld
-import hierarchy.DescentReachedPublicPointer
+import Hierarchy.DescentResetFreshWires
+import Hierarchy.DescentBundleWorld
+import Hierarchy.DescentReachedPublicPointer
 
 namespace OAI
 /-! # Cable operands through the actual split and final names of a reset -/

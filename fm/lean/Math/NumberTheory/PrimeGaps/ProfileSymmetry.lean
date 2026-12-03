@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.WeightMoments
+import NumberTheory.PrimeGaps.WeightMoments
 
 namespace OAI
 

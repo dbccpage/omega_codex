@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarVenueDirectory
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentScalarVenueDirectory
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # The literal host, path, and offset pages for the scalar venue return test -/

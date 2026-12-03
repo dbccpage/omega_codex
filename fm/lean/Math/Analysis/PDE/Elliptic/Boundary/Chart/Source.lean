@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.boundary.ChartJets
-import analysis.pde.elliptic.boundary.CommutatorHolder
+import Analysis.Normed.Function.Holder.Boundary.ChartJets
+import Analysis.PDE.Elliptic.Boundary.CommutatorHolder
 
 /-! The genuine vector-field commutator has a uniformly controlled
 Hölder extension to a closed chart for every bounded C²,α potential.

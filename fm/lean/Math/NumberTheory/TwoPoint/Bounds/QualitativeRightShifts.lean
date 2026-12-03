@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeRoughShifts
-import number_theory.two_point.bounds.WeightedShiftRight
+import NumberTheory.TwoPoint.Bounds.QualitativeRoughShifts
+import NumberTheory.TwoPoint.Bounds.WeightedShiftRight
 
 namespace OAI
 

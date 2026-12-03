@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetROMCells
-import computability.near_square_root.ScheduleForever
+import Computability.NearSquareRoot.CommonAlphabetROMCells
+import Computability.NearSquareRoot.ScheduleForever
 
 /-! # Divergence of a candidate on the generated finite-ROM interpreter -/
 

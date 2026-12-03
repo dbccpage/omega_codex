@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ActualPageUniqueness
+import NumberTheory.Ostmann.ZeroDensity.ActualPageUniqueness
 
 namespace OAI
 

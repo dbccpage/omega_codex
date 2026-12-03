@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SphericalTensor
+import Geometry.Relativity.CKS.SphericalTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.ShellRegularity
+import Analysis.Mahler.ShellRegularity
 import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 namespace OAI

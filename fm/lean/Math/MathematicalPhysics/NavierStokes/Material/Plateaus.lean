@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.material.Clock
-import mathematical_physics.navier_stokes.material.Curls
+import MathematicalPhysics.NavierStokes.Material.Clock
+import MathematicalPhysics.NavierStokes.Material.Curls
 
 namespace OAI
 

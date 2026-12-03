@@ -1,4 +1,4 @@
-import computability.depth_three.RestrictionPaths
+import Computability.DepthThree.RestrictionPaths
 import Mathlib.Data.List.Induction
 import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise

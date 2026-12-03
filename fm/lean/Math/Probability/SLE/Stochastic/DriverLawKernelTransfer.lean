@@ -1,5 +1,5 @@
-import probability.sle.geometry.RestartContinuationKernel
-import probability.sle.loewner.ScaleTraceLaw
+import Probability.SLE.Geometry.RestartContinuationKernel
+import Probability.SLE.Loewner.ScaleTraceLaw
 
 namespace OAI
 

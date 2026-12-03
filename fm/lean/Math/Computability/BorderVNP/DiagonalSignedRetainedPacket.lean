@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedReportPacketMemory
-import computability.border_vnp.DiagonalNativeOwnerBank
-import computability.border_vnp.CubeRouteProfileControls
+import Computability.BorderVNP.DiagonalSignedReportPacketMemory
+import Computability.BorderVNP.DiagonalNativeOwnerBank
+import Computability.BorderVNP.CubeRouteProfileControls
 
 /-! # Original packet readback across the entire signed routing and report prefix -/
 

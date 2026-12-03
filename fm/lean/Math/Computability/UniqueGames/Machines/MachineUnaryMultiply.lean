@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineTransducerCopy
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineTransducerCopy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftComparison
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupSheaf
-import algebraic_geometry.hodge_conjecture.degree_two.ThomShiftSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupSheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomShiftSections
 
 /-! # Relative Cup Shift Sections -/
 

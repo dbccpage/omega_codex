@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.SignedDiscrepancyContinuity
-import probability.critical_percolation.modular.NormalizedIncidenceTransport
+import Probability.CriticalPercolation.Modular.SignedDiscrepancyContinuity
+import Probability.CriticalPercolation.Modular.NormalizedIncidenceTransport
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.decomposition.StoppedMixedTypeI
-import number_theory.cubic_moment.decomposition.StoppedMixedScale
-import number_theory.cubic_moment.decomposition.StoppedModelNorm
-import number_theory.cubic_moment.decomposition.StoppedMellinRows
-import number_theory.cubic_moment.estimates.MixedTermIdentity
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Decomposition.StoppedMixedTypeI
+import NumberTheory.CubicMoment.Decomposition.StoppedMixedScale
+import NumberTheory.CubicMoment.Decomposition.StoppedModelNorm
+import NumberTheory.CubicMoment.Decomposition.StoppedMellinRows
+import NumberTheory.CubicMoment.Estimates.MixedTermIdentity
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

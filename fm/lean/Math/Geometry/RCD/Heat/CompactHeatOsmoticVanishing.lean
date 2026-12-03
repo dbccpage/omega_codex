@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatOsmoticRate
+import Geometry.RCD.Heat.CompactHeatOsmoticRate
 
 namespace OAI
 

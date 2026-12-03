@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportGoodOpenPurity
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.NormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportGoodOpenPurity
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.NormalRestriction
 
 /-! # Support Good Open Map -/
 

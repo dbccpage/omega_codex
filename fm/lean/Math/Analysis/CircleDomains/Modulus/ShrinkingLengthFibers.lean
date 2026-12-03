@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.SmallHausdorffCovers
+import Analysis.CircleDomains.Selection.SmallHausdorffCovers
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 namespace OAI

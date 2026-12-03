@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.StreamedQueryCostBudgets
-import algorithms.subexponential_sat.sqrt_log_space.TupleRunBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryPairEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.QueryHeadSourceFacts
-import algorithms.subexponential_sat.sqrt_log_space.QueryEnvelopeBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryModelBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamedQueryCostBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TupleRunBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryPairEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryHeadSourceFacts
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryEnvelopeBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryModelBudgets
 
 /-! The measured callback pays native mask setup, the complete attained-tuple
 run (including ascent), and the signed commit. Its finite-difference iterator

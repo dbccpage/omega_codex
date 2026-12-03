@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAffineClasses
+import Computability.NearSquareRoot.InterchangeROMAffineClasses
 
 /-! # Literal carry-mask rows for free width and gather instructions -/
 

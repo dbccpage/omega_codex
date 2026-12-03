@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.FlatSupportImmersion
-import analysis.affine_bernstein.AmbientImmersion
-import analysis.affine_bernstein.SupportOrientation
+import Analysis.AffineBernstein.FlatSupportImmersion
+import Analysis.AffineBernstein.AmbientImmersion
+import Analysis.AffineBernstein.SupportOrientation
 
 namespace OAI
 

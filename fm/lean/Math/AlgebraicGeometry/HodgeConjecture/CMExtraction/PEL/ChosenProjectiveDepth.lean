@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.NeighborhoodDepth
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PhaseCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.ProjectiveLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.NeighborhoodDepth
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PhaseCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.ProjectiveLevel
 
 /-! # Chosen Projective Depth -/
 

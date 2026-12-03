@@ -1,4 +1,4 @@
-import topology.coarse_assembly.BoundaryWalks
+import Topology.CoarseAssembly.BoundaryWalks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RelativePhysicalResiduePatch
+import Combinatorics.Progressions.Lattices.RelativePhysicalResiduePatch
 
 namespace OAI
 

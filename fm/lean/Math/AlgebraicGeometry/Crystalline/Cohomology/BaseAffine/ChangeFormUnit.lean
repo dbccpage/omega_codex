@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.base.OpenSectionScalarAlgebras
-import algebraic_geometry.crystalline.cohomology.EtalePolynomialTower
-import algebraic_geometry.crystalline.cohomology.base_affine.OpenOrdinaryFormUnit
+import AlgebraicGeometry.Crystalline.Cohomology.Base.OpenSectionScalarAlgebras
+import AlgebraicGeometry.Crystalline.Cohomology.EtalePolynomialTower
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OpenOrdinaryFormUnit
 
 /-! # Change Form Unit -/
 

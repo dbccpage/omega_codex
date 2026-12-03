@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CountingDirectProgram
-import combinatorics.contingency_tables.counting.CountingInputParser
-import combinatorics.contingency_tables.machines.NetworkFeasibilityProgram
-import combinatorics.contingency_tables.machines.FractionOutputProgram
+import Combinatorics.ContingencyTables.Counting.CountingDirectProgram
+import Combinatorics.ContingencyTables.Counting.CountingInputParser
+import Combinatorics.ContingencyTables.Machines.NetworkFeasibilityProgram
+import Combinatorics.ContingencyTables.Machines.FractionOutputProgram
 
 namespace OAI
 

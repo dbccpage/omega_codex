@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveReportWeights
-import computability.border_vnp.DiagonalJointAcceptedTerms
+import Computability.BorderVNP.DiagonalPositiveReportWeights
+import Computability.BorderVNP.DiagonalJointAcceptedTerms
 
 /-! # The real positive private weight on all physically received report assignments -/
 

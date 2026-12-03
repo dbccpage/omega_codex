@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.surface_area.QuadricSmoothExhaustion
-import geometry.ball_packing.surface_area.CubicRadialEndSmooth
+import Geometry.BallPacking.SurfaceArea.QuadricSmoothExhaustion
+import Geometry.BallPacking.SurfaceArea.CubicRadialEndSmooth
 
 namespace OAI
 

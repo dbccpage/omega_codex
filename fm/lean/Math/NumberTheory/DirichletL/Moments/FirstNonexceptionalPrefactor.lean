@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceSupport
-import number_theory.dirichlet_l.moments.FirstActiveRadicalBudget
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceSupport
+import NumberTheory.DirichletL.Moments.FirstActiveRadicalBudget
 
 namespace OAI
 

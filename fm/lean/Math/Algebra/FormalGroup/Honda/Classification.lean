@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Correction
+import Algebra.FormalGroup.Honda.Correction
 
 namespace OAI
 

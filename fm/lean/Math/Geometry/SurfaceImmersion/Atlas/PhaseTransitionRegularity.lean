@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.PhaseTransitionCocycle
+import Geometry.SurfaceImmersion.Atlas.PhaseTransitionCocycle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCoefficientPrimaryReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaCoefficientPrimaryReduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SheafTensorMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Gluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SheafTensorMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Gluing
 
 /-! # Sheaf Tensor Unit -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.CompletionPredicateCircuit
-import computability.quantum_factoring.RationalEmission
-import computability.quantum_factoring.ProperDivisorEmission
+import Computability.QuantumFactoring.CompletionPredicateCircuit
+import Computability.QuantumFactoring.RationalEmission
+import Computability.QuantumFactoring.ProperDivisorEmission
 
 namespace OAI
 

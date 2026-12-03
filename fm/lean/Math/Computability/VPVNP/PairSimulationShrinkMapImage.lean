@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationMapHandlerImage
-import computability.vpvnp.PairSimulationMapResidentInputs
-import computability.vpvnp.PairSimulationResidentDispatchImage
-import computability.vpvnp.PairSimulationResidentMapLoop
+import Computability.VPVNP.PairSimulationMapHandlerImage
+import Computability.VPVNP.PairSimulationMapResidentInputs
+import Computability.VPVNP.PairSimulationResidentDispatchImage
+import Computability.VPVNP.PairSimulationResidentMapLoop
 import Mathlib.Data.List.NodupEquivFin
 
 /-!

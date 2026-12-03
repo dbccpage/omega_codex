@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.HermitianEigenvalueLimits
+import Probability.InvariantIsing.Spectral.HermitianEigenvalueLimits
 
 namespace OAI
 

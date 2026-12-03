@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SpectralContactTails
-import probability.invariant_ising.fields.SpinPriorFieldTailBridge
-import probability.invariant_ising.fields.SpinPriorTreeGeometry
+import Probability.InvariantIsing.Spectral.SpectralContactTails
+import Probability.InvariantIsing.Fields.SpinPriorFieldTailBridge
+import Probability.InvariantIsing.Fields.SpinPriorTreeGeometry
 
 namespace OAI
 

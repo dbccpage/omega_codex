@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideWindowProgramLayout
-import hierarchy.TaggedWideWindowCounting
-import hierarchy.ProtocolRAMFrozenWindowCost
+import Hierarchy.TaggedWideWindowProgramLayout
+import Hierarchy.TaggedWideWindowCounting
+import Hierarchy.ProtocolRAMFrozenWindowCost
 
 namespace OAI
 /-! # Mutable volume and clock of the actual shorter-call windows -/

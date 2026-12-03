@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapPullbackCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.UnitFusion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapPullbackCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.UnitFusion
 
 /-! # Map Slice Pullback -/
 

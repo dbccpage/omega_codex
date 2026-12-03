@@ -1,4 +1,4 @@
-import computability.superstring.Counts
+import Computability.Superstring.Counts
 
 namespace OAI
 

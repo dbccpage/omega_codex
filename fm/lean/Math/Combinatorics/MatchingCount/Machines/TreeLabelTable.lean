@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.TreeHierarchyRoot
-import combinatorics.matching_count.arithmetic.TreeDyadic
+import Combinatorics.MatchingCount.Graphs.TreeHierarchyRoot
+import Combinatorics.MatchingCount.Arithmetic.TreeDyadic
 
 namespace OAI
 

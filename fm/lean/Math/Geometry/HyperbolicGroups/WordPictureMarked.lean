@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.NormalCell
-import geometry.hyperbolic_groups.WordPicture
-import geometry.hyperbolic_groups.WordPictureCell
-import geometry.hyperbolic_groups.BoundaryIndex
+import Geometry.HyperbolicGroups.NormalCell
+import Geometry.HyperbolicGroups.WordPicture
+import Geometry.HyperbolicGroups.WordPictureCell
+import Geometry.HyperbolicGroups.BoundaryIndex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.DyadicHeatStability
+import Geometry.RCD.Heat.DyadicHeatStability
 
 namespace OAI
 

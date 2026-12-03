@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Normed.Group.Bounded
-import number_theory.ostmann.zero_density.PrincipalSmoothingIdentity
-import number_theory.ostmann.zero_density.PrincipalSmoothingPNT
+import NumberTheory.Ostmann.ZeroDensity.PrincipalSmoothingIdentity
+import NumberTheory.Ostmann.ZeroDensity.PrincipalSmoothingPNT
 
 namespace OAI
 

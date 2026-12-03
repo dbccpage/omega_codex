@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.ContinuousJets
+import MathematicalPhysics.Transonic.Shooting.ContinuousJets
 
 namespace OAI
 

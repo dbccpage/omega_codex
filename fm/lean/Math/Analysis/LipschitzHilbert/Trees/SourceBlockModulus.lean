@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ShiftedBlocks
-import analysis.lipschitz_hilbert.trees.SourcePathCoefficientMotion
+import Analysis.LipschitzHilbert.Estimates.ShiftedBlocks
+import Analysis.LipschitzHilbert.Trees.SourcePathCoefficientMotion
 
 namespace OAI
 

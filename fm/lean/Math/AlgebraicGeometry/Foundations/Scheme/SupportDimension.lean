@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.TranscendenceDimension
-import algebraic_geometry.foundations.scheme.SupportAffineQuotient
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDimension
+import AlgebraicGeometry.Foundations.Scheme.SupportAffineQuotient
 
 /-! # Support Dimension -/
 

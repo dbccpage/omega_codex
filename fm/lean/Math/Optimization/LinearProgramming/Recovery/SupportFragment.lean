@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.SupportInit
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableControl
+import Optimization.LinearProgramming.Recovery.SupportInit
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableControl
 
 /-! The LP's marked-coordinate loop in ordinary relocatable RAM code. The persistent
 support and pointers use the encoded odd caller bank. A call may replace the entire even

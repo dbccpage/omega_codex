@@ -1,4 +1,4 @@
-import hierarchy.DescentResetNumberStem
+import Hierarchy.DescentResetNumberStem
 
 namespace OAI
 /-! # Reading a published packed stem numeral from the original scheduled writer -/

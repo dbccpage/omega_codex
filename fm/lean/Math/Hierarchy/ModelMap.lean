@@ -1,5 +1,5 @@
-import hierarchy.FormulaParameters
-import hierarchy.ABPParameters
+import Hierarchy.FormulaParameters
+import Hierarchy.ABPParameters
 
 namespace OAI
 /-! # Extending arithmetic formulas and branching programs along a field homomorphism -/

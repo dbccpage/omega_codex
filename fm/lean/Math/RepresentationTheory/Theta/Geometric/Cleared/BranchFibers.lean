@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.DomainTopology
+import RepresentationTheory.Theta.Geometric.Period.DomainTopology
 
 /-! # Branch Fibers -/
 

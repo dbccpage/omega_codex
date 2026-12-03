@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.LineTaylor
-import geometry.weak_mtw.potentials.QuadraticEnvelope
+import Geometry.WeakMTW.Variations.LineTaylor
+import Geometry.WeakMTW.Potentials.QuadraticEnvelope
 
 namespace OAI
 

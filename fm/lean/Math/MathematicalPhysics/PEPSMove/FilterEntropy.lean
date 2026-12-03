@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.ConditionalCollision
+import MathematicalPhysics.PEPSMove.ConditionalCollision
 
 namespace OAI
 

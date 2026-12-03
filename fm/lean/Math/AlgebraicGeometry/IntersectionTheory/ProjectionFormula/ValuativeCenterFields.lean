@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.ValuativeCenter
-import algebraic_geometry.intersection_theory.projection_formula.generic.PointField
-import algebraic_geometry.intersection_theory.projection_formula.BirationalStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ValuativeCenter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.PointField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalStalk
 
 /-! # Valuative Center Fields -/
 

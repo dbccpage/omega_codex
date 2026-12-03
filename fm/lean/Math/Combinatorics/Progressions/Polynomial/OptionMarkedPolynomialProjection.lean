@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.OptionMarkedSurjective
+import Combinatorics.Progressions.Estimates.OptionMarkedSurjective
 
 namespace OAI
 

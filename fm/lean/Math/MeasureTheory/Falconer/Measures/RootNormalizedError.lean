@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RootWeightedInverse
-import measure_theory.falconer.fourier.RootNormalizedKernel
-import measure_theory.falconer.shells.NormalizedHighShellError
+import MeasureTheory.Falconer.Estimates.RootWeightedInverse
+import MeasureTheory.Falconer.Fourier.RootNormalizedKernel
+import MeasureTheory.Falconer.Shells.NormalizedHighShellError
 
 namespace OAI
 

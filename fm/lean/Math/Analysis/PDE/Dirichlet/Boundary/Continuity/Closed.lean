@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.continuity.Method
-import analysis.pde.dirichlet.boundary.InverseCompactness
-import analysis.pde.dirichlet.SmoothPeriodicExtensionPath
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Method
+import Analysis.PDE.Dirichlet.Boundary.InverseCompactness
+import Analysis.PDE.Dirichlet.SmoothPeriodicExtensionPath
 
 noncomputable section
 open Set Filter Module

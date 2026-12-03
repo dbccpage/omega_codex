@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.projective.ChartSchemes
+import RepresentationTheory.Theta.Geometric.Projective.ChartSchemes
 
 /-! # Naturality -/
 

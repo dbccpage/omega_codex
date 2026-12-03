@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.FiniteAtlas
-import algebraic_geometry.seshadri.projective.AmpleEmbedding
+import AlgebraicGeometry.Seshadri.Projective.FiniteAtlas
+import AlgebraicGeometry.Seshadri.Projective.AmpleEmbedding
 
 namespace OAI
 

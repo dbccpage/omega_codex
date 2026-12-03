@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicComponents
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.GlobalFrames
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialLinearFieldEquiv
-import representation_theory.theta.adelic.SplitUnitary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicComponents
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.GlobalFrames
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialLinearFieldEquiv
+import RepresentationTheory.Theta.Adelic.SplitUnitary
 
 /-! # Qadic Special Linear -/
 

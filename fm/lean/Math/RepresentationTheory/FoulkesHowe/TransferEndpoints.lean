@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.FirstPolynomial
-import representation_theory.foulkes_howe.Multiplication
+import RepresentationTheory.FoulkesHowe.FirstPolynomial
+import RepresentationTheory.FoulkesHowe.Multiplication
 
 namespace OAI
 

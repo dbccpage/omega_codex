@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.TerminalReadStage
-import analysis.matrix_signing.machines.SparseCoefficientStage
-import analysis.matrix_signing.machines.TerminalSparseAssembly
+import Analysis.MatrixSigning.Machines.TerminalReadStage
+import Analysis.MatrixSigning.Machines.SparseCoefficientStage
+import Analysis.MatrixSigning.Machines.TerminalSparseAssembly
 
 namespace OAI
 

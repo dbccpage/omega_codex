@@ -1,4 +1,4 @@
-import probability.diluted_spin.FiniteHierarchyDense
+import Probability.DilutedSpin.FiniteHierarchyDense
 
 namespace OAI
 

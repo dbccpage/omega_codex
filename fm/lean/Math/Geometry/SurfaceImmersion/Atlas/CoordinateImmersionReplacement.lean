@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CoordinatePushforward
+import Geometry.SurfaceImmersion.Atlas.CoordinatePushforward
 
 namespace OAI
 

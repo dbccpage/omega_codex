@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.Independence
-import combinatorics.ramsey.cycle_clique.LowerBound
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.Independence
+import Combinatorics.Ramsey.CycleClique.LowerBound
 
 namespace OAI
 

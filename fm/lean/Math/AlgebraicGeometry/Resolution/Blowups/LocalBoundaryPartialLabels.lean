@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.PartialLabels
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.Boundary.PartialLabels
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
 
 /-! # Local Boundary Partial Labels -/
 

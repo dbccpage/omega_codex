@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.periodic.Exact
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Exact
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 
 /-! # Product Periodic Complex -/

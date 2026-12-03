@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.RegularizedEntropyIntegrability
-import mathematical_physics.boltzmann.compactness.KineticDensityMeasurable
+import MathematicalPhysics.Boltzmann.Approximation.RegularizedEntropyIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable
 
 namespace OAI
 

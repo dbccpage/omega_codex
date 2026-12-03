@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.QuadraticSmallSumFibers
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticSmallSumFibers
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.allen_cahn.EllipticCompactness
-import analysis.allen_cahn.ExtremeRays
+import Analysis.AllenCahn.EllipticCompactness
+import Analysis.AllenCahn.ExtremeRays
 
 namespace OAI
 

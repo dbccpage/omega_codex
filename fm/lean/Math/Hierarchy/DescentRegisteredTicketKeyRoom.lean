@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketKeyRoom
-import hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedTicketKeyRoom
+import Hierarchy.DescentRegisteredOrdinaryStep
 
 namespace OAI
 /-! # Routed ticket codes at the physical ordinary date -/

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.calculus.ClosedLevel
-import geometry.cat0_fillings.calculus.VectorLimit
-import geometry.cat0_fillings.swept.Current
+import Geometry.CAT0Fillings.Calculus.ClosedLevel
+import Geometry.CAT0Fillings.Calculus.VectorLimit
+import Geometry.CAT0Fillings.Swept.Current
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientPairBound
+import NumberTheory.JointDickman.Counting.CoefficientPairBound
 
 namespace OAI
 

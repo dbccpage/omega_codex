@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
-import number_theory.pi_exponent.local_algebra.LocalPrimeTower
+import NumberTheory.PiExponent.LocalAlgebra.LocalPrimeTower
 
 namespace OAI
 

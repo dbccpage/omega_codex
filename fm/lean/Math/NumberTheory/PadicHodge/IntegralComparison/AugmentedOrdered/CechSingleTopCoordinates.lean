@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopClass
-import number_theory.padic_hodge.integral_comparison.functor.SingleTopEdgeDegree
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopClass
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleTopEdgeDegree
 import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-! # Cech Single Top Coordinates -/

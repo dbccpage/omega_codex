@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialEmbeddingBalls
-import analysis.kadison_similarity.representation.CanonicalGeneratedModel
+import Analysis.KadisonSimilarity.Tracial.TracialEmbeddingBalls
+import Analysis.KadisonSimilarity.Representation.CanonicalGeneratedModel
 
 namespace OAI
 

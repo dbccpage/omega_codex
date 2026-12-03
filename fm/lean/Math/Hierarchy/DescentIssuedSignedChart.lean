@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedInput
-import hierarchy.DescentSelectedSignedBill
+import Hierarchy.DescentDatedSignedInput
+import Hierarchy.DescentSelectedSignedBill
 
 namespace OAI
 /-! # The issued dimensions address all four dependent socket indices -/

@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.Tactic.FinCases
-import computability.unique_games.soundness.PartnerLinearLemmas
-import computability.unique_games.soundness.ZeroInformationLemmas
+import Computability.UniqueGames.Soundness.PartnerLinearLemmas
+import Computability.UniqueGames.Soundness.ZeroInformationLemmas
 
 namespace OAI
 

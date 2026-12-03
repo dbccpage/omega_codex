@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Projection
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Projection
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Sparse Spanning -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyBudgetAbsorption
-import number_theory.ostmann.characters.TemplateTerminalFrequency
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetAbsorption
+import NumberTheory.Ostmann.Characters.TemplateTerminalFrequency
 
 namespace OAI
 

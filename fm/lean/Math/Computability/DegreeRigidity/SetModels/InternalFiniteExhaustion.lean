@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalSubsetSequence
-import computability.degree_rigidity.set_models.InternalCountableClosure
+import Computability.DegreeRigidity.SetModels.InternalSubsetSequence
+import Computability.DegreeRigidity.SetModels.InternalCountableClosure
 import Mathlib.Data.Set.Finite.Powerset
 
 namespace OAI

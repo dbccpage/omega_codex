@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Diagonal
-import analysis.irrational_rotation.analysis.StrongFieldContinuity
+import Analysis.IrrationalRotation.Model.Diagonal
+import Analysis.IrrationalRotation.Analysis.StrongFieldContinuity
 
 namespace OAI
 

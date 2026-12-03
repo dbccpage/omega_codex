@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import number_theory.jacobsthal.paths.FiniteHistorySupport
+import NumberTheory.Jacobsthal.Paths.FiniteHistorySupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.InvariantFormsFaithfulness
-import algebraic_geometry.abelian_moduli.reference_family.regular.IntrinsicAffineTangent
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
+import RepresentationTheory.Theta.Geometric.InvariantFormsFaithfulness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.IntrinsicAffineTangent
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Identity Dimension -/

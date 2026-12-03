@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.ContinuousCoordinateStableOrbit
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousTorusCoordinateTransfer
-import mathematical_physics.defocusing_nls.nonlinear.FiniteCoordinateComplete
+import MathematicalPhysics.DefocusingNLS.Certificates.ContinuousCoordinateStableOrbit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousTorusCoordinateTransfer
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteCoordinateComplete
 
 namespace OAI
 

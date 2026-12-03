@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.LabelledFactorial
+import Combinatorics.ContingencyTables.Transport.LabelledFactorial
 
 namespace OAI
 

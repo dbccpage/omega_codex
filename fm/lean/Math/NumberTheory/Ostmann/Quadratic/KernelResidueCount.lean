@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.KernelUnitResidues
-import number_theory.ostmann.quadratic.RootPopulations
+import NumberTheory.Ostmann.Quadratic.KernelUnitResidues
+import NumberTheory.Ostmann.Quadratic.RootPopulations
 
 namespace OAI
 

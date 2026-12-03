@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ReturnCompletionAlgebra
+import NumberTheory.Jacobsthal.Estimates.ReturnCompletionAlgebra
 
 namespace OAI
 

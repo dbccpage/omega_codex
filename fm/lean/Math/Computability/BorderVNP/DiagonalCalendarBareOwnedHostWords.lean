@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarSuppliedHostSource
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
-import computability.border_vnp.DiagonalCalendarCommonFrame
-import computability.border_vnp.DiagonalRecordedOriginalHostSourceTerm
-import computability.border_vnp.DiagonalHostPublicationAtSiteTerm
-import computability.border_vnp.DiagonalHostHeaderAtFrameTerm
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarSuppliedHostSource
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.DiagonalRecordedOriginalHostSourceTerm
+import Computability.BorderVNP.DiagonalHostPublicationAtSiteTerm
+import Computability.BorderVNP.DiagonalHostHeaderAtFrameTerm
 import Lean.Util.ShareCommon
 
 /-! # Host words on each returned original report frame

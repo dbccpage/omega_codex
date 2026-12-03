@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldGaussianIntegrability
+import Probability.InvariantIsing.Fields.FieldGaussianIntegrability
 
 namespace OAI
 

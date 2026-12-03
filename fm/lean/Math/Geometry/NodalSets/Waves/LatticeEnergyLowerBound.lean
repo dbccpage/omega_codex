@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.FiniteJetEnergy
-import geometry.nodal_sets.waves.LatticeDirectionalCenters
-import geometry.nodal_sets.waves.LocalCovarianceGeometry
+import Geometry.NodalSets.Elliptic.FiniteJetEnergy
+import Geometry.NodalSets.Waves.LatticeDirectionalCenters
+import Geometry.NodalSets.Waves.LocalCovarianceGeometry
 
 namespace OAI
 

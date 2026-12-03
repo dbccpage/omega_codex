@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.FrameSubopens
-import number_theory.pi_exponent.approximation.IntegralLineSections
-import number_theory.pi_exponent.approximation.InverseDualRestriction
-import number_theory.pi_exponent.geometry.LineBundleCoherent
-import number_theory.pi_exponent.local_algebra.SectionImageIdeal
+import NumberTheory.PiExponent.Approximation.FrameSubopens
+import NumberTheory.PiExponent.Approximation.IntegralLineSections
+import NumberTheory.PiExponent.Approximation.InverseDualRestriction
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
+import NumberTheory.PiExponent.LocalAlgebra.SectionImageIdeal
 
 namespace OAI
 

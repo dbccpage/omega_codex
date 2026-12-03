@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRealSmooth
+import NumberTheory.Ostmann.Arithmetic.MovingRealSmooth
 
 namespace OAI
 

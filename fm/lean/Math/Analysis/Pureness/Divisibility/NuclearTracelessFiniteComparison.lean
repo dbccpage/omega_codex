@@ -1,6 +1,6 @@
-import analysis.pureness.states.RegularizedStateQuotientTrace
-import analysis.pureness.cuntz.MatrixTraceCorrespondence
-import analysis.pureness.states.FiniteStateComparison
+import Analysis.Pureness.States.RegularizedStateQuotientTrace
+import Analysis.Pureness.Cuntz.MatrixTraceCorrespondence
+import Analysis.Pureness.States.FiniteStateComparison
 
 namespace OAI
 noncomputable section

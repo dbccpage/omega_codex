@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.PatternConditionalMean
+import Combinatorics.BalancedRyser.Probability.PatternConditionalMean
 
 namespace OAI
 

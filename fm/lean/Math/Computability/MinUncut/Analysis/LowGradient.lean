@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.SecondFailureIndicator
+import Computability.MinUncut.Estimates.SecondFailureIndicator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedScalarDonor
-import hierarchy.DescentScalarRoleCounts
+import Hierarchy.DescentReachedScalarDonor
+import Hierarchy.DescentScalarRoleCounts
 
 namespace OAI
 /-! # All occupied and empty donor slots in the native sorted geometry -/

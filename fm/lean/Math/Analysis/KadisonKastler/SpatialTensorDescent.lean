@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialSlice
-import analysis.kadison_kastler.HilbertCompression
-import analysis.kadison_kastler.UCPDescent
+import Analysis.KadisonKastler.SpatialSlice
+import Analysis.KadisonKastler.HilbertCompression
+import Analysis.KadisonKastler.UCPDescent
 
 namespace OAI
 

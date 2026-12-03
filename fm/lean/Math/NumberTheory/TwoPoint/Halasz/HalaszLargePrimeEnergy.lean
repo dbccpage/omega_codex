@@ -1,7 +1,7 @@
-import number_theory.two_point.halasz.HalaszPublishedPrime
-import number_theory.two_point.short_intervals.MRTExtraSampleScale
-import number_theory.two_point.short_intervals.MRTSetSampling
-import number_theory.two_point.short_intervals.MRTGeneralTypical
+import NumberTheory.TwoPoint.Halasz.HalaszPublishedPrime
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraSampleScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTSetSampling
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralTypical
 
 namespace OAI
 

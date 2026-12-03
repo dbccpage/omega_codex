@@ -1,4 +1,4 @@
-import computability.integer_multiplication.param.Progression
+import Computability.IntegerMultiplication.Param.Progression
 
 namespace OAI
 namespace Computability

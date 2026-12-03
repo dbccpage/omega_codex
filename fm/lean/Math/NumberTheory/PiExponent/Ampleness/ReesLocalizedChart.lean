@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesGradedModule
-import number_theory.pi_exponent.local_algebra.LocalizedAlgebraEvaluation
+import NumberTheory.PiExponent.Ampleness.ReesGradedModule
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedAlgebraEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ParameterIntegralSmooth
-import algebraic_topology.de_rham.comparison.RadialExteriorIntegral
+import AlgebraicTopology.DeRham.Comparison.ParameterIntegralSmooth
+import AlgebraicTopology.DeRham.Comparison.RadialExteriorIntegral
 
 /-! # Radial Homotopy Smooth -/
 

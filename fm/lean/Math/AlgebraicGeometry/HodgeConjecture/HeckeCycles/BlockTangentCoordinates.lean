@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionGenerators
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionGenerators
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
 
 /-! # Block Tangent Coordinates -/
 

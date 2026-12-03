@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.LocalParametricForms
-import algebraic_geometry.hodge_conjecture.theta_cycle.DescentChartFormula
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LocalParametricForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DescentChartFormula
 
 /-! # Parametric Pullback -/
 

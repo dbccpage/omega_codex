@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresheafDiagramCone
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctorSquare
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafDiagramCone
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctorSquare
 
 /-! # Presheaf Cone Level Coordinates -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.DisjointDustContours
-import analysis.circle_domains.topology.CompactClopenRefinement
-import analysis.circle_domains.topology.SphereNeighborhoods
+import Analysis.CircleDomains.Selection.DisjointDustContours
+import Analysis.CircleDomains.Topology.CompactClopenRefinement
+import Analysis.CircleDomains.Topology.SphereNeighborhoods
 
 namespace OAI
 

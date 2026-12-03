@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.ExpanderTableWords
+import Computability.DirectedFeedback.Encoding.ExpanderTableWords
 
 namespace OAI
 

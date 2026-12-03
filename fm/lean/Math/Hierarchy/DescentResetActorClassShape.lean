@@ -1,4 +1,4 @@
-import hierarchy.DescentResetDenseOperand
+import Hierarchy.DescentResetDenseOperand
 
 namespace OAI
 /-! # Packed common-shape rows and their compact receiver coordinate pages -/

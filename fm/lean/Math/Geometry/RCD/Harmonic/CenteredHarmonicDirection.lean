@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.BoundedHarmonicNorm
-import geometry.rcd.coordinates.LocalConstantRepresentative
-import geometry.rcd.harmonic.LocalConstantHarmonic
+import Geometry.RCD.Harmonic.BoundedHarmonicNorm
+import Geometry.RCD.Coordinates.LocalConstantRepresentative
+import Geometry.RCD.Harmonic.LocalConstantHarmonic
 
 namespace OAI
 

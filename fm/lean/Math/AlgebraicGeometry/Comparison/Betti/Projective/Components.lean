@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.FilteredComponents
-import algebraic_geometry.comparison.betti.smooth.ReferenceCongruence
-import algebraic_geometry.comparison.betti.smooth.FilteredImage
+import AlgebraicGeometry.Comparison.Betti.Projective.FilteredComponents
+import AlgebraicGeometry.Comparison.Betti.Smooth.ReferenceCongruence
+import AlgebraicGeometry.Comparison.Betti.Smooth.FilteredImage
 
 /-! # Components -/
 

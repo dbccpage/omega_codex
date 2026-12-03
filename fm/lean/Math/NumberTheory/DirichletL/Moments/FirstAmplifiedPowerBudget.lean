@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FirstAnnularActiveInput
-import number_theory.dirichlet_l.moments.AmplificationRadicalChoice
-import number_theory.dirichlet_l.moments.FirstErrorAllocationPower
-import number_theory.dirichlet_l.moments.FirstAnnularInputAmplification
+import NumberTheory.DirichletL.Moments.FirstAnnularActiveInput
+import NumberTheory.DirichletL.Moments.AmplificationRadicalChoice
+import NumberTheory.DirichletL.Moments.FirstErrorAllocationPower
+import NumberTheory.DirichletL.Moments.FirstAnnularInputAmplification
 
 namespace OAI
 

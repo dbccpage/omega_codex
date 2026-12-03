@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleSymmetrization
-import algebraic_geometry.quotients.finite_descent.GroupAffine
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleSymmetrization
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupAffine
 
 /-! # Opposite Translation Neighborhood -/
 

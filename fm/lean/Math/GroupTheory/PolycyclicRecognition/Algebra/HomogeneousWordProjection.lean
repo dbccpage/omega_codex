@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PrimitiveWordProjection
-import group_theory.polycyclic_recognition.algebra.DynkinWords
+import GroupTheory.PolycyclicRecognition.Algebra.PrimitiveWordProjection
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinWords
 
 namespace OAI
 

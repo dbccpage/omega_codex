@@ -1,4 +1,4 @@
-import three_flat.diagonal.NavigationArchiveDirectory
+import ThreeFlat.Diagonal.NavigationArchiveDirectory
 
 namespace OAI
 /-! # Word and capacity bounds of a chronological directory -/

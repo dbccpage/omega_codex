@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionMetropolisWordProgram
-import combinatorics.contingency_tables.transport.BoundedProfileWalk
+import Combinatorics.ContingencyTables.Counting.CompanionMetropolisWordProgram
+import Combinatorics.ContingencyTables.Transport.BoundedProfileWalk
 
 namespace OAI
 

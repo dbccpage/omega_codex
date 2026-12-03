@@ -1,5 +1,5 @@
-import hierarchy.ProbeStagePrefixMemory
-import hierarchy.ProbeStageLeast
+import Hierarchy.ProbeStagePrefixMemory
+import Hierarchy.ProbeStageLeast
 
 namespace OAI
 /-! # Immutable native directory reads of the physical record procedure -/

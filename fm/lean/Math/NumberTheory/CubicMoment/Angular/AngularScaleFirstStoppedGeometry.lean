@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularScaleFirstStoppedDyads
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedGeometry
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstStoppedDyads
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedGeometry
 
 namespace OAI
 

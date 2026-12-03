@@ -1,4 +1,4 @@
-import analysis.naimark.Representations
+import Analysis.Naimark.Representations
 
 namespace OAI
 

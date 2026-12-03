@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorHaarWard
+import Probability.InvariantIsing.Arrays.TensorHaarWard
 
 namespace OAI
 

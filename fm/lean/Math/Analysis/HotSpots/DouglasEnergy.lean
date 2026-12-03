@@ -1,4 +1,4 @@
-import analysis.hot_spots.Poisson
+import Analysis.HotSpots.Poisson
 
 namespace OAI
 

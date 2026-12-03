@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.BinarySyntax
+import Combinatorics.IndependentSets.Encoding.BinarySyntax
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.ColdMildRepresentative
-import mathematical_physics.boltzmann.branching.FlightMeasure
+import MathematicalPhysics.Boltzmann.Jets.ColdMildRepresentative
+import MathematicalPhysics.Boltzmann.Branching.FlightMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.determinantal.BorderClosure
-import algebra.determinantal.BorderPolars
+import Algebra.Determinantal.BorderClosure
+import Algebra.Determinantal.BorderPolars
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SupportStrictInterior
-import group_theory.polycyclic_recognition.geometry.CartanSamplingParameters
+import GroupTheory.PolycyclicRecognition.Analysis.SupportStrictInterior
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingParameters
 
 namespace OAI
 

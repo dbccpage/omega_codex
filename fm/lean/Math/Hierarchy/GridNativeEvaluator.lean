@@ -1,9 +1,9 @@
-import hierarchy.GridThroughOrdered
-import hierarchy.GridWiringNetwork
-import three_flat.ram.GuessLoop
-import three_flat.ram.ContractionTail
-import three_flat.ram.PhysicalProcedure
-import three_flat.ram.TickStageSpec
+import Hierarchy.GridThroughOrdered
+import Hierarchy.GridWiringNetwork
+import ThreeFlat.RAM.GuessLoop
+import ThreeFlat.RAM.ContractionTail
+import ThreeFlat.RAM.PhysicalProcedure
+import ThreeFlat.RAM.TickStageSpec
 
 namespace OAI
 /-! # Native contraction of all selector settings with a common instruction table

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.LocalMainLogJets
-import geometry.nodal_sets.elliptic.ShiftedCenterDistance
+import Geometry.NodalSets.Elliptic.LocalMainLogJets
+import Geometry.NodalSets.Elliptic.ShiftedCenterDistance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookPublish
-import hierarchy.DescentPackedPrivateSum
+import Hierarchy.DescentTerminalBookPublish
+import Hierarchy.DescentPackedPrivateSum
 
 namespace OAI
 /-! # Physical input banks and columns of the terminal address plan -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstAmplifiedFourCoefficients
-import number_theory.dirichlet_l.moments.FirstAnnularMajorant
+import NumberTheory.DirichletL.Moments.FirstAmplifiedFourCoefficients
+import NumberTheory.DirichletL.Moments.FirstAnnularMajorant
 
 namespace OAI
 

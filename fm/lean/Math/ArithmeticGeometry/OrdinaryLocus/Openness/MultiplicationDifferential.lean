@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.InfinitesimalPowerEq
-import arithmetic_geometry.ordinary_locus.openness.UniversalFirstOrder
-import arithmetic_geometry.ordinary_locus.openness.AffinePointCard
-import arithmetic_geometry.ordinary_locus.openness.Multiplication
-import arithmetic_geometry.ordinary_locus.openness.LocalizationDifferential
+import ArithmeticGeometry.OrdinaryLocus.Openness.InfinitesimalPowerEq
+import ArithmeticGeometry.OrdinaryLocus.Openness.UniversalFirstOrder
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffinePointCard
+import ArithmeticGeometry.OrdinaryLocus.Openness.Multiplication
+import ArithmeticGeometry.OrdinaryLocus.Openness.LocalizationDifferential
 
 /-! # Multiplication Differential -/
 

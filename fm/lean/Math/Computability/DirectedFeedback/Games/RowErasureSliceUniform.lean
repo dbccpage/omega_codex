@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.ActualGoodRows
+import Computability.DirectedFeedback.Encoding.ActualGoodRows
 
 namespace OAI
 

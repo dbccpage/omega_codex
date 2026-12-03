@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartPresentation
-import algebraic_geometry.hilbert_scheme.presentations.projective.Flatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Flatness
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.RingTheory.Finiteness.Basic
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.PolarSupport
+import Analysis.Commutator.PolarSupport
 
 namespace OAI
 

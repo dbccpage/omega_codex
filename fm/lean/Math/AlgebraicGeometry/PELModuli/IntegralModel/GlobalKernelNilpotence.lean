@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.KernelNilpotence
-import algebraic_geometry.pel_moduli.integral_model.ReductionKernelRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.KernelNilpotence
+import AlgebraicGeometry.PELModuli.IntegralModel.ReductionKernelRestriction
 
 /-! # Global Kernel Nilpotence -/
 

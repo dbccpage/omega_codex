@@ -1,4 +1,4 @@
-import probability.continuum_transition.TailBounds
+import Probability.ContinuumTransition.TailBounds
 
 namespace OAI
 

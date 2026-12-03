@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingNodeCoefficientSupport
-import number_theory.ostmann.arithmetic.MovingConstructedLiveProductStep
+import NumberTheory.Ostmann.Arithmetic.MovingNodeCoefficientSupport
+import NumberTheory.Ostmann.Arithmetic.MovingConstructedLiveProductStep
 
 namespace OAI
 

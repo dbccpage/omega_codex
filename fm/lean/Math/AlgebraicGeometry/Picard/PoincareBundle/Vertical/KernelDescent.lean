@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.AxisData
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescentOnOver
-import algebraic_geometry.picard.homomorphisms.IntrinsicModuleDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.AxisData
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescentOnOver
+import AlgebraicGeometry.Picard.Homomorphisms.IntrinsicModuleDescent
 
 /-! # Kernel Descent -/
 

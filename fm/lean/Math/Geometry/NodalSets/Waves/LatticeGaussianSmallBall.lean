@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.EuclideanGaussianSmallBall
-import geometry.nodal_sets.waves.GaussianJet
-import geometry.nodal_sets.waves.LatticeCovariance
+import Geometry.NodalSets.Waves.EuclideanGaussianSmallBall
+import Geometry.NodalSets.Waves.GaussianJet
+import Geometry.NodalSets.Waves.LatticeCovariance
 
 namespace OAI
 

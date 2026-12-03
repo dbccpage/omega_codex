@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.AnnularPartitionIdentities
+import Analysis.LipschitzHilbert.Fourier.AnnularPartitionIdentities
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.BaseWeightedIntegral
+import Analysis.AffineBernstein.BaseWeightedIntegral
 
 namespace OAI
 

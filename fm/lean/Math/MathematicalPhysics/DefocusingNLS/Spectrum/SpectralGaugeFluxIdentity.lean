@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalFluxIdentity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalFluxIdentity
 
 namespace OAI
 

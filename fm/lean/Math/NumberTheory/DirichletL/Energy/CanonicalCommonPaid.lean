@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.CanonicalPaidSource
-import number_theory.dirichlet_l.energy.AllocatedBound
+import NumberTheory.DirichletL.Energy.CanonicalPaidSource
+import NumberTheory.DirichletL.Energy.AllocatedBound
 
 namespace OAI
 

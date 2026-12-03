@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Newtonian
+import Analysis.PDE.Schauder.Calculus.Schauder.Newtonian
 
 /-! The Hölder cancellation that makes the Newtonian second-derivative kernel integrable. -/
 

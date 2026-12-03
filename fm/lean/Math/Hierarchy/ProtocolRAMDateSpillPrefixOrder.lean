@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideChronologicalOrder
-import hierarchy.TaggedWireSpillRowOrder
-import hierarchy.TaggedWideSparsePrefix
-import hierarchy.TaggedWideOriginalParts
+import Hierarchy.TaggedWideChronologicalOrder
+import Hierarchy.TaggedWireSpillRowOrder
+import Hierarchy.TaggedWideSparsePrefix
+import Hierarchy.TaggedWideOriginalParts
 
 namespace OAI
 /-! # The same chronological commodity prefix on the sparse and dense original boards -/

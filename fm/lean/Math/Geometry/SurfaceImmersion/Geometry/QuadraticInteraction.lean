@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CoordinateTaylorIdentity
+import Geometry.SurfaceImmersion.Atlas.CoordinateTaylorIdentity
 
 namespace OAI
 

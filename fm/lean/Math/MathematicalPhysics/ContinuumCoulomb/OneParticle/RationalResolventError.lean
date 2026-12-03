@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalHeatPlaneError
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatTimeModulus
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatTruncation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalHeatPlaneError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatTimeModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatTruncation
 
 namespace OAI
 

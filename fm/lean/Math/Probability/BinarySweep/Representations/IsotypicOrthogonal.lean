@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.representations.IsotypicMoment
+import Probability.BinarySweep.Representations.IsotypicMoment
 
 namespace OAI
 

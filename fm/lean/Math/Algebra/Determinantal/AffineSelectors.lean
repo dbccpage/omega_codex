@@ -1,4 +1,4 @@
-import algebra.determinantal.GateCoefficients
+import Algebra.Determinantal.GateCoefficients
 
 namespace OAI
 

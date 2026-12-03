@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedProfileDimensions
-import combinatorics.progressions.geometry.CoefficientSquareSpatialBudget
-import combinatorics.progressions.probability.CoefficientMajorantMassBudget
+import Combinatorics.Progressions.Estimates.AllocatedProfileDimensions
+import Combinatorics.Progressions.Geometry.CoefficientSquareSpatialBudget
+import Combinatorics.Progressions.Probability.CoefficientMajorantMassBudget
 
 namespace OAI
 

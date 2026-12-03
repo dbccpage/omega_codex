@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.TrackTranslationChart
-import group_theory.simple_amenable.polygon_geometry.Supported
+import GroupTheory.SimpleAmenable.Configurations.TrackTranslationChart
+import GroupTheory.SimpleAmenable.PolygonGeometry.Supported
 
 namespace OAI
 

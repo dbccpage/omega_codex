@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealNestedJetCutoff
+import Geometry.NodalSets.Elliptic.RealNestedJetCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactNormalTriple
-import geometry.surface_immersion.geometry.ActualSecondFormFrame
+import Geometry.SurfaceImmersion.Geometry.CompactNormalTriple
+import Geometry.SurfaceImmersion.Geometry.ActualSecondFormFrame
 
 namespace OAI
 

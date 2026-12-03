@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBytecode
-import computability.border_vnp.TeamPrivateValue
+import Computability.BorderVNP.CellBytecode
+import Computability.BorderVNP.TeamPrivateValue
 
 /-! # Calling a named-stack cell validator as a private multitape routine
 

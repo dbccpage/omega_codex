@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianRows
+import Probability.InvariantIsing.Cavity.CavityGaussianRows
 
 namespace OAI
 

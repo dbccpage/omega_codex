@@ -1,5 +1,5 @@
-import combinatorics.boolean_functions.Grouping
-import combinatorics.boolean_functions.ReadoutCLT
+import Combinatorics.BooleanFunctions.Grouping
+import Combinatorics.BooleanFunctions.ReadoutCLT
 
 namespace OAI
 

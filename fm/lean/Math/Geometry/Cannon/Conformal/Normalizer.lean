@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.conformal.LinearZ
-import geometry.cannon.conformal.BoundedCrossRatios
-import geometry.cannon.conformal.PlaneWeakQSBounded
-import geometry.cannon.actions.Height
+import Geometry.Cannon.Conformal.LinearZ
+import Geometry.Cannon.Conformal.BoundedCrossRatios
+import Geometry.Cannon.Conformal.PlaneWeakQSBounded
+import Geometry.Cannon.Actions.Height
 
 namespace OAI
 

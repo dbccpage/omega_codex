@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoherentGlobalGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoherentGlobalGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.LineBundleSectionFiniteness
 
 /-! # Iso Generated Factors -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.Geometry
-import representation_theory.theta.geometric.DifferentialNaturality
+import RepresentationTheory.Theta.Geometric.Geometry
+import RepresentationTheory.Theta.Geometric.DifferentialNaturality
 
 /-! # Period Families -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideLeafContraction
-import hierarchy.TaggedWideOutputRecords
+import Hierarchy.TaggedWideLeafContraction
+import Hierarchy.TaggedWideOutputRecords
 
 namespace OAI
 /-! # Decoded bits of the original reported row at either physical end -/

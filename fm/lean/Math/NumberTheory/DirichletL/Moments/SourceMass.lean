@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AddedZeroUniform
-import number_theory.dirichlet_l.moments.Counting
+import NumberTheory.DirichletL.Moments.AddedZeroUniform
+import NumberTheory.DirichletL.Moments.Counting
 
 namespace OAI
 

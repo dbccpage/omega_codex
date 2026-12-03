@@ -1,7 +1,7 @@
-import analysis.triangular.signs.ExceptionalSign0
-import analysis.triangular.signs.ExceptionalSign1
-import analysis.triangular.signs.ExceptionalSign2
-import analysis.triangular.signs.ExceptionalSign3
+import Analysis.Triangular.Signs.ExceptionalSign0
+import Analysis.Triangular.Signs.ExceptionalSign1
+import Analysis.Triangular.Signs.ExceptionalSign2
+import Analysis.Triangular.Signs.ExceptionalSign3
 
 namespace OAI
 

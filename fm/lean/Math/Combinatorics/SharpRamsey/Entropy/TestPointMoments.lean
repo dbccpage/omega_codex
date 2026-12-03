@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.TestActualSecondMoment
-import combinatorics.sharp_ramsey.geometry.TestProjectiveTail
+import Combinatorics.SharpRamsey.Entropy.TestActualSecondMoment
+import Combinatorics.SharpRamsey.Geometry.TestProjectiveTail
 
 namespace OAI
 

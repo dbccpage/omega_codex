@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.FinPivotPSD
-import analysis.matrix_signing.matrices.EliminationSoundness
+import Analysis.MatrixSigning.Matrices.FinPivotPSD
+import Analysis.MatrixSigning.Matrices.EliminationSoundness
 
 namespace OAI
 

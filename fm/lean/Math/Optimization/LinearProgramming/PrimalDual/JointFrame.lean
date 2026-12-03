@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.JointEncoder
-import optimization.linear_programming.primal_dual.JointStaging
-import optimization.linear_programming.ram.RAMFrame
+import Optimization.LinearProgramming.PrimalDual.JointEncoder
+import Optimization.LinearProgramming.PrimalDual.JointStaging
+import Optimization.LinearProgramming.RAM.RAMFrame
 
 namespace OAI
 namespace Optimization

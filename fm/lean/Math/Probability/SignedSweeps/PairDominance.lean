@@ -1,4 +1,4 @@
-import probability.signed_sweeps.OccurrenceDominance
+import Probability.SignedSweeps.OccurrenceDominance
 
 namespace OAI
 

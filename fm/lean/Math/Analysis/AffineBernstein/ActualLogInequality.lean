@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualLogMeasureEnergy
-import analysis.affine_bernstein.EuclideanChain
-import analysis.affine_bernstein.TubeSupportedIntegral
+import Analysis.AffineBernstein.ActualLogMeasureEnergy
+import Analysis.AffineBernstein.EuclideanChain
+import Analysis.AffineBernstein.TubeSupportedIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.MovingFamily
-import algebraic_geometry.intersection_theory.projection_formula.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovingFamily
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleSupport
 
 /-! # Moving Support -/
 

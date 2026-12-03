@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.paths.Troupe
+import Analysis.FourierLLogL.Paths.Troupe
 /-! # The uniform output path -/
 
 open Function Set Filter

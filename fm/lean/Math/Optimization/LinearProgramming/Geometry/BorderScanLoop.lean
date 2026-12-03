@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.OracleSegments
-import optimization.linear_programming.geometry.OrderedScanKernel
-import optimization.linear_programming.geometry.BorderProtocol
+import Optimization.LinearProgramming.Geometry.OracleSegments
+import Optimization.LinearProgramming.Geometry.OrderedScanKernel
+import Optimization.LinearProgramming.Geometry.BorderProtocol
 
 /-! A fixed instruction loop implements the signed-minor column scan, charging each
 visited column, retaining responses in wire order, and stopping on the first restart. -/

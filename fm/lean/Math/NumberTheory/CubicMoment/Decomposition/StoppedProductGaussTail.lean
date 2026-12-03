@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductGaussWindow
-import number_theory.cubic_moment.decomposition.StoppedProductWindowSum
+import NumberTheory.CubicMoment.Decomposition.StoppedProductGaussWindow
+import NumberTheory.CubicMoment.Decomposition.StoppedProductWindowSum
 
 namespace OAI
 

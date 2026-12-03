@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.RealBounds
+import Geometry.Immersion.ClosedSurface.RealBounds
 
 namespace OAI
 

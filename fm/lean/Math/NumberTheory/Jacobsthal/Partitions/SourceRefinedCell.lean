@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.RefinedDiscardBound
-import number_theory.jacobsthal.estimates.RefinementRewardMargin
-import number_theory.jacobsthal.sieve.RefinementPrimeCongruences
+import NumberTheory.Jacobsthal.Estimates.RefinedDiscardBound
+import NumberTheory.Jacobsthal.Estimates.RefinementRewardMargin
+import NumberTheory.Jacobsthal.Sieve.RefinementPrimeCongruences
 
 namespace OAI
 

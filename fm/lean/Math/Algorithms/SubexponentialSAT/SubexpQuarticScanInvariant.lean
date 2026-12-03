@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticCallback
-import algorithms.subexponential_sat.SubexpQuarticByteSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticCallback
+import Algorithms.SubexponentialSAT.SubexpQuarticByteSpec
 
 namespace OAI.Algorithms
 

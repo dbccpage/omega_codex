@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.DyadicRadialCoefficient
+import Geometry.RCD.Harmonic.DyadicRadialCoefficient
 
 namespace OAI
 

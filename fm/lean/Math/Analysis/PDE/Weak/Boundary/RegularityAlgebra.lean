@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.SmoothBounded
-import analysis.pde.weak.elliptic.RegularityProduct
+import Analysis.PDE.Weak.Boundary.SmoothBounded
+import Analysis.PDE.Weak.Elliptic.RegularityProduct
 
 /-! A representative-independent interface for the finite weak derivative
 hierarchy. All witnesses are genuine global L² functions. -/

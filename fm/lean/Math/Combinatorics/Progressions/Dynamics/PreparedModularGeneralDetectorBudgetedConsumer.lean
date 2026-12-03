@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedModularGeneralDetectorLateCoarseConsumer
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralDetectorLateCoarseConsumer
 
 namespace OAI
 

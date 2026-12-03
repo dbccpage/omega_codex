@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedTokenROM
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.DescentSeedTokenROM
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Native one-based seed tokens for old, hub and unoccupied actor rows -/

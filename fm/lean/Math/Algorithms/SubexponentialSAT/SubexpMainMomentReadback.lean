@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeMomentOrder
-import algorithms.subexponential_sat.SubexpNodeJetSemantics
-import algorithms.subexponential_sat.SubexpCRTSelectedInput
-import algorithms.subexponential_sat.SubexpCountExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeMomentOrder
+import Algorithms.SubexponentialSAT.SubexpNodeJetSemantics
+import Algorithms.SubexponentialSAT.SubexpCRTSelectedInput
+import Algorithms.SubexponentialSAT.SubexpCountExecution
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelDetermination
-import algebraic_geometry.isogenies.neighbor_counting.PELTargetComparison
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelDetermination
+import AlgebraicGeometry.Isogenies.NeighborCounting.PELTargetComparison
 
 /-! # PEL Quotient Determination -/
 

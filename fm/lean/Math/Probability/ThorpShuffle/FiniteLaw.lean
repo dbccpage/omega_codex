@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Reachability
+import Probability.ThorpShuffle.Reachability
 
 namespace OAI
 

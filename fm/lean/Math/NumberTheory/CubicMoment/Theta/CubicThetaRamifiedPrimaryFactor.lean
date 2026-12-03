@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedFinite
-import number_theory.cubic_moment.theta.CubicThetaGaussFactor
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedFinite
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussFactor
 
 namespace OAI
 

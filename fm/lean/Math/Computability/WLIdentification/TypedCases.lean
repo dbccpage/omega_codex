@@ -1,4 +1,4 @@
-import computability.wl_identification.RingLegality
+import Computability.WLIdentification.RingLegality
 
 namespace OAI
 

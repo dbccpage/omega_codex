@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AntiholomorphicContraction
-import analysis.differential_forms.manifold.DolbeaultLocal
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContraction
+import Analysis.DifferentialForms.Manifold.DolbeaultLocal
 
 /-! # Dolbeault Contraction Algebra -/
 

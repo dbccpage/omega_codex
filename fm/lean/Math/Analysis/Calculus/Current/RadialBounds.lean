@@ -1,4 +1,4 @@
-import analysis.calculus.current.Transverse
+import Analysis.Calculus.Current.Transverse
 
 /-! Scale-invariant bounds for the derivative of the actual radial transverse field. -/
 

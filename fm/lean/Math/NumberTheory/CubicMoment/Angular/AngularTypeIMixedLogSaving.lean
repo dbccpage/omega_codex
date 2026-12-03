@@ -1,11 +1,11 @@
-import number_theory.cubic_moment.angular.AngularTypeIMixedFull
-import number_theory.cubic_moment.angular.AngularHeightCoefficient
-import number_theory.cubic_moment.angular.AngularDispersionModelEnergy
-import number_theory.cubic_moment.angular.AngularDispersionAbsoluteModel
-import number_theory.cubic_moment.estimates.TypeIMixedScale
-import number_theory.cubic_moment.angular.AngularDispersionModelNorm
-import number_theory.cubic_moment.estimates.MixedTermIdentity
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Angular.AngularTypeIMixedFull
+import NumberTheory.CubicMoment.Angular.AngularHeightCoefficient
+import NumberTheory.CubicMoment.Angular.AngularDispersionModelEnergy
+import NumberTheory.CubicMoment.Angular.AngularDispersionAbsoluteModel
+import NumberTheory.CubicMoment.Estimates.TypeIMixedScale
+import NumberTheory.CubicMoment.Angular.AngularDispersionModelNorm
+import NumberTheory.CubicMoment.Estimates.MixedTermIdentity
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

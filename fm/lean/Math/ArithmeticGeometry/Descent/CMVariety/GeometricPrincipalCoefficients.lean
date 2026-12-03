@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.HypersurfaceGeometricCoefficients
-import arithmetic_geometry.models.spreading_out.NoetherHypersurface
+import ArithmeticGeometry.Descent.CMVariety.HypersurfaceGeometricCoefficients
+import ArithmeticGeometry.Models.SpreadingOut.NoetherHypersurface
 
 /-! # Geometric Principal Coefficients -/
 

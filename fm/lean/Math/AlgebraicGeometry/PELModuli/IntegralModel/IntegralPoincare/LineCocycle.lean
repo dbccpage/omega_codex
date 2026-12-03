@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.NormalizedRestriction
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.PoincareTripleGeometry
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.NormalizedRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.PoincareTripleGeometry
 
 /-! # Line Cocycle -/
 

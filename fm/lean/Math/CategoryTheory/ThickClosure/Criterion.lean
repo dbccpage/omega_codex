@@ -1,4 +1,4 @@
-import category_theory.thick_closure.PeriodicBackward
+import CategoryTheory.ThickClosure.PeriodicBackward
 
 namespace OAI
 

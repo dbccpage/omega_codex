@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRetainedRoutes
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellVisitPaths
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalPathClearance
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRetainedRoutes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellVisitPaths
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalPathClearance
 
 namespace OAI
 

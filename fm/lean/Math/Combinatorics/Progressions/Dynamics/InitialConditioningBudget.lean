@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.GeometricSpectralBudgets
+import Combinatorics.Progressions.Geometry.GeometricSpectralBudgets
 
 namespace OAI
 

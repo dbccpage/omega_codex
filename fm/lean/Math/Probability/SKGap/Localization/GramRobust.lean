@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.FiniteRankPositive
+import Probability.SKGap.Localization.FiniteRankPositive
 
 namespace OAI
 

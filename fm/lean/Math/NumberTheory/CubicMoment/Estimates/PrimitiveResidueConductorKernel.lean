@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimitiveResidueFourier
+import NumberTheory.CubicMoment.Estimates.PrimitiveResidueFourier
 import Mathlib.Topology.Algebra.Semigroup
 
 namespace OAI

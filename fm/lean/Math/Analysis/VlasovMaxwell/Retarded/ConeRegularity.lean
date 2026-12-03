@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.IntegralBallPolarFlip
-import analysis.vlasov_maxwell.geometry.ParticleTame
+import Analysis.VlasovMaxwell.Regularity.IntegralBallPolarFlip
+import Analysis.VlasovMaxwell.Geometry.ParticleTame
 
 namespace OAI
 

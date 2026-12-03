@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTupleCoordinate
-import number_theory.cubic_moment.estimates.SelectedPrimeCanonical
+import NumberTheory.CubicMoment.Estimates.PrimeTupleCoordinate
+import NumberTheory.CubicMoment.Estimates.SelectedPrimeCanonical
 
 namespace OAI
 

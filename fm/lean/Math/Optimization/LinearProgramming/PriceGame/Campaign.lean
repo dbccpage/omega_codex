@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.Schedule
-import optimization.linear_programming.price_game.LearningPool
-import optimization.linear_programming.price_game.FixedShareScore
-import optimization.linear_programming.price_game.TrialExecution
+import Optimization.LinearProgramming.PriceGame.Schedule
+import Optimization.LinearProgramming.PriceGame.LearningPool
+import Optimization.LinearProgramming.PriceGame.FixedShareScore
+import Optimization.LinearProgramming.PriceGame.TrialExecution
 
 /-! The price-recovery campaign. The expert pool, all price calls, scores, weights and
 votes below are computed from the public input and the label transcript. -/

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
-import combinatorics.progressions.estimates.SquarefreeSplitCount
+import Combinatorics.Progressions.Estimates.SquarefreeSplitCount
 
 namespace OAI
 

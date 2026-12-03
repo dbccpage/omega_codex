@@ -1,4 +1,4 @@
-import analysis.pde.green.PencilIntegral
+import Analysis.PDE.Green.PencilIntegral
 
 /-! Translation periodicity of derivatives and quaternionic Green fluxes. -/
 

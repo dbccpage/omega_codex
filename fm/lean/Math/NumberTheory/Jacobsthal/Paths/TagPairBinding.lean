@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.HypotheticalPairRows
-import number_theory.jacobsthal.sieve.ClosedEulerIndividualUpper
-import number_theory.jacobsthal.sieve.TagPrimeSieveLower
+import NumberTheory.Jacobsthal.Estimates.HypotheticalPairRows
+import NumberTheory.Jacobsthal.Sieve.ClosedEulerIndividualUpper
+import NumberTheory.Jacobsthal.Sieve.TagPrimeSieveLower
 
 namespace OAI
 

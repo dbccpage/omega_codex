@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryReconstruction
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeMetadata
-import algorithms.subexponential_sat.sqrt_log_space.QueryTargetMetadata
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReconstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeMetadata
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTargetMetadata
 
 /-! The coefficients emitted by the actual ordered node loop determine the
 same fixed-length Hermite inputs consumed by the native reconstruction tail.

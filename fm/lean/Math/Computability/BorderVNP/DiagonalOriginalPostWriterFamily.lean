@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalWriterPostRequest
-import computability.border_vnp.DiagonalSourceReadbackAt
+import Computability.BorderVNP.DiagonalWriterPostRequest
+import Computability.BorderVNP.DiagonalSourceReadbackAt
 
 /-! # Physical post requests on the original positive starts -/
 

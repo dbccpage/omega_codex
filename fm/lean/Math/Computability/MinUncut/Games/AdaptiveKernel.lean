@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.TripleKernel
+import Computability.MinUncut.Games.TripleKernel
 
 namespace OAI
 

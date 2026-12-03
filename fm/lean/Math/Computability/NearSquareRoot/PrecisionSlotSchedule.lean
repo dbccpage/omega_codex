@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPlacedSlot
-import computability.near_square_root.SynchronizedScheduleSemantics
+import Computability.NearSquareRoot.PrecisionPlacedSlot
+import Computability.NearSquareRoot.SynchronizedScheduleSemantics
 
 /-! # Reading scalar actions from physical synchronized instruction rows -/
 

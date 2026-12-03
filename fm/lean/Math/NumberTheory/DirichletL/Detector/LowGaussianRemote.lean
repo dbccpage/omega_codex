@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowGaussianDyad
+import NumberTheory.DirichletL.Detector.LowGaussianDyad
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.TwoConeExtensionDiagrams
+import Algebra.AuslanderReiten.Cones.TwoConeExtensionDiagrams
 
 namespace OAI
 

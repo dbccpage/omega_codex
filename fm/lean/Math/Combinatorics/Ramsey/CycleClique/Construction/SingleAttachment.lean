@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.EndpointFullAttachment
+import Combinatorics.Ramsey.CycleClique.Construction.EndpointFullAttachment
 
 namespace OAI
 

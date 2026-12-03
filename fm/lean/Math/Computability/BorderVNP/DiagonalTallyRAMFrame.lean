@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMCode
+import Computability.BorderVNP.DiagonalTallyRAMCode
 
 /-! # The ten public frame words of the tally stage -/
 

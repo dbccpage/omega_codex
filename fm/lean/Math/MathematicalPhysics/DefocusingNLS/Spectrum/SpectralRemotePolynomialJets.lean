@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialDerivatives
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialDerivatives
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.machines.MachineSequential
-import computability.max_cut.machines.MachineUnaryAffine
-import computability.max_cut.encoding.FormulaEncoding
-import computability.max_cut.games.TranslationTarget
+import Computability.MaxCut.Machines.MachineSequential
+import Computability.MaxCut.Machines.MachineUnaryAffine
+import Computability.MaxCut.Encoding.FormulaEncoding
+import Computability.MaxCut.Games.TranslationTarget
 
 namespace OAI
 

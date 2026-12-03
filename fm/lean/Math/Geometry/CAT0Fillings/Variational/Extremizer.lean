@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.variational.Ekeland
-import geometry.cat0_fillings.variational.LowerContinuity
+import Geometry.CAT0Fillings.Variational.Ekeland
+import Geometry.CAT0Fillings.Variational.LowerContinuity
 
 namespace OAI
 

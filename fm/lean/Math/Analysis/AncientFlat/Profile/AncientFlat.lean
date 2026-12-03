@@ -1,6 +1,6 @@
-import analysis.ancient_flat.profile.FlatMainCore
-import analysis.ancient_flat.weighted.ExactWeightedInverse
-import analysis.ancient_flat.profile.ProfileOperator
+import Analysis.AncientFlat.Profile.FlatMainCore
+import Analysis.AncientFlat.Weighted.ExactWeightedInverse
+import Analysis.AncientFlat.Profile.ProfileOperator
 
 namespace OAI
 noncomputable section

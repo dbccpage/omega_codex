@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductCechSlices
-import algebraic_geometry.quotients.finite_descent.CubeRectangleCechRetractions
-import algebraic_geometry.quotients.finite_descent.CubeProductCocycleMixed
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductCechSlices
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRectangleCechRetractions
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductCocycleMixed
 
 /-! # Product Point Cech Kunneth -/
 

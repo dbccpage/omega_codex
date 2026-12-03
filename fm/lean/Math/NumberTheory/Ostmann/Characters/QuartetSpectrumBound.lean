@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.TwoBadFourier
+import NumberTheory.Ostmann.Preliminaries.TwoBadFourier
 
 namespace OAI
 

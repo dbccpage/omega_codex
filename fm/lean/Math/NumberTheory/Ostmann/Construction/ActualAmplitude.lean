@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.BaseFactors
-import number_theory.ostmann.construction.CanonicalEnumeration
-import number_theory.ostmann.Section07SmoothPartitionBasic
+import NumberTheory.Ostmann.Construction.BaseFactors
+import NumberTheory.Ostmann.Construction.CanonicalEnumeration
+import NumberTheory.Ostmann.Section07SmoothPartitionBasic
 
 namespace OAI
 

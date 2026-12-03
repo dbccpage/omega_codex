@@ -1,4 +1,4 @@
-import geometry.einstein_four.QuarticEnergy
+import Geometry.EinsteinFour.QuarticEnergy
 
 namespace OAI
 

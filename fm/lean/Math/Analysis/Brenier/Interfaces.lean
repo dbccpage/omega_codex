@@ -1,5 +1,5 @@
-import analysis.brenier.CellGeometry
-import analysis.brenier.MovingTrace
+import Analysis.Brenier.CellGeometry
+import Analysis.Brenier.MovingTrace
 
 namespace OAI
 

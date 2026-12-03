@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginalZeroHaloRead
-import hierarchy.DescentResetOriginalScalarValues
-import hierarchy.DescentResetPeerJointAuxRun
+import Hierarchy.DescentResetOriginalZeroHaloRead
+import Hierarchy.DescentResetOriginalScalarValues
+import Hierarchy.DescentResetPeerJointAuxRun
 
 namespace OAI
 /-! # Reading the original-number fields from the same prior scene as the joint-rank stage -/

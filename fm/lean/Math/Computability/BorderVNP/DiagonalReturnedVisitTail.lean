@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOwnedReportReconstruction
+import Computability.BorderVNP.DiagonalOwnedReportReconstruction
 
 namespace OAI
 namespace Computability

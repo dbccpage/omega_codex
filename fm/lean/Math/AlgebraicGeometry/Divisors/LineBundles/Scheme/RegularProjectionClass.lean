@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ThomProjection
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.NormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.ThomProjection
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.NormalRestriction
 
 /-! # Regular Projection Class -/
 

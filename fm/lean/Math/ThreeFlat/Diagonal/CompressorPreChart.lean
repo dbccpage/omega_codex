@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorGreedyImage
-import three_flat.diagonal.CompressorDemandAdmission
+import ThreeFlat.Diagonal.CompressorGreedyImage
+import ThreeFlat.Diagonal.CompressorDemandAdmission
 
 namespace OAI
 /-! # Old-width addressing and typed demands after the canonical prepass coloring -/

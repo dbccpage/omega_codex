@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.FactorDividesAbscissa
+import NumberTheory.Jacobsthal.Estimates.FactorDividesAbscissa
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBatchRawFormat
-import computability.border_vnp.ParseBatchChildWords
-import computability.border_vnp.ParseBatchRecordsCheck
+import Computability.BorderVNP.ParseBatchRawFormat
+import Computability.BorderVNP.ParseBatchChildWords
+import Computability.BorderVNP.ParseBatchRecordsCheck
 
 /-!
 # Physical Boolean frame for the rows of a parse block

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseAllocation
-import hierarchy.ProtocolRAMPurchaseSigned
-import hierarchy.ProtocolRAMPurchaseDispatch
+import Hierarchy.ProtocolRAMPurchaseAllocation
+import Hierarchy.ProtocolRAMPurchaseSigned
+import Hierarchy.ProtocolRAMPurchaseDispatch
 
 namespace OAI
 /-! # The signed marks and gate interpreter on a consecutive stage allocation -/

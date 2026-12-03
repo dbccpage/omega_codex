@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBulkPairedCutoffs
+import NumberTheory.Ostmann.Arithmetic.MovingBulkPairedCutoffs
 
 namespace OAI
 

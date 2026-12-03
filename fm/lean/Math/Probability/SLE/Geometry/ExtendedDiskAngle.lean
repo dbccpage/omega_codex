@@ -1,5 +1,5 @@
-import probability.sle.geometry.ExtendedMarkedAngle
-import probability.sle.geometry.FiniteStoppedScalar
+import Probability.SLE.Geometry.ExtendedMarkedAngle
+import Probability.SLE.Geometry.FiniteStoppedScalar
 
 namespace OAI
 

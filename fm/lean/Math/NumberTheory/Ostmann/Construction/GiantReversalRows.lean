@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.arithmetic.ArithmeticLifts
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLifts
 
 namespace OAI
 

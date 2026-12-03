@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Basis
-import algebraic_geometry.abelian_scheme.tate_comparison.Evaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Basis
+import AlgebraicGeometry.AbelianScheme.TateComparison.Evaluation
 
 /-! # Tate Coordinates -/
 

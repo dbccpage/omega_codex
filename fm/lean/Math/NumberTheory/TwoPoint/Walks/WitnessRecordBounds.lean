@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualWitnessRecord
+import NumberTheory.TwoPoint.Bounds.ActualWitnessRecord
 
 namespace OAI
 

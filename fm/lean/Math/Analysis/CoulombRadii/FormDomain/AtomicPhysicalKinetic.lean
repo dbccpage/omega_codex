@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.AtomicSmallPatch
-import analysis.coulomb_radii.limit_theory.AtomicOutKinetic
+import Analysis.CoulombRadii.Packets.AtomicSmallPatch
+import Analysis.CoulombRadii.LimitTheory.AtomicOutKinetic
 
 namespace OAI
 

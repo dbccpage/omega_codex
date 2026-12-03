@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceFirstCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceFirstCovariance
 
 /-! # Source One Covariance -/
 

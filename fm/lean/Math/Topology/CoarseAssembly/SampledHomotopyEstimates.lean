@@ -1,5 +1,5 @@
-import topology.coarse_assembly.SampledHomotopy
-import topology.coarse_assembly.HomogeneousReindex
+import Topology.CoarseAssembly.SampledHomotopy
+import Topology.CoarseAssembly.HomogeneousReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalExpectedRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalExpectedRegret
 
 namespace OAI
 

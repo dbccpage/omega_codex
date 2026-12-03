@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SimplexTilt
+import NumberTheory.TotientAsymptotic.SimplexTilt
 
 namespace OAI
 

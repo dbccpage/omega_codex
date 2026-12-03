@@ -1,9 +1,9 @@
-import hierarchy.DescentRegisteredResetSample
-import hierarchy.DescentRegisteredResetSum
-import hierarchy.DescentOriginalMoverUnits
-import hierarchy.DescentOriginalMoverApertures
-import hierarchy.DescentResetReceiverDensity
-import hierarchy.DescentRegisteredNumberTariff
+import Hierarchy.DescentRegisteredResetSample
+import Hierarchy.DescentRegisteredResetSum
+import Hierarchy.DescentOriginalMoverUnits
+import Hierarchy.DescentOriginalMoverApertures
+import Hierarchy.DescentResetReceiverDensity
+import Hierarchy.DescentRegisteredNumberTariff
 
 namespace OAI
 /-! # Calendar prices of retained primitive movement and newly issued roles -/

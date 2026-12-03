@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.BinaryGapReduction
-import computability.perfect_completeness.reduction.FixedTargetValue
+import Computability.PerfectCompleteness.Machines.BinaryGapReduction
+import Computability.PerfectCompleteness.Reduction.FixedTargetValue
 
 namespace OAI
 

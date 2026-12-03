@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceHistory
-import optimization.linear_programming.compression.RequestIndex
-import optimization.linear_programming.compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.ServiceHistory
+import Optimization.LinearProgramming.Compression.RequestIndex
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
 
 /-! Transporting the completed epoch and its comparisons through the public permutation of minor indices. -/
 

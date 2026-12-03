@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedVertexFold
+import Computability.BorderVNP.CubeISAOwnedVertexFold
 
 /-! # Exact capacity of the owned vertex directory
 

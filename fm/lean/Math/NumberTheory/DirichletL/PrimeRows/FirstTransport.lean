@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.FirstIntegral
-import number_theory.dirichlet_l.prime_rows.SourceTransport
-import number_theory.dirichlet_l.prime_rows.FirstWShift
+import NumberTheory.DirichletL.PrimeRows.FirstIntegral
+import NumberTheory.DirichletL.PrimeRows.SourceTransport
+import NumberTheory.DirichletL.PrimeRows.FirstWShift
 
 namespace OAI
 

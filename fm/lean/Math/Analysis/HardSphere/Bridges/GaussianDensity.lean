@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.GaussianPacking
+import Analysis.HardSphere.Bridges.GaussianPacking
 
 namespace OAI
 

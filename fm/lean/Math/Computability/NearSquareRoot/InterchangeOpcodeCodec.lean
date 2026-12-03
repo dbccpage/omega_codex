@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeOpcodeTypes
-import computability.min_uncut.search.RawRationalArithmetic
+import Computability.NearSquareRoot.InterchangeOpcodeTypes
+import Computability.MinUncut.Search.RawRationalArithmetic
 
 /-! # Checking and decoding address opcodes
 

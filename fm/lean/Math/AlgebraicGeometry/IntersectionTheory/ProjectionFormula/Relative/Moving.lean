@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProperMoving
-import algebraic_geometry.intersection_theory.projection_formula.smooth.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProperMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.CycleSupport
 
 /-! # Moving -/
 

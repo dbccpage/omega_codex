@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.QuotientPointInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.KernelClassifierFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.QuotientPointInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.KernelClassifierFormula
 
 /-! # Classifier Kernel Reflection -/
 

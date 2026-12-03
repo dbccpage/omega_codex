@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModeledFieldPolarization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.FieldWeilIsotropy
-import algebraic_geometry.picard.poincare_bundle.Scheme
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModeledFieldPolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.FieldWeilIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Scheme
 
 /-! # Field Intrinsic Poincare Bundle -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarSenderCoordinates
+import Hierarchy.DescentCalendarSenderCoordinates
 
 namespace OAI
 /-! # Input address bounds for the actual donor census at the reached calendar coordinate -/

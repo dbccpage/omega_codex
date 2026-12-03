@@ -1,4 +1,4 @@
-import probability.sle.geometry.WaypointCrosscutSides
+import Probability.SLE.Geometry.WaypointCrosscutSides
 
 namespace OAI
 

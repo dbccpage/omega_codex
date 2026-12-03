@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.ValuationBirationalLocal
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
-import algebraic_geometry.divisors.line_bundles.BirationalStalk
+import AlgebraicGeometry.Divisors.LineBundles.ValuationBirationalLocal
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.BirationalStalk
 import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 
 /-! # Birational Valuation Of -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.TorsorPullback
-import algebraic_geometry.formal_geometry.completion.IntegerGeneratorInverseImage
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.TorsorPullback
+import AlgebraicGeometry.FormalGeometry.Completion.IntegerGeneratorInverseImage
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
 /-! # Inverse Image -/

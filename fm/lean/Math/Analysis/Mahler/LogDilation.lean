@@ -1,4 +1,4 @@
-import analysis.mahler.SphereFluxLimit
+import Analysis.Mahler.SphereFluxLimit
 
 namespace OAI
 

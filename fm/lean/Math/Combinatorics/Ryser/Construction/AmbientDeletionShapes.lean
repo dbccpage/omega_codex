@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.CoverPencil
-import combinatorics.ryser.geometry.Cardinality
-import combinatorics.ryser.line_cover.Process
+import Combinatorics.Ryser.Construction.CoverPencil
+import Combinatorics.Ryser.Geometry.Cardinality
+import Combinatorics.Ryser.LineCover.Process
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Linarith

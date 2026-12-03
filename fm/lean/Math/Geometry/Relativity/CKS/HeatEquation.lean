@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SphereHeat
+import Geometry.Relativity.CKS.SphereHeat
 
 namespace OAI
 

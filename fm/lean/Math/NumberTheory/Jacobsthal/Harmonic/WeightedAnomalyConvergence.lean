@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
-import number_theory.jacobsthal.analysis.BoundaryProductLimit
-import number_theory.jacobsthal.estimates.BoundaryReferenceConvergence
-import number_theory.jacobsthal.estimates.OmissionTiltDecay
+import NumberTheory.Jacobsthal.Analysis.BoundaryProductLimit
+import NumberTheory.Jacobsthal.Estimates.BoundaryReferenceConvergence
+import NumberTheory.Jacobsthal.Estimates.OmissionTiltDecay
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.GraphContractions
-import hierarchy.FlatPrices
-import hierarchy.ModelBorder
+import Hierarchy.GraphContractions
+import Hierarchy.FlatPrices
+import Hierarchy.ModelBorder
 
 namespace OAI
 /-! # The graph-family criterion of Low-degree VNP lower bounds, Theorem 6.1

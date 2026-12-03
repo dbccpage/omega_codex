@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNormalizedResidual
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoefficientForcing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNormalizedResidual
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoefficientForcing
 
 namespace OAI
 

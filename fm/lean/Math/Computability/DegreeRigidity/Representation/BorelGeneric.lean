@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.ProgramSelection
+import Computability.DegreeRigidity.Effective.ProgramSelection
 
 namespace OAI
 

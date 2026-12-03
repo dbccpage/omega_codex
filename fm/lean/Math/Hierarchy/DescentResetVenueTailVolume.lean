@@ -1,6 +1,6 @@
-import hierarchy.DescentPublishedVenueInvoice
-import hierarchy.DescentDatedResetVenuePrice
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPublishedVenueInvoice
+import Hierarchy.DescentDatedResetVenuePrice
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! Scalar bounds on the tariffs recorded in a reset venue's accounting record. -/

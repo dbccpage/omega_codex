@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TopCompactOpenCover
-import algebraic_geometry.divisor_class.chern.NormalizedGlobalGysin
+import AlgebraicGeometry.DivisorClass.Chern.TopCompactOpenCover
+import AlgebraicGeometry.DivisorClass.Chern.NormalizedGlobalGysin
 
 /-! # Fixed Normal Cover -/
 

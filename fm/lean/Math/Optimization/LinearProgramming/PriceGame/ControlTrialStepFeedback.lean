@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialStepPhases
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepPhases
 
 /-! The feedback return instruction either commits one cached child packet or
 constructs the two saved-data continuations of the pending public query. -/

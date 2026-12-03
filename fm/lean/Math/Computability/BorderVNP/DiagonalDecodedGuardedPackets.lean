@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSupportedLeadDigits
-import computability.border_vnp.DiagonalSupportedCompletedPacket
+import Computability.BorderVNP.DiagonalSupportedLeadDigits
+import Computability.BorderVNP.DiagonalSupportedCompletedPacket
 
 /-! # The completed guarded packet on the original history decoder -/
 

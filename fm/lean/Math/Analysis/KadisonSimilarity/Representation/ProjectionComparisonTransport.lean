@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.ConcreteProjectionComparison
+import Analysis.KadisonSimilarity.Tracial.ConcreteProjectionComparison
 
 namespace OAI
 

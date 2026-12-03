@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.UniformIntervalPhase
+import Analysis.IrrationalRotation.Model.UniformIntervalPhase
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 import Mathlib.Tactic
 import Mathlib.Probability.ConditionalProbability

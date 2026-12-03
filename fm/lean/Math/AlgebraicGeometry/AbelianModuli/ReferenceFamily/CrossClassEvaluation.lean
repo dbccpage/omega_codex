@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.HomologyCrossNaturality
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomologyCrossNaturality
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Cross Class Evaluation -/
 

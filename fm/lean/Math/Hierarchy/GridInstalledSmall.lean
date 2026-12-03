@@ -1,5 +1,5 @@
-import hierarchy.GridInstalledEvaluatorSetup
-import hierarchy.GridPinArenaChosen
+import Hierarchy.GridInstalledEvaluatorSetup
+import Hierarchy.GridPinArenaChosen
 
 namespace OAI
 /-! # Publisher bank room and stage prices for the self-installed image -/

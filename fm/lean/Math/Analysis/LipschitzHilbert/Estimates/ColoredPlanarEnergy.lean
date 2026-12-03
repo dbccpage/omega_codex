@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PlanarSeparatedEnergy
-import analysis.lipschitz_hilbert.fourier.DyadicAnnularSeparation
-import analysis.lipschitz_hilbert.estimates.FiniteEnergySchur
+import Analysis.LipschitzHilbert.Estimates.PlanarSeparatedEnergy
+import Analysis.LipschitzHilbert.Fourier.DyadicAnnularSeparation
+import Analysis.LipschitzHilbert.Estimates.FiniteEnergySchur
 
 namespace OAI
 

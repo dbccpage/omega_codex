@@ -1,8 +1,8 @@
-import combinatorics.progression_coloring.Arrangement
-import combinatorics.progression_coloring.ComparisonOutputs
-import combinatorics.progression_coloring.LabelCounts
-import combinatorics.progression_coloring.NormBands
-import combinatorics.progression_coloring.CyclicModel
+import Combinatorics.ProgressionColoring.Arrangement
+import Combinatorics.ProgressionColoring.ComparisonOutputs
+import Combinatorics.ProgressionColoring.LabelCounts
+import Combinatorics.ProgressionColoring.NormBands
+import Combinatorics.ProgressionColoring.CyclicModel
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Algebra.Order.Floor.Defs
 import Lean.Elab.Tactic.Omega

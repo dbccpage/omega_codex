@@ -1,4 +1,4 @@
-import combinatorics.crossing.SegmentParameters
+import Combinatorics.Crossing.SegmentParameters
 import Mathlib.Topology.Maps.Proper.Basic
 import Mathlib.Tactic.FunProp
 

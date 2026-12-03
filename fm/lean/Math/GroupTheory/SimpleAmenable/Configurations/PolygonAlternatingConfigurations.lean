@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.TransitiveInduction
-import group_theory.simple_amenable.polygon_geometry.PolygonBankEmbedding
+import GroupTheory.SimpleAmenable.Configurations.TransitiveInduction
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonBankEmbedding
 
 namespace OAI
 

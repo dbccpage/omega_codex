@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.DualObstructionCriterion
-import algebraic_geometry.abelian_moduli.reference_family.PELDoublePullbackClasses
-import algebraic_geometry.abelian_moduli.reference_family.product.IsoReidentifiedFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.DualObstructionCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PELDoublePullbackClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.IsoReidentifiedFiber
 
 /-! # Fine Dual Obstruction -/
 

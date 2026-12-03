@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.criticality.OneDimensionalCritical
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.graph_geometry.EquivariantCoordinates
-import probability.critical_percolation.graph_geometry.FiniteKernelOrbits
+import Probability.CriticalPercolation.Criticality.OneDimensionalCritical
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.GraphGeometry.EquivariantCoordinates
+import Probability.CriticalPercolation.GraphGeometry.FiniteKernelOrbits
 
 namespace OAI
 

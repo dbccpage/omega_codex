@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.TwoConeEvaluatedTriangles
+import Algebra.AuslanderReiten.Cones.TwoConeEvaluatedTriangles
 
 namespace OAI
 

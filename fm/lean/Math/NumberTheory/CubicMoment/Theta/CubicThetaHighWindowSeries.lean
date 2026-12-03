@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaWindowProfile
-import number_theory.cubic_moment.theta.CubicThetaCuspStripReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaWindowProfile
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStripReduction
 
 namespace OAI
 

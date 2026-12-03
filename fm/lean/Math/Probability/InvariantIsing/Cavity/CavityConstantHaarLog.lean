@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRandomHaarLog
-import probability.invariant_ising.cavity.CavityExtraLogAverage
+import Probability.InvariantIsing.Cavity.CavityRandomHaarLog
+import Probability.InvariantIsing.Cavity.CavityExtraLogAverage
 
 namespace OAI
 

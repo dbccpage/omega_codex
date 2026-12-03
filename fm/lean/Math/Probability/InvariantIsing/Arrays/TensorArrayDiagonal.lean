@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorArrayLaw
-import probability.invariant_ising.arrays.TensorDiagonalError
+import Probability.InvariantIsing.Arrays.TensorArrayLaw
+import Probability.InvariantIsing.Arrays.TensorDiagonalError
 
 namespace OAI
 

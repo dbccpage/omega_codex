@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedBoards
-import hierarchy.ProtocolRAMCalendarStripOrigin
+import Hierarchy.ProbeFixedBoards
+import Hierarchy.ProtocolRAMCalendarStripOrigin
 
 namespace OAI
 /-! # Concrete chronological repair chart with the public stratum and native reserve operands -/

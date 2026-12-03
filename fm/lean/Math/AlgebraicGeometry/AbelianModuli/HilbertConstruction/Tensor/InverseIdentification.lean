@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassMonoid
 
 /-! # Inverse Identification -/
 

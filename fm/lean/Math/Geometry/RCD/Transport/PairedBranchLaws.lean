@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ResolvedBranchMixture
+import Geometry.RCD.Transport.ResolvedBranchMixture
 
 namespace OAI
 

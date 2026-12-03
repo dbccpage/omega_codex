@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadonLpDensity
+import MeasureTheory.Falconer.Radial.RadonLpDensity
 
 namespace OAI
 

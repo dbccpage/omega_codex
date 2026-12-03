@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.OrientedBlockKernel
+import Computability.MaxCut.Games.OrientedBlockKernel
 
 namespace OAI
 

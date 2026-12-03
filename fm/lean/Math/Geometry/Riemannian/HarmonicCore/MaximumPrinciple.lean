@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.BoundaryBarrier
+import Geometry.Riemannian.HarmonicCore.BoundaryBarrier
 
 namespace OAI
 

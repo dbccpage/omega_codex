@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ActualBandBitEnvelope
-import combinatorics.edit_approximation.refinement.ComputedOptimizerBitWork
-import combinatorics.edit_approximation.refinement.ComputedCacheWords
+import Combinatorics.EditApproximation.Geometry.ActualBandBitEnvelope
+import Combinatorics.EditApproximation.Refinement.ComputedOptimizerBitWork
+import Combinatorics.EditApproximation.Refinement.ComputedCacheWords
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.LowerCentralTailFinite
-import probability.critical_percolation.criticality.ClassTwoRankOne
-import probability.critical_percolation.nilpotent.CyclicModTorsion
+import Probability.CriticalPercolation.Nilpotent.LowerCentralTailFinite
+import Probability.CriticalPercolation.Criticality.ClassTwoRankOne
+import Probability.CriticalPercolation.Nilpotent.CyclicModTorsion
 
 namespace OAI
 

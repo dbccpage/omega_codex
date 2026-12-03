@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootPairTimeSelection
+import NumberTheory.DukePrimeDegree.Geometry.RootPairTimeSelection
 
 namespace OAI
 

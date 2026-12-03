@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.CanonicalFreeCornerEstimate
-import analysis.kadison_similarity.tracial.MatrixPopaPosition
-import analysis.kadison_similarity.tracial.MatrixGNSNormality
+import Analysis.KadisonSimilarity.FreeProduct.CanonicalFreeCornerEstimate
+import Analysis.KadisonSimilarity.Tracial.MatrixPopaPosition
+import Analysis.KadisonSimilarity.Tracial.MatrixGNSNormality
 
 namespace OAI
 

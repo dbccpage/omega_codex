@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Quotients
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Quotients
 
 /-! # Column Cokernel -/
 

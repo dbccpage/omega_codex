@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.BoundaryModel
-import algebraic_geometry.resolution.blowups.JacobianNeighborhood
-import algebraic_geometry.resolution.blowups.etale.TransverseHypersurfaceCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.JacobianNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseHypersurfaceCoordinates
 
 /-! # Dual Frame -/
 

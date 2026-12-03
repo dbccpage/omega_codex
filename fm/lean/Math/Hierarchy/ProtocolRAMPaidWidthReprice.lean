@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarPrefixWidths
+import Hierarchy.ProtocolRAMCalendarPrefixWidths
 
 namespace OAI
 /-! # Replaying any dated prefix costs at most one copy of its full sparse reporter -/

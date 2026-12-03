@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ScaleMeasure
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FiniteOscillator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ScaleMeasure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FiniteOscillator
 
 /-! # Dilation -/
 

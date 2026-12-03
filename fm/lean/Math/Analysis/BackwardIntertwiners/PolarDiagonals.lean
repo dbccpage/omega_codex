@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.StrongClosure
+import Analysis.BackwardIntertwiners.StrongClosure
 
 namespace OAI
 

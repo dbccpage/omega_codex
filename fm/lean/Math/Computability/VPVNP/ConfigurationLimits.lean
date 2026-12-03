@@ -1,5 +1,5 @@
-import computability.vpvnp.SpanningStar
-import computability.vpvnp.SpectrumCompactness
+import Computability.VPVNP.SpanningStar
+import Computability.VPVNP.SpectrumCompactness
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.Order.Lattice

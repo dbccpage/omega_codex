@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinaryDeRhamIs
-import number_theory.padic_hodge.integral_comparison.IdealQuotientCochainProduct
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.WedgeAlgebra
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryDeRhamIs
+import NumberTheory.PadicHodge.IntegralComparison.IdealQuotientCochainProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.WedgeAlgebra
 
 /-! # Ordinary Reduction Product -/
 

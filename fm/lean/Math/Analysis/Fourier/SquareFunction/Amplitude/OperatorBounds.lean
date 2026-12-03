@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.amplitude.Bounds
-import analysis.fourier.square_function.shell.OperatorBounds
+import Analysis.Fourier.SquareFunction.Amplitude.Bounds
+import Analysis.Fourier.SquareFunction.Shell.OperatorBounds
 
 open OAI.Analysis.Fourier.Wave
 

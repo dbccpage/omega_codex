@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteWork
-import computability.border_vnp.TeamBurstProbeGeometry
+import Computability.BorderVNP.TeamSiteWork
+import Computability.BorderVNP.TeamBurstProbeGeometry
 
 /-! # Shared physical bank across a private-call burst and native return
 

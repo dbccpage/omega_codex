@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.RestrictedLiftedContractible
-import topology.artin_groups.harmonic.SphericalTypeReindex
+import Topology.ArtinGroups.Realizations.RestrictedLiftedContractible
+import Topology.ArtinGroups.Harmonic.SphericalTypeReindex
 
 namespace OAI
 

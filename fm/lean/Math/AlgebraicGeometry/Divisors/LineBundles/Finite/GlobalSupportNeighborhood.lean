@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.GlobalSectionNeighborhood
-import algebraic_geometry.divisors.line_bundles.finite.SectionAffineChart
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GlobalSectionNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionAffineChart
 
 /-! # Global Support Neighborhood -/
 

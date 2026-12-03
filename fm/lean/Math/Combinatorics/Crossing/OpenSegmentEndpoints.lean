@@ -1,5 +1,5 @@
-import combinatorics.crossing.PathConcatenationInjective
-import combinatorics.crossing.PlanarSegments
+import Combinatorics.Crossing.PathConcatenationInjective
+import Combinatorics.Crossing.PlanarSegments
 
 namespace OAI
 

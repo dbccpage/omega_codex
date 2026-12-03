@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledUniformEntry
-import hierarchy.DescentUniformSurvivorGeometry
-import hierarchy.DescentProfiledOrdinaryReference
+import Hierarchy.DescentProfiledUniformEntry
+import Hierarchy.DescentUniformSurvivorGeometry
+import Hierarchy.DescentProfiledOrdinaryReference
 
 namespace OAI
 /-! The full ordinary reference address exponent is chosen before the tail and height denominator. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.CompactContDiffOnDerivativeBound3
+import MeasureTheory.FalconerCompletion.Angular.CompactContDiffOnDerivativeBound3
 
 namespace OAI
 

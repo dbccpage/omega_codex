@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.HopfObjective
-import geometry.weak_hessian.transport.UpperEnvelope
-import geometry.weak_hessian.transport.BoundedMarginalSum
+import Geometry.WeakHessian.Transport.HopfObjective
+import Geometry.WeakHessian.Transport.UpperEnvelope
+import Geometry.WeakHessian.Transport.BoundedMarginalSum
 
 namespace OAI
 

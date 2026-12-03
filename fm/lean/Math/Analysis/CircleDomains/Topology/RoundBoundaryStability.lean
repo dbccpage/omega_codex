@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RoundDiskDistance
+import Analysis.CircleDomains.Topology.RoundDiskDistance
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

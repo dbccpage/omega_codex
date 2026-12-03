@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageCProducts
-import linear_algebra.matrix_multiplication.field_construction.StageCLaw
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageCProducts
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.StageCLaw
 
 namespace OAI
 

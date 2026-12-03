@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPriorRetileRate
-import hierarchy.DescentOrdinaryRoleRetileRate
-import hierarchy.DescentRetileWordVolume
+import Hierarchy.DescentOrdinaryPriorRetileRate
+import Hierarchy.DescentOrdinaryRoleRetileRate
+import Hierarchy.DescentRetileWordVolume
 
 namespace OAI
 /-! # Both true argument-entry retile programs, measured on their unequal physical pitches -/

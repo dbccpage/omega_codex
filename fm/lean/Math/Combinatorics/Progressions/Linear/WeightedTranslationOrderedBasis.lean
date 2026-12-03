@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.WeightedTranslationStructureConstants
+import Combinatorics.Progressions.Estimates.WeightedTranslationStructureConstants
 
 namespace OAI
 

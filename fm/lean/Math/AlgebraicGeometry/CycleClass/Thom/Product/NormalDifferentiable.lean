@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.NormalPair
-import algebraic_geometry.complex_points.analytic.NormalCoordinatesDifferentiable
+import AlgebraicGeometry.CycleClass.Thom.Product.NormalPair
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalCoordinatesDifferentiable
 
 /-! # Normal Differentiable -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecClauseFiltersProgram
-import algorithms.subexponential_sat.ExecClauseFilterReverse
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecClauseFiltersProgram
+import Algorithms.SubexponentialSAT.ExecClauseFilterReverse
 
 namespace OAI.Algorithms
 

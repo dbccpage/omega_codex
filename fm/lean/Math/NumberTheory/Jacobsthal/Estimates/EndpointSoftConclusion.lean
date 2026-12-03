@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.GeometricSelectionHardMass
+import NumberTheory.Jacobsthal.Partitions.GeometricSelectionHardMass
 
 namespace OAI
 

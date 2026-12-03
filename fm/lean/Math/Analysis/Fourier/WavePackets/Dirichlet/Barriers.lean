@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.dirichlet.Padding
-import analysis.pde.dirichlet.periodic.Barriers
+import Analysis.Fourier.WavePackets.Dirichlet.Padding
+import Analysis.PDE.Dirichlet.Periodic.Barriers
 
 noncomputable section
 open Set Module

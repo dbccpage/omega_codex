@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.QuadraticLocalCharacter
+import RepresentationTheory.Theta.Adelic.QuadraticLocalCharacter
 
 /-! # Model Splitting Characters -/
 

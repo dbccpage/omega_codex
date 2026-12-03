@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.GramCompletion
+import Combinatorics.EuclideanRamsey.GramCompletion
 
 namespace OAI
 

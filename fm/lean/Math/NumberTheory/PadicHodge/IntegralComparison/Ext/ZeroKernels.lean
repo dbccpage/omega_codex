@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ext.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ModuleFunctor
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

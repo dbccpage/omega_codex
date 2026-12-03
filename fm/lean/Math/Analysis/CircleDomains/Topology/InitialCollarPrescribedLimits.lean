@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.FirstExitFragmentLimits
-import analysis.circle_domains.selection.FirstExitFragmentProperties
-import analysis.circle_domains.topology.LocalizedCollarSplicing
+import Analysis.CircleDomains.Uniformization.FirstExitFragmentLimits
+import Analysis.CircleDomains.Selection.FirstExitFragmentProperties
+import Analysis.CircleDomains.Topology.LocalizedCollarSplicing
 
 namespace OAI
 

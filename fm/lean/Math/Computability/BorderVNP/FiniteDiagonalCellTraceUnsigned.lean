@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCellTracePositive
-import computability.border_vnp.CellDirectorySigns
+import Computability.BorderVNP.FiniteDiagonalCellTracePositive
+import Computability.BorderVNP.CellDirectorySigns
 
 /-! # Positive native auxiliary tapes for arbitrary unsigned sparse directories
 

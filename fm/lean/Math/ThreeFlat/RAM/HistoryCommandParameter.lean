@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalScanLink
+import ThreeFlat.RAM.PhysicalScanLink
 
 namespace OAI
 /-! # Reading a selected command's operands from its live record -/

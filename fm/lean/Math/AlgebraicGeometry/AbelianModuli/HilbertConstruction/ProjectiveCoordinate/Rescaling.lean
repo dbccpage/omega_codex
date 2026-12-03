@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.ProjectiveMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.ProjectiveMaps
 
 /-! # Rescaling -/
 

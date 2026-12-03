@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.TypeEnumeration
-import algorithms.subexponential_sat.subexp.ConstraintMatrixListEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.TypeEnumeration
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixListEncoding
 
 namespace OAI.Algorithms
 

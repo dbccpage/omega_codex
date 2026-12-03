@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.SectionPair
-import algebraic_geometry.intersection_theory.projection_formula.CycleLinearExpansion
-import algebraic_geometry.intersection_theory.projection_formula.smooth.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.SectionPair
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleLinearExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.CycleSupport
 
 /-! # Section Cycles -/
 

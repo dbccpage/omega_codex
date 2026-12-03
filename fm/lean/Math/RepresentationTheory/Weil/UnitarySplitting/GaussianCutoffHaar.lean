@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.NormGaussianCutoffs
-import representation_theory.weil.unitary_splitting.DiagonalNormGaussian
-import representation_theory.weil.unitary_splitting.HaarScaling
+import RepresentationTheory.Weil.UnitarySplitting.NormGaussianCutoffs
+import RepresentationTheory.Weil.UnitarySplitting.DiagonalNormGaussian
+import RepresentationTheory.Weil.UnitarySplitting.HaarScaling
 
 /-! # Gaussian Cutoff Haar -/
 

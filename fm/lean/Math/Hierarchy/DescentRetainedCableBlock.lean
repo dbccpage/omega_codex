@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandResetPublic
-import hierarchy.DescentNamedPublicBlock
-import hierarchy.DescentResetPrimitiveWords
+import Hierarchy.DescentOperandResetPublic
+import Hierarchy.DescentNamedPublicBlock
+import Hierarchy.DescentResetPrimitiveWords
 
 namespace OAI
 /-! The complete old cable operand through the grain cut and retained installation. -/

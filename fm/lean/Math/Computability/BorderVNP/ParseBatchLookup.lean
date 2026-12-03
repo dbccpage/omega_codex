@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchSort
+import Computability.BorderVNP.ParseBatchSort
 
 /-!
 # Simultaneous addressed reads in Lemma 2.3

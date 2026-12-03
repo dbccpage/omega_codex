@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternTwoPrimeSameNormArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternTwoPrimeMeasurable
-import number_theory.ostmann.arithmetic.MovingPatternHarmonicIntegral
-import number_theory.ostmann.arithmetic.MovingArithmeticSumRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTwoPrimeSameNormArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTwoPrimeMeasurable
+import NumberTheory.Ostmann.Arithmetic.MovingPatternHarmonicIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingArithmeticSumRate
 
 namespace OAI
 

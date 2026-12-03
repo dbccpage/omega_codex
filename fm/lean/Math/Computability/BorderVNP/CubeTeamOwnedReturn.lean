@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedRun
-import computability.border_vnp.CubeTeamRowInverse
-import computability.border_vnp.CubeTeamOwnedPositive
+import Computability.BorderVNP.CubeTeamOwnedRun
+import Computability.BorderVNP.CubeTeamRowInverse
+import Computability.BorderVNP.CubeTeamOwnedPositive
 
 /-! # Reconstructing the native group traversal and vertex publication
 

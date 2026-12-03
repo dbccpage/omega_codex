@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.SheafBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.CompositionAdjoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.SheafBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.CompositionAdjoint
 
 /-! # Base Change Composition -/
 

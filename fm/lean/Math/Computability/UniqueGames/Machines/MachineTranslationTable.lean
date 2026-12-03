@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.reduction.MachineTransducer
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Reduction.MachineTransducer
 
 namespace OAI
 

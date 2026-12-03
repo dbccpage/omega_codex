@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FiniteOrbitStationary
-import probability.benjamini_schramm.OrbitHeightComparison
+import Probability.BenjaminiSchramm.FiniteOrbitStationary
+import Probability.BenjaminiSchramm.OrbitHeightComparison
 
 namespace OAI
 

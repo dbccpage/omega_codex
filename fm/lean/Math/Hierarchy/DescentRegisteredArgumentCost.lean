@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredOrdinaryBooks
+import Hierarchy.DescentRegisteredOrdinaryBooks
 
 namespace OAI
 /-! The sixteen local argument widths and the five source searches at the first chosen pitch. -/

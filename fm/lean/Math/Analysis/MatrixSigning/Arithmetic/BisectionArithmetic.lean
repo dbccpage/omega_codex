@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryStackMoves
-import analysis.matrix_signing.encoding.FixedPositiveSerializer
-import analysis.matrix_signing.arithmetic.RationalComparePrimitives
+import Analysis.MatrixSigning.Machines.BinaryStackMoves
+import Analysis.MatrixSigning.Encoding.FixedPositiveSerializer
+import Analysis.MatrixSigning.Arithmetic.RationalComparePrimitives
 
 namespace OAI
 

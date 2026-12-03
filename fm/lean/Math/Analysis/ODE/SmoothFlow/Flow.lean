@@ -1,5 +1,5 @@
-import analysis.ode.smooth_flow.Implicit
-import analysis.ode.smooth_flow.Comparison
+import Analysis.ODE.SmoothFlow.Implicit
+import Analysis.ODE.SmoothFlow.Comparison
 
 noncomputable section
 open Set Filter Metric

@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.RAMBounds
+import Computability.WeisfeilerLeman.RAMBounds
 
 namespace OAI
 

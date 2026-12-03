@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedNuclearHardy
-import analysis.coulomb_radii.form_domain.CubeGradient
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedNuclearHardy
+import Analysis.CoulombRadii.FormDomain.CubeGradient
 
 namespace OAI
 

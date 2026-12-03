@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Basic.Real.Basic
-import computability.perfect_completeness.foundations.DummyEliminationLemmas
-import computability.perfect_completeness.reduction.CompletionSoundness
-import computability.perfect_completeness.sampling.DensityVariation
+import Computability.PerfectCompleteness.Foundations.DummyEliminationLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
+import Computability.PerfectCompleteness.Sampling.DensityVariation
 
 namespace OAI
 

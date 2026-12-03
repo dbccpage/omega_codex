@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPairHaarComparison
-import number_theory.ostmann.arithmetic.MovingPairNormBudget
-import number_theory.ostmann.construction.GiantCoprimeRates
-import number_theory.ostmann.construction.GiantModulusCutoff
+import NumberTheory.Ostmann.Arithmetic.MovingPairHaarComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPairNormBudget
+import NumberTheory.Ostmann.Construction.GiantCoprimeRates
+import NumberTheory.Ostmann.Construction.GiantModulusCutoff
 
 namespace OAI
 

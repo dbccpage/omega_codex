@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ExpectedReindexStates
+import Probability.ParisiFinite.ExpectedReindexStates
 
 namespace OAI
 

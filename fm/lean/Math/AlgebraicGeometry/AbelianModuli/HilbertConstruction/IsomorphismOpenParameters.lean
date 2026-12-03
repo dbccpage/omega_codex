@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IsomorphismOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IsomorphismOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 
 /-! # Isomorphism Open Parameters -/
 

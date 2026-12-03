@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.ProductProjection
-import geometry.rcd.metric.ApproximationRestriction
-import geometry.rcd.coordinates.TransformationInput
+import Geometry.RCD.Harmonic.ProductProjection
+import Geometry.RCD.Metric.ApproximationRestriction
+import Geometry.RCD.Coordinates.TransformationInput
 
 namespace OAI
 

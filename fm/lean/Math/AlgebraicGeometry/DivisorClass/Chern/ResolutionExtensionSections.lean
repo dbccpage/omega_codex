@@ -4,7 +4,7 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.divisor_class.chern.intrinsic.HomComplexSections
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.HomComplexSections
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Resolution Extension Sections -/

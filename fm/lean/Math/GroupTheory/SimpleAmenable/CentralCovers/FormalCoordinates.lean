@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PairControl
+import GroupTheory.SimpleAmenable.CentralCovers.PairControl
 
 namespace OAI
 

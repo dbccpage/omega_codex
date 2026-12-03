@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CircleMaskCoordinates
+import MeasureTheory.Falconer.Angular.CircleMaskCoordinates
 import Mathlib.Topology.Maps.Basic
 
 namespace OAI

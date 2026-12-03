@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparse
-import computability.border_vnp.CellRecordScan
+import Computability.BorderVNP.CellSparse
+import Computability.BorderVNP.CellRecordScan
 import Mathlib.Data.Nat.Bits
 
 /-! # Typed sparse packets at the team-to-private boundary

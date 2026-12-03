@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.LowerNearConstant
-import analysis.ancient_flat.evolution.LowerWindows
-import analysis.ancient_flat.geometry.WindowEstimate
+import Analysis.AncientFlat.Evolution.LowerNearConstant
+import Analysis.AncientFlat.Evolution.LowerWindows
+import Analysis.AncientFlat.Geometry.WindowEstimate
 
 namespace OAI
 noncomputable section

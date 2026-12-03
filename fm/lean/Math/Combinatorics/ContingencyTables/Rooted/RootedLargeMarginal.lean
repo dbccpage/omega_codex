@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedPenalty
-import combinatorics.contingency_tables.rooted.ForestLargeMarginal
+import Combinatorics.ContingencyTables.Rooted.RootedPenalty
+import Combinatorics.ContingencyTables.Rooted.ForestLargeMarginal
 
 namespace OAI
 

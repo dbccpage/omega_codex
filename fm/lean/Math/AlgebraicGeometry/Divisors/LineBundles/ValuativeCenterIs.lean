@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.ValuativeCenterPoint
-import algebraic_geometry.divisors.line_bundles.GenericPoint
-import algebraic_geometry.divisors.line_bundles.BirationalValuationOf
+import AlgebraicGeometry.Divisors.LineBundles.ValuativeCenterPoint
+import AlgebraicGeometry.Divisors.LineBundles.GenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.BirationalValuationOf
 
 /-! # Valuative Center Is -/
 

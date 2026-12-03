@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualPrimeFamily
+import NumberTheory.TwoPoint.Bounds.ActualPrimeFamily
 
 namespace OAI
 

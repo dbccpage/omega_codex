@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.CapacityAchievability
+import InformationTheory.AmplitudeDamping.CapacityAchievability
 
 namespace OAI
 

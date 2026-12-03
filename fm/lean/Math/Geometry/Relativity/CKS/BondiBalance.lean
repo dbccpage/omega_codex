@@ -1,10 +1,10 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.CompactMetricCoercivity
-import geometry.relativity.cks.OriginalMetricEstimate
-import geometry.relativity.cks.SourceCollarMetric
-import geometry.relativity.cks.MetricComparisonAssembly
-import geometry.relativity.cks.SurfaceNormalization
-import geometry.relativity.cks.BondiCharge
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.CompactMetricCoercivity
+import Geometry.Relativity.CKS.OriginalMetricEstimate
+import Geometry.Relativity.CKS.SourceCollarMetric
+import Geometry.Relativity.CKS.MetricComparisonAssembly
+import Geometry.Relativity.CKS.SurfaceNormalization
+import Geometry.Relativity.CKS.BondiCharge
 
 namespace OAI
 

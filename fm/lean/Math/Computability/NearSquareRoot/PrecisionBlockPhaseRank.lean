@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedAddress
-import computability.near_square_root.SynchronizedBoxLayout
+import Computability.NearSquareRoot.SynchronizedAddress
+import Computability.NearSquareRoot.SynchronizedBoxLayout
 
 /-! # Padded phase table addresses in synchronized block order
 

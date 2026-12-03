@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.ModEq
-import combinatorics.progressions.fixed_density.Energy
+import Combinatorics.Progressions.FixedDensity.Energy
 
 namespace OAI
 

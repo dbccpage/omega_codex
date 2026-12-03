@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedStageRun
-import hierarchy.DescentPackedMatchSourceChart
+import Hierarchy.DescentPackedStageRun
+import Hierarchy.DescentPackedMatchSourceChart
 
 namespace OAI
 /-! # The chooser publishes the very colony and paint used by the recorded stage -/

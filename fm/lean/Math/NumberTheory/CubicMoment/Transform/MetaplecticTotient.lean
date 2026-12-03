@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticHeight
-import number_theory.cubic_gram.Mobius
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicMoment.Transform.MetaplecticHeight
+import NumberTheory.CubicGram.Mobius
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

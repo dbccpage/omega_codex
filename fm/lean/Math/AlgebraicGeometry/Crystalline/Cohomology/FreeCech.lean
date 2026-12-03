@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.free.YonedaFunctor
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.ProductLift
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Cech
-import algebraic_geometry.crystalline.cohomology.SheafInjectives
+import AlgebraicGeometry.Crystalline.Cohomology.Free.YonedaFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.ProductLift
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Cech
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjectives
 import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 

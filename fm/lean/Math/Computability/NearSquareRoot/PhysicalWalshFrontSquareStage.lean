@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshFrontSquareStageJoint
-import computability.near_square_root.PhysicalWalshFrontSquareNative
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareStageJoint
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareNative
 
 /-! # Compiling the complete front XOR from the native address-stage file -/
 

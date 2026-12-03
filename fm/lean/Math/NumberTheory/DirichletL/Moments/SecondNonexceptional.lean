@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondScaled
-import number_theory.dirichlet_l.moments.RestrictedEnergy
+import NumberTheory.DirichletL.Moments.SecondScaled
+import NumberTheory.DirichletL.Moments.RestrictedEnergy
 
 namespace OAI
 

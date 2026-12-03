@@ -1,6 +1,6 @@
-import three_flat.ram.StableCompactROMAddress
-import three_flat.ram.StableCompactROMPool
-import three_flat.ram.StableCompactNativeBudget
+import ThreeFlat.RAM.StableCompactROMAddress
+import ThreeFlat.RAM.StableCompactROMPool
+import ThreeFlat.RAM.StableCompactNativeBudget
 
 namespace OAI
 /-! # A simultaneous polynomial ROM of physical stable-compactor templates -/

@@ -1,5 +1,5 @@
-import category_theory.isomorphisms.IsoConjugateMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyOperationData
+import CategoryTheory.Isomorphisms.IsoConjugateMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyOperationData
 
 /-! # Operations Iso -/
 

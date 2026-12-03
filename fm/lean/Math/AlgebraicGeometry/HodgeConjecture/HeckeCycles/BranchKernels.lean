@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReducedReferencePoint
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KernelAtLiftEquality
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.RestrictionKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReducedReferencePoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KernelAtLiftEquality
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.RestrictionKernel
 
 /-! # Branch Kernels -/
 

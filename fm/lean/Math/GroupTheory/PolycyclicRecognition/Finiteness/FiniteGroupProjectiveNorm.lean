@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedFreeRepresentation
-import group_theory.polycyclic_recognition.finiteness.StableResolutionIdentity
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedFreeRepresentation
+import GroupTheory.PolycyclicRecognition.Finiteness.StableResolutionIdentity
 
 namespace OAI
 

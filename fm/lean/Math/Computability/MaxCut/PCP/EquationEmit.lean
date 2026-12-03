@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.LocalEquation
-import computability.max_cut.machines.MachineRegisterEmit
+import Computability.MaxCut.PCP.LocalEquation
+import Computability.MaxCut.Machines.MachineRegisterEmit
 
 namespace OAI
 

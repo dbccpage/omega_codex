@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CompactScalarCircleModelData
-import analysis.circle_domains.topology.FiniteCompactTests
-import analysis.circle_domains.topology.SphereCoreExhaustion
+import Analysis.CircleDomains.Topology.CompactScalarCircleModelData
+import Analysis.CircleDomains.Topology.FiniteCompactTests
+import Analysis.CircleDomains.Topology.SphereCoreExhaustion
 
 namespace OAI
 

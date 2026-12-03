@@ -1,5 +1,5 @@
-import hierarchy.DescentResetParentCodec
-import hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentResetParentCodec
+import Hierarchy.DescentIssuedGoodHeaders
 
 namespace OAI
 /-! # Physical ordinal words for trunk and direct reset parents -/

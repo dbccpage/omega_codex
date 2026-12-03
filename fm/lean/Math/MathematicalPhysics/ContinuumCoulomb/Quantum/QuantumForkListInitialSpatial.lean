@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListSpatialPackage
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrdinalSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListSpatialPackage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrdinalSpatial
 
 namespace OAI
 

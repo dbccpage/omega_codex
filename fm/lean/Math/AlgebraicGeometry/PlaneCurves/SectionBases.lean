@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.StdBasis
-import algebraic_geometry.plane_curves.LaurentCoefficients
+import AlgebraicGeometry.PlaneCurves.LaurentCoefficients
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVertexRootFieldsReady
-import computability.vpvnp.PairVertexActiveGeometry
-import computability.vpvnp.PairTerminalGatherReadSafety
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairVertexRootFieldsReady
+import Computability.VPVNP.PairVertexActiveGeometry
+import Computability.VPVNP.PairTerminalGatherReadSafety
+import Computability.VPVNP.PairTerminalFootprint
 
 /-!
 # The active vertex call reaches DFS with the terminal root

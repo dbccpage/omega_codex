@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarFrozenRouting
+import Computability.BorderVNP.DiagonalCalendarFrozenRouting
 
 /-! # Exterior crossing widths on each original deployed history -/
 

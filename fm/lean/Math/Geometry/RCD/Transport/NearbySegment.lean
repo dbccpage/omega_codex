@@ -1,4 +1,4 @@
-import geometry.rcd.transport.NearbySegmentCompression
+import Geometry.RCD.Transport.NearbySegmentCompression
 
 namespace OAI
 

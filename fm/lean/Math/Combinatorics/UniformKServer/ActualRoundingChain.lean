@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionTransport
-import combinatorics.uniform_k_server.CommonAnchorTravel
-import combinatorics.uniform_k_server.PilotFamily
+import Combinatorics.UniformKServer.PartitionTransport
+import Combinatorics.UniformKServer.CommonAnchorTravel
+import Combinatorics.UniformKServer.PilotFamily
 
 namespace OAI
 

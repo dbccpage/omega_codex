@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.ProjectionFieldReduction
-import analysis.kadison_similarity.tracial.IsometricMatrixExtension
+import Analysis.KadisonSimilarity.Representation.ProjectionFieldReduction
+import Analysis.KadisonSimilarity.Tracial.IsometricMatrixExtension
 
 namespace OAI
 

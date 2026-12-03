@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.MildRenormalization
+import MathematicalPhysics.Boltzmann.Approximation.MildRenormalization
 
 namespace OAI
 

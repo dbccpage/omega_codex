@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HermitianPositiveDecomposition
-import analysis.kadison_kastler.CyclicCoefficientNorm
+import Analysis.KadisonKastler.HermitianPositiveDecomposition
+import Analysis.KadisonKastler.CyclicCoefficientNorm
 
 namespace OAI
 

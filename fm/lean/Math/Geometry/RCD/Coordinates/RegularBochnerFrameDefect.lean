@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularBochnerSquareFamily
-import geometry.rcd.coordinates.BochnerFrameDefect
+import Geometry.RCD.Coordinates.RegularBochnerSquareFamily
+import Geometry.RCD.Coordinates.BochnerFrameDefect
 
 namespace OAI
 

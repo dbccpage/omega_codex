@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesSectionInclusion
-import number_theory.pi_exponent.cohomology.ReesSheafCechRecovery
+import NumberTheory.PiExponent.Ampleness.ReesSectionInclusion
+import NumberTheory.PiExponent.Cohomology.ReesSheafCechRecovery
 
 namespace OAI
 

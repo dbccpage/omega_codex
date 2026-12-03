@@ -1,9 +1,9 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.GeometricGridAssembly
-import analysis.circle_domains.rigidity.PrincipalRealTransfer
-import analysis.circle_domains.transfer.TerminalTransfer
-import analysis.circle_domains.modulus.FiniteBandNorm
-import analysis.circle_domains.transfer.OrderedGridCompatibility
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.GeometricGridAssembly
+import Analysis.CircleDomains.Rigidity.PrincipalRealTransfer
+import Analysis.CircleDomains.Transfer.TerminalTransfer
+import Analysis.CircleDomains.Modulus.FiniteBandNorm
+import Analysis.CircleDomains.Transfer.OrderedGridCompatibility
 
 namespace OAI
 

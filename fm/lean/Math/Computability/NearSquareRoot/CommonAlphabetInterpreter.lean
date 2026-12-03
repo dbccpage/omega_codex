@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabet
-import computability.near_square_root.CommonAlphabetNumbering
+import Computability.NearSquareRoot.CommonAlphabet
+import Computability.NearSquareRoot.CommonAlphabetNumbering
 
 /-! # Installing a block-serialized finite machine on the common interpreter -/
 

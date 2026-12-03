@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceMetricContinuity
+import Analysis.Pureness.Quasitrace.QuasitraceMetricContinuity
 import Mathlib.Analysis.CStarAlgebra.lpSpace
 import Mathlib.RingTheory.TwoSidedIdeal.Basic
 

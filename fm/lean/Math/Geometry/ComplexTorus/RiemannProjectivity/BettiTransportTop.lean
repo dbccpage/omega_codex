@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.AnalyticRealizationEq
-import geometry.complex_torus.riemann_projectivity.AbelianModel
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticRealizationEq
+import Geometry.ComplexTorus.RiemannProjectivity.AbelianModel
 
 /-! # Betti Transport Top -/
 

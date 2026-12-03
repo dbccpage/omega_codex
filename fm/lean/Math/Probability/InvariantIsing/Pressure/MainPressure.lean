@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.LimitingPressure
-import probability.invariant_ising.spectral.SpectralExtremeLimits
+import Probability.InvariantIsing.Pressure.LimitingPressure
+import Probability.InvariantIsing.Spectral.SpectralExtremeLimits
 
 namespace OAI
 

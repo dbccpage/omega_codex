@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RayCharacterFamily
-import number_theory.dirichlet_l.hecke.PrimeAmplitudeActual
+import NumberTheory.DirichletL.Detector.RayCharacterFamily
+import NumberTheory.DirichletL.Hecke.PrimeAmplitudeActual
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Data.Fintype.Sigma
-import combinatorics.progressions.linear.CanonicalRankCompatibility
-import combinatorics.progressions.nilpotent.NiltestBasepointNormalization
-import combinatorics.progressions.polynomial.SquarefreeTopDegree
-import combinatorics.progressions.polynomial.TotalDegreeSplitDownsets
+import Combinatorics.Progressions.Linear.CanonicalRankCompatibility
+import Combinatorics.Progressions.Nilpotent.NiltestBasepointNormalization
+import Combinatorics.Progressions.Polynomial.SquarefreeTopDegree
+import Combinatorics.Progressions.Polynomial.TotalDegreeSplitDownsets
 
 namespace OAI
 

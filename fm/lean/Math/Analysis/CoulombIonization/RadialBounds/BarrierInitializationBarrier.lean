@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.Error
-import analysis.coulomb_ionization.radial_bounds.BarrierInitialBoundsBarrier
+import Analysis.CoulombIonization.RadialBounds.Error
+import Analysis.CoulombIonization.RadialBounds.BarrierInitialBoundsBarrier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InnerCentralizerMembership
-import group_theory.polycyclic_recognition.algebra.ExtensionSemisimpleCentralizer
+import GroupTheory.PolycyclicRecognition.Algebra.InnerCentralizerMembership
+import GroupTheory.PolycyclicRecognition.Algebra.ExtensionSemisimpleCentralizer
 
 namespace OAI
 

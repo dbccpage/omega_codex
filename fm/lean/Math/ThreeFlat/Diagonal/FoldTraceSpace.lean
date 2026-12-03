@@ -1,5 +1,5 @@
-import three_flat.diagonal.FoldTraceFuel
-import three_flat.ram.PhysicalPreparedMachine
+import ThreeFlat.Diagonal.FoldTraceFuel
+import ThreeFlat.RAM.PhysicalPreparedMachine
 
 namespace OAI
 /-! # Physical addresses for the complete approximation -/

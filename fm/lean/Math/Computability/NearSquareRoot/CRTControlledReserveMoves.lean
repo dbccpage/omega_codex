@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledReserveConjugate
-import computability.integer_multiplication.Match
+import Computability.NearSquareRoot.CRTControlledReserveConjugate
+import Computability.IntegerMultiplication.Match
 
 /-! # Producing the reserve exchanges from a unary position table
 

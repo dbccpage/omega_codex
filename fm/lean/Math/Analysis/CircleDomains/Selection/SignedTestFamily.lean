@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SignedScalarTests
-import analysis.circle_domains.topology.CompactScalarCircleModel
+import Analysis.CircleDomains.Selection.SignedScalarTests
+import Analysis.CircleDomains.Topology.CompactScalarCircleModel
 
 namespace OAI
 

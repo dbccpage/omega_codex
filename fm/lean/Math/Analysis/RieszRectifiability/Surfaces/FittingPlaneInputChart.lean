@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.InitialAffineCharts
+import Analysis.RieszRectifiability.Surfaces.InitialAffineCharts
 
 namespace OAI
 

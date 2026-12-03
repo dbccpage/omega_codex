@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RescaledTomitaGraph
+import Analysis.KadisonKastler.RescaledTomitaGraph
 
 namespace OAI
 

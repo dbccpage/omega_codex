@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.GaussianDerivativeMartingale
+import Probability.JammingConcavity.GaussianDerivativeMartingale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverChargePrice
-import hierarchy.TraceReceiverMapProgram
+import Hierarchy.TraceReceiverChargePrice
+import Hierarchy.TraceReceiverMapProgram
 
 namespace OAI
 /-! # Fixed rate for the actual numerical task publisher and saved pin maps -/

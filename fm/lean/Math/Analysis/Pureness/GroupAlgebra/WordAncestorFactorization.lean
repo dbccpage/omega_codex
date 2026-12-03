@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.WordMeetKernel
-import analysis.pureness.group_algebra.FreeGroupRadialKernel
+import Analysis.Pureness.GroupAlgebra.WordMeetKernel
+import Analysis.Pureness.GroupAlgebra.FreeGroupRadialKernel
 
 namespace OAI
 noncomputable section

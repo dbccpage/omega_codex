@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourStencils
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourFields
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourStencils
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourFields
 
 namespace OAI
 

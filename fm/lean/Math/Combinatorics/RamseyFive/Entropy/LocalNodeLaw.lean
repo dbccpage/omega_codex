@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.FourSelected
-import combinatorics.ramsey_five.geometry.TwoAmbientCaps
+import Combinatorics.RamseyFive.Geometry.FourSelected
+import Combinatorics.RamseyFive.Geometry.TwoAmbientCaps
 
 namespace OAI
 

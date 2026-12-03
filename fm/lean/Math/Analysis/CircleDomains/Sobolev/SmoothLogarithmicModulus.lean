@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothCircleOscillation
-import analysis.circle_domains.sobolev.RealPolarAnnulus
-import analysis.circle_domains.sobolev.LogarithmicEnergyBound
+import Analysis.CircleDomains.Sobolev.SmoothCircleOscillation
+import Analysis.CircleDomains.Sobolev.RealPolarAnnulus
+import Analysis.CircleDomains.Sobolev.LogarithmicEnergyBound
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

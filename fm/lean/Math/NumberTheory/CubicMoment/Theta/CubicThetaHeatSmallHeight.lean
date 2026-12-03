@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHeatScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaHeatScaling
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

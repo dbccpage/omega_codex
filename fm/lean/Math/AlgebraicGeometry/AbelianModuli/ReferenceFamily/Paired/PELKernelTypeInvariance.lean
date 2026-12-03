@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELFunctor
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELKernelModuleType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELFunctor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELKernelModuleType
 
 /-! # PEL Kernel Type Invariance -/
 

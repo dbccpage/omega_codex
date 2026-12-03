@@ -1,4 +1,4 @@
-import combinatorics.ryser.incidence.PruningCore
+import Combinatorics.Ryser.Incidence.PruningCore
 
 namespace OAI
 

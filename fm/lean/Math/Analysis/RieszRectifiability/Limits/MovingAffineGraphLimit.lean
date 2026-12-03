@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NormalizedNormalCoordinates
-import analysis.riesz_rectifiability.flatness.AssembledAffineHeight
-import analysis.riesz_rectifiability.flatness.AffineGraphExcess
-import analysis.riesz_rectifiability.kernel.LipschitzRetractionError
-import analysis.riesz_rectifiability.limits.VectorStrongLimitStability
+import Analysis.RieszRectifiability.Kernel.NormalizedNormalCoordinates
+import Analysis.RieszRectifiability.Flatness.AssembledAffineHeight
+import Analysis.RieszRectifiability.Flatness.AffineGraphExcess
+import Analysis.RieszRectifiability.Kernel.LipschitzRetractionError
+import Analysis.RieszRectifiability.Limits.VectorStrongLimitStability
 
 namespace OAI
 

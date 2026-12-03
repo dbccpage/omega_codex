@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.TwoEndedFragmentBudget
+import Analysis.CircleDomains.Modulus.TwoEndedFragmentBudget
 
 namespace OAI
 

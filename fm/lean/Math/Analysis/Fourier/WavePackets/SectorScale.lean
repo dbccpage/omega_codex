@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.AngularPartition
-import analysis.pde.concentration.LogarithmicScale
+import Analysis.Fourier.WavePackets.AngularPartition
+import Analysis.PDE.Concentration.LogarithmicScale
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianRotation
+import Probability.InvariantIsing.Cavity.CavityGaussianRotation
 import Mathlib.Analysis.Matrix.Spectrum
 
 namespace OAI

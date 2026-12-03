@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointGeometry
-import probability.sle.KernelConsistency
+import Probability.SLE.Multipoint.MultipointGeometry
+import Probability.SLE.KernelConsistency
 
 namespace OAI
 

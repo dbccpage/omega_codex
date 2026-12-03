@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkScoreVisits
-import computability.vpvnp.CompressorShrinkABSliceOperands
-import computability.vpvnp.CompressorShrinkHeaderReads
-import computability.vpvnp.CompressorGreedyPlannerFootprint
-import computability.vpvnp.CompressorShrinkInputTerms
+import Computability.VPVNP.CompressorShrinkScoreVisits
+import Computability.VPVNP.CompressorShrinkABSliceOperands
+import Computability.VPVNP.CompressorShrinkHeaderReads
+import Computability.VPVNP.CompressorGreedyPlannerFootprint
+import Computability.VPVNP.CompressorShrinkInputTerms
 
 /-! # Score operands in the actual shrinking block header -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Basic
-import computability.unique_games.reduction.MachineSubstitution
+import Computability.UniqueGames.Reduction.MachineSubstitution
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.OpenImmersion
-import algebraic_geometry.complex_points.analytic.SchemeClosed
-import algebraic_geometry.foundations.scheme.ImmersionComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeClosed
+import AlgebraicGeometry.Foundations.Scheme.ImmersionComplexPoints
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 import Mathlib.Topology.LocallyClosed
 

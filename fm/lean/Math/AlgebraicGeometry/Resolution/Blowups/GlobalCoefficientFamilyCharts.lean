@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.FamilyCharts
-import algebraic_geometry.resolution.blowups.global.HypersurfaceNormalCover
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.FamilyCharts
+import AlgebraicGeometry.Resolution.Blowups.Global.HypersurfaceNormalCover
 
 /-! # Global Coefficient Family Charts -/
 

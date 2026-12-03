@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.WalkLength
+import Combinatorics.IndependentSets.Reduction.WalkLength
 
 namespace OAI
 

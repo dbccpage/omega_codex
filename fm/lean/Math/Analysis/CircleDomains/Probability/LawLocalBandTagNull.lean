@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.LocalBandTagNullTrace
-import analysis.circle_domains.topology.QuotientLocalChart
-import analysis.circle_domains.probability.PhysicalOccupationCost
+import Analysis.CircleDomains.Rigidity.LocalBandTagNullTrace
+import Analysis.CircleDomains.Topology.QuotientLocalChart
+import Analysis.CircleDomains.Probability.PhysicalOccupationCost
 
 namespace OAI
 

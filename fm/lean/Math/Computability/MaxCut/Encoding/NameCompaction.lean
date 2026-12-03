@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.Serialization
-import computability.max_cut.pcp.ClauseVerifier
+import Computability.MaxCut.Encoding.Serialization
+import Computability.MaxCut.PCP.ClauseVerifier
 
 namespace OAI
 

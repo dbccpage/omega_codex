@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.ChildAssemblyProjection
-import computability.perfect_completeness.foundations.SourceOddListsLemmas
-import computability.perfect_completeness.repetition.CutChildCleanLawLemmas
-import computability.perfect_completeness.sampling.UniformLatentSupportLemmas
+import Computability.PerfectCompleteness.Decoding.ChildAssemblyProjection
+import Computability.PerfectCompleteness.Foundations.SourceOddListsLemmas
+import Computability.PerfectCompleteness.Repetition.CutChildCleanLawLemmas
+import Computability.PerfectCompleteness.Sampling.UniformLatentSupportLemmas
 
 namespace OAI
 

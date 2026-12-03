@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
-import algebraic_geometry.abelian_moduli.reference_family.geometric.Splitting
-import algebraic_geometry.abelian_moduli.reference_family.TorsionEtaleAt
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupIsomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.Splitting
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionEtaleAt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupIsomorphisms
 
 /-! # Complex Level -/
 

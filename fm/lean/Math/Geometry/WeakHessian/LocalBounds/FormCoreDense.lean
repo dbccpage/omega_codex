@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.FormLimits
+import Geometry.WeakHessian.Calculus.FormLimits
 
 namespace OAI
 

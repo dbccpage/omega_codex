@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.RelativeHeight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.RelativeHeight
 
 /-! # Adjacent Support Coheight -/
 

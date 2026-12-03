@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceSymplecticAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallLineAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceSymplecticAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallLineAction
 
 /-! # Ball Ambient Pairing -/
 

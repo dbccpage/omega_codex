@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularFineGain
-import measure_theory.falconer.estimates.UniformPacketBounds
+import MeasureTheory.Falconer.Estimates.RegularFineGain
+import MeasureTheory.Falconer.Estimates.UniformPacketBounds
 
 namespace OAI
 

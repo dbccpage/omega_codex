@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothCollarLowerBound
-import analysis.circle_domains.sobolev.SmoothMeanPeriodData
+import Analysis.CircleDomains.Sobolev.SmoothCollarLowerBound
+import Analysis.CircleDomains.Sobolev.SmoothMeanPeriodData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.KernelComputableAddress
 import Mathlib.Data.List.GetD
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Algebra.BigOperators.Fin

@@ -5,8 +5,8 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Order.Interval.Finset.Fin
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.diagonal.TemplateSize
-import linear_algebra.matrix_exponent.diagonal.AlphabetCode
+import LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
+import LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
 
 section
 /-!

@@ -1,6 +1,6 @@
-import hierarchy.DescentCutAcquiredNumerals
-import hierarchy.DescentCutAcquiredSources
-import hierarchy.DescentAcquiredPriorHeader
+import Hierarchy.DescentCutAcquiredNumerals
+import Hierarchy.DescentCutAcquiredSources
+import Hierarchy.DescentAcquiredPriorHeader
 
 namespace OAI
 /-! All six components of the actual registered W at each preceding header page. -/

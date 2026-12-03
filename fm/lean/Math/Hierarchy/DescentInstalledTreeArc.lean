@@ -1,4 +1,4 @@
-import hierarchy.DescentNumberedFallbackKeys
+import Hierarchy.DescentNumberedFallbackKeys
 
 namespace OAI
 /-! # The two occurrences of an internal tree arc in the installed fallback gate -/

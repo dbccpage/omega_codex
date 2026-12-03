@@ -1,4 +1,4 @@
-import analysis.numerical_range.ResolventPositivity
+import Analysis.NumericalRange.ResolventPositivity
 
 namespace OAI
 

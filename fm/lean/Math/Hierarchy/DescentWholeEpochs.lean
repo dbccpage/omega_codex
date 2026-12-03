@@ -1,9 +1,9 @@
-import hierarchy.DescentRecordedPeriod
-import hierarchy.DescentChronologicalSeed
-import hierarchy.DescentPeriodClose
-import hierarchy.DescentGrainCalendar
-import hierarchy.DescentPaidGroupSeed
-import hierarchy.DescentSeedRootRows
+import Hierarchy.DescentRecordedPeriod
+import Hierarchy.DescentChronologicalSeed
+import Hierarchy.DescentPeriodClose
+import Hierarchy.DescentGrainCalendar
+import Hierarchy.DescentPaidGroupSeed
+import Hierarchy.DescentSeedRootRows
 
 namespace OAI
 /-! # Running the priced ordinary and reset phases through the final group -/

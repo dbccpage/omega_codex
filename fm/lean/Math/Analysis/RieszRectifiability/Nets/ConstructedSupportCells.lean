@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.ClosedNetCellCover
+import Analysis.RieszRectifiability.Nets.ClosedNetCellCover
 
 namespace OAI
 

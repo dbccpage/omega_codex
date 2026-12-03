@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.ComponentGluing
-import algebraic_geometry.resolution.blowups.surface.TangentCenterChoice
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ComponentGluing
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentCenterChoice
 
 /-! # Tangent Gluing -/
 

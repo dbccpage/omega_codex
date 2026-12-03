@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedPhysicalPinJob
-import hierarchy.DescentOrdinaryBornDigits
-import hierarchy.DescentRegisteredMouthPrefix
+import Hierarchy.DescentReachedPhysicalPinJob
+import Hierarchy.DescentOrdinaryBornDigits
+import Hierarchy.DescentRegisteredMouthPrefix
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

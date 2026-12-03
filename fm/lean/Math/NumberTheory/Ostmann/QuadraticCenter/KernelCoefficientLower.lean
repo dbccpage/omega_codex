@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.KernelCoefficientEnergy
-import number_theory.ostmann.quadratic_center.KernelCoefficientExpansion
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientEnergy
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientExpansion
 
 namespace OAI
 

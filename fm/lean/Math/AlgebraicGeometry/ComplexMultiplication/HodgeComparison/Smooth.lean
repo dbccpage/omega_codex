@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevInv
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevInv
 import Mathlib.Analysis.Fourier.FourierTransformDeriv
 
 /-! # Smooth -/

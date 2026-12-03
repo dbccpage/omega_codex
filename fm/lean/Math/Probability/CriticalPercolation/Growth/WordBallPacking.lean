@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.growth.WordLengthGeometry
+import Probability.CriticalPercolation.Growth.WordLengthGeometry
 
 namespace OAI
 

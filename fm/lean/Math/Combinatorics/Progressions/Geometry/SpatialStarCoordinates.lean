@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Topology.MetricSpace.Lipschitz
-import combinatorics.progressions.lattices.ResidueRefinedPeriod
+import Combinatorics.Progressions.Lattices.ResidueRefinedPeriod
 
 namespace OAI
 

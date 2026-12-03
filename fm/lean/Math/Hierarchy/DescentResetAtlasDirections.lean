@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetAtlas
-import hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentPhysicalResetAtlas
+import Hierarchy.DescentResetMiddleCalendar
 
 namespace OAI
 /-! # The actual post-remix peer and host tables used at every reset root -/

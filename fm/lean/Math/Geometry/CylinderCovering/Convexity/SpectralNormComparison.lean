@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.SpectralNormComparisonDefinitions
-import geometry.ruled_covering.Model
+import Geometry.CylinderCovering.Convexity.SpectralNormComparisonDefinitions
+import Geometry.RuledCovering.Model
 
 namespace OAI
 

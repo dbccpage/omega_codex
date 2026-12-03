@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CocycleCombing
-import group_theory.polycyclic_recognition.algebra.LogDistortion
+import GroupTheory.PolycyclicRecognition.Algebra.CocycleCombing
+import GroupTheory.PolycyclicRecognition.Algebra.LogDistortion
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

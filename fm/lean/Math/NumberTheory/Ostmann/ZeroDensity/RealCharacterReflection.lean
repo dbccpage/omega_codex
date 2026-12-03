@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.RealCharacterComplexification
-import number_theory.ostmann.characters.CharacterCompletedLogDerivative
-import number_theory.ostmann.zero_density.CharacterZeroReflection
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterComplexification
+import NumberTheory.Ostmann.Characters.CharacterCompletedLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroReflection
 
 namespace OAI
 

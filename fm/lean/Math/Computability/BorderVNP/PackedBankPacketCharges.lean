@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankCharges
-import computability.border_vnp.PackedBankPacketBox
-import computability.border_vnp.PackedBankPacketProfiles
+import Computability.BorderVNP.PackedBankCharges
+import Computability.BorderVNP.PackedBankPacketBox
+import Computability.BorderVNP.PackedBankPacketProfiles
 
 /-! # Static word counts of the emitted seed-site packets
 

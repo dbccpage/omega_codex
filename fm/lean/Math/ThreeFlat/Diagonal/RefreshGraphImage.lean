@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshGraphNative
-import three_flat.diagonal.RefreshImageScan
-import three_flat.diagonal.RefreshPartyPorts
+import ThreeFlat.Diagonal.RefreshGraphNative
+import ThreeFlat.Diagonal.RefreshImageScan
+import ThreeFlat.Diagonal.RefreshPartyPorts
 
 namespace OAI
 /-! # Contiguous memory image of the two oriented successor adjacency maps -/

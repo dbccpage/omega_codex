@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SpanKernelGenerators
+import Combinatorics.Progressions.Linear.SpanKernelGenerators
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.ShellCaps
+import Geometry.TranslativeCovering.ShellCaps
 
 namespace OAI
 

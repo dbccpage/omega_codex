@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.construction.ConfigurationHypergraph
-import combinatorics.balanced_ryser.construction.ConstructionRepresentationLemmas
+import Combinatorics.BalancedRyser.Construction.ConfigurationHypergraph
+import Combinatorics.BalancedRyser.Construction.ConstructionRepresentationLemmas
 
 namespace OAI
 

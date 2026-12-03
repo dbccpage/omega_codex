@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SegreCoordinates
-import algebraic_geometry.foundations.scheme.ProjectiveChart
+import AlgebraicGeometry.CycleClass.Thom.SegreCoordinates
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Segre Affine Ring -/

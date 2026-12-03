@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalValueBits
-import combinatorics.edit_approximation.geometry.LocalOnlineProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalValueBits
+import Combinatorics.EditApproximation.Geometry.LocalOnlineProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.HomogeneousTypeIPrimitives
-import analysis.bounded_hochschild.TypeICentralDecomposition
-import analysis.bounded_hochschild.PartialIsoCornerEquivalence
+import Analysis.BoundedHochschild.HomogeneousTypeIPrimitives
+import Analysis.BoundedHochschild.TypeICentralDecomposition
+import Analysis.BoundedHochschild.PartialIsoCornerEquivalence
 
 namespace OAI
 

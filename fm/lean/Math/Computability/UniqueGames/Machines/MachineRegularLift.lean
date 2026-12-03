@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCloudPadding
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineCloudPadding
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

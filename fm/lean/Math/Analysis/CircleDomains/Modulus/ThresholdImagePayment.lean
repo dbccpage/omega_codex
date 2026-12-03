@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.BandLimits
-import analysis.circle_domains.topology.CircleAlmostEverywhere
+import Analysis.CircleDomains.Uniformization.BandLimits
+import Analysis.CircleDomains.Topology.CircleAlmostEverywhere
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

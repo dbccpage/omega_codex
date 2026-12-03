@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Category.Grp.Zero
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.StalkExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.Annihilator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.StalkExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.Annihilator
 
 /-! # Stalk Support Transport -/
 

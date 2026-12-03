@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticImplicitScalar
+import Analysis.SymmetricDomains.AnalyticImplicitScalar
 
 namespace OAI
 

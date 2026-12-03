@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.LiftedFaceChart
+import Topology.ArtinGroups.Realizations.LiftedFaceChart
 
 namespace OAI
 

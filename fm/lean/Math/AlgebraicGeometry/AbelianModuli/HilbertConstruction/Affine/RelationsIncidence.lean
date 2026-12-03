@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IncidenceCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ParameterNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.PairAffineCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IncidenceCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ParameterNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.PairAffineCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceUniversality
 
 /-! # Relations Incidence -/
 

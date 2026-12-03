@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.geometry.MassBounds
+import Probability.Subsphere.Geometry.MassBounds
 
 namespace OAI
 

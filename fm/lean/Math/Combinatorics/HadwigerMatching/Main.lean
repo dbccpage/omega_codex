@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_matching.MinorBound
-import combinatorics.hadwiger_matching.ChromaticBound
+import Combinatorics.HadwigerMatching.MinorBound
+import Combinatorics.HadwigerMatching.ChromaticBound
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 

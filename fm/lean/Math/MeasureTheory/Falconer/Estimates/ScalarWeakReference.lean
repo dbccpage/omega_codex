@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarWeakRadiusProjection
-import measure_theory.falconer.estimates.ScalarReferenceObstruction
+import MeasureTheory.Falconer.Geometry.ScalarWeakRadiusProjection
+import MeasureTheory.Falconer.Estimates.ScalarReferenceObstruction
 
 namespace OAI
 

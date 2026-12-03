@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOriginalFundedInputTerm
+import Computability.BorderVNP.DiagonalOriginalFundedInputTerm
 
 /-! Elaborate original packet data that already has a type before passing it
 to the ordinary funded input compiler. The compiled program and its implicit

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.AmplifiedBlockModel
-import analysis.free_words.MatrixExpectationContinuous
-import analysis.free_words.RelativeFiniteEndpoints
-import analysis.free_words.TransportTestsDefinitions
+import Analysis.FreeWords.AmplifiedBlockModel
+import Analysis.FreeWords.MatrixExpectationContinuous
+import Analysis.FreeWords.RelativeFiniteEndpoints
+import Analysis.FreeWords.TransportTestsDefinitions
 
 namespace OAI
 

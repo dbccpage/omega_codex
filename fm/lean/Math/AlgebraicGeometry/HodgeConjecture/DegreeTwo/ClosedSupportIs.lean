@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AllThomSource
-import algebraic_geometry.hodge_conjecture.degree_two.DerivedResolutionComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AllThomSource
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DerivedResolutionComparison
 
 /-! # Closed Support Is -/
 

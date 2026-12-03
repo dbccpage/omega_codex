@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.LinearMapSupport
-import geometry.borsuk.simplicial.BarycenterNeg
+import Geometry.Borsuk.Simplicial.LinearMapSupport
+import Geometry.Borsuk.Simplicial.BarycenterNeg
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Maps
-import number_theory.pi_exponent.geometry.ProjectiveCharts
+import NumberTheory.PiExponent.Geometry.ProjectiveCharts
 
 namespace OAI
 

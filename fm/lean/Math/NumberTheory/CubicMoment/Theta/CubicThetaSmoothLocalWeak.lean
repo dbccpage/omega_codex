@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticLocalWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticLocalWeak
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.GeometricAction
-import geometry.hyperbolic_groups.Random
-import geometry.hyperbolic_groups.StarError
+import Geometry.HyperbolicGroups.GeometricAction
+import Geometry.HyperbolicGroups.Random
+import Geometry.HyperbolicGroups.StarError
 
 namespace OAI
 

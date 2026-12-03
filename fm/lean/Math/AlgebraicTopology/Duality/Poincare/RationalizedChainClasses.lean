@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RationalRelativeHomology
-import algebraic_topology.cohomology.singular.ChainRepresentatives
+import AlgebraicGeometry.CycleClass.Geometric.RationalRelativeHomology
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
 
 /-! # Rationalized Chain Classes -/
 

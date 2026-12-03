@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPointC1Section
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeComplexIntegration
+import NumberTheory.CubicMoment.Theta.CubicThetaPointC1Section
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeComplexIntegration
 
 namespace OAI
 

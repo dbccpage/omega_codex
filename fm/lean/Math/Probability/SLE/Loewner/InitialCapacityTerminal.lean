@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitChartLimitUniqueness
+import Probability.SLE.Loewner.SlitChartLimitUniqueness
 
 namespace OAI
 

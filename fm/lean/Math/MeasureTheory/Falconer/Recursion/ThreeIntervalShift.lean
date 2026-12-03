@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ThreeIntervalPower
-import measure_theory.falconer.radial.OuterRadialWidths
+import MeasureTheory.Falconer.Recursion.ThreeIntervalPower
+import MeasureTheory.Falconer.Radial.OuterRadialWidths
 
 namespace OAI
 

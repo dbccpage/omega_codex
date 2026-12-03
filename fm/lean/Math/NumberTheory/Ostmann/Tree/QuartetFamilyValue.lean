@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.QuartetFamilyParameters
+import NumberTheory.Ostmann.Tree.QuartetFamilyParameters
 
 namespace OAI
 

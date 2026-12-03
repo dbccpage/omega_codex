@@ -1,6 +1,6 @@
-import algebra.finitistic.bar.RecursiveTotalDifferential
-import algebra.finitistic.bar.BarAdditive
-import algebra.finitistic.bar.TotalBarDerived
+import Algebra.Finitistic.Bar.RecursiveTotalDifferential
+import Algebra.Finitistic.Bar.BarAdditive
+import Algebra.Finitistic.Bar.TotalBarDerived
 
 namespace OAI
 open CategoryTheory

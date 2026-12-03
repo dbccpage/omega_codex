@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.RecursiveRepair
+import Combinatorics.Sensitivity.RecursiveRepair
 
 namespace OAI
 

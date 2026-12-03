@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ClmMatrixAlgHom
-import geometry.smooth_yau.estimates.DerivExpSmulZero
-import geometry.smooth_yau.estimates.UniformDifferenceQuotient
-import geometry.smooth_yau.geometry.CoordinateGradientPairScalarCorrection
-import geometry.smooth_yau.smoothness.BundleMetricInner
-import geometry.smooth_yau.smoothness.IteratedFDerivCompClm
+import Geometry.SmoothYau.Estimates.ClmMatrixAlgHom
+import Geometry.SmoothYau.Estimates.DerivExpSmulZero
+import Geometry.SmoothYau.Estimates.UniformDifferenceQuotient
+import Geometry.SmoothYau.Geometry.CoordinateGradientPairScalarCorrection
+import Geometry.SmoothYau.Smoothness.BundleMetricInner
+import Geometry.SmoothYau.Smoothness.IteratedFDerivCompClm
 
 namespace OAI
 

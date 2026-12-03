@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.PairQuotientCechCoordinates
-import number_theory.padic_hodge.geometric_comparison.functor.TripleSquare
+import NumberTheory.PadicHodge.GeometricComparison.Affine.PairQuotientCechCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Functor.TripleSquare
 
 /-! # Pair Quotient Cech Total -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorTensor
+import NumberTheory.DirichletL.Moments.DivisorTensor
 
 namespace OAI
 

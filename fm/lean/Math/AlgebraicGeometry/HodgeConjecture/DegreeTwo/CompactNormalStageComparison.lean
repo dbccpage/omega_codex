@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomStageRestriction
-import algebraic_geometry.hodge_conjecture.degree_two.RegularNormalImageStage
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportRepresentative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomStageRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularNormalImageStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportRepresentative
 
 /-! # Compact Normal Stage Comparison -/
 

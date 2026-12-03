@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.Shape
+import NumberTheory.OrdinaryCorrelations.HighTrace.Shape
 
 namespace OAI
 

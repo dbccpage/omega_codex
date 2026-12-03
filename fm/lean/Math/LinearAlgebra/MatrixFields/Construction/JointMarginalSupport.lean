@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.GroupOrbitTransport
+import LinearAlgebra.MatrixFields.Histories.GroupOrbitTransport
 
 namespace OAI
 

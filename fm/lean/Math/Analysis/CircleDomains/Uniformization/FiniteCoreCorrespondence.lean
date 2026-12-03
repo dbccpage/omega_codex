@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.ClosedExteriorExtension
-import analysis.circle_domains.topology.CyclicBoundaryCorrespondence
+import Analysis.CircleDomains.Reflection.ClosedExteriorExtension
+import Analysis.CircleDomains.Topology.CyclicBoundaryCorrespondence
 
 namespace OAI
 

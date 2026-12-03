@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainPhysicalSystem
-import algorithms.subexponential_sat.SubexpNodeBankBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainPhysicalSystem
+import Algorithms.SubexponentialSAT.SubexpNodeBankBounds
 
 namespace OAI.Algorithms
 

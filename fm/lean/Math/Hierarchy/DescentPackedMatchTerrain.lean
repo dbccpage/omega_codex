@@ -1,6 +1,6 @@
-import hierarchy.DescentHostRosterOrder
-import hierarchy.DescentPackedMatchStageCounts
-import hierarchy.DescentPackedMatchedGather
+import Hierarchy.DescentHostRosterOrder
+import Hierarchy.DescentPackedMatchStageCounts
+import Hierarchy.DescentPackedMatchedGather
 
 namespace OAI
 /-! # A single hardware peer roster for all group lanes -/

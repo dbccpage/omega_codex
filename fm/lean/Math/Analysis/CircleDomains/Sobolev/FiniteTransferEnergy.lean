@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CoordinateEstimates
-import analysis.circle_domains.modulus.ActualWedgeCost
+import Analysis.CircleDomains.Sobolev.CoordinateEstimates
+import Analysis.CircleDomains.Modulus.ActualWedgeCost
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.MinimalQuotientGeometry
-import representation_theory.theta.geometric.normalized.SectionEquations
-import representation_theory.theta.geometric.local.BaseChangeFrames
-import representation_theory.theta.geometric.SectionAxisBaseChange
+import RepresentationTheory.Theta.Geometric.MinimalQuotientGeometry
+import RepresentationTheory.Theta.Geometric.Normalized.SectionEquations
+import RepresentationTheory.Theta.Geometric.Local.BaseChangeFrames
+import RepresentationTheory.Theta.Geometric.SectionAxisBaseChange
 
 /-! # Minimal Quotient Frame -/
 

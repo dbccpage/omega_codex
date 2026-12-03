@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RetainedSlicedCoefficientSource
-import combinatorics.progressions.estimates.UniformProfileRadiusLog
+import Combinatorics.Progressions.Estimates.RetainedSlicedCoefficientSource
+import Combinatorics.Progressions.Estimates.UniformProfileRadiusLog
 
 namespace OAI
 

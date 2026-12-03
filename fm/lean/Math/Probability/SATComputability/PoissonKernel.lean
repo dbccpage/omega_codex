@@ -1,4 +1,4 @@
-import probability.sat_computability.PoissonKilling
+import Probability.SATComputability.PoissonKilling
 
 namespace OAI
 

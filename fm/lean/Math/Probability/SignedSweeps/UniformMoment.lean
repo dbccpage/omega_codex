@@ -1,5 +1,5 @@
-import probability.signed_sweeps.SweepRecurrence
-import probability.signed_sweeps.BalancedErrors
+import Probability.SignedSweeps.SweepRecurrence
+import Probability.SignedSweeps.BalancedErrors
 
 namespace OAI
 

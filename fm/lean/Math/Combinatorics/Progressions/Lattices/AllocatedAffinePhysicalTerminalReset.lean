@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.GlobalMarkedPhysicalValueBounds
-import combinatorics.progressions.lattices.CertifiedAffineNormalizedBudget
+import Combinatorics.Progressions.Estimates.GlobalMarkedPhysicalValueBounds
+import Combinatorics.Progressions.Lattices.CertifiedAffineNormalizedBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.olive.Step
-import computability.integer_multiplication.olive.Header
+import Computability.IntegerMultiplication.Olive.Step
+import Computability.IntegerMultiplication.Olive.Header
 
 namespace OAI
 namespace Computability

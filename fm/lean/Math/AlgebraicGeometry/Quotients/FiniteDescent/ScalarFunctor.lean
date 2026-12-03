@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ModuleBaseChangeComplex
-import algebraic_geometry.quotients.finite_descent.TensorProducts
-import algebraic_geometry.quotients.finite_descent.ShortComplexNatural
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleBaseChangeComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexNatural
 
 /-! # Scalar Functor -/
 

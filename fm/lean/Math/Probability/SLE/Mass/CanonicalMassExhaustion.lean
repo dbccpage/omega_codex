@@ -1,6 +1,6 @@
-import probability.sle.mass.CanonicalMassContinuity
-import probability.sle.geometry.GreenCompactDecay
-import probability.sle.mass.MonotoneMassExhaustion
+import Probability.SLE.Mass.CanonicalMassContinuity
+import Probability.SLE.Geometry.GreenCompactDecay
+import Probability.SLE.Mass.MonotoneMassExhaustion
 import Mathlib.MeasureTheory.Integral.Lebesgue.Sub
 
 namespace OAI

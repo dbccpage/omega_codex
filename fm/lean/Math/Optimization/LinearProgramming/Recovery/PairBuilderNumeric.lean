@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.PackedRows
-import optimization.linear_programming.recovery.ResidualROM
-import optimization.linear_programming.geometry.ResidualBitsCommon
+import Optimization.LinearProgramming.Recovery.PackedRows
+import Optimization.LinearProgramming.Recovery.ResidualROM
+import Optimization.LinearProgramming.Geometry.ResidualBitsCommon
 import Init.Data.List.OfFn
 
 /-! Normal-entry numerical row-packing and kernel-projection workers for the principal LP ROM. -/

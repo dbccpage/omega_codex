@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshResidentFrontExact
-import computability.vpvnp.PairSimulationMapHandlerAction
+import Computability.VPVNP.PairRefreshResidentFrontExact
+import Computability.VPVNP.PairSimulationMapHandlerAction
 
 /-! # The chronological reads of a successful resident refresh visit
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACompactNative
-import computability.border_vnp.RoutingISACompactOutcomes
-import computability.border_vnp.RoutingISACallProduct
+import Computability.BorderVNP.RoutingISACompactNative
+import Computability.BorderVNP.RoutingISACompactOutcomes
+import Computability.BorderVNP.RoutingISACallProduct
 
 /-!
 # Compact private computations in the signed directory contraction

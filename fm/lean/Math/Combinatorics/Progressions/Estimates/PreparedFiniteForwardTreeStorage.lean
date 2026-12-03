@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedFiniteStageNativeBudget
-import combinatorics.progressions.sampling.StagedForecastResidualBudget
+import Combinatorics.Progressions.Dynamics.PreparedFiniteStageNativeBudget
+import Combinatorics.Progressions.Sampling.StagedForecastResidualBudget
 
 namespace OAI
 

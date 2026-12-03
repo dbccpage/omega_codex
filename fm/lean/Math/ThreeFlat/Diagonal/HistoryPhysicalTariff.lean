@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistorySiteFootprint
-import three_flat.diagonal.HistoryDirectParty
-import three_flat.diagonal.HistoryStageCharges
-import three_flat.diagonal.FixedMotifMaxWidth
+import ThreeFlat.Diagonal.HistorySiteFootprint
+import ThreeFlat.Diagonal.HistoryDirectParty
+import ThreeFlat.Diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.FixedMotifMaxWidth
 
 namespace OAI
 /-! # Copy-count costs of a fixed native motif at an occupied history site -/

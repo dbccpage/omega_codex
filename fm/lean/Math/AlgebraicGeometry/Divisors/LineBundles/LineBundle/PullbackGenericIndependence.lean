@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalCoefficient
-import algebraic_geometry.divisors.line_bundles.module.PullbackSquareSections
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.Module.PullbackSquareSections
 
 /-! # Pullback Generic Independence -/
 

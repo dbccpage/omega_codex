@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.Child
-import combinatorics.triangle_removal.spectral.TracedGridQueryAddress
+import Combinatorics.TriangleRemoval.Queries.Child
+import Combinatorics.TriangleRemoval.Spectral.TracedGridQueryAddress
 
 namespace OAI
 

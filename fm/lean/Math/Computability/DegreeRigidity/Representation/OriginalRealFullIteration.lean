@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.CountedOriginalRealQuotient
-import computability.degree_rigidity.cohen_forcing.CohenFactorIteration
+import Computability.DegreeRigidity.SetModels.CountedOriginalRealQuotient
+import Computability.DegreeRigidity.CohenForcing.CohenFactorIteration
 
 namespace OAI
 

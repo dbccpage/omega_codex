@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.oracle_programs.FullTape
+import Probability.LogConcave.OraclePrograms.FullTape
 
 namespace OAI
 

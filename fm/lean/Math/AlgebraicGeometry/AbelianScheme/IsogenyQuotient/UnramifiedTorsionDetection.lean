@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
-import algebraic_geometry.abelian_scheme.torsion_quotient.Power
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Power
 
 /-! # Unramified Torsion Detection -/
 

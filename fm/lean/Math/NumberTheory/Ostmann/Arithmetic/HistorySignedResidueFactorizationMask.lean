@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorization
-import number_theory.ostmann.arithmetic.HistorySignedResiduesLift
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorization
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesLift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteCutoffProfiles
-import number_theory.joint_dickman.amplification.ArithmeticLongFluctuation
+import NumberTheory.JointDickman.Amplification.FiniteCutoffProfiles
+import NumberTheory.JointDickman.Amplification.ArithmeticLongFluctuation
 
 namespace OAI
 

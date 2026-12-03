@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedEnrichedOriginalPayload
-import computability.border_vnp.PackedDirectoryIncoming
+import Computability.BorderVNP.PackedEnrichedOriginalPayload
+import Computability.BorderVNP.PackedDirectoryIncoming
 
 /-! # Row-major original description entries and their final physical payload
 

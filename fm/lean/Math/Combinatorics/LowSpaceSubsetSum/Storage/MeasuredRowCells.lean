@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.MeasuredPivotCells
-import combinatorics.low_space_subset_sum.representation.RepresentationRecordInitialization
-import combinatorics.low_space_subset_sum.representation.RepresentationKeyCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredPivotCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationRecordInitialization
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationKeyCells
 
 namespace OAI
 

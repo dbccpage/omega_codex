@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianPairRestrictions
-import measure_theory.falconer.slicing.GaussianFinitePruning
-import measure_theory.falconer.slicing.GaussianSliceMass
+import MeasureTheory.Falconer.Slicing.GaussianPairRestrictions
+import MeasureTheory.Falconer.Slicing.GaussianFinitePruning
+import MeasureTheory.Falconer.Slicing.GaussianSliceMass
 
 namespace OAI
 

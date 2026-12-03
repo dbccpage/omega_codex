@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatInput
 import Mathlib.NumberTheory.ModularForms.JacobiTheta.Bounds
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Analysis.Normed.Ring.InfiniteSum

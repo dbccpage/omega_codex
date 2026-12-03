@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveVirtualPairPaperTerminal
-import computability.vpvnp.LiveVirtualPairScanSelection
-import computability.vpvnp.LiveCompressedPairDescriptorRoom
-import computability.vpvnp.CompressorNativePassRates
-import computability.vpvnp.FixedCompressedPairDiagonal
+import Computability.VPVNP.LiveVirtualPairPaperTerminal
+import Computability.VPVNP.LiveVirtualPairScanSelection
+import Computability.VPVNP.LiveCompressedPairDescriptorRoom
+import Computability.VPVNP.CompressorNativePassRates
+import Computability.VPVNP.FixedCompressedPairDiagonal
 
 /-! # Choosing the finite compressed-pair program before the exceptional length
 

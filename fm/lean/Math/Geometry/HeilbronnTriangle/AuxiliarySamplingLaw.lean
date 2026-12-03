@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.AuxiliaryAffineWeights
-import geometry.heilbronn_triangle.AuxiliarySet
-import geometry.heilbronn_triangle.LiftingProbability
+import Geometry.HeilbronnTriangle.AuxiliaryAffineWeights
+import Geometry.HeilbronnTriangle.AuxiliarySet
+import Geometry.HeilbronnTriangle.LiftingProbability
 
 namespace OAI
 

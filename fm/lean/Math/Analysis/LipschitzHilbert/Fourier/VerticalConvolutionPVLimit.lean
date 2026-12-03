@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.ProductPVPointwiseBound
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValueBound
-import analysis.lipschitz_hilbert.fourier.VerticalBinLpReconstruction
-import analysis.lipschitz_hilbert.fourier.SharpVerticalCommutator
+import Analysis.LipschitzHilbert.Estimates.ProductPVPointwiseBound
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValueBound
+import Analysis.LipschitzHilbert.Fourier.VerticalBinLpReconstruction
+import Analysis.LipschitzHilbert.Fourier.SharpVerticalCommutator
 
 namespace OAI
 

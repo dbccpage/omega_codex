@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NormalizedSphericalGerm
-import geometry.surface_immersion.atlas.QuadraticCutoffBounds
+import Geometry.SurfaceImmersion.Geometry.NormalizedSphericalGerm
+import Geometry.SurfaceImmersion.Atlas.QuadraticCutoffBounds
 
 namespace OAI
 

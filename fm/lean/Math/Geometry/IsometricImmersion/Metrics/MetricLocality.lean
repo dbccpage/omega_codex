@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.Metric
-import geometry.isometric_immersion.energy.HeightEnergy
+import Geometry.IsometricImmersion.Metric
+import Geometry.IsometricImmersion.Energy.HeightEnergy
 import Mathlib.Topology.Algebra.Support
 import Mathlib.Analysis.Matrix.Normed
 

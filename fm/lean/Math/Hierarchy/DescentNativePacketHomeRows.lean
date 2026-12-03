@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPacketHomeRAM
-import hierarchy.DescentNativeExteriorRows
-import hierarchy.DescentTerminalFrozenRows
+import Hierarchy.DescentTerminalPacketHomeRAM
+import Hierarchy.DescentNativeExteriorRows
+import Hierarchy.DescentTerminalFrozenRows
 
 namespace OAI
 /-! # The common frozen-index column and honest native host of every terminal cohort -/

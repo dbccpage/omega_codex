@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCompileXorConjugate
+import Computability.NearSquareRoot.PhysicalWalshCompileXorConjugate
 
 /-! # Directed Walsh routing with an external arithmetic calibration -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticOffDiagonalHessian
-import probability.invariant_ising.fields.FieldHeightBox
+import Probability.InvariantIsing.Magnetic.MagneticOffDiagonalHessian
+import Probability.InvariantIsing.Fields.FieldHeightBox
 
 namespace OAI
 

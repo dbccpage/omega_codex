@@ -1,5 +1,5 @@
-import geometry.rcd.metric.CompactFactorScaledSource
-import geometry.rcd.sobolev.LocalLaplacianMass
+import Geometry.RCD.Metric.CompactFactorScaledSource
+import Geometry.RCD.Sobolev.LocalLaplacianMass
 
 namespace OAI
 

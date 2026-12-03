@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FirstFailedRow
-import number_theory.totient_asymptotic.FordCofactorCoordinates
+import NumberTheory.TotientAsymptotic.FirstFailedRow
+import NumberTheory.TotientAsymptotic.FordCofactorCoordinates
 
 namespace OAI
 

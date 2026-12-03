@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CharacteristicScaling
+import Analysis.LienardCycles.CharacteristicScaling
 
 namespace OAI
 

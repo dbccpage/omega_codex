@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finitistic_asymmetry.transport.FiniteModules
-import algebra.finitistic_asymmetry.kasch.FiniteDimension
+import Algebra.FinitisticAsymmetry.Transport.FiniteModules
+import Algebra.FinitisticAsymmetry.Kasch.FiniteDimension
 
 namespace OAI
 

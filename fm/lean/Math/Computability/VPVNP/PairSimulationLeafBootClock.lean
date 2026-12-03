@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafBoot
-import computability.vpvnp.PairSimulationLeafIncidentTable
+import Computability.VPVNP.PairSimulationLeafBoot
+import Computability.VPVNP.PairSimulationLeafIncidentTable
 
 /-! # Uniform private clock for the complete auxiliary stack initializer -/
 

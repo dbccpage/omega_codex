@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ScaledFiberIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.symmetric.TranslationCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.ScaledFiberIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.TranslationCocycle
 
 /-! # Corrected Subgroup Transport -/
 

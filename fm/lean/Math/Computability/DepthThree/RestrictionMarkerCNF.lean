@@ -1,5 +1,5 @@
-import computability.depth_three.RestrictionCylinders
-import computability.depth_three.MarkerMixture
+import Computability.DepthThree.RestrictionCylinders
+import Computability.DepthThree.MarkerMixture
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring

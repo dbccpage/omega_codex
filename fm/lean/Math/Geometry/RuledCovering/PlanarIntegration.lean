@@ -1,4 +1,4 @@
-import geometry.ruled_covering.Frames
+import Geometry.RuledCovering.Frames
 
 namespace OAI
 

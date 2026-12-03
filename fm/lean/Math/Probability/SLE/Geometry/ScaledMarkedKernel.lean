@@ -1,5 +1,5 @@
-import probability.sle.geometry.RestartGreenKernel
-import probability.sle.InteriorDiskProof
+import Probability.SLE.Geometry.RestartGreenKernel
+import Probability.SLE.InteriorDiskProof
 
 namespace OAI
 

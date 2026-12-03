@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCommonGlobal
-import number_theory.padic_hodge.geometric_comparison.bounded.SectionRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCommonGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.SectionRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafRefinement
 
 /-! # Morphism Global Refinement Base -/
 

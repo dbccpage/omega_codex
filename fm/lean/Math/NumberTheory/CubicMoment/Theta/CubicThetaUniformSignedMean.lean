@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaUniformMean
-import number_theory.cubic_moment.theta.CubicThetaUniformNegativeMean
+import NumberTheory.CubicMoment.Theta.CubicThetaUniformMean
+import NumberTheory.CubicMoment.Theta.CubicThetaUniformNegativeMean
 
 namespace OAI
 

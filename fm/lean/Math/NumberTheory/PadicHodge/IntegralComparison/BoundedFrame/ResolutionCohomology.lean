@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.ResolutionAcyclicity
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.ResolutionAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainCohomology
 
 /-! # Resolution Cohomology -/
 

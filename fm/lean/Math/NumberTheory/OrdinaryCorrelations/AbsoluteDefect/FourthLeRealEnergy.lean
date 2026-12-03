@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.RoughPolynomial
-import number_theory.ordinary_correlations.absolute_defect.CardFourLeIntervalEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RoughPolynomial
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CardFourLeIntervalEnergy
 
 namespace OAI
 

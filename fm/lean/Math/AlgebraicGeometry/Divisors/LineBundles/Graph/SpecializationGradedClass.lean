@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.SpecializationBettiClass
-import algebraic_geometry.divisors.line_bundles.graded.ClassDegreePullback
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecializationBettiClass
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ClassDegreePullback
 
 /-! # Specialization Graded Class -/
 

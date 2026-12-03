@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.EntropyCoding
-import dynamics.entropy_counterexample.SparseVisits
+import Dynamics.EntropyCounterexample.EntropyCoding
+import Dynamics.EntropyCounterexample.SparseVisits
 
 namespace OAI
 

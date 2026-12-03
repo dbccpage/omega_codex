@@ -2,9 +2,9 @@ import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.ProdSigma
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.foundations.DummyEliminationLemmas
-import computability.perfect_completeness.sampling.MetadataFreeLaw
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Foundations.DummyEliminationLemmas
+import Computability.PerfectCompleteness.Sampling.MetadataFreeLaw
 
 namespace OAI
 

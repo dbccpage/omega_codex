@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.RationalForecastGridTail
+import Combinatorics.Progressions.Sampling.RationalForecastGridTail
 
 namespace OAI
 

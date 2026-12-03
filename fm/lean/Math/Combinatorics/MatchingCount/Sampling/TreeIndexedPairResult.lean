@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeIndexedPairPost
-import combinatorics.matching_count.tapes.TreeEncodingInjective
+import Combinatorics.MatchingCount.Sampling.TreeIndexedPairPost
+import Combinatorics.MatchingCount.Tapes.TreeEncodingInjective
 
 namespace OAI
 

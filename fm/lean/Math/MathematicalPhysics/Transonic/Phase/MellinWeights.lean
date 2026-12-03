@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.Amplitude
+import MathematicalPhysics.Transonic.Phase.Amplitude
 
 namespace OAI
 

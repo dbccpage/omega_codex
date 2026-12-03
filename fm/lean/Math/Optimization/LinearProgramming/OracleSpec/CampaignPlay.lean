@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.PriceRealization
-import optimization.linear_programming.price_game.ControlExchanges
+import Optimization.LinearProgramming.OracleSpec.PriceRealization
+import Optimization.LinearProgramming.PriceGame.ControlExchanges
 
 namespace OAI
 namespace Optimization

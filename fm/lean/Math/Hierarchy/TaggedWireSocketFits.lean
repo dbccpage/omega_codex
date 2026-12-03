@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRoleChart
+import Hierarchy.TaggedWireRoleChart
 
 namespace OAI
 /-! # Physical range checks for the terminal role-field scans -/

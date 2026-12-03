@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOrdinaryFundedRaster
-import hierarchy.DescentPaidSweepHeldTariff
-import hierarchy.DescentOrdinaryRasterPrice
-import hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentDatedOrdinaryFundedRaster
+import Hierarchy.DescentPaidSweepHeldTariff
+import Hierarchy.DescentOrdinaryRasterPrice
+import Hierarchy.DescentOrdinaryWordTariff
 
 namespace OAI
 /-! # Ordinary funded and actor raster publication at the actual successor addresses -/

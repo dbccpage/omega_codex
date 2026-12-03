@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarFallbackSocketKey
-import hierarchy.DescentResetOriginalOperandSite
-import hierarchy.DescentClosedResetSlotCount
+import Hierarchy.DescentCalendarFallbackSocketKey
+import Hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentClosedResetSlotCount
 
 namespace OAI
 /-! # Previously observed packet fields and the installed exceptional socket -/

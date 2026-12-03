@@ -1,4 +1,4 @@
-import analysis.calculus.current.Divergence
+import Analysis.Calculus.Current.Divergence
 
 /-! Coordinate Wirtinger operators and their relation to real directional derivatives. -/
 

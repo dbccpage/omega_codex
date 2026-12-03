@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.spectral_theory.GlobalSectorMinimum
-import analysis.coulomb_radii.variational.PhysicalOffsetMean
+import Analysis.CoulombRadii.SpectralTheory.GlobalSectorMinimum
+import Analysis.CoulombRadii.Variational.PhysicalOffsetMean
 
 namespace OAI
 

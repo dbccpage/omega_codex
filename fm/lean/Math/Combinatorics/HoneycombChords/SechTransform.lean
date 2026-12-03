@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.HyperbolicTransform
+import Combinatorics.HoneycombChords.HyperbolicTransform
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.sheaf.ModulePushforwardStalk
+import AlgebraicGeometry.Comparison.Betti.Sheaf.ModulePushforwardStalk
 import Mathlib.Algebra.Category.Grp.Zero
 
 /-! # Module Pushforward Zero -/

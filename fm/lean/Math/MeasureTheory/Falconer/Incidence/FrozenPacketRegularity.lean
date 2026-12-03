@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.FrozenPacketSelection
+import MeasureTheory.Falconer.Incidence.FrozenPacketSelection
 
 namespace OAI
 

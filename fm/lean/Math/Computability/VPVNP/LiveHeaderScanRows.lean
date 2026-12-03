@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderProgramFit
+import Computability.VPVNP.LiveHeaderProgramFit
 
 /-!
 # Field scans at the live header's scheduled addresses

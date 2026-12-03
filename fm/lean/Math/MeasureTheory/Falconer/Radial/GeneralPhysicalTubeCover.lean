@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.GeneralGridRounding
+import MeasureTheory.Falconer.Geometry.GeneralGridRounding
 
 namespace OAI
 

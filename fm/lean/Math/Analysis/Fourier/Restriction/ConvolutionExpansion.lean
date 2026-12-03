@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.KernelExpansion
-import analysis.fourier.restriction.Outgoing
+import Analysis.Fourier.Restriction.KernelExpansion
+import Analysis.Fourier.Restriction.Outgoing
 
 open OAI.Analysis.Fourier.Wave
 

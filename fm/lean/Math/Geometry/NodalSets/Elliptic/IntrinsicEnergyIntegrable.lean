@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.IntrinsicDifferentialPairChart
-import geometry.nodal_sets.charts.SphereReferenceMeasureFinite
-import geometry.nodal_sets.charts.SphereSmoothFromCharts
+import Geometry.NodalSets.Charts.IntrinsicDifferentialPairChart
+import Geometry.NodalSets.Charts.SphereReferenceMeasureFinite
+import Geometry.NodalSets.Charts.SphereSmoothFromCharts
 
 namespace OAI
 

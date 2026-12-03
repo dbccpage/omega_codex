@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedPairComparison
-import combinatorics.progressions.polynomial.QuarticBoxPolynomial
+import Combinatorics.Progressions.Estimates.MixedPairComparison
+import Combinatorics.Progressions.Polynomial.QuarticBoxPolynomial
 
 namespace OAI
 

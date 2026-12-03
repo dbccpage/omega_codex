@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.velocity_detection.Cutoff
-import mathematical_physics.navier_stokes.velocity_detection.CutoffObservation
-import mathematical_physics.navier_stokes.velocity_detection.Observation
-import mathematical_physics.navier_stokes.velocity_detection.UniformDerivatives
+import MathematicalPhysics.NavierStokes.VelocityDetection.Cutoff
+import MathematicalPhysics.NavierStokes.VelocityDetection.CutoffObservation
+import MathematicalPhysics.NavierStokes.VelocityDetection.Observation
+import MathematicalPhysics.NavierStokes.VelocityDetection.UniformDerivatives
 
 namespace OAI
 

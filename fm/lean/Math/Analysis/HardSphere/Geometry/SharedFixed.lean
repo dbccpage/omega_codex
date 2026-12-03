@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.SharedTransport
+import Analysis.HardSphere.Conditioning.SharedTransport
 
 namespace OAI
 

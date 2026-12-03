@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.SymbolDifferential
+import Analysis.HodgeTheory.Decomposition.SymbolDifferential
 import Mathlib.Analysis.Calculus.FDeriv.ContinuousAlternatingMap
 
 /-! # Covector Connection -/

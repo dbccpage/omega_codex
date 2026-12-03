@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.ImageResolution
-import number_theory.padic_hodge.integral_comparison.free.YonedaResolutionAcyclicity
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ImageResolution
+import NumberTheory.PadicHodge.IntegralComparison.Free.YonedaResolutionAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 
 /-! # Image Free Acyclicity -/
 

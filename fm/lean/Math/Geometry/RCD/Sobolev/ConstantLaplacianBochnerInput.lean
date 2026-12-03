@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.LocalBochnerInput
-import geometry.rcd.sobolev.PoissonReplacement
-import geometry.rcd.sobolev.ShiftedBochnerMeasure
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Sobolev.LocalBochnerInput
+import Geometry.RCD.Sobolev.PoissonReplacement
+import Geometry.RCD.Sobolev.ShiftedBochnerMeasure
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

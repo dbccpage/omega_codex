@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.ObservationAtomic
+import Analysis.CoulombRadii.FormDomain.ObservationAtomic
 
 namespace OAI
 

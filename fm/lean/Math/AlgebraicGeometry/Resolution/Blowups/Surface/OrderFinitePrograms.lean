@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.surface.HistoryFiniteExistence
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryFiniteExistence
 
 /-! # Order Finite Programs -/
 

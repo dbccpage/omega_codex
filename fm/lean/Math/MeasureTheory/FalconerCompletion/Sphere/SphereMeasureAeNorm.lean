@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.graphs.TestedCellFamily
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Graphs.TestedCellFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalEnd
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalEstimate
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalStart
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalEnd
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalEstimate
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalStart
 
 namespace OAI
 

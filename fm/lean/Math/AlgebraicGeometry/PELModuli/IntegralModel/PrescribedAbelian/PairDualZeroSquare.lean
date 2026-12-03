@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairZero
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.DualZero
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairZero
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.DualZero
 
 /-! # Pair Dual Zero Square -/
 

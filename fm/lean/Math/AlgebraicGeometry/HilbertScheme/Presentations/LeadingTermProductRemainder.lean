@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.LeadingBoundSpans
+import AlgebraicGeometry.HilbertScheme.Presentations.LeadingBoundSpans
 
 /-! # Leading Term Product Remainder -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CollarDensityMoments
-import geometry.surface_immersion.primitive.LoopDensityRelative
+import Geometry.SurfaceImmersion.Whitney.CollarDensityMoments
+import Geometry.SurfaceImmersion.Primitive.LoopDensityRelative
 
 namespace OAI
 

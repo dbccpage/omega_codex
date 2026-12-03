@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.DampedBranchingBlocks
+import MathematicalPhysics.Boltzmann.Branching.DampedBranchingBlocks
 
 namespace OAI
 

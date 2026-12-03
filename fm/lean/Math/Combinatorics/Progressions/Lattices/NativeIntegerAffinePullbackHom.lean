@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeEquivalenceTransitivity
-import combinatorics.progressions.nilpotent.NiltestAffineProjection
+import Combinatorics.Progressions.Estimates.NativeEquivalenceTransitivity
+import Combinatorics.Progressions.Nilpotent.NiltestAffineProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.MonomialMatrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.CokernelLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.MonomialMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.CokernelLocalization
 import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-! # Cokernel Relabeling -/

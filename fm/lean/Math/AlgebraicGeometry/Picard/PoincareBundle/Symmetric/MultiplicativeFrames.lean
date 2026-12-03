@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplicationIso
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesPullback
-import algebraic_geometry.picard.poincare_bundle.pulled.KernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplicationIso
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.KernelFrames
 
 /-! # Multiplicative Frames -/
 

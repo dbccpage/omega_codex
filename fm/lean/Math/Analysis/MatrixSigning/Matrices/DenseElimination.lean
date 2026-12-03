@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.DenseRatMatrix
-import analysis.matrix_signing.matrices.EliminationCompleteness
+import Analysis.MatrixSigning.Matrices.DenseRatMatrix
+import Analysis.MatrixSigning.Matrices.EliminationCompleteness
 
 namespace OAI
 

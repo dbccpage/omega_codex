@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Homology.QuasiIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.ComplexExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.ComplexExtension
 import Mathlib.Algebra.Homology.Embedding.Restriction
 
 /-! # Supported Complex Restriction -/

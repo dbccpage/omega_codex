@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineFrame
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceSymplecticAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceSymplecticAction
 
 /-! # Single Line Transition -/
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereCovectorRestriction
+import Geometry.NodalSets.Charts.SphereCovectorRestriction
 
 namespace OAI
 

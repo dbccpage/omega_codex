@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.LogPhaseMulConj
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogPhaseMulConj
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.ParameterKoszulResolution
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.ResolutionHomologyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.ParameterKoszulResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.ResolutionHomologyComparison
 
 /-! # Model Koszul Dual Comparison -/
 

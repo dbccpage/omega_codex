@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.PreparedIntegerRemainder
+import Combinatorics.Progressions.Lattices.PreparedIntegerRemainder
 
 namespace OAI
 

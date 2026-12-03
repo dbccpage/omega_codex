@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.Crossing
+import Topology.ArtinGroups.Harmonic.Crossing
 
 namespace OAI
 

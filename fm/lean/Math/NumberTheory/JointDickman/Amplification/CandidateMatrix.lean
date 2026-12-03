@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.IndependentRootMaximum
+import NumberTheory.JointDickman.Amplification.IndependentRootMaximum
 
 namespace OAI
 

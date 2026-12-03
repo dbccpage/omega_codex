@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.ProjectiveLineLaurent
-import number_theory.pi_exponent.geometry.ProjectiveLineCharts
+import NumberTheory.PiExponent.Cohomology.ProjectiveLineLaurent
+import NumberTheory.PiExponent.Geometry.ProjectiveLineCharts
 
 namespace OAI
 

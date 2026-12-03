@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ActualReflection
+import Analysis.LienardCycles.ActualReflection
 
 namespace OAI
 

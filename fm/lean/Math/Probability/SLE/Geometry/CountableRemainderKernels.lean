@@ -1,5 +1,5 @@
-import probability.sle.mass.CountableLevelKernel
-import probability.sle.geometry.RemainderKernelCancellation
+import Probability.SLE.Mass.CountableLevelKernel
+import Probability.SLE.Geometry.RemainderKernelCancellation
 
 namespace OAI
 

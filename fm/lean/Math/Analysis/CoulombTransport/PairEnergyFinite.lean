@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.ProductPlan
+import Analysis.CoulombTransport.ProductPlan
 
 namespace OAI
 

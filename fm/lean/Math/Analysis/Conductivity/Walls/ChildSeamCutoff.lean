@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.CentralSeamCutoff
+import Analysis.Conductivity.Walls.CentralSeamCutoff
 
 namespace OAI
 

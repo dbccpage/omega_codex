@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.LogHeatCalculus
+import Probability.JammingConcavity.LogHeatCalculus
 
 namespace OAI
 

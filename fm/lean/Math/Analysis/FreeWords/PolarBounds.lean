@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.Bicommutant
-import analysis.free_words.PolarGeometry
+import Analysis.FreeWords.Bicommutant
+import Analysis.FreeWords.PolarGeometry
 
 namespace OAI
 

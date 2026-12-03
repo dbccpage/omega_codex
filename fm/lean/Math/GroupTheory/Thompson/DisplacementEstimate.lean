@@ -1,4 +1,4 @@
-import group_theory.thompson.HilbertAverage
+import GroupTheory.Thompson.HilbertAverage
 import Mathlib.Tactic.Ring
 
 namespace OAI

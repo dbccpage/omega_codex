@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentineCompleteCurve
-import probability.sle.gauge.SerpentineAttachments
-import probability.sle.geometry.RoundedConnectorRegion
+import Probability.SLE.Gauge.SerpentineCompleteCurve
+import Probability.SLE.Gauge.SerpentineAttachments
+import Probability.SLE.Geometry.RoundedConnectorRegion
 
 namespace OAI
 

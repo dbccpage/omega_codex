@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_sieve.JacobiCharacter
-import number_theory.ostmann.quadratic_sieve.WeightedJacobiMoment
+import NumberTheory.Ostmann.QuadraticSieve.JacobiCharacter
+import NumberTheory.Ostmann.QuadraticSieve.WeightedJacobiMoment
 
 namespace OAI
 

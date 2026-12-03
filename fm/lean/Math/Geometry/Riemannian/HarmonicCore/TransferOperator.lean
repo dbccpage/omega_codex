@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.MeanContraction
-import geometry.riemannian.harmonic_core.BoundaryTrace
+import Geometry.Riemannian.HarmonicCore.MeanContraction
+import Geometry.Riemannian.HarmonicCore.BoundaryTrace
 
 namespace OAI
 

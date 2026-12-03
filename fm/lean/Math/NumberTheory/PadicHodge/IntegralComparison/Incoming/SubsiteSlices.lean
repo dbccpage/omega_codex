@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.incoming.Subsite
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.Subsite
 import Mathlib.CategoryTheory.Sites.Over
 
 /-! # Subsite Slices -/

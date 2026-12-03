@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.periodic.FactorKill
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FactorKill
 
 /-! # Factor Sequence -/
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.FullWordHighAlignment
-import number_theory.jacobsthal.primes.SourcePrimeProductData
+import NumberTheory.Jacobsthal.Paths.FullWordHighAlignment
+import NumberTheory.Jacobsthal.Primes.SourcePrimeProductData
 
 namespace OAI
 

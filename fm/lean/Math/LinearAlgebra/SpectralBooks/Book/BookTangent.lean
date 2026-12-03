@@ -1,5 +1,5 @@
-import geometry.hyperbolic_groups.CATZero
-import linear_algebra.spectral_books.book.BookNormal
+import Geometry.HyperbolicGroups.CATZero
+import LinearAlgebra.SpectralBooks.Book.BookNormal
 import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCorePeriodic
+import Analysis.KadisonKastler.RegularCorePeriodic
 
 namespace OAI
 

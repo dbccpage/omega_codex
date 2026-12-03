@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseGlobalSeed
-import combinatorics.edit_approximation.geometry.StateDomain
+import Combinatorics.EditApproximation.Coarse.CoarseGlobalSeed
+import Combinatorics.EditApproximation.Geometry.StateDomain
 
 namespace OAI
 

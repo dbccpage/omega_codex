@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.RectifiableMass
-import geometry.cat0_fillings.currents.DisjointUnions
-import geometry.cat0_fillings.charts.OverlapSum
-import geometry.cat0_fillings.charts.ImageRestriction
+import Geometry.CAT0Fillings.Charts.RectifiableMass
+import Geometry.CAT0Fillings.Currents.DisjointUnions
+import Geometry.CAT0Fillings.Charts.OverlapSum
+import Geometry.CAT0Fillings.Charts.ImageRestriction
 
 namespace OAI
 

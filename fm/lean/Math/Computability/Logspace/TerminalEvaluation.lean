@@ -1,5 +1,5 @@
-import computability.logspace.EstimatorMachine
-import computability.logspace.TransitionEvaluation
+import Computability.Logspace.EstimatorMachine
+import Computability.Logspace.TransitionEvaluation
 
 namespace OAI
 

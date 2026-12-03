@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Local
+import Computability.IntegerMultiplication.Net.Local
 
 namespace OAI
 namespace Computability

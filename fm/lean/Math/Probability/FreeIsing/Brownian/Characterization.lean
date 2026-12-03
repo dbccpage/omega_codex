@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.Characteristic
+import Probability.FreeIsing.Conditioning.Characteristic
 
 namespace OAI
 

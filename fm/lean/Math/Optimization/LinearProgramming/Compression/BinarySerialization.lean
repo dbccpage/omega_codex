@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.BinaryDivisionBlock
+import Optimization.LinearProgramming.Compression.BinaryDivisionBlock
 
 /-! Composable serialization of constructed integer scalars into ordinary, separately
 addressable, least-significant-bit-first RAM cells. -/

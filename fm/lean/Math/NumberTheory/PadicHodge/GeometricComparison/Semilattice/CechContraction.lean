@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
-import algebraic_geometry.crystalline.cohomology.HomotopyOppositeUnop
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
+import AlgebraicGeometry.Crystalline.Cohomology.HomotopyOppositeUnop
 import Mathlib.AlgebraicTopology.ExtraDegeneracy
 import Mathlib.CategoryTheory.Limits.Preorder
 

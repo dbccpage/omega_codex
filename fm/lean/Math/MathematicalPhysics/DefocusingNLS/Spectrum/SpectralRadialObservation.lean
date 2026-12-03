@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialVolumeCompact
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCoreSpace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialVolumeCompact
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCoreSpace
 
 namespace OAI
 

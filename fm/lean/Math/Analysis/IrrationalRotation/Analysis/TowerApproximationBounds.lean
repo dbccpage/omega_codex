@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.SeparatingVectorStrongConvergence
-import analysis.irrational_rotation.rotation.ProjectionDiagonal
+import Analysis.IrrationalRotation.Analysis.SeparatingVectorStrongConvergence
+import Analysis.IrrationalRotation.Rotation.ProjectionDiagonal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalControllerFormula
+import Computability.VPVNP.PairTraversalControllerFormula
 
 /-!
 # Native dispatcher for traversal table construction

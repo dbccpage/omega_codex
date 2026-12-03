@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.DyadicTiers
-import combinatorics.uniform_k_server.PilotTemplates
-import combinatorics.uniform_k_server.FlowAuxiliary
+import Combinatorics.UniformKServer.DyadicTiers
+import Combinatorics.UniformKServer.PilotTemplates
+import Combinatorics.UniformKServer.FlowAuxiliary
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.SpecifiedFailures
-import probability.critical_percolation.product_measure.ContourProbability
+import Probability.CriticalPercolation.Criticality.SpecifiedFailures
+import Probability.CriticalPercolation.ProductMeasure.ContourProbability
 
 namespace OAI
 

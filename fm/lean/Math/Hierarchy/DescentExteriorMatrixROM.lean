@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorMatrixUpdate
+import Hierarchy.DescentExteriorMatrixUpdate
 
 namespace OAI
 /-! # Printing the shared matrix-composition advice into the common input image -/

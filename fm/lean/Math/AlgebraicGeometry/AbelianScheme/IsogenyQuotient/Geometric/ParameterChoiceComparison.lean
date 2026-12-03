@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.SubgroupChoice
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.ChoicesFromTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.SubgroupChoice
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.ChoicesFromTorsion
 
 /-! # Parameter Choice Comparison -/
 

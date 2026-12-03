@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.KernelIndependence
+import Combinatorics.SecondNeighborhood.KernelIndependence
 import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

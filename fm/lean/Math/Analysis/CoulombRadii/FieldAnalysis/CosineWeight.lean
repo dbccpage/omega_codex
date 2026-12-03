@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.OrbitalHilbertBasis
+import Analysis.CoulombRadii.FormDomain.OrbitalHilbertBasis
 
 namespace OAI
 

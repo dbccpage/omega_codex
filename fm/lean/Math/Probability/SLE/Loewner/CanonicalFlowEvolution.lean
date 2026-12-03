@@ -1,5 +1,5 @@
-import probability.sle.loewner.CanonicalSurvival
-import probability.sle.angle.TargetFlowEvolution
+import Probability.SLE.Loewner.CanonicalSurvival
+import Probability.SLE.Angle.TargetFlowEvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Chebyshev
-import number_theory.ostmann.quadratic.QuadraticSmallMomentTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallMomentTransform
 
 namespace OAI
 

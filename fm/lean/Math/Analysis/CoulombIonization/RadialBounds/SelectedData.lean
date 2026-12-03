@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.SelectionBudget
-import analysis.coulomb_ionization.thomas_fermi.AnnularTFAndCap
+import Analysis.CoulombIonization.RadialBounds.SelectionBudget
+import Analysis.CoulombIonization.ThomasFermi.AnnularTFAndCap
 
 namespace OAI
 

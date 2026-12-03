@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.ext.ExtKunnethClass
-import algebra.auslander_reiten.tensor.ExternalTensorHomCubic
-import algebra.auslander_reiten.tensor.ExternalTensorAugmentation
-import algebra.auslander_reiten.resolutions.ResolutionExtIdentity
+import Algebra.AuslanderReiten.Ext.ExtKunnethClass
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomCubic
+import Algebra.AuslanderReiten.Tensor.ExternalTensorAugmentation
+import Algebra.AuslanderReiten.Resolutions.ResolutionExtIdentity
 
 namespace OAI
 

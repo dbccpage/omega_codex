@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicContinuousRepresentative
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Harmonic.HarmonicContinuousRepresentative
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

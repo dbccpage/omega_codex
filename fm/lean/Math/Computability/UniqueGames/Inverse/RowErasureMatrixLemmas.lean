@@ -1,6 +1,6 @@
-import computability.unique_games.inverse.RowErasureLemmas
-import computability.unique_games.inverse.RowErasureTail
-import computability.unique_games.inverse.ShortcodeInterfaceLemmas
+import Computability.UniqueGames.Inverse.RowErasureLemmas
+import Computability.UniqueGames.Inverse.RowErasureTail
+import Computability.UniqueGames.Inverse.ShortcodeInterfaceLemmas
 
 namespace OAI
 

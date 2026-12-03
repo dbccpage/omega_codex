@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.PressureWeak
-import analysis.coulomb_ionization.field_analysis.PhysicalGridMeasurable
+import Analysis.CoulombIonization.FieldAnalysis.PressureWeak
+import Analysis.CoulombIonization.FieldAnalysis.PhysicalGridMeasurable
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.UniformFlatCap
-import analysis.affine_bernstein.FlatProductCoordinates
+import Analysis.AffineBernstein.UniformFlatCap
+import Analysis.AffineBernstein.FlatProductCoordinates
 
 namespace OAI
 

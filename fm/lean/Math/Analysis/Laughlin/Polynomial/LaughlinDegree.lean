@@ -2,7 +2,7 @@ import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.Data.Fintype.Prod
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Tactic.Linarith
-import analysis.laughlin.polynomial.BracketProductDivisibility
+import Analysis.Laughlin.Polynomial.BracketProductDivisibility
 
 namespace OAI
 

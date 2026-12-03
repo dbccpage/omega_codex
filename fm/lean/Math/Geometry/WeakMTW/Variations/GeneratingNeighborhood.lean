@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.ShortStates
-import geometry.weak_mtw.variations.GeneratingActionBound
+import Geometry.WeakMTW.Geodesics.ShortStates
+import Geometry.WeakMTW.Variations.GeneratingActionBound
 
 namespace OAI
 

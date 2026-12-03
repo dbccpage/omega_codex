@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
 import Mathlib.LinearAlgebra.Matrix.PosDef
-import analysis.mutually_unbiased.mixed_moments.MixedLabelEmbedding
-import analysis.mutually_unbiased.mixed_moments.MixedShifts
+import Analysis.MutuallyUnbiased.MixedMoments.MixedLabelEmbedding
+import Analysis.MutuallyUnbiased.MixedMoments.MixedShifts
 
 namespace OAI
 

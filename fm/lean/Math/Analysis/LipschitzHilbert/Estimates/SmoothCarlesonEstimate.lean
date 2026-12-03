@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteSmoothProduct
+import Analysis.LipschitzHilbert.Estimates.FiniteSmoothProduct
 
 namespace OAI
 

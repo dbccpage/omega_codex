@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeQueryProduct
+import LinearAlgebra.FiniteFourier.PrimeQueryProduct
 
 /-! # Fourier inversion of an individual query power
 

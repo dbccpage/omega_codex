@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactPhaseChange
-import representation_theory.theta.kernel.IntrinsicCompactProjector
-import representation_theory.theta.kernel.IntrinsicParameterLinear
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactPhaseChange
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactProjector
+import RepresentationTheory.Theta.Kernel.IntrinsicParameterLinear
 
 /-! # Intrinsic Compact Action Parameter -/
 

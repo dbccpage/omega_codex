@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.Cech
+import AlgebraicGeometry.RelativeTriviality.Cech
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.ActualRuledTwist
-import geometry.surface_immersion.primitive.LocalizedTwistAngle
-import geometry.surface_immersion.geometry.TwistedAxisDerivative
+import Geometry.SurfaceImmersion.Whitney.ActualRuledTwist
+import Geometry.SurfaceImmersion.Primitive.LocalizedTwistAngle
+import Geometry.SurfaceImmersion.Geometry.TwistedAxisDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedPolynomialSectionMap
-import algebraic_geometry.hilbert_scheme.presentations.uniform.ProjectiveAugmentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedPolynomialSectionMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.ProjectiveAugmentation
 
 /-! # Polynomial Twisting Sections -/
 

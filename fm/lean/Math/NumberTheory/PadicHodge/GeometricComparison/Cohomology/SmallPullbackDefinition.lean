@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CanonicalSmallPullback
-import algebraic_geometry.crystalline.cohomology.GoodReductionOperators
+import NumberTheory.PadicHodge.GeometricComparison.CanonicalSmallPullback
+import AlgebraicGeometry.Crystalline.Cohomology.GoodReductionOperators
 
 /-! # Small Pullback Definition -/
 

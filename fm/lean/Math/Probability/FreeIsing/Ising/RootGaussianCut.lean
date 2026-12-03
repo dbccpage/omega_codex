@@ -1,5 +1,5 @@
-import probability.free_ising.critical.CanonicalResponse
-import probability.free_ising.ising.RootWeightedCut
+import Probability.FreeIsing.Critical.CanonicalResponse
+import Probability.FreeIsing.Ising.RootWeightedCut
 
 namespace OAI
 

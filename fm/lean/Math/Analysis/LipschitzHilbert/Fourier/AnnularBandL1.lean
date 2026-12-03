@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.AnnularFrequencyEnvelope
+import Analysis.LipschitzHilbert.Fourier.AnnularFrequencyEnvelope
 
 namespace OAI
 

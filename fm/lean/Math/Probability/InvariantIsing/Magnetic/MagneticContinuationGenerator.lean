@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticGaussianCovariance
-import probability.invariant_ising.fields.FieldSpinLinear
+import Probability.InvariantIsing.Magnetic.MagneticGaussianCovariance
+import Probability.InvariantIsing.Fields.FieldSpinLinear
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.Anisotropy
-import algebraic_geometry.abelian_moduli.reference_family.principal.RationalCongruence
-import algebraic_geometry.abelian_moduli.reference_family.principal.OrbitRealization
-import number_theory.arithmetic_groups.lattices.AnisotropicCompactness
-import geometry.complex_ball.QuotientCompact
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.Anisotropy
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.RationalCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.OrbitRealization
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicCompactness
+import Geometry.ComplexBall.QuotientCompact
 
 /-! # Quotient Compact -/
 

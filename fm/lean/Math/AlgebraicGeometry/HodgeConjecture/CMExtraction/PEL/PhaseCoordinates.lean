@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PrincipalOpen
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientVectorCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.LinearActionMatrices
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PrincipalOpen
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientVectorCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LinearActionMatrices
 
 /-! # Phase Coordinates -/
 

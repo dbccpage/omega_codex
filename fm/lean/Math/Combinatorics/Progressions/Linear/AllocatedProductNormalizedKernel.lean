@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProductSeparatedRawData
+import Combinatorics.Progressions.Estimates.AllocatedProductSeparatedRawData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
-import algebraic_geometry.hilbert_scheme.presentations.QuotientRankBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.QuotientRankBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Flat Fiber Polynomial Specialization -/
 

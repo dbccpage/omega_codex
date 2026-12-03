@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceTransversePacketEnergy
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeMaximal
+import Analysis.LipschitzHilbert.Geometry.SourceTransversePacketEnergy
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeMaximal
 
 namespace OAI
 

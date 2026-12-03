@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserJacobian
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserJacobian
 import Mathlib.MeasureTheory.Function.Jacobian
 
 namespace OAI

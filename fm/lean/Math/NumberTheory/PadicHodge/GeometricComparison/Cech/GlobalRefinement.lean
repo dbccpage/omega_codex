@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cech.FamilyCoefficientNaturality
-import number_theory.padic_hodge.geometric_comparison.cech.Refinement
-import algebraic_geometry.crystalline.cohomology.cech.GlobalSectionsIso
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.Cech.FamilyCoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.Refinement
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.GlobalSectionsIso
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Global Refinement -/
 

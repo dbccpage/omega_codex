@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialProfileProduct
+import MeasureTheory.Falconer.Radial.RadialProfileProduct
 
 namespace OAI
 

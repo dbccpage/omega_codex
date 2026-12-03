@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineBinaryInputReduction
+import Computability.MaxCut.Machines.MachineBinaryInputReduction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.PhysicalCRT
-import number_theory.dirichlet_l.cubic_sieve.Gauss
-import number_theory.dirichlet_l.detector.PairPhase
+import NumberTheory.DirichletL.Detector.PhysicalCRT
+import NumberTheory.DirichletL.CubicSieve.Gauss
+import NumberTheory.DirichletL.Detector.PairPhase
 
 namespace OAI
 

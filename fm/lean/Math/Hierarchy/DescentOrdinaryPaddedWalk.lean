@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentHaloPackedGather
 
 namespace OAI
 /-! Four steps in the previous rack directory keep an unoccupied padding component isolated. -/

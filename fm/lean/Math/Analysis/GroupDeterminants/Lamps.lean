@@ -1,4 +1,4 @@
-import analysis.group_determinants.ProductSupport
+import Analysis.GroupDeterminants.ProductSupport
 
 namespace OAI
 

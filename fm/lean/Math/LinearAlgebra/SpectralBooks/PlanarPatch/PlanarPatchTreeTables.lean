@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPruneAlgebra
-import linear_algebra.spectral_books.planar_patch.PlanarPatchTriangleTable
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneAlgebra
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangleTable
 import Mathlib.Data.Fintype.EquivFin
 
 /-! # Pairing the state channels of a triangulated patch -/

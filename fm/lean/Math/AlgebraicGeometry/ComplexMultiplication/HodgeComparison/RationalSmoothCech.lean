@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalSmoothCochains
-import algebraic_topology.cohomology.singular.SmoothCechDoubleComplex
-import algebraic_geometry.divisor_class.chern.rational.CechComparison
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalSmoothCochains
+import AlgebraicTopology.Cohomology.Singular.SmoothCechDoubleComplex
+import AlgebraicGeometry.DivisorClass.Chern.Rational.CechComparison
 
 /-! # Rational Smooth Cech -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationChartPoint
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.AffineCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ValuationPolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationChartPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.AffineCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ValuationPolynomialFamily
 
 /-! # Valuation Parameter Family -/
 

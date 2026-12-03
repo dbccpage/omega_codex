@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ProtectedBinaryWord
+import LinearAlgebra.FiniteFourier.ProtectedBinaryWord
 
 /-! # A three-Hadamard word over the protected binary coefficient ring -/
 

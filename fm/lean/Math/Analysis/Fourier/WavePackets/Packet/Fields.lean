@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.packet.BaseData
+import Analysis.Fourier.WavePackets.Packet.BaseData
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

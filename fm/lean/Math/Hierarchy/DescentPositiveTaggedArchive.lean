@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredArchiveReturn
-import hierarchy.DescentRegisteredCutArchiveTags
+import Hierarchy.DescentRegisteredArchiveReturn
+import Hierarchy.DescentRegisteredCutArchiveTags
 
 namespace OAI
 /-! # The complete operand archive and the tag of every padded cell along one accepted run -/

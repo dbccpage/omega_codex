@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryCharacters
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryCharacters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterSheaf
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Annihilator Sheaf -/

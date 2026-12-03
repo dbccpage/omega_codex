@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CanonicalSiteBlocks
+import Combinatorics.Progressions.Estimates.CanonicalSiteBlocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorSuccessorFiles
+import ThreeFlat.Diagonal.CompressorSuccessorFiles
 
 namespace OAI
 /-! # Physical values of the installed three file writers under their actual resident input -/

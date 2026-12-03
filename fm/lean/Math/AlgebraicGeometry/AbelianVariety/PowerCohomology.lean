@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.DeRham
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
+import AlgebraicGeometry.AbelianVariety.DeRham
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
 
 /-! # Power Cohomology -/
 

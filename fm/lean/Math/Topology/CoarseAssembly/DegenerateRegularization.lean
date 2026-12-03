@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RegularizedCycle
+import Topology.CoarseAssembly.RegularizedCycle
 
 namespace OAI
 

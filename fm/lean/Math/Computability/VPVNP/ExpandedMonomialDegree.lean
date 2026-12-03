@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionDegreeCoverage
+import Computability.VPVNP.CompressionDegreeCoverage
 
 /-!
 # Degrees of paths in an expanded network contraction

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CorrectedIntrinsicAgreement
-import algebraic_geometry.abelian_moduli.reference_family.family.CoverIsomorphismGluing
-import algebraic_geometry.abelian_moduli.reference_family.fixed.ProductFunctor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CorrectedIntrinsicAgreement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CoverIsomorphismGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Fixed.ProductFunctor
 
 /-! # Corrected Cover Data -/
 

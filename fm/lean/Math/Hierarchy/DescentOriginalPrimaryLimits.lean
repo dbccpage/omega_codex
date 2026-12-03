@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRetainedOperandBounds
-import hierarchy.DescentRegisteredPrimarySigned
+import Hierarchy.DescentNamedRetainedOperandBounds
+import Hierarchy.DescentRegisteredPrimarySigned
 
 namespace OAI
 /-! Sizes of the retained operand rectangles, serials, and signed digits in the original reset. -/

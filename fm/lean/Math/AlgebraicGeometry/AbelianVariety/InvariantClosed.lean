@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.PullbackLaws
-import analysis.differential_forms.manifold.TangentCoordinates
+import Analysis.DifferentialForms.Manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.TangentCoordinates
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 

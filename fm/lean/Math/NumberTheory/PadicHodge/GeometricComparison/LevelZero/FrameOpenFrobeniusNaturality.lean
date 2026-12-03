@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameOpenFrobeniusCombined
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrobeniusFrameComplex
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctorChange
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameFrobeniusSheaf
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjective
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameOpenFrobeniusCombined
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrobeniusFrameComplex
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctorChange
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameFrobeniusSheaf
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjective
 
 /-! # Frame Open Frobenius Naturality -/
 

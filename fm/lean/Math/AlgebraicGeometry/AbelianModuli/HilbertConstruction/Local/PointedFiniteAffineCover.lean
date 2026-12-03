@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.LocalCoefficientFrameNeighborhood
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalCoefficientFrameNeighborhood
 import Mathlib.Order.ULift
 
 /-! # Pointed Finite Affine Cover -/

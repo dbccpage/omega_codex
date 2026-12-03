@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MixedPairFrozenEquivalence
+import Combinatorics.Progressions.Estimates.MixedPairFrozenEquivalence
 
 namespace OAI
 

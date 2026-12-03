@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.LocalExtraction
-import computability.degree_rigidity.effective.StageNormalization
-import computability.degree_rigidity.effective.AntichainParameters
+import Computability.DegreeRigidity.Effective.LocalExtraction
+import Computability.DegreeRigidity.Effective.StageNormalization
+import Computability.DegreeRigidity.Effective.AntichainParameters
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.BigOperators
-import combinatorics.progressions.dynamics.FinitePrimitiveCorrectionBudget
-import combinatorics.progressions.estimates.FiniteFiberRepresentatives
-import combinatorics.progressions.polynomial.PolynomialTagRestrictionBudget
-import combinatorics.progressions.sampling.FiniteNormalizedRealGridCorrection
+import Combinatorics.Progressions.Dynamics.FinitePrimitiveCorrectionBudget
+import Combinatorics.Progressions.Estimates.FiniteFiberRepresentatives
+import Combinatorics.Progressions.Polynomial.PolynomialTagRestrictionBudget
+import Combinatorics.Progressions.Sampling.FiniteNormalizedRealGridCorrection
 
 namespace OAI
 

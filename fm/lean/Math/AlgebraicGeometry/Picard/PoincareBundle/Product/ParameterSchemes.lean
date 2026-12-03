@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
-import algebraic_geometry.picard.poincare_bundle.product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
 
 /-! # Parameter Schemes -/
 

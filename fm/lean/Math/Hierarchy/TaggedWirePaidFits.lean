@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireOriginalFits
-import hierarchy.TaggedWirePaidRoleRead
-import hierarchy.ProtocolRAMCoreCatalogueSource
-import hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.TaggedWireOriginalFits
+import Hierarchy.TaggedWirePaidRoleRead
+import Hierarchy.ProtocolRAMCoreCatalogueSource
+import Hierarchy.ProtocolRAMBoughtCatalogue
 
 namespace OAI
 /-! # The native paid socket expressions fit in the actual catalogue read range -/

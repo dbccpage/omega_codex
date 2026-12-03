@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.DualAlgebra
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DualAlgebra
 import Mathlib.AlgebraicGeometry.Group.Affine
 import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 import Mathlib.Data.Int.Cast.Lemmas

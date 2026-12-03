@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.ExtensionFaces
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.ExtensionFaces
 
 /-! # Extension Differential -/
 

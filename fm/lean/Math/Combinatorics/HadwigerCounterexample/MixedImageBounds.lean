@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FrameOrbitLaws
-import combinatorics.hadwiger_counterexample.ConditionalProductLaws
+import Combinatorics.HadwigerCounterexample.FrameOrbitLaws
+import Combinatorics.HadwigerCounterexample.ConditionalProductLaws
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 namespace OAI

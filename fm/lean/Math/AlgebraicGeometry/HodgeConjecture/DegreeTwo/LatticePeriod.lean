@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PeriodSurjectivityOne
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PeriodSurjectivityOne
 import Mathlib.Algebra.Module.LinearMap.Rat
 import Mathlib.LinearAlgebra.Dual.Defs
 

@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.AntecedentCountLemmas
-import computability.unique_games.analysis.SubspaceCountingLemmas
+import Computability.UniqueGames.Analysis.AntecedentCountLemmas
+import Computability.UniqueGames.Analysis.SubspaceCountingLemmas
 
 namespace OAI
 

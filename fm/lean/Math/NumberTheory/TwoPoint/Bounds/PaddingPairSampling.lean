@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingSelectionLaw
+import NumberTheory.TwoPoint.Bounds.PaddingSelectionLaw
 
 namespace OAI
 

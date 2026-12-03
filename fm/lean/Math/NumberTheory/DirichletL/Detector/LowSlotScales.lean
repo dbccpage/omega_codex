@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowSourceScales
+import NumberTheory.DirichletL.Detector.LowSourceScales
 
 namespace OAI
 

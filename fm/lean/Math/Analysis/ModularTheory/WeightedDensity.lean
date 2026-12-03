@@ -1,5 +1,5 @@
-import analysis.modular_theory.WeightMonomials
-import analysis.modular_theory.WeightFaithful
+import Analysis.ModularTheory.WeightMonomials
+import Analysis.ModularTheory.WeightFaithful
 
 namespace OAI
 

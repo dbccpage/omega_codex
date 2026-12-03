@@ -1,4 +1,4 @@
-import analysis.markov_type.RenormingBasic
+import Analysis.MarkovType.RenormingBasic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Module

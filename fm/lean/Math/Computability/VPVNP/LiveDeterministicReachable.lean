@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderUnique
+import Computability.VPVNP.LiveHeaderUnique
 
 /-!
 # Address preservation on every continuing native history

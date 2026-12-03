@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchedInput
-import hierarchy.DescentPackedMatchingTable
+import Hierarchy.DescentPackedMatchedInput
+import Hierarchy.DescentPackedMatchingTable
 import Mathlib.Data.Nat.Log
 
 namespace OAI

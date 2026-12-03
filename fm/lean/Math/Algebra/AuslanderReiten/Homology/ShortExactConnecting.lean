@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.ShortExactConeRaw
-import algebra.auslander_reiten.stable.RawSourceStable
-import algebra.auslander_reiten.hom_complex.FullHomShiftedHomotopy
+import Algebra.AuslanderReiten.Cones.ShortExactConeRaw
+import Algebra.AuslanderReiten.Stable.RawSourceStable
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedHomotopy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.InfinitesimalCoordinates
-import algebraic_geometry.divisors.line_bundles.DifferentialCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.InfinitesimalCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.DifferentialCoordinates
 import Mathlib.RingTheory.MvPolynomial.Ideal
 
 /-! # Coordinate Power Contraction -/

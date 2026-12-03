@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.machines.ListFilter
-import computability.vertex_cover.machines.GraphDescriptor
-import computability.vertex_cover.machines.NumberedGraph
+import Computability.VertexCover.Machines.ListFilter
+import Computability.VertexCover.Machines.GraphDescriptor
+import Computability.VertexCover.Machines.NumberedGraph
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalCubeMeanPlan
-import computability.border_vnp.FiniteDiagonalCubeRawGrid
-import computability.border_vnp.DiagonalPhysicalMeanOwner
+import Computability.BorderVNP.FiniteDiagonalCubeMeanPlan
+import Computability.BorderVNP.FiniteDiagonalCubeRawGrid
+import Computability.BorderVNP.DiagonalPhysicalMeanOwner
 
 /-! # Ownership of the finite-field terms on the true public mean-label placement -/
 

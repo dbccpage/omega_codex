@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionStableCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.IdealClosedFamilies
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.HomogeneousFamilyConstruction
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.AffineCoordinateLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionStableCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.IdealClosedFamilies
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.HomogeneousFamilyConstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.AffineCoordinateLift
 
 /-! # Saturated Ideal Coordinate Lift -/
 

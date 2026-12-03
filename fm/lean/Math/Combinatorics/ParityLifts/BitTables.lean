@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.TableGraphs
+import Combinatorics.ParityLifts.TableGraphs
 
 namespace OAI
 

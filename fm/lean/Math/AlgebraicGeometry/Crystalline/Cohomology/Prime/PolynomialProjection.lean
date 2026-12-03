@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.prime.PolynomialContraction
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.PolynomialContraction
 
 /-! # Polynomial Projection -/
 

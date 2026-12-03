@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.ProjectiveAffineNeighborhoods
-import algebraic_geometry.pel_moduli.integral_model.affine.PolarizationEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ProjectiveAffineNeighborhoods
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.PolarizationEmbedding
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Affine Family Neighborhoods -/

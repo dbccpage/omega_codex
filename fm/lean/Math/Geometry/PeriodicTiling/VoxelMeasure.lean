@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.VoxelCubeMeasure
+import Geometry.PeriodicTiling.VoxelCubeMeasure
 import Mathlib.Topology.MetricSpace.Bounded
 
 namespace OAI

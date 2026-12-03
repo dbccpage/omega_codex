@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFullSiteRadius
-import combinatorics.progressions.linear.BufferedCoordinateProjection
+import Combinatorics.Progressions.Estimates.AllocatedFullSiteRadius
+import Combinatorics.Progressions.Linear.BufferedCoordinateProjection
 
 namespace OAI
 

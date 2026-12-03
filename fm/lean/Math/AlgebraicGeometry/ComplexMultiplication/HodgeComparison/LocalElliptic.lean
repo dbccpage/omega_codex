@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.WeakEquationLocalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferenceBounds
-import algebraic_geometry.complex_multiplication.hodge_comparison.GradientSupport
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.WeakEquationLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferenceBounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GradientSupport
 
 /-! # Local Elliptic -/
 

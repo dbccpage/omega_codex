@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.positive.BochnerPair
-import algebraic_geometry.divisor_class.chern.BochnerCutoffLowerBound
+import AlgebraicGeometry.DivisorClass.Chern.Positive.BochnerPair
+import AlgebraicGeometry.DivisorClass.Chern.BochnerCutoffLowerBound
 
 /-! # Curvature Cutoff Threshold -/
 

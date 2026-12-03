@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CocycleHaarAverage
+import GroupTheory.PolycyclicRecognition.Analysis.CocycleHaarAverage
 import Mathlib.Topology.Algebra.Support
 
 namespace OAI

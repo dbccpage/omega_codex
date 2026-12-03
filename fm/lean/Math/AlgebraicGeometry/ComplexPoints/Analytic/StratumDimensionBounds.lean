@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Stratum Dimension Bounds -/
 

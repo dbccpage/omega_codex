@@ -1,5 +1,5 @@
-import computability.integer_multiplication.port.Lag
-import computability.near_square_root.InterchangeStar
+import Computability.IntegerMultiplication.Port.Lag
+import Computability.NearSquareRoot.InterchangeStar
 
 /-!
 # Performing an aligned transvection batch using controlled shifts

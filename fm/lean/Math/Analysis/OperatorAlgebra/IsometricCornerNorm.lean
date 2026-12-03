@@ -1,4 +1,4 @@
-import analysis.operator_algebra.IsometricCornerOperators
+import Analysis.OperatorAlgebra.IsometricCornerOperators
 
 namespace OAI
 

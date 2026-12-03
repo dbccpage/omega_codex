@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.JointBooleanGoodWeight
-import combinatorics.progressions.geometry.UnitBoxInteriorCutoff
-import combinatorics.progressions.probability.SigmaProductMeasure
-import combinatorics.progressions.probability.SpatialProductDensity
+import Combinatorics.Progressions.Estimates.JointBooleanGoodWeight
+import Combinatorics.Progressions.Geometry.UnitBoxInteriorCutoff
+import Combinatorics.Progressions.Probability.SigmaProductMeasure
+import Combinatorics.Progressions.Probability.SpatialProductDensity
 
 namespace OAI
 

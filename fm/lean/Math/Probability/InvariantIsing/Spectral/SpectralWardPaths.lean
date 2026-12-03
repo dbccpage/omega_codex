@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SpectralReplicaProduct
-import probability.invariant_ising.spectral.SpectralWardLimits
-import probability.invariant_ising.arrays.ReplicaWardPaths
+import Probability.InvariantIsing.Spectral.SpectralReplicaProduct
+import Probability.InvariantIsing.Spectral.SpectralWardLimits
+import Probability.InvariantIsing.Arrays.ReplicaWardPaths
 
 namespace OAI
 

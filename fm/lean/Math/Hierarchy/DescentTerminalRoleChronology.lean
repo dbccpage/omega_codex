@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalRoleBirthWords
-import hierarchy.DescentOrdinaryPrimitiveWords
-import hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentTerminalRoleBirthWords
+import Hierarchy.DescentOrdinaryPrimitiveWords
+import Hierarchy.DescentChronologicalBundle
 
-import hierarchy.DescentOrdinarySliceChronology
+import Hierarchy.DescentOrdinarySliceChronology
 
 namespace OAI
 /-! # The original interval chronology with the terminal role issuers -/

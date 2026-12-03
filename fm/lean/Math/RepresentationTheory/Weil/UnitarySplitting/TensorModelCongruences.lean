@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.FormScaling
-import representation_theory.weil.unitary_splitting.TensorFrameCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.FormScaling
+import RepresentationTheory.Weil.UnitarySplitting.TensorFrameCoordinates
 
 /-! # Tensor Model Congruences -/
 

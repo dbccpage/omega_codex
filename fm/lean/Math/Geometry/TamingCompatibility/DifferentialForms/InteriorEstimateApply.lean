@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricSquareEstimate
-import geometry.taming_compatibility.elliptic.RawH1Bound
+import Geometry.TamingCompatibility.DifferentialForms.MetricSquareEstimate
+import Geometry.TamingCompatibility.Elliptic.RawH1Bound
 
 namespace OAI
 

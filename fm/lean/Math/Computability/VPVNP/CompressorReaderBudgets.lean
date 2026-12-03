@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorEvaluatorAdvice
-import computability.vpvnp.CompressorLabelReadback
-import computability.vpvnp.LabelEvaluatorReaderWidth
-import computability.vpvnp.MacaulayLeafBudgets
-import computability.vpvnp.JointScalarLeafResources
+import Computability.VPVNP.CompressorEvaluatorAdvice
+import Computability.VPVNP.CompressorLabelReadback
+import Computability.VPVNP.LabelEvaluatorReaderWidth
+import Computability.VPVNP.MacaulayLeafBudgets
+import Computability.VPVNP.JointScalarLeafResources
 
 /-! # Uniform raw matrix-reader budgets for the actual compressor equations
 

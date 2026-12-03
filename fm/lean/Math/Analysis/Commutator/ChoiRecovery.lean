@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ChoiFunctional
-import analysis.commutator.ChoiGNS
+import Analysis.Commutator.ChoiFunctional
+import Analysis.Commutator.ChoiGNS
 
 namespace OAI
 

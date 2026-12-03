@@ -1,5 +1,5 @@
-import three_flat.ram.TickGreedySetup
-import three_flat.ram.TickGreedySchedule
+import ThreeFlat.RAM.TickGreedySetup
+import ThreeFlat.RAM.TickGreedySchedule
 
 namespace OAI
 /-! # Fully initialized fixed-ROM greedy assignment for the history program -/

@@ -1,4 +1,4 @@
-import analysis.forest_space.Components
+import Analysis.ForestSpace.Components
 
 namespace OAI
 

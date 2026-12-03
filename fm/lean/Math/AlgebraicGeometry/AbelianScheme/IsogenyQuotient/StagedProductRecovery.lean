@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.StagedRecovery
-import algebraic_geometry.abelian_moduli.reference_family.CartesianMixedProduct
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.StagedRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianMixedProduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Staged Product Recovery -/
 

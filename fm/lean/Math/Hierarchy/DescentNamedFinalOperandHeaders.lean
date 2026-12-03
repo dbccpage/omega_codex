@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalOriginalHeaderDigits
-import hierarchy.DescentResetMountedHeader
-import hierarchy.DescentTerminalCubicRecordBits
-import hierarchy.DescentTerminalFixedSlices
-import hierarchy.DescentNamedFinalPointerArchive
+import Hierarchy.DescentTerminalOriginalHeaderDigits
+import Hierarchy.DescentResetMountedHeader
+import Hierarchy.DescentTerminalCubicRecordBits
+import Hierarchy.DescentTerminalFixedSlices
+import Hierarchy.DescentNamedFinalPointerArchive
 
 namespace OAI
 /-! # Four pointer headers in the mounted terminal date of the selected branch -/

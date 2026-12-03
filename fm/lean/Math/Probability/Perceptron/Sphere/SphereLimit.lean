@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.ShellBridge
+import Probability.Perceptron.Variational.ShellBridge
 
 namespace OAI
 

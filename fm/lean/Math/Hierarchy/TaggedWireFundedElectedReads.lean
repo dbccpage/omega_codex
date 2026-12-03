@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireElectedOperands
-import hierarchy.TaggedWireFundedEarnedAgreement
-import hierarchy.TaggedWireFundedBranchWord
-import hierarchy.TaggedWireFundedBallots
+import Hierarchy.TaggedWireElectedOperands
+import Hierarchy.TaggedWireFundedEarnedAgreement
+import Hierarchy.TaggedWireFundedBranchWord
+import Hierarchy.TaggedWireFundedBallots
 
 namespace OAI
 /-! # One reference packet gate evaluated on every genuine histogram branch -/

@@ -1,4 +1,4 @@
-import hierarchy.ProbeDensity
+import Hierarchy.ProbeDensity
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

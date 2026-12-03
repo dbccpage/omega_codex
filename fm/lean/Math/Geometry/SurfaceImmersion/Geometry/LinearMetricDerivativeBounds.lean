@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.TensorBounds
+import Geometry.Immersion.ClosedSurface.TensorBounds
 
 namespace OAI
 

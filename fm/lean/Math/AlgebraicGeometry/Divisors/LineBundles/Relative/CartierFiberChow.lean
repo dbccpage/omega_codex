@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierFiberPoint
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierFiberPoint
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
 
 /-! # Cartier Fiber Chow -/
 

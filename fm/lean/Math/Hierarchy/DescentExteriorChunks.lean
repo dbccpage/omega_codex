@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorShears
-import hierarchy.DescentGLConditional
+import Hierarchy.DescentExteriorShears
+import Hierarchy.DescentGLConditional
 
 namespace OAI
 /-! # The actual three chunk permutations of each exterior stack array -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.LevelFrameParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Data
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.LevelFrameParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Data
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Prescribed Level Ambient Parameter -/
 

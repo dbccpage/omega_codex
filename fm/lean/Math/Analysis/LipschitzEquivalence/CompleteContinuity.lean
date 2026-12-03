@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.CompactLocalization
+import Analysis.LipschitzEquivalence.CompactLocalization
 
 namespace OAI
 

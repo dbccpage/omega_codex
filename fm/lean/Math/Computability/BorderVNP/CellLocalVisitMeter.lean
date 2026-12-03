@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalSweep
-import computability.border_vnp.CellBoxResolutionMeter
+import Computability.BorderVNP.CellLocalSweep
+import Computability.BorderVNP.CellBoxResolutionMeter
 
 /-! # Preparing a resolved box with its original global ordinal -/
 

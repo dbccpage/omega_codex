@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.Hilbert
-import algebraic_geometry.pel_moduli.integral_model.EndomorphismEquationBridge
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Hilbert
+import AlgebraicGeometry.PELModuli.IntegralModel.EndomorphismEquationBridge
 
 /-! # Endomorphism Bridge -/
 

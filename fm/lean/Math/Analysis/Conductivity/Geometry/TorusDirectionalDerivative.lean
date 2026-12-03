@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.TorusDirectionalFourier
+import Analysis.Conductivity.Fourier.TorusDirectionalFourier
 
 namespace OAI
 

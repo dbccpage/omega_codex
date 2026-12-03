@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.WeightedSourceSum
-import number_theory.dirichlet_l.descent.CommonMeasure
+import NumberTheory.DirichletL.Reflection.WeightedSourceSum
+import NumberTheory.DirichletL.Descent.CommonMeasure
 
 namespace OAI
 

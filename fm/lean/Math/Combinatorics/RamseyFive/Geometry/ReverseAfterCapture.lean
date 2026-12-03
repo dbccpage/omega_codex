@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OptionComposition
-import combinatorics.ramsey_five.geometry.TwoPublicCaps
-import combinatorics.ramsey_five.entropy.TwoCapCost
+import Combinatorics.RamseyFive.Entropy.OptionComposition
+import Combinatorics.RamseyFive.Geometry.TwoPublicCaps
+import Combinatorics.RamseyFive.Entropy.TwoCapCost
 
 namespace OAI
 

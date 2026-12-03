@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SeparatedCellIntegral
+import NumberTheory.JointDickman.Amplification.SeparatedCellIntegral
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.FiniteGenerators
-import representation_theory.hecke.radial_dilation.FiniteOrderPhase
-import representation_theory.hecke.radial_dilation.RingWeyl
-import representation_theory.theta.AdelicTopology
+import RepresentationTheory.Hecke.RadialDilation.FiniteGenerators
+import RepresentationTheory.Hecke.RadialDilation.FiniteOrderPhase
+import RepresentationTheory.Hecke.RadialDilation.RingWeyl
+import RepresentationTheory.Theta.AdelicTopology
 
 /-! # Finite Fourier Vacuum -/
 

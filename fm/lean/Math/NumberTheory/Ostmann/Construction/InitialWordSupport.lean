@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialScheduleWordAmplitude
+import NumberTheory.Ostmann.Construction.InitialScheduleWordAmplitude
 
 namespace OAI
 

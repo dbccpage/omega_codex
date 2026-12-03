@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedStageUnitary
+import Computability.NearSquareRoot.SynchronizedStageUnitary
 
 /-! # Adjoint physical stage descriptors -/
 

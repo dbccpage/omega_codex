@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterTrial
+import Computability.NearSquareRoot.ScheduleInterpreterTrial
 
 /-!
 # Physical time slicing of a fixed multitape interpreter

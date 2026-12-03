@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductFieldConverse
-import analysis.irrational_rotation.product.ProductDiffuse
-import analysis.irrational_rotation.analysis.ConcretePredualModels
+import Analysis.IrrationalRotation.Product.ProductFieldConverse
+import Analysis.IrrationalRotation.Product.ProductDiffuse
+import Analysis.IrrationalRotation.Analysis.ConcretePredualModels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.CenterChartComposition
-import algebraic_geometry.resolution.blowups.boundary.CenterCoordinateCompletion
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterChartComposition
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterCoordinateCompletion
 
 /-! # Boundary Center Coordinates -/
 

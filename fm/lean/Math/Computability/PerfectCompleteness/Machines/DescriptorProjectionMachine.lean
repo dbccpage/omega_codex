@@ -1,5 +1,5 @@
-import computability.perfect_completeness.reduction.SignedCompletionSchedule
-import computability.unique_games.machines.MachineFiniteTable
+import Computability.PerfectCompleteness.Reduction.SignedCompletionSchedule
+import Computability.UniqueGames.Machines.MachineFiniteTable
 
 namespace OAI
 

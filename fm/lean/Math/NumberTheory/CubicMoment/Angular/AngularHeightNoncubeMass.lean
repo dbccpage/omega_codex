@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.HeightAveraging
-import number_theory.cubic_moment.angular.AngularPolynomialHeightCoreBlock
-import number_theory.cubic_moment.estimates.LowCoreHeightSaving
-import number_theory.cubic_moment.estimates.NoncubeCutoffMass
+import NumberTheory.CubicMoment.Estimates.HeightAveraging
+import NumberTheory.CubicMoment.Angular.AngularPolynomialHeightCoreBlock
+import NumberTheory.CubicMoment.Estimates.LowCoreHeightSaving
+import NumberTheory.CubicMoment.Estimates.NoncubeCutoffMass
 
 namespace OAI
 

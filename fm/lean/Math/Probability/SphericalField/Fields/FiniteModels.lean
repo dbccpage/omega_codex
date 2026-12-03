@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.fields.Transport
+import Probability.SphericalField.Fields.Transport
 
 namespace OAI
 

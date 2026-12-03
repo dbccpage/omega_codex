@@ -1,1 +1,1 @@
-import geometry.plane_coloring.Seven
+import Geometry.PlaneColoring.Seven

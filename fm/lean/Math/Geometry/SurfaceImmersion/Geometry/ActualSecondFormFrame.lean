@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.MetricGaussInvariance
-import geometry.surface_immersion.primitive.VelocityCoordinateData
+import Geometry.SurfaceImmersion.Geometry.MetricGaussInvariance
+import Geometry.SurfaceImmersion.Primitive.VelocityCoordinateData
 
 namespace OAI
 

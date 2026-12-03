@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedHubs
-import hierarchy.DescentMergedHub
+import Hierarchy.DescentSelectedHubs
+import Hierarchy.DescentMergedHub
 
 namespace OAI
 /-! # An original hub's actual selected star has its original full dyadic interval -/

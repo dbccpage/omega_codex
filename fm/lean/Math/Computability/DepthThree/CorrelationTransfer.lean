@@ -1,5 +1,5 @@
-import computability.depth_three.RestrictionProbability
-import computability.depth_three.RestrictionCorrelation
+import Computability.DepthThree.RestrictionProbability
+import Computability.DepthThree.RestrictionCorrelation
 import Mathlib.Tactic.Linarith
 
 namespace OAI

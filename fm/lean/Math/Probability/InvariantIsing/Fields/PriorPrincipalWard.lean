@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.PriorReplicaAverage
-import probability.invariant_ising.arrays.TensorCascadeReplicaAverage
-import probability.invariant_ising.arrays.TensorCountableWard
-import probability.invariant_ising.arrays.TensorCountableDiagonalWard
+import Probability.InvariantIsing.Fields.PriorReplicaAverage
+import Probability.InvariantIsing.Arrays.TensorCascadeReplicaAverage
+import Probability.InvariantIsing.Arrays.TensorCountableWard
+import Probability.InvariantIsing.Arrays.TensorCountableDiagonalWard
 
 namespace OAI
 

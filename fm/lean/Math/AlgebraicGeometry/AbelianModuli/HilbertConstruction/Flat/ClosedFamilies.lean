@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.IdealClosedFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.HomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.IdealClosedFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.HomogeneousCoordinates
 
 /-! # Closed Families -/
 

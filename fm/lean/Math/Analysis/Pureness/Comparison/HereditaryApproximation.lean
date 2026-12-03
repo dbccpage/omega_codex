@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.SupportApproximation
+import Analysis.Pureness.Comparison.SupportApproximation
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

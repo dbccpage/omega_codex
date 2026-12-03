@@ -1,4 +1,4 @@
-import analysis.separable_quotients.CoordinateDual
+import Analysis.SeparableQuotients.CoordinateDual
 
 namespace OAI
 

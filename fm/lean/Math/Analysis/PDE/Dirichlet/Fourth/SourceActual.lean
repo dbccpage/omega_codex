@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.fourth.SourceBound
+import Analysis.PDE.Dirichlet.Fourth.SourceBound
 
 noncomputable section
 open scoped Matrix.Norms.Elementwise

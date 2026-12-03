@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.ArchimedeanGroup
-import geometry.complex_ball.QuotientAtlas
+import RepresentationTheory.Theta.Geometric.Reference.ArchimedeanGroup
+import Geometry.ComplexBall.QuotientAtlas
 
 /-! # Arithmetic Ball -/
 

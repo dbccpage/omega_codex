@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveMellinDivisorRangesSelection
+import NumberTheory.Ostmann.QuadraticSieveMellinDivisorRangesSelection
 
 namespace OAI
 

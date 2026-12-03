@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalSewEpoch
-import computability.border_vnp.DiagonalExternalGridBlockHosts
-import computability.border_vnp.DiagonalExternalFreePhysical
-import computability.border_vnp.PackedSiteEpochs
+import Computability.BorderVNP.DiagonalExternalSewEpoch
+import Computability.BorderVNP.DiagonalExternalGridBlockHosts
+import Computability.BorderVNP.DiagonalExternalFreePhysical
+import Computability.BorderVNP.PackedSiteEpochs
 
 /-! # Exterior sewing for a physical packing factory
 

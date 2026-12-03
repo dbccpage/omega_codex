@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.InitialMatching
-import analysis.nuclear_ultrapower.DyadicGroup
+import Analysis.NuclearUltrapower.InitialMatching
+import Analysis.NuclearUltrapower.DyadicGroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PhysicalSupportedCubes
-import combinatorics.progressions.probability.CubeMixtureNativeDetection
+import Combinatorics.Progressions.Geometry.PhysicalSupportedCubes
+import Combinatorics.Progressions.Probability.CubeMixtureNativeDetection
 
 namespace OAI
 

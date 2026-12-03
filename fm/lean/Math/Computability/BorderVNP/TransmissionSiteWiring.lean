@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionSiteLiteral
+import Computability.BorderVNP.TransmissionSiteLiteral
 
 /-! # The signed contraction for the real team processor's instruction table -/
 

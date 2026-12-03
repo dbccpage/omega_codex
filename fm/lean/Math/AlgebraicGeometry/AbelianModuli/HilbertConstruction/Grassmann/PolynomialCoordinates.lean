@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.Charts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.Charts
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.Algebra.MvPolynomial.Eval
 

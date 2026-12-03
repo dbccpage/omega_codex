@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.DiscApproximation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DiscApproximation
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 /-! # Derivative Approximation -/

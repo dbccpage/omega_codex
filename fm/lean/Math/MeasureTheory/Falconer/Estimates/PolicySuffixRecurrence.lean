@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.PolicyPositiveBand
-import measure_theory.falconer.recursion.PolicyBranchCoefficients
+import MeasureTheory.Falconer.Shells.PolicyPositiveBand
+import MeasureTheory.Falconer.Recursion.PolicyBranchCoefficients
 
 namespace OAI
 

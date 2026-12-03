@@ -1,4 +1,4 @@
-import geometry.kahler.BaseRootAveraging
+import Geometry.Kahler.BaseRootAveraging
 
 namespace OAI
 

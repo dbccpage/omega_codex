@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.ConcavityAcrossJoin
+import InformationTheory.BooleanNoise.ConcavityAcrossJoin
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Tactic
 

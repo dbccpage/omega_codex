@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cocycles.SparseCocycle
+import Algebra.AuslanderReiten.Cocycles.SparseCocycle
 
 namespace OAI
 

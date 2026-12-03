@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.DescentObjectIso
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.DescentObjectIso
 
 /-! # Quotient Transport -/
 

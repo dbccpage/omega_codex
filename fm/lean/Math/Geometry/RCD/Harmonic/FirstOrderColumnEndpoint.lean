@@ -1,6 +1,6 @@
-import geometry.rcd.transport.ColumnPlanGramEndpoint
-import geometry.rcd.coordinates.FirstOrderRegularFamily
-import geometry.rcd.harmonic.GramDefectLocality
+import Geometry.RCD.Transport.ColumnPlanGramEndpoint
+import Geometry.RCD.Coordinates.FirstOrderRegularFamily
+import Geometry.RCD.Harmonic.GramDefectLocality
 
 namespace OAI
 

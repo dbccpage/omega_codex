@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTimedReaderSites
-import computability.border_vnp.DiagonalEnrichedSiteWiring
+import Computability.BorderVNP.DiagonalNativeTimedReaderSites
+import Computability.BorderVNP.DiagonalEnrichedSiteWiring
 
 /-! # All live reader columns on the single sewn startup and its real clock -/
 

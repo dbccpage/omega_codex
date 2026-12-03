@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.BaseChangeFunctionSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.ClassIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.LocalEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeConstants
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.BaseChangeFunctionSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.ClassIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.LocalEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeConstants
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Normalized Line Open Descent -/

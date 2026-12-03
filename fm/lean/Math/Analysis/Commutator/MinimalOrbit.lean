@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CompactInvariant
+import Analysis.Commutator.CompactInvariant
 
 namespace OAI
 

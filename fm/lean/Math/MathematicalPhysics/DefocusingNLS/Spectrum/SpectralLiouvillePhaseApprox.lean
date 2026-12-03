@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleResidualContinuity
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSqrtApproximation
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPhaseIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleResidualContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSqrtApproximation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPhaseIntegral
 
 namespace OAI
 

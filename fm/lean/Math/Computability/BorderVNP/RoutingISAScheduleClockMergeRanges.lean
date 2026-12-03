@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAScheduleClockMergeSource
-import computability.border_vnp.RoutingISAScheduleClockMergeRanks
-import computability.border_vnp.DiagonalTallyAllocatedTaskSource
-import computability.border_vnp.DiagonalTallyAllocationRate
+import Computability.BorderVNP.RoutingISAScheduleClockMergeSource
+import Computability.BorderVNP.RoutingISAScheduleClockMergeRanks
+import Computability.BorderVNP.DiagonalTallyAllocatedTaskSource
+import Computability.BorderVNP.DiagonalTallyAllocationRate
 
 /-! # Source protection for the native supplemental patches
 

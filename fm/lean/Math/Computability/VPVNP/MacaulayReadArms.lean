@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayReadRouter
-import computability.vpvnp.MacaulayPairCall
+import Computability.VPVNP.MacaulayReadRouter
+import Computability.VPVNP.MacaulayPairCall
 
 /-! # Native exponent scans in the matrix reader
 

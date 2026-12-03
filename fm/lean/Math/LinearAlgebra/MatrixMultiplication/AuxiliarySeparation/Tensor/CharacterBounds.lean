@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Basic
-import linear_algebra.matrix_multiplication.tensor.ComplexSeparatedTensorDecomposition
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Basic
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexSeparatedTensorDecomposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.NonUnitalK1
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.NonUnitalK1
 import Mathlib.Tactic.NoncommRing
 
 namespace OAI

@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.local_algebra.AffineClosedPointLocalization
-import number_theory.pi_exponent.local_algebra.AffinePrimeDimensionBridge
-import number_theory.pi_exponent.local_algebra.CoordinateBasisSplitting
-import number_theory.pi_exponent.local_algebra.QuotientPrimeResidueBasis
+import NumberTheory.PiExponent.LocalAlgebra.AffineClosedPointLocalization
+import NumberTheory.PiExponent.LocalAlgebra.AffinePrimeDimensionBridge
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateBasisSplitting
+import NumberTheory.PiExponent.LocalAlgebra.QuotientPrimeResidueBasis
 
 namespace OAI
 

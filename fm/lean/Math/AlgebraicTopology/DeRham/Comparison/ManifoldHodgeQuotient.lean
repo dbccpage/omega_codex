@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ManifoldDolbeaultIdentities
-import algebraic_topology.de_rham.comparison.ClosedPureManifoldNumerator
-import algebraic_topology.de_rham.comparison.QuotientImage
+import AlgebraicTopology.DeRham.Comparison.ManifoldDolbeaultIdentities
+import AlgebraicTopology.DeRham.Comparison.ClosedPureManifoldNumerator
+import AlgebraicTopology.DeRham.Comparison.QuotientImage
 
 /-! # Manifold Hodge Quotient -/
 

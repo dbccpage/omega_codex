@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierFiberChowPower
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowDegreeCongr
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.IdealRestriction
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Integral
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierFiberChowPower
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowDegreeCongr
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.IdealRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Integral
 
 /-! # Chow Degree Step -/
 

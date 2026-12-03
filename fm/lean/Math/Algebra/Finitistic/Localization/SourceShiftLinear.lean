@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.SourceLinear
+import Algebra.Finitistic.Localization.SourceLinear
 
 namespace OAI
 noncomputable section

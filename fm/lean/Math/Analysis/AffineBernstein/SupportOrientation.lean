@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ActualTubeArea
+import Analysis.AffineBernstein.ActualTubeArea
 
 namespace OAI
 

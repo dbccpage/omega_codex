@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.BoundaryFlow
+import Analysis.LienardCycles.BoundaryFlow
 
 namespace OAI
 

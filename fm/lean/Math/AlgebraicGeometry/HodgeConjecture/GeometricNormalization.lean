@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.GeometricOperations
-import algebra.field_theory.ScalarDescentTrace
-import algebraic_geometry.hodge_conjecture.FourProduct
+import AlgebraicGeometry.HodgeConjecture.GeometricOperations
+import Algebra.FieldTheory.ScalarDescentTrace
+import AlgebraicGeometry.HodgeConjecture.FourProduct
 
 /-! # Geometric Normalization -/
 

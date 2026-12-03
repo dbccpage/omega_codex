@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.ReceiverWeights
+import Analysis.VlasovMaxwell.Population.ReceiverWeights
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul.FractionOrdinaryQuotient
-import number_theory.padic_hodge.integral_comparison.augmented_cech.TopClassMap
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.FractionOrdinaryQuotient
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.TopClassMap
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
 
 /-! # Ordinary Fraction -/
 

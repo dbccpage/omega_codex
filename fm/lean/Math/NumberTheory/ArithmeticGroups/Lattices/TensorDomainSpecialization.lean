@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.AlgebraicSpecialization
+import NumberTheory.ArithmeticGroups.Lattices.AlgebraicSpecialization
 
 /-! # Tensor Domain Specialization -/
 

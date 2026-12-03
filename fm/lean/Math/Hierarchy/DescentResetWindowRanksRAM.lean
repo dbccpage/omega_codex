@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedScan
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetSignedScan
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Shared tables for all reset incidence, parallel, and source-position queries -/

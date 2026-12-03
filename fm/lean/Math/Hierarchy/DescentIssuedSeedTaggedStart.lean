@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedSeedArchiveStart
-import hierarchy.DescentRegisterArchiveClaim
-import hierarchy.DescentNamedStartupArchiveTags
+import Hierarchy.DescentIssuedSeedArchiveStart
+import Hierarchy.DescentRegisterArchiveClaim
+import Hierarchy.DescentNamedStartupArchiveTags
 
 namespace OAI
 namespace Hierarchy.DescentDatedSeedStartup.Input

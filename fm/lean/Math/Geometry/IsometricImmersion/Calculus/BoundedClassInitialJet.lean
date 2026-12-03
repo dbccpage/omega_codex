@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.coordinates.BoundedPatchSlabGeometry
-import geometry.isometric_immersion.comparison.ShearFirstJetComparison
-import geometry.isometric_immersion.darboux.QReferenceInitialTolerance
+import Geometry.IsometricImmersion.Coordinates.BoundedPatchSlabGeometry
+import Geometry.IsometricImmersion.Comparison.ShearFirstJetComparison
+import Geometry.IsometricImmersion.Darboux.QReferenceInitialTolerance
 
 namespace OAI
 

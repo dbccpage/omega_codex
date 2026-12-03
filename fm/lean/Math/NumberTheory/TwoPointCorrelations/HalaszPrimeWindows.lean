@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszPrimeCounting
-import number_theory.two_point_correlations.HalaszFrequencyRows
+import NumberTheory.TwoPointCorrelations.HalaszPrimeCounting
+import NumberTheory.TwoPointCorrelations.HalaszFrequencyRows
 
 namespace OAI
 

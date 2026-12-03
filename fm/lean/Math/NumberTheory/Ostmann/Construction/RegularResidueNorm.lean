@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PageFactors
-import number_theory.ostmann.characters.AffineAction
+import NumberTheory.Ostmann.ZeroDensity.PageFactors
+import NumberTheory.Ostmann.Characters.AffineAction
 
 namespace OAI
 

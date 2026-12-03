@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFusionAtLength
-import computability.border_vnp.CrossingNormalization
-import computability.border_vnp.Rate
+import Computability.BorderVNP.CrossingFusionAtLength
+import Computability.BorderVNP.CrossingNormalization
+import Computability.BorderVNP.Rate
 
 /-! # The actual shortening argument at the quantitative rate
 

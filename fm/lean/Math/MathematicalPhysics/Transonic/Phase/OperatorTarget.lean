@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.RadialFlux
+import MathematicalPhysics.Transonic.Phase.RadialFlux
 
 namespace OAI
 

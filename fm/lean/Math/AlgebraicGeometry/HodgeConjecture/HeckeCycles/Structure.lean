@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.InputAssembly
-import number_theory.padic_hodge.FrobeniusSlope
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Definitions
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.InputAssembly
+import NumberTheory.PadicHodge.FrobeniusSlope
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Definitions
 
 /-! # Structure -/
 

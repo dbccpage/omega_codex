@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FaithfulTriangularRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.FaithfulTriangularRepresentation
 import Mathlib.LinearAlgebra.Matrix.Reindex
 
 namespace OAI

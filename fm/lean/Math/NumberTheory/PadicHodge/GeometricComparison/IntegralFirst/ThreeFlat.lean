@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ZeroForms
-import number_theory.padic_hodge.geometric_comparison.integral.TwoForms
-import number_theory.padic_hodge.geometric_comparison.ProjectiveExterior
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ZeroForms
+import NumberTheory.PadicHodge.GeometricComparison.Integral.TwoForms
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveExterior
 import Mathlib.RingTheory.Smooth.Basic
 import Mathlib.RingTheory.Flat.Stability
 import Mathlib.RingTheory.Flat.TorsionFree

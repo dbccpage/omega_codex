@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RapidMachineDecisionInput
-import mathematical_physics.rapid_forcing.Main
-import mathematical_physics.alternating_flow.Development
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicLatticeCorollaryMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RapidMachineDecisionInput
+import MathematicalPhysics.RapidForcing.Main
+import MathematicalPhysics.AlternatingFlow.Development
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicLatticeCorollaryMain
 
 namespace OAI
 

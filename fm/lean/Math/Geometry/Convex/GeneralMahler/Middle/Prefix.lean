@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.middle.Trap
-import geometry.convex.general_mahler.middle.Identity
+import Geometry.Convex.GeneralMahler.Middle.Trap
+import Geometry.Convex.GeneralMahler.Middle.Identity
 
 namespace OAI
 /-! Vertex checking via prefix integrals. -/

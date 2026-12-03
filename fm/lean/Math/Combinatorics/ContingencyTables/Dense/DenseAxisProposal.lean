@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.GridAdjacency
+import Combinatorics.ContingencyTables.Dense.GridAdjacency
 
 namespace OAI
 

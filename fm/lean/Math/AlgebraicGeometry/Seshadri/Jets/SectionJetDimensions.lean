@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionGermSystem
-import algebraic_geometry.seshadri.jets.BinaryJetDimension
+import AlgebraicGeometry.Seshadri.Divisors.SectionGermSystem
+import AlgebraicGeometry.Seshadri.Jets.BinaryJetDimension
 
 namespace OAI
 

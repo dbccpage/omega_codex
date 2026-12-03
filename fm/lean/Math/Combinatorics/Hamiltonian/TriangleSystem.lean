@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Circulation
+import Combinatorics.Hamiltonian.Circulation
 
 namespace OAI
 

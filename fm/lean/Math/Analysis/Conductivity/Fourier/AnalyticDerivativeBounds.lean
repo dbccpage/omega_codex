@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.WeakHarmonicMean
+import Analysis.Conductivity.Variational.WeakHarmonicMean
 
 namespace OAI
 

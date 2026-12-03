@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFixedPauli
-import mathematical_physics.continuum_coulomb.quantum.QuantumAlgebraicScalarProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFixedPauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAlgebraicScalarProgram
 
 namespace OAI
 

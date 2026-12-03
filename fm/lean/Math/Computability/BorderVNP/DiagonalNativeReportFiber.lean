@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReportBatchFiber
-import computability.border_vnp.DiagonalTallyReportChoiceCover
+import Computability.BorderVNP.DiagonalReportBatchFiber
+import Computability.BorderVNP.DiagonalTallyReportChoiceCover
 
 /-! # The genuine all-team report preparation fiber for fixed passing cells -/
 

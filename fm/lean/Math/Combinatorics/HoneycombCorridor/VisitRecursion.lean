@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.CollisionWeights
-import combinatorics.honeycomb_corridor.ConvexDomains
+import Combinatorics.HoneycombCorridor.CollisionWeights
+import Combinatorics.HoneycombCorridor.ConvexDomains
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineArrayEmbedding
-import probability.sle.gauge.SerpentineTerminal
+import Probability.SLE.Gauge.SerpentineArrayEmbedding
+import Probability.SLE.Gauge.SerpentineTerminal
 
 namespace OAI
 

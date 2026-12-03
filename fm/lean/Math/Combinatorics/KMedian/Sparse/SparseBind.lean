@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.RationalIntegerLaw
-import combinatorics.k_median.sparse.SparseAlgorithm
+import Combinatorics.KMedian.Compression.RationalIntegerLaw
+import Combinatorics.KMedian.Sparse.SparseAlgorithm
 
 namespace OAI
 

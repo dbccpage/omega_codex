@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.SixVariableLinearization
+import Geometry.IsometricImmersion.Darboux.SixVariableLinearization
 import Mathlib.Order.Preorder.Finite
 
 namespace OAI

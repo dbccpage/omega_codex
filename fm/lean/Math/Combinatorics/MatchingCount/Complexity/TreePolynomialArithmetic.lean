@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreePartialChoice
-import combinatorics.matching_count.complexity.TreePolynomial
+import Combinatorics.MatchingCount.Machines.TreePartialChoice
+import Combinatorics.MatchingCount.Complexity.TreePolynomial
 
 namespace OAI
 

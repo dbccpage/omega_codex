@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.partitions.ThresholdMeshRate
-import number_theory.jacobsthal.paths.WeightedIsolatedWords
-import number_theory.jacobsthal.paths.WeightedRepeatedWords
-import number_theory.jacobsthal.primes.LogarithmicPrimeLength
+import NumberTheory.Jacobsthal.Partitions.ThresholdMeshRate
+import NumberTheory.Jacobsthal.Paths.WeightedIsolatedWords
+import NumberTheory.Jacobsthal.Paths.WeightedRepeatedWords
+import NumberTheory.Jacobsthal.Primes.LogarithmicPrimeLength
 
 namespace OAI
 

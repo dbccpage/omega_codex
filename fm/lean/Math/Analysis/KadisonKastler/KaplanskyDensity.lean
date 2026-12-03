@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.KaplanskySelfAdjointBall
-import analysis.kadison_kastler.MatrixOperatorGeneration
-import analysis.kadison_kastler.BlockMatrices
+import Analysis.KadisonKastler.KaplanskySelfAdjointBall
+import Analysis.KadisonKastler.MatrixOperatorGeneration
+import Analysis.KadisonKastler.BlockMatrices
 
 namespace OAI
 

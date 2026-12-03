@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.BlowupPresentationRestriction
-import number_theory.pi_exponent.ampleness.BlowupUniversalBaseChange
-import number_theory.pi_exponent.ampleness.ReesRelativeSections
+import NumberTheory.PiExponent.Ampleness.BlowupPresentationRestriction
+import NumberTheory.PiExponent.Ampleness.BlowupUniversalBaseChange
+import NumberTheory.PiExponent.Ampleness.ReesRelativeSections
 
 namespace OAI
 

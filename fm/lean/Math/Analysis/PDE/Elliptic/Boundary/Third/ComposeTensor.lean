@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.CompositionHolder
-import analysis.pde.elliptic.boundary.third.Tensor
+import Analysis.PDE.Elliptic.Boundary.Third.CompositionHolder
+import Analysis.PDE.Elliptic.Boundary.Third.Tensor
 
 /-! The complete third tensor, with a quantitative Hölder norm, under a
 fixed nonlinear boundary chart. -/

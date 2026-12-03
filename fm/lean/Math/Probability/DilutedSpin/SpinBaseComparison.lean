@@ -1,6 +1,6 @@
-import probability.diluted_spin.CountedSteps
-import probability.diluted_spin.GeneralRootArrayLaw
-import probability.diluted_spin.PhysicalAverages
+import Probability.DilutedSpin.CountedSteps
+import Probability.DilutedSpin.GeneralRootArrayLaw
+import Probability.DilutedSpin.PhysicalAverages
 
 namespace OAI
 

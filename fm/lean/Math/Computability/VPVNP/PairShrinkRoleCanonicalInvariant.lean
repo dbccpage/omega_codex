@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleSiteOrigins
-import computability.vpvnp.PairShrinkSiteActions
+import Computability.VPVNP.PairShrinkRoleSiteOrigins
+import Computability.VPVNP.PairShrinkSiteActions
 
 /-!
 # The scratch invariant of the canonical shrinking map loop

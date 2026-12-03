@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.puncture.ScalarJensen
+import Combinatorics.PolynomialVacuum.Puncture.ScalarJensen
 
 namespace OAI
 

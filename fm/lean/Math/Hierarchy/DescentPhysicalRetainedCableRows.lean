@@ -1,5 +1,5 @@
-import hierarchy.DescentResetConvertedOld
-import hierarchy.DescentRetainedOperandDateTables
+import Hierarchy.DescentResetConvertedOld
+import Hierarchy.DescentRetainedOperandDateTables
 
 namespace OAI
 /-! Native donor and signed operands of the retained lookup on the reset's completed setup memory. -/

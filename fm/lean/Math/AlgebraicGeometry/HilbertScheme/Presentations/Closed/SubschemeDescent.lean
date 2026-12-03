@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.CoverGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.CoverGluing
 
 /-! # Subscheme Descent -/
 

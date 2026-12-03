@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.TargetStableCoordinates
-import algebra.auslander_reiten.complete.TateKoszul
+import Algebra.AuslanderReiten.Stable.TargetStableCoordinates
+import Algebra.AuslanderReiten.Complete.TateKoszul
 
 namespace OAI
 

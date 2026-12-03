@@ -1,7 +1,7 @@
-import number_theory.two_point.fourier.MajorArcPerturbedGlobal
-import number_theory.two_point.fourier.MajorArcBandAvoidance
-import number_theory.two_point.short_intervals.MRTCorrectionParameters
-import number_theory.two_point.short_intervals.MRTCorrectionArcScale
+import NumberTheory.TwoPoint.Fourier.MajorArcPerturbedGlobal
+import NumberTheory.TwoPoint.Fourier.MajorArcBandAvoidance
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionArcScale
 
 namespace OAI
 

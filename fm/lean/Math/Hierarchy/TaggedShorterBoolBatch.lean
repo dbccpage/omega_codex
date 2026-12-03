@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceLocalNetwork
-import three_flat.diagonal.TraceBoolNet
+import ThreeFlat.Diagonal.TraceLocalNetwork
+import ThreeFlat.Diagonal.TraceBoolNet
 
 namespace OAI
 /-! # One trivalent transcript for all bits of a word instruction -/

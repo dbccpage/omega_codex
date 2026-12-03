@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalSchwartzKernel
-import analysis.riesz_rectifiability.kernel.LocalSchwartzSecondDifference
+import Analysis.RieszRectifiability.Rigidity.FractionalSchwartzKernel
+import Analysis.RieszRectifiability.Kernel.LocalSchwartzSecondDifference
 
 namespace OAI
 

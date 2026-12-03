@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.analytic.CoordinateJets
+import AlgebraicGeometry.Seshadri.Analytic.CoordinateJets
 
 namespace OAI
 

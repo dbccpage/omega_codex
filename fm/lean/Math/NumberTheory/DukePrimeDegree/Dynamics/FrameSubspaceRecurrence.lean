@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.FullFrameMinors
+import NumberTheory.DukePrimeDegree.Geometry.FullFrameMinors
 
 namespace OAI
 

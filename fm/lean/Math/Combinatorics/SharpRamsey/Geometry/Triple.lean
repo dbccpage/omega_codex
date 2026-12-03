@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.ScaledTangentDot
+import Combinatorics.SharpRamsey.Geometry.ScaledTangentDot
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.c_star_algebras.StarTerms
-import analysis.jiang_su.tensor_products.StarHomClosureExtension
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CStarAlgebras.StarTerms
+import Analysis.JiangSu.TensorProducts.StarHomClosureExtension
 
 namespace OAI
 

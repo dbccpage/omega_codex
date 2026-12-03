@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.NormalizedFramedAxis
-import geometry.surface_immersion.whitney.FramedCrosscapDefect
+import Geometry.SurfaceImmersion.Whitney.NormalizedFramedAxis
+import Geometry.SurfaceImmersion.Whitney.FramedCrosscapDefect
 
 namespace OAI
 

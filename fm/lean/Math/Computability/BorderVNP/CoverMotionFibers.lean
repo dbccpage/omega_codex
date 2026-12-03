@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverMotionTable
+import Computability.BorderVNP.CoverMotionTable
 
 /-!
 # Bounded preimages of a finite-tile placement

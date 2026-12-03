@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SlotColorTrace
+import MathematicalPhysics.Heisenberg.SlotColorTrace
 
 namespace OAI
 

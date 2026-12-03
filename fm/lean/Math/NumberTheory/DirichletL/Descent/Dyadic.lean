@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Reconstruction
-import number_theory.dirichlet_l.descent.SieveComposition
+import NumberTheory.DirichletL.Descent.Reconstruction
+import NumberTheory.DirichletL.Descent.SieveComposition
 
 namespace OAI
 

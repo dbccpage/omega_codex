@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.BatchedGram
-import linear_algebra.finite_fourier.PhaseSublevels
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.SpectralDiagonal
+import LinearAlgebra.FiniteFourier.BatchedGram
+import LinearAlgebra.FiniteFourier.PhaseSublevels
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
 
 /-! # Spectral tests on the doubled list
 

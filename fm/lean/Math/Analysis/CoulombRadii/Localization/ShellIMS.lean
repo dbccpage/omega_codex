@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RawObservable
-import analysis.coulomb_radii.screening.CountMoments
-import analysis.coulomb_radii.variational.PhysicalBridge
-import analysis.coulomb_radii.field_analysis.PoissonInterior
+import Analysis.CoulombRadii.FieldAnalysis.RawObservable
+import Analysis.CoulombRadii.Screening.CountMoments
+import Analysis.CoulombRadii.Variational.PhysicalBridge
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
 
 namespace OAI
 

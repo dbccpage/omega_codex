@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialShearParameterBudget
-import combinatorics.progressions.probability.RecoveredChartMassLogBounds
+import Combinatorics.Progressions.Polynomial.PolynomialShearParameterBudget
+import Combinatorics.Progressions.Probability.RecoveredChartMassLogBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedExternalCandidateSpatialNativeLongCommonFactors
-import combinatorics.progressions.geometry.AllocatedExternalLocalCandidateOptionQuotientChart
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeLongCommonFactors
+import Combinatorics.Progressions.Geometry.AllocatedExternalLocalCandidateOptionQuotientChart
 
 namespace OAI
 

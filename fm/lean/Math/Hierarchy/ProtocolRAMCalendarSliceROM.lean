@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFeed
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMFeed
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Finite public address extent for the deterministic reserve-slice table -/

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerPairRecursion
-import combinatorics.contingency_tables.transport.SignedTransport
+import Combinatorics.ContingencyTables.Transport.IntegerPairRecursion
+import Combinatorics.ContingencyTables.Transport.SignedTransport
 
 namespace OAI
 

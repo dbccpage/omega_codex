@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
 
 namespace OAI
 

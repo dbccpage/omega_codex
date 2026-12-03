@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorTensorPressure
-import probability.invariant_ising.arrays.TensorObjectiveContinuity
+import Probability.InvariantIsing.Fields.PriorTensorPressure
+import Probability.InvariantIsing.Arrays.TensorObjectiveContinuity
 
 namespace OAI
 

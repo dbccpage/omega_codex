@@ -1,7 +1,7 @@
-import three_flat.diagonal.ApproximatePort
-import three_flat.diagonal.BoundaryPaths
-import three_flat.diagonal.BoundaryWire
-import three_flat.diagonal.GuardedNetwork
+import ThreeFlat.Diagonal.ApproximatePort
+import ThreeFlat.Diagonal.BoundaryPaths
+import ThreeFlat.Diagonal.BoundaryWire
+import ThreeFlat.Diagonal.GuardedNetwork
 
 namespace OAI
 /-! # Network computing the entries of the block approximation

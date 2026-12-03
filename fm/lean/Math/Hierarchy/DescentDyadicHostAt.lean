@@ -1,4 +1,4 @@
-import hierarchy.DescentFromDyadicStageHosts
+import Hierarchy.DescentFromDyadicStageHosts
 
 namespace OAI
 /-! # The dyadic host required at one actual schedule height -/

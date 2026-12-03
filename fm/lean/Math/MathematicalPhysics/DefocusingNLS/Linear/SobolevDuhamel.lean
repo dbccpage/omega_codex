@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchrodingerNonlinearEquation
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerNonlinearEquation
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

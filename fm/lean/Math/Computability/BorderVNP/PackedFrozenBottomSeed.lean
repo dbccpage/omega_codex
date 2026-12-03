@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridSeedTape
-import computability.border_vnp.PackedBottomBoxScalars
-import computability.border_vnp.PackedFrozenBottomRows
+import Computability.BorderVNP.PackedGridSeedTape
+import Computability.BorderVNP.PackedBottomBoxScalars
+import Computability.BorderVNP.PackedFrozenBottomRows
 
 /-! # The actual public frozen directory at the routed seed
 

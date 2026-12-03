@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionEvaluation
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionRestriction
-import number_theory.padic_hodge.integral_comparison.principal.SectionKernel
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SectionKernel
 
 /-! # Principal Section Algebra -/
 

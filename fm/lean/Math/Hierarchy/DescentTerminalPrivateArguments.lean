@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalArgumentCount
-import hierarchy.DescentTerminalMaskedReached
+import Hierarchy.DescentTerminalArgumentCount
+import Hierarchy.DescentTerminalMaskedReached
 
 namespace OAI
 /-! # Private scalar count on authentic reached hosts using three physical argument channels -/

@@ -1,7 +1,7 @@
-import analysis.nuclear_ultrapower.RepresentationUltraproduct
-import analysis.nuclear_ultrapower.SpatialGap
-import analysis.nuclear_ultrapower.FiniteInduction
-import analysis.nuclear_ultrapower.HilbertUltraproduct
+import Analysis.NuclearUltrapower.RepresentationUltraproduct
+import Analysis.NuclearUltrapower.SpatialGap
+import Analysis.NuclearUltrapower.FiniteInduction
+import Analysis.NuclearUltrapower.HilbertUltraproduct
 
 namespace OAI
 

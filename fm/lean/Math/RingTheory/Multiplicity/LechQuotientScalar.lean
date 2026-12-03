@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ProductSourceCoverCechNat
+import RingTheory.Multiplicity.ProductSourceCoverCechNat
 
 namespace OAI
 

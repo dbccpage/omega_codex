@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.GraphMatrix
+import Combinatorics.ThinTrees.GraphMatrix
 
 namespace OAI
 

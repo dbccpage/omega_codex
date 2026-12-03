@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMSortNetwork
-import computability.vpvnp.RAMSortPulse
+import Computability.VPVNP.RAMSortNetwork
+import Computability.VPVNP.RAMSortPulse
 import Mathlib.Order.BooleanAlgebra.Basic
 
 /-!

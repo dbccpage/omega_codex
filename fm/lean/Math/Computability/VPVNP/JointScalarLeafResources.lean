@@ -1,5 +1,5 @@
-import computability.vpvnp.JointScalarLeaf
-import computability.vpvnp.JointScalarResources
+import Computability.VPVNP.JointScalarLeaf
+import Computability.VPVNP.JointScalarResources
 
 /-! # Uniform space and time budgets of the returning signed scalar callback -/
 

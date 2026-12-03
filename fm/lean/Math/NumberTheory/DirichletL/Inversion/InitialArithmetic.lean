@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GeneratorTransport
-import number_theory.dirichlet_l.descent.InitializationEnergy
+import NumberTheory.DirichletL.Descent.GeneratorTransport
+import NumberTheory.DirichletL.Descent.InitializationEnergy
 
 namespace OAI
 

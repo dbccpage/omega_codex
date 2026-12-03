@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedLayerCircuit
-import computability.border_vnp.PackedLookup
+import Computability.BorderVNP.PackedInheritedLayerCircuit
+import Computability.BorderVNP.PackedLookup
 
 /-! # Reading old and successor incidence data for a shortening epoch
 

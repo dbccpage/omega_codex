@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.PairSelection
+import Combinatorics.PlanarL1.PairSelection
 
 namespace OAI
 

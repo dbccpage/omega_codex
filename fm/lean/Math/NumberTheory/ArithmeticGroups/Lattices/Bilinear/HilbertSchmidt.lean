@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bilinear.EuclideanCoordinates
-import number_theory.arithmetic_groups.lattices.ContinuousBracketRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.EuclideanCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketRepresentation
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.InnerProductSpace.Trace
 

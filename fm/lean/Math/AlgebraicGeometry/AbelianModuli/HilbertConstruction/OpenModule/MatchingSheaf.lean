@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.OpenFunctionUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.OpenFunctionUnits
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Matching Sheaf -/

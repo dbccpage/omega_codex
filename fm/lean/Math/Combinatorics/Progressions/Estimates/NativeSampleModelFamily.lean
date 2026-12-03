@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SampledNativeModel
-import combinatorics.progressions.nilpotent.NiltestOrbitOne
+import Combinatorics.Progressions.Estimates.SampledNativeModel
+import Combinatorics.Progressions.Nilpotent.NiltestOrbitOne
 
 namespace OAI
 

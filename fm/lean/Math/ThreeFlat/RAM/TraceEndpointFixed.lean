@@ -1,5 +1,5 @@
-import three_flat.ram.TraceEndpointROM
-import three_flat.ram.TraceSuffixPublic
+import ThreeFlat.RAM.TraceEndpointROM
+import ThreeFlat.RAM.TraceSuffixPublic
 
 namespace OAI
 /-! # Fixed public-word instruction stream for the genuinely paired H leaf -/

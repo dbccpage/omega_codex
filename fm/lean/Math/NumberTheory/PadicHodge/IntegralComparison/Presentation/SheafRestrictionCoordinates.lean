@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presentation.RestrictionCoordinates
-import number_theory.padic_hodge.integral_comparison.SheafificationRestrictionHom
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.RestrictionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SheafificationRestrictionHom
 
 /-! # Sheaf Restriction Coordinates -/
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SigmaSequenceTrace
+import Computability.DegreeRigidity.Syntax.SigmaSequenceTrace
 
 namespace OAI
 

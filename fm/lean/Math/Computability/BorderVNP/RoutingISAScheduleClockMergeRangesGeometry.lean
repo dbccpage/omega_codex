@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAScheduleClockMergeRanges
-import computability.border_vnp.CellPacketGeometryBoundaries
-import computability.border_vnp.CellTeamReportCharge
+import Computability.BorderVNP.RoutingISAScheduleClockMergeRanges
+import Computability.BorderVNP.CellPacketGeometryBoundaries
+import Computability.BorderVNP.CellTeamReportCharge
 
 /-! # Public and original chunk intervals in the supplemental allocation -/
 

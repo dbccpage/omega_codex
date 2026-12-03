@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedTensorDiagonal
-import mathematical_physics.continuum_coulomb.many_body.TensorVariationalLower
-import mathematical_physics.continuum_coulomb.nuclei.NuclearPerturbedComplement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedTensorDiagonal
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorVariationalLower
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearPerturbedComplement
 
 namespace OAI
 

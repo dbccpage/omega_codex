@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.UltrapowerSpectralCompression
+import Analysis.PureInfiniteness.UltrapowerSpectralCompression
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCommutativeSheaf
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicCharacterRestrictionEpi
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterPicardSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCommutativeSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicCharacterRestrictionEpi
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterPicardSource
 
 /-! # Picard Character Source Square -/
 

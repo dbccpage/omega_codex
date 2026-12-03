@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-import geometry.nodal_sets.spectral.CompactEigenfamilyComplement
+import Geometry.NodalSets.Spectral.CompactEigenfamilyComplement
 
 namespace OAI
 

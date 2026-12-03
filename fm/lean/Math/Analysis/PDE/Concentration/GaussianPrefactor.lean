@@ -1,4 +1,4 @@
-import analysis.pde.concentration.GaussianPhase
+import Analysis.PDE.Concentration.GaussianPhase
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

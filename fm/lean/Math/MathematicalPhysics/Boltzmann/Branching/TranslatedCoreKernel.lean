@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.DilatedCoreDensity
-import mathematical_physics.boltzmann.jets.JetCoreConvergence
+import MathematicalPhysics.Boltzmann.Branching.DilatedCoreDensity
+import MathematicalPhysics.Boltzmann.Jets.JetCoreConvergence
 
 namespace OAI
 

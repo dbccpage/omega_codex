@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticVariationalTransport
-import probability.invariant_ising.magnetic.MagneticPartitionContinuity
+import Probability.InvariantIsing.Magnetic.MagneticVariationalTransport
+import Probability.InvariantIsing.Magnetic.MagneticPartitionContinuity
 
 namespace OAI
 

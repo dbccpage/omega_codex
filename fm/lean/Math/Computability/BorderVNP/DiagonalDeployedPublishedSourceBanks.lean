@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedOwnedBanks
-import computability.border_vnp.DiagonalPublishedOriginalCut
+import Computability.BorderVNP.DiagonalDeployedOwnedBanks
+import Computability.BorderVNP.DiagonalPublishedOriginalCut
 
 /-! # Protected reader fields from the deployed positive site’s published pin -/
 

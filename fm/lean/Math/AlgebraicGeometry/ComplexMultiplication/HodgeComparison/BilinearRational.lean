@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PolarizationFromPositiveForm
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalPositiveApproximation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PolarizationFromPositiveForm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalPositiveApproximation
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 
 /-! # Bilinear Rational -/

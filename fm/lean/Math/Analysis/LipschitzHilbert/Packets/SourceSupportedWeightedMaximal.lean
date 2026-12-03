@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedTreeMaximal
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeMaximal
+import Analysis.LipschitzHilbert.Packets.SourceSupportedTreeMaximal
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeMaximal
 
 namespace OAI
 

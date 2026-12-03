@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalPublicContraction
-import computability.border_vnp.DiagonalCommonAdvice
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.CubePhysicalPublicContraction
+import Computability.BorderVNP.DiagonalCommonAdvice
+import Computability.BorderVNP.TeamScales
 
 /-! # A prime-field cube selected before any possible small border circuit -/
 

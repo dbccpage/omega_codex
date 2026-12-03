@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertENorm
-import information_theory.entanglement.MatrixMeasureChannel
+import InformationTheory.Entanglement.HilbertENorm
+import InformationTheory.Entanglement.MatrixMeasureChannel
 
 namespace OAI
 

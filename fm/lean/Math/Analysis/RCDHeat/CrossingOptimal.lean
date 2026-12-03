@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.EntropyPlanExtension
-import analysis.rcd_heat.LastTimeBins
+import Analysis.RCDHeat.EntropyPlanExtension
+import Analysis.RCDHeat.LastTimeBins
 
 namespace OAI
 

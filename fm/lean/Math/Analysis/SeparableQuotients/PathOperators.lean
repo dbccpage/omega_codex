@@ -1,4 +1,4 @@
-import analysis.separable_quotients.LpDuality
+import Analysis.SeparableQuotients.LpDuality
 
 namespace OAI
 

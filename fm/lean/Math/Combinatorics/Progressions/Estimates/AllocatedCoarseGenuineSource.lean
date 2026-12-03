@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedBudgetedGenuineSource
-import combinatorics.progressions.estimates.AllocatedFixedCommonCover
+import Combinatorics.Progressions.Dynamics.AllocatedBudgetedGenuineSource
+import Combinatorics.Progressions.Estimates.AllocatedFixedCommonCover
 
 namespace OAI
 

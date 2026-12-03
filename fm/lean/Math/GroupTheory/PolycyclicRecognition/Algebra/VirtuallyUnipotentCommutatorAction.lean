@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SolvableLinearStructure
+import GroupTheory.PolycyclicRecognition.Algebra.SolvableLinearStructure
 
 namespace OAI
 

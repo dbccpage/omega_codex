@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.SparseExpansion
-import computability.vpvnp.ExpandedMonomialDegree
-import computability.vpvnp.CompressionDegreeAssembly
+import Computability.MultitapeWeakETH.SparseExpansion
+import Computability.VPVNP.ExpandedMonomialDegree
+import Computability.VPVNP.CompressionDegreeAssembly
 
 /-! # Template degree in a single terminal parser -/
 

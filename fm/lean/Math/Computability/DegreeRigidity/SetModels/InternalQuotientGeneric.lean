@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalQuotientRequirement
-import computability.degree_rigidity.cohen_forcing.RestrictedForcingFilter
+import Computability.DegreeRigidity.SetModels.InternalQuotientRequirement
+import Computability.DegreeRigidity.CohenForcing.RestrictedForcingFilter
 
 namespace OAI
 

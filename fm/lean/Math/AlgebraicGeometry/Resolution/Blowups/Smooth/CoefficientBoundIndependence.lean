@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.coefficient.BoundIndependence
-import algebraic_geometry.resolution.blowups.coefficient.TangentBaseChange
-import algebraic_geometry.resolution.blowups.coefficient.ComponentBaseChange
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.BoundIndependence
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.TangentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Coefficient Bound Independence -/

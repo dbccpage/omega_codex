@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.TupleClipping
-import probability.ballisticity.estimates.RelativeBudget
+import Probability.Ballisticity.Estimates.TupleClipping
+import Probability.Ballisticity.Estimates.RelativeBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.jiang_su.nonunital.ClosedIdealBasic
+import Analysis.JiangSu.Nonunital.ClosedIdealBasic
 
 namespace OAI
 

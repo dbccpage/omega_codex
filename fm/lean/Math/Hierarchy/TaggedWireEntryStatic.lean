@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireEntryPin
+import Hierarchy.TaggedWireEntryPin
 
 namespace OAI
 /-! # Public endpoint and local digit of the original matching aperture -/

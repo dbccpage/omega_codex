@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.CopyLabelTensor
-import linear_algebra.spectral_books.CopyLabelContraction
-import linear_algebra.spectral_books.DiagonalRestriction
+import LinearAlgebra.SpectralBooks.CopyLabelTensor
+import LinearAlgebra.SpectralBooks.CopyLabelContraction
+import LinearAlgebra.SpectralBooks.DiagonalRestriction
 
 /-! # Degeneration for copying a label shared by two sites
 

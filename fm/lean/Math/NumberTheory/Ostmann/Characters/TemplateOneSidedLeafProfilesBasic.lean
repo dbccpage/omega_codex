@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateLeafSymbolic
+import NumberTheory.Ostmann.Characters.TemplateLeafSymbolic
 
 namespace OAI
 

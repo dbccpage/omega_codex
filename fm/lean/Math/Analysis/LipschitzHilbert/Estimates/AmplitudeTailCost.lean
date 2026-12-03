@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeTailParameters
-import analysis.lipschitz_hilbert.estimates.AmplitudeAllWeights
+import Analysis.LipschitzHilbert.Estimates.AmplitudeTailParameters
+import Analysis.LipschitzHilbert.Estimates.AmplitudeAllWeights
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.CechAcyclic
-import algebraic_geometry.crystalline.cohomology.InjectiveCycle
-import algebraic_geometry.crystalline.cohomology.DerivedEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.CechAcyclic
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveCycle
+import AlgebraicGeometry.Crystalline.Cohomology.DerivedEvaluation
 
 /-! # Derived Vanishing -/
 

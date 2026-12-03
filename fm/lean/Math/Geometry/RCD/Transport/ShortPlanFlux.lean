@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.UniformPlanPullback
+import Geometry.RCD.Coordinates.UniformPlanPullback
 
 namespace OAI
 

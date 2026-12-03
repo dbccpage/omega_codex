@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothMeanRealRepresentative
-import analysis.circle_domains.topology.GraphBoundaryBranches
-import analysis.circle_domains.rigidity.AssembledMaskedModel
+import Analysis.CircleDomains.Sobolev.SmoothMeanRealRepresentative
+import Analysis.CircleDomains.Topology.GraphBoundaryBranches
+import Analysis.CircleDomains.Rigidity.AssembledMaskedModel
 
 namespace OAI
 

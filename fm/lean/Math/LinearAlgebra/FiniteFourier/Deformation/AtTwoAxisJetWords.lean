@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.AtTwoFourierInverse
-import linear_algebra.finite_fourier.deformation.AtTwoPackedBlockProduct
-import linear_algebra.finite_fourier.DyadicFourierWord
+import LinearAlgebra.FiniteFourier.AtTwoFourierInverse
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPackedBlockProduct
+import LinearAlgebra.FiniteFourier.DyadicFourierWord
 
 /-! # Protected Fourier transforms on a prime axis of the two-local jet -/
 

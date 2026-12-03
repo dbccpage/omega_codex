@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSuccessorChecks
-import computability.vpvnp.RAMTapeSuccessorSharedValues
+import Computability.VPVNP.RAMTapeSuccessorChecks
+import Computability.VPVNP.RAMTapeSuccessorSharedValues
 
 /-!
 # Return and rejection of the successor guard on shared words

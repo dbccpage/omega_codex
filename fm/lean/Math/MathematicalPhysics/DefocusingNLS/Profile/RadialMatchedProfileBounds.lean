@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSymbol
-import mathematical_physics.defocusing_nls.linear.SchwartzProfileSampling
-import mathematical_physics.defocusing_nls.nonlinear.CutoffResidualSampling
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzProfileSampling
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffResidualSampling
 
 namespace OAI
 

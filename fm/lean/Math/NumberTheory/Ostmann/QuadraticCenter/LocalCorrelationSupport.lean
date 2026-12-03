@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationCRT
-import number_theory.ostmann.quadratic_center.LocalCorrelationCentered
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationCRT
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationCentered
 
 namespace OAI
 

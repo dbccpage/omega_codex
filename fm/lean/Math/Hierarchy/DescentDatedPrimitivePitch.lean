@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPrimitiveExtent
-import hierarchy.DescentSeedPrintedPitch
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentDatedPrimitiveExtent
+import Hierarchy.DescentSeedPrintedPitch
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! Public ordinary work and durable primitive pitches, fixed before the dated choice. -/

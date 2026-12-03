@@ -1,12 +1,12 @@
-import linear_algebra.spectral_books.Dimension
-import linear_algebra.spectral_books.GaussianExponent
-import linear_algebra.spectral_books.DivisionExponent
-import linear_algebra.spectral_books.SignedWitnessBorder
-import linear_algebra.spectral_books.AbsoluteTensorRank
-import linear_algebra.spectral_books.ProfileShortening
-import linear_algebra.spectral_books.SpectralAxisComparison
-import linear_algebra.spectral_books.SpectralCrossingShortening
-import linear_algebra.spectral_books.StudentMatrixRank
+import LinearAlgebra.SpectralBooks.Dimension
+import LinearAlgebra.SpectralBooks.GaussianExponent
+import LinearAlgebra.SpectralBooks.DivisionExponent
+import LinearAlgebra.SpectralBooks.SignedWitnessBorder
+import LinearAlgebra.SpectralBooks.AbsoluteTensorRank
+import LinearAlgebra.SpectralBooks.ProfileShortening
+import LinearAlgebra.SpectralBooks.SpectralAxisComparison
+import LinearAlgebra.SpectralBooks.SpectralCrossingShortening
+import LinearAlgebra.SpectralBooks.StudentMatrixRank
 
 /-!
 # The characteristic-wise alternative

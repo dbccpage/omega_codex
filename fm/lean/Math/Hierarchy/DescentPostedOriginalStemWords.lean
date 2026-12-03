@@ -1,9 +1,9 @@
-import hierarchy.DescentPostedStemInputs
-import hierarchy.DescentOriginalStemWordIssue
-import hierarchy.DescentOriginalBoardGeometry
-import hierarchy.DescentNamedStemSector
-import hierarchy.DescentCalendarRealStemAux
-import hierarchy.DescentReachedOriginalWords
+import Hierarchy.DescentPostedStemInputs
+import Hierarchy.DescentOriginalStemWordIssue
+import Hierarchy.DescentOriginalBoardGeometry
+import Hierarchy.DescentNamedStemSector
+import Hierarchy.DescentCalendarRealStemAux
+import Hierarchy.DescentReachedOriginalWords
 
 namespace OAI
 /-! # The original stem sector at the actual end of its dated publication -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterLayout
-import computability.border_vnp.CubeSharedRowsSetup
+import Computability.BorderVNP.CubeHostScatterLayout
+import Computability.BorderVNP.CubeSharedRowsSetup
 
 /-! # Loading the cell-cable scatter from the executing team's shared frame -/
 

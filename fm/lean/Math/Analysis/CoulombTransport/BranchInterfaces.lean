@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.BranchSeparation
+import Analysis.CoulombTransport.BranchSeparation
 
 namespace OAI
 

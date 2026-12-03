@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.CountableShannonInformation
+import NumberTheory.DukePrimeDegree.Entropy.CountableShannonInformation
 
 namespace OAI
 

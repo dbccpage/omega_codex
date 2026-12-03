@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CubicCoordinateSlices
-import combinatorics.progressions.geometry.TripleBoxAnchorApproximation
+import Combinatorics.Progressions.Geometry.CubicCoordinateSlices
+import Combinatorics.Progressions.Geometry.TripleBoxAnchorApproximation
 
 namespace OAI
 

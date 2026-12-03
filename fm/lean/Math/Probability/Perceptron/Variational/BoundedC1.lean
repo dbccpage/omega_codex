@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cascade.PoissonWeightedTotal
-import probability.perceptron.variational.BcfEvalRingHom
+import Probability.Perceptron.Cascade.PoissonWeightedTotal
+import Probability.Perceptron.Variational.BcfEvalRingHom
 
 namespace OAI
 

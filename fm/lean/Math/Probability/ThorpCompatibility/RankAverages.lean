@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.RankLaw
+import Probability.ThorpCompatibility.RankLaw
 
 namespace OAI
 

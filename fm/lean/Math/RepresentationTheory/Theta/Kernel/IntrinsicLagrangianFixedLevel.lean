@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicChartFixedLevel
-import representation_theory.theta.kernel.IntrinsicLagrangianContinuity
-import representation_theory.theta.kernel.IntrinsicLevelSmoothTop
+import RepresentationTheory.Theta.Kernel.IntrinsicChartFixedLevel
+import RepresentationTheory.Theta.Kernel.IntrinsicLagrangianContinuity
+import RepresentationTheory.Theta.Kernel.IntrinsicLevelSmoothTop
 
 /-! # Intrinsic Lagrangian Fixed Level -/
 

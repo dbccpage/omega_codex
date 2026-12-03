@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReceivedReportUseReadback
-import computability.border_vnp.PackedRetainedReportUse
-import computability.border_vnp.PackedSeedCoreChoices
+import Computability.BorderVNP.DiagonalReceivedReportUseReadback
+import Computability.BorderVNP.PackedRetainedReportUse
+import Computability.BorderVNP.PackedSeedCoreChoices
 
 /-! # The checked retained source bundles of the prewired named verifier -/
 

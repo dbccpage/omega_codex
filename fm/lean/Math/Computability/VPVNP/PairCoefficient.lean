@@ -1,4 +1,4 @@
-import computability.vpvnp.ParseHistogram
+import Computability.VPVNP.ParseHistogram
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.Pi
 

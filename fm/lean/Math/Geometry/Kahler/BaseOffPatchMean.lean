@@ -1,4 +1,4 @@
-import geometry.kahler.BasePatchDecomposition
+import Geometry.Kahler.BasePatchDecomposition
 
 namespace OAI
 

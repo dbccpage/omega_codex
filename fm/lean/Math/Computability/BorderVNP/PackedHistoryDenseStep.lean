@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTaggedHistoryDense
+import Computability.BorderVNP.DiagonalTaggedHistoryDense
 
 /-! # A physical combining step on the stable public cable order
 

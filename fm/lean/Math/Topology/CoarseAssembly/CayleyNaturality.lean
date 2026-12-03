@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CayleyBoundary
+import Topology.CoarseAssembly.CayleyBoundary
 
 namespace OAI
 

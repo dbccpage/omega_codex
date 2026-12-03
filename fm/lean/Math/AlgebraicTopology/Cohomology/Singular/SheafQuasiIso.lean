@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.StalkExactnessAt
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.CategoryTheory.Sites.LeftExact
 import Mathlib.Topology.Sheaves.Sheafify

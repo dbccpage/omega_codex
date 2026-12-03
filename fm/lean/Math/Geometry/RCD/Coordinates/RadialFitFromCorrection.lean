@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.HarmonicFitStep
-import geometry.rcd.harmonic.RadialDerivativeError
+import Geometry.RCD.Coordinates.HarmonicFitStep
+import Geometry.RCD.Harmonic.RadialDerivativeError
 
 namespace OAI
 

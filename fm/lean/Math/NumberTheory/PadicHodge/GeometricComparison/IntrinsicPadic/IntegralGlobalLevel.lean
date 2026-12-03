@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveCechMapCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveCechMapCoordinates
 
 /-! # Integral Global Level -/
 

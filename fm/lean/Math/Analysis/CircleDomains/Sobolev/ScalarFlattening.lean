@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ScalarEnergyMeasure
+import Analysis.CircleDomains.Sobolev.ScalarEnergyMeasure
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

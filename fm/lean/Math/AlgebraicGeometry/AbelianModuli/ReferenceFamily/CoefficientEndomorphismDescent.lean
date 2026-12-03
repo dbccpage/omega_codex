@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.IteratedMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.CoefficientParameterPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IteratedMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.CoefficientParameterPoint
 
 /-! # Coefficient Endomorphism Descent -/
 

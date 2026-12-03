@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LocalMomentScale
+import Combinatorics.Progressions.Estimates.LocalMomentScale
 
 namespace OAI
 

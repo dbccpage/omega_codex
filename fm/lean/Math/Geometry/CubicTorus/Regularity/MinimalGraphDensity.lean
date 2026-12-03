@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.ConeSlopeReciprocalArea
+import Geometry.CubicTorus.Estimates.ConeSlopeReciprocalArea
 
 namespace OAI
 

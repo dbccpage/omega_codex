@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackCursor
-import computability.vpvnp.StructuredStackLoop
-import computability.vpvnp.StructuredStackRuns
+import Computability.VPVNP.RankQueryStackCursor
+import Computability.VPVNP.StructuredStackLoop
+import Computability.VPVNP.StructuredStackRuns
 
 /-! # The physical descending scan for the rank query
 

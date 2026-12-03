@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryBufferSpace
-import combinatorics.edit_approximation.binary.BinaryCoordinateAction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryBufferSpace
+import Combinatorics.EditApproximation.Binary.BinaryCoordinateAction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

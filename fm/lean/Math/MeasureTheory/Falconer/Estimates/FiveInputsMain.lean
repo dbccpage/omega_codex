@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SixInputsMain
-import measure_theory.falconer.radial.PlanarRadialDischarge
+import MeasureTheory.Falconer.Estimates.SixInputsMain
+import MeasureTheory.Falconer.Radial.PlanarRadialDischarge
 
 namespace OAI
 

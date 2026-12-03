@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcEncoding
-import combinatorics.polynomial_vacuum.pairing.OpenPartition
+import Combinatorics.PolynomialVacuum.Cylinder.ArcEncoding
+import Combinatorics.PolynomialVacuum.Pairing.OpenPartition
 
 namespace OAI
 

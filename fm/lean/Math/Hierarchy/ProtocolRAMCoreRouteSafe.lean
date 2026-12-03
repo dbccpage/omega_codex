@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreRouteBounds
-import hierarchy.ProtocolRAMCoreRouteImage
+import Hierarchy.ProtocolRAMCoreRouteBounds
+import Hierarchy.ProtocolRAMCoreRouteImage
 
 namespace OAI
 /-! # One public size comparison certifies all four settlement hop readers -/

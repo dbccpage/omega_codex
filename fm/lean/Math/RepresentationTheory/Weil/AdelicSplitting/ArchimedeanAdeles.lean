@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.QuadraticTopology
-import representation_theory.weil.adelic_splitting.RestrictedLimits
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticTopology
+import RepresentationTheory.Weil.AdelicSplitting.RestrictedLimits
 
 /-! # Archimedean Adeles -/
 

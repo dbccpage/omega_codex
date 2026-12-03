@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanHomLinear
-import group_theory.polycyclic_recognition.analysis.StationaryVolumeAlgebra
-import group_theory.polycyclic_recognition.geometry.CartanFactorHeight
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Geometry.CartanHomLinear
+import GroupTheory.PolycyclicRecognition.Analysis.StationaryVolumeAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
 
 namespace OAI
 

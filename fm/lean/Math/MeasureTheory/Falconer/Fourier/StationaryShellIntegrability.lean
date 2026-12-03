@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.FiniteShellIntegrability
-import measure_theory.falconer.fourier.StationaryFactorShell
+import MeasureTheory.Falconer.Shells.FiniteShellIntegrability
+import MeasureTheory.Falconer.Fourier.StationaryFactorShell
 
 namespace OAI
 

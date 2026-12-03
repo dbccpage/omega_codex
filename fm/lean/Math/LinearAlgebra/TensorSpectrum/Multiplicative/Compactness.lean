@@ -1,4 +1,4 @@
-import linear_algebra.tensor_spectrum.multiplicative.Projective
+import LinearAlgebra.TensorSpectrum.Multiplicative.Projective
 import Mathlib.Tactic.Linarith
 
 /-!

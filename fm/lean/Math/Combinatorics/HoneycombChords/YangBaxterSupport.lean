@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.YangBaxterDefinitions
+import Combinatorics.HoneycombChords.YangBaxterDefinitions
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

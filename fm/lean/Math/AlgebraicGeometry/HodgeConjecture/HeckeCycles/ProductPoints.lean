@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Products
+import AlgebraicGeometry.AbelianScheme.TateComparison.Products
 
 /-! # Product Points -/
 

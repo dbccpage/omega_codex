@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.IntegralUpdate
-import computability.vertex_cover.analysis.PrivateMassSumHits
+import Computability.VertexCover.Analysis.IntegralUpdate
+import Computability.VertexCover.Analysis.PrivateMassSumHits
 
 namespace OAI
 

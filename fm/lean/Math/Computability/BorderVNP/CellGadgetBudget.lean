@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetRows
-import computability.border_vnp.CellBoxCost
+import Computability.BorderVNP.CellGadgetRows
+import Computability.BorderVNP.CellBoxCost
 
 /-! # Native bytecode clocks for announced gadget subtotals
 

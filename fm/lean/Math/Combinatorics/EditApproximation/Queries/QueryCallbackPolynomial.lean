@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryFamilyRefinementCost
-import combinatorics.edit_approximation.binary.BinaryPowerStorage
-import combinatorics.edit_approximation.probability.FiniteBitPolynomial
+import Combinatorics.EditApproximation.Queries.QueryFamilyRefinementCost
+import Combinatorics.EditApproximation.Binary.BinaryPowerStorage
+import Combinatorics.EditApproximation.Probability.FiniteBitPolynomial
 
 namespace OAI
 

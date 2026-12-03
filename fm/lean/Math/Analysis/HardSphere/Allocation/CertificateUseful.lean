@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhysicalTrialTail
-import analysis.hard_sphere.allocation.CertificateTrialGeometry
-import analysis.hard_sphere.bridges.Geometry
+import Analysis.HardSphere.Bridges.PhysicalTrialTail
+import Analysis.HardSphere.Allocation.CertificateTrialGeometry
+import Analysis.HardSphere.Bridges.Geometry
 
 namespace OAI
 

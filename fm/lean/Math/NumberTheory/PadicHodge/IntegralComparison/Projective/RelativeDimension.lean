@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective.SpaceSmooth
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SpaceSmooth
 
 /-! # Relative Dimension -/
 

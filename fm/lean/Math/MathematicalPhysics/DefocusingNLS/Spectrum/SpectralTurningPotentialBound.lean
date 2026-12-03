@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningForbiddenGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningForbiddenGeometry
 
 namespace OAI
 

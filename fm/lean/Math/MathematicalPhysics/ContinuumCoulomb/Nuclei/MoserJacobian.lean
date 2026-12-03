@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserFlowRegularity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserFlowRegularity
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

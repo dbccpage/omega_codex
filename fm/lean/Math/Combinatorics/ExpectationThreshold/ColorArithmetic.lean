@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.ProbabilityColors
+import Combinatorics.ExpectationThreshold.ProbabilityColors
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

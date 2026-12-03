@@ -1,4 +1,4 @@
-import algebraic_geometry.abhyankar_sathaye.Presentation
+import AlgebraicGeometry.AbhyankarSathaye.Presentation
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TupleReference
+import Analysis.CircleDomains.Selection.TupleReference
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 namespace OAI

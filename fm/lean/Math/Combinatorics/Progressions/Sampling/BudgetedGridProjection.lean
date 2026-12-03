@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.FourierLawTransport
-import combinatorics.progressions.fourier.ResidueFourierProjection
+import Combinatorics.Progressions.Fourier.FourierLawTransport
+import Combinatorics.Progressions.Fourier.ResidueFourierProjection
 
 namespace OAI
 

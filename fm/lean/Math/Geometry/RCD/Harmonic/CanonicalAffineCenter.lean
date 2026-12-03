@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.CanonicalRadialSize
-import geometry.rcd.harmonic.AffineCenterBounds
+import Geometry.RCD.Harmonic.CanonicalRadialSize
+import Geometry.RCD.Harmonic.AffineCenterBounds
 
 namespace OAI
 

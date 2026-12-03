@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFluxPrimitive
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondCorePower
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFluxPrimitive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondCorePower
 
 namespace OAI
 

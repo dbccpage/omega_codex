@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMStage
+import Computability.BorderVNP.DiagonalResidueRAMStage
 
 /-! # Load the output references of the geometry circuit
 

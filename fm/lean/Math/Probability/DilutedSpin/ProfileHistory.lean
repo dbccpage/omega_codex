@@ -1,5 +1,5 @@
-import probability.diluted_spin.HistoryDistinct
-import probability.diluted_spin.PatternComparison
+import Probability.DilutedSpin.HistoryDistinct
+import Probability.DilutedSpin.PatternComparison
 
 namespace OAI
 

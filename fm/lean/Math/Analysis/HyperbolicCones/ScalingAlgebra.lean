@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.PencilBlocks
+import Analysis.HyperbolicCones.PencilBlocks
 
 namespace OAI
 

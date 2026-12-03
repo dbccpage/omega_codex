@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.ThirdHolder
+import Analysis.PDE.Nonlinear.ThirdHolder
 
 /-! Finite directional Hölder estimates control the full derivative tensor. -/
 

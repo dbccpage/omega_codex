@@ -1,4 +1,4 @@
-import probability.sat_computability.ClauseClasses
+import Probability.SATComputability.ClauseClasses
 
 namespace OAI
 

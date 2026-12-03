@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcRamareError
+import NumberTheory.TwoPoint.Fourier.MinorArcRamareError
 import Mathlib.Analysis.PSeries
 
 namespace OAI

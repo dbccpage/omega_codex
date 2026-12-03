@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideBankPins
-import hierarchy.TaggedWideCalendarReceipt
-import hierarchy.TaggedWideControlDense
-import hierarchy.TaggedShorterScatter
+import Hierarchy.TaggedWideBankPins
+import Hierarchy.TaggedWideCalendarReceipt
+import Hierarchy.TaggedWideControlDense
+import Hierarchy.TaggedShorterScatter
 
 namespace OAI
 /-! # Reading the positive cuts from the paid controller and the public data aperture -/

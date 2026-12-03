@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.AffineQuotientComplexLevel
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CechQuotientLevel
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplexNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.AffineQuotientComplexLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CechQuotientLevel
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplexNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Affine Quotient Cech Level -/
 

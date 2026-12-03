@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.square.Function
-import analysis.fourier.square_function.radius.Dyadic
-import analysis.fourier.square_function.FourierDilation
+import Analysis.Fourier.SquareFunction.Square.Function
+import Analysis.Fourier.SquareFunction.Radius.Dyadic
+import Analysis.Fourier.SquareFunction.FourierDilation
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.Complexification
+import Analysis.SeparableQuotients.Complexification
 
 namespace OAI
 

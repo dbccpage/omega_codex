@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.picard.ParameterComparison
+import RepresentationTheory.Theta.Geometric.Picard.ParameterComparison
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 
 /-! # Comparison Unramified -/

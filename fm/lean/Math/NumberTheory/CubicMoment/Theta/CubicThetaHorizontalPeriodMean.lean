@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalPeriodization
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalPeriodization
 
 namespace OAI
 

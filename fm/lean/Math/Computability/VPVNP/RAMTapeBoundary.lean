@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeBoundaryRecord
-import computability.vpvnp.RAMTapeBoundaryEnds
-import computability.vpvnp.RAMTapeBoundaryDecision
+import Computability.VPVNP.RAMTapeBoundaryRecord
+import Computability.VPVNP.RAMTapeBoundaryEnds
+import Computability.VPVNP.RAMTapeBoundaryDecision
 import Mathlib.Tactic.Linarith
 
 /-!

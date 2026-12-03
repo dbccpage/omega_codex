@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.LocalTwoParameters
-import algebraic_geometry.intersection_theory.projection_formula.tor.LocalDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.LocalTwoParameters
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.LocalDimension
 import Mathlib.RingTheory.Regular.Category
 import Mathlib.RingTheory.TensorProduct.Quotient
 

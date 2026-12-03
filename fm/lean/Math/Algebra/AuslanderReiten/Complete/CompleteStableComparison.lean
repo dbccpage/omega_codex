@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.complete.CompleteNullhomotopy
+import Algebra.AuslanderReiten.Complete.CompleteNullhomotopy
 import Mathlib.Algebra.Homology.HomotopyCategory
 import Mathlib.GroupTheory.QuotientGroup.Basic
 

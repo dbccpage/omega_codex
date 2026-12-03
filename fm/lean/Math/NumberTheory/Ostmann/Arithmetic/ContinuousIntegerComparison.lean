@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IntegerIntervalVariation
-import number_theory.ostmann.arithmetic.ContinuousIntervalMesh
+import NumberTheory.Ostmann.Arithmetic.IntegerIntervalVariation
+import NumberTheory.Ostmann.Arithmetic.ContinuousIntervalMesh
 
 namespace OAI
 

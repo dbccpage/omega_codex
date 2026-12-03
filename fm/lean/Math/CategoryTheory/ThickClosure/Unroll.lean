@@ -1,4 +1,4 @@
-import category_theory.thick_closure.CyclicStructure
+import CategoryTheory.ThickClosure.CyclicStructure
 
 namespace OAI
 

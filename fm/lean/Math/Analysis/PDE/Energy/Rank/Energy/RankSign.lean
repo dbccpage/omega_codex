@@ -1,5 +1,5 @@
-import analysis.pde.energy.rank.energy.PeriodicSign
-import linear_algebra.moore.MooreRankDeterminant
+import Analysis.PDE.Energy.Rank.Energy.PeriodicSign
+import LinearAlgebra.Moore.MooreRankDeterminant
 
 noncomputable section
 namespace OAI.Analysis.PDE.Energy

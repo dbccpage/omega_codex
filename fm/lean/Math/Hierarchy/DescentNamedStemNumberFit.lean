@@ -1,6 +1,6 @@
-import hierarchy.DescentStemNumberBounds
-import hierarchy.DescentPhysicalSheetRoom
-import hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentStemNumberBounds
+import Hierarchy.DescentPhysicalSheetRoom
+import Hierarchy.DescentPhysicalResetDateOutput
 
 namespace OAI
 /-! # The six stem expressions retained by the dated original-ordinal program -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnTileItemFits
-import computability.border_vnp.PackedSewnTileViews
-import computability.border_vnp.PackedSewnTileColumnReads
+import Computability.BorderVNP.PackedSewnTileItemFits
+import Computability.BorderVNP.PackedSewnTileViews
+import Computability.BorderVNP.PackedSewnTileColumnReads
 
 /-! # Actual old and new singleton-site columns of the sewn tile candidate -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingFusionPolynomial
-import computability.border_vnp.CrossingFusionVerifierAPI
+import Computability.BorderVNP.CrossingFusionPolynomial
+import Computability.BorderVNP.CrossingFusionVerifierAPI
 
 /-!
 # Product of the local signed crossing verifiers

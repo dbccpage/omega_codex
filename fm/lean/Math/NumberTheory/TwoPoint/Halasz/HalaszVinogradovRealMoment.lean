@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszVinogradovMoment
-import number_theory.two_point.halasz.HalaszVinogradovFibers
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovMoment
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovFibers
 
 namespace OAI
 

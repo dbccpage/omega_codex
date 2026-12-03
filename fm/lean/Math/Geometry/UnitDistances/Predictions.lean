@@ -1,4 +1,4 @@
-import geometry.unit_distances.Levels
+import Geometry.UnitDistances.Levels
 
 namespace OAI
 

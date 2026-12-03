@@ -1,4 +1,4 @@
-import geometry.projection_volume.SimplexProjection
+import Geometry.ProjectionVolume.SimplexProjection
 
 namespace OAI
 

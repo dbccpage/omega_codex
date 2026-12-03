@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelEffectiveMixParameters
-import computability.near_square_root.KernelEffectiveFamilyFold
-import computability.near_square_root.KernelEffectiveFamilyTally
-import computability.near_square_root.ScheduleRegisterSelectMix
+import Computability.NearSquareRoot.KernelEffectiveMixParameters
+import Computability.NearSquareRoot.KernelEffectiveFamilyFold
+import Computability.NearSquareRoot.KernelEffectiveFamilyTally
+import Computability.NearSquareRoot.ScheduleRegisterSelectMix
 
 /-! # Generating the physical row arithmetic from a literal instruction
 

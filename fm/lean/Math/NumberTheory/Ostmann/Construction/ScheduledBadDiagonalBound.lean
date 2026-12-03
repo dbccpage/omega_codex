@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentFamilyEnergy
-import number_theory.ostmann.construction.BadDiagonalNormalization
+import NumberTheory.Ostmann.Construction.ConstituentFamilyEnergy
+import NumberTheory.Ostmann.Construction.BadDiagonalNormalization
 
 namespace OAI
 

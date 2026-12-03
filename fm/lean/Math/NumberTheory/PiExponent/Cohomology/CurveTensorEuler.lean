@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CurveRegularEuler
-import number_theory.pi_exponent.cohomology.EulerRegularSections
+import NumberTheory.PiExponent.Cohomology.CurveRegularEuler
+import NumberTheory.PiExponent.Cohomology.EulerRegularSections
 
 namespace OAI
 

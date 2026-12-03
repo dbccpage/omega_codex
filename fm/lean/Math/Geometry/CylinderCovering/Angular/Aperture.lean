@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.ApertureDefinitions
+import Geometry.CylinderCovering.Angular.ApertureDefinitions
 
 namespace OAI
 

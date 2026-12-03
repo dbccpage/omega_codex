@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveProfileStability
-import geometry.surface_immersion.geometry.CompactCompositionBound
+import Geometry.SurfaceImmersion.Primitive.PrimitiveProfileStability
+import Geometry.SurfaceImmersion.Geometry.CompactCompositionBound
 
 namespace OAI
 

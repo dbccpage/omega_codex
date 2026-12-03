@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.exploration.Score
-import probability.critical_percolation.modular.ModularClusterCount
-import probability.critical_percolation.modular.HeavyClusterNumber
-import probability.critical_percolation.product_measure.ProductConditioning
-import probability.critical_percolation.clusters.FiniteForcing
+import Probability.CriticalPercolation.Exploration.Score
+import Probability.CriticalPercolation.Modular.ModularClusterCount
+import Probability.CriticalPercolation.Modular.HeavyClusterNumber
+import Probability.CriticalPercolation.ProductMeasure.ProductConditioning
+import Probability.CriticalPercolation.Clusters.FiniteForcing
 
 namespace OAI
 

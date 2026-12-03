@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.NuclearTracelessStabilizedComparison
+import Analysis.Pureness.Divisibility.NuclearTracelessStabilizedComparison
 
 namespace OAI
 noncomputable section

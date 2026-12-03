@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeMajorant
-import analysis.lipschitz_hilbert.packets.SourceFrozenDensitySum
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeMajorant
+import Analysis.LipschitzHilbert.Packets.SourceFrozenDensitySum
 
 namespace OAI
 

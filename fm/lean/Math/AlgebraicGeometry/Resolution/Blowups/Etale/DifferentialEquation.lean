@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.TangentCriterion
-import algebraic_geometry.resolution.blowups.etale.ClosedOrder
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.TangentCriterion
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedOrder
 
 /-! # Differential Equation -/
 

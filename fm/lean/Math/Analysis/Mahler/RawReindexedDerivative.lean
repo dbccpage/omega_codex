@@ -1,4 +1,4 @@
-import analysis.mahler.RawAlternationDerivative
+import Analysis.Mahler.RawAlternationDerivative
 
 namespace OAI
 

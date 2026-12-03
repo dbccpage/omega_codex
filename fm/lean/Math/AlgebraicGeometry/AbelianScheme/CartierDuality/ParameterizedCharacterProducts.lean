@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineProducts
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterLines
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineProducts
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterLines
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
 
 /-! # Parameterized Character Products -/
 

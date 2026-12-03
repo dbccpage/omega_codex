@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ScalarOpenConnection
-import algebraic_geometry.divisor_class.chern.holomorphic.ExponentialEpi
+import AlgebraicGeometry.DivisorClass.Chern.ScalarOpenConnection
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ExponentialEpi
 
 /-! # Log Norm Curvature Vanishing -/
 

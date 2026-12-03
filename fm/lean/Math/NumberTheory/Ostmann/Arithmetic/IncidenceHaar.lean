@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.GroupHaarImage
+import NumberTheory.Ostmann.Arithmetic.GroupHaarImage
 
 namespace OAI
 

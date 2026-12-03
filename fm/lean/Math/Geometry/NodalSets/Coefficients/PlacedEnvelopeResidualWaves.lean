@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.LatticeResidualBounds
-import geometry.nodal_sets.waves.LocalWavesInDomain
-import geometry.nodal_sets.waves.PlacedEnvelopeWaves
+import Geometry.NodalSets.Coefficients.LatticeResidualBounds
+import Geometry.NodalSets.Waves.LocalWavesInDomain
+import Geometry.NodalSets.Waves.PlacedEnvelopeWaves
 
 namespace OAI
 

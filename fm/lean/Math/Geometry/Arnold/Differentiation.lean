@@ -1,4 +1,4 @@
-import geometry.arnold.Haar
+import Geometry.Arnold.Haar
 
 namespace OAI
 

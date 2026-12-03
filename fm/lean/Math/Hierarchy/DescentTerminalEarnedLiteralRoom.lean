@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPreflightEarlier
-import hierarchy.DescentTerminalRouteColumnPrice
-import hierarchy.DescentTerminalScalarLUTPrice
+import Hierarchy.DescentTerminalPreflightEarlier
+import Hierarchy.DescentTerminalRouteColumnPrice
+import Hierarchy.DescentTerminalScalarLUTPrice
 
 namespace OAI
 namespace Hierarchy.DescentTerminalPreflightSpace.Spec

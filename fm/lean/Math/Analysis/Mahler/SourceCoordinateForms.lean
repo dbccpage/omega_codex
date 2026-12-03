@@ -1,5 +1,5 @@
-import analysis.mahler.SourceFluxRegularity
-import analysis.mahler.PuncturedSublevelStokes
+import Analysis.Mahler.SourceFluxRegularity
+import Analysis.Mahler.PuncturedSublevelStokes
 
 namespace OAI
 

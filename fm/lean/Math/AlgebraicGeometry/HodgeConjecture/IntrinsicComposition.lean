@@ -1,14 +1,14 @@
-import algebraic_geometry.hodge_conjecture.GeometricNormalization
-import geometry.complex_torus.riemann_projectivity.Realization
-import algebraic_geometry.abelian_variety.ExteriorCohomology
-import algebraic_geometry.divisors.line_bundles.graph.ChowNaturality
-import algebraic_geometry.divisors.line_bundles.geometric.GraphPullback
-import algebraic_geometry.cycle_class.thom.Exterior
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveGraph
-import algebraic_geometry.albanese.construction.Mon
-import algebraic_geometry.albanese.HodgeComparisonIs
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicWeight
-import algebraic_geometry.hodge_conjecture.degree_two.Chern
+import AlgebraicGeometry.HodgeConjecture.GeometricNormalization
+import Geometry.ComplexTorus.RiemannProjectivity.Realization
+import AlgebraicGeometry.AbelianVariety.ExteriorCohomology
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ChowNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.GraphPullback
+import AlgebraicGeometry.CycleClass.Thom.Exterior
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveGraph
+import AlgebraicGeometry.Albanese.Construction.Mon
+import AlgebraicGeometry.Albanese.HodgeComparisonIs
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicWeight
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Chern
 
 /-! # Intrinsic Composition -/
 

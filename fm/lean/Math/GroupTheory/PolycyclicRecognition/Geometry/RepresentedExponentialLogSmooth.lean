@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RepresentedExponentialDifferential
-import group_theory.polycyclic_recognition.geometry.SmoothImmersionCancellation
+import GroupTheory.PolycyclicRecognition.Geometry.RepresentedExponentialDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothImmersionCancellation
 
 namespace OAI
 

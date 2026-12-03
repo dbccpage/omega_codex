@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.RationalRieszExtension
+import Analysis.Pureness.Cuntz.RationalRieszExtension
 import Mathlib.Tactic.Linarith
 
 namespace OAI

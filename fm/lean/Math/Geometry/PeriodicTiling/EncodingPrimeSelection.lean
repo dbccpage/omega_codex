@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.EncodingParameters
+import Geometry.PeriodicTiling.EncodingParameters
 import Mathlib.Data.Nat.Prime.Infinite
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Sigma

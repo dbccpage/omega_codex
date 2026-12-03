@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ProfileDerivativeLabel
-import group_theory.polycyclic_recognition.geometry.SegmentVolumeDerivative
-import group_theory.polycyclic_recognition.geometry.SegmentIncrementDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.ProfileDerivativeLabel
+import GroupTheory.PolycyclicRecognition.Geometry.SegmentVolumeDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.SegmentIncrementDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.BinaryReduction
+import Combinatorics.KMedian.PCP.BinaryReduction
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import geometry.rcd.coordinates.BoundedRegularPrescribedHessian
-import geometry.rcd.coordinates.BoundedRegularBochnerMass
-import geometry.rcd.sobolev.BochnerMeasureFromSource
-import geometry.rcd.heat.BoundedHeatGram
-import geometry.rcd.heat.BoundedHeatSobolevData
-import geometry.rcd.heat.HeatGeneratorAmplitude
-import geometry.rcd.heat.HeatIteratedLaplacian
-import geometry.rcd.sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Coordinates.BoundedRegularPrescribedHessian
+import Geometry.RCD.Coordinates.BoundedRegularBochnerMass
+import Geometry.RCD.Sobolev.BochnerMeasureFromSource
+import Geometry.RCD.Heat.BoundedHeatGram
+import Geometry.RCD.Heat.BoundedHeatSobolevData
+import Geometry.RCD.Heat.HeatGeneratorAmplitude
+import Geometry.RCD.Heat.HeatIteratedLaplacian
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
 
 namespace OAI
 

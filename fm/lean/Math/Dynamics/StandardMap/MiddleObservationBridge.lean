@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeAveraging
+import Dynamics.StandardMap.BridgeAveraging
 
 namespace OAI
 

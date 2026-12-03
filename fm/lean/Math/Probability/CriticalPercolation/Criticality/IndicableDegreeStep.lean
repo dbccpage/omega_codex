@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.FiniteKernelNilpotent
-import probability.critical_percolation.growth.KernelGrowthDescent
-import probability.critical_percolation.graph_geometry.IntegerKernelGeneration
-import probability.critical_percolation.nilpotent.GeneralNilpotentCore
-import probability.critical_percolation.linear_groups.GeneralPeriodicCenter
+import Probability.CriticalPercolation.Nilpotent.FiniteKernelNilpotent
+import Probability.CriticalPercolation.Growth.KernelGrowthDescent
+import Probability.CriticalPercolation.GraphGeometry.IntegerKernelGeneration
+import Probability.CriticalPercolation.Nilpotent.GeneralNilpotentCore
+import Probability.CriticalPercolation.LinearGroups.GeneralPeriodicCenter
 
 namespace OAI
 

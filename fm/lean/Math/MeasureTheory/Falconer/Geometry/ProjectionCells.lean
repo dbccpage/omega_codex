@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionRows
+import MeasureTheory.Falconer.Geometry.ProjectionRows
 import Mathlib.Data.Int.Interval
 
 namespace OAI

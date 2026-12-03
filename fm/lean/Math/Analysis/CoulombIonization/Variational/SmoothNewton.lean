@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RadialPotentialSqrtDeriv
-import analysis.coulomb_ionization.variational.SpatialRotation
-import analysis.coulomb_ionization.localization.RadialPacket
-import analysis.coulomb_ionization.thomas_fermi.PatchCoulombControl
+import Analysis.CoulombIonization.RadialBounds.RadialPotentialSqrtDeriv
+import Analysis.CoulombIonization.Variational.SpatialRotation
+import Analysis.CoulombIonization.Localization.RadialPacket
+import Analysis.CoulombIonization.ThomasFermi.PatchCoulombControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PathCostMeasure
+import Analysis.CircleDomains.Probability.PathCostMeasure
 
 namespace OAI
 

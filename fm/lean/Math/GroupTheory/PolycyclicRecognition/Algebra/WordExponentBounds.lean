@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.WordExponents
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponents
 import Mathlib.Data.Finset.Max
 
 namespace OAI

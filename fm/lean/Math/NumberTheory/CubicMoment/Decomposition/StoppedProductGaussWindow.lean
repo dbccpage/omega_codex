@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductProfile
-import number_theory.cubic_moment.estimates.LowNormalized
+import NumberTheory.CubicMoment.Decomposition.StoppedProductProfile
+import NumberTheory.CubicMoment.Estimates.LowNormalized
 
 namespace OAI
 

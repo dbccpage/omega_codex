@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DyadicMeanControl
-import geometry.rcd.harmonic.GramDirectionalError
+import Geometry.RCD.Coordinates.DyadicMeanControl
+import Geometry.RCD.Harmonic.GramDirectionalError
 
 namespace OAI
 

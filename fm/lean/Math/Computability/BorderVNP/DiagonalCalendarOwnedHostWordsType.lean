@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarIssuedHostInstaller
+import Computability.BorderVNP.DiagonalCalendarIssuedHostInstaller
 
 /-! # Source words on the original calendar's joint host memory -/
 

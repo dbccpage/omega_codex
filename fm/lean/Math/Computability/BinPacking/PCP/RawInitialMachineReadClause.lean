@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.pcp.RawInitialMachineLoopData
+import Computability.BinPacking.PCP.RawInitialMachineLoopData
 
 namespace OAI
 

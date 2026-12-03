@@ -1,4 +1,4 @@
-import computability.vpvnp.WireGeodesic
+import Computability.VPVNP.WireGeodesic
 import Mathlib.Data.Fin.VecNotation
 
 /-!

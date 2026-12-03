@@ -1,4 +1,4 @@
-import analysis.henon_emden.LineCoordinates
+import Analysis.HenonEmden.LineCoordinates
 
 namespace OAI
 

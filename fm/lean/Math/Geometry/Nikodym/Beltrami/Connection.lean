@@ -1,4 +1,4 @@
-import geometry.nikodym.beltrami.Metric
+import Geometry.Nikodym.Beltrami.Metric
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

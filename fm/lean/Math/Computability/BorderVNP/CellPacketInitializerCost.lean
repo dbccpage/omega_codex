@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketTypedInitializer
-import computability.border_vnp.CellPacketSourceSize
+import Computability.BorderVNP.CellPacketTypedInitializer
+import Computability.BorderVNP.CellPacketSourceSize
 
 /-! # Sparse resource bounds for the physical private-cell initializer
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredArgumentGatherRoom
-import hierarchy.DescentDatedArgumentRegisters
-import hierarchy.DescentInitialRolePages
+import Hierarchy.DescentRegisteredArgumentGatherRoom
+import Hierarchy.DescentDatedArgumentRegisters
+import Hierarchy.DescentInitialRolePages
 
 namespace OAI
 /-! # The paid ordinary inlet uses the actual seven and primitive archives from the previous date -/

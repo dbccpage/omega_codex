@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.ShellMeanStatistic
-import analysis.coulomb_ionization.variational.FullSliceStatistics
-import analysis.coulomb_ionization.form_domain.InnerLinearCap
+import Analysis.CoulombIonization.FieldAnalysis.ShellMeanStatistic
+import Analysis.CoulombIonization.Variational.FullSliceStatistics
+import Analysis.CoulombIonization.FormDomain.InnerLinearCap
 
 namespace OAI
 

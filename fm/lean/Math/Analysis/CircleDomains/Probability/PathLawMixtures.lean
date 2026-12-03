@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Probability.PathHitLaws
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.Real

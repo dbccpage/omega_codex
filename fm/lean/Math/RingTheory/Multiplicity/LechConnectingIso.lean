@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ProductSourceCoverFaceSlice
+import RingTheory.Multiplicity.ProductSourceCoverFaceSlice
 
 namespace OAI
 

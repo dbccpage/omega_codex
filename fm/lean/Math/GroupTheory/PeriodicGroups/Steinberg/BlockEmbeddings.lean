@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.steinberg.KernelRelations
+import GroupTheory.PeriodicGroups.Steinberg.KernelRelations
 
 namespace OAI
 

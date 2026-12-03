@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.Stopped
+import Combinatorics.KMedian.Expanders.Stopped
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineNormalizedMass
-import probability.sle.gauge.DenseRibbonNumerics
+import Probability.SLE.Gauge.SerpentineNormalizedMass
+import Probability.SLE.Gauge.DenseRibbonNumerics
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyLeaves
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationMetadata
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyGuardContextBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyLeaves
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationMetadata
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyGuardContextBasic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedBound
 
 namespace OAI
 

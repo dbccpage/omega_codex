@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Growth
+import Combinatorics.PlanarL1.Growth
 
 namespace OAI
 

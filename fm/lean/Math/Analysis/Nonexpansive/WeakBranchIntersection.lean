@@ -1,4 +1,4 @@
-import analysis.nonexpansive.Basic
+import Analysis.Nonexpansive.Basic
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.Order.OrderClosed

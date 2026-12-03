@@ -1,8 +1,8 @@
-import probability.diluted_spin.CavityMaskEnergy
-import probability.diluted_spin.CavitySiteMean
-import probability.diluted_spin.EnergyInsertionMean
-import probability.diluted_spin.FirstMomentUpper
-import probability.diluted_spin.PhysicalCavitySplit
+import Probability.DilutedSpin.CavityMaskEnergy
+import Probability.DilutedSpin.CavitySiteMean
+import Probability.DilutedSpin.EnergyInsertionMean
+import Probability.DilutedSpin.FirstMomentUpper
+import Probability.DilutedSpin.PhysicalCavitySplit
 
 namespace OAI
 

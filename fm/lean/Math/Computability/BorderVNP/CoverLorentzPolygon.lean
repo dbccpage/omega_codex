@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzPlane
+import Computability.BorderVNP.CoverLorentzPlane
 
 /-!
 # Geodesic sides of the compact Dirichlet tile

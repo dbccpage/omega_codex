@@ -1,6 +1,6 @@
-import computability.vpvnp.SpectralLocalization
-import computability.vpvnp.SpectralSeparation
-import computability.vpvnp.SpectralStates
+import Computability.VPVNP.SpectralLocalization
+import Computability.VPVNP.SpectralSeparation
+import Computability.VPVNP.SpectralStates
 
 /-!
 # Multiplicativity of extreme states on tensor fractions

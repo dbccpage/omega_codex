@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveLeadingConvolution
+import NumberTheory.Ostmann.QuadraticSieveLeadingConvolution
 
 namespace OAI
 

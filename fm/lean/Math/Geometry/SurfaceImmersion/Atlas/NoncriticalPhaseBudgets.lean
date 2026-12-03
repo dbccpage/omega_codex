@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.NoncriticalPhaseCover
-import geometry.surface_immersion.geometry.CompactLocalBounds
+import Geometry.SurfaceImmersion.Atlas.NoncriticalPhaseCover
+import Geometry.SurfaceImmersion.Geometry.CompactLocalBounds
 
 namespace OAI
 

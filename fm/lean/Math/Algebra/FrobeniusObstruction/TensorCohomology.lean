@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.SignedTensor
-import algebra.frobenius_obstruction.BlockCohomology
+import Algebra.FrobeniusObstruction.SignedTensor
+import Algebra.FrobeniusObstruction.BlockCohomology
 
 namespace OAI
 

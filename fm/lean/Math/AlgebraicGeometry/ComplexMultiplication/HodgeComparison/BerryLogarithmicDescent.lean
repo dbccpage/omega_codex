@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LogarithmicPhase
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalHolomorphicLogarithm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LogarithmicPhase
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalHolomorphicLogarithm
 
 /-! # Berry Logarithmic Descent -/
 

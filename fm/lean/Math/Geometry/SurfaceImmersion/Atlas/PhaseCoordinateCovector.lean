@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.CurvedAtlasPrimitives
-import geometry.surface_immersion.primitive.PhasePrimitiveTensor
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Primitive.CurvedAtlasPrimitives
+import Geometry.SurfaceImmersion.Primitive.PhasePrimitiveTensor
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
 
 namespace OAI
 

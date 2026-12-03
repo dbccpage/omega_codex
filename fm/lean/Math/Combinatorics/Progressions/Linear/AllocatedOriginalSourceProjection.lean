@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointSource
-import combinatorics.progressions.fourier.AllocatedPositiveFourierData
-import combinatorics.progressions.geometry.AllocatedPositiveSpatialComparison
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointSource
+import Combinatorics.Progressions.Fourier.AllocatedPositiveFourierData
+import Combinatorics.Progressions.Geometry.AllocatedPositiveSpatialComparison
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.ProbeCatalystArchiveGeometry
-import hierarchy.ProtocolRAMPortPaddingCore
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProbeCatalystArchiveGeometry
+import Hierarchy.ProtocolRAMPortPaddingCore
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Computing reserve owners from the same strip columns as the two radius hops -/

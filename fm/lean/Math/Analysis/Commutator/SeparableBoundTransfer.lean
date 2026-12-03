@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.SeparableTestGeometry
+import Analysis.Commutator.SeparableTestGeometry
 
 namespace OAI
 

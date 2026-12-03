@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveVirtualPairOccurrence
+import Computability.VPVNP.LiveVirtualPairOccurrence
 
 /-! # The native copy stage in the paper's pair coordinates -/
 

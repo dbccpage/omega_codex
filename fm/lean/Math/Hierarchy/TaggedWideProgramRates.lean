@@ -1,8 +1,8 @@
-import hierarchy.TaggedWidePrograms
-import hierarchy.ProtocolRAMFrozenWindowCost
-import hierarchy.ProtocolRAMGeneratedWriteCheap
-import hierarchy.ProtocolRAMSumScoresCheap
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.TaggedWidePrograms
+import Hierarchy.ProtocolRAMFrozenWindowCost
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Exact assembly cost of the two native controllers -/

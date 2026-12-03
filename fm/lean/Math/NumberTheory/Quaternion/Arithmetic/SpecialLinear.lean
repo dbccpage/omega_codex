@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.FiniteIndex
+import NumberTheory.Quaternion.Arithmetic.FiniteIndex
 
 /-! # Special Linear -/
 

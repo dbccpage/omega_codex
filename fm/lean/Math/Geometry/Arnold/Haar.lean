@@ -1,4 +1,4 @@
-import geometry.arnold.Tangent
+import Geometry.Arnold.Tangent
 
 namespace OAI
 

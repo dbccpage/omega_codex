@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.sphere.layout.Sharing
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
 
 /-! # Arity charges for tree routing -/
 

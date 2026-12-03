@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalLemma
-import combinatorics.balanced_ryser.probability.FiniteProbability
+import Combinatorics.BalancedRyser.Local.LocalLemma
+import Combinatorics.BalancedRyser.Probability.FiniteProbability
 
 namespace OAI
 

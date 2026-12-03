@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.CMGlobalSheafCycles
+import AlgebraicGeometry.ComplexMultiplication.CMGlobalSheafCycles
 
 /-! # Global Filtration -/
 

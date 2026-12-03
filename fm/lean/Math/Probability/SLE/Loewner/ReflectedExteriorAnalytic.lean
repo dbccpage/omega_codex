@@ -1,4 +1,4 @@
-import probability.sle.loewner.ReflectedCapacityChart
+import Probability.SLE.Loewner.ReflectedCapacityChart
 
 namespace OAI
 

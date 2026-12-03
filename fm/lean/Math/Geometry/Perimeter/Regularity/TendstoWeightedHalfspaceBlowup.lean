@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.SurfaceGradientConstSub
-import geometry.perimeter.regularity.AnnularCutoffTestAdmissible
+import Geometry.Perimeter.Regularity.SurfaceGradientConstSub
+import Geometry.Perimeter.Regularity.AnnularCutoffTestAdmissible
 
 namespace OAI
 

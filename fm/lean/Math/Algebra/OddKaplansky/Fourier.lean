@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SourceFit
+import Algebra.OddKaplansky.SourceFit
 
 namespace OAI
 

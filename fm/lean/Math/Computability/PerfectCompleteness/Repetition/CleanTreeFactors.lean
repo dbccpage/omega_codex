@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.foundations.HierarchicalArrays
-import computability.perfect_completeness.foundations.ProjectedCardinality
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Foundations.HierarchicalArrays
+import Computability.PerfectCompleteness.Foundations.ProjectedCardinality
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

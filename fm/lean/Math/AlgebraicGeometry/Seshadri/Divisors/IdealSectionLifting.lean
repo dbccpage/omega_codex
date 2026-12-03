@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.LocalUniversal
-import algebraic_geometry.seshadri.sheaves.AffineOrderRestriction
-import algebraic_geometry.seshadri.local_algebra.PowerIdeal
+import AlgebraicGeometry.Seshadri.Blowup.LocalUniversal
+import AlgebraicGeometry.Seshadri.Sheaves.AffineOrderRestriction
+import AlgebraicGeometry.Seshadri.LocalAlgebra.PowerIdeal
 
 namespace OAI
 

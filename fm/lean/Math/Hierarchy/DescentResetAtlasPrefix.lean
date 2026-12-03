@@ -1,6 +1,6 @@
-import hierarchy.DescentResetAtlasRoom
-import hierarchy.DescentGLPackedBlocks
-import hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentResetAtlasRoom
+import Hierarchy.DescentGLPackedBlocks
+import Hierarchy.DescentDatedOperandHeader
 
 namespace OAI
 /-! # The previous signed slots at the true start of the selected reset root program -/

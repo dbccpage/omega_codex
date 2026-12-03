@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedSlicedBooleanSite
-import combinatorics.progressions.estimates.SlicedSourceAccuracy
+import Combinatorics.Progressions.Estimates.AllocatedSlicedBooleanSite
+import Combinatorics.Progressions.Estimates.SlicedSourceAccuracy
 
 namespace OAI
 

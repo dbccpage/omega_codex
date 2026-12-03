@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.ProjectivePuncture
-import algebraic_topology.integral_homology.Sphere
+import AlgebraicTopology.IntegralHomology.ProjectivePuncture
+import AlgebraicTopology.IntegralHomology.Sphere
 
 namespace OAI
 

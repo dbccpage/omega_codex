@@ -16,7 +16,7 @@ import Mathlib.RingTheory.Localization.Integer
 import Mathlib.Tactic.Convert
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Push
-import computability.unique_games.quadratic.Block
+import Computability.UniqueGames.Quadratic.Block
 
 namespace OAI
 

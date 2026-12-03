@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sources.PhysicalBlockDomain
-import analysis.conductivity.variational.PhysicalTerminalBands
+import Analysis.Conductivity.Sources.PhysicalBlockDomain
+import Analysis.Conductivity.Variational.PhysicalTerminalBands
 
 namespace OAI
 

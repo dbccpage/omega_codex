@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexZeroRows
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexZeroRows
 
 namespace OAI
 

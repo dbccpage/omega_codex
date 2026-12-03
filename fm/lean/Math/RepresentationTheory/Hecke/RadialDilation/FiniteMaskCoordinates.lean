@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteMaskedGenerators
-import representation_theory.hecke.radial_dilation.RationalUnipotentGeneration
+import RepresentationTheory.Hecke.RadialDilation.FiniteMaskedGenerators
+import RepresentationTheory.Hecke.RadialDilation.RationalUnipotentGeneration
 
 /-! # Finite Mask Coordinates -/
 

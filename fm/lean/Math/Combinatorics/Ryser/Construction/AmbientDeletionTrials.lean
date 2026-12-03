@@ -1,7 +1,7 @@
-import combinatorics.ryser.construction.AmbientDeletionShapes
-import combinatorics.ryser.construction.AmbientDeletionGeometry
-import combinatorics.ryser.construction.GroupBounds
-import combinatorics.ryser.probability.ProductMap
+import Combinatorics.Ryser.Construction.AmbientDeletionShapes
+import Combinatorics.Ryser.Construction.AmbientDeletionGeometry
+import Combinatorics.Ryser.Construction.GroupBounds
+import Combinatorics.Ryser.Probability.ProductMap
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
 

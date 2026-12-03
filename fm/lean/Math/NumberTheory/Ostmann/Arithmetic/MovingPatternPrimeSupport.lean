@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternPriorRanges
-import number_theory.ostmann.arithmetic.MovingPatternFrequencyModulus
-import number_theory.ostmann.arithmetic.MovingArithmeticModulus
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPriorRanges
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFrequencyModulus
+import NumberTheory.Ostmann.Arithmetic.MovingArithmeticModulus
 
 namespace OAI
 

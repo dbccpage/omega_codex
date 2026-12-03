@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryJetSelected
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentConcreteEmbedding
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentConcreteScoped
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteSpecTarget
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteBaseline
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryJetSelected
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentConcreteEmbedding
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentConcreteScoped
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteSpecTarget
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteBaseline
 
 /-! Exact source jets and decoded native coefficient words for reconstruction.
 The optional marked factor is a violation query, and all free assignments remain. -/

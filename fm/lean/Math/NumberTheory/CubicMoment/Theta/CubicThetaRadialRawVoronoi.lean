@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialDual
-import number_theory.cubic_moment.theta.CubicThetaRawVoronoi
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialDual
+import NumberTheory.CubicMoment.Theta.CubicThetaRawVoronoi
 
 namespace OAI
 

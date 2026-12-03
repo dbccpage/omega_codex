@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateArithmeticPeriod
-import number_theory.joint_dickman.counting.RealPeriodicMoments
+import NumberTheory.JointDickman.Amplification.CandidateArithmeticPeriod
+import NumberTheory.JointDickman.Counting.RealPeriodicMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ActualArrayMeanScales
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsBasic
+import NumberTheory.Ostmann.QuadraticCenter.ActualArrayMeanScales
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsBasic
 
 namespace OAI
 

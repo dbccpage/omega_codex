@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.DualPairQuotientDimension
-import algebraic_geometry.resolution.blowups.GeneralIdempotentQuotientCenter
-import algebraic_geometry.resolution.blowups.NormalQuotientDualPair
-import algebraic_geometry.resolution.blowups.curve.CenterPointedFrame
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.DualPairQuotientDimension
+import AlgebraicGeometry.Resolution.Blowups.GeneralIdempotentQuotientCenter
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientDualPair
+import AlgebraicGeometry.Resolution.Blowups.Curve.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Center Pointed Frame -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPreparedRunAtCapacity
+import Computability.BorderVNP.DiagonalCalendarPreparedRunAtCapacity
 
 /-! # The original prefix source on the actual prepared decoder continuation -/
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TracePortCardinality
-import three_flat.diagonal.TraceStaticTable
-import three_flat.diagonal.TraceRowCostLemmas
+import ThreeFlat.Diagonal.TracePortCardinality
+import ThreeFlat.Diagonal.TraceStaticTable
+import ThreeFlat.Diagonal.TraceRowCostLemmas
 
 namespace OAI
 /-! # Polynomial ROM footprint of the common trace gate table and control ports -/

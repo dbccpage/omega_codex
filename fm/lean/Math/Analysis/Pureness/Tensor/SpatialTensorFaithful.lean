@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialRepresentationIndependence
+import Analysis.Pureness.Tensor.SpatialRepresentationIndependence
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

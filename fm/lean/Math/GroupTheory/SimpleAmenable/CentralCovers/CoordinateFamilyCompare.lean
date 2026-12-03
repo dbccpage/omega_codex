@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.SectorOffsetCoherence
+import GroupTheory.SimpleAmenable.PolygonGeometry.SectorOffsetCoherence
 
 namespace OAI
 

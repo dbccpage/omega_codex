@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DifferencePicardClasses
-import representation_theory.theta.geometric.LineBundleFieldTriviality
+import RepresentationTheory.Theta.Geometric.DifferencePicardClasses
+import RepresentationTheory.Theta.Geometric.LineBundleFieldTriviality
 
 /-! # Infinitesimal Difference Iso -/
 

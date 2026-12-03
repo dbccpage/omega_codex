@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.FourReduction
+import Probability.GaussianPropeller.FourReduction
 
 namespace OAI
 

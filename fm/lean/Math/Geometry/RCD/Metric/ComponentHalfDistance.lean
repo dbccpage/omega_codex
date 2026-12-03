@@ -1,7 +1,7 @@
-import geometry.rcd.transport.OptimalExactSplice
-import geometry.rcd.coordinates.NormalizedOptimalSubplan
-import geometry.rcd.transport.OptimalSubmeasureLength
-import geometry.rcd.transport.RenyiTransportNode
+import Geometry.RCD.Transport.OptimalExactSplice
+import Geometry.RCD.Coordinates.NormalizedOptimalSubplan
+import Geometry.RCD.Transport.OptimalSubmeasureLength
+import Geometry.RCD.Transport.RenyiTransportNode
 
 namespace OAI
 

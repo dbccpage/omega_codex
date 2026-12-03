@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.surface.CenterBlowupSmooth
-import algebraic_geometry.resolution.blowups.affine.BlowupSmoothEquiv
-import algebraic_geometry.resolution.blowups.global.CenterSmooth
-import algebraic_geometry.resolution.blowups.CanonicalSurfaceCenter
+import AlgebraicGeometry.Resolution.Blowups.Surface.CenterBlowupSmooth
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupSmoothEquiv
+import AlgebraicGeometry.Resolution.Blowups.Global.CenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.CanonicalSurfaceCenter
 
 /-! # Center Blowup Smooth -/
 

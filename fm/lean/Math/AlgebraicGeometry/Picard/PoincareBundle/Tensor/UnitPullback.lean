@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackMap
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackMap
 
 /-! # Unit Pullback -/
 

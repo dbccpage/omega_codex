@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TM2Locality
+import Combinatorics.KMedian.CookLevin.TM2Locality
 
 namespace OAI
 

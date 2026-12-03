@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RawPairRetention
-import probability.ballisticity.coupling.FreshWeightedTest
+import Probability.Ballisticity.Estimates.RawPairRetention
+import Probability.Ballisticity.Coupling.FreshWeightedTest
 
 namespace OAI
 

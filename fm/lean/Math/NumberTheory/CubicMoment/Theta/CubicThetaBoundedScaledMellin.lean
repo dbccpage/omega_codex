@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularUpperMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularUpperMellin
 
 namespace OAI
 

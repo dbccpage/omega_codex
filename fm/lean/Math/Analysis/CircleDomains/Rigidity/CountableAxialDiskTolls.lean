@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.BandIncidence
-import analysis.circle_domains.topology.ParallelDiskTolls
-import analysis.circle_domains.sobolev.RealCoordinateLines
+import Analysis.CircleDomains.Modulus.BandIncidence
+import Analysis.CircleDomains.Topology.ParallelDiskTolls
+import Analysis.CircleDomains.Sobolev.RealCoordinateLines
 
 namespace OAI
 

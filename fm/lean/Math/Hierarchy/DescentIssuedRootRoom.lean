@@ -1,8 +1,8 @@
-import hierarchy.DescentRootOperandRoom
-import hierarchy.DescentPreparedRootFit
-import hierarchy.DescentPreparedFallbackRanks
-import hierarchy.DescentRecordedRootBook
-import hierarchy.DescentPreparedReservations
+import Hierarchy.DescentRootOperandRoom
+import Hierarchy.DescentPreparedRootFit
+import Hierarchy.DescentPreparedFallbackRanks
+import Hierarchy.DescentRecordedRootBook
+import Hierarchy.DescentPreparedReservations
 
 namespace OAI
 /-! # All bank and instruction bounds of the issued reset book before execution -/

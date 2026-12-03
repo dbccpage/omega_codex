@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HopfHeatCommutation
+import Geometry.WeakHessian.HeatFlow.HopfHeatCommutation
 
 namespace OAI
 

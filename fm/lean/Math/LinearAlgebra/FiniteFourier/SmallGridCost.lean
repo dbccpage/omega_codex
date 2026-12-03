@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.GridStageCost
-import linear_algebra.finite_fourier.WorkingGridWord
-import linear_algebra.finite_fourier.UpperWorkspace
+import LinearAlgebra.FiniteFourier.GridStageCost
+import LinearAlgebra.FiniteFourier.WorkingGridWord
+import LinearAlgebra.FiniteFourier.UpperWorkspace
 
 /-! # Small-group complexity of geometric grids over arbitrary fields
 

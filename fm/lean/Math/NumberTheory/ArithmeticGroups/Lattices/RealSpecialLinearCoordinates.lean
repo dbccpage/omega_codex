@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.LatticeFrameAction
-import number_theory.arithmetic_groups.lattices.minkowski.Stabilizer
+import NumberTheory.ArithmeticGroups.Lattices.LatticeFrameAction
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.Stabilizer
 
 /-! # Real Special Linear Coordinates -/
 

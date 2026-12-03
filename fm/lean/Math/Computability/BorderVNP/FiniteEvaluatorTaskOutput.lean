@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorTaskCubeChoices
+import Computability.BorderVNP.FiniteEvaluatorTaskCubeChoices
 
 /-! # The exact intermediate RAM of every returned finite report history
 

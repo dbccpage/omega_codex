@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.PairCorrelation
-import probability.free_ising.estimates.SeparatedLocalSupports
-import probability.free_ising.estimates.TwoSeparatorRegression
-import probability.free_ising.trees.FreeLawConeMarkov
+import Probability.FreeIsing.Estimates.PairCorrelation
+import Probability.FreeIsing.Estimates.SeparatedLocalSupports
+import Probability.FreeIsing.Estimates.TwoSeparatorRegression
+import Probability.FreeIsing.Trees.FreeLawConeMarkov
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarTiledSamplers
-import group_theory.polycyclic_recognition.geometry.CartanPolarOffsetExponents
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarTiledSamplers
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarOffsetExponents
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

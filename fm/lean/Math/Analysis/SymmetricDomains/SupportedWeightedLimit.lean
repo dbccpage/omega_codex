@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.WeightedChartTwoSided
-import analysis.symmetric_domains.ClosedMaximizerRelation
-import analysis.symmetric_domains.LogarithmicPeakBound
-import analysis.symmetric_domains.FiniteUnion
+import Analysis.SymmetricDomains.WeightedChartTwoSided
+import Analysis.SymmetricDomains.ClosedMaximizerRelation
+import Analysis.SymmetricDomains.LogarithmicPeakBound
+import Analysis.SymmetricDomains.FiniteUnion
 
 namespace OAI
 

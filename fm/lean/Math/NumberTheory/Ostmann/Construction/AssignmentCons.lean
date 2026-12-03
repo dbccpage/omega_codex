@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeSources
+import NumberTheory.Ostmann.Construction.PrimeSources
 
 namespace OAI
 

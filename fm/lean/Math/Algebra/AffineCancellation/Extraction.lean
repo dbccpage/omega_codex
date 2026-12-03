@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.ModificationGrading
-import algebra.affine_cancellation.PolynomialDerivation
+import Algebra.AffineCancellation.ModificationGrading
+import Algebra.AffineCancellation.PolynomialDerivation
 
 namespace OAI
 

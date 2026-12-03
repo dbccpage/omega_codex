@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.AlmostLinear
-import combinatorics.edit_approximation.specification.Footprint
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.AlmostLinear
+import Combinatorics.EditApproximation.Specification.Footprint
+import Combinatorics.EditApproximation.Definitions
 
 /-! Concrete allocation traces preserve the cells in the certified Heap
 construction while keeping its allocation-bound certificates separate. -/

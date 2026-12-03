@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.FoldingGcdInput
-import topology.artin_groups.harmonic.UnfoldedColorOrthogonal
-import topology.artin_groups.cancellation.SphericalPositiveCancelLeft
+import Topology.ArtinGroups.ParabolicIntersections.FoldingGcdInput
+import Topology.ArtinGroups.Harmonic.UnfoldedColorOrthogonal
+import Topology.ArtinGroups.Cancellation.SphericalPositiveCancelLeft
 
 namespace OAI
 

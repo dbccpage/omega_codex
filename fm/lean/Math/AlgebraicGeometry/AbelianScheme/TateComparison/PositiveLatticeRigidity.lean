@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PositiveLatticeTorsion
-import number_theory.arithmetic_groups.Congruence
+import AlgebraicGeometry.AbelianScheme.TateComparison.PositiveLatticeTorsion
+import NumberTheory.ArithmeticGroups.Congruence
 
 /-! # Positive Lattice Rigidity -/
 

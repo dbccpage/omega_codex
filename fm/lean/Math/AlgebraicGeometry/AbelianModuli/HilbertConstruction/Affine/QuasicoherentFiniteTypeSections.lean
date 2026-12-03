@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverGeneratorFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverGeneratorFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
 import Mathlib.RingTheory.Localization.Finiteness
 
 /-! # Quasicoherent Finite Type Sections -/

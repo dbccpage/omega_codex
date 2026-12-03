@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcPackingSum
+import NumberTheory.TwoPoint.Fourier.MinorArcPackingSum
 
 namespace OAI
 

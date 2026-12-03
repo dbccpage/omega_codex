@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularStructuredWeightScaling
-import number_theory.cubic_moment.estimates.StructuredCutoffConsistency
-import number_theory.cubic_moment.estimates.StructuredPartition
+import NumberTheory.CubicMoment.Angular.AngularStructuredWeightScaling
+import NumberTheory.CubicMoment.Estimates.StructuredCutoffConsistency
+import NumberTheory.CubicMoment.Estimates.StructuredPartition
 
 namespace OAI
 

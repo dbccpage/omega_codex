@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ColorProduct
+import Dynamics.ConditionalShuffle.ColorProduct
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
 
 /-! # Underlying Descent -/
 

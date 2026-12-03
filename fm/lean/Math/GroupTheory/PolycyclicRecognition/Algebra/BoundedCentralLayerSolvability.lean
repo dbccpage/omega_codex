@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.FiniteCentralLayerAction
-import group_theory.polycyclic_recognition.algebra.FiniteCentralizerCommutator
-import group_theory.polycyclic_recognition.algebra.FiniteConjugationIndexBound
-import group_theory.polycyclic_recognition.algebra.TrivialCentralLayerDerived
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteCentralLayerAction
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteCentralizerCommutator
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteConjugationIndexBound
+import GroupTheory.PolycyclicRecognition.Algebra.TrivialCentralLayerDerived
 
 namespace OAI
 

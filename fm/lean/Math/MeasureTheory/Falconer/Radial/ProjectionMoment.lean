@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ProjectionEnergy
+import MeasureTheory.Falconer.Radial.ProjectionEnergy
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

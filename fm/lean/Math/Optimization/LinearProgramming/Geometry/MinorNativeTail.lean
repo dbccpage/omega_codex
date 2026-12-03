@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.ram.CallablePrepareBase
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallablePrepareBase
+import Optimization.LinearProgramming.OracleSpec.Compression
 import Init.Data.List.OfFn
 
 /-! Install a geometric address request in the native even bank. The first four

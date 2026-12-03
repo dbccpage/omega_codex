@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenSignedEmitter
+import Computability.BorderVNP.PackedFrozenSignedEmitter
 
 /-! # Fixing the emitted gate list before the physical literals are chosen -/
 

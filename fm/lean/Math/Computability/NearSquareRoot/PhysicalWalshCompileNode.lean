@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileNodeStep
-import computability.near_square_root.PhysicalWalshCompileNodeTrace
-import computability.near_square_root.PhysicalWalshCompileTie
-import computability.near_square_root.PhysicalWalshCompileBase
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeStep
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeTrace
+import Computability.NearSquareRoot.PhysicalWalshCompileTie
+import Computability.NearSquareRoot.PhysicalWalshCompileBase
 
 /-! # Generating and closing the recursive command for each selected plan -/
 

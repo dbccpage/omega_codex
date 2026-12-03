@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopClass
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTop
-import number_theory.padic_hodge.integral_comparison.TopCycleBaseChange
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopClass
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTop
+import NumberTheory.PadicHodge.IntegralComparison.TopCycleBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientChange
 
 /-! # Top Class Map -/
 

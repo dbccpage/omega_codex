@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CovectorPullbackParameters
-import geometry.surface_immersion.atlas.CompactCurvePhaseParameters
-import geometry.surface_immersion.atlas.FiniteCriticalQuadraticPhases
+import Geometry.SurfaceImmersion.Geometry.CovectorPullbackParameters
+import Geometry.SurfaceImmersion.Atlas.CompactCurvePhaseParameters
+import Geometry.SurfaceImmersion.Atlas.FiniteCriticalQuadraticPhases
 
 namespace OAI
 

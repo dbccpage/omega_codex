@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.FormulaNames
-import mathematical_physics.rapid_forcing.ForceSyntax
+import MathematicalPhysics.RapidForcing.FormulaNames
+import MathematicalPhysics.RapidForcing.ForceSyntax
 
 namespace OAI
 

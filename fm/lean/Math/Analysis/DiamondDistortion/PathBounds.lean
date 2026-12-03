@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.PathLenses
+import Analysis.DiamondDistortion.PathLenses
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.AdditiveIsoNaturality
-import number_theory.padic_hodge.geometric_comparison.rational.CohomologyLinearity
-import number_theory.padic_hodge.geometric_comparison.ProEtalePullback
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.AdditiveIsoNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Rational.CohomologyLinearity
+import NumberTheory.PadicHodge.GeometricComparison.ProEtalePullback
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Cohomology Iso Naturality -/
 

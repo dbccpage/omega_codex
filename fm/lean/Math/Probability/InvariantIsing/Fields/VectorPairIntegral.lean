@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.VectorLabeledPairLaw
-import probability.invariant_ising.fields.SeedPairIntegral
-import probability.invariant_ising.fields.SeedSharedKernel
+import Probability.InvariantIsing.Fields.VectorLabeledPairLaw
+import Probability.InvariantIsing.Fields.SeedPairIntegral
+import Probability.InvariantIsing.Fields.SeedSharedKernel
 
 namespace OAI
 

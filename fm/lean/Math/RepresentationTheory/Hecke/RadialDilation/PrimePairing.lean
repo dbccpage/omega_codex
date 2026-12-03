@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.PrimeChart
-import representation_theory.hecke.radial_dilation.FiniteBlockChart
+import RepresentationTheory.Hecke.RadialDilation.PrimeChart
+import RepresentationTheory.Hecke.RadialDilation.FiniteBlockChart
 
 /-! # Prime Pairing -/
 

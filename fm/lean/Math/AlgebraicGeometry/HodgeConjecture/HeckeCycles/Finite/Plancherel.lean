@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FourierHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FourierHeisenberg
 
 /-! # Plancherel -/
 

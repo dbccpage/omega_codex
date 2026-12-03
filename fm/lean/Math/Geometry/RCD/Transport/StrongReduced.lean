@@ -1,5 +1,5 @@
-import geometry.rcd.transport.CompressedFiniteUnique
-import geometry.rcd.transport.ReducedInterpolation
+import Geometry.RCD.Transport.CompressedFiniteUnique
+import Geometry.RCD.Transport.ReducedInterpolation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeightLimit
-import mathematical_physics.defocusing_nls.profile.RadialMatchedVelocity
-import mathematical_physics.defocusing_nls.profile.RadialPressureSmallness
-import mathematical_physics.defocusing_nls.profile.RadialAverageUniform
-import mathematical_physics.defocusing_nls.profile.RadialCompactTransform
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeightLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedVelocity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureSmallness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAverageUniform
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactTransform
 
 namespace OAI
 

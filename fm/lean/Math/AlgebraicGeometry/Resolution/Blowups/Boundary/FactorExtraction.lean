@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal.Order
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Ideal.Order
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Factor Extraction -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameFamily
-import number_theory.padic_hodge.integral_comparison.bounded.PrincipalCovers
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsSheafDetection
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameFamily
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PrincipalCovers
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsSheafDetection
 
 /-! # Witt Frame Cover -/
 

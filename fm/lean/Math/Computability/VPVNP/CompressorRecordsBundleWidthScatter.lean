@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsPortRankScan
-import computability.vpvnp.CompressorRecordsBundleLists
+import Computability.VPVNP.CompressorRecordsPortRankScan
+import Computability.VPVNP.CompressorRecordsBundleLists
 
 /-!
 # Sorting the old widths by absolute bundle and rank

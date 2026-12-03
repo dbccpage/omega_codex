@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFlatReplay
-import computability.border_vnp.ShortenSiteExecution
+import Computability.BorderVNP.DiagonalFlatReplay
+import Computability.BorderVNP.ShortenSiteExecution
 
 /-! # Actual site-to-site epochs acting on conditioned parameter polynomials -/
 

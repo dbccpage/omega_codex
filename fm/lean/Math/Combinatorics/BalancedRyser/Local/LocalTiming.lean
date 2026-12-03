@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Max
-import combinatorics.balanced_ryser.probability.EqualityPatternOrdering
+import Combinatorics.BalancedRyser.Probability.EqualityPatternOrdering
 
 namespace OAI
 

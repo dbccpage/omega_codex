@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRealWindows
-import number_theory.ostmann.arithmetic.MovingRootBudget
+import NumberTheory.Ostmann.Arithmetic.MovingRealWindows
+import NumberTheory.Ostmann.Arithmetic.MovingRootBudget
 
 namespace OAI
 

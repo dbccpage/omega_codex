@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupTangentAddition
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalFunctoriality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupTangentAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalFunctoriality
 
 /-! # Conormal Addition -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.TransverseReturnCoordinates
-import number_theory.duke_prime_degree.geometry.FineTransverseConjugates
+import NumberTheory.DukePrimeDegree.Dynamics.TransverseReturnCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.FineTransverseConjugates
 
 namespace OAI
 

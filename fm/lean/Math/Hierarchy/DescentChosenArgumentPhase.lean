@@ -1,10 +1,10 @@
-import hierarchy.DescentProfiledOrdinaryEntry
-import hierarchy.DescentProfiledOrdinaryBookRooms
-import hierarchy.DescentChosenArgumentVolume
-import hierarchy.DescentRegisteredEntryPaid
-import hierarchy.DescentOrdinaryChunkDigit
-import hierarchy.DescentWalshPrecision
-import hierarchy.DescentRegisteredOrdinaryResultRoom
+import Hierarchy.DescentProfiledOrdinaryEntry
+import Hierarchy.DescentProfiledOrdinaryBookRooms
+import Hierarchy.DescentChosenArgumentVolume
+import Hierarchy.DescentRegisteredEntryPaid
+import Hierarchy.DescentOrdinaryChunkDigit
+import Hierarchy.DescentWalshPrecision
+import Hierarchy.DescentRegisteredOrdinaryResultRoom
 
 namespace OAI
 /-! The complete native twelve-phase argument charge at the same selected cut and bus. -/

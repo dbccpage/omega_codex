@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactPrefixLaw
-import combinatorics.contingency_tables.sampling.ExactMatrixLookup
+import Combinatorics.ContingencyTables.Sampling.ExactPrefixLaw
+import Combinatorics.ContingencyTables.Sampling.ExactMatrixLookup
 
 namespace OAI
 

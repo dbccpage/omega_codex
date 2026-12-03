@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TotalOneQuasiIso
-import number_theory.padic_hodge.geometric_comparison.module.TotalHomotopyOne
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalOneQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalHomotopyOne
 
 /-! # Total Homotopy One -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.TupleIncidence
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Modulus.TupleIncidence
+import Analysis.CircleDomains.Probability.CircleNullImage
 
 namespace OAI
 

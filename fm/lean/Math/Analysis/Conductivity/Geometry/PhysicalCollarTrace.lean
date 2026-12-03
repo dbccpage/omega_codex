@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.CentralAnchor
-import analysis.conductivity.geometry.CollarVolumeBound
-import analysis.conductivity.fourier.AngularSignedTrace
+import Analysis.Conductivity.Variational.CentralAnchor
+import Analysis.Conductivity.Geometry.CollarVolumeBound
+import Analysis.Conductivity.Fourier.AngularSignedTrace
 
 namespace OAI
 

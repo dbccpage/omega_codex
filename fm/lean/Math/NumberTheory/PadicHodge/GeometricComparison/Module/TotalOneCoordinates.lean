@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.BicomplexLow
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatBoundary
+import NumberTheory.PadicHodge.GeometricComparison.BicomplexLow
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatBoundary
 
 /-! # Total One Coordinates -/
 

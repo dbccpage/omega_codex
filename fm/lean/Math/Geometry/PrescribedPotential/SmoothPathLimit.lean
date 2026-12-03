@@ -1,12 +1,12 @@
 import Mathlib
-import geometry.prescribed_potential.MatrixLimit
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.VolumePath
-import geometry.prescribed_potential.SmoothPathOpenness
-import geometry.prescribed_potential.PositiveOpenness
-import geometry.prescribed_potential.CompletedVolume
-import geometry.prescribed_potential.RealSmoothCompactness
+import Geometry.PrescribedPotential.MatrixLimit
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.VolumePath
+import Geometry.PrescribedPotential.SmoothPathOpenness
+import Geometry.PrescribedPotential.PositiveOpenness
+import Geometry.PrescribedPotential.CompletedVolume
+import Geometry.PrescribedPotential.RealSmoothCompactness
 
 namespace OAI
 

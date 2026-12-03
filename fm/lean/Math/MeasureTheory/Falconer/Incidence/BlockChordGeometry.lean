@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockProfileBallBound
-import measure_theory.falconer.incidence.BlockProfileCover
+import MeasureTheory.Falconer.Incidence.BlockProfileBallBound
+import MeasureTheory.Falconer.Incidence.BlockProfileCover
 
 namespace OAI
 

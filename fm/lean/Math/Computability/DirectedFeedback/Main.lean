@@ -1,7 +1,7 @@
 import Mathlib
-import computability.directed_feedback.machines.OutputSize
-import computability.directed_feedback.rank_graph.PacketLocality
-import computability.directed_feedback.cook_levin.NPTableau
+import Computability.DirectedFeedback.Machines.OutputSize
+import Computability.DirectedFeedback.RankGraph.PacketLocality
+import Computability.DirectedFeedback.CookLevin.NPTableau
 
 namespace OAI
 

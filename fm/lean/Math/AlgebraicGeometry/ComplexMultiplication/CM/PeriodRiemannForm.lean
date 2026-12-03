@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.cm.IntegralPolarization
-import algebraic_geometry.complex_multiplication.cm.PeriodSpace
+import AlgebraicGeometry.ComplexMultiplication.CM.IntegralPolarization
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodSpace
 
 /-! # Period Riemann Form -/
 

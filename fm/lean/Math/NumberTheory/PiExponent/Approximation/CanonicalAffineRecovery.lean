@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CanonicalRecoveryProperties
-import number_theory.pi_exponent.local_algebra.AffineIdealSections
-import number_theory.pi_exponent.local_algebra.IdealSectionRestriction
-import number_theory.pi_exponent.local_algebra.PresentedIdealIso
+import NumberTheory.PiExponent.Geometry.CanonicalRecoveryProperties
+import NumberTheory.PiExponent.LocalAlgebra.AffineIdealSections
+import NumberTheory.PiExponent.LocalAlgebra.IdealSectionRestriction
+import NumberTheory.PiExponent.LocalAlgebra.PresentedIdealIso
 
 namespace OAI
 

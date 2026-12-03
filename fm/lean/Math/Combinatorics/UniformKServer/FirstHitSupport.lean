@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.FirstHit
+import Combinatorics.UniformKServer.FirstHit
 
 namespace OAI
 

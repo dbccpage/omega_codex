@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.ContactPlacedGadgetProgram
-import mathematical_physics.continuum_coulomb.one_particle.ContactMediator
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactPlacedGadgetProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactMediator
 
 namespace OAI
 

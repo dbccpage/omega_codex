@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PowerEulerError
-import combinatorics.triangle_removal.process.TriangleIndex
+import Combinatorics.TriangleRemoval.Process.PowerEulerError
+import Combinatorics.TriangleRemoval.Process.TriangleIndex
 
 namespace OAI
 

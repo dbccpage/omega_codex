@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.LengthLoop
+import Combinatorics.IndependentSets.Machines.LengthLoop
 
 namespace OAI
 

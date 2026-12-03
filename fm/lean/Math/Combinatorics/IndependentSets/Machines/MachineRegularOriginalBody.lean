@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularLift
-import combinatorics.independent_sets.machines.MachineRegularMetadata
-import combinatorics.independent_sets.machines.MachineRegularFamily
-import combinatorics.independent_sets.machines.MachineRegularVertexBlock
-import combinatorics.independent_sets.expansion.PreprocessingFamilyBridge
+import Combinatorics.IndependentSets.Machines.MachineRegularLift
+import Combinatorics.IndependentSets.Machines.MachineRegularMetadata
+import Combinatorics.IndependentSets.Machines.MachineRegularFamily
+import Combinatorics.IndependentSets.Machines.MachineRegularVertexBlock
+import Combinatorics.IndependentSets.Expansion.PreprocessingFamilyBridge
 
 namespace OAI
 

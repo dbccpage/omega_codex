@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.MultiplicationAdjoint
+import Analysis.FiniteFactor.CrossedProduct.MultiplicationAdjoint
 
 namespace OAI
 

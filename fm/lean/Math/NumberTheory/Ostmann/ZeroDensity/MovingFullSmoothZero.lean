@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.MovingSpectatorZero
-import number_theory.ostmann.arithmetic.MovingFullSmooth
+import NumberTheory.Ostmann.ZeroDensity.MovingSpectatorZero
+import NumberTheory.Ostmann.Arithmetic.MovingFullSmooth
 
 namespace OAI
 

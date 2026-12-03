@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.QuotientPolynomialMk
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientPolynomialMk
 
 /-! # Quotient Polynomial Transition -/
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.AllSizeInduction
-import combinatorics.polynomial_vacuum.algebra.FiniteTranslation
+import Combinatorics.PolynomialVacuum.Algebra.AllSizeInduction
+import Combinatorics.PolynomialVacuum.Algebra.FiniteTranslation
 
 namespace OAI
 

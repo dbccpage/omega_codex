@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.FiberSupportedCycle
-import algebraic_geometry.divisors.line_bundles.closed.SupportedCycleGysin
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportedCycleGysin
 
 /-! # Fiber Supported Gysin -/
 

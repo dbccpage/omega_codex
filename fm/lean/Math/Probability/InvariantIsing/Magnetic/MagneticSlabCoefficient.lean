@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticSlabPDE
-import probability.invariant_ising.magnetic.MagneticSlabBoundary
-import probability.invariant_ising.magnetic.MagneticJetProduct
-import probability.invariant_ising.magnetic.MagneticFiniteFourth
+import Probability.InvariantIsing.Magnetic.MagneticSlabPDE
+import Probability.InvariantIsing.Magnetic.MagneticSlabBoundary
+import Probability.InvariantIsing.Magnetic.MagneticJetProduct
+import Probability.InvariantIsing.Magnetic.MagneticFiniteFourth
 
 namespace OAI
 

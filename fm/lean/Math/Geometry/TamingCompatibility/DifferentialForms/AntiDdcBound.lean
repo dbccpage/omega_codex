@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ManifoldComplexDifferential
+import Geometry.TamingCompatibility.Charts.ManifoldComplexDifferential
 
 namespace OAI
 

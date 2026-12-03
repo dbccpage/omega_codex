@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.calculus.boundary.ThirdData
+import Analysis.PDE.Elliptic.Calculus.Boundary.ThirdData
 
 /-! The local full third-order estimate at a flattened boundary for the
 actual nonlinear Moore equation. All derivative equations and global

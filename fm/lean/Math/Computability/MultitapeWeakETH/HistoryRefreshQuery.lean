@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.RefreshEntry
-import computability.multitape_weak_eth.HistoryChildren
+import Computability.MultitapeWeakETH.RefreshEntry
+import Computability.MultitapeWeakETH.HistoryChildren
 
 /-! # The refresh call's public operands on the retained chronological log -/
 

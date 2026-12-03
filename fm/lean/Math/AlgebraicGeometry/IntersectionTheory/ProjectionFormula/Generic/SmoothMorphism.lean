@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PointAlgebra
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PointAlgebra
 import Mathlib.RingTheory.Smooth.Field
 
 /-! # Smooth Morphism -/

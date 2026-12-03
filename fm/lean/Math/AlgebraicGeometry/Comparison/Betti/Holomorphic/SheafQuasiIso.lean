@@ -1,9 +1,9 @@
-import algebraic_geometry.comparison.betti.holomorphic.StalkExactness
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicZeroComparison
-import algebraic_geometry.comparison.betti.module.SheafStalkQuasiIso
-import algebraic_geometry.comparison.betti.SheafificationStalk
-import algebraic_geometry.comparison.betti.module.StalkExactFunctor
-import analysis.differential_forms.manifold.LocalPoincare
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StalkExactness
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicZeroComparison
+import AlgebraicGeometry.Comparison.Betti.Module.SheafStalkQuasiIso
+import AlgebraicGeometry.Comparison.Betti.SheafificationStalk
+import AlgebraicGeometry.Comparison.Betti.Module.StalkExactFunctor
+import Analysis.DifferentialForms.Manifold.LocalPoincare
 
 /-! # Sheaf Quasi Iso -/
 

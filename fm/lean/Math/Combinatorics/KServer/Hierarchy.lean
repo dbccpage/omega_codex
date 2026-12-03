@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.OutputRules
-import combinatorics.k_server.Trees
+import Combinatorics.KServer.OutputRules
+import Combinatorics.KServer.Trees
 
 namespace OAI
 

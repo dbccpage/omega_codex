@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialEtaLower
-import number_theory.ostmann.construction.SourceRangeSeparationConstruction
+import NumberTheory.Ostmann.Construction.InitialEtaLower
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationConstruction
 
 namespace OAI
 

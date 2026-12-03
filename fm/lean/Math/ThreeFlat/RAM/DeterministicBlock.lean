@@ -1,4 +1,4 @@
-import three_flat.ram.Weighted
+import ThreeFlat.RAM.Weighted
 
 namespace OAI
 /-! # Executing finite deterministic prefixes of a native program -/

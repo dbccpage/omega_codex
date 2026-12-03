@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialHardyWeight
+import MathematicalPhysics.DefocusingNLS.Profile.RadialHardyWeight
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 

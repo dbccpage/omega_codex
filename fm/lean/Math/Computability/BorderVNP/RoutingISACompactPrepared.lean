@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISACompactBatchMemory
-import computability.border_vnp.RoutingISACompactBatchScan
-import computability.border_vnp.RoutingISASparseCells
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISACompactBatchMemory
+import Computability.BorderVNP.RoutingISACompactBatchScan
+import Computability.BorderVNP.RoutingISASparseCells
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Chronological histories of the combined sparse-command preparation and dispatch
 

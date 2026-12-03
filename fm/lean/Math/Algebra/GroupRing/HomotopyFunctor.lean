@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.Milnor
+import Algebra.GroupRing.Milnor
 
 namespace OAI
 

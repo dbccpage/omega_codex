@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.CurveProjection
-import algebraic_geometry.seshadri.cohomology.AffineVanishing
-import algebraic_geometry.seshadri.intersection.PencilIntersection
+import AlgebraicGeometry.Seshadri.Geometry.CurveProjection
+import AlgebraicGeometry.Seshadri.Cohomology.AffineVanishing
+import AlgebraicGeometry.Seshadri.Intersection.PencilIntersection
 
 namespace OAI
 

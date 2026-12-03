@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemProject
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetStemProject
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # The time, hardware count and physical footprint of the stem projection -/

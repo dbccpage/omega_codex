@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkRoleChild
+import Computability.VPVNP.PairShrinkRoleChild
 
 /-! # The two pointers and ordered site list of a packed shrink child descriptor -/
 

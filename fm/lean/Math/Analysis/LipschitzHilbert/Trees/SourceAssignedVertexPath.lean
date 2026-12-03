@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedStoppedBound
+import Analysis.LipschitzHilbert.Trees.SourceAssignedStoppedBound
 
 namespace OAI
 

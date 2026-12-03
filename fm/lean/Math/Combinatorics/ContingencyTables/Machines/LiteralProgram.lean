@@ -1,7 +1,7 @@
-import combinatorics.matching_count.tapes.PackedExecution
-import combinatorics.matching_count.machines.OnlinePhysicalProgram
-import combinatorics.matching_count.machines.PhysicalProgramMap
-import combinatorics.matching_count.machines.PhysicalProgramSeal
+import Combinatorics.MatchingCount.Tapes.PackedExecution
+import Combinatorics.MatchingCount.Machines.OnlinePhysicalProgram
+import Combinatorics.MatchingCount.Machines.PhysicalProgramMap
+import Combinatorics.MatchingCount.Machines.PhysicalProgramSeal
 
 namespace OAI
 

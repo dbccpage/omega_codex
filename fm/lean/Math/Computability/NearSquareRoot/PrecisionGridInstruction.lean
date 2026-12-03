@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionGridLocalRulers
-import computability.near_square_root.PrecisionGridSplitRank
-import computability.near_square_root.SynchronizedBatchPhases
-import computability.near_square_root.SynchronizedBlockCardinality
+import Computability.NearSquareRoot.PrecisionGridLocalRulers
+import Computability.NearSquareRoot.PrecisionGridSplitRank
+import Computability.NearSquareRoot.SynchronizedBatchPhases
+import Computability.NearSquareRoot.SynchronizedBlockCardinality
 
 /-! # Computing a given synchronized phase gate on its physical block -/
 

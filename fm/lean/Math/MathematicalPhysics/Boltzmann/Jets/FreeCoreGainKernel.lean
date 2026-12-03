@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.compactness.NormalizedKernelAction
-import mathematical_physics.boltzmann.jets.JetEnvelopeTimeIntegral
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedKernelAction
+import MathematicalPhysics.Boltzmann.Jets.JetEnvelopeTimeIntegral
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

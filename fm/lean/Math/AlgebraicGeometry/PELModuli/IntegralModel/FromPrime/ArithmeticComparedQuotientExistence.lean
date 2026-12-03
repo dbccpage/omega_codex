@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsArithmeticQuotientExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.QuotientGeneric
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsArithmeticQuotientExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.QuotientGeneric
 
 /-! # Arithmetic Compared Quotient Existence -/
 

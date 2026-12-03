@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.PlaneFreeCech
+import AlgebraicGeometry.Seshadri.Cohomology.PlaneFreeCech
 
 namespace OAI
 

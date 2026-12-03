@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.OfflineDynamic
-import combinatorics.uniform_k_server.HiddenHistory
-import combinatorics.uniform_k_server.FiniteLawFinance
-import combinatorics.uniform_k_server.MetricRealization
+import Combinatorics.UniformKServer.OfflineDynamic
+import Combinatorics.UniformKServer.HiddenHistory
+import Combinatorics.UniformKServer.FiniteLawFinance
+import Combinatorics.UniformKServer.MetricRealization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensity
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeMaximal
+import Analysis.LipschitzHilbert.Packets.PacketDataDensity
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeMaximal
 
 namespace OAI
 

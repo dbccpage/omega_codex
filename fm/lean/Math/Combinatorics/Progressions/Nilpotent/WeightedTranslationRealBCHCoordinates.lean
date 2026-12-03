@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.estimates.TranslationShearExponentialOver
-import combinatorics.progressions.estimates.WeightedTranslationBaseGrading
-import combinatorics.progressions.polynomial.PolynomialTranslationExponentialSeries
+import Combinatorics.Progressions.Estimates.TranslationShearExponentialOver
+import Combinatorics.Progressions.Estimates.WeightedTranslationBaseGrading
+import Combinatorics.Progressions.Polynomial.PolynomialTranslationExponentialSeries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.PairCrossIdentity
+import Probability.SKGap.Terminal.PairCrossIdentity
 
 namespace OAI
 

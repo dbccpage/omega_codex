@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedDriftRegularity
-import geometry.weak_hessian.local_bounds.WeightedGraphInequality
+import Geometry.WeakHessian.LocalBounds.BoundedDriftRegularity
+import Geometry.WeakHessian.LocalBounds.WeightedGraphInequality
 
 namespace OAI
 

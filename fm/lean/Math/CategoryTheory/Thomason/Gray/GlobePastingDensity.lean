@@ -1,9 +1,9 @@
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.StrictAbelianization
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.strict.StrictIsomorphisms
-import category_theory.thomason.strict.StrictTerminalConeFunctor
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.StrictAbelianization
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 import Mathlib.CategoryTheory.Category.Preorder
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback
 import Mathlib.CategoryTheory.Limits.Types.Filtered

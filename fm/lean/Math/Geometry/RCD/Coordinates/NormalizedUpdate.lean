@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrozenJetTransport
-import geometry.rcd.sobolev.MetricCoercivity
+import Geometry.RCD.Coordinates.FrozenJetTransport
+import Geometry.RCD.Sobolev.MetricCoercivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineTuple
+import Computability.DirectedFeedback.Machines.MachineTuple
 
 namespace OAI
 

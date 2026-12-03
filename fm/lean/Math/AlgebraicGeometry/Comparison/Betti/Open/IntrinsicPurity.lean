@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.LocalHolomorphicPurity
+import AlgebraicGeometry.Comparison.Betti.LocalHolomorphicPurity
 
 /-! # Intrinsic Purity -/
 

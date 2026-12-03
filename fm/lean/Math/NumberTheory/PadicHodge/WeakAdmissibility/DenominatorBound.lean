@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.FiniteDeRhamP
-import number_theory.padic_hodge.weak_admissibility.ThetaDividedPowers
+import NumberTheory.PadicHodge.WeakAdmissibility.FiniteDeRhamP
+import NumberTheory.PadicHodge.WeakAdmissibility.ThetaDividedPowers
 
 /-! # Denominator Bound -/
 

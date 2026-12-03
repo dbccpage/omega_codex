@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorLocalOutgoing
-import mathematical_physics.defocusing_nls.profile.RadialExteriorFixedContinuation
-import mathematical_physics.defocusing_nls.profile.RadialExteriorSplice
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorLocalOutgoing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorFixedContinuation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorSplice
 
 namespace OAI
 

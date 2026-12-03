@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Task
+import Computability.IntegerMultiplication.Code.Task
 import Mathlib.Logic.Function.Iterate
 
 namespace OAI

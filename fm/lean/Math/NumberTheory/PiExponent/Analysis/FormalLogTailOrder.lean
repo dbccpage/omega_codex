@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.analysis.FormalLogTruncation
-import number_theory.pi_exponent.jets.BranchContact
+import NumberTheory.PiExponent.Analysis.FormalLogTruncation
+import NumberTheory.PiExponent.Jets.BranchContact
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.IndexedTwoShape
-import probability.perceptron.variational.TiltedVisitKernel
+import Probability.Perceptron.Variational.IndexedTwoShape
+import Probability.Perceptron.Variational.TiltedVisitKernel
 
 namespace OAI
 

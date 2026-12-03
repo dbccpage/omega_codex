@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.PoweringMachineRowBody
-import computability.unique_games.pcp.PoweringTableLayout
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.PoweringMachineRowBody
+import Computability.UniqueGames.PCP.PoweringTableLayout
 
 namespace OAI
 

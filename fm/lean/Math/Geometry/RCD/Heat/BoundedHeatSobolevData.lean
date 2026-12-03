@@ -1,4 +1,4 @@
-import geometry.rcd.heat.BoundedHeatGram
+import Geometry.RCD.Heat.BoundedHeatGram
 
 namespace OAI
 

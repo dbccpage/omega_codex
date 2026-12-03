@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankMergedLoad
-import computability.border_vnp.PackedInheritedPlacementTies
+import Computability.BorderVNP.PackedBankMergedLoad
+import Computability.BorderVNP.PackedInheritedPlacementTies
 
 /-! # The sorted physical cell directory with all final incidence ties
 

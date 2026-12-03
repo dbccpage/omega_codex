@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PhysicalNormalizedSpatialFactor
-import combinatorics.progressions.sampling.CeilGridScaleRatio
+import Combinatorics.Progressions.Geometry.PhysicalNormalizedSpatialFactor
+import Combinatorics.Progressions.Sampling.CeilGridScaleRatio
 
 namespace OAI
 

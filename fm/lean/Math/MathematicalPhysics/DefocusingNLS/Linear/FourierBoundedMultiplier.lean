@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFourier
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourier
 
 namespace OAI
 

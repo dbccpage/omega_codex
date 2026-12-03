@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.TensorRowAdviceLemmas
-import computability.perfect_completeness.decoding.HierarchicalDecoderMeetingLemmas
-import computability.perfect_completeness.decoding.RightDecoderWitness
-import computability.perfect_completeness.machines.OwnInputAffineSliceLemmas
+import Computability.PerfectCompleteness.Algebra.TensorRowAdviceLemmas
+import Computability.PerfectCompleteness.Decoding.HierarchicalDecoderMeetingLemmas
+import Computability.PerfectCompleteness.Decoding.RightDecoderWitness
+import Computability.PerfectCompleteness.Machines.OwnInputAffineSliceLemmas
 
 namespace OAI
 

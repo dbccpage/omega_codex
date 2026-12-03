@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.IsoValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.FrameRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FromOpenFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.InverseFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.IsoValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.FrameRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FromOpenFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InverseFrameTransitions
 
 /-! # Frame Presentation -/
 

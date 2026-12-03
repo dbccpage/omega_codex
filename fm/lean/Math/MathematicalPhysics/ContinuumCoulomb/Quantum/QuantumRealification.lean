@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnarySpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnarySpectrum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.algebra.MatrixTests
+import GroupTheory.PeriodicGroups.Algebra.MatrixTests
 
 namespace OAI
 

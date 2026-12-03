@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.PointedNumberFieldComponents
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.AlbaneseComponents
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedNumberFieldComponents
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.AlbaneseComponents
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
 
 /-! # Number Field Component Albanese -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.PolynomialPresentation
-import number_theory.padic_hodge.integral_comparison.finite.Generators
-import number_theory.padic_hodge.integral_comparison.crystalline.Presentation
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PolynomialPresentation
+import NumberTheory.PadicHodge.IntegralComparison.Finite.Generators
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Presentation
 
 /-! # Crystalline Frame -/
 

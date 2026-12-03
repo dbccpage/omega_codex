@@ -1,6 +1,6 @@
-import analysis.nonexpansive.CandidateLedgerJoin
-import analysis.nonexpansive.PrefixPredictionReindex
-import analysis.nonexpansive.LedgerPredictionLimits
+import Analysis.Nonexpansive.CandidateLedgerJoin
+import Analysis.Nonexpansive.PrefixPredictionReindex
+import Analysis.Nonexpansive.LedgerPredictionLimits
 
 namespace OAI
 

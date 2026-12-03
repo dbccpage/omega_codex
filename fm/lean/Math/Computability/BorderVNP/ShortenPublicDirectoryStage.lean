@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicDirectoryColumns
+import Computability.BorderVNP.ShortenPublicDirectoryColumns
 
 /-! # Physical pre-cable stage before the checked round serializer
 

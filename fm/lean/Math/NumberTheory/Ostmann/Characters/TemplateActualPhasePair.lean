@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateActualPhasePairRows
+import NumberTheory.Ostmann.Characters.TemplateActualPhasePairRows
 
 namespace OAI
 

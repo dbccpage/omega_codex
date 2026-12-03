@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.ThermodynamicLimit
-import probability.sk_barriers.parisi.QuantileStationarity
+import Probability.SKBarriers.Coverage.ThermodynamicLimit
+import Probability.SKBarriers.Parisi.QuantileStationarity
 
 namespace OAI
 

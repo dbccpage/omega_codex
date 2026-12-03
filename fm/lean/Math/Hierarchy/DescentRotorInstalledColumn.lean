@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorHostMetadata
+import Hierarchy.DescentRotorHostMetadata
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

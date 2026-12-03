@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalPhaseBuild
+import Computability.VPVNP.PairSimulationTerminalPhaseBuild
 
 /-!
 # Identifying the first two stages of an arbitrary accepting terminal trace

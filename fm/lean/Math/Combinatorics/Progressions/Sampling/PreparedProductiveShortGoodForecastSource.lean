@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedShortGoodForecastSource
+import Combinatorics.Progressions.Sampling.PreparedShortGoodForecastSource
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Data.Matrix.ColumnRowPartitioned
-import combinatorics.progressions.estimates.CocycleHorizontalNormalization
-import combinatorics.progressions.linear.SortedBasisTriangular
+import Combinatorics.Progressions.Estimates.CocycleHorizontalNormalization
+import Combinatorics.Progressions.Linear.SortedBasisTriangular
 
 namespace OAI
 

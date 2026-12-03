@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenSeedDescriptorPorts
+import Computability.BorderVNP.ShortenSeedDescriptorPorts
 
 /-!
 # Capacity of local bank slices for repeated interval records

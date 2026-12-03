@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.BlockExposure
+import Probability.BenjaminiSchramm.BlockExposure
 
 namespace OAI
 

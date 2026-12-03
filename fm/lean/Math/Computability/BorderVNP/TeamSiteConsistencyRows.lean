@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamEventRecords
-import computability.border_vnp.TeamTapeInputEmitChunks
-import computability.border_vnp.TeamTapeSortingLayout
+import Computability.BorderVNP.TeamEventRecords
+import Computability.BorderVNP.TeamTapeInputEmitChunks
+import Computability.BorderVNP.TeamTapeSortingLayout
 
 /-! # Chronology of the interleaved physical team rows
 

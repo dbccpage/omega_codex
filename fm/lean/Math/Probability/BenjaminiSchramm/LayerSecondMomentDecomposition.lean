@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerMaximumDecomposition
-import probability.benjamini_schramm.SlabSecondMoment
+import Probability.BenjaminiSchramm.LayerMaximumDecomposition
+import Probability.BenjaminiSchramm.SlabSecondMoment
 
 namespace OAI
 

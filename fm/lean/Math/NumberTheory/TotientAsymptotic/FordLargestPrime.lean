@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordCofactorCoordinates
+import NumberTheory.TotientAsymptotic.FordCofactorCoordinates
 
 namespace OAI
 

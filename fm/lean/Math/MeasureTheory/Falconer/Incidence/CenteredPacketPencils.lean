@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PacketResidualRows
+import MeasureTheory.Falconer.Estimates.PacketResidualRows
 
 namespace OAI
 

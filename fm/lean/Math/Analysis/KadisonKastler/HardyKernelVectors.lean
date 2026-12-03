@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HardyKernelShift
-import analysis.kadison_kastler.CharacterPacketTotality
-import analysis.kadison_kastler.RegularActionPackets
+import Analysis.KadisonKastler.HardyKernelShift
+import Analysis.KadisonKastler.CharacterPacketTotality
+import Analysis.KadisonKastler.RegularActionPackets
 
 namespace OAI
 

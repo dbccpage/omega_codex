@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawFinite
-import combinatorics.uniform_k_server.LiteralBound
+import Combinatorics.UniformKServer.RawFinite
+import Combinatorics.UniformKServer.LiteralBound
 
 namespace OAI
 

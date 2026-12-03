@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SymmetricSquarefreeMonotonicity
+import Combinatorics.Progressions.Estimates.SymmetricSquarefreeMonotonicity
 
 namespace OAI
 

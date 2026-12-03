@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ComplexCharacterConjugation
+import NumberTheory.Ostmann.ZeroDensity.ComplexCharacterConjugation
 
 namespace OAI
 

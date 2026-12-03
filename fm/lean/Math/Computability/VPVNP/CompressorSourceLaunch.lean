@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSourceOnline
-import computability.vpvnp.CompressorScriptSnapshot
+import Computability.VPVNP.CompressorSourceOnline
+import Computability.VPVNP.CompressorScriptSnapshot
 
 /-! # The physical launch certificate for the current script phase -/
 

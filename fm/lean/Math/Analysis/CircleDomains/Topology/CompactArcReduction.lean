@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.CompactPhysicalArcLaw
-import analysis.circle_domains.probability.CodeLawPhysicalOccupation
-import analysis.circle_domains.probability.DominatedDensity
-import analysis.circle_domains.sobolev.ShrinkingOccupationEnergy
+import Analysis.CircleDomains.Probability.CompactPhysicalArcLaw
+import Analysis.CircleDomains.Probability.CodeLawPhysicalOccupation
+import Analysis.CircleDomains.Probability.DominatedDensity
+import Analysis.CircleDomains.Sobolev.ShrinkingOccupationEnergy
 
 namespace OAI
 

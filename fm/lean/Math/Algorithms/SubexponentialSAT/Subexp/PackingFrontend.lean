@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingFrontendData
-import algorithms.subexponential_sat.SubexpPlanAlphabetBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingFrontendData
+import Algorithms.SubexponentialSAT.SubexpPlanAlphabetBounds
 
 namespace OAI.Algorithms
 

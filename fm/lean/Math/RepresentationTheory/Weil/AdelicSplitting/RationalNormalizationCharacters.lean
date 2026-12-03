@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.Assembly
-import representation_theory.weil.adelic_splitting.CharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.Assembly
+import RepresentationTheory.Weil.AdelicSplitting.CharacterProduct
 
 /-! # Rational Normalization Characters -/
 

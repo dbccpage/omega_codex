@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.GeometricMatrix
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.GeometricMatrix
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 import Mathlib.Algebra.BigOperators.ModEq
 import Mathlib.Data.Nat.ChineseRemainder
 import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphBallCover
-import measure_theory.falconer.geometry.ScalarSmallSumCover
+import MeasureTheory.Falconer.Graphs.GraphBallCover
+import MeasureTheory.Falconer.Geometry.ScalarSmallSumCover
 
 namespace OAI
 

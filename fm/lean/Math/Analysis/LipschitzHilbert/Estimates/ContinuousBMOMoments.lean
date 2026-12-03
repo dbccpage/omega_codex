@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ContinuousBMOTail
-import analysis.lipschitz_hilbert.estimates.GeometricTailMoments
+import Analysis.LipschitzHilbert.Estimates.ContinuousBMOTail
+import Analysis.LipschitzHilbert.Estimates.GeometricTailMoments
 
 namespace OAI
 

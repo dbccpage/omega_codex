@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.MinimizingCorner
+import Geometry.WeakMTW.Geodesics.MinimizingCorner
 
 namespace OAI
 

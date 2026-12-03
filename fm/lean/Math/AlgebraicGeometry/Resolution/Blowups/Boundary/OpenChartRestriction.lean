@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary_model.ModelRestriction
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.ModelRestriction
 
 /-! # Open Chart Restriction -/
 

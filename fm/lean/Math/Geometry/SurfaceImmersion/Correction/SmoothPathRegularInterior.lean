@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothFiniteRegularPath
+import Geometry.SurfaceImmersion.Whitney.SmoothFiniteRegularPath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexConstantPolynomialKernel
-import linear_algebra.matrix_multiplication.separation.ComplexLabelHierarchySeparation
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexConstantPolynomialKernel
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexLabelHierarchySeparation
 
 namespace OAI
 

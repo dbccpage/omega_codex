@@ -1,5 +1,5 @@
-import probability.diluted_spin.NormalizationSymmetry
-import probability.diluted_spin.RealEncoding
+import Probability.DilutedSpin.NormalizationSymmetry
+import Probability.DilutedSpin.RealEncoding
 
 namespace OAI
 

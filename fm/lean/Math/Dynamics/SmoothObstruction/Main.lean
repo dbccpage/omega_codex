@@ -1,6 +1,6 @@
-import dynamics.smooth_obstruction.Counting
-import dynamics.smooth_obstruction.BoundaryDensity
-import dynamics.smooth_obstruction.Obstruction
+import Dynamics.SmoothObstruction.Counting
+import Dynamics.SmoothObstruction.BoundaryDensity
+import Dynamics.SmoothObstruction.Obstruction
 
 namespace OAI
 

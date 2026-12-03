@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.ExternalChronologyStageLaws
+import SetTheory.PartitionPrinciple.Transfinite.ExternalChronologyStageLaws
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
-import number_theory.ostmann.zero_density.GammaStripBound
+import NumberTheory.Ostmann.ZeroDensity.GammaStripBound
 
 namespace OAI
 

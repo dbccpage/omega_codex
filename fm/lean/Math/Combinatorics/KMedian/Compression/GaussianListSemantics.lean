@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.GaussianListSize
-import combinatorics.k_median.compression.GaussianListPivot
+import Combinatorics.KMedian.Compression.GaussianListSize
+import Combinatorics.KMedian.Compression.GaussianListPivot
 
 namespace OAI
 

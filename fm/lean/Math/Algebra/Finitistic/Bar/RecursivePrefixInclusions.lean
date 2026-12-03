@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.LeadingTotalEmbedding
+import Algebra.Finitistic.Bar.LeadingTotalEmbedding
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits

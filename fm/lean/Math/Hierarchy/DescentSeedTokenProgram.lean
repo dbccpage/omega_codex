@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedHeaderFloorNumbers
-import hierarchy.DescentSeedPrintedPitch
-import hierarchy.DescentSeedTokenSourceProgram
-import hierarchy.DescentSeedTokenTransposition
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentSeedHeaderFloorNumbers
+import Hierarchy.DescentSeedPrintedPitch
+import Hierarchy.DescentSeedTokenSourceProgram
+import Hierarchy.DescentSeedTokenTransposition
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentPrimitivePaletteToken
 
 namespace OAI
 /-! # First global primitive role page, native program and word costs -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.Holomorphic
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Holomorphic
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicPullback
 
 /-! # Open Naturality -/
 

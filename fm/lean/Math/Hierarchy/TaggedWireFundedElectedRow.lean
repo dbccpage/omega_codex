@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFundedDate
-import hierarchy.TaggedWireFundedPacketWord
-import hierarchy.ProbeFixedElectedSource
-import hierarchy.ProbeFixedReadbackProducer
+import Hierarchy.TaggedWireFundedDate
+import Hierarchy.TaggedWireFundedPacketWord
+import Hierarchy.ProbeFixedElectedSource
+import Hierarchy.ProbeFixedReadbackProducer
 
 namespace OAI
 /-! # The actual elected packet installation for every row of a funded prefix -/

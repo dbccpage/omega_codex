@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcLogLog
-import number_theory.two_point.fourier.MinorArcParameterTypical
+import NumberTheory.TwoPoint.Fourier.MinorArcLogLog
+import NumberTheory.TwoPoint.Fourier.MinorArcParameterTypical
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedLookup
-import computability.border_vnp.ShortenSeedIntervals
+import Computability.BorderVNP.PackedLookup
+import Computability.BorderVNP.ShortenSeedIntervals
 
 /-! # Counting moved cable widths from sparse public rows
 

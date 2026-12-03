@@ -1,5 +1,5 @@
-import analysis.operator_algebra.HilbertDualOperators
-import analysis.operator_algebra.HilbertSchmidtUnitaryActions
+import Analysis.OperatorAlgebra.HilbertDualOperators
+import Analysis.OperatorAlgebra.HilbertSchmidtUnitaryActions
 
 namespace OAI
 

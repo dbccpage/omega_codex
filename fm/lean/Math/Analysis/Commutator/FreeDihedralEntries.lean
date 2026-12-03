@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DihedralExpectationEntries
-import analysis.commutator.FreeHilbertEntries
+import Analysis.Commutator.DihedralExpectationEntries
+import Analysis.Commutator.FreeHilbertEntries
 
 namespace OAI
 

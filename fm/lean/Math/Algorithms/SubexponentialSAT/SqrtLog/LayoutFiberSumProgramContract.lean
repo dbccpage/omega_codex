@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutFiberSumProgramNative
-import algorithms.subexponential_sat.sqrt_log.BucketProgramProducedRankLiteral
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutFiberSumProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramProducedRankLiteral
 
 namespace OAI.Algorithms
 

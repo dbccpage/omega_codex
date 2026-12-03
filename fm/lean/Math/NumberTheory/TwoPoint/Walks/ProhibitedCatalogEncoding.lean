@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.EncodedBadSum
+import NumberTheory.TwoPoint.Bounds.EncodedBadSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeHaarClosure
+import Analysis.KadisonKastler.FreeHaarClosure
 import Mathlib.Analysis.Fourier.AddCircle
 
 namespace OAI

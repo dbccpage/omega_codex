@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.OpenSubgroupOrbit
-import number_theory.prime_packets.RootSubgroups
+import NumberTheory.DukePrimeDegree.Dynamics.OpenSubgroupOrbit
+import NumberTheory.PrimePackets.RootSubgroups
 
 namespace OAI
 

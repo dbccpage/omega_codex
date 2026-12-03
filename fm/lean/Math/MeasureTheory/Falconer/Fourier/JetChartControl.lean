@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.UniformJetBudget
-import measure_theory.falconer.fourier.DescriptorJetMeasurable
-import measure_theory.falconer.geometry.AmbientChartBudget
-import measure_theory.falconer.fourier.ChartSymbolControl
+import MeasureTheory.Falconer.Fourier.UniformJetBudget
+import MeasureTheory.Falconer.Fourier.DescriptorJetMeasurable
+import MeasureTheory.Falconer.Geometry.AmbientChartBudget
+import MeasureTheory.Falconer.Fourier.ChartSymbolControl
 
 namespace OAI
 

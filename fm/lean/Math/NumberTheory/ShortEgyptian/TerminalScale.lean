@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.TerminalExpansion
+import NumberTheory.ShortEgyptian.TerminalExpansion
 
 namespace OAI
 

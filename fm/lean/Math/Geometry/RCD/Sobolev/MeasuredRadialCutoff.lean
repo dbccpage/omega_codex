@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.NestedBallCutoff
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Sobolev.NestedBallCutoff
+import Geometry.RCD.Harmonic.PointedRadialDistance
 
 namespace OAI
 

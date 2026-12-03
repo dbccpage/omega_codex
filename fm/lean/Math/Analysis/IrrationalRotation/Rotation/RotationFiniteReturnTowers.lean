@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.RecursiveReturnTowerFits
-import analysis.irrational_rotation.rotation.RotationReturnTowers
-import analysis.irrational_rotation.rotation.RotationShrinkingBases
+import Analysis.IrrationalRotation.Analysis.RecursiveReturnTowerFits
+import Analysis.IrrationalRotation.Rotation.RotationReturnTowers
+import Analysis.IrrationalRotation.Rotation.RotationShrinkingBases
 
 namespace OAI
 

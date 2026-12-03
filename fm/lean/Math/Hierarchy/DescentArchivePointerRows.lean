@@ -1,4 +1,4 @@
-import hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentArchiveCellRead
 
 namespace OAI
 /-! Four pointer fields of the original chronological archive at each actual operand. -/

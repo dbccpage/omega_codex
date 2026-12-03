@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.LogRieszDerivatives
-import number_theory.joint_dickman.amplification.LogScaleComparison
+import NumberTheory.JointDickman.Analysis.LogRieszDerivatives
+import NumberTheory.JointDickman.Amplification.LogScaleComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CechZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoherentCechFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ZariskiDegreeZeroFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CechZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoherentCechFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ZariskiDegreeZeroFiniteness
 
 /-! # Zariski Cohomology Finiteness -/
 

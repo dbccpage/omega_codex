@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteImages
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteImages
 
 /-! # Dual Pullback -/
 

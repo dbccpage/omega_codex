@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.WedgeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.WedgeNaturality
 import Mathlib.LinearAlgebra.Alternating.Uncurry.Fin
 
 /-! # Wedge Signs -/

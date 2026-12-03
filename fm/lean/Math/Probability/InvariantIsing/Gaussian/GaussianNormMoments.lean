@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianOperatorMean
+import Probability.InvariantIsing.Gaussian.GaussianOperatorMean
 
 namespace OAI
 

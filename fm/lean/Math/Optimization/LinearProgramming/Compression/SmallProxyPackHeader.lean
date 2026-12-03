@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.ArrayFill
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.ArrayFill
 import Mathlib.Tactic
 
 /-! Write the three scratch zeros, grid denominator, and affine constant of the

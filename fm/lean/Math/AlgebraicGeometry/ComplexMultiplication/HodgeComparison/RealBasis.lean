@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HermitianMatrixPositive
-import algebraic_geometry.complex_multiplication.hodge_comparison.Metric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HermitianMatrixPositive
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Metric
 import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-! # Real Basis -/

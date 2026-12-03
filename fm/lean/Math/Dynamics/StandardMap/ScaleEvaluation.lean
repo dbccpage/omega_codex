@@ -1,4 +1,4 @@
-import dynamics.standard_map.BandIntensity
+import Dynamics.StandardMap.BandIntensity
 
 namespace OAI
 

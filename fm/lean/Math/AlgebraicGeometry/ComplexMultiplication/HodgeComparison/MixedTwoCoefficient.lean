@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerDifferential
-import analysis.differential_forms.manifold.ComplexDerivativeParts
-import analysis.hodge_theory.decomposition.KahlerMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerDifferential
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
+import Analysis.HodgeTheory.Decomposition.KahlerMetric
 
 /-! # Mixed Two Coefficient -/
 

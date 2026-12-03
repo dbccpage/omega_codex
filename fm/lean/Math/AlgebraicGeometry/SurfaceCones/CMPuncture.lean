@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.ModelSheaf
+import AlgebraicGeometry.SurfaceCones.ModelSheaf
 
 namespace OAI
 

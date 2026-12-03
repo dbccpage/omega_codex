@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ProjectionSlopeDifferential
+import Geometry.SurfaceImmersion.Geometry.ProjectionSlopeDifferential
 
 namespace OAI
 

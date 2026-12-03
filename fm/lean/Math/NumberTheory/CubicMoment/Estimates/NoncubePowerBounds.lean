@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.UniformNoncubeGap
+import NumberTheory.CubicMoment.Estimates.UniformNoncubeGap
 
 namespace OAI
 

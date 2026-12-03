@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.ClassComparison
-import linear_algebra.spectral_books.ComparisonPreorder
-import linear_algebra.spectral_books.ComparisonStates
-import linear_algebra.spectral_books.site_tensor.ComparisonBound
+import LinearAlgebra.SpectralBooks.ClassComparison
+import LinearAlgebra.SpectralBooks.ComparisonPreorder
+import LinearAlgebra.SpectralBooks.ComparisonStates
+import LinearAlgebra.SpectralBooks.SiteTensor.ComparisonBound
 
 /-!
 # Strict spectral comparison over every field

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.normalized.KernelBaseChange
+import RepresentationTheory.Theta.Geometric.Normalized.KernelBaseChange
 import Mathlib.RingTheory.Ideal.Nonunits
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.Frobenius
+import Geometry.KahlerSplitting.Frobenius
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedReferenceCohomology
-import algebra.finitistic.selected.SelectedTensorSplitting
-import algebra.finitistic.selected.SelectedChainAction
+import Algebra.Finitistic.Selected.SelectedReferenceCohomology
+import Algebra.Finitistic.Selected.SelectedTensorSplitting
+import Algebra.Finitistic.Selected.SelectedChainAction
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import hierarchy.DescentGlobalControlRoom
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! Bit cost of clipped word scans with a polynomial shared-table allowance. -/

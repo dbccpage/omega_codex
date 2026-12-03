@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyScanLeaves
+import Hierarchy.DescentColonyScanLeaves
 
 namespace OAI
 /-! # Host-site indexing preserves the exact computed colony score -/

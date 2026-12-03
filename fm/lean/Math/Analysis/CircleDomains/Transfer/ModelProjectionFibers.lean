@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ProjectionEndFibers
-import analysis.circle_domains.topology.CompactScalarModel
+import Analysis.CircleDomains.Selection.ProjectionEndFibers
+import Analysis.CircleDomains.Topology.CompactScalarModel
 
 namespace OAI
 

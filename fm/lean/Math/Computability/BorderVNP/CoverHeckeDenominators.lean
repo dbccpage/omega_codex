@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverHeckeRotation
-import computability.border_vnp.CoverHeckeCorrespondenceWords
+import Computability.BorderVNP.CoverHeckeRotation
+import Computability.BorderVNP.CoverHeckeCorrespondenceWords
 import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!

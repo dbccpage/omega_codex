@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialTestNorm
+import MeasureTheory.Falconer.Radial.RadialTestNorm
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 

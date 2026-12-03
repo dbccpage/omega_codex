@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.FreshObservedSandwichBarrier
-import analysis.coulomb_ionization.radial_bounds.TailInitialEventuallyBarrier
-import analysis.coulomb_ionization.ionization.PricedAnnularCountBarrier
+import Analysis.CoulombIonization.Localization.FreshObservedSandwichBarrier
+import Analysis.CoulombIonization.RadialBounds.TailInitialEventuallyBarrier
+import Analysis.CoulombIonization.Ionization.PricedAnnularCountBarrier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.WeightedCauchy
+import MeasureTheory.Falconer.Estimates.WeightedCauchy
 
 namespace OAI
 

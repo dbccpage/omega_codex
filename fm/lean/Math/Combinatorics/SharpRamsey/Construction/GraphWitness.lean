@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.FiniteIteration
-import combinatorics.sharp_ramsey.parameters.NoContext
-import combinatorics.sharp_ramsey.construction.InitialLaw
+import Combinatorics.SharpRamsey.Parameters.FiniteIteration
+import Combinatorics.SharpRamsey.Parameters.NoContext
+import Combinatorics.SharpRamsey.Construction.InitialLaw
 
 namespace OAI
 

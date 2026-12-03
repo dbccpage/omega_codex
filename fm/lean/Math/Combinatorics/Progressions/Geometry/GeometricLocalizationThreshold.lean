@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.LocalizationPolynomialScales
+import Combinatorics.Progressions.Polynomial.LocalizationPolynomialScales
 
 namespace OAI
 

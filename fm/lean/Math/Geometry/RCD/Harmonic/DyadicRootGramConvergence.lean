@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.DyadicRootDirectionConvergence
-import geometry.rcd.coordinates.UnitCoordinateDirections
-import geometry.rcd.harmonic.MixedGramL1
+import Geometry.RCD.Harmonic.DyadicRootDirectionConvergence
+import Geometry.RCD.Coordinates.UnitCoordinateDirections
+import Geometry.RCD.Harmonic.MixedGramL1
 
 namespace OAI
 

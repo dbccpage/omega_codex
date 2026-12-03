@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ChildQueueBounds
-import computability.quantum_factoring.FirstProperEmission
+import Computability.QuantumFactoring.ChildQueueBounds
+import Computability.QuantumFactoring.FirstProperEmission
 
 namespace OAI
 

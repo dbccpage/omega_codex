@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ActualCenteredBudget
-import number_theory.ostmann.supply.SupplyRadiusBounds
+import NumberTheory.Ostmann.Supply.ActualCenteredBudget
+import NumberTheory.Ostmann.Supply.SupplyRadiusBounds
 
 namespace OAI
 

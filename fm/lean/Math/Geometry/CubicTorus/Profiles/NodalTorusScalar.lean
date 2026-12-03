@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.PlanarWeakGradient
+import Geometry.CubicTorus.Profiles.PlanarWeakGradient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.ModelFlattenedSelection
+import Analysis.CircleDomains.Transfer.ModelFlattenedSelection
 
 namespace OAI
 

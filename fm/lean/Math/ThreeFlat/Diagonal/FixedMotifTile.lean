@@ -1,6 +1,6 @@
-import three_flat.diagonal.MotifDemandPadding
-import three_flat.diagonal.MotifBinaryPacking
-import three_flat.diagonal.MotifPayload
+import ThreeFlat.Diagonal.MotifDemandPadding
+import ThreeFlat.Diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.MotifPayload
 
 namespace OAI
 /-! # Finite base tiles and common scale

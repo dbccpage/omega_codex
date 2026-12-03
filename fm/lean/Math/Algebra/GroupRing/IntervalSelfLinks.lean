@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.MatchedLabels
+import Algebra.GroupRing.MatchedLabels
 
 namespace OAI
 

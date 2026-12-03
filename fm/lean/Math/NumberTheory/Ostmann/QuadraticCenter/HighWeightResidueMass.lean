@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.HalfKernelRankin
-import number_theory.ostmann.preliminaries.DivisibleResidueCount
+import NumberTheory.Ostmann.QuadraticCenter.HalfKernelRankin
+import NumberTheory.Ostmann.Preliminaries.DivisibleResidueCount
 
 namespace OAI
 

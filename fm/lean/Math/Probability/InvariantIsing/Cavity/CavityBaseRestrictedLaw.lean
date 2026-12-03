@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityBaseCutoffFactor
-import probability.invariant_ising.cavity.CavityCutoffMap
-import probability.invariant_ising.cavity.CavitySpinSplit
+import Probability.InvariantIsing.Cavity.CavityBaseCutoffFactor
+import Probability.InvariantIsing.Cavity.CavityCutoffMap
+import Probability.InvariantIsing.Cavity.CavitySpinSplit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.finite.PieriRows62
-import representation_theory.universal_square.finite.PieriRows64
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Finite.PieriRows62
+import RepresentationTheory.UniversalSquare.Finite.PieriRows64
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.open.TwistKernel
-import algebraic_geometry.pel_moduli.integral_model.RestrictionTopValues
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.TwistKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.RestrictionTopValues
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-! # Closed Twist Kernel -/

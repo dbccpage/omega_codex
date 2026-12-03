@@ -1,5 +1,5 @@
-import geometry.rcd.transport.BoundedEntropyClosed
-import geometry.rcd.transport.CompressedPlanMixture
+import Geometry.RCD.Transport.BoundedEntropyClosed
+import Geometry.RCD.Transport.CompressedPlanMixture
 
 namespace OAI
 

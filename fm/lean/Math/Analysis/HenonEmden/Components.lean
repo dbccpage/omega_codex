@@ -1,4 +1,4 @@
-import analysis.henon_emden.CapContinuity
+import Analysis.HenonEmden.CapContinuity
 
 namespace OAI
 

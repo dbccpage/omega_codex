@@ -1,4 +1,4 @@
-import algebra.formula_hitting.BitModel
+import Algebra.FormulaHitting.BitModel
 import Mathlib.Data.Nat.Size
 import Lean.Elab.Tactic.Omega
 import Mathlib.Tactic.Ring

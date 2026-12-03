@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringEnumeration
-import computability.vertex_cover.pcp.PoweringOpinionTables
-import computability.vertex_cover.pcp.GenericGraphTables
+import Computability.VertexCover.PCP.PoweringEnumeration
+import Computability.VertexCover.PCP.PoweringOpinionTables
+import Computability.VertexCover.PCP.GenericGraphTables
 
 namespace OAI
 

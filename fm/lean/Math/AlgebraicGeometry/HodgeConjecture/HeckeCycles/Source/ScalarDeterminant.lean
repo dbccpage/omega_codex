@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.NormOneScalar
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryEq
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.NormOneScalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryEq
 
 /-! # Scalar Determinant -/
 

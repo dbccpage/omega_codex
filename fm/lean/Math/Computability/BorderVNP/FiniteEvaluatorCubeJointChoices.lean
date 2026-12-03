@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleNative
-import computability.border_vnp.CubeTeamPrivateKeysPath
-import computability.border_vnp.DiagonalNativeSignedTags
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleNative
+import Computability.BorderVNP.CubeTeamPrivateKeysPath
+import Computability.BorderVNP.DiagonalNativeSignedTags
 
 /-! # Unique physical assignment recovered from actual owned-group returns
 

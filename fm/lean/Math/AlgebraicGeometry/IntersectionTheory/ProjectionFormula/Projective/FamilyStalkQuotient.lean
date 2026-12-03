@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.FamilyKernel
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyRegularity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.FamilyKernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyRegularity
 
 /-! # Family Stalk Quotient -/
 

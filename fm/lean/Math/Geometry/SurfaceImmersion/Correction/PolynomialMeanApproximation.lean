@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialSlowFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialSlowFamily
 
 namespace OAI
 

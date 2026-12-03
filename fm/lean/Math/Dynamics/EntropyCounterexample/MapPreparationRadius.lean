@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.MapBoundedOrbit
-import dynamics.entropy_counterexample.MapFiniteOrbit
+import Dynamics.EntropyCounterexample.MapBoundedOrbit
+import Dynamics.EntropyCounterexample.MapFiniteOrbit
 
 namespace OAI
 

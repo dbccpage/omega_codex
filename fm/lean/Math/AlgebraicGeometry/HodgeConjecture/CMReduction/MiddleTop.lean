@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Endpoints
-import algebraic_geometry.hodge_conjecture.cm_reduction.GeometricPairing
-import algebraic_geometry.hodge_conjecture.Kunneth
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Endpoints
+import AlgebraicGeometry.HodgeConjecture.CMReduction.GeometricPairing
+import AlgebraicGeometry.HodgeConjecture.Kunneth
 
 /-! # Middle Top -/
 

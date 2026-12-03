@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.shaving.FieldStage
-import linear_algebra.matrix_exponent.lookup.Network
-import linear_algebra.matrix_exponent.shaving.Defs
-import linear_algebra.matrix_exponent.network.Matrix
-import linear_algebra.matrix_exponent.Distinctness
+import LinearAlgebra.MatrixExponent.Shaving.FieldStage
+import LinearAlgebra.MatrixExponent.Lookup.Network
+import LinearAlgebra.MatrixExponent.Shaving.Defs
+import LinearAlgebra.MatrixExponent.Network.Matrix
+import LinearAlgebra.MatrixExponent.Distinctness
 
 section
 /-!

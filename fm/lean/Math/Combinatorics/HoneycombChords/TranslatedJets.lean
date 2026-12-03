@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.PhysicalFactors
+import Combinatorics.HoneycombChords.PhysicalFactors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.StandardIntersectionRing
-import algebraic_geometry.sheaf_cohomology.projective.MvPolynomialClosure
+import AlgebraicGeometry.SheafCohomology.Projective.StandardIntersectionRing
+import AlgebraicGeometry.SheafCohomology.Projective.MvPolynomialClosure
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Space Smooth -/

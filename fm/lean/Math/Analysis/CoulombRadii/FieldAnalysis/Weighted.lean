@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.HighProjection
-import analysis.coulomb_radii.localization.DyadicTailPartial
+import Analysis.CoulombRadii.FieldAnalysis.HighProjection
+import Analysis.CoulombRadii.Localization.DyadicTailPartial
 
 namespace OAI
 

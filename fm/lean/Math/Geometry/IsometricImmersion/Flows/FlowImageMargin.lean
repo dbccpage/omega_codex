@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.flows.FlowImageFirstBounds
-import geometry.isometric_immersion.flows.FlowCurvature
-import geometry.isometric_immersion.energy.RectangleSobolev
+import Geometry.IsometricImmersion.Flows.FlowImageFirstBounds
+import Geometry.IsometricImmersion.Flows.FlowCurvature
+import Geometry.IsometricImmersion.Energy.RectangleSobolev
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

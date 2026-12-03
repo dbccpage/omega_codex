@@ -1,5 +1,5 @@
-import topology.coarse_assembly.InclusionModule
-import topology.coarse_assembly.ConcreteSpaces
+import Topology.CoarseAssembly.InclusionModule
+import Topology.CoarseAssembly.ConcreteSpaces
 
 namespace OAI
 

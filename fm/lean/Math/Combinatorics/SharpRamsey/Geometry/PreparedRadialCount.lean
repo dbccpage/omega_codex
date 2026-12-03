@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.PreparedRadial
+import Combinatorics.SharpRamsey.Geometry.PreparedRadial
 
 namespace OAI
 

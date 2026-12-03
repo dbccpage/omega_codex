@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingProductDiagonal
-import number_theory.duke_prime_degree.geometry.DiagonalRootTubes
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductDiagonal
+import NumberTheory.DukePrimeDegree.Geometry.DiagonalRootTubes
 
 namespace OAI
 

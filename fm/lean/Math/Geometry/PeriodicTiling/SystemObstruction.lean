@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.ActivityWord
-import geometry.periodic_tiling.SeedSymbols
-import geometry.periodic_tiling.WordObstruction
+import Geometry.PeriodicTiling.ActivityWord
+import Geometry.PeriodicTiling.SeedSymbols
+import Geometry.PeriodicTiling.WordObstruction
 
 namespace OAI
 

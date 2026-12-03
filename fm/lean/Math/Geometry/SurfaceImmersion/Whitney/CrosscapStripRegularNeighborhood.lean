@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapRegularLocus
-import geometry.surface_immersion.whitney.CrosscapCoordinateStrip
+import Geometry.SurfaceImmersion.Whitney.CrosscapRegularLocus
+import Geometry.SurfaceImmersion.Whitney.CrosscapCoordinateStrip
 
 namespace OAI
 

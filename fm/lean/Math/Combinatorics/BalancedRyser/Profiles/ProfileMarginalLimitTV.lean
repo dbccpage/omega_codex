@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.ProfileEmpiricalSupport
-import combinatorics.balanced_ryser.profiles.ProfileMarginalTV
+import Combinatorics.BalancedRyser.Profiles.ProfileEmpiricalSupport
+import Combinatorics.BalancedRyser.Profiles.ProfileMarginalTV
 
 namespace OAI
 

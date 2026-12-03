@@ -1,5 +1,5 @@
-import hierarchy.ProbeDiscrepancyBoot
-import hierarchy.ProtocolRAMCalendarStripROMBudget
+import Hierarchy.ProbeDiscrepancyBoot
+import Hierarchy.ProtocolRAMCalendarStripROMBudget
 
 namespace OAI
 /-! # Charging and placing both actual lookup tables above the complete scalar header -/

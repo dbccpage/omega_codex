@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.LocalizedGradient
-import geometry.weak_hessian.transport.BridgeError
+import Geometry.WeakHessian.Sobolev.LocalizedGradient
+import Geometry.WeakHessian.Transport.BridgeError
 
 namespace OAI
 

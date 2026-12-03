@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredResetFits
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentScheduledResetDegrees
+import Hierarchy.DescentRegisteredResetFits
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentScheduledResetDegrees
 
 namespace OAI
 /-! Widths of the calendar receiver on each actually carried input register. -/

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ManifoldSmoothing
-import geometry.surface_immersion.atlas.FinitePointChartBalls
+import Geometry.SurfaceImmersion.Correction.ManifoldSmoothing
+import Geometry.SurfaceImmersion.Atlas.FinitePointChartBalls
 
 namespace OAI
 

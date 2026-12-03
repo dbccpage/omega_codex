@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecClauseCost
-import algorithms.subexponential_sat.StructuredCalls
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecClauseCost
+import Algorithms.SubexponentialSAT.StructuredCalls
 
 namespace OAI.Algorithms
 namespace SubexponentialSAT.ExecClauseCost

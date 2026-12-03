@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.GaussFactorization
-import number_theory.dirichlet_l.reciprocity.KubotaCharacter
+import NumberTheory.DirichletL.Eisenstein.GaussFactorization
+import NumberTheory.DirichletL.Reciprocity.KubotaCharacter
 
 namespace OAI
 

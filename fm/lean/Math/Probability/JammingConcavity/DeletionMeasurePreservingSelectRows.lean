@@ -1,6 +1,6 @@
 import Mathlib
-import probability.jamming_concavity.DeletionDeterministicRepairSmallness
-import probability.jamming_concavity.DeletionUniformGapCountFailureBound
+import Probability.JammingConcavity.DeletionDeterministicRepairSmallness
+import Probability.JammingConcavity.DeletionUniformGapCountFailureBound
 
 namespace OAI
 

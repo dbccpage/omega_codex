@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideUnpricedWindow
-import hierarchy.TaggedWidePackedWindowReads
+import Hierarchy.TaggedWideUnpricedWindow
+import Hierarchy.TaggedWidePackedWindowReads
 
 namespace OAI
 /-! # Native windows of every admitted history, including a history rejected by pruning -/

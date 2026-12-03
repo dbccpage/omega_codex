@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.GiantCollisionErrorBasic
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinFullDisintegration
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionErrorBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinFullDisintegration
 
 namespace OAI
 

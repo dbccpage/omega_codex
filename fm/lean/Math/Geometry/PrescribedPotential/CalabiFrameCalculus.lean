@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiBochner
-import geometry.prescribed_potential.CalabiFrameAlgebra
-import geometry.prescribed_potential.HolomorphicDirection
-import geometry.prescribed_potential.MatrixFrameNormalization
-import geometry.prescribed_potential.ScalarFrameCalculus
+import Geometry.PrescribedPotential.CalabiBochner
+import Geometry.PrescribedPotential.CalabiFrameAlgebra
+import Geometry.PrescribedPotential.HolomorphicDirection
+import Geometry.PrescribedPotential.MatrixFrameNormalization
+import Geometry.PrescribedPotential.ScalarFrameCalculus
 
 namespace OAI
 

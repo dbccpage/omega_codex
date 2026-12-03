@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Hom
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Hom
 
 /-! # Theta Factor -/
 

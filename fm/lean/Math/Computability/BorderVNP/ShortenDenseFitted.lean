@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryDenseStep
-import computability.border_vnp.ShortenMeasuredRound
+import Computability.BorderVNP.PackedHistoryDenseStep
+import Computability.BorderVNP.ShortenMeasuredRound
 
 /-!
 # Canonical crossings on the publicly sorted disjoint input

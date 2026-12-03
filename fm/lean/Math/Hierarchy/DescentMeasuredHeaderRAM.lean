@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredPortTapes
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentMeasuredPortTapes
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Constant instruction passes for the live/depth/gain reset measurement rows -/

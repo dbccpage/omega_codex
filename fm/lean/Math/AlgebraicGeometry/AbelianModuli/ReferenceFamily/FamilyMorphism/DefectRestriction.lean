@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.RetractionRestriction
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.GroupRetractions
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalDeformedSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.RetractionRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.GroupRetractions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalDeformedSquare
 
 /-! # Defect Restriction -/
 

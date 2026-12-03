@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.UltrapowerExpectation
-import analysis.kadison_kastler.RecoveryExpectation
-import analysis.kadison_kastler.RowPairing
+import Analysis.KadisonKastler.UltrapowerExpectation
+import Analysis.KadisonKastler.RecoveryExpectation
+import Analysis.KadisonKastler.RowPairing
 
 namespace OAI
 

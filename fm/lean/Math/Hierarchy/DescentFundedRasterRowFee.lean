@@ -1,7 +1,7 @@
-import hierarchy.DescentFundedRasterRowFeeRates
-import hierarchy.DescentFundedRasterScaled
-import hierarchy.DescentArgumentRowVolume
-import hierarchy.DescentRegisteredSelectorScale
+import Hierarchy.DescentFundedRasterRowFeeRates
+import Hierarchy.DescentFundedRasterScaled
+import Hierarchy.DescentArgumentRowVolume
+import Hierarchy.DescentRegisteredSelectorScale
 
 namespace OAI
 /-! # Row-volume price of the funded paid and actor rasters -/

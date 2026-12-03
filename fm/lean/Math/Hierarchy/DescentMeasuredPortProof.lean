@@ -1,4 +1,4 @@
-import hierarchy.DescentMeasuredPortTapes
+import Hierarchy.DescentMeasuredPortTapes
 
 namespace OAI
 /-! # Native reset depths, gains and loads on every row of the physical rectangle -/

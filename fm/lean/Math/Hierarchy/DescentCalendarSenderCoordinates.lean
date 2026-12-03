@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarOriginalSenderRows
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentResetAtlasRoom
+import Hierarchy.DescentCalendarOriginalSenderRows
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetAtlasRoom
 
 namespace OAI
 /-! # Coordinates of the named receiver and its original donor operands -/

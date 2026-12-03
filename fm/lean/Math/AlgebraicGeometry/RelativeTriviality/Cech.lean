@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.Charts
-import algebraic_geometry.relative_triviality.GlobalFunctions
-import algebraic_geometry.relative_triviality.FiniteSections
-import algebraic_geometry.relative_triviality.LaurentCech
+import AlgebraicGeometry.RelativeTriviality.Charts
+import AlgebraicGeometry.RelativeTriviality.GlobalFunctions
+import AlgebraicGeometry.RelativeTriviality.FiniteSections
+import AlgebraicGeometry.RelativeTriviality.LaurentCech
 
 namespace OAI
 

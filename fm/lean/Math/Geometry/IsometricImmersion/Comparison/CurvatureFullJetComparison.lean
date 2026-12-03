@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.CurvatureComparisonControl
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Comparison.CurvatureComparisonControl
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 
 namespace OAI
 

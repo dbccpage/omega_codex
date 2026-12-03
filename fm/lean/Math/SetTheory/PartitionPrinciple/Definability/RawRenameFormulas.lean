@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.NameRenameSteps
+import SetTheory.PartitionPrinciple.Forcing.NameRenameSteps
 
 namespace OAI
 

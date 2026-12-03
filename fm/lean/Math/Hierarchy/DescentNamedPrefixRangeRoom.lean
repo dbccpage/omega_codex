@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSiteBill
-import hierarchy.DescentArchivePalette
-import hierarchy.DescentChronologicalGrains
-import hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentNamedSiteBill
+import Hierarchy.DescentArchivePalette
+import Hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentResetRetainedCalendarWidths
 
 namespace OAI
 /-! # Node capacity at every real prefix in the selected physical register timeline -/

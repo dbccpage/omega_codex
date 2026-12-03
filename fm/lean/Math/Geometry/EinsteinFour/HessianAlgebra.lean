@@ -1,5 +1,5 @@
-import geometry.einstein_four.Matrix
-import geometry.einstein_four.QuarticEnergy
+import Geometry.EinsteinFour.Matrix
+import Geometry.EinsteinFour.QuarticEnergy
 import Mathlib.Analysis.InnerProductSpace.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TensorGradientCoordinates
-import algebraic_geometry.divisor_class.chern.VectorGradientNormalization
+import AlgebraicGeometry.DivisorClass.Chern.TensorGradientCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.VectorGradientNormalization
 
 /-! # Schwartz Covector Field -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.integral_fillings.charts.ExactMass
-import geometry.integral_fillings.currents.CanonicalMass
-import geometry.integral_fillings.currents.ComponentMass
+import Geometry.IntegralFillings.Charts.ExactMass
+import Geometry.IntegralFillings.Currents.CanonicalMass
+import Geometry.IntegralFillings.Currents.ComponentMass
 
 namespace OAI
 

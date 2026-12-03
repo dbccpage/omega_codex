@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.FieldExpressions
-import mathematical_physics.rapid_forcing.RecursiveComputable
+import MathematicalPhysics.RapidForcing.FieldExpressions
+import MathematicalPhysics.RapidForcing.RecursiveComputable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SmoothProjective
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjective
 
 /-! # Projective Transport -/
 

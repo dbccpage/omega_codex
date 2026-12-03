@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryDateVenue
-import hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentOrdinaryDateVenue
+import Hierarchy.DescentPriorResetArchive
 
 namespace OAI
 /-! # Retaining the original ordinary successor count across the entire date -/

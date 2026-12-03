@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAdapter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.MorphismKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SharedDualMapComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.MorphismKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SharedDualMapComparison
 
 /-! # Bundle -/
 

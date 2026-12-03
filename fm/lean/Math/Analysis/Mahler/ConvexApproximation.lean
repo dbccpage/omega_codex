@@ -1,4 +1,4 @@
-import analysis.mahler.ActualFiniteStrips
+import Analysis.Mahler.ActualFiniteStrips
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.RejectionSelectedLaw
+import Combinatorics.EditApproximation.Probability.RejectionSelectedLaw
 
 namespace OAI
 

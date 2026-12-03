@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.FinitePlaneCriterion
-import three_flat.CrossingGeometry
-import three_flat.CrossingSupply
-import linear_algebra.spectral_books.WireIdentity
+import LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+import ThreeFlat.CrossingGeometry
+import ThreeFlat.CrossingSupply
+import LinearAlgebra.SpectralBooks.WireIdentity
 
 namespace OAI
 /-! # Catalytic straightening of a packet of crossings

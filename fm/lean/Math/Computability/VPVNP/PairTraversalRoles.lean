@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalStageSize
-import computability.vpvnp.PairTraversalRoleNative
+import Computability.VPVNP.PairTraversalStageSize
+import Computability.VPVNP.PairTraversalRoleNative
 
 /-!
 # Routing local vertex visits by their actual compressor pass

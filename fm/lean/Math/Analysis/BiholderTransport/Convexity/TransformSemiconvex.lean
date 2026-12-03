@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ActiveHull
-import analysis.biholder_transport.contact.Inner
-import analysis.biholder_transport.linear_algebra.HalfCostUniform
+import Analysis.BiholderTransport.Coordinates.ActiveHull
+import Analysis.BiholderTransport.Contact.Inner
+import Analysis.BiholderTransport.LinearAlgebra.HalfCostUniform
 
 namespace OAI
 

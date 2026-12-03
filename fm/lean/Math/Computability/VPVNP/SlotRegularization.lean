@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotGraph
+import Computability.VPVNP.SlotGraph
 import Mathlib.Data.Finset.Sort
 import Mathlib.Logic.Equiv.Fin.Rotate
 

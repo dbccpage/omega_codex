@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PositiveRescaling
-import group_theory.polycyclic_recognition.algebra.RescaledUniformGeneration
-import group_theory.polycyclic_recognition.algebra.WordExponentBounds
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveRescaling
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledUniformGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponentBounds
 
 namespace OAI
 

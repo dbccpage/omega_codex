@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Subisotropic
+import Combinatorics.ThinTrees.Subisotropic
 
 namespace OAI
 

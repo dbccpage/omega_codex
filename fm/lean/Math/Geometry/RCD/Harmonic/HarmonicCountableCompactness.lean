@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicInteriorRepresentative
-import geometry.rcd.metric.CountablePointedCompactness
-import geometry.rcd.metric.PointedLimitCompatibility
+import Geometry.RCD.Harmonic.HarmonicInteriorRepresentative
+import Geometry.RCD.Metric.CountablePointedCompactness
+import Geometry.RCD.Metric.PointedLimitCompatibility
 
 namespace OAI
 

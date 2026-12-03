@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectorySigns
-import computability.border_vnp.CellDirectoryObservationLedger
+import Computability.BorderVNP.CellDirectorySigns
+import Computability.BorderVNP.CellDirectoryObservationLedger
 
 /-! # Ordered signed observation lists after the public wiring checks -/
 

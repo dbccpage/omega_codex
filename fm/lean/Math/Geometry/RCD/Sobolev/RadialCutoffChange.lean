@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.CenteredProjectionRows
+import Geometry.RCD.Harmonic.CenteredProjectionRows
 
 namespace OAI
 

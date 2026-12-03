@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.BandStates
+import NumberTheory.TotientAsymptotic.BandStates
 
 namespace OAI
 

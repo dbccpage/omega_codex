@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskTail
-import analysis.lipschitz_hilbert.trees.SourceLabeledCoefficientSplit
-import analysis.lipschitz_hilbert.trees.SourceInsignificantShrink
-import analysis.lipschitz_hilbert.packets.SourceSupportedBandStops
+import Analysis.LipschitzHilbert.Trees.SourceMaskTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCoefficientSplit
+import Analysis.LipschitzHilbert.Trees.SourceInsignificantShrink
+import Analysis.LipschitzHilbert.Packets.SourceSupportedBandStops
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.UniformEnergyDerivative
+import Geometry.RCD.Sobolev.UniformEnergyDerivative
 
 namespace OAI
 

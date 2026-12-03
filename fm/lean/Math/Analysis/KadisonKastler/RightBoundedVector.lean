@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaGraphClosability
+import Analysis.KadisonKastler.TomitaGraphClosability
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

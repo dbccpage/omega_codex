@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinWindowSupport
-import number_theory.joint_dickman.arithmetic.LogarithmicBoundaryWidths
+import NumberTheory.JointDickman.Analysis.MellinWindowSupport
+import NumberTheory.JointDickman.Arithmetic.LogarithmicBoundaryWidths
 
 namespace OAI
 

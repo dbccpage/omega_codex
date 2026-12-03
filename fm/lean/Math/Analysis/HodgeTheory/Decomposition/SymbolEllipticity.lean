@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.SymbolDifferential
-import analysis.hodge_theory.decomposition.AdjointCoefficients
+import Analysis.HodgeTheory.Decomposition.SymbolDifferential
+import Analysis.HodgeTheory.Decomposition.AdjointCoefficients
 
 /-! # Symbol Ellipticity -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableBounds
+import Computability.BorderVNP.RoutingISATableBounds
 
 /-! # Partial memory images for the nested offset-table scan
 

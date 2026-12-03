@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.AffineProfileBoundary
+import GroupTheory.PolycyclicRecognition.Geometry.AffineProfileBoundary
 
 namespace OAI
 

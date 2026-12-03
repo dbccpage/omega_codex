@@ -1,4 +1,4 @@
-import number_theory.prime_packets.RootSubgroups
+import NumberTheory.PrimePackets.RootSubgroups
 import Mathlib.Data.Finset.Card
 
 namespace OAI

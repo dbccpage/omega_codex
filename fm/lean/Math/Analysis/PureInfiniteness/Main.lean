@@ -1,5 +1,5 @@
-import analysis.c_star_algebra.pure_infiniteness.Main
-import analysis.pure_infiniteness.Absorption
+import Analysis.CStarAlgebra.PureInfiniteness.Main
+import Analysis.PureInfiniteness.Absorption
 
 namespace OAI
 

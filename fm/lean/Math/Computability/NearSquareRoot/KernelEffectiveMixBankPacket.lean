@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelEffectiveMixBankLayout
+import Computability.NearSquareRoot.KernelEffectiveMixBankLayout
 
 /-! # Packet interface to the effective fixed-coefficient mixer
 

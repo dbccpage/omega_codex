@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.ProductMoments
+import Analysis.FiniteFactor.OrbitSampling.ProductMoments
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

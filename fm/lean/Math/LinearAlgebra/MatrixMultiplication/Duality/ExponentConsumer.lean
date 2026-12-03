@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.arithmetic.Exponent
-import linear_algebra.matrix_multiplication.numerical.ComplexCertificatesDual
-import linear_algebra.matrix_multiplication.tensor.ComplexWitness
-import linear_algebra.matrix_multiplication.rectangular.ASI
-import linear_algebra.matrix_multiplication.rectangular.RateLimit
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Exponent
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexCertificatesDual
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexWitness
+import LinearAlgebra.MatrixMultiplication.Rectangular.ASI
+import LinearAlgebra.MatrixMultiplication.Rectangular.RateLimit
 
 namespace OAI
 

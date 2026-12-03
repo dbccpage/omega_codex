@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.TwoSidedRadialIntersection
+import MeasureTheory.Falconer.Radial.TwoSidedRadialIntersection
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.ReducedNativeFactorization
-import combinatorics.progressions.geometry.RealSubspaceCoordinateRetraction
-import combinatorics.progressions.linear.BaseChangeCoordinateProjection
-import combinatorics.progressions.linear.RealFirstCoefficientBasis
+import Combinatorics.Progressions.Estimates.ReducedNativeFactorization
+import Combinatorics.Progressions.Geometry.RealSubspaceCoordinateRetraction
+import Combinatorics.Progressions.Linear.BaseChangeCoordinateProjection
+import Combinatorics.Progressions.Linear.RealFirstCoefficientBasis
 
 namespace OAI
 

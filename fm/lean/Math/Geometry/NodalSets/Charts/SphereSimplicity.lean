@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereAffineSimplicityCriterion
-import geometry.nodal_sets.charts.SpherePreservingEquation
-import geometry.nodal_sets.charts.SphereSimplicityKernelForm
+import Geometry.NodalSets.Charts.SphereAffineSimplicityCriterion
+import Geometry.NodalSets.Charts.SpherePreservingEquation
+import Geometry.NodalSets.Charts.SphereSimplicityKernelForm
 
 namespace OAI
 

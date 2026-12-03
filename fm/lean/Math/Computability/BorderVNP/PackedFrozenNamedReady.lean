@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNamedInstall
-import computability.border_vnp.PackedFrozenOperands
+import Computability.BorderVNP.PackedFrozenNamedInstall
+import Computability.BorderVNP.PackedFrozenOperands
 
 /-! # The actual selected population rows at the common static seed and old-slot types -/
 

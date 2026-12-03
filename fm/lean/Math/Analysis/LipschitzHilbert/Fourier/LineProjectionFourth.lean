@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineConvolutionFourth
-import analysis.lipschitz_hilbert.fourier.LineProjectionLipschitz
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionFourth
+import Analysis.LipschitzHilbert.Fourier.LineProjectionLipschitz
 
 namespace OAI
 

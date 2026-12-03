@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetVertex
-import topology.artin_groups.harmonic.FusionLabel
+import Topology.ArtinGroups.Harmonic.CosetVertex
+import Topology.ArtinGroups.Harmonic.FusionLabel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.OriginEscape
+import Probability.GammaPassage.OriginEscape
 
 namespace OAI
 

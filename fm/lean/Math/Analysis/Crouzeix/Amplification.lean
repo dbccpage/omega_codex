@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.FiniteCompression
+import Analysis.Crouzeix.FiniteCompression
 
 namespace OAI
 

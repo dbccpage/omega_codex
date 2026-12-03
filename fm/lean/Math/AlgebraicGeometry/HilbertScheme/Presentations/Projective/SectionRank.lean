@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.BaseLinearSectionIso
-import algebraic_geometry.hilbert_scheme.presentations.projective.TwistSectionRank
-import algebraic_geometry.hilbert_scheme.presentations.projective.TwistRankRigidity
+import AlgebraicGeometry.HilbertScheme.Presentations.BaseLinearSectionIso
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.TwistSectionRank
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.TwistRankRigidity
 
 /-! # Section Rank -/
 

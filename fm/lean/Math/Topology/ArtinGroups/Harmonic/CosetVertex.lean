@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.DeligneDefinitions
-import topology.artin_groups.quivers.ReversibleQuiver
+import Topology.ArtinGroups.DeligneDefinitions
+import Topology.ArtinGroups.Quivers.ReversibleQuiver
 
 namespace OAI
 

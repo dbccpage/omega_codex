@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Gap
-import combinatorics.independent_sets.machines.MachineFiniteAlphabet
-import combinatorics.independent_sets.machines.PoweringMachineRuntime
+import Combinatorics.IndependentSets.PCP.Gap
+import Combinatorics.IndependentSets.Machines.MachineFiniteAlphabet
+import Combinatorics.IndependentSets.Machines.PoweringMachineRuntime
 
 namespace OAI
 

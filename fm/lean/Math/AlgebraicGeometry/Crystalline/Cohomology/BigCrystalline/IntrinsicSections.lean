@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.TransportNaturality
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameGlobalAcyclic
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSheafAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.TransportNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameGlobalAcyclic
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSheafAugmentation
 
 /-! # Intrinsic Sections -/
 

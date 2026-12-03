@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.TraceDetection
+import AlgebraicGeometry.Cycles.Functoriality.TraceDetection
 
 /-! # Compact Projection -/
 

@@ -1,7 +1,7 @@
-import measure_theory.falconer.angular.GnomonicChart
-import measure_theory.falconer.geometry.PlanarSlopeBalls
+import MeasureTheory.Falconer.Angular.GnomonicChart
+import MeasureTheory.Falconer.Geometry.PlanarSlopeBalls
 
-import measure_theory.falconer.angular.PublishedGnomonic
+import MeasureTheory.Falconer.Angular.PublishedGnomonic
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

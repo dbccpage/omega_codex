@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TensorFiniteDescent
-import linear_algebra.spectral_books.TensorRestrictionSpecialize
+import LinearAlgebra.SpectralBooks.TensorFiniteDescent
+import LinearAlgebra.SpectralBooks.TensorRestrictionSpecialize
 
 /-! # Spectral comparisons of ground tensors after any scalar extension -/
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.probability.ThresholdMoments
-import combinatorics.edit_approximation.probability.FiniteSampling
-import combinatorics.edit_approximation.probability.Concentration
+import Combinatorics.EditApproximation.Probability.ThresholdMoments
+import Combinatorics.EditApproximation.Probability.FiniteSampling
+import Combinatorics.EditApproximation.Probability.Concentration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ParameterizedPicardClass
-import algebraic_geometry.pel_moduli.integral_model.picard.Inv
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.Inv
 
 /-! # Parameter Class Equality -/
 

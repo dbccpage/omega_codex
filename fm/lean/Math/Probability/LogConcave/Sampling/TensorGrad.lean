@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.FinsetSumSum
-import probability.log_concave.jet_estimates.CompLinear
+import Probability.LogConcave.Sampling.FinsetSumSum
+import Probability.LogConcave.JetEstimates.CompLinear
 
 namespace OAI
 

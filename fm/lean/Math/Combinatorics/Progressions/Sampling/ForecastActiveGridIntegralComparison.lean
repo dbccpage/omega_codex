@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.sampling.AllocatedPeriodicGridQuadrature
-import combinatorics.progressions.sampling.ForecastNativePullbackBudget
+import Combinatorics.Progressions.Sampling.AllocatedPeriodicGridQuadrature
+import Combinatorics.Progressions.Sampling.ForecastNativePullbackBudget
 
 namespace OAI
 

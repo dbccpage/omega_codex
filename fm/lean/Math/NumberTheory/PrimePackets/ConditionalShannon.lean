@@ -1,4 +1,4 @@
-import number_theory.prime_packets.EntropyMixtures
+import NumberTheory.PrimePackets.EntropyMixtures
 
 namespace OAI
 

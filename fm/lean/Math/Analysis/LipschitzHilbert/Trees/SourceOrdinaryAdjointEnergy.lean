@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryAdjoint
-import analysis.lipschitz_hilbert.trees.SourceBoundedInputEnergy
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryAdjoint
+import Analysis.LipschitzHilbert.Trees.SourceBoundedInputEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedReturnPopulation
-import hierarchy.DescentSelectedMaterialRates
-import hierarchy.DescentSignedRateNumbers
+import Hierarchy.DescentSignedReturnPopulation
+import Hierarchy.DescentSelectedMaterialRates
+import Hierarchy.DescentSignedRateNumbers
 
 namespace OAI
 /-! # Branch-independent rates for the material, peer, mark and signed prefix -/

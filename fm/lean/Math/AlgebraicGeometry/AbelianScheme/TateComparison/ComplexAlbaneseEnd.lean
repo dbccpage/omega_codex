@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexAlbaneseCoordinates
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexAlbaneseCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseTrace
 
 /-! # Complex Albanese End -/
 

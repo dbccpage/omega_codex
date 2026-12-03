@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.SingleCechRefinement
-import number_theory.padic_hodge.integral_comparison.relative_cech.CoefficientQuasiIso
-import number_theory.padic_hodge.integral_comparison.presheaf.CoverCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Affine.SingleCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.CoefficientQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CoverCoefficients
 
 /-! # Resolution Cech Refinement -/
 

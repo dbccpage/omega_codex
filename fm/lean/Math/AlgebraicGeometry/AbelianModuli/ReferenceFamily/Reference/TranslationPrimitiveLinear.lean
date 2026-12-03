@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationSub
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationSub
 
 /-! # Translation Primitive Linear -/
 

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.probability.FiniteBufferRanges
-import combinatorics.edit_approximation.queries.QueryHistoryBufferCost
-import combinatorics.edit_approximation.queries.QueryLocalProgram
-import combinatorics.edit_approximation.queries.QueryLocalFinishCost
+import Combinatorics.EditApproximation.Probability.FiniteBufferRanges
+import Combinatorics.EditApproximation.Queries.QueryHistoryBufferCost
+import Combinatorics.EditApproximation.Queries.QueryLocalProgram
+import Combinatorics.EditApproximation.Queries.QueryLocalFinishCost
 
 namespace OAI
 

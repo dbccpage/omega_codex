@@ -1,7 +1,7 @@
-import analysis.pureness.operators.SimpleStateGNS
-import analysis.pureness.states.ScalarUltraproductGNS
-import analysis.pureness.tensor.SpatialCommutingTensor
-import analysis.pureness.tensor.SpatialTensorNorm
+import Analysis.Pureness.Operators.SimpleStateGNS
+import Analysis.Pureness.States.ScalarUltraproductGNS
+import Analysis.Pureness.Tensor.SpatialCommutingTensor
+import Analysis.Pureness.Tensor.SpatialTensorNorm
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.FixedPathCylinders
-import category_theory.thomason.simplicial.ConstructedPosetCosieves
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Gray.FixedPathCylinders
+import CategoryTheory.Thomason.Simplicial.ConstructedPosetCosieves
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorStoredSpace
-import combinatorics.low_space_subset_sum.streams.PrefixMachine
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorStoredSpace
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixMachine
 
 namespace OAI
 

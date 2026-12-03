@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateSliceSelection
-import computability.vpvnp.RankCoordinateTargetRead
+import Computability.VPVNP.RankCoordinateSliceSelection
+import Computability.VPVNP.RankCoordinateTargetRead
 
 /-! # The powered target in the live numerator bank
 

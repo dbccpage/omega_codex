@@ -1,6 +1,6 @@
-import topology.coarse_assembly.BoundedCycleTransform
-import topology.coarse_assembly.ControlledRipsCycles
-import topology.coarse_assembly.RipsFamilyCompactPerturbation
+import Topology.CoarseAssembly.BoundedCycleTransform
+import Topology.CoarseAssembly.ControlledRipsCycles
+import Topology.CoarseAssembly.RipsFamilyCompactPerturbation
 
 namespace OAI
 

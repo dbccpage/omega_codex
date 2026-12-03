@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSequence
-import algebraic_geometry.resolution.blowups.smooth.CenterPointedFrame
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSequence
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterPointedFrame
 
 /-! # Closed Immersion Regularity -/
 

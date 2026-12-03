@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeConvergence
-import geometry.taming_compatibility.hodge.HodgeSmoothInverse
+import Geometry.TamingCompatibility.Hodge.HodgeConvergence
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothInverse
 
 namespace OAI
 

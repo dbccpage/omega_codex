@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.OpennessOfVolume
+import NumberTheory.Quaternion.Arithmetic.OpennessOfVolume
 import Mathlib.Topology.Algebra.ContinuousMonoidHom
 
 /-! # Selected Arithmetic Product -/

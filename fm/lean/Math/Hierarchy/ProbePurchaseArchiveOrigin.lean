@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystPurchasedBirth
-import hierarchy.ProtocolRAMPricedMarketFrame
-import hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProtocolRAMCatalystPurchasedBirth
+import Hierarchy.ProtocolRAMPricedMarketFrame
+import Hierarchy.ProtocolRAMCalendarSegments
 
 namespace OAI
 /-! # The original market's shelf and signed decisions at its first reserve boundary -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.CompatibleLifting
-import number_theory.padic_hodge.integral_comparison.principal.AdicModules
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CompatibleLifting
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdicModules
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Scalar Inverse Residue -/

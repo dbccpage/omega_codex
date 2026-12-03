@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveFlat
-import computability.near_square_root.CRTControlledEffectiveRectangle
+import Computability.NearSquareRoot.CRTControlledEffectiveFlat
+import Computability.NearSquareRoot.CRTControlledEffectiveRectangle
 
 /-! # Named sources for masked XOR with the canonical rectangle interface -/
 

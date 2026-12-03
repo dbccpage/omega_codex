@@ -1,13 +1,13 @@
 import Mathlib
-import combinatorics.chromatic.walls.WallUnitNegative
-import combinatorics.chromatic.shuffle.RestrictionBGraded
-import combinatorics.chromatic.shuffle.SymbolInternalWeight
-import combinatorics.chromatic.shuffle.GradedShuffle
-import combinatorics.chromatic.walls.RootClosureFacts
-import combinatorics.chromatic.walls.MutationEventualIncoming
-import combinatorics.chromatic.walls.FiniteRefinementImport
-import combinatorics.chromatic.walls.GraphBlockPairing
-import combinatorics.chromatic.witness.ElementaryAlphabetRigidity
+import Combinatorics.Chromatic.Walls.WallUnitNegative
+import Combinatorics.Chromatic.Shuffle.RestrictionBGraded
+import Combinatorics.Chromatic.Shuffle.SymbolInternalWeight
+import Combinatorics.Chromatic.Shuffle.GradedShuffle
+import Combinatorics.Chromatic.Walls.RootClosureFacts
+import Combinatorics.Chromatic.Walls.MutationEventualIncoming
+import Combinatorics.Chromatic.Walls.FiniteRefinementImport
+import Combinatorics.Chromatic.Walls.GraphBlockPairing
+import Combinatorics.Chromatic.Witness.ElementaryAlphabetRigidity
 
 namespace OAI
 

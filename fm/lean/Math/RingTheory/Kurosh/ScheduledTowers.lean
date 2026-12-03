@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.kurosh.TangentDirections
+import RingTheory.Kurosh.TangentDirections
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.DoubleLatticeCosets
-import representation_theory.theta.geometric.DoubleLatticeTrace
-import representation_theory.theta.geometric.Interpolation
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import RepresentationTheory.Theta.Geometric.DoubleLatticeCosets
+import RepresentationTheory.Theta.Geometric.DoubleLatticeTrace
+import RepresentationTheory.Theta.Geometric.Interpolation
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 
 /-! # Odd Sections -/
 

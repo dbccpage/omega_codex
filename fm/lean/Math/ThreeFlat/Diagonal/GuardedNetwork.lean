@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceCircuitArray
+import ThreeFlat.Diagonal.TraceCircuitArray
 
 namespace OAI
 /-! # Dense network for the product of guarded collapse evaluations

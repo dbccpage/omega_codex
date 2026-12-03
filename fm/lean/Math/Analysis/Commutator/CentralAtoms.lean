@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CentralCorner
-import analysis.commutator.ProjectionBlocks
+import Analysis.Commutator.CentralCorner
+import Analysis.Commutator.ProjectionBlocks
 
 namespace OAI
 

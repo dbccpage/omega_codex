@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalRealize
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalBank
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalRealize
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalBank
 
 /-! # Bounded release of the selected repair program on a packed bank -/
 

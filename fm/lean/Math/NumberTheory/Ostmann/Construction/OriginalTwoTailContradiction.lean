@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.OriginalTailCenter
-import number_theory.ostmann.quadratic.CommonCenterPopulationContradiction
-import number_theory.ostmann.quadratic.CommonCenterEndpointBounds
+import NumberTheory.Ostmann.Construction.OriginalTailCenter
+import NumberTheory.Ostmann.Quadratic.CommonCenterPopulationContradiction
+import NumberTheory.Ostmann.Quadratic.CommonCenterEndpointBounds
 
 namespace OAI
 

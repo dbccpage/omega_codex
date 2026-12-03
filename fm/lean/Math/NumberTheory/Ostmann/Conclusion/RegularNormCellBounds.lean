@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.RegularNormCell
+import NumberTheory.Ostmann.Conclusion.RegularNormCell
 
 namespace OAI
 

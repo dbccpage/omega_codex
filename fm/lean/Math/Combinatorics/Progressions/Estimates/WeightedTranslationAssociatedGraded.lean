@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.CurrentBracketInductionStep
+import Combinatorics.Progressions.Nilpotent.CurrentBracketInductionStep
 
 namespace OAI
 

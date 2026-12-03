@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryStaticCore
-import hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentOrdinaryStaticCore
+import Hierarchy.DescentNamedSignedReturn
 
 namespace OAI
 /-! The controls and addresses of a registered ordinary step on a cut of the named history. -/

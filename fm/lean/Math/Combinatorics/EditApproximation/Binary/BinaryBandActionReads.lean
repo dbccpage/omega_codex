@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryOnlineReads
-import combinatorics.edit_approximation.binary.BinaryBandAction
-import combinatorics.edit_approximation.binary.BinaryCoordinateAction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryOnlineReads
+import Combinatorics.EditApproximation.Binary.BinaryBandAction
+import Combinatorics.EditApproximation.Binary.BinaryCoordinateAction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

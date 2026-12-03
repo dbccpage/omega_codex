@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.CechOneConverse
+import NumberTheory.PiExponent.Cohomology.CechOneConverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCompactDeformation
-import mathematical_physics.defocusing_nls.profile.RadialFreeDeformationJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeDeformationJet
 
 namespace OAI
 

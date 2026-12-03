@@ -1,4 +1,4 @@
-import computability.border_vnp.Diagonal
+import Computability.BorderVNP.Diagonal
 import Mathlib.Data.Finsupp.Weight
 import Mathlib.Algebra.BigOperators.Fin
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LogCellNearHeight
-import number_theory.cubic_moment.estimates.FarLogNormCells
-import number_theory.cubic_moment.estimates.LogCellCount
-import number_theory.cubic_moment.estimates.FarIntegratedBound
+import NumberTheory.CubicMoment.Estimates.LogCellNearHeight
+import NumberTheory.CubicMoment.Estimates.FarLogNormCells
+import NumberTheory.CubicMoment.Estimates.LogCellCount
+import NumberTheory.CubicMoment.Estimates.FarIntegratedBound
 
 namespace OAI
 

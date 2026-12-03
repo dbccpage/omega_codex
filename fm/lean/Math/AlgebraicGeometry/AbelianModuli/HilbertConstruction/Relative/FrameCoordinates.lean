@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.TensorFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.TensorFrames
 
 /-! # Frame Coordinates -/
 

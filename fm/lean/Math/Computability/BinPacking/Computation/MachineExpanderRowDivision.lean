@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.MachinePortReindex
-import computability.bin_packing.pcp.Emitter
+import Computability.BinPacking.Computation.MachinePortReindex
+import Computability.BinPacking.PCP.Emitter
 
 namespace OAI
 

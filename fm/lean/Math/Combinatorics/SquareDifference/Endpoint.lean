@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PairBridge
+import Combinatorics.SquareDifference.PairBridge
 
 namespace OAI
 

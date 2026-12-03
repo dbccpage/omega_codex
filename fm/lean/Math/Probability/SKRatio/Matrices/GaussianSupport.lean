@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.Mean
-import probability.sk_ratio.matrices.Spin
-import probability.sk_ratio.matrices.MatrixCoordinates
-import probability.sk_ratio.matrices.GaussianCoordinates
+import Probability.SKRatio.FiniteChain.Mean
+import Probability.SKRatio.Matrices.Spin
+import Probability.SKRatio.Matrices.MatrixCoordinates
+import Probability.SKRatio.Matrices.GaussianCoordinates
 
 namespace OAI
 

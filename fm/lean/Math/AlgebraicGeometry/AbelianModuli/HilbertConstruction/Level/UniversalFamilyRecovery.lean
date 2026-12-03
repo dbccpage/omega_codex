@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.ParameterGeometricNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GeometricTransportCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.ParameterGeometricNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GeometricTransportCriterion
 
 /-! # Universal Family Recovery -/
 

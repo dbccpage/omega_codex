@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SieveRectangle
-import number_theory.joint_dickman.arithmetic.RandomRootSieve
+import NumberTheory.JointDickman.Arithmetic.SieveRectangle
+import NumberTheory.JointDickman.Arithmetic.RandomRootSieve
 
 namespace OAI
 

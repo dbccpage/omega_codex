@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsBundleRAM
-import computability.vpvnp.CompressorRecordsBundleKeys
+import Computability.VPVNP.CompressorRecordsBundleRAM
+import Computability.VPVNP.CompressorRecordsBundleKeys
 
 /-!
 # Exact bundle keys from the native classifier

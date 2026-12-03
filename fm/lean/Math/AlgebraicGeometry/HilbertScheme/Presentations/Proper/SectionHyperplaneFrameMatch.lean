@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.SectionProjectiveCover
-import algebraic_geometry.hilbert_scheme.presentations.proper.HyperplanePullbackFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.SectionProjectiveCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.HyperplanePullbackFrames
 
 /-! # Section Hyperplane Frame Match -/
 

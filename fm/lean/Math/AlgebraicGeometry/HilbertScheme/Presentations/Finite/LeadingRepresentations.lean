@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.LeadingBoundRepresentations
-import algebraic_geometry.hilbert_scheme.presentations.LeadingRepresentationLowering
+import AlgebraicGeometry.HilbertScheme.Presentations.LeadingBoundRepresentations
+import AlgebraicGeometry.HilbertScheme.Presentations.LeadingRepresentationLowering
 import Mathlib.Data.List.OfFn
 
 /-! # Leading Representations -/

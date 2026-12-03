@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePassMatrix
-import hierarchy.TaggedWideSiteModes
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedWirePassMatrix
+import Hierarchy.TaggedWideSiteModes
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # One fixed packet evaluator per site of an actual disjoint repair pass -/

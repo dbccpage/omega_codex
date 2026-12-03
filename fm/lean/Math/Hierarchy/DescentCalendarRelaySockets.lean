@@ -1,7 +1,7 @@
-import hierarchy.DescentResetRegisteredRelayRows
-import hierarchy.DescentCalendarPublicSocketField
-import hierarchy.DescentRetainedOriginalUnit
-import hierarchy.DescentResetTrunkMeta
+import Hierarchy.DescentResetRegisteredRelayRows
+import Hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentRetainedOriginalUnit
+import Hierarchy.DescentResetTrunkMeta
 
 namespace OAI
 /-! # Opposite installed faces at a relay on an incoming grain -/

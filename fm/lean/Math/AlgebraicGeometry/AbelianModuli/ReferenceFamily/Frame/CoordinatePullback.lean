@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.FrameRestriction
-import algebraic_geometry.picard.homomorphisms.UnitPullbackScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.FrameRestriction
+import AlgebraicGeometry.Picard.Homomorphisms.UnitPullbackScalars
 
 /-! # Coordinate Pullback -/
 

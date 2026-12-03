@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveCharacterSums
+import NumberTheory.TwoPointCorrelations.ModFiveCharacterSums
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 

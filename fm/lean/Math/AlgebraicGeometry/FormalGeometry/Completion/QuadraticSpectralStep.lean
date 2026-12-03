@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.IntegralQuadraticSpectrum
-import algebraic_geometry.formal_geometry.completion.ExactSequenceEigenvalues
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralQuadraticSpectrum
+import AlgebraicGeometry.FormalGeometry.Completion.ExactSequenceEigenvalues
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Flat.Stability
 

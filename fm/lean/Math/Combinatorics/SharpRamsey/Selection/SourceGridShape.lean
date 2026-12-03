@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.SourcePencilScales
-import combinatorics.sharp_ramsey.geometry.SparsePencilBounds
+import Combinatorics.SharpRamsey.Parameters.SourcePencilScales
+import Combinatorics.SharpRamsey.Geometry.SparsePencilBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.LogMeanLoss
-import probability.invariant_ising.gaussian.GaussianTiltLinearGrowth
+import Probability.InvariantIsing.Core.LogMeanLoss
+import Probability.InvariantIsing.Gaussian.GaussianTiltLinearGrowth
 
 namespace OAI
 

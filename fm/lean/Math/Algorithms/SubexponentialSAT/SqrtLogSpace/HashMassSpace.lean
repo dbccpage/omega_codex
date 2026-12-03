@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMassAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassAdapter
 
 /-! All-prefix storage for the actual marked-record collector. The parser and
 native addition have polynomial local work. Expensive marked queries supply

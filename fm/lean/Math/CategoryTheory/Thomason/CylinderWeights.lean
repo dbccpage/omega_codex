@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.IntervalCategories
+import CategoryTheory.Thomason.IntervalCategories
 
 namespace OAI
 

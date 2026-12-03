@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetWindows
-import hierarchy.DescentPackedCanvasExtent
+import Hierarchy.DescentDatedResetWindows
+import Hierarchy.DescentPackedCanvasExtent
 
 namespace OAI
 /-! # The real pre-estimator census, immutable flow book and measured source pitch -/

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.GreedyPreparation
+import NumberTheory.ShortEgyptian.GreedyPreparation
 
 namespace OAI
 

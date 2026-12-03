@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinatesIn
-import algebraic_geometry.complex_points.analytic.ProjectiveCompactness
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinatesIn
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCompactness
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Topology.ContinuousOn
 import Mathlib.Topology.Homeomorph.Lemmas

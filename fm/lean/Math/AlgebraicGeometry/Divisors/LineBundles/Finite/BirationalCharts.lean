@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.finite.BirationalAlgebra
+import AlgebraicGeometry.Divisors.LineBundles.Finite.BirationalAlgebra
 
 /-! # Birational Charts -/
 

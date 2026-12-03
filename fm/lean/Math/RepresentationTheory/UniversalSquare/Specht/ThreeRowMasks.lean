@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.FiniteDiagrams
-import representation_theory.universal_square.specht.ThreeRowProjected
-import representation_theory.universal_square.balance.WordPackingCone
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.FiniteDiagrams
+import RepresentationTheory.UniversalSquare.Specht.ThreeRowProjected
+import RepresentationTheory.UniversalSquare.Balance.WordPackingCone
 
 namespace OAI
 

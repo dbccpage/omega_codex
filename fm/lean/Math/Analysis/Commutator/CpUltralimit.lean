@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CyclicMatrix
-import analysis.commutator.CyclicSpatialImplementation
-import analysis.commutator.FaithfulPositive
+import Analysis.Commutator.CyclicMatrix
+import Analysis.Commutator.CyclicSpatialImplementation
+import Analysis.Commutator.FaithfulPositive
 
 namespace OAI
 

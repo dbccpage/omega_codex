@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateFrequencyScales
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalPhaseIdentity
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalPhaseNorm
+import NumberTheory.Ostmann.Characters.DiagonalEstimateFrequencyScales
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalPhaseIdentity
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalPhaseNorm
 
 namespace OAI
 

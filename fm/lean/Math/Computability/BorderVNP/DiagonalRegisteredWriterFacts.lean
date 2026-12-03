@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalSelectedLookupSites
 
 /-! # The writer certificate on the exact registered source -/
 

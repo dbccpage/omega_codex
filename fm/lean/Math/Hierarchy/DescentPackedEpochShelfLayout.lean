@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedProfileTape
-import hierarchy.DescentTerminalEpochChart
-import hierarchy.DescentDyadicSpan
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentPackedProfileTape
+import Hierarchy.DescentTerminalEpochChart
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Addresses and extents of the original compact verification tapes -/

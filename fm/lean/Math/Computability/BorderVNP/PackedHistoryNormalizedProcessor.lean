@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedCompilation
-import computability.border_vnp.PackedHistoryNormalizedMachine
-import computability.border_vnp.PackedSelectedScheduleRanges
+import Computability.BorderVNP.PackedHistoryNormalizedCompilation
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.PackedSelectedScheduleRanges
 
 /-! # All enriched epochs on the chosen processor rectangles
 

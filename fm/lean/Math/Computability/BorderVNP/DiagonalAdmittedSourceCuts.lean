@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSourceReportInputs
-import computability.border_vnp.DiagonalAdmittedPinnedFrames
+import Computability.BorderVNP.DiagonalSourceReportInputs
+import Computability.BorderVNP.DiagonalAdmittedPinnedFrames
 
 namespace OAI
 namespace Computability

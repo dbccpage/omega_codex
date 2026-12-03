@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRegisteredWidth
-import hierarchy.DescentFundedBaseRoom
+import Hierarchy.DescentNamedRegisteredWidth
+import Hierarchy.DescentFundedBaseRoom
 
 namespace OAI
 /-! On a named trajectory the original actor and preorder registers already fit before the argument purchase. -/

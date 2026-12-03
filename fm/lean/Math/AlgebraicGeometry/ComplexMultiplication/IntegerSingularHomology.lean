@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.ScalarExtendHomologyCoherence
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
-import algebraic_topology.singular.SheafCochainOpenCone
+import AlgebraicGeometry.ComplexMultiplication.ScalarExtendHomologyCoherence
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
+import AlgebraicTopology.Singular.SheafCochainOpenCone
 
 /-! # Integer Singular Homology -/
 

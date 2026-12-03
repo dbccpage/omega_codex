@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ParentConeGeometry
+import MeasureTheory.Falconer.Recursion.ParentConeGeometry
 
 namespace OAI
 

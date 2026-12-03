@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SeedFrequencyDivergence
-import geometry.nodal_sets.smooth_limit.SphereIterationInterface
+import Geometry.NodalSets.Elliptic.SeedFrequencyDivergence
+import Geometry.NodalSets.SmoothLimit.SphereIterationInterface
 
 namespace OAI
 

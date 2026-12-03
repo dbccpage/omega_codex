@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FilledSupport
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FinitePELHomeomorph
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientVectorCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FilledSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FinitePELHomeomorph
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientVectorCoordinates
 
 /-! # Coordinate Support -/
 

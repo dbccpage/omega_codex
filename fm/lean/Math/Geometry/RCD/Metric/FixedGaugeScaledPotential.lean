@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ScaledCompactPotentialMeasurable
+import Geometry.RCD.Metric.ScaledCompactPotentialMeasurable
 
 namespace OAI
 

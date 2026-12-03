@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.Ample
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.Ample
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Projectivity -/
 

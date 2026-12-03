@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.BatchedPairing
-import linear_algebra.finite_fourier.PhaseTensorValue
+import LinearAlgebra.FiniteFourier.BatchedPairing
+import LinearAlgebra.FiniteFourier.PhaseTensorValue
 
 /-! # Detecting the two Fourier phases in the paired lists -/
 

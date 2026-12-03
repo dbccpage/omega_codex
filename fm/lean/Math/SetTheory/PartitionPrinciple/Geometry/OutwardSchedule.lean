@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.PartialBatchLimits
+import SetTheory.PartitionPrinciple.Transfinite.PartialBatchLimits
 
 namespace OAI
 

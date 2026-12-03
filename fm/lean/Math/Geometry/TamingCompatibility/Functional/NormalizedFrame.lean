@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.PrincipalNormalize
-import geometry.taming_compatibility.functional.ChartNormalTest
+import Geometry.TamingCompatibility.Elliptic.PrincipalNormalize
+import Geometry.TamingCompatibility.Functional.ChartNormalTest
 
 namespace OAI
 

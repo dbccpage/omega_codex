@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationDirectory
-import computability.near_square_root.CRTControlledReserveRun
+import Computability.NearSquareRoot.SynchronizedPermutationDirectory
+import Computability.NearSquareRoot.CRTControlledReserveRun
 
 /-! # Preparing the permutation directory from a chronological stage ticket -/
 

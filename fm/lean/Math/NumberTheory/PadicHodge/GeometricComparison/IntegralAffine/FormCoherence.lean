@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_affine.FormModules
-import number_theory.padic_hodge.geometric_comparison.PresheafLocalization
-import number_theory.padic_hodge.integral_comparison.DifferentialFormFiniteness
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.FormModules
+import NumberTheory.PadicHodge.GeometricComparison.PresheafLocalization
+import NumberTheory.PadicHodge.IntegralComparison.DifferentialFormFiniteness
 
 /-! # Form Coherence -/
 

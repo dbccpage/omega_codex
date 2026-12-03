@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointStateLaw
-import probability.switch_chain.PairEqualityProjection
+import Probability.SwitchChain.DisjointStateLaw
+import Probability.SwitchChain.PairEqualityProjection
 
 namespace OAI
 

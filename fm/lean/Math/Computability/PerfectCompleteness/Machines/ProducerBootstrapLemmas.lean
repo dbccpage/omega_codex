@@ -1,10 +1,10 @@
 import Mathlib.Data.Fintype.Option
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.List.Basic
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.Runtime
-import computability.unique_games.pcp.SourceMachine
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.Runtime
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

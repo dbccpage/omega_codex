@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.RegularNormTestAP
-import number_theory.ostmann.construction.GiantCellPriorIdentity
+import NumberTheory.Ostmann.Conclusion.RegularNormTestAP
+import NumberTheory.Ostmann.Construction.GiantCellPriorIdentity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.SectionCoordinates
-import number_theory.padic_hodge.integral_comparison.projective.QuotientCoordinates
-import number_theory.padic_hodge.integral_comparison.projective.ParameterAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.SectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.QuotientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ParameterAdjunction
 
 /-! # Principal Residue Coordinates -/
 

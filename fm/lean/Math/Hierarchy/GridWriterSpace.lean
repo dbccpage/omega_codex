@@ -1,6 +1,6 @@
-import hierarchy.GridCompilerEmitter
-import hierarchy.GridBandwidth
-import hierarchy.GridTraceCap
+import Hierarchy.GridCompilerEmitter
+import Hierarchy.GridBandwidth
+import Hierarchy.GridTraceCap
 
 namespace OAI
 /-! # Address and shape bounds for the actual common dyadic grid writer -/

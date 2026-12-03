@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.CommonIdeal
+import Computability.DegreeRigidity.Representation.CommonIdeal
 
 namespace OAI
 

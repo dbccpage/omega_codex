@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPrefixCount
+import Computability.BorderVNP.CellPrefixCount
 
 /-!
 # Bounded-loop bytecode for one-hot prefix recurrences

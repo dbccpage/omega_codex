@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CocycleComposition
+import AlgebraicGeometry.DivisorClass.Chern.CocycleComposition
 
 /-! # Connecting Cone Degree Two -/
 

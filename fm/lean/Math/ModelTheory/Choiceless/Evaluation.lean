@@ -1,4 +1,4 @@
-import model_theory.choiceless.Observers
+import ModelTheory.Choiceless.Observers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.LargePrimeDivisors
-import number_theory.egyptian_fractions.DivisorPrefixCounting
+import NumberTheory.EgyptianFractions.LargePrimeDivisors
+import NumberTheory.EgyptianFractions.DivisorPrefixCounting
 
 namespace OAI
 noncomputable section

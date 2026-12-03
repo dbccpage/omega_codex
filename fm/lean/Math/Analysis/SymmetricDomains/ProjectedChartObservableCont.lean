@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteNashCoverVertical
+import Analysis.SymmetricDomains.FiniteNashCoverVertical
 
 namespace OAI
 

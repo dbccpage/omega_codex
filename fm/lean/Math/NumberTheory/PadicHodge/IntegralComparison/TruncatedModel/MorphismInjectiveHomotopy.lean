@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRefinedResolution
-import number_theory.padic_hodge.geometric_comparison.ExactInjective
-import number_theory.padic_hodge.geometric_comparison.AugmentedNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRefinedResolution
+import NumberTheory.PadicHodge.GeometricComparison.ExactInjective
+import NumberTheory.PadicHodge.GeometricComparison.AugmentedNaturality
 
 /-! # Morphism Injective Homotopy -/
 

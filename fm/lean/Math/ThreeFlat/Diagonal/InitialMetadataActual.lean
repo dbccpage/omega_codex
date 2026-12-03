@@ -1,7 +1,7 @@
-import three_flat.diagonal.InitialMetadataRead
-import three_flat.diagonal.InitialMetadataKernel
-import three_flat.diagonal.InitialMetadataHalf
-import three_flat.diagonal.InitialMetadataCost
+import ThreeFlat.Diagonal.InitialMetadataRead
+import ThreeFlat.Diagonal.InitialMetadataKernel
+import ThreeFlat.Diagonal.InitialMetadataHalf
+import ThreeFlat.Diagonal.InitialMetadataCost
 
 namespace OAI
 /-! # Exact initial node and half-port metadata for the emitted seed graph -/

@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.FiniteAtlas
-import algebraic_geometry.seshadri.sheaves.TensorDivision
-import algebraic_geometry.seshadri.geometry.EtalePointChart
+import AlgebraicGeometry.Seshadri.Projective.FiniteAtlas
+import AlgebraicGeometry.Seshadri.Sheaves.TensorDivision
+import AlgebraicGeometry.Seshadri.Geometry.EtalePointChart
 
 namespace OAI
 

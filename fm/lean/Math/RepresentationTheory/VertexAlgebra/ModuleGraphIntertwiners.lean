@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleIntegrationTarget
-import representation_theory.vertex_algebra.GeneratedIntertwinerAction
+import RepresentationTheory.VertexAlgebra.ModuleIntegrationTarget
+import RepresentationTheory.VertexAlgebra.GeneratedIntertwinerAction
 
 namespace OAI
 

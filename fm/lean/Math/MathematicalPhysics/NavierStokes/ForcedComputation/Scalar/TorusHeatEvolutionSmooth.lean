@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatPositiveSmooth
-import mathematical_physics.navier_stokes.forced_computation.scalar.CompactParameterIntegral
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatPositiveSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.CompactParameterIntegral
 
 namespace OAI
 

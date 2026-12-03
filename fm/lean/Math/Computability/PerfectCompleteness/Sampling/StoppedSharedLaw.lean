@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.DependentPredictionDifferenceLemmas
-import computability.perfect_completeness.sampling.StoppedSharedSampler
+import Computability.PerfectCompleteness.Foundations.DependentPredictionDifferenceLemmas
+import Computability.PerfectCompleteness.Sampling.StoppedSharedSampler
 
 namespace OAI
 

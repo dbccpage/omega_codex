@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.PrimeQuadraticUniqueness
-import number_theory.ostmann.quadratic_center.MaximalQuadraticBias
-import number_theory.ostmann.characters.NormalizedMixedFourier
-import number_theory.ostmann.construction.TailFourierMass
+import NumberTheory.Ostmann.QuadraticCenter.PrimeQuadraticUniqueness
+import NumberTheory.Ostmann.QuadraticCenter.MaximalQuadraticBias
+import NumberTheory.Ostmann.Characters.NormalizedMixedFourier
+import NumberTheory.Ostmann.Construction.TailFourierMass
 
 namespace OAI
 

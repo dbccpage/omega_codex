@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.ChildAlignment
+import Combinatorics.BalancedRyser.Local.ChildAlignment
 
 namespace OAI
 

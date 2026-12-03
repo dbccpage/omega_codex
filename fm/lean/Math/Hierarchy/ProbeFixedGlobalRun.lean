@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedGlobalVotes
-import hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedGlobalVotes
+import Hierarchy.ProbeFixedNativeStockRun
 
 namespace OAI
 /-! # A uniform size cutoff and the two global tests of the original bounded-stock run -/

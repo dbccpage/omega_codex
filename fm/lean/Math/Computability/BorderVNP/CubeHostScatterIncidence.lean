@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterProgram
-import computability.border_vnp.CubeSharedRowsPhysical
+import Computability.BorderVNP.CubeHostScatterProgram
+import Computability.BorderVNP.CubeSharedRowsPhysical
 
 /-! # The native host bit clock is controlled by the physical team's raw group load
 

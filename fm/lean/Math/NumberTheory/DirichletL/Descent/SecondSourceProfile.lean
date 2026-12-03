@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondSeparatedColumns
+import NumberTheory.DirichletL.Descent.SecondSeparatedColumns
 
 namespace OAI
 

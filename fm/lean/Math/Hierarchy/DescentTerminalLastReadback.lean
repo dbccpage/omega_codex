@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalLastProgram
-import hierarchy.DescentTerminalObservedPins
+import Hierarchy.DescentTerminalLastProgram
+import Hierarchy.DescentTerminalObservedPins
 
 namespace OAI
 /-! # Acceptance and rejection on the actually reported native words -/

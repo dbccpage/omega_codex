@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityGeometry
-import analysis.lipschitz_hilbert.estimates.TopWeightIntegral
+import Analysis.LipschitzHilbert.Trees.SourceDensityGeometry
+import Analysis.LipschitzHilbert.Estimates.TopWeightIntegral
 
 namespace OAI
 

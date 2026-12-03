@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalGraphPositions
+import Hierarchy.DescentTerminalGraphPositions
 
 namespace OAI
 /-! # Concrete scalar keys for physical terminal graph reads -/

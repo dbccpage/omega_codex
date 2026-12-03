@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentineFittedShadow
-import probability.sle.gauge.SerpentineReflection
-import probability.sle.gauge.ProperRibbonCoordinates
+import Probability.SLE.Gauge.SerpentineFittedShadow
+import Probability.SLE.Gauge.SerpentineReflection
+import Probability.SLE.Gauge.ProperRibbonCoordinates
 
 namespace OAI
 

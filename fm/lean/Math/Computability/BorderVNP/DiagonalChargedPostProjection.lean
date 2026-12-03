@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedJointCharge
+import Computability.BorderVNP.DiagonalIssuedJointCharge
 
 /-! # The argument and post-call part of a charged native visit -/
 

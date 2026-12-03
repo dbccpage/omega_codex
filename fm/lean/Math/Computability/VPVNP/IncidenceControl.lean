@@ -1,5 +1,5 @@
-import computability.vpvnp.QueryTape
-import computability.vpvnp.TableCompiler
+import Computability.VPVNP.QueryTape
+import Computability.VPVNP.TableCompiler
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Tactic.DeriveFintype

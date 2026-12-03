@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverMotionFibers
-import computability.border_vnp.CoverLorentzPlaneTile
-import computability.border_vnp.CoverFrameCoordinates
+import Computability.BorderVNP.CoverMotionFibers
+import Computability.BorderVNP.CoverLorentzPlaneTile
+import Computability.BorderVNP.CoverFrameCoordinates
 
 /-!
 # Relative position tables for moving whole networks

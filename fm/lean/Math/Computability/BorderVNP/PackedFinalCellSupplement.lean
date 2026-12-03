@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFinalCellClock
+import Computability.BorderVNP.PackedFinalCellClock
 
 /-! # The true supplemented private call on the owner-sorted final cell -/
 

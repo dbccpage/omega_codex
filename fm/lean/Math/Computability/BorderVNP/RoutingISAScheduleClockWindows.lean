@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAScheduleClockPhases
+import Computability.BorderVNP.RoutingISAScheduleClockPhases
 
 /-! # One set of integer phase windows shared by all evaluating histories
 

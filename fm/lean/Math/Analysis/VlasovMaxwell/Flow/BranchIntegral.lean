@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ReceiverQCLM
-import analysis.vlasov_maxwell.population.DatumElectricFluxKernel
+import Analysis.VlasovMaxwell.Retarded.ReceiverQCLM
+import Analysis.VlasovMaxwell.Population.DatumElectricFluxKernel
 
 namespace OAI
 

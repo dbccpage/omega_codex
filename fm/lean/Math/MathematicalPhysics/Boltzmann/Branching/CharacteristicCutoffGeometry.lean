@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.HotPositiveRegion
-import mathematical_physics.boltzmann.branching.NormalGainMeasureActions
-import mathematical_physics.boltzmann.compactness.EntropyDissipationAverage
-import mathematical_physics.boltzmann.jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Branching.HotPositiveRegion
+import MathematicalPhysics.Boltzmann.Branching.NormalGainMeasureActions
+import MathematicalPhysics.Boltzmann.Compactness.EntropyDissipationAverage
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 namespace OAI

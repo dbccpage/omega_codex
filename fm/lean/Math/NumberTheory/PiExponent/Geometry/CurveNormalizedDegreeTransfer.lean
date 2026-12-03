@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveNormalizationProjective
-import number_theory.pi_exponent.geometry.WeightedProjectiveCurveDegree
+import NumberTheory.PiExponent.Geometry.CurveNormalizationProjective
+import NumberTheory.PiExponent.Geometry.WeightedProjectiveCurveDegree
 
 namespace OAI
 

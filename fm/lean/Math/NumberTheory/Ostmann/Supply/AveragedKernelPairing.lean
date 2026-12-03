@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.NonnegativeSparseWeight
+import NumberTheory.Ostmann.Supply.NonnegativeSparseWeight
 
 namespace OAI
 

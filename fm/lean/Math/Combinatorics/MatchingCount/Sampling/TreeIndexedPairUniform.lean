@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeErasure
-import combinatorics.matching_count.sampling.TreeIndexedPairCorrect
+import Combinatorics.MatchingCount.Tapes.TreeErasure
+import Combinatorics.MatchingCount.Sampling.TreeIndexedPairCorrect
 
 namespace OAI
 

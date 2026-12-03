@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshRow
-import hierarchy.DescentWalshPhysical
+import Hierarchy.DescentPackedWalshRow
+import Hierarchy.DescentWalshPhysical
 
 namespace OAI
 /-! # The native high-row and low-lane Walsh indices are the original bit coordinates -/

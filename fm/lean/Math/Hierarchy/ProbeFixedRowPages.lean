@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProbeFixedRowKey
-import hierarchy.ProtocolRAMCalendarEconomicBoot
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedRowKey
+import Hierarchy.ProtocolRAMCalendarEconomicBoot
 
 namespace OAI
 /-! # Exact score, packet, alphabet, and selector-charge pages of the mounted rows -/

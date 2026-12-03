@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechDifferential
-import number_theory.padic_hodge.integral_comparison.SemilatticeTupleIntersection
-import number_theory.padic_hodge.geometric_comparison.LargeModuleAt
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechDifferential
+import NumberTheory.PadicHodge.IntegralComparison.SemilatticeTupleIntersection
+import NumberTheory.PadicHodge.GeometricComparison.LargeModuleAt
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Flasque Cech Zero -/

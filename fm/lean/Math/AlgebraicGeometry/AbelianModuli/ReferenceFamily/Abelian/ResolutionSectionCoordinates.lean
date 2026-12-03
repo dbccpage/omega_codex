@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.PullbackResolutionCocycle
-import algebraic_geometry.abelian_moduli.reference_family.abelian.ResolutionImage
-import algebraic_geometry.abelian_moduli.reference_family.AdditiveConstantPullbackNormalization
-import algebraic_geometry.comparison.betti.sheaf.CechPullbackTotal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.PullbackResolutionCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.ResolutionImage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdditiveConstantPullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechPullbackTotal
 
 /-! # Resolution Section Coordinates -/
 

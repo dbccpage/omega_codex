@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageOneAssignmentUnions
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageOneAssignmentUnions
 
 namespace OAI
 

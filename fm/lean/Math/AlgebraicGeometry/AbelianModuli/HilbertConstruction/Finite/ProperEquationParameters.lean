@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProperEquationIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.IdealParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProperEquationIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.IdealParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Proper Equation Parameters -/
 

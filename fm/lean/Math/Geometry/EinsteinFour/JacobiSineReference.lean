@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiODELimit
+import Geometry.EinsteinFour.JacobiODELimit
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 namespace OAI

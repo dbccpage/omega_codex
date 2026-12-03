@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.Rigidity
+import Combinatorics.Ryser.LineCover.Rigidity
 
 namespace OAI
 

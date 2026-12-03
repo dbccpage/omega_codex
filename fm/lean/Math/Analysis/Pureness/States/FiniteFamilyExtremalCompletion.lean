@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyExtremalRestriction
-import analysis.pureness.states.QuotientCentralValueDensity
+import Analysis.Pureness.States.FiniteFamilyExtremalRestriction
+import Analysis.Pureness.States.QuotientCentralValueDensity
 
 namespace OAI
 noncomputable section

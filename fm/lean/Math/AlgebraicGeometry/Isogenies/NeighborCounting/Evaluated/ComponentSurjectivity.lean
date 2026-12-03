@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.SplitPointSurjectivity
-import algebraic_geometry.isogenies.neighbor_counting.GenericComponentSection
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitPointSurjectivity
+import AlgebraicGeometry.Isogenies.NeighborCounting.GenericComponentSection
 
 /-! # Component Surjectivity -/
 

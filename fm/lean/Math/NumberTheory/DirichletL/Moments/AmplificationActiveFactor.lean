@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationFamilyEnergy
-import number_theory.dirichlet_l.moments.AmplificationSourcePool
+import NumberTheory.DirichletL.Moments.AmplificationFamilyEnergy
+import NumberTheory.DirichletL.Moments.AmplificationSourcePool
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.brenier.Wasserstein
+import Analysis.Brenier.Wasserstein
 
 namespace OAI
 

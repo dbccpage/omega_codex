@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordCandidateExecution
-import combinatorics.low_space_subset_sum.storage.SamplerVectorCells
+import Combinatorics.LowSpaceSubsetSum.Word.WordCandidateExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.SamplerVectorCells
 
 namespace OAI
 

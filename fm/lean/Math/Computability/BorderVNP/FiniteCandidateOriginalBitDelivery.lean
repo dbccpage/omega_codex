@@ -1,8 +1,8 @@
-import computability.border_vnp.CellPacketGeometryOriginalDelivery
-import computability.border_vnp.CellTeamBitDelivery
-import computability.border_vnp.CellPacketGeometryNativePlaces
-import computability.border_vnp.CellPacketGeometryHistoryTables
-import computability.border_vnp.PackedNativeDemandRows
+import Computability.BorderVNP.CellPacketGeometryOriginalDelivery
+import Computability.BorderVNP.CellTeamBitDelivery
+import Computability.BorderVNP.CellPacketGeometryNativePlaces
+import Computability.BorderVNP.CellPacketGeometryHistoryTables
+import Computability.BorderVNP.PackedNativeDemandRows
 
 /-! # Charging each finite private box bit to its occupied physical delivery row -/
 

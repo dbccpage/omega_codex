@@ -1,4 +1,4 @@
-import computability.matching_count.DenseOracle
+import Computability.MatchingCount.DenseOracle
 
 namespace OAI
 

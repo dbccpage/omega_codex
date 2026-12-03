@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ModelsHas
-import arithmetic_geometry.models.spreading_out.Core
+import AlgebraicGeometry.PELModuli.IntegralModel.ModelsHas
+import ArithmeticGeometry.Models.SpreadingOut.Core
 
 /-! # Spreading Out Capstones -/
 

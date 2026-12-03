@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.TupleGrowth
-import number_theory.dirichlet_l.prime_rows.SelectedBounds
+import NumberTheory.DirichletL.PrimeRows.TupleGrowth
+import NumberTheory.DirichletL.PrimeRows.SelectedBounds
 
 namespace OAI
 

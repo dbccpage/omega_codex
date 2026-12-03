@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierDuality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierDuality
 
 /-! # Relative Pairing -/
 

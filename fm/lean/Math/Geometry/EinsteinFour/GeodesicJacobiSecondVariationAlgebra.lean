@@ -1,4 +1,4 @@
-import geometry.einstein_four.GeodesicJacobiAlgebra
+import Geometry.EinsteinFour.GeodesicJacobiAlgebra
 
 namespace OAI
 

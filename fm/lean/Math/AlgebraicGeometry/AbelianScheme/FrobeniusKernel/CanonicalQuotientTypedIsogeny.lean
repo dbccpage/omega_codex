@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPoincareBundle
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientDualData
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilPolarizedDescent
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPoincareBundle
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientDualData
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilPolarizedDescent
 
 /-! # Canonical Quotient Typed Isogeny -/
 

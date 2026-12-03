@@ -1,8 +1,8 @@
-import three_flat.diagonal.CompressorHalfPorts
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.PhysicalChargeArray
-import three_flat.diagonal.PhysicalRunRecasts
-import three_flat.diagonal.HistoryChartPointers
+import ThreeFlat.Diagonal.CompressorHalfPorts
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalChargeArray
+import ThreeFlat.Diagonal.PhysicalRunRecasts
+import ThreeFlat.Diagonal.HistoryChartPointers
 
 namespace OAI
 /-! # Assembling a physical run from the actual stages in its vertex charts -/

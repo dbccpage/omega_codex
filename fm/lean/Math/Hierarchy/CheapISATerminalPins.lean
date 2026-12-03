@@ -1,5 +1,5 @@
-import hierarchy.CheapISAPinImage
-import hierarchy.DescentTerminalNativeContraction
+import Hierarchy.CheapISAPinImage
+import Hierarchy.DescentTerminalNativeContraction
 
 namespace OAI
 /-! # The fixed translated machine provides the same observed terminal factor pins -/

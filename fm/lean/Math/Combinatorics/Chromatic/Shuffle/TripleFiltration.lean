@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorFiltration
+import Combinatorics.Chromatic.Shuffle.TensorFiltration
 
 namespace OAI
 

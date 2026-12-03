@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileCompactApproximation
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileCompactApproximation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
 
 namespace OAI
 

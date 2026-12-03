@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedRootWork
-import hierarchy.DescentPreparedSignedTariff
-import hierarchy.DescentSharedBookTariff
+import Hierarchy.DescentIssuedRootWork
+import Hierarchy.DescentPreparedSignedTariff
+import Hierarchy.DescentSharedBookTariff
 
 namespace OAI
 /-! The real root catalog pays one scatter and gather per host group and one original

@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.OscillatoryModel
+import Geometry.Immersion.ClosedSurface.OscillatoryModel
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

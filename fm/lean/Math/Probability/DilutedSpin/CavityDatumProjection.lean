@@ -1,5 +1,5 @@
-import probability.diluted_spin.PhysicalReservoirIncrement
-import probability.diluted_spin.RootProductLaw
+import Probability.DilutedSpin.PhysicalReservoirIncrement
+import Probability.DilutedSpin.RootProductLaw
 
 namespace OAI
 

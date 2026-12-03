@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.RootPatchGeometry
+import MeasureTheory.Falconer.Geometry.RootPatchGeometry
 import Mathlib.Analysis.Normed.MulAction
 
 namespace OAI

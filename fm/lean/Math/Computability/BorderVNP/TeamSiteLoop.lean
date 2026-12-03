@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSitePrivate
-import computability.border_vnp.TeamBurstCallback
+import Computability.BorderVNP.TeamSitePrivate
+import Computability.BorderVNP.TeamBurstCallback
 
 /-! # The physical signed processor instruction loop
 

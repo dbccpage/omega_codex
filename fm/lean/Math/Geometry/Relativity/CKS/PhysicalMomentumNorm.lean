@@ -1,5 +1,5 @@
-import geometry.relativity.cks.PhysicalFrameContractions
-import geometry.relativity.cks.PhysicalLeafTrace
+import Geometry.Relativity.CKS.PhysicalFrameContractions
+import Geometry.Relativity.CKS.PhysicalLeafTrace
 
 namespace OAI
 

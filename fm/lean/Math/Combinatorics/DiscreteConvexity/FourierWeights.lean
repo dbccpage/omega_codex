@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.Bernoulli
+import Combinatorics.DiscreteConvexity.Bernoulli
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 
 namespace OAI

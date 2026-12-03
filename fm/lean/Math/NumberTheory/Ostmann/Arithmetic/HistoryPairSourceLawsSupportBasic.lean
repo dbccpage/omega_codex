@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementSources
-import number_theory.ostmann.arithmetic.HistoryPairSourceLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLaws
 
 namespace OAI
 

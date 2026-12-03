@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteDataLayouts
-import computability.border_vnp.CubeRouteNativePlacement
-import computability.border_vnp.PackedDirectoryRowFields
+import Computability.BorderVNP.CubeRouteDataLayouts
+import Computability.BorderVNP.CubeRouteNativePlacement
+import Computability.BorderVNP.PackedDirectoryRowFields
 
 /-! # Reading the raw packed demands and the assigned cell banks at the native data-writer entry -/
 

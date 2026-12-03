@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelUniformBinaryTemplate
-import computability.near_square_root.PrecisionEffectiveCutoff
-import computability.near_square_root.PrecisionEffectiveFactor
+import Computability.NearSquareRoot.KernelUniformBinaryTemplate
+import Computability.NearSquareRoot.PrecisionEffectiveCutoff
+import Computability.NearSquareRoot.PrecisionEffectiveFactor
 
 /-! # Working precision for the actual templates selected by uniform search
 

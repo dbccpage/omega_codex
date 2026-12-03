@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.GlobalSpecialization
+import AlgebraicGeometry.LogKodaira.GlobalSpecialization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupPointNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupPointNormalization
 
 /-! # Fiber Group Comparison -/
 

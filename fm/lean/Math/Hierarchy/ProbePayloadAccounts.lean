@@ -1,5 +1,5 @@
-import hierarchy.ProbePayloadStrip
-import hierarchy.ProbeColumnAccounts
+import Hierarchy.ProbePayloadStrip
+import Hierarchy.ProbeColumnAccounts
 
 namespace OAI
 /-! # The payload tests use the global commodity inventory exactly once -/

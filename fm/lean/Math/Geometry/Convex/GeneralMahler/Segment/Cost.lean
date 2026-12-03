@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.Mean
+import Geometry.Convex.GeneralMahler.Segment.Mean
 
 namespace OAI
 /-! Algebraic reduction of equation (4). -/

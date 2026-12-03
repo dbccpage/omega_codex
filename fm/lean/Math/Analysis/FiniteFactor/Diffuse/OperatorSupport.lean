@@ -1,4 +1,4 @@
-import analysis.finite_factor.diffuse.OperatorMeanErgodic
+import Analysis.FiniteFactor.Diffuse.OperatorMeanErgodic
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 namespace OAI

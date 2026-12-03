@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.smooth.CauchyPolynomials
-import algebraic_geometry.comparison.betti.CauchyPolynomialNaturality
+import AlgebraicGeometry.Comparison.Betti.Smooth.CauchyPolynomials
+import AlgebraicGeometry.Comparison.Betti.CauchyPolynomialNaturality
 
 /-! # Cauchy Polynomial Directions -/
 

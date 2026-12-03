@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.complex_arithmetic.ProgramComposition
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.ProgramComposition
 
 namespace OAI
 

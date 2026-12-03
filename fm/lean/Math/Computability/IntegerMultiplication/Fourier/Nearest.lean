@@ -1,6 +1,6 @@
-import computability.integer_multiplication.fourier.Index
-import computability.integer_multiplication.fourier.Window
-import computability.integer_multiplication.fourier.CosTail
+import Computability.IntegerMultiplication.Fourier.Index
+import Computability.IntegerMultiplication.Fourier.Window
+import Computability.IntegerMultiplication.Fourier.CosTail
 import Mathlib.Tactic
 
 namespace OAI

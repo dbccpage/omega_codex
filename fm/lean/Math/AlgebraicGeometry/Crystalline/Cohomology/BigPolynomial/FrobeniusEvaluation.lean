@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusLifts
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicEvaluation
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.FrameFrobeniusCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PowerForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusLifts
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.FrameFrobeniusCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PowerForms
 
 /-! # Frobenius Evaluation -/
 

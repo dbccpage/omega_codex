@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.OneDimensionalLattice
-import geometry.periodic_tiling.PlanarPeriodicity
-import geometry.periodic_tiling.TilingTransport
+import Geometry.PeriodicTiling.OneDimensionalLattice
+import Geometry.PeriodicTiling.PlanarPeriodicity
+import Geometry.PeriodicTiling.TilingTransport
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

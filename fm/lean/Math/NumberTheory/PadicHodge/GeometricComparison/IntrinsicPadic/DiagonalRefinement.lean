@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RefinedResolution
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.DiagonalCech
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechRefinedReindex
-import number_theory.padic_hodge.geometric_comparison.functor.IsoMiddleCancellation
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechReferenceRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RefinedResolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.DiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechRefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.Functor.IsoMiddleCancellation
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechReferenceRefinement
 
 /-! # Diagonal Refinement -/
 

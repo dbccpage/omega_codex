@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.RowSpan
+import Combinatorics.SharpRamsey.Marking.RowSpan
 
 namespace OAI
 

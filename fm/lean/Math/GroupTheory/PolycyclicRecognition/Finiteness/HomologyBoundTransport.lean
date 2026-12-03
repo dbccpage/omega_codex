@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.IntegerExtensionHomologyBound
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerExtensionHomologyBound
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
 
 namespace OAI

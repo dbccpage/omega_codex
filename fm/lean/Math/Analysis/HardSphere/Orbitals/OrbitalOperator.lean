@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.OccupationBound
+import Analysis.HardSphere.Thermodynamics.OccupationBound
 
 namespace OAI
 

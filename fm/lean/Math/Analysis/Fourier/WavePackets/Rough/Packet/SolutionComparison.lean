@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.Family
-import analysis.fourier.wave_packets.dirichlet.Descent
+import Analysis.Fourier.WavePackets.Rough.Packet.Family
+import Analysis.Fourier.WavePackets.Dirichlet.Descent
 
 /-! Genuine solution comparison is insensitive to the chosen extension
 of the defining function away from the closed physical domain. -/

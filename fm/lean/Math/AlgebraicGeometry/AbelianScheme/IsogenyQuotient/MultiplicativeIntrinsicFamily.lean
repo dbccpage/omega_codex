@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicativeChoiceKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.IntrinsicFamily
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicativeChoiceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.IntrinsicFamily
 
 /-! # Multiplicative Intrinsic Family -/
 

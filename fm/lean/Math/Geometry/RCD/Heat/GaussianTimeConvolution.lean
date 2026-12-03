@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.BilinearHeatEnvelope
-import geometry.rcd.sobolev.DyadicBochnerMass
+import Geometry.RCD.Coordinates.BilinearHeatEnvelope
+import Geometry.RCD.Sobolev.DyadicBochnerMass
 
 namespace OAI
 

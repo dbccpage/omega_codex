@@ -1,5 +1,5 @@
-import geometry.rcd.heat.BoundedHeatGram
-import geometry.rcd.sobolev.SobolevGramPolarization
+import Geometry.RCD.Heat.BoundedHeatGram
+import Geometry.RCD.Sobolev.SobolevGramPolarization
 
 namespace OAI
 

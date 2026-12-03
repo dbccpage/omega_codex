@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ModularStateCoefficients
-import analysis.kadison_kastler.ModularRootCommutation
-import analysis.kadison_kastler.TomitaCoreCoordinates
-import analysis.kadison_kastler.RegularCoreRepresentation
+import Analysis.KadisonKastler.ModularStateCoefficients
+import Analysis.KadisonKastler.ModularRootCommutation
+import Analysis.KadisonKastler.TomitaCoreCoordinates
+import Analysis.KadisonKastler.RegularCoreRepresentation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorDriver
-import computability.border_vnp.DiagonalChosenJointBoot
-import computability.border_vnp.DiagonalChosenSignedExtension
+import Computability.BorderVNP.CellSparseExteriorDriver
+import Computability.BorderVNP.DiagonalChosenJointBoot
+import Computability.BorderVNP.DiagonalChosenSignedExtension
 
 /-! # The installed signed task and cube fields on the reachable physical pin starts -/
 

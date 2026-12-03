@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Exponential
-import combinatorics.progressions.estimates.UnnormalizedTensorL1
+import Combinatorics.Progressions.Estimates.UnnormalizedTensorL1
 
 namespace OAI
 

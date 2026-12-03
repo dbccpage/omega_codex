@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramNativePacking
-import algorithms.subexponential_sat.subexp.PackingTupleBounds
-import algorithms.subexponential_sat.subexp.PackingBudgetArithmetic
-import algorithms.subexponential_sat.subexp.SequentialProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramNativePacking
+import Algorithms.SubexponentialSAT.Subexp.PackingTupleBounds
+import Algorithms.SubexponentialSAT.Subexp.PackingBudgetArithmetic
+import Algorithms.SubexponentialSAT.Subexp.SequentialProgram
 
 namespace OAI.Algorithms
 

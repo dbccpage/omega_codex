@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalStoredOriginalSourceOperands
+import Computability.BorderVNP.DiagonalStoredOriginalSourceOperands
 
 /-! # Storing the parameters of an original funded report -/
 

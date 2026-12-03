@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedTraceSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PullbackSectionSquares
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedTraceSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PullbackSectionSquares
 
 /-! # Framed Trace Base Change -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.RieszExteriorAdjoint
+import Analysis.RieszRectifiability.Kernel.RieszExteriorAdjoint
 
 namespace OAI
 

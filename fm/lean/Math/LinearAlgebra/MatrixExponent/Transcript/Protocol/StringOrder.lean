@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.transcript.protocol.Physical
-import linear_algebra.matrix_exponent.transcript.protocol.OrderSpec
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Physical
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.OrderSpec
 
 /-! # Unique encoding and decoding of processor histories -/
 

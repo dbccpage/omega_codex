@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearMetricSpeedSquare
-import analysis.biholder_transport.local_flow.NormalFlow
+import Analysis.BiholderTransport.LinearAlgebra.BilinearMetricSpeedSquare
+import Analysis.BiholderTransport.LocalFlow.NormalFlow
 
 namespace OAI
 

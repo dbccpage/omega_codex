@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.AmplifiedBlockModelDefinitions
-import analysis.free_words.AmplifiedCyclicApprox
-import analysis.free_words.CyclicApproxNet
-import analysis.free_words.MatrixPowerBlockLimits
+import Analysis.FreeWords.AmplifiedBlockModelDefinitions
+import Analysis.FreeWords.AmplifiedCyclicApprox
+import Analysis.FreeWords.CyclicApproxNet
+import Analysis.FreeWords.MatrixPowerBlockLimits
 
 namespace OAI
 

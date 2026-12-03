@@ -1,5 +1,5 @@
-import hierarchy.TaggedFinalRows
-import hierarchy.TaggedScan
+import Hierarchy.TaggedFinalRows
+import Hierarchy.TaggedScan
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.List.OfFn
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ObservedColumnRank
-import number_theory.two_point.walks.TupleColumnCover
+import NumberTheory.TwoPoint.Bounds.ObservedColumnRank
+import NumberTheory.TwoPoint.Walks.TupleColumnCover
 
 namespace OAI
 

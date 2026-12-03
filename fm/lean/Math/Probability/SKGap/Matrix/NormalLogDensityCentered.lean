@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ScalarSmallNoiseTests
+import Probability.SKGap.Localization.ScalarSmallNoiseTests
 
 namespace OAI
 

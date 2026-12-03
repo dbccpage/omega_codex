@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SubarcClosure
+import Geometry.SurfaceImmersion.Geometry.SubarcClosure
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.bounded_hochschild.TypeICentralSupport
-import analysis.bounded_hochschild.TraceFreeSeparation
-import analysis.bounded_hochschild.PartialIsoCornerEquivalence
-import analysis.bounded_hochschild.TraceFreeHalving
+import Analysis.BoundedHochschild.TypeICentralSupport
+import Analysis.BoundedHochschild.TraceFreeSeparation
+import Analysis.BoundedHochschild.PartialIsoCornerEquivalence
+import Analysis.BoundedHochschild.TraceFreeHalving
 
 namespace OAI
 

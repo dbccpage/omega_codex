@@ -1,4 +1,4 @@
-import computability.fourier_transform.LayerCompilation
+import Computability.FourierTransform.LayerCompilation
 
 namespace OAI
 

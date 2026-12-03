@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.integral_cech.ScalarProjection
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CoordinatePullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.functor.SquareCongr
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechScalarTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.ScalarProjection
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CoordinatePullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Functor.SquareCongr
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechScalarTotal
 
 /-! # Scalar Naturality -/
 

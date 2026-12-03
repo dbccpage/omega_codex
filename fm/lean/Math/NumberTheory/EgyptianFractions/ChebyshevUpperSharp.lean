@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.ChebyshevLowerSharp
-import number_theory.egyptian_fractions.ChebyshevImprovedLower
-import number_theory.egyptian_fractions.DilationRecurrenceUpper
+import NumberTheory.EgyptianFractions.ChebyshevLowerSharp
+import NumberTheory.EgyptianFractions.ChebyshevImprovedLower
+import NumberTheory.EgyptianFractions.DilationRecurrenceUpper
 
 namespace OAI
 noncomputable section

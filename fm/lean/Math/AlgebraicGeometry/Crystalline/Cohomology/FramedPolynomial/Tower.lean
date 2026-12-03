@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.Universal
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.Universal
 import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 import Mathlib.CategoryTheory.Filtered.Final
 

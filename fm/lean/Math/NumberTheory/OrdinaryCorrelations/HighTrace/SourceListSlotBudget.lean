@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.CodeEntropyMass
-import number_theory.ordinary_correlations.high_trace.SourceLengthGe
-import number_theory.ordinary_correlations.high_trace.GlobalRecord
-import number_theory.ordinary_correlations.high_trace.SourceReturnFactor
+import NumberTheory.OrdinaryCorrelations.HighTrace.CodeEntropyMass
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceLengthGe
+import NumberTheory.OrdinaryCorrelations.HighTrace.GlobalRecord
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceReturnFactor
 
 namespace OAI
 

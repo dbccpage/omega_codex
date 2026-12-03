@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.ArithmeticFunction.Misc
 import Mathlib.Tactic.FieldSimp
-import number_theory.ostmann.arithmetic.UnitSquareRoots
+import NumberTheory.Ostmann.Arithmetic.UnitSquareRoots
 
 namespace OAI
 

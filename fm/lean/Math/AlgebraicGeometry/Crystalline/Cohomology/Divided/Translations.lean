@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.AffineMaps
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AffineMaps
 
 /-! # Translations -/
 

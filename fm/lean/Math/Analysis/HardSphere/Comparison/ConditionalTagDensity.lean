@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.TaggedObserved
+import Analysis.HardSphere.Comparison.TaggedObserved
 
 namespace OAI
 

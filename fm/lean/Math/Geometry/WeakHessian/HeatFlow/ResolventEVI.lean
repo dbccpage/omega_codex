@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerScaledResolventNonneg
-import geometry.weak_hessian.local_bounds.IntegratedEVI
-import geometry.weak_hessian.local_bounds.CostContinuity
-import geometry.weak_hessian.entropy.EntropyStability
+import Geometry.WeakHessian.HeatFlow.CheegerScaledResolventNonneg
+import Geometry.WeakHessian.LocalBounds.IntegratedEVI
+import Geometry.WeakHessian.LocalBounds.CostContinuity
+import Geometry.WeakHessian.Entropy.EntropyStability
 
 namespace OAI
 

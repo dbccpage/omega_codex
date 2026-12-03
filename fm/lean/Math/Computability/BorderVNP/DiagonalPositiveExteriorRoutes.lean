@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepRouteFiber
-import computability.border_vnp.CubeScatterTransmissionFiber
+import Computability.BorderVNP.RoutingISASignedPrepRouteFiber
+import Computability.BorderVNP.CubeScatterTransmissionFiber
 
 /-! # Eliminating the entire physical exterior at a fixed positive source header
 

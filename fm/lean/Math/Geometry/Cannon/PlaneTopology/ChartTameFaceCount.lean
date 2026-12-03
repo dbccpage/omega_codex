@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.plane_topology.PullChartUnionCompl
+import Geometry.Cannon.PlaneTopology.PullChartUnionCompl
 
 namespace OAI
 

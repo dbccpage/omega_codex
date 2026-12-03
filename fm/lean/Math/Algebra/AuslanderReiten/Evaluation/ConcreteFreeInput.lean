@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.ConcreteFreeCoefficient
-import algebra.auslander_reiten.evaluation.ConcreteEndpointInsertion
+import Algebra.AuslanderReiten.Evaluation.ConcreteFreeCoefficient
+import Algebra.AuslanderReiten.Evaluation.ConcreteEndpointInsertion
 
 namespace OAI
 

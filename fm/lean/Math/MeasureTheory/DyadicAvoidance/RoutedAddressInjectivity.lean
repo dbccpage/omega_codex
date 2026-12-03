@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.AddressInjectivity
-import measure_theory.dyadic_avoidance.RoutingPath
+import MeasureTheory.DyadicAvoidance.AddressInjectivity
+import MeasureTheory.DyadicAvoidance.RoutingPath
 
 namespace OAI
 

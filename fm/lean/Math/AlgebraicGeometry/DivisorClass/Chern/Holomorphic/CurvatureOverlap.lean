@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.LocalCurvature
-import algebraic_geometry.divisor_class.chern.LogNormCurvatureVanishing
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.LocalCurvature
+import AlgebraicGeometry.DivisorClass.Chern.LogNormCurvatureVanishing
 
 /-! # Curvature Overlap -/
 

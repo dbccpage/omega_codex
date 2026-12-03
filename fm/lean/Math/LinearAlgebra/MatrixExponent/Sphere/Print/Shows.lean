@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.print.Wiring
-import linear_algebra.matrix_exponent.sphere.print.Presentation
-import linear_algebra.matrix_exponent.sphere.waves.Price
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.sphere.print.children.Correct
-import linear_algebra.matrix_exponent.sphere.panel.Wave
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.sphere.print.children.Traces
+import LinearAlgebra.MatrixExponent.Sphere.Print.Wiring
+import LinearAlgebra.MatrixExponent.Sphere.Print.Presentation
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Correct
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
 
 /-! # A uniform dictionary for terminal station and relay tables -/
 

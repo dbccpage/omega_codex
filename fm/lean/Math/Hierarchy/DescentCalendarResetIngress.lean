@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetReceipt
-import hierarchy.DescentResetCanvasIngressRead
+import Hierarchy.DescentPhysicalResetReceipt
+import Hierarchy.DescentResetCanvasIngressRead
 
 namespace OAI
 /-! # Identification of the printed reset intake on the dated cap tape -/

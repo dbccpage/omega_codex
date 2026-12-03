@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianCurveMean
-import probability.invariant_ising.gaussian.GaussianBaseComparison
+import Probability.InvariantIsing.Cavity.CavityGaussianCurveMean
+import Probability.InvariantIsing.Gaussian.GaussianBaseComparison
 
 namespace OAI
 

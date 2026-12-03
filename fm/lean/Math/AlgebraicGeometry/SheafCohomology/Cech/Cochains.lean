@@ -9,7 +9,7 @@ import Mathlib.Algebra.Category.Grp.Biproducts
 import Mathlib.Algebra.Category.Grp.Limits
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 
 /-! # Cochains -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileCellEnergy
-import number_theory.dirichlet_l.inversion.FirstGlobalCaps
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileCellEnergy
+import NumberTheory.DirichletL.Inversion.FirstGlobalCaps
 
 namespace OAI
 

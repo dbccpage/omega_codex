@@ -1,7 +1,7 @@
-import hierarchy.DescentPublicEarlyReel
+import Hierarchy.DescentPublicEarlyReel
 
-import hierarchy.DescentIssuedRotationWords
-import hierarchy.DescentExteriorRelocate
+import Hierarchy.DescentIssuedRotationWords
+import Hierarchy.DescentExteriorRelocate
 
 namespace OAI
 

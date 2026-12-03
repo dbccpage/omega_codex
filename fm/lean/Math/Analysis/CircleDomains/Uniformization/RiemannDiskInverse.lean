@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.RiemannDiskMap
-import analysis.circle_domains.sobolev.HolomorphicInjOnDerivative
+import Analysis.CircleDomains.Uniformization.RiemannDiskMap
+import Analysis.CircleDomains.Sobolev.HolomorphicInjOnDerivative
 
 namespace OAI
 

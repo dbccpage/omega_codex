@@ -1,4 +1,4 @@
-import probability.sle.loewner.CapacityForwardLipschitz
+import Probability.SLE.Loewner.CapacityForwardLipschitz
 import Mathlib.Analysis.BoundedVariation
 import Mathlib.Analysis.Calculus.Deriv.Basic
 

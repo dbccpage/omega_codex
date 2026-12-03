@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.DescentCritical
-import probability.critical_percolation.nilpotent.NilpotentDescent
+import Probability.CriticalPercolation.Criticality.DescentCritical
+import Probability.CriticalPercolation.Nilpotent.NilpotentDescent
 
 namespace OAI
 

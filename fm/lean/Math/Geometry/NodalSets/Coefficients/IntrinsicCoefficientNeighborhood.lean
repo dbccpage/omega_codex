@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientIncrementBounds
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientSmooth
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientIncrementBounds
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientSmooth
 
 namespace OAI
 

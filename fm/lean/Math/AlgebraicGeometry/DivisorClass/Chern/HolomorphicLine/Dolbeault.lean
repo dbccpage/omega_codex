@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
-import algebraic_geometry.divisor_class.chern.manifold.HolomorphicProduct
-import algebraic_geometry.divisor_class.chern.holomorphic_line.DolbeaultZero
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.HolomorphicProduct
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.DolbeaultZero
 
 /-! # Dolbeault -/
 

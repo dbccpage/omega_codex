@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeICyclicRepresentation
-import analysis.kadison_kastler.KaplanskyDensity
+import Analysis.KadisonKastler.TypeICyclicRepresentation
+import Analysis.KadisonKastler.KaplanskyDensity
 
 namespace OAI
 

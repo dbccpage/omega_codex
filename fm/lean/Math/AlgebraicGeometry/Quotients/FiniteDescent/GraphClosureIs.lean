@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.IntegralImageReduced
-import algebraic_geometry.quotients.finite_descent.ProperOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.IntegralImageReduced
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperOpen
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Graph Closure Is -/

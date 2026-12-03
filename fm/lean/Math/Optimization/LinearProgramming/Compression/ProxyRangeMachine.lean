@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyRange
-import optimization.linear_programming.field_transfer.Execution
-import optimization.linear_programming.field_transfer.ProxyRange
+import Optimization.LinearProgramming.Compression.ProxyRange
+import Optimization.LinearProgramming.FieldTransfer.Execution
+import Optimization.LinearProgramming.FieldTransfer.ProxyRange
 
 /-! An instruction-level implementation of the power search and exponent recovery. -/
 

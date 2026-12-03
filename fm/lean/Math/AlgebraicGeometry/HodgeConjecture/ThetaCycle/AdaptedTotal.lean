@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntertwiningBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntertwiningBasis
 
 /-! # Adapted Total -/
 

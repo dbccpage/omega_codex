@@ -1,7 +1,7 @@
-import hierarchy.DescentNativeFormatWidths
-import hierarchy.DescentTerminalIssuedScale
-import hierarchy.DescentTerminalRowStorage
-import hierarchy.DescentTerminalDenseWindow
+import Hierarchy.DescentNativeFormatWidths
+import Hierarchy.DescentTerminalIssuedScale
+import Hierarchy.DescentTerminalRowStorage
+import Hierarchy.DescentTerminalDenseWindow
 
 namespace OAI
 /-! # Calibrated exponents of the dense, route and scalar tables -/

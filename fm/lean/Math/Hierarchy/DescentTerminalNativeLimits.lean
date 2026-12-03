@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # Public capacities for the full-incidence terminal row packing -/

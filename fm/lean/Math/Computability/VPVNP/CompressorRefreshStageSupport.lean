@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshBlockPlan
-import computability.vpvnp.CompressorHeaderOperands
+import Computability.VPVNP.CompressorRefreshBlockPlan
+import Computability.VPVNP.CompressorHeaderOperands
 
 /-!
 # Memory operands of the installed expander-refresh workers

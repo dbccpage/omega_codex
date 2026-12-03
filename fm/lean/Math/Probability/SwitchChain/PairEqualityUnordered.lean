@@ -1,4 +1,4 @@
-import probability.switch_chain.PairEqualityOrientation
+import Probability.SwitchChain.PairEqualityOrientation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveCube
-import algebraic_geometry.quotients.finite_descent.CubeLeft
-import algebraic_geometry.quotients.finite_descent.CubeRight
-import algebraic_geometry.quotients.finite_descent.GeometricChowModification
-import algebraic_geometry.quotients.finite_descent.ProperRational
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCube
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeLeft
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRight
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricChowModification
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperRational
 
 /-! # Geometric Cube Universal -/
 

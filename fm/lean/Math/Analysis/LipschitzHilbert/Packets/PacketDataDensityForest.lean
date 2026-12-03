@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensityGeometry
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceConditions
-import analysis.lipschitz_hilbert.geometry.PacketDataReferenceSelection
-import analysis.lipschitz_hilbert.packets.PacketDataOrdinaryDensityForest
-import analysis.lipschitz_hilbert.trees.SourceHighDensityForest
+import Analysis.LipschitzHilbert.Packets.PacketDataDensityGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceConditions
+import Analysis.LipschitzHilbert.Geometry.PacketDataReferenceSelection
+import Analysis.LipschitzHilbert.Packets.PacketDataOrdinaryDensityForest
+import Analysis.LipschitzHilbert.Trees.SourceHighDensityForest
 
 namespace OAI
 

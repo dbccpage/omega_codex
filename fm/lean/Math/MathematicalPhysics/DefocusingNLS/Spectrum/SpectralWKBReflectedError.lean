@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBInitialError
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarReflection
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPhaseOrder
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBInitialError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarReflection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPhaseOrder
 
 namespace OAI
 

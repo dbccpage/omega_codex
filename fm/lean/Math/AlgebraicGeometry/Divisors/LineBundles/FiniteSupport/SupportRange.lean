@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.Range
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.Range
 
 /-! # Support Range -/
 

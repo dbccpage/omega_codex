@@ -1,6 +1,6 @@
-import hierarchy.DescentMaterialTariffNumbers
-import hierarchy.DescentDatedOrdinaryMark
-import three_flat.routing.CallBatches
+import Hierarchy.DescentMaterialTariffNumbers
+import Hierarchy.DescentDatedOrdinaryMark
+import ThreeFlat.Routing.CallBatches
 
 namespace OAI
 /-! The word price of reading each genuine source bit at the two physical SIMD pitches. -/

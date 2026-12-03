@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.FiniteApproximants
+import Analysis.LipschitzEquivalence.FiniteApproximants
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.Presentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.LevelReembedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ClosedFamilyIntrinsicPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.Classifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.Presentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.LevelReembedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ClosedFamilyIntrinsicPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.Classifier
 
 /-! # Abelian Lift -/
 

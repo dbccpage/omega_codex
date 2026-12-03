@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.MihlinPVCommutator
-import analysis.lipschitz_hilbert.fourier.SignedAnnularOperator
-import analysis.lipschitz_hilbert.fourier.PlaneVerticalLipschitz
+import Analysis.LipschitzHilbert.Estimates.MihlinPVCommutator
+import Analysis.LipschitzHilbert.Fourier.SignedAnnularOperator
+import Analysis.LipschitzHilbert.Fourier.PlaneVerticalLipschitz
 
 namespace OAI
 

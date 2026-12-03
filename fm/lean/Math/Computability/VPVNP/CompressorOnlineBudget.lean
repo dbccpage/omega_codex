@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorDirectoryBudget
-import computability.vpvnp.CompressorRecordsOnlineRun
+import Computability.VPVNP.CompressorDirectoryBudget
+import Computability.VPVNP.CompressorRecordsOnlineRun
 
 /-!
 # The selected descriptor branch in the online instruction table

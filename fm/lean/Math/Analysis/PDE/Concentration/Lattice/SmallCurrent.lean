@@ -1,6 +1,6 @@
-import analysis.pde.concentration.lattice.SmallGreen
-import analysis.pde.green.NormalPairing
-import analysis.pde.green.TimeTest
+import Analysis.PDE.Concentration.Lattice.SmallGreen
+import Analysis.PDE.Green.NormalPairing
+import Analysis.PDE.Green.TimeTest
 
 /-! The time-test current identity with only local lateral boundary assumptions. -/
 

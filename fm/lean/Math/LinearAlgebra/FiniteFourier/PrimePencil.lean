@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimePencilCoefficients
+import LinearAlgebra.FiniteFourier.PrimePencilCoefficients
 import Mathlib.Algebra.Algebra.Basic
 import Mathlib.Tactic
 

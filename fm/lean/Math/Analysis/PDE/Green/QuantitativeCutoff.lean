@@ -1,4 +1,4 @@
-import analysis.pde.green.NormalCutoff
+import Analysis.PDE.Green.NormalCutoff
 
 /-! Explicit geometric constants for the normal-cutoff integral estimate. -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.Forms
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Forms
 
 /-! # Reduction -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.RecoveredLatticeMatrixInvariance
-import combinatorics.progressions.sampling.ForecastLawNativeRawJointMean
+import Combinatorics.Progressions.Lattices.RecoveredLatticeMatrixInvariance
+import Combinatorics.Progressions.Sampling.ForecastLawNativeRawJointMean
 
 namespace OAI
 

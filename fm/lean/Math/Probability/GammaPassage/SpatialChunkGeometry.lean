@@ -1,4 +1,4 @@
-import probability.gamma_passage.SpatialWitnesses
+import Probability.GammaPassage.SpatialWitnesses
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ExponentialScaling
-import arithmetic_geometry.descent.cm_variety.ChartEndomorphismDerivative
+import ArithmeticGeometry.Descent.CMVariety.ExponentialScaling
+import ArithmeticGeometry.Descent.CMVariety.ChartEndomorphismDerivative
 
 /-! # Chart Exponential Powers -/
 

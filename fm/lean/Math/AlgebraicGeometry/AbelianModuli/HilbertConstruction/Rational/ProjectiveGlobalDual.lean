@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GluedPicardDifferenceIsogeny
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.ProjectiveDual
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GluedPicardDifferenceIsogeny
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.ProjectiveDual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineGluing
 
 /-! # Projective Global Dual -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalNormalizedCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.affine.NormalizedCriterion
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.AffineCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.DegreeRankProfile
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.HomogeneousFamilyConstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalNormalizedCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.NormalizedCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.AffineCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.DegreeRankProfile
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.HomogeneousFamilyConstruction
 
 /-! # Local Parameter -/
 

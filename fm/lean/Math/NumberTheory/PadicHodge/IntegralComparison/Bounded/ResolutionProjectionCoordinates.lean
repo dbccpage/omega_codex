@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded.ResolutionProjectionBase
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ResolutionProjectionBase
 
 /-! # Resolution Projection Coordinates -/
 

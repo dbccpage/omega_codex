@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardModuleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardModuleComparison
 
 /-! # Tensor Coefficient Detection -/
 

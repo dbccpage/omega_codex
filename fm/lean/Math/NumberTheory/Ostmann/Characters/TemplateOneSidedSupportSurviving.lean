@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWeight
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingPairwise
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWeight
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingPairwise
 
 namespace OAI
 

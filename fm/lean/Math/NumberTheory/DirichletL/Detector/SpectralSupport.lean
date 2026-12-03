@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PhysicalMellinCoefficient
-import number_theory.dirichlet_l.detector.RadialSpectral
+import NumberTheory.DirichletL.Detector.PhysicalMellinCoefficient
+import NumberTheory.DirichletL.Detector.RadialSpectral
 
 namespace OAI
 

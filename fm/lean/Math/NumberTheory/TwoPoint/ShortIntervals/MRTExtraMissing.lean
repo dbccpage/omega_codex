@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTExtraAvoidance
-import number_theory.two_point.short_intervals.MRTExtraPrimeExtraction
-import number_theory.two_point.halasz.HalaszTypicalCount
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraAvoidance
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraPrimeExtraction
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalCount
 
 namespace OAI
 

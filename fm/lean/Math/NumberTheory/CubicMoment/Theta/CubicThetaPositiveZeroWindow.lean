@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveRadialWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveRadialWindow
 
 namespace OAI
 

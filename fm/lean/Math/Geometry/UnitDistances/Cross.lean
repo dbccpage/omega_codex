@@ -1,4 +1,4 @@
-import geometry.unit_distances.Regularization
+import Geometry.UnitDistances.Regularization
 
 namespace OAI
 

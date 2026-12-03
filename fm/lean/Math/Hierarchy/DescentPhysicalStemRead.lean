@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalStemOperand
-import hierarchy.DescentResetStemCalibratedIssue
-import hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentPhysicalStemOperand
+import Hierarchy.DescentResetStemCalibratedIssue
+import Hierarchy.DescentResetStemOriginalSlots
 
 namespace OAI
 /-! # Every signed stem operand reads the actual graph metadata after trunk publication -/

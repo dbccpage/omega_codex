@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FreshFieldTransfer
-import analysis.coulomb_radii.field_analysis.FreshMeanBounds
+import Analysis.CoulombRadii.FieldAnalysis.FreshFieldTransfer
+import Analysis.CoulombRadii.FieldAnalysis.FreshMeanBounds
 
 namespace OAI
 

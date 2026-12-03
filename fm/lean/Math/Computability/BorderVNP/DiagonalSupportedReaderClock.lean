@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReturnedReaderClock
-import computability.border_vnp.RoutingISASignedReaderKeepActual
-import computability.border_vnp.RoutingISASignedReaderRoom
+import Computability.BorderVNP.DiagonalReturnedReaderClock
+import Computability.BorderVNP.RoutingISASignedReaderKeepActual
+import Computability.BorderVNP.RoutingISASignedReaderRoom
 
 /-! # Charging the actual lead reader before agreement of all shared tallies -/
 

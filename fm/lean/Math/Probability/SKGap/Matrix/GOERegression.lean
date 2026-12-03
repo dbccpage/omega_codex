@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianLinearDensity
-import probability.sk_gap.posterior.GOEObservation
-import probability.sk_gap.gaussian.GaussianDisintegration
+import Probability.SKGap.Gaussian.GaussianLinearDensity
+import Probability.SKGap.Posterior.GOEObservation
+import Probability.SKGap.Gaussian.GaussianDisintegration
 
 namespace OAI
 

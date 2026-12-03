@@ -1,8 +1,8 @@
 import Mathlib.AlgebraicGeometry.OrderOfVanishing
-import algebraic_geometry.cycle_class.thom.normalization.Scheme
-import algebraic_geometry.cycle_class.thom.normalization.Local
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Scheme
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Local
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 
 /-! # Support Normalization -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedPassHoles
-import hierarchy.TaggedRadixFormats
-import hierarchy.TaggedPassFormat
+import Hierarchy.TaggedPassHoles
+import Hierarchy.TaggedRadixFormats
+import Hierarchy.TaggedPassFormat
 
 namespace OAI
 /-! # Identifying the three physical radix sockets with their oracle calls -/

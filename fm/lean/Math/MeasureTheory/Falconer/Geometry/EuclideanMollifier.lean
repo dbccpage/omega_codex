@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.HyperplaneFourier
-import measure_theory.falconer.fourier.FourierConvolution
+import MeasureTheory.Falconer.Radial.HyperplaneFourier
+import MeasureTheory.Falconer.Fourier.FourierConvolution
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 
 namespace OAI

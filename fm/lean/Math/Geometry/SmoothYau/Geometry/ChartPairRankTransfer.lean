@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.LinearProdSurjectiveMinor
-import geometry.smooth_yau.sphere_metric.ThreeAnalyticNormedSpace
+import Geometry.SmoothYau.Estimates.LinearProdSurjectiveMinor
+import Geometry.SmoothYau.SphereMetric.ThreeAnalyticNormedSpace
 
 namespace OAI
 

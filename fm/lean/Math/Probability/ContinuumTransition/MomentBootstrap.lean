@@ -1,4 +1,4 @@
-import probability.continuum_transition.CubeBoundary
+import Probability.ContinuumTransition.CubeBoundary
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.bridge.BridgeRenewalFactorization
+import Combinatorics.PolynomialVacuum.Bridge.BridgeRenewalFactorization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatInterpolationLaws
-import geometry.rcd.metric.DominatedProbabilityCompactness
-import geometry.rcd.metric.ProbabilityDominationL1
+import Geometry.RCD.Heat.CompactHeatInterpolationLaws
+import Geometry.RCD.Metric.DominatedProbabilityCompactness
+import Geometry.RCD.Metric.ProbabilityDominationL1
 
 namespace OAI
 

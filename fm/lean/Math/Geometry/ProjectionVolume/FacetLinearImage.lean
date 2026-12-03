@@ -1,5 +1,5 @@
-import geometry.projection_volume.AffineBrightness
-import geometry.projection_volume.ProjectionJacobian
+import Geometry.ProjectionVolume.AffineBrightness
+import Geometry.ProjectionVolume.ProjectionJacobian
 
 namespace OAI
 

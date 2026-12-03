@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.InverseFourthHolder
-import analysis.pde.elliptic.boundary.fourth.Subtract
+import Analysis.PDE.Elliptic.Boundary.InverseFourthHolder
+import Analysis.PDE.Elliptic.Boundary.Fourth.Subtract
 
 noncomputable section
 open Set Filter

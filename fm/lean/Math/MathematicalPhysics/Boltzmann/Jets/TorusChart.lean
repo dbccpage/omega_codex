@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.Admissibility
-import mathematical_physics.boltzmann.jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Admissibility
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.plane_curves.AnalyticOrder
-import algebraic_geometry.plane_curves.DividedFamilies
-import algebraic_geometry.plane_curves.LineRestriction
+import AlgebraicGeometry.PlaneCurves.AnalyticOrder
+import AlgebraicGeometry.PlaneCurves.DividedFamilies
+import AlgebraicGeometry.PlaneCurves.LineRestriction
 
 namespace OAI
 

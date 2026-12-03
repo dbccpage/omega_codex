@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideReplaySpace
-import hierarchy.ProbeFixedWidePaidRun
+import Hierarchy.TaggedWideReplaySpace
+import Hierarchy.ProbeFixedWidePaidRun
 
 namespace OAI
 /-! # Row capacity chosen directly from the native paid-slice directory -/

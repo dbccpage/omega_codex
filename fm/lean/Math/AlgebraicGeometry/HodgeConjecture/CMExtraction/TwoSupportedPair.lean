@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectiveTwoFlux
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoExterior
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoDensity
-import algebraic_geometry.complex_multiplication.hodge_comparison.TwoFormSupportedPair
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectiveTwoFlux
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoExterior
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoDensity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TwoFormSupportedPair
 
 /-! # Two Supported Pair -/
 

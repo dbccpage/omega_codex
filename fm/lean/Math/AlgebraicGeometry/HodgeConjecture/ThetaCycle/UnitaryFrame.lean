@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.DiagonalFrame
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DiagonalFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticTensor
 
 /-! # Unitary Frame -/
 

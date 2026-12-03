@@ -1,4 +1,4 @@
-import analysis.relative_generation.OriginalTransport
+import Analysis.RelativeGeneration.OriginalTransport
 
 namespace OAI
 

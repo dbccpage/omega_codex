@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.HistoryLawPastMean
+import Combinatorics.TriangleRemoval.Probability.HistoryLawPastMean
 
 namespace OAI
 

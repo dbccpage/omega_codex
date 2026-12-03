@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PositiveDivisorEnergy
+import NumberTheory.Ostmann.QuadraticCenter.PositiveDivisorEnergy
 
 namespace OAI
 

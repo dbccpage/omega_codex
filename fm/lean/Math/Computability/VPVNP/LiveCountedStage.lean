@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveStageOperands
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.LiveStageOperands
+import Computability.VPVNP.RAMRecords
 import Mathlib.Tactic.FinCases
 
 /-!

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFactors
-import algebraic_geometry.sheaf_cohomology.projective.DualFrameTransition
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFactors
+import AlgebraicGeometry.SheafCohomology.Projective.DualFrameTransition
 
 /-! # Base Frame Naturality -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Batched
-import linear_algebra.finite_fourier.CompanionUpper
+import LinearAlgebra.FiniteFourier.Batched
+import LinearAlgebra.FiniteFourier.CompanionUpper
 
 /-! # The uniform gate upper bound for independent Fourier transforms -/
 

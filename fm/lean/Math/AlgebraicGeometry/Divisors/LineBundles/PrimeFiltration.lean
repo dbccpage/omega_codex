@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.PrimeSubquotient
+import AlgebraicGeometry.Divisors.LineBundles.PrimeSubquotient
 
 /-! # Prime Filtration -/
 

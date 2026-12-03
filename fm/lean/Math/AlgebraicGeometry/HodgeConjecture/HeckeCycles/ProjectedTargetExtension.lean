@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PullbackSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PullbackSpecialization
 
 /-! # Projected Target Extension -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.QuadraticPeriods
+import LinearAlgebra.FiniteFourier.QuadraticPeriods
 
 /-! # Exponent automorphisms on the nonscalar factor of a prime axis
 

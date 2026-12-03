@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.CloseTailBaseTendsto
-import analysis.hard_sphere.conditioning.PairCloseLabels
+import Analysis.HardSphere.PathBounds.CloseTailBaseTendsto
+import Analysis.HardSphere.Conditioning.PairCloseLabels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.DisjointArcLengths
+import Analysis.CircleDomains.Modulus.DisjointArcLengths
 
 namespace OAI
 

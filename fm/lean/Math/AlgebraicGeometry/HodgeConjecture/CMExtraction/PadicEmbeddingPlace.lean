@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ActivePlace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ActivePlace
 
 /-! # Padic Embedding Place -/
 

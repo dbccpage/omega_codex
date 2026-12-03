@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.entropy.BinarySupport
-import probability.critical_percolation.exploration.AncestryForest
+import Probability.CriticalPercolation.Entropy.BinarySupport
+import Probability.CriticalPercolation.Exploration.AncestryForest
 
 namespace OAI
 

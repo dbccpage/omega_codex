@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_corridor.PolygonNesting
+import Combinatorics.HoneycombCorridor.PolygonNesting
 
 namespace OAI
 

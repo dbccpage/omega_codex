@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedCoarseNativeBudget
-import combinatorics.progressions.probability.AllocatedEarlyCoverCoefficientMass
-import combinatorics.progressions.sampling.ForecastPreparedScaleBudget
+import Combinatorics.Progressions.Dynamics.AllocatedCoarseNativeBudget
+import Combinatorics.Progressions.Probability.AllocatedEarlyCoverCoefficientMass
+import Combinatorics.Progressions.Sampling.ForecastPreparedScaleBudget
 
 namespace OAI
 

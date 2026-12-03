@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.TranslatedSamplerDomination
+import Combinatorics.Progressions.Sampling.TranslatedSamplerDomination
 
 namespace OAI
 

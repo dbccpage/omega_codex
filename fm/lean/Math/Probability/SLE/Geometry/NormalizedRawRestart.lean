@@ -1,5 +1,5 @@
-import probability.sle.loewner.RawFixedRestart
-import probability.sle.geometry.RandomRawScaleTests
+import Probability.SLE.Loewner.RawFixedRestart
+import Probability.SLE.Geometry.RandomRawScaleTests
 
 namespace OAI
 

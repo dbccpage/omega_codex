@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.Field
-import probability.perceptron.cavity.CavityShellSubexp
-import probability.perceptron.cavity.CavityGoodFreshLower
+import Probability.Perceptron.Variational.Field
+import Probability.Perceptron.Cavity.CavityShellSubexp
+import Probability.Perceptron.Cavity.CavityGoodFreshLower
 
 namespace OAI
 

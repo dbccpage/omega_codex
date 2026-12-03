@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordTransferWeightIdentity
+import NumberTheory.Ostmann.Construction.WordTransferWeightIdentity
 
 namespace OAI
 

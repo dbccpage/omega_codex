@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarRoundingCovers
+import MeasureTheory.Falconer.Geometry.ScalarRoundingCovers
 
 namespace OAI
 

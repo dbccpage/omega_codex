@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SeparableReduction
-import analysis.kadison_kastler.CenterAlignment
+import Analysis.KadisonKastler.SeparableReduction
+import Analysis.KadisonKastler.CenterAlignment
 
 namespace OAI
 

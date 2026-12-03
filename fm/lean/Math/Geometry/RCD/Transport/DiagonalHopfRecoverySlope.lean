@@ -1,5 +1,5 @@
-import geometry.rcd.transport.SmoothHopfRecoverySlope
-import geometry.rcd.transport.HopfRecoveryTime
+import Geometry.RCD.Transport.SmoothHopfRecoverySlope
+import Geometry.RCD.Transport.HopfRecoveryTime
 
 namespace OAI
 

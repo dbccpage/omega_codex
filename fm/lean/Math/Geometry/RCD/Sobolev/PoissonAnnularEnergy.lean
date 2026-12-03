@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonCaccioppoli
-import geometry.rcd.sobolev.PoissonCutoffSource
+import Geometry.RCD.Sobolev.PoissonCaccioppoli
+import Geometry.RCD.Sobolev.PoissonCutoffSource
 
 namespace OAI
 

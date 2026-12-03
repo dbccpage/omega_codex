@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.field.CharacterKernelQuotient
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedKernelIso
-import algebraic_geometry.isogenies.neighbor_counting.FiniteAbelianHomIsogeny
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardExactness
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.CharacterKernelQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedKernelIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteAbelianHomIsogeny
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardExactness
 
 /-! # Dual Picard Kernel -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RealInjectiveOpenImage
+import Analysis.CircleDomains.Topology.RealInjectiveOpenImage
 import Mathlib.Topology.OpenPartialHomeomorph.Continuity
 import Mathlib.Geometry.Manifold.ChartedSpace
 

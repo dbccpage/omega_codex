@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.RoutePartition
-import analysis.hard_sphere.allocation.PhysicalRouteFactors
+import Analysis.HardSphere.Conditioning.RoutePartition
+import Analysis.HardSphere.Allocation.PhysicalRouteFactors
 
 namespace OAI
 

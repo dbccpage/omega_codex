@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCableSlots
+import Hierarchy.DescentResetCableSlots
 
 namespace OAI
 /-! # Fixed local palette ROM for both private reset device families -/

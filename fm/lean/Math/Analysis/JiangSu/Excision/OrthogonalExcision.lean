@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.excision.PureStateOrthogonalExtension
-import analysis.jiang_su.excision.PureStateNorming
-import analysis.jiang_su.excision.ExcisionTraceProjection
-import analysis.jiang_su.nonunital.KernelCutoff
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Excision.PureStateOrthogonalExtension
+import Analysis.JiangSu.Excision.PureStateNorming
+import Analysis.JiangSu.Excision.ExcisionTraceProjection
+import Analysis.JiangSu.Nonunital.KernelCutoff
 
 namespace OAI
 

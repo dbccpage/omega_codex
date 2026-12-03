@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedClassicalPencil
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGaugeBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedClassicalPencil
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGaugeBoundary
 
 namespace OAI
 

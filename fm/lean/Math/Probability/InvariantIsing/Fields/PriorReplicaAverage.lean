@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorFrozenGibbs
-import probability.invariant_ising.arrays.TensorReplicaAverageLaw
+import Probability.InvariantIsing.Fields.PriorFrozenGibbs
+import Probability.InvariantIsing.Arrays.TensorReplicaAverageLaw
 
 namespace OAI
 

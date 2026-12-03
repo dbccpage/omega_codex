@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedMinimumPressure
-import probability.invariant_ising.fields.PriorMinimumIncrement
-import probability.invariant_ising.cavity.CavityEnvelopeTelescoping
-import probability.invariant_ising.cavity.CavityPenaltyRate
+import Probability.InvariantIsing.Magnetic.RestrictedMinimumPressure
+import Probability.InvariantIsing.Fields.PriorMinimumIncrement
+import Probability.InvariantIsing.Cavity.CavityEnvelopeTelescoping
+import Probability.InvariantIsing.Cavity.CavityPenaltyRate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Thickening
 import Mathlib.AlgebraicGeometry.Sites.BigZariski
 import Mathlib.Algebra.Category.ModuleCat.Ulift
 import Mathlib.Algebra.Category.ModuleCat.Limits

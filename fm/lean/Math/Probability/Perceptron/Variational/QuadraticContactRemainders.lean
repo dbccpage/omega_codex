@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.TiltReplicaCoordinate
+import Probability.Perceptron.Interpolation.TiltReplicaCoordinate
 
 namespace OAI
 

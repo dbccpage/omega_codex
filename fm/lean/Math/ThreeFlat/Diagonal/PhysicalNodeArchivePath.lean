@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalNodeStoredPath
-import three_flat.diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.PhysicalNodeStoredPath
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
 
 namespace OAI
 /-! # Readback of the terminal selected incidence rows -/

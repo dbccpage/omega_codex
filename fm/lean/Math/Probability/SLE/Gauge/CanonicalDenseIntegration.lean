@@ -1,5 +1,5 @@
-import probability.sle.gauge.CanonicalDenseSections
-import probability.sle.geometry.RestartWeightedKernel
+import Probability.SLE.Gauge.CanonicalDenseSections
+import Probability.SLE.Geometry.RestartWeightedKernel
 
 namespace OAI
 

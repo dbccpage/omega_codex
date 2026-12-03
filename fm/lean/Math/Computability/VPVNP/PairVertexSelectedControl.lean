@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalPreorderBounds
-import computability.vpvnp.PairTraversalReadFootprint
-import computability.vpvnp.PairSelectedPacketOrders
+import Computability.VPVNP.PairTraversalPreorderBounds
+import Computability.VPVNP.PairTraversalReadFootprint
+import Computability.VPVNP.PairSelectedPacketOrders
 
 /-! # Control and root packets on the actual selected descriptor layers -/
 

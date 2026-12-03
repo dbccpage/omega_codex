@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.InitialHeader
+import Computability.MultitapeWeakETH.InitialHeader
 
 /-! # Polynomial-time numeric reads of the entire initial graph memory -/
 

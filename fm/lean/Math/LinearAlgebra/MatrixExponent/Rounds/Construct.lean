@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.rounds.Install
-import linear_algebra.matrix_exponent.rounds.levels.Passage
-import linear_algebra.matrix_exponent.rounds.contraction.Plan
-import linear_algebra.matrix_exponent.rounds.contraction.beat.Fanout
-import linear_algebra.matrix_exponent.rounds.levels.Terminal
-import linear_algebra.matrix_exponent.rounds.levels.Log
-import linear_algebra.matrix_exponent.rounds.levels.Majorants
-import linear_algebra.matrix_exponent.routing.Dual
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Rounds.Install
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Passage
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Plan
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Terminal
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Log
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Majorants
+import LinearAlgebra.MatrixExponent.Routing.Dual
 
 /-!
 # Exposed ports and the scalar case

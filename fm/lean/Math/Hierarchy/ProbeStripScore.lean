@@ -1,7 +1,7 @@
-import hierarchy.ProbeNamingSymmetry
-import hierarchy.ProbeRetainedLive
-import hierarchy.ProbeStripFormat
-import hierarchy.ProbeSortedActivation
+import Hierarchy.ProbeNamingSymmetry
+import Hierarchy.ProbeRetainedLive
+import Hierarchy.ProbeStripFormat
+import Hierarchy.ProbeSortedActivation
 
 namespace OAI
 /-! # One physical quote ROM scores the distinct retained rows in their true order -/

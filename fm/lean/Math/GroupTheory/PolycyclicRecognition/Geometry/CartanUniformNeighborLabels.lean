@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanEventualNeighborLabels
+import GroupTheory.PolycyclicRecognition.Geometry.CartanEventualNeighborLabels
 
 namespace OAI
 

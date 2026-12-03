@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenTapeGeometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathPolynomialBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenTapeGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathPolynomialBound
 
 namespace OAI
 

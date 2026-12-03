@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.SunflowerBranch
+import Algorithms.SubexponentialSAT.SunflowerBranch
 
 /-! Appendix A: literal-core branching with disjoint exact-count children. -/
 

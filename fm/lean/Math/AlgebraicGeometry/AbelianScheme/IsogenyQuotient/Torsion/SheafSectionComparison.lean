@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationKernelSheafComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationKernelSheafComparison
 
 /-! # Sheaf Section Comparison -/
 

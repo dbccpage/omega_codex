@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.UnitNormalization
+import NumberTheory.DirichletL.Eisenstein.UnitNormalization
 
 namespace OAI
 

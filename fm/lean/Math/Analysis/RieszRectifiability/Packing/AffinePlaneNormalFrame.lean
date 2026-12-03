@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.OrthogonalNormalFrame
-import analysis.riesz_rectifiability.kernel.NormalizedNormalCoordinates
-import analysis.riesz_rectifiability.kernel.LeastSquaredExcess
+import Analysis.RieszRectifiability.Packing.OrthogonalNormalFrame
+import Analysis.RieszRectifiability.Kernel.NormalizedNormalCoordinates
+import Analysis.RieszRectifiability.Kernel.LeastSquaredExcess
 
 namespace OAI
 

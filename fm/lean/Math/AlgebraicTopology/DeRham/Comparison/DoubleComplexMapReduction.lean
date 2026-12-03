@@ -1,8 +1,8 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexLowerSupport
-import algebraic_topology.de_rham.comparison.DoubleComplexMapComponents
-import algebraic_topology.de_rham.comparison.DoubleComplexRelativePrimitive
-import algebraic_topology.de_rham.comparison.DoubleComplexRelativeBoundary
-import algebraic_topology.de_rham.comparison.DoubleComplexSupport
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexLowerSupport
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMapComponents
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexRelativePrimitive
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexRelativeBoundary
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexSupport
 
 /-! # Double Complex Map Reduction -/
 

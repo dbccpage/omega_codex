@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.control.ControlStability
+import Probability.SKValue.Control.ControlStability
 
 namespace OAI
 

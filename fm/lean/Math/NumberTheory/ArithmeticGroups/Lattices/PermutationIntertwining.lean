@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.PermutationFactorCentralizer
-import number_theory.arithmetic_groups.lattices.PermutationMatrixUnits
-import number_theory.arithmetic_groups.lattices.QRGramIntertwining
+import NumberTheory.ArithmeticGroups.Lattices.PermutationFactorCentralizer
+import NumberTheory.ArithmeticGroups.Lattices.PermutationMatrixUnits
+import NumberTheory.ArithmeticGroups.Lattices.QRGramIntertwining
 
 /-! # Permutation Intertwining -/
 

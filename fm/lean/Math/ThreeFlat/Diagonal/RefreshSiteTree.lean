@@ -1,8 +1,8 @@
-import three_flat.diagonal.RefreshPartyPorts
-import three_flat.diagonal.HistoryDirectParty
-import three_flat.diagonal.RefreshDensePins
-import three_flat.diagonal.HistogramPartyBudget
-import three_flat.diagonal.FixedTileCapacity
+import ThreeFlat.Diagonal.RefreshPartyPorts
+import ThreeFlat.Diagonal.HistoryDirectParty
+import ThreeFlat.Diagonal.RefreshDensePins
+import ThreeFlat.Diagonal.HistogramPartyBudget
+import ThreeFlat.Diagonal.FixedTileCapacity
 
 namespace OAI
 /-! # Compiled local coefficient of an actual degree-refresh history step -/

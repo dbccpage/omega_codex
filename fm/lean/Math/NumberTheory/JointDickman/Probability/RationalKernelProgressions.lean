@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.RationalGeometricKernel
+import NumberTheory.JointDickman.Probability.RationalGeometricKernel
 
 namespace OAI
 

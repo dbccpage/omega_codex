@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.PointClosureLocalTest
-import representation_theory.theta.geometric.SpecLocalRings
+import AlgebraicGeometry.Picard.ThetaConstruction.PointClosureLocalTest
+import RepresentationTheory.Theta.Geometric.SpecLocalRings
 
 /-! # Generic Lifting -/
 

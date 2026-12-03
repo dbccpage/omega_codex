@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduleAtomSystem
-import number_theory.ostmann.arithmetic.ArithmeticSupport
+import NumberTheory.Ostmann.Construction.ScheduleAtomSystem
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSupport
 
 namespace OAI
 

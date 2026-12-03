@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementPairIso
-import linear_algebra.spectral_books.port_graph.ReplacementRecoverChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
 
 /-! # Exterior wires of the recovered certified map -/
 

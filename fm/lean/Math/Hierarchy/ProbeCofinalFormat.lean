@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFormatCore
-import hierarchy.ProbePublicPurchaseCount
+import Hierarchy.ProbeFixedFormatCore
+import Hierarchy.ProbePublicPurchaseCount
 
 namespace OAI
 /-! # The original public format on the actual native shelf and price memories -/

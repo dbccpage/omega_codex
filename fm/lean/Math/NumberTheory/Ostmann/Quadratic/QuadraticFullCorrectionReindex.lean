@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticFullLowGrowth
-import number_theory.ostmann.quadratic.QuadraticFullHighGrowth
-import number_theory.ostmann.quadratic.QuadraticFullMiddleGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticFullLowGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticFullHighGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticFullMiddleGrowth
 
 namespace OAI
 

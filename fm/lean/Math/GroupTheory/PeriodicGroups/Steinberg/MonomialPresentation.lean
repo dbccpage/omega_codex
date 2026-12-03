@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.steinberg.PresentationModel
+import GroupTheory.PeriodicGroups.Steinberg.PresentationModel
 
 namespace OAI
 

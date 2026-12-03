@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.HomProfile
+import RingTheory.Tachikawa.HomProfile
 
 namespace OAI
 

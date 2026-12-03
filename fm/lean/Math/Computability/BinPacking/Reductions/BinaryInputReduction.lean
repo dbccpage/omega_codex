@@ -1,8 +1,8 @@
 import Mathlib.Data.List.Basic
-import computability.bin_packing.cook_levin.VerifierCircuit
-import computability.bin_packing.reductions.BinaryHeaderMachine
-import computability.bin_packing.reductions.BinaryRenameLoop
-import computability.bin_packing.reductions.BinaryTotalInputMachine
+import Computability.BinPacking.CookLevin.VerifierCircuit
+import Computability.BinPacking.Reductions.BinaryHeaderMachine
+import Computability.BinPacking.Reductions.BinaryRenameLoop
+import Computability.BinPacking.Reductions.BinaryTotalInputMachine
 
 namespace OAI
 

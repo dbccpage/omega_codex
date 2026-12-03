@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AmbientAffinePairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CechFunctorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineCechTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AmbientAffinePairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CechFunctorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineCechTensorIsomorphism
 
 /-! # Ambient Cech Tensor -/
 

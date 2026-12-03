@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticCommonRequirement
-import computability.degree_rigidity.set_models.ShuffleRequirements
+import Computability.DegreeRigidity.Computability.ArithmeticCommonRequirement
+import Computability.DegreeRigidity.SetModels.ShuffleRequirements
 
 namespace OAI
 

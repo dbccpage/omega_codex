@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorMachine
-import computability.vpvnp.RankCursorSchur
+import Computability.VPVNP.RankCursorMachine
+import Computability.VPVNP.RankCursorSchur
 
 /-! # Full rectangular rank query on the determinant stack
 

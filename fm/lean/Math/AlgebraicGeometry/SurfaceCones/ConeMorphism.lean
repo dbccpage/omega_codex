@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.OriginTensor
+import AlgebraicGeometry.SurfaceCones.OriginTensor
 
 namespace OAI
 

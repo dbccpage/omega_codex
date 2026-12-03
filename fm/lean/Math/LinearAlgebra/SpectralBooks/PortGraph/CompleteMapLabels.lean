@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.CompleteMapLabelsPartition
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsPatch
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsStarEncoding
+import LinearAlgebra.SpectralBooks.CompleteMapLabelsPartition
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatch
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsStarEncoding
 
 /-! # The unique, logarithmic-size local certificate for spherical maps
 

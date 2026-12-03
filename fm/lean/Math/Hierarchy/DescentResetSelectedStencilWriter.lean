@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSuffixFee
+import Hierarchy.DescentResetSuffixFee
 
 namespace OAI
 /-! Pricing the Walsh endpoint writer at the receiver's actual batch. -/

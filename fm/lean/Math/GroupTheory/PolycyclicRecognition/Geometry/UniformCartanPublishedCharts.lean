@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.UniformCartanHeight
-import group_theory.polycyclic_recognition.algebra.NilpotentChartCountability
+import GroupTheory.PolycyclicRecognition.Geometry.UniformCartanHeight
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentChartCountability
 
 namespace OAI
 

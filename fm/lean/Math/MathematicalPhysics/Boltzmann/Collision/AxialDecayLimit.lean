@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.RetainedAxialDecay
+import MathematicalPhysics.Boltzmann.Branching.RetainedAxialDecay
 
 namespace OAI
 

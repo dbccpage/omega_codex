@@ -1,4 +1,4 @@
-import probability.gamma_passage.GridAttachments
+import Probability.GammaPassage.GridAttachments
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

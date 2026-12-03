@@ -1,4 +1,4 @@
-import analysis.henon_emden.RadialGeometry
+import Analysis.HenonEmden.RadialGeometry
 
 namespace OAI
 

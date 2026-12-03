@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDeliveryReturns
-import computability.border_vnp.TransmissionJointPrivate
+import Computability.BorderVNP.TransmissionDeliveryReturns
+import Computability.BorderVNP.TransmissionJointPrivate
 
 /-! # Private site strings, programmed literals and substituted live pins at their actual receivers -/
 

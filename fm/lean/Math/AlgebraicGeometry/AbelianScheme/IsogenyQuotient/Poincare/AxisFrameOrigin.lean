@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PointFrameNormalization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.VerticalUnits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormalizedProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PointFrameNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.VerticalUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormalizedProductOrigin
 
 /-! # Axis Frame Origin -/
 

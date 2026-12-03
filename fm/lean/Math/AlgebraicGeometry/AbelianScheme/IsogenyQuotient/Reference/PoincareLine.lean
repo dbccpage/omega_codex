@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
 
 /-! # Poincare Line -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.ComplexChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CorrespondenceFibers
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Choices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceMultisets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.ComplexChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CorrespondenceFibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Choices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceMultisets
 
 /-! # Fiber Equiv -/
 

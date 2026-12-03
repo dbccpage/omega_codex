@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ContainmentGlobal
-import algebraic_geometry.hilbert_scheme.presentations.affine.TestFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ContainmentGlobal
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.TestFactorization
 
 /-! # Containment Global Factorization -/
 

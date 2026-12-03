@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchEntries
-import linear_algebra.spectral_books.planar_patch.PlanarPatchFormula
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchEntries
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
 
 /-! # Gate cost of pruning a tree of patch tables
 

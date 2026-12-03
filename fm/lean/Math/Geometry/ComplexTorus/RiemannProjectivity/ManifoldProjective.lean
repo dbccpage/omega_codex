@@ -1,8 +1,8 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import geometry.complex_torus.riemann_projectivity.ImmersionFactorAt
+import Geometry.ComplexTorus.RiemannProjectivity.ImmersionFactorAt
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
-import algebraic_geometry.complex_points.analytic.ProjectiveCharts
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCharts
 
 /-! # Manifold Projective -/
 

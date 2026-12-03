@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.SusceptibilityTest
-import probability.sk_gap.localization.LiteralWeak
+import Probability.SKGap.Localization.SusceptibilityTest
+import Probability.SKGap.Localization.LiteralWeak
 
 namespace OAI
 

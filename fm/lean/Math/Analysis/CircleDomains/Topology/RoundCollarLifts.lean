@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.TerminalCollarOscillation
-import analysis.circle_domains.topology.RoundDiskStokes
+import Analysis.CircleDomains.Modulus.TerminalCollarOscillation
+import Analysis.CircleDomains.Topology.RoundDiskStokes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.SupplierMap
-import combinatorics.k_median.preparation.CoupledPreparation
+import Combinatorics.KMedian.Preparation.SupplierMap
+import Combinatorics.KMedian.Preparation.CoupledPreparation
 
 namespace OAI
 

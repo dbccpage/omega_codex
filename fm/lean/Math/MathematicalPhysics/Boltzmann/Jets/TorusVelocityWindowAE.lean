@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.CellLocalizedSource
-import mathematical_physics.boltzmann.branching.MarginalUniformIntegrability
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
-import mathematical_physics.boltzmann.collision.VelocityWeight
-import mathematical_physics.boltzmann.compactness.KineticWindowL1
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.jets.TorusCharacteristic
+import MathematicalPhysics.Boltzmann.Branching.CellLocalizedSource
+import MathematicalPhysics.Boltzmann.Branching.MarginalUniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Compactness.KineticWindowL1
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Jets.TorusCharacteristic
 
 namespace OAI
 

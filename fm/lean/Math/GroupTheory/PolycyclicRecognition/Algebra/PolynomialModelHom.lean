@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialModelExponential
-import group_theory.polycyclic_recognition.geometry.SmoothHomLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialModelExponential
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothHomLieDifferential
 
 namespace OAI
 

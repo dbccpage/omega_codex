@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.TreePrimeSupport
-import number_theory.ordinary_correlations.high_trace.OffsetAbsLe
-import number_theory.ordinary_correlations.high_trace.Epsilon
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreePrimeSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.OffsetAbsLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.Epsilon
 
 namespace OAI
 

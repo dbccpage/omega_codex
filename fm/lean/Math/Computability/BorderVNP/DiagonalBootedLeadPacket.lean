@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCompletedReader
-import computability.border_vnp.DiagonalLeadPacketPinBounds
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.RoutingISASignedSiteOperands
-import computability.border_vnp.DiagonalNativeTimedArena
-import computability.border_vnp.DiagonalTeamPinChoices
+import Computability.BorderVNP.DiagonalCompletedReader
+import Computability.BorderVNP.DiagonalLeadPacketPinBounds
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.RoutingISASignedSiteOperands
+import Computability.BorderVNP.DiagonalNativeTimedArena
+import Computability.BorderVNP.DiagonalTeamPinChoices
 
 /-! # Lead reader input at the actual joint-header boot and supported positive prefix -/
 

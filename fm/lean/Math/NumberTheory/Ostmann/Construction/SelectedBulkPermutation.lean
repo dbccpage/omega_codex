@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.SelectedPrimeFubini
-import number_theory.ostmann.arithmetic.BulkSymmetrization
-import number_theory.ostmann.arithmetic.MovingPatternBulkData
-import number_theory.ostmann.arithmetic.MovingPatternPermutedProduct
+import NumberTheory.Ostmann.Construction.SelectedPrimeFubini
+import NumberTheory.Ostmann.Arithmetic.BulkSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkData
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPermutedProduct
 
 namespace OAI
 

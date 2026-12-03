@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionMap
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionSheaf
-import algebraic_geometry.formal_geometry.completion.pro_etale.CechSections
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionMap
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.CechSections
 
 /-! # Extension Descent -/
 

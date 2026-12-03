@@ -1,8 +1,8 @@
-import analysis.markov_type.DyadicSynthesisPairing
-import analysis.markov_type.FiniteDualNorming
-import analysis.markov_type.FiniteWeightedHolder
-import analysis.markov_type.DyadicTreeMartingale
-import analysis.markov_type.DyadicConvexPotential
+import Analysis.MarkovType.DyadicSynthesisPairing
+import Analysis.MarkovType.FiniteDualNorming
+import Analysis.MarkovType.FiniteWeightedHolder
+import Analysis.MarkovType.DyadicTreeMartingale
+import Analysis.MarkovType.DyadicConvexPotential
 
 namespace OAI
 

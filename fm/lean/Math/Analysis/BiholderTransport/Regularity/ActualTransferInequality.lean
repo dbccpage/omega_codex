@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.ActualPoleJet
-import analysis.biholder_transport.calculus.FiniteTaylor
+import Analysis.BiholderTransport.Contact.ActualPoleJet
+import Analysis.BiholderTransport.Calculus.FiniteTaylor
 
 namespace OAI
 

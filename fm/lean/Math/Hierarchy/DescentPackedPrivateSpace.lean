@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPrivateAccumulator
-import hierarchy.DescentPackedExponentProgram
+import Hierarchy.DescentPackedPrivateAccumulator
+import Hierarchy.DescentPackedExponentProgram
 
 namespace OAI
 /-! # A fixed physical address block for packed label and width reductions -/

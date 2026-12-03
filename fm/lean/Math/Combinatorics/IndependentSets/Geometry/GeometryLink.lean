@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.ExprTables
-import combinatorics.independent_sets.encoding.GeometryExpr
+import Combinatorics.IndependentSets.Machines.ExprTables
+import Combinatorics.IndependentSets.Encoding.GeometryExpr
 
 namespace OAI
 

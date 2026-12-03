@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Identity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceComparisonPlace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComparisonPlaceValuations
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ParameterArithmetic
-import algebraic_geometry.hodge_conjecture.cm_extraction.ChosenOccurrence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Identity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceComparisonPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComparisonPlaceValuations
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ParameterArithmetic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ChosenOccurrence
 
 /-! # Conjugate Ordinary Parameters -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.TargetLow
+import Topology.ArtinGroups.Complexes.TargetLow
 
 namespace OAI
 

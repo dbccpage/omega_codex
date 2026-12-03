@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.BoundedSmooth
+import Probability.SKValue.Evolution.BoundedSmooth
 
 namespace OAI
 

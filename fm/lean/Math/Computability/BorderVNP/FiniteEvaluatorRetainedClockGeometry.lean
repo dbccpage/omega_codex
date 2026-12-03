@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteEvaluatorOwnedReportSeed
-import computability.border_vnp.FiniteEvaluatorScalarReportDirectory
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
-import computability.border_vnp.PackedRoutingOutputs
-import computability.border_vnp.CellPacketGeometryRate
+import Computability.BorderVNP.FiniteEvaluatorOwnedReportSeed
+import Computability.BorderVNP.FiniteEvaluatorScalarReportDirectory
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.PackedRoutingOutputs
+import Computability.BorderVNP.CellPacketGeometryRate
 
 /-! # The public geometry counts used by the finite post-routing clock -/
 

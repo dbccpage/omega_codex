@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGramCubeFilter
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeFilter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.BackgroundAllocation
-import combinatorics.low_space_subset_sum.representation.RepresentationResourceBounds
+import Combinatorics.LowSpaceSubsetSum.Storage.BackgroundAllocation
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationResourceBounds
 
 namespace OAI
 

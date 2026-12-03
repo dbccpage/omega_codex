@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RowRepresentationContraction
-import analysis.kadison_kastler.RectangularWeakCompact
-import analysis.kadison_kastler.WeakRowOrbit
+import Analysis.KadisonKastler.RowRepresentationContraction
+import Analysis.KadisonKastler.RectangularWeakCompact
+import Analysis.KadisonKastler.WeakRowOrbit
 import Mathlib.Topology.Maps.Proper.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.PositiveFirstFormEnergy
+import NumberTheory.JointDickman.Counting.PositiveFirstFormEnergy
 
 namespace OAI
 

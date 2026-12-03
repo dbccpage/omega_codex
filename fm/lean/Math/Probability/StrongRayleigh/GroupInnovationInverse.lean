@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.GroupDrift
-import probability.strong_rayleigh.InnovationInverse
+import Probability.StrongRayleigh.GroupDrift
+import Probability.StrongRayleigh.InnovationInverse
 
 namespace OAI
 

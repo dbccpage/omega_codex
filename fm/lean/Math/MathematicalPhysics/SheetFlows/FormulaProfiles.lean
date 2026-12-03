@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.sheet_flows.Routing
-import mathematical_physics.sheet_flows.RationalFormula
+import MathematicalPhysics.SheetFlows.Routing
+import MathematicalPhysics.SheetFlows.RationalFormula
 
 namespace OAI
 

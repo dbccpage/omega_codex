@@ -1,4 +1,4 @@
-import information_theory.entanglement.CausalSampler
+import InformationTheory.Entanglement.CausalSampler
 
 namespace OAI
 

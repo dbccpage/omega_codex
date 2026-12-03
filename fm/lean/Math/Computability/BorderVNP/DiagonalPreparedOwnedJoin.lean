@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExteriorPrefixBanks
-import computability.border_vnp.DiagonalNativeJoinedRows
-import computability.border_vnp.DiagonalPositiveOwnedReports
+import Computability.BorderVNP.DiagonalExteriorPrefixBanks
+import Computability.BorderVNP.DiagonalNativeJoinedRows
+import Computability.BorderVNP.DiagonalPositiveOwnedReports
 
 /-! # The actual shared dispatch on a decoded pre-call prefix -/
 

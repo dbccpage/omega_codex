@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CommonStrideCoordinates
-import combinatorics.progressions.probability.RelativeSliceFiniteLaw
+import Combinatorics.Progressions.Geometry.CommonStrideCoordinates
+import Combinatorics.Progressions.Probability.RelativeSliceFiniteLaw
 
 namespace OAI
 

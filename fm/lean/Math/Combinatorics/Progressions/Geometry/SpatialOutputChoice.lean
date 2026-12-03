@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ResidualErrorAllocation
+import Combinatorics.Progressions.Estimates.ResidualErrorAllocation
 
 namespace OAI
 

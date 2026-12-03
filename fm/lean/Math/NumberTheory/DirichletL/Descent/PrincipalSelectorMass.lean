@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.WholePriorityPrincipal
+import NumberTheory.DirichletL.Descent.WholePriorityPrincipal
 
 namespace OAI
 

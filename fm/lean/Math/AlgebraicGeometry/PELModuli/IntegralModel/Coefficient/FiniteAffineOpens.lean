@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.FixedAffineOpen
-import algebraic_geometry.pel_moduli.integral_model.coefficient.OpenEnlargement
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.FixedAffineOpen
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.OpenEnlargement
 
 /-! # Finite Affine Opens -/
 

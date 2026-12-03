@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryOverlapReserve
-import hierarchy.DescentStageLedger
+import Hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentStageLedger
 
 namespace OAI
 /-! # Accounting for all ordinary-date rectangles and their shared static tables -/

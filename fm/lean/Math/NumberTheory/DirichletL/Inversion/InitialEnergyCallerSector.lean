@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerSource
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerAssignedCanonical
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerWeights
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerSource
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerAssignedCanonical
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerWeights
 
 namespace OAI
 

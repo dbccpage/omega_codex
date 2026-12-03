@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialDyadicAssemblyTail
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailAnnulus
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailRapid
+import NumberTheory.DirichletL.Inversion.InitialDyadicAssemblyTail
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailAnnulus
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailRapid
 
 namespace OAI
 

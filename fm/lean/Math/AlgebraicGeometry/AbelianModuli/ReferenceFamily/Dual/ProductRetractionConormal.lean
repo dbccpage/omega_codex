@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductRetractionDifferences
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartLiftInclusion
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationLiftDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductRetractionDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartLiftInclusion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationLiftDifference
 
 /-! # Product Retraction Conormal -/
 

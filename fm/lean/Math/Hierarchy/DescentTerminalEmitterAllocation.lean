@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalAddressBanks
-import hierarchy.DescentTerminalEmitterSpace
-import hierarchy.DescentTerminalEmittedShelfReads
-import hierarchy.DescentTerminalEmittedAdmission
+import Hierarchy.DescentTerminalAddressBanks
+import Hierarchy.DescentTerminalEmitterSpace
+import Hierarchy.DescentTerminalEmittedShelfReads
+import Hierarchy.DescentTerminalEmittedAdmission
 import Mathlib.Data.Nat.Log
 
 namespace OAI

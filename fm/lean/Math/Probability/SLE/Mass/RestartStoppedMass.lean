@@ -1,5 +1,5 @@
-import probability.sle.geometry.NormalizedRestartKernel
-import probability.sle.gauge.ConformalDenseExperiment
+import Probability.SLE.Geometry.NormalizedRestartKernel
+import Probability.SLE.Gauge.ConformalDenseExperiment
 
 namespace OAI
 

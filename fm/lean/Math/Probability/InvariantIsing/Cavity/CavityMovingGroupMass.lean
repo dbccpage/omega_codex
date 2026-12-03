@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGroupCovariancePositive
+import Probability.InvariantIsing.Cavity.CavityGroupCovariancePositive
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Saturation
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Existence
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Saturation
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Existence
 
 /-! # Polynomial -/
 

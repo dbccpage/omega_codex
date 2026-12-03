@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.MvPowerSeries.Equiv
 import Mathlib.RingTheory.MvPowerSeries.Substitution
-import number_theory.pi_exponent.jets.FormalLogJet
-import number_theory.pi_exponent.jets.JetGeometry
+import NumberTheory.PiExponent.Jets.FormalLogJet
+import NumberTheory.PiExponent.Jets.JetGeometry
 
 namespace OAI
 

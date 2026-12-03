@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FavorableHalfRows
-import number_theory.ostmann.construction.Reversal
+import NumberTheory.Ostmann.Construction.FavorableHalfRows
+import NumberTheory.Ostmann.Construction.Reversal
 
 namespace OAI
 

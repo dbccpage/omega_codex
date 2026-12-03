@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantPointMap
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleSubgroups
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantPointMap
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleSubgroups
 
 /-! # Constant Group Points -/
 

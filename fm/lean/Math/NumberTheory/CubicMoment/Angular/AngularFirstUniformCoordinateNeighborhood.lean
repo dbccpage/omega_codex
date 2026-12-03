@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularCoordinatePrimeMoment
-import number_theory.cubic_moment.estimates.UniformCoordinateWeights
-import number_theory.cubic_moment.angular.AngularTwistedPrimeNeighborhood
-import number_theory.cubic_moment.estimates.CoordinateNeighborhoodPowers
+import NumberTheory.CubicMoment.Angular.AngularCoordinatePrimeMoment
+import NumberTheory.CubicMoment.Estimates.UniformCoordinateWeights
+import NumberTheory.CubicMoment.Angular.AngularTwistedPrimeNeighborhood
+import NumberTheory.CubicMoment.Estimates.CoordinateNeighborhoodPowers
 
 namespace OAI
 

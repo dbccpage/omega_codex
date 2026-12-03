@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.counting.ParentOverflow
-import combinatorics.low_space_subset_sum.streams.ParentPrefixSearch
-import combinatorics.low_space_subset_sum.representation.RepresentationTopCounts
-import combinatorics.low_space_subset_sum.representation.RepresentationChosenStreams
+import Combinatorics.LowSpaceSubsetSum.Counting.ParentOverflow
+import Combinatorics.LowSpaceSubsetSum.Streams.ParentPrefixSearch
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTopCounts
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationChosenStreams
 
 namespace OAI
 

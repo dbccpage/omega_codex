@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.PrescribedDigits
-import geometry.heilbronn_triangle.DigitObstruction
+import Geometry.HeilbronnTriangle.PrescribedDigits
+import Geometry.HeilbronnTriangle.DigitObstruction
 
 namespace OAI
 

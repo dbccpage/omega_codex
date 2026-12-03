@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingAtomicProduct
-import number_theory.duke_prime_degree.entropy.ObservationInformation
+import NumberTheory.DukePrimeDegree.Geometry.RemainingAtomicProduct
+import NumberTheory.DukePrimeDegree.Entropy.ObservationInformation
 
 namespace OAI
 

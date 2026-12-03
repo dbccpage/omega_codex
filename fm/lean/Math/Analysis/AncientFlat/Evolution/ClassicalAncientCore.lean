@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.PreliminaryAncient
-import analysis.ancient_flat.evolution.RenormalizedSource
+import Analysis.AncientFlat.Evolution.PreliminaryAncient
+import Analysis.AncientFlat.Evolution.RenormalizedSource
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetJoinedRank
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentResetJoinedRank
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Attained original host codes select their ordinal in the true successor's four slots -/

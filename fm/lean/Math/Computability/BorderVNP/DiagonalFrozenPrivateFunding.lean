@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenIntervalBudget
+import Computability.BorderVNP.DiagonalFrozenIntervalBudget
 
 /-! # Admissible private report funding before selection of an execution -/
 

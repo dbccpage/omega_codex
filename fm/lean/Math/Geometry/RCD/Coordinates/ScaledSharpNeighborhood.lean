@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.harmonic.ScaledRadialEnvironment
-import geometry.rcd.coordinates.RegularPairProjection
-import geometry.rcd.sobolev.SharpNeighborhoodParameters
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Harmonic.ScaledRadialEnvironment
+import Geometry.RCD.Coordinates.RegularPairProjection
+import Geometry.RCD.Sobolev.SharpNeighborhoodParameters
 
 namespace OAI
 

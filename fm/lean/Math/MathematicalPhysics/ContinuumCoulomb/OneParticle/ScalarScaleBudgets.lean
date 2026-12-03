@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.PolynomialConstantBounds
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialConstantBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

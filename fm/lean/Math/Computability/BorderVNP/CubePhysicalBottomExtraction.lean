@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalNativeAssignments
-import computability.border_vnp.PackedBottomBankWitness
+import Computability.BorderVNP.CubePhysicalNativeAssignments
+import Computability.BorderVNP.PackedBottomBankWitness
 
 /-! # Extracting bottom-grid private choices from true staged physical cell vectors
 

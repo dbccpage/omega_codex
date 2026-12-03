@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.OriginalTableBox
-import combinatorics.contingency_tables.transport.IntegerLaw
+import Combinatorics.ContingencyTables.Sampling.OriginalTableBox
+import Combinatorics.ContingencyTables.Transport.IntegerLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryAfterSigned
-import hierarchy.DescentOrdinaryBornTariff
+import Hierarchy.DescentOrdinaryAfterSigned
+import Hierarchy.DescentOrdinaryBornTariff
 
 namespace OAI
 /-! # The exact physical bill between the successor signed raster and the operand resolver -/

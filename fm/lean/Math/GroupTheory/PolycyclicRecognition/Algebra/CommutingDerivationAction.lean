@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AnalyticDerivationAction
-import group_theory.polycyclic_recognition.geometry.CommutingLiePowerLogarithms
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticDerivationAction
+import GroupTheory.PolycyclicRecognition.Geometry.CommutingLiePowerLogarithms
 
 namespace OAI
 

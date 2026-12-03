@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.GroupExtensionFactorSystem
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeInnerLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.GroupExtensionFactorSystem
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeInnerLogarithm
 
 namespace OAI
 

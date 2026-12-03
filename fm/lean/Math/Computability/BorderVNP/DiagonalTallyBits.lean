@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyScatterLoop
-import computability.vpvnp.RAMTapeWord
+import Computability.BorderVNP.DiagonalTallyScatterLoop
+import Computability.VPVNP.RAMTapeWord
 
 /-! # Native little-endian packing of broadcast subtotal bits
 

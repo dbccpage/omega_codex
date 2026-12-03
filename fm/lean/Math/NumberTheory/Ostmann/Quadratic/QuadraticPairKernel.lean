@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_sieve.ComplexJacobiPrimitive
+import NumberTheory.Ostmann.QuadraticSieve.ComplexJacobiPrimitive
 
 namespace OAI
 

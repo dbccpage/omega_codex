@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.de_rham.BasicSquared
-import algebraic_geometry.complex_point.AnalyticSheafOn
-import analysis.differential_forms.ExactWedge
+import Algebra.DeRham.BasicSquared
+import AlgebraicGeometry.ComplexPoint.AnalyticSheafOn
+import Analysis.DifferentialForms.ExactWedge
 
 /-! # Analytic Differential Forms -/
 

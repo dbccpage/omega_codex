@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.SectionPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.SectionPullback
 
 /-! # Cech Cover Transport -/
 

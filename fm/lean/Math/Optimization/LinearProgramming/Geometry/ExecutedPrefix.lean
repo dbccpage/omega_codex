@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.LabelTheorem
+import Optimization.LinearProgramming.Geometry.LabelTheorem
 
 /-! The mathematical output of the postprocessing RAM on a concrete completed prefix. -/
 namespace OAI

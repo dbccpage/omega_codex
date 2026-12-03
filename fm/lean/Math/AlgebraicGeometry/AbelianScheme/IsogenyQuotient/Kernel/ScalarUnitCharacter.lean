@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.KernelScalar
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.KernelScalar
 
 /-! # Scalar Unit Character -/
 

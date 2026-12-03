@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapNonNormal
-import number_theory.totient_asymptotic.BootstrapSquareDecay
+import NumberTheory.TotientAsymptotic.BootstrapNonNormal
+import NumberTheory.TotientAsymptotic.BootstrapSquareDecay
 
 namespace OAI
 

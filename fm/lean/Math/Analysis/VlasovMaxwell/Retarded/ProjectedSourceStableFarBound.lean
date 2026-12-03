@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.QuadIndexEquiv
-import analysis.vlasov_maxwell.geometry.IndexTwoPow
+import Analysis.VlasovMaxwell.Geometry.QuadIndexEquiv
+import Analysis.VlasovMaxwell.Geometry.IndexTwoPow
 
 namespace OAI
 

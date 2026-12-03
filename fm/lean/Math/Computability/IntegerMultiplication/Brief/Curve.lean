@@ -1,5 +1,5 @@
-import computability.integer_multiplication.brief.Blot
-import computability.integer_multiplication.grid.Faith
+import Computability.IntegerMultiplication.Brief.Blot
+import Computability.IntegerMultiplication.Grid.Faith
 
 namespace OAI
 namespace Computability

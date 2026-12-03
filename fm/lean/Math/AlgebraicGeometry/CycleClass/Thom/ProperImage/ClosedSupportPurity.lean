@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SingularBoundaryPurity
-import algebraic_topology.de_rham.comparison.RegularAmbientCohomology
+import AlgebraicGeometry.CycleClass.Geometric.SingularBoundaryPurity
+import AlgebraicTopology.DeRham.Comparison.RegularAmbientCohomology
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Closed Support Purity -/

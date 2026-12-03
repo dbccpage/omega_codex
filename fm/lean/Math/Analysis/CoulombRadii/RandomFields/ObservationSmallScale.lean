@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.ScreenUnits
-import analysis.coulomb_radii.random_fields.EventTiltWavefunction
+import Analysis.CoulombRadii.Screening.ScreenUnits
+import Analysis.CoulombRadii.RandomFields.EventTiltWavefunction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CenteredSplitting
-import geometry.rcd.coordinates.CovectorRadialSmallness
+import Geometry.RCD.Coordinates.CenteredSplitting
+import Geometry.RCD.Coordinates.CovectorRadialSmallness
 
 namespace OAI
 

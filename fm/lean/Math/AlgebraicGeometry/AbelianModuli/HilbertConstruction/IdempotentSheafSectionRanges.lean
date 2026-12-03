@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdempotentSheafSummands
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdempotentSheafSummands
 import Mathlib.Algebra.Module.Submodule.Equiv
 
 /-! # Idempotent Sheaf Section Ranges -/

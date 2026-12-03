@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.smooth_yau.geometry.NormalWaveMetricCommonPositive
-import geometry.smooth_yau.limits.CompactFiberLocalCompBound
-import geometry.smooth_yau.smoothness.AdmissibleCutoffWaveLocalizedDerivatives
-import geometry.smooth_yau.smoothness.FiniteAmplitudeCentralBound
-import geometry.smooth_yau.spectrum.CoordinateMetricLaplacianGerm
+import Geometry.SmoothYau.Geometry.NormalWaveMetricCommonPositive
+import Geometry.SmoothYau.Limits.CompactFiberLocalCompBound
+import Geometry.SmoothYau.Smoothness.AdmissibleCutoffWaveLocalizedDerivatives
+import Geometry.SmoothYau.Smoothness.FiniteAmplitudeCentralBound
+import Geometry.SmoothYau.Spectrum.CoordinateMetricLaplacianGerm
 
 namespace OAI
 

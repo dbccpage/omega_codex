@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeSubsetCount
-import number_theory.joint_dickman.arithmetic.RepeatedPrimeDensity
+import NumberTheory.JointDickman.Arithmetic.PrimeSubsetCount
+import NumberTheory.JointDickman.Arithmetic.RepeatedPrimeDensity
 
 namespace OAI
 

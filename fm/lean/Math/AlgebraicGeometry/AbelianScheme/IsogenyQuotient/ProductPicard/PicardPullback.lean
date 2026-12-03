@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.SheafMap
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousPullback
-import algebraic_geometry.picard.poincare_bundle.FamilyRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.SheafMap
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousPullback
+import AlgebraicGeometry.Picard.PoincareBundle.FamilyRecovery
 
 /-! # Picard Pullback -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.ExponentialBounds
-import number_theory.ostmann.zero_density.LowHeightZeroExclusion
+import NumberTheory.Ostmann.ZeroDensity.LowHeightZeroExclusion
 
 namespace OAI
 

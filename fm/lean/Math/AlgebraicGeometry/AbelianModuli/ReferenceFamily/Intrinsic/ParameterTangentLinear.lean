@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ParameterTangentCohomology
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterClassScalars
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ParameterTangentCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterClassScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualNaturality
 
 /-! # Parameter Tangent Linear -/
 

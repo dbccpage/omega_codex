@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMOccurrenceHeader
-import hierarchy.ProtocolRAMStockCommitDebit
-import hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProtocolRAMStockCommitDebit
+import Hierarchy.ProtocolRAMRepairHistogram
 
 namespace OAI
 /-! # Histogram source addresses for the native stock commit -/

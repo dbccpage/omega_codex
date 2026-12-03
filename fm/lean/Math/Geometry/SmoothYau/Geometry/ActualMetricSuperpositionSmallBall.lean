@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PhysicalFiniteSuperpositionSmallBall
+import Geometry.SmoothYau.Estimates.PhysicalFiniteSuperpositionSmallBall
 
 namespace OAI
 

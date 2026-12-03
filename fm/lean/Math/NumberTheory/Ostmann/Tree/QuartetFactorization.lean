@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.QuartetFactorizationArguments
-import number_theory.ostmann.tree.QuartetFactorizationFibers
-import number_theory.ostmann.tree.QuartetFactorizationValidity
+import NumberTheory.Ostmann.Tree.QuartetFactorizationArguments
+import NumberTheory.Ostmann.Tree.QuartetFactorizationFibers
+import NumberTheory.Ostmann.Tree.QuartetFactorizationValidity
 
 namespace OAI
 

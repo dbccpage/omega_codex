@@ -1,4 +1,4 @@
-import analysis.allen_cahn.EndpointMaximum
+import Analysis.AllenCahn.EndpointMaximum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ResidueRieszFinite
+import NumberTheory.Ostmann.ZeroDensity.ResidueRieszFinite
 
 namespace OAI
 

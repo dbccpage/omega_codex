@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkPassRun
-import computability.vpvnp.CompressorShrinkCurrentBounds
-import computability.vpvnp.CompressorCanonicalWorkerFit
-import computability.vpvnp.CompressorShrinkTablesPhysical
-import computability.vpvnp.CompressorBlockClock
+import Computability.VPVNP.CompressorShrinkPassRun
+import Computability.VPVNP.CompressorShrinkCurrentBounds
+import Computability.VPVNP.CompressorCanonicalWorkerFit
+import Computability.VPVNP.CompressorShrinkTablesPhysical
+import Computability.VPVNP.CompressorBlockClock
 
 /-! # The common eventual shrinking emitter for every advised field
 

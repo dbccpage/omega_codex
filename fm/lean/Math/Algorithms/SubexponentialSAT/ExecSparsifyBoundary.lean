@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSparsifyCanonicalHead
-import algorithms.subexponential_sat.ExecSparsifyStart
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSparsifyCanonicalHead
+import Algorithms.SubexponentialSAT.ExecSparsifyStart
 
 namespace OAI.Algorithms
 

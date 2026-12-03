@@ -1,5 +1,5 @@
-import probability.sle.geometry.SpatialExhaustion
-import probability.sle.SausageCharge
+import Probability.SLE.Geometry.SpatialExhaustion
+import Probability.SLE.SausageCharge
 
 namespace OAI
 

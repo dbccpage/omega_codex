@@ -1,4 +1,4 @@
-import probability.classical_on.IsingGinibre
+import Probability.ClassicalON.IsingGinibre
 
 namespace OAI
 

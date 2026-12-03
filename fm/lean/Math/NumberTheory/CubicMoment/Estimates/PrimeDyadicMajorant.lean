@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeContourOptimization
+import NumberTheory.CubicMoment.Estimates.PrimeContourOptimization
 
 namespace OAI
 

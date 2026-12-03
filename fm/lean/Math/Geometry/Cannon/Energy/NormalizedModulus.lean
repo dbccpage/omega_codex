@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.energy.SquareMap
-import geometry.cannon.modulus.IndicesPreimageImage
+import Geometry.Cannon.Energy.SquareMap
+import Geometry.Cannon.Modulus.IndicesPreimageImage
 
 namespace OAI
 

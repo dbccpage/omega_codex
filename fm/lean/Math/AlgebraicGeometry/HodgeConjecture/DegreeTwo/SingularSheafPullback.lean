@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SheafComplexLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SheafComplexLift
 
 /-! # Singular Sheaf Pullback -/
 

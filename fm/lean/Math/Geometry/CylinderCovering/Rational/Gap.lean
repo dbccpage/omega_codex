@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.EnergyIntegral
-import geometry.cylinder_covering.rational.CeilingIntegral
+import Geometry.CylinderCovering.Rational.EnergyIntegral
+import Geometry.CylinderCovering.Rational.CeilingIntegral
 
 namespace OAI
 

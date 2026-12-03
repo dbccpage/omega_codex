@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafPortTable
-import computability.vpvnp.PrivateRAMRegisterOperands
+import Computability.VPVNP.PairSimulationLeafPortTable
+import Computability.VPVNP.PrivateRAMRegisterOperands
 
 /-! # Register destinations of the scalar leaf startup -/
 

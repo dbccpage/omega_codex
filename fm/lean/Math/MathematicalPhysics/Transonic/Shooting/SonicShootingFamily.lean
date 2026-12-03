@@ -1,8 +1,8 @@
-import mathematical_physics.transonic.shooting.Family
-import mathematical_physics.transonic.shooting.EulerFamily
-import mathematical_physics.transonic.shooting.RegularFamily
-import mathematical_physics.transonic.shooting.EndpointSpecialization
-import mathematical_physics.transonic.shooting.SourceFamilyEulerSeed
+import MathematicalPhysics.Transonic.Shooting.Family
+import MathematicalPhysics.Transonic.Shooting.EulerFamily
+import MathematicalPhysics.Transonic.Shooting.RegularFamily
+import MathematicalPhysics.Transonic.Shooting.EndpointSpecialization
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyEulerSeed
 
 namespace OAI
 

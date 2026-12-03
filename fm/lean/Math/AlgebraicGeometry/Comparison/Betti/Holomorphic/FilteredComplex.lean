@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.FilteredSheaf
-import algebraic_geometry.comparison.betti.complex.MonoLift
-import algebraic_geometry.crystalline.cohomology.HodgeFiltrationD
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredSheaf
+import AlgebraicGeometry.Comparison.Betti.Complex.MonoLift
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeFiltrationD
 
 /-! # Filtered Complex -/
 

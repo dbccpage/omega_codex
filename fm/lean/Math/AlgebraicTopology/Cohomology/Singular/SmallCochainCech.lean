@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.SmallSingularCochains
-import algebraic_topology.cohomology.singular.Representatives
-import algebraic_topology.cohomology.singular.Formulas
+import AlgebraicTopology.DeRham.Comparison.SmallSingularCochains
+import AlgebraicTopology.Cohomology.Singular.Representatives
+import AlgebraicTopology.Cohomology.Singular.Formulas
 import Mathlib.Algebra.Module.Submodule.Equiv
 
 /-! # Small Cochain Cech -/

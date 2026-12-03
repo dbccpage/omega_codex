@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaLogMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaLogMeasure
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Support

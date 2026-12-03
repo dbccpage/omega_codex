@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.HighRankColumns
-import number_theory.two_point.walks.ColumnCoefficientBounds
+import NumberTheory.TwoPoint.Walks.HighRankColumns
+import NumberTheory.TwoPoint.Walks.ColumnCoefficientBounds
 
 namespace OAI
 

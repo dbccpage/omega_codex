@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.CellLocalizedSource
-import mathematical_physics.boltzmann.branching.SmoothTestFamily
+import MathematicalPhysics.Boltzmann.Branching.CellLocalizedSource
+import MathematicalPhysics.Boltzmann.Branching.SmoothTestFamily
 import Mathlib.Analysis.Convex.Measure
 
 namespace OAI

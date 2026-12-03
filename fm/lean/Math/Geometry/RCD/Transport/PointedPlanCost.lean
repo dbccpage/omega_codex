@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.QuadraticMetricError
-import analysis.rcd_heat.DynamicalPlan
-import geometry.rcd.metric.EuclideanPairCost
+import Geometry.RCD.Coordinates.QuadraticMetricError
+import Analysis.RCDHeat.DynamicalPlan
+import Geometry.RCD.Metric.EuclideanPairCost
 
 namespace OAI
 

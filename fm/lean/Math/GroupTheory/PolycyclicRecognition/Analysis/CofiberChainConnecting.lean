@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CofiberChainSequence
+import GroupTheory.PolycyclicRecognition.Analysis.CofiberChainSequence
 
 namespace OAI
 

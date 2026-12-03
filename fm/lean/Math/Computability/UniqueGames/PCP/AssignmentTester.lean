@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Fin
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
 
 namespace OAI
 

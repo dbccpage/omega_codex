@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualChartGauges
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorGaugeNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualChartGauges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorGaugeNaturality
 
 /-! # Gauged Algebra Square -/
 

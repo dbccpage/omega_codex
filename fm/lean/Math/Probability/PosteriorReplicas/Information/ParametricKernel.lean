@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.CmiKernel
+import Probability.PosteriorReplicas.Information.CmiKernel
 
 namespace OAI
 

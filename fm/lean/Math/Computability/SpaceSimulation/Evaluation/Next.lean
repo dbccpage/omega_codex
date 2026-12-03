@@ -1,4 +1,4 @@
-import computability.space_simulation.evaluation.Ready
+import Computability.SpaceSimulation.Evaluation.Ready
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorFetchRAM
+import Hierarchy.DescentExteriorFetchRAM
 
 namespace OAI
 /-! # Staging the actual selected exterior layout and fixed row coordinates -/

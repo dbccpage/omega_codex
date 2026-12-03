@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.UniformSolveBits
-import optimization.linear_programming.elimination.UniformTimeBound
+import Optimization.LinearProgramming.Elimination.UniformSolveBits
+import Optimization.LinearProgramming.Elimination.UniformTimeBound
 
 /-! Monomial time and bit bounds for the fixed finite rectangular-solver program. -/
 namespace OAI

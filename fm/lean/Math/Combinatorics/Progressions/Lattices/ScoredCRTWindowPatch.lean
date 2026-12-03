@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.CRTPolynomialPatchComposition
-import combinatorics.progressions.polynomial.ScoredCyclicPolynomialPatch
+import Combinatorics.Progressions.Polynomial.CRTPolynomialPatchComposition
+import Combinatorics.Progressions.Polynomial.ScoredCyclicPolynomialPatch
 
 namespace OAI
 

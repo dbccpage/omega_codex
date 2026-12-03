@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CompactPositiveTensorBound
-import geometry.surface_immersion.atlas.AtlasBackgroundLowerBound
-import geometry.surface_immersion.geometry.ScaledInitialMap
+import Geometry.SurfaceImmersion.Geometry.CompactPositiveTensorBound
+import Geometry.SurfaceImmersion.Atlas.AtlasBackgroundLowerBound
+import Geometry.SurfaceImmersion.Geometry.ScaledInitialMap
 
 namespace OAI
 

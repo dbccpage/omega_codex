@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.algebra.AbelianNormalFiniteRank
-import group_theory.polycyclic_recognition.algebra.AbelianRankDimension
-import group_theory.polycyclic_recognition.lattices.LatticeQuotientDimension
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
-import group_theory.polycyclic_recognition.algebra.FinitelyGeneratedCountable
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalFiniteRank
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianRankDimension
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeQuotientDimension
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Algebra.FinitelyGeneratedCountable
 
 namespace OAI
 

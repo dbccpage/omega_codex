@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.nilpotent.RateCertificatesDefinitions
-import geometry.cylinder_covering.nilpotent.RatePhysical
-import geometry.cylinder_covering.nilpotent.RateUniform
+import Geometry.CylinderCovering.Nilpotent.RateCertificatesDefinitions
+import Geometry.CylinderCovering.Nilpotent.RatePhysical
+import Geometry.CylinderCovering.Nilpotent.RateUniform
 
 namespace OAI
 

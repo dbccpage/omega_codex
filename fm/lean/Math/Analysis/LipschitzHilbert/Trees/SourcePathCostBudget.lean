@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualCostBudget
-import analysis.lipschitz_hilbert.trees.SourceUnaryErrorBudget
+import Analysis.LipschitzHilbert.Trees.SourceResidualCostBudget
+import Analysis.LipschitzHilbert.Trees.SourceUnaryErrorBudget
 
 namespace OAI
 

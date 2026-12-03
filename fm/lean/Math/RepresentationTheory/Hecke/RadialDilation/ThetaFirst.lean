@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.Cm
-import representation_theory.theta.geometric.LinearTheta
+import RepresentationTheory.Hecke.RadialDilation.Cm
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Theta First -/
 

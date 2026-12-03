@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlCampaignFields
-import optimization.linear_programming.price_game.ControlCampaignWeights
-import optimization.linear_programming.price_game.LearningBatchMachine
+import Optimization.LinearProgramming.PriceGame.ControlCampaignFields
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWeights
+import Optimization.LinearProgramming.PriceGame.LearningBatchMachine
 
 /-! # Physical outer transitions of the anchored price-game controller
 

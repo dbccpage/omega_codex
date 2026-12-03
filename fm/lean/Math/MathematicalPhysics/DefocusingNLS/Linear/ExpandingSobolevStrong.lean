@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSobolevNonlinearity
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearStrong
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSobolevNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearStrong
 
 namespace OAI
 

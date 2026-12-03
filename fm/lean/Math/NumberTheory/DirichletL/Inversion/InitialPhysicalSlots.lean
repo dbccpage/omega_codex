@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialMarkedDictionary
+import NumberTheory.DirichletL.Inversion.InitialMarkedDictionary
 
 namespace OAI
 

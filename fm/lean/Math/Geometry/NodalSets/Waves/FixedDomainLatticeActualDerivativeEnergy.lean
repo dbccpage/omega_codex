@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RescaledDerivativeMoments
-import geometry.nodal_sets.waves.FixedDomainLatticePlaneWaveEnergy
-import geometry.nodal_sets.waves.LatticeActualDerivativeEnergy
+import Geometry.NodalSets.Elliptic.RescaledDerivativeMoments
+import Geometry.NodalSets.Waves.FixedDomainLatticePlaneWaveEnergy
+import Geometry.NodalSets.Waves.LatticeActualDerivativeEnergy
 
 namespace OAI
 

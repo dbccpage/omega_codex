@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalAbelianTorsion
-import group_theory.polycyclic_recognition.geometry.NilpotentFiniteRankRootCore
+import GroupTheory.PolycyclicRecognition.Algebra.RationalAbelianTorsion
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentFiniteRankRootCore
 
 namespace OAI
 

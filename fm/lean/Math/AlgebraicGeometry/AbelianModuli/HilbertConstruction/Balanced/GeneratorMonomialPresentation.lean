@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.BalancedExponentGenerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomialFiniteSums
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonvanishingMonomialCompletion
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.DeterminantAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.BalancedExponentGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomialFiniteSums
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonvanishingMonomialCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.DeterminantAlgebra
 
 /-! # Generator Monomial Presentation -/
 

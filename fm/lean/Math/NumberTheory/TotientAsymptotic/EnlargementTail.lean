@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.EnlargementCost
-import number_theory.totient_asymptotic.CofactorShellDecay
+import NumberTheory.TotientAsymptotic.EnlargementCost
+import NumberTheory.TotientAsymptotic.CofactorShellDecay
 
 namespace OAI
 

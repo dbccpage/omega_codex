@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.BranchRecovery
+import Computability.DegreeRigidity.Computability.BranchRecovery
 
 namespace OAI
 

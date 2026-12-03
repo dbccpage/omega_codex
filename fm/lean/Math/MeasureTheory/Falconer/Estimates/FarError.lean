@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FarEnvelope
-import measure_theory.falconer.graphs.ProfileGraphBudget
+import MeasureTheory.Falconer.Estimates.FarEnvelope
+import MeasureTheory.Falconer.Graphs.ProfileGraphBudget
 
 namespace OAI
 

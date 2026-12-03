@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelRecursion
-import computability.degree_rigidity.constructibility.PersistenceRealClosure
+import Computability.DegreeRigidity.SetModels.SetModelRecursion
+import Computability.DegreeRigidity.Constructibility.PersistenceRealClosure
 
 namespace OAI
 

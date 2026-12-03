@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalSlaterKinetic
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalSlaterKinetic
 
 namespace OAI
 

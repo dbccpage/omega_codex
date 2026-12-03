@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedSignedReturn
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentOrdinaryMarkIssuedRoom
+import Hierarchy.DescentFundedSignedReturn
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentOrdinaryMarkIssuedRoom
 
 namespace OAI
 /-! # The first four literal terms of the registered date's paid instruction stream -/

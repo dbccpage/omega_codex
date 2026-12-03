@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ManifoldRelatedBracket
-import group_theory.polycyclic_recognition.geometry.SmoothLieNaturality
+import GroupTheory.PolycyclicRecognition.Geometry.ManifoldRelatedBracket
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothLieNaturality
 
 namespace OAI
 

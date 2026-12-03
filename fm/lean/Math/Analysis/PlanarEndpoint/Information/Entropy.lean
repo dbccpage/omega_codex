@@ -1,8 +1,8 @@
-import analysis.planar_endpoint.information.ChainRule
-import analysis.planar_endpoint.information.Conditioning
-import analysis.planar_endpoint.information.FiniteTables
-import analysis.planar_endpoint.information.Logarithms
-import analysis.planar_endpoint.information.Sampling
+import Analysis.PlanarEndpoint.Information.ChainRule
+import Analysis.PlanarEndpoint.Information.Conditioning
+import Analysis.PlanarEndpoint.Information.FiniteTables
+import Analysis.PlanarEndpoint.Information.Logarithms
+import Analysis.PlanarEndpoint.Information.Sampling
 
 namespace OAI
 

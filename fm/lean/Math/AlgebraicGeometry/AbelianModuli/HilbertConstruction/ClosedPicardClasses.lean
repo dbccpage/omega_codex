@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosedFppfCovers
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.LocalIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFppfCovers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.LocalIsomorphisms
 
 /-! # Closed Picard Classes -/
 

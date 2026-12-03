@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialDecomposition
-import analysis.commutator.OrthogonalCountability
+import Analysis.Commutator.PartialDecomposition
+import Analysis.Commutator.OrthogonalCountability
 
 namespace OAI
 

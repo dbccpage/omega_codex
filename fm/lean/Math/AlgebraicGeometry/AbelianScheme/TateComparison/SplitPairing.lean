@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PairedBlocks
-import algebraic_geometry.abelian_scheme.tate_comparison.CharacterSeparation
-import algebraic_geometry.abelian_scheme.tate_comparison.Rational
+import AlgebraicGeometry.AbelianScheme.TateComparison.PairedBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.CharacterSeparation
+import AlgebraicGeometry.AbelianScheme.TateComparison.Rational
 
 /-! # Split Pairing -/
 

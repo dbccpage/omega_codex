@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NumericalAutomorphism
+import Computability.DegreeRigidity.OrdinalCodes.NumericalAutomorphism
 
 namespace OAI
 

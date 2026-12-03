@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.InfinitesimalExponentiation
-import analysis.kadison_kastler.NormalizerDefect
-import analysis.kadison_kastler.UnitaryLogarithmBound
-import analysis.kadison_kastler.NormalizerPathBarrier
+import Analysis.KadisonKastler.InfinitesimalExponentiation
+import Analysis.KadisonKastler.NormalizerDefect
+import Analysis.KadisonKastler.UnitaryLogarithmBound
+import Analysis.KadisonKastler.NormalizerPathBarrier
 
 namespace OAI
 

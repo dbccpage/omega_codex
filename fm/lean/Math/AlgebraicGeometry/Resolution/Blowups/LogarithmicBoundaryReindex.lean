@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.LogarithmicDerivation
-import algebraic_geometry.resolution.blowups.MaximumOrderTransform
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicDerivation
+import AlgebraicGeometry.Resolution.Blowups.MaximumOrderTransform
 
 /-! # Logarithmic Boundary Reindex -/
 

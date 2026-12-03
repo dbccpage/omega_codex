@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.NormalOrbitInvariance
+import Analysis.BoundedHochschild.NormalOrbitInvariance
 
 namespace OAI
 

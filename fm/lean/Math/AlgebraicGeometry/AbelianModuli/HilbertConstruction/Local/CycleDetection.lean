@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologySectionLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomologyInjective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologySectionLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomologyInjective
 
 /-! # Cycle Detection -/
 

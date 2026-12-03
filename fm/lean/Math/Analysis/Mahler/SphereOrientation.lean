@@ -1,5 +1,5 @@
-import analysis.mahler.SphereAreaTransport
-import analysis.mahler.LogDilation
+import Analysis.Mahler.SphereAreaTransport
+import Analysis.Mahler.LogDilation
 
 namespace OAI
 

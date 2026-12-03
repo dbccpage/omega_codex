@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Moving the original scalar tape seven places to the right during minor-oracle startup.
 The move runs backwards so overlapping source and destination are allowed. Scalar zero is

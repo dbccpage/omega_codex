@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorVector
-import topology.artin_groups.complexes.CoefficientTopDual
-import topology.artin_groups.complexes.BlockClosed
+import Topology.ArtinGroups.Complexes.GeneratorVector
+import Topology.ArtinGroups.Complexes.CoefficientTopDual
+import Topology.ArtinGroups.Complexes.BlockClosed
 
 namespace OAI
 

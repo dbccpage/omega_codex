@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.Reduction
-import algebraic_geometry.complex_points.analytic.SchemeClosed
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeClosed
 
 /-! # Reduction Complex -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CoarseFeatureBounds
-import number_theory.joint_dickman.amplification.GeometricFeatureBounds
+import NumberTheory.JointDickman.Amplification.CoarseFeatureBounds
+import NumberTheory.JointDickman.Amplification.GeometricFeatureBounds
 
 namespace OAI
 

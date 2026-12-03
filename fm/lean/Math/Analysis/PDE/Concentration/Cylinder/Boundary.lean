@@ -1,4 +1,4 @@
-import analysis.pde.concentration.OuterRegion
+import Analysis.PDE.Concentration.OuterRegion
 
 namespace OAI.Analysis.PDE.Concentration
 

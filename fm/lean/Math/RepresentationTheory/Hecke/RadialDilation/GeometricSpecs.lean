@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.GeometricFinite
-import representation_theory.hecke.radial_dilation.ArchimedeanRealization
+import RepresentationTheory.Hecke.RadialDilation.GeometricFinite
+import RepresentationTheory.Hecke.RadialDilation.ArchimedeanRealization
 
 /-! # Geometric Specs -/
 

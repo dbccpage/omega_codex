@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.prime_rows.CentralProduct
-import number_theory.dirichlet_l.prime_rows.BufferedBin
-import number_theory.dirichlet_l.prime_rows.DiskControl
-import number_theory.dirichlet_l.prime_rows.FirstContinuation
+import NumberTheory.DirichletL.PrimeRows.CentralProduct
+import NumberTheory.DirichletL.PrimeRows.BufferedBin
+import NumberTheory.DirichletL.PrimeRows.DiskControl
+import NumberTheory.DirichletL.PrimeRows.FirstContinuation
 
 namespace OAI
 

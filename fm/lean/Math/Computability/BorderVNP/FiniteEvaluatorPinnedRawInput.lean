@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorPublishedWriterSources
-import computability.border_vnp.FiniteProfilePublishedWriter
-import computability.border_vnp.CubeISALocalRowLabelPublished
+import Computability.BorderVNP.FiniteEvaluatorPublishedWriterSources
+import Computability.BorderVNP.FiniteProfilePublishedWriter
+import Computability.BorderVNP.CubeISALocalRowLabelPublished
 
 /-! # Computing the raw finite schedule inputs from the reached publication -/
 

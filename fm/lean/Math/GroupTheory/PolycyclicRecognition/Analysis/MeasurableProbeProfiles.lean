@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProfileParameterContinuity
+import GroupTheory.PolycyclicRecognition.Analysis.ProfileParameterContinuity
 
 namespace OAI
 

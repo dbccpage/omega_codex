@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.smooth.IntegralFirstThreeSections
-import number_theory.padic_hodge.geometric_comparison.integral_affine.CechCoordinateUnit
-import number_theory.padic_hodge.geometric_comparison.module.TotalRegularity
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.IntegralFirstThreeSections
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.CechCoordinateUnit
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalRegularity
 
 /-! # Three Cech Regularity -/
 

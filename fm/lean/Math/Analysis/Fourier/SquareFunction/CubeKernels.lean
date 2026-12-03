@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.CubeGeometry
-import analysis.fourier.square_function.ConvolutionRegularity
+import Analysis.Fourier.SquareFunction.CubeGeometry
+import Analysis.Fourier.SquareFunction.ConvolutionRegularity
 
 open OAI.Analysis.Fourier.Wave
 

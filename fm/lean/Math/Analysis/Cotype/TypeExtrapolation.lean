@@ -1,5 +1,5 @@
-import analysis.cotype.GeometricTypeLevels
-import analysis.cotype.KConvexUniformL1
+import Analysis.Cotype.GeometricTypeLevels
+import Analysis.Cotype.KConvexUniformL1
 
 namespace OAI
 

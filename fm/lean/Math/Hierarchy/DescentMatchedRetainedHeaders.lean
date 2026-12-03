@@ -1,7 +1,7 @@
-import hierarchy.DescentPostedRetainedHeaders
-import hierarchy.DescentRegisteredRetainedArgumentFit
-import hierarchy.DescentScheduledPrimaryDonorRead
-import hierarchy.DescentMatchedFreshPanelsAt
+import Hierarchy.DescentPostedRetainedHeaders
+import Hierarchy.DescentRegisteredRetainedArgumentFit
+import Hierarchy.DescentScheduledPrimaryDonorRead
+import Hierarchy.DescentMatchedFreshPanelsAt
 
 namespace OAI
 /-! Every retained formal argument in the reached chronological reset publication. -/

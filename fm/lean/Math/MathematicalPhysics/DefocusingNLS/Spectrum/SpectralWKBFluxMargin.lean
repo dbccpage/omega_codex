@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPhaseOrder
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarFluxStability
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPhaseOrder
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarFluxStability
 
 namespace OAI
 

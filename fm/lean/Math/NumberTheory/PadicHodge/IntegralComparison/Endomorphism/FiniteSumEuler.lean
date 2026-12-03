@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.FiniteSumWeights
-import number_theory.padic_hodge.integral_comparison.finite.FamilyOrbitPolynomial
-import number_theory.padic_hodge.integral_comparison.finite.FamilyTensorNilpotence
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.FiniteSumWeights
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FamilyOrbitPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FamilyTensorNilpotence
 
 /-! # Finite Sum Euler -/
 

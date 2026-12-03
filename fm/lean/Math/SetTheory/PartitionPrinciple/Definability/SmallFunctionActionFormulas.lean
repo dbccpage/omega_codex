@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundFlatSuccessorFullActionGraph
+import SetTheory.PartitionPrinciple.Forcing.GroundFlatSuccessorFullActionGraph
 
 namespace OAI
 

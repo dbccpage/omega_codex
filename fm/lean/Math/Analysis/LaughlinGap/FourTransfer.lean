@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_gap.ExtendedPair
-import analysis.laughlin_gap.FourAllowance
-import analysis.laughlin_gap.FourComparison
+import Analysis.LaughlinGap.ExtendedPair
+import Analysis.LaughlinGap.FourAllowance
+import Analysis.LaughlinGap.FourComparison
 
 namespace OAI
 

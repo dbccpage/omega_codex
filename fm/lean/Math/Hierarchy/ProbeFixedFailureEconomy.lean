@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedFailureStock
+import Hierarchy.ProbeFixedFailureStock
 
 namespace OAI
 /-! # A native failure receipt on the fixed shape, in the original commodity coordinates -/

@@ -1,4 +1,4 @@
-import combinatorics.square_difference.CrossProducts
+import Combinatorics.SquareDifference.CrossProducts
 
 namespace OAI
 

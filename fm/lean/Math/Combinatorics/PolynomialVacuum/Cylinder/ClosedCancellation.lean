@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.FinitePartition
+import Combinatorics.PolynomialVacuum.Cylinder.FinitePartition
 
 namespace OAI
 

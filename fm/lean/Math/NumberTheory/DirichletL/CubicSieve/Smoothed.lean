@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.DualCoefficients
+import NumberTheory.DirichletL.CubicSieve.DualCoefficients
 
 namespace OAI
 

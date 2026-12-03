@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GenerationPointCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GenerationPointCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 
 /-! # Generated Parameters -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableFullLevel
+import Computability.NearSquareRoot.CRTTableFullLevel
 
 /-! # Natural port permutations of a padded CRT axis -/
 

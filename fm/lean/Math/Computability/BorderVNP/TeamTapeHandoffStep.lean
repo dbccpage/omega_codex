@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeHandoffCapacity
+import Computability.BorderVNP.TeamTapeHandoffCapacity
 
 /-!
 # Executable admission of a single team RAM instruction

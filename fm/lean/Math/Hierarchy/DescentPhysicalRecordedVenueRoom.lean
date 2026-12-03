@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedSheetBounds
-import hierarchy.DescentPhysicalResetDate
-import hierarchy.DescentNamedResetVenue
+import Hierarchy.DescentReachedSheetBounds
+import Hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentNamedResetVenue
 
 namespace OAI
 /-! # The physical reset successor only consumes the directory, census and signed rows at their earlier addresses -/

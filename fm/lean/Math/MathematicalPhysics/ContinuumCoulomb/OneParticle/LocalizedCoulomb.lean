@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitCoordinates
-import analysis.coulomb_radii.variational.CorrectionDensity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitCoordinates
+import Analysis.CoulombRadii.Variational.CorrectionDensity
 
 namespace OAI
 

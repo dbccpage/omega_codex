@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.HomFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.DualProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomOpenCoverDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.PointEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.HomFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.DualProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomOpenCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.PointEquivalence
 
 /-! # Polarized Dual Hom Detection -/
 

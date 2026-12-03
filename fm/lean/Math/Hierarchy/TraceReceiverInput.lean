@@ -1,5 +1,5 @@
-import three_flat.diagonal.NativeTrace
-import three_flat.ram.TickHeaderShift
+import ThreeFlat.Diagonal.NativeTrace
+import ThreeFlat.RAM.TickHeaderShift
 
 namespace OAI
 /-! # Initializing the receiving pin frame from the actual self-programmed tape -/

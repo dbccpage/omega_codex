@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.ConsecutiveProductMinimumConsistency
-import probability.invariant_ising.cavity.CavityWindowInputs
+import Probability.InvariantIsing.Cavity.ConsecutiveProductMinimumConsistency
+import Probability.InvariantIsing.Cavity.CavityWindowInputs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.OneCovectorMetricSharp
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorMetricSharp
 
 /-! # Anti Covector Metric Dual -/
 

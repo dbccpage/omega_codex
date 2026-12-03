@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.IntersectionAffineTransportComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.LiftInduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.IntersectionAffineTransportComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.LiftInduction
 
 /-! # Family Affine Comparison -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.fundamental_class.SimplexCycles
-import algebraic_topology.fundamental_class.EvaluationLocalization
+import AlgebraicTopology.FundamentalClass.SimplexCycles
+import AlgebraicTopology.FundamentalClass.EvaluationLocalization
 
 /-! # Relative Simplex Evaluation -/
 

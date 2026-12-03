@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.AtlasPolynomialRestoredRead
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialRestoredRead
 
 namespace OAI
 

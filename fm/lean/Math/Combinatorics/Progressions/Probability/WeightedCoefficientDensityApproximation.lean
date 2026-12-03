@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import combinatorics.progressions.fourier.AnchoredCoefficientFourierNormalization
-import combinatorics.progressions.fourier.SiteFourierHaarMean
-import combinatorics.progressions.probability.ProbabilityIntegralApproximation
+import Combinatorics.Progressions.Fourier.AnchoredCoefficientFourierNormalization
+import Combinatorics.Progressions.Fourier.SiteFourierHaarMean
+import Combinatorics.Progressions.Probability.ProbabilityIntegralApproximation
 
 namespace OAI
 

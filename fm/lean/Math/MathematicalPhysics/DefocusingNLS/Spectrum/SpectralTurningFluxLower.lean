@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningOutgoingBranch
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleBranchMargin
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarFluxLower
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningOutgoingBranch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleBranchMargin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarFluxLower
 
 namespace OAI
 

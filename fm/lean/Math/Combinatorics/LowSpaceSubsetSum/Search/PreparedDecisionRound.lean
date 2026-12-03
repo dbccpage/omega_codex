@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPreparedAcceptance
-import combinatorics.low_space_subset_sum.compression.SampledCompressionTrial
-import combinatorics.low_space_subset_sum.counting.FiniteRepetition
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPreparedAcceptance
+import Combinatorics.LowSpaceSubsetSum.Compression.SampledCompressionTrial
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteRepetition
 
 namespace OAI
 

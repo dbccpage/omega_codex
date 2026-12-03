@@ -1,5 +1,5 @@
-import representation_theory.weil.local.PlanarRadialCompact
-import representation_theory.weil.local.PlanarRadialTransfer
+import RepresentationTheory.Weil.Local.PlanarRadialCompact
+import RepresentationTheory.Weil.Local.PlanarRadialTransfer
 
 /-! # Planar Compact Transfer -/
 

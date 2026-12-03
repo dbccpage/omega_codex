@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.BoundedDegreeDeterminant
-import number_theory.padic_hodge.integral_comparison.intrinsic.CrystallinePolynomialCriterion
-import number_theory.padic_hodge.integral_comparison.intrinsic.FrobeniusShiftDegree
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.BoundedDegreeDeterminant
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.CrystallinePolynomialCriterion
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FrobeniusShiftDegree
 
 /-! # From Top Degree -/
 

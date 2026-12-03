@@ -1,4 +1,4 @@
-import analysis.cotype.QuadraticTypeTensor
+import Analysis.Cotype.QuadraticTypeTensor
 
 namespace OAI
 

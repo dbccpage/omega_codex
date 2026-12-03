@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSheetAgreement
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSheetAgreement
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.Base
-import algebraic_geometry.pel_moduli.integral_model.Reduction
-import algebraic_geometry.abelian_moduli.reference_family.Models
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Base
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Models
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Has -/
 

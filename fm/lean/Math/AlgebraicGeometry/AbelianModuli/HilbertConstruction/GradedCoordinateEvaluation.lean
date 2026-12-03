@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Fractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedLinearCoordinateIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Fractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedLinearCoordinateIsomorphism
 
 /-! # Graded Coordinate Evaluation -/
 

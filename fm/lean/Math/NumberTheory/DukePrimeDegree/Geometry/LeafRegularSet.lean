@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.LeafReturnCovariance
-import number_theory.duke_prime_degree.geometry.LeafLusin
+import NumberTheory.DukePrimeDegree.Dynamics.LeafReturnCovariance
+import NumberTheory.DukePrimeDegree.Geometry.LeafLusin
 
 namespace OAI
 

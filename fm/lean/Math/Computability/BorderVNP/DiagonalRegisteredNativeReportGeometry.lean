@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalRegisteredReportGeometry
+import Computability.BorderVNP.DiagonalRegisteredReportGeometry
 
 /-! # Cable rows and bank addresses on the original signed report
 

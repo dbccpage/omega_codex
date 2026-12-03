@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.IndexedCycle
-import combinatorics.matching_count.graphs.ArcData
+import Combinatorics.MatchingCount.Graphs.IndexedCycle
+import Combinatorics.MatchingCount.Graphs.ArcData
 
 namespace OAI
 

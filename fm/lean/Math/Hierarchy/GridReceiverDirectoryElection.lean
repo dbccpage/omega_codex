@@ -1,7 +1,7 @@
-import hierarchy.GridReceiverDirectory
-import hierarchy.GridReceiverTickDirectory
-import hierarchy.GridSelectorHistory
-import hierarchy.GridSimulationHistories
+import Hierarchy.GridReceiverDirectory
+import Hierarchy.GridReceiverTickDirectory
+import Hierarchy.GridSelectorHistory
+import Hierarchy.GridSimulationHistories
 
 namespace OAI
 /-! # Electing the published terminal roots at the selected receiving tick -/

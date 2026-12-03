@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.ConvexResolution
-import algebraic_topology.cohomology.singular.SmoothSheafResolution
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.ConvexResolution
+import AlgebraicTopology.Cohomology.Singular.SmoothSheafResolution
 
 /-! # Manifold Smooth Augmentation -/
 

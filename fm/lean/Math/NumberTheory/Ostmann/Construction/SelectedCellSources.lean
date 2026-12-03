@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialSourceFamily
-import number_theory.ostmann.construction.NominalCenterSelectionBasic
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Construction.InitialSourceFamily
+import NumberTheory.Ostmann.Construction.NominalCenterSelectionBasic
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_psd.Model
+import Combinatorics.MatchingPSD.Model
 
 namespace OAI
 

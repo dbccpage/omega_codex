@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.ExactPieces
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.ExactPieces
 
 /-! # Homology -/
 

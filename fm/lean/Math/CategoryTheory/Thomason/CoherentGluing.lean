@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.FiniteAttachments
-import category_theory.thomason.SubdividedUnit
+import CategoryTheory.Thomason.FiniteAttachments
+import CategoryTheory.Thomason.SubdividedUnit
 
 namespace OAI
 

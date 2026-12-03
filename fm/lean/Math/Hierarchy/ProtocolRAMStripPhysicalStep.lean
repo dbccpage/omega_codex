@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStripHorizontal
-import hierarchy.ProtocolRAMBoughtLocations
+import Hierarchy.ProtocolRAMStripHorizontal
+import Hierarchy.ProtocolRAMBoughtLocations
 
 namespace OAI
 /-! # Every original branch digit resolves the physical edge of its retained strip -/

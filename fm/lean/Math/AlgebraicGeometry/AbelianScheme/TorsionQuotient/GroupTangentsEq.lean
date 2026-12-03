@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.TangentOperations
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.TangentOperations
 import Mathlib.AlgebraicGeometry.Group.Abelian
 
 /-! # Group Tangents Eq -/

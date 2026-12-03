@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactor
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactor
 
 /-! Fixed arithmetic commands used by the specialized assignment evaluator.
 Their execution and Good-empty support bounds are proved separately. -/

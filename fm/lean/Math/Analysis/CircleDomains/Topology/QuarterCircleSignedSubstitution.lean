@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.QuarterCircleSubstitution
+import Analysis.CircleDomains.Topology.QuarterCircleSubstitution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCoprimeDivisors
-import number_theory.ostmann.quadratic.QuadraticCorrectionReindex
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimeDivisors
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionReindex
 
 namespace OAI
 

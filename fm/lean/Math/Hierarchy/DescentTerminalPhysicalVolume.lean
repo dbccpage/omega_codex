@@ -1,5 +1,5 @@
-import hierarchy.TaggedSortLiftVolume
-import hierarchy.DescentTerminalSortTrace
+import Hierarchy.TaggedSortLiftVolume
+import Hierarchy.DescentTerminalSortTrace
 
 namespace OAI
 /-! # Volume of the installed physical sort bank for any dyadic terminal array -/

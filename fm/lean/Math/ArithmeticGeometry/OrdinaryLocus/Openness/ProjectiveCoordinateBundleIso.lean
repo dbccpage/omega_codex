@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveCoordinateRatios
-import arithmetic_geometry.ordinary_locus.openness.SectionFrameGluing
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveTwistComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveCoordinateRatios
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionFrameGluing
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveTwistComparison
 
 /-! # Projective Coordinate Bundle Iso -/
 

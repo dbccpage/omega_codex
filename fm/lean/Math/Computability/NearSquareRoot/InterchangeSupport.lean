@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeDependentStars
-import computability.near_square_root.InterchangeStageTransport
-import computability.near_square_root.InterchangeStageLift
-import computability.near_square_root.InterchangeTriangular
+import Computability.NearSquareRoot.InterchangeDependentStars
+import Computability.NearSquareRoot.InterchangeStageTransport
+import Computability.NearSquareRoot.InterchangeStageLift
+import Computability.NearSquareRoot.InterchangeTriangular
 import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!

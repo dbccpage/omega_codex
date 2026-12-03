@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.quivers.CotestPlacement
-import topology.artin_groups.complexes.CoconePlacement
-import topology.artin_groups.complexes.Refl
-import topology.artin_groups.quivers.SignDiagonal
+import Topology.ArtinGroups.Quivers.CotestPlacement
+import Topology.ArtinGroups.Complexes.CoconePlacement
+import Topology.ArtinGroups.Complexes.Refl
+import Topology.ArtinGroups.Quivers.SignDiagonal
 
 namespace OAI
 

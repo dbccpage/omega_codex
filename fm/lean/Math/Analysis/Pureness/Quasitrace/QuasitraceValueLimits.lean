@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitracePositiveMetricContinuity
-import analysis.pureness.quasitrace.QuasitraceCauchy
+import Analysis.Pureness.Quasitrace.QuasitracePositiveMetricContinuity
+import Analysis.Pureness.Quasitrace.QuasitraceCauchy
 
 namespace OAI
 noncomputable section

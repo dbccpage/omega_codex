@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.WordSplits
+import GroupTheory.PolycyclicRecognition.Algebra.WordSplits
 
 namespace OAI
 

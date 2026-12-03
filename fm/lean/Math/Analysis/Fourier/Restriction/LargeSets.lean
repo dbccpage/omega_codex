@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.RestrictedBand
-import analysis.fourier.restriction.BoundedInput
+import Analysis.Fourier.Restriction.RestrictedBand
+import Analysis.Fourier.Restriction.BoundedInput
 
 open OAI.Analysis.Fourier.Wave
 

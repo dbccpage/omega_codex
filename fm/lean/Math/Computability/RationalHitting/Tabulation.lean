@@ -1,4 +1,4 @@
-import computability.rational_hitting.Feasibility
+import Computability.RationalHitting.Feasibility
 
 namespace OAI
 

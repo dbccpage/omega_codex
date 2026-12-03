@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.PublicTransport
+import Optimization.LinearProgramming.Compression.PublicTransport
 
 /-! Public output sizes and prefix-extension guarantees for any native generator policy
 with the paper's simultaneous-assignment invariant. -/

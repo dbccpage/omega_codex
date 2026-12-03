@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSpatialDerivativeBound
-import number_theory.cubic_moment.theta.CubicThetaSpatialContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaSpatialDerivativeBound
+import NumberTheory.CubicMoment.Theta.CubicThetaSpatialContinuity
 import Mathlib.Analysis.Calculus.SmoothSeries
 
 namespace OAI

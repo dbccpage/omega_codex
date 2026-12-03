@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.FullHeightRealShiftedBound
-import number_theory.ostmann.zero_density.LowHeightZeroExclusion
+import NumberTheory.Ostmann.ZeroDensity.FullHeightRealShiftedBound
+import NumberTheory.Ostmann.ZeroDensity.LowHeightZeroExclusion
 
 namespace OAI
 

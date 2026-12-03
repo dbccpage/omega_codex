@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ClosedGraphLift
+import Geometry.TamingCompatibility.DifferentialForms.ClosedGraphLift
 
 namespace OAI
 

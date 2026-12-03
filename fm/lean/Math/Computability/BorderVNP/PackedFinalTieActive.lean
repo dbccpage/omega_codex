@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSubdivisionGateActive
+import Computability.BorderVNP.PackedSubdivisionGateActive
 
 /-! # Active rows and real owners of the final incidence-binding table
 

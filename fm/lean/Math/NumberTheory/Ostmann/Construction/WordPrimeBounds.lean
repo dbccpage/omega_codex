@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.WordPrimeReplay
-import number_theory.ostmann.construction.WordTransferFullPeriod
-import number_theory.ostmann.arithmetic.ReconstructedWordQueries
+import NumberTheory.Ostmann.Construction.WordPrimeReplay
+import NumberTheory.Ostmann.Construction.WordTransferFullPeriod
+import NumberTheory.Ostmann.Arithmetic.ReconstructedWordQueries
 
 namespace OAI
 

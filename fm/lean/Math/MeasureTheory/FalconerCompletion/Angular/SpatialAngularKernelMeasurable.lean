@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.SpatialInnerBump
-import measure_theory.falconer_completion.graphs.SpherePlaneWaveSub3
+import MeasureTheory.FalconerCompletion.Fourier.SpatialInnerBump
+import MeasureTheory.FalconerCompletion.Graphs.SpherePlaneWaveSub3
 
 namespace OAI
 

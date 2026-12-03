@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Length
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Length
 import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.RingTheory.Localization.Integer
 

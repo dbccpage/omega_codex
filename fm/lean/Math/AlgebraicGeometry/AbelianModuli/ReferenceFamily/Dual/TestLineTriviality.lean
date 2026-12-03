@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoherentGlobalFrameGluing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.DualFrameTransitions
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoherentGlobalFrameGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.DualFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
 
 /-! # Test Line Triviality -/
 

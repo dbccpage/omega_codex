@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.OpenCohomology
-import algebraic_geometry.comparison.betti.smooth.Components
+import AlgebraicGeometry.Comparison.Betti.Algebraic.OpenCohomology
+import AlgebraicGeometry.Comparison.Betti.Smooth.Components
 
 /-! # Components -/
 

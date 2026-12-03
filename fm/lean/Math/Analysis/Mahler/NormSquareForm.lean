@@ -1,4 +1,4 @@
-import analysis.mahler.SphereForms
+import Analysis.Mahler.SphereForms
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

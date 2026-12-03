@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.RootChartAtlasGlobalCoefficient
-import ring_theory.multiplicity.RootLineEuler
+import RingTheory.Multiplicity.RootChartAtlasGlobalCoefficient
+import RingTheory.Multiplicity.RootLineEuler
 
 namespace OAI
 

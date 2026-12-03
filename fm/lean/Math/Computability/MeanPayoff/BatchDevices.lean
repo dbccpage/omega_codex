@@ -1,4 +1,4 @@
-import computability.mean_payoff.PolynomialCosts
+import Computability.MeanPayoff.PolynomialCosts
 
 namespace OAI
 

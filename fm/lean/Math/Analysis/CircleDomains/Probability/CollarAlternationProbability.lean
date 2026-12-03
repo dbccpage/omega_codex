@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AlternatingTailCrossing
-import analysis.circle_domains.selection.FourSampleBound
+import Analysis.CircleDomains.Selection.AlternatingTailCrossing
+import Analysis.CircleDomains.Selection.FourSampleBound
 
 namespace OAI
 

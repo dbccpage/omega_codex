@@ -1,4 +1,4 @@
-import probability.first_passage.GridProbability
+import Probability.FirstPassage.GridProbability
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

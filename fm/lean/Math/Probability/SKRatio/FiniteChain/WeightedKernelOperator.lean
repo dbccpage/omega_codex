@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.WeightedSquares
-import probability.sk_ratio.matrices.CompactMatrixMasks
+import Probability.SKRatio.Matrices.WeightedSquares
+import Probability.SKRatio.Matrices.CompactMatrixMasks
 
 namespace OAI
 

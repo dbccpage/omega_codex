@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.Points
-import algebraic_geometry.crystalline.cohomology.mixed.SheafQuasiIsoLocality
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.Points
+import AlgebraicGeometry.Crystalline.Cohomology.Mixed.SheafQuasiIsoLocality
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.CategoryTheory.Sites.Point.Skyscraper
 

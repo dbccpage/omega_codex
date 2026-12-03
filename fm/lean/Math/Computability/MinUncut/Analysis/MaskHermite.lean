@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.MemLpMaskProject
+import Computability.MinUncut.Estimates.MemLpMaskProject
 
 namespace OAI
 

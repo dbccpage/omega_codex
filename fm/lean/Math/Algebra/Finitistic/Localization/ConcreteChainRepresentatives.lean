@@ -1,6 +1,6 @@
-import algebra.finitistic.localization.BoundedRepresentatives
-import algebra.finitistic.localization.SourceLinear
-import algebra.finitistic.localization.ChainRepresentatives
+import Algebra.Finitistic.Localization.BoundedRepresentatives
+import Algebra.Finitistic.Localization.SourceLinear
+import Algebra.Finitistic.Localization.ChainRepresentatives
 
 namespace OAI
 noncomputable section

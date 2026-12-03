@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.CanonicalRootBasic
+import NumberTheory.DukePrimeDegree.Geometry.CanonicalRootBasic
 import Mathlib.Logic.Equiv.Set
 import Mathlib.Logic.Equiv.Fin.Basic
 

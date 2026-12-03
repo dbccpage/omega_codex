@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSortedBroadcast
+import Hierarchy.DescentDatedSortedBroadcast
 
 namespace OAI
 /-! # The raw walk chosen by the broadcast for an occupied sorted host slot -/

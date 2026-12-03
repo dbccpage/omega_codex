@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PermutedAdditiveCancellation
+import NumberTheory.Ostmann.Characters.PermutedAdditiveCancellation
 
 namespace OAI
 

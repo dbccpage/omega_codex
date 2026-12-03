@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailPoissonTotal
-import number_theory.cubic_moment.estimates.CoprimePoissonSeries
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailPoissonTotal
+import NumberTheory.CubicMoment.Estimates.CoprimePoissonSeries
 
 namespace OAI
 

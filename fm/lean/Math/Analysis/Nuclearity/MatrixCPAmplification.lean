@@ -1,4 +1,4 @@
-import analysis.nuclearity.CPNormFromPositive
+import Analysis.Nuclearity.CPNormFromPositive
 
 namespace OAI
 

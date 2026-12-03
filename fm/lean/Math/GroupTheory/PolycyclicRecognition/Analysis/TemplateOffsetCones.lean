@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.TemplateConeTraceSeparation
-import group_theory.polycyclic_recognition.geometry.CartanPolarConeKernel
-import group_theory.polycyclic_recognition.geometry.CartanOffsetThreshold
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateConeTraceSeparation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarConeKernel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanOffsetThreshold
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.AlgebraicVirtualSolvability
+import Probability.CriticalPercolation.LinearGroups.AlgebraicVirtualSolvability
 
 namespace OAI
 

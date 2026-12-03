@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.SectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldSectionIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.SectionFiberCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoefficientSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.SectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldSectionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.SectionFiberCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoefficientSectionBasis
 
 /-! # Basis Geometric Completeness -/
 

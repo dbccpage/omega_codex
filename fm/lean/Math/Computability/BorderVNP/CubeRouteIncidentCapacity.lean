@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteIncidentSum
-import computability.border_vnp.CubeRouteIncidentLoad
-import computability.border_vnp.CubeHostScatterTeamClock
+import Computability.BorderVNP.CubeRouteIncidentSum
+import Computability.BorderVNP.CubeRouteIncidentLoad
+import Computability.BorderVNP.CubeHostScatterTeamClock
 
 /-! # The physical two-hop link capacity at the signed evaluator's routing seam -/
 

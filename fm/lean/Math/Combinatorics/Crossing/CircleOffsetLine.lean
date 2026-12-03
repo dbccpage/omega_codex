@@ -1,4 +1,4 @@
-import combinatorics.crossing.PhysicalCircleAveraging
+import Combinatorics.Crossing.PhysicalCircleAveraging
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RelativeCoefficientGeometry
-import combinatorics.progressions.lattices.RetainedResidueSources
-import combinatorics.progressions.probability.ScalarCubeWeightMassComparison
+import Combinatorics.Progressions.Estimates.RelativeCoefficientGeometry
+import Combinatorics.Progressions.Lattices.RetainedResidueSources
+import Combinatorics.Progressions.Probability.ScalarCubeWeightMassComparison
 
 namespace OAI
 

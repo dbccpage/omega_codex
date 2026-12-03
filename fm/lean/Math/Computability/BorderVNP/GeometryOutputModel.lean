@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalResidueRAMPayload
-import computability.border_vnp.GeometryFrameEncoding
-import computability.border_vnp.ParseBatchSortCompare
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.BorderVNP.DiagonalResidueRAMPayload
+import Computability.BorderVNP.GeometryFrameEncoding
+import Computability.BorderVNP.ParseBatchSortCompare
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-! # Geometry output addresses and word order
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFiniteAlphabet
-import probability.invariant_ising.core.FiniteTypePressure
+import Probability.InvariantIsing.Magnetic.MagneticFiniteAlphabet
+import Probability.InvariantIsing.Core.FiniteTypePressure
 
 namespace OAI
 

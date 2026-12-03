@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.Seed
+import Combinatorics.EditApproximation.Geometry.Seed
 
 namespace OAI
 

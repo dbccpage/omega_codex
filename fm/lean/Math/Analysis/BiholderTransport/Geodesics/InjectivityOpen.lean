@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.ExpInteriorUnique
-import analysis.biholder_transport.coordinates.ExpNonconjugacy
+import Analysis.BiholderTransport.Geodesics.ExpInteriorUnique
+import Analysis.BiholderTransport.Coordinates.ExpNonconjugacy
 
 namespace OAI
 

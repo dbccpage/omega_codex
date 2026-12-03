@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.DiagramAssembly
+import Algebra.Finitistic.Rectification.DiagramAssembly
 import Mathlib.CategoryTheory.Preadditive.Biproducts
 
 namespace OAI

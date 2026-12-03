@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.LocalDeterminantEquation
-import geometry.prescribed_ricci.UniformDeterminantRemainder
-import geometry.prescribed_ricci.UniformL2
+import Geometry.PrescribedRicci.LocalDeterminantEquation
+import Geometry.PrescribedRicci.UniformDeterminantRemainder
+import Geometry.PrescribedRicci.UniformL2
 
 namespace OAI
 

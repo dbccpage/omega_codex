@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianSmallBall
+import Computability.MinUncut.Analysis.GaussianSmallBall
 
 namespace OAI
 

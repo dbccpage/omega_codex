@@ -1,7 +1,7 @@
-import hierarchy.DescentClosedPrivateRotorEntry
-import hierarchy.DescentClosedResetSlotCount
-import hierarchy.DescentRotorArgumentCoverage
-import hierarchy.DescentRotorPrivateAddressPrefix
+import Hierarchy.DescentClosedPrivateRotorEntry
+import Hierarchy.DescentClosedResetSlotCount
+import Hierarchy.DescentRotorArgumentCoverage
+import Hierarchy.DescentRotorPrivateAddressPrefix
 
 namespace OAI
 namespace Hierarchy.DescentRotorOperandQueryROM.Shape

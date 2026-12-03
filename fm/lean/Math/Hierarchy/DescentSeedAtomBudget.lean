@@ -1,6 +1,6 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentInitialInvoice
-import hierarchy.DescentSeedWorld
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentInitialInvoice
+import Hierarchy.DescentSeedWorld
 
 namespace OAI
 /-! # Initializing the retained-history reserve from the actual census -/

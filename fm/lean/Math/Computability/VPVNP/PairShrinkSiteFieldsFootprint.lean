@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkSiteSources
-import computability.vpvnp.PairShrinkGatherTraceReads
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairShrinkSiteSources
+import Computability.VPVNP.PairShrinkGatherTraceReads
+import Computability.VPVNP.PairTerminalFootprint
 
 /-!
 # Public trace of each certified resident occurrence

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EuclideanLawLocalizedTests
-import geometry.rcd.metric.FiniteMeasureClosedBound
+import Geometry.RCD.Sobolev.EuclideanLawLocalizedTests
+import Geometry.RCD.Metric.FiniteMeasureClosedBound
 
 namespace OAI
 

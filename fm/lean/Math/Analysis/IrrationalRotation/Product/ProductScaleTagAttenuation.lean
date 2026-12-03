@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductScales
-import analysis.irrational_rotation.sampling.BlockPhaseConstruction
-import analysis.irrational_rotation.product.ProductSourceTagAttenuation
+import Analysis.IrrationalRotation.Model.ProductScales
+import Analysis.IrrationalRotation.Sampling.BlockPhaseConstruction
+import Analysis.IrrationalRotation.Product.ProductSourceTagAttenuation
 
 namespace OAI
 

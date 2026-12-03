@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningConeError
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleUniformError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningConeError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleUniformError
 
 namespace OAI
 

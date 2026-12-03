@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularEnergy
-import mathematical_physics.defocusing_nls.linear.HomogeneousGaugeAngular
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGaugeAngular
 
 namespace OAI
 

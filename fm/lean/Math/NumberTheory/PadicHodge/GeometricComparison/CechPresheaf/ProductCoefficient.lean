@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductCoefficient
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.CoefficientNaturality
 
 /-! # Product Coefficient -/
 

@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.RAMInstruction
+import Computability.WeisfeilerLeman.RAMInstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SupportedTailAggregate
-import number_theory.dirichlet_l.moments.SourceSecondZeroEnergy
+import NumberTheory.DirichletL.Moments.SupportedTailAggregate
+import NumberTheory.DirichletL.Moments.SourceSecondZeroEnergy
 
 namespace OAI
 

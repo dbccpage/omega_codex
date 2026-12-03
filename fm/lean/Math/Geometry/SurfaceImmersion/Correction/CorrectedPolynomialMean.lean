@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CorrectedSeedCoordinates
-import geometry.surface_immersion.correction.NormalizedPolynomialMean
+import Geometry.SurfaceImmersion.Atlas.CorrectedSeedCoordinates
+import Geometry.SurfaceImmersion.Correction.NormalizedPolynomialMean
 
 namespace OAI
 

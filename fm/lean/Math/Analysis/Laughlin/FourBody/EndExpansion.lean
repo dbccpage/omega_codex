@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.ColumnExpansion
+import Analysis.Laughlin.FourBody.ColumnExpansion
 
 namespace OAI
 

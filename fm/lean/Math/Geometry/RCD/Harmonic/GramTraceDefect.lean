@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.BochnerFrameDefect
+import Geometry.RCD.Coordinates.BochnerFrameDefect
 
 namespace OAI
 

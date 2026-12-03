@@ -1,4 +1,4 @@
-import group_theory.finite_lattice.PerfectPreimage
+import GroupTheory.FiniteLattice.PerfectPreimage
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.GroupTheory.Subgroup.Centralizer
 import Mathlib.GroupTheory.Commutator.Basic

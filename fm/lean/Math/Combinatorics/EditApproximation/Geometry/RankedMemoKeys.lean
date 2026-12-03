@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ChargedCoarseOracle
-import combinatorics.edit_approximation.geometry.SourceErasure
+import Combinatorics.EditApproximation.Geometry.ChargedCoarseOracle
+import Combinatorics.EditApproximation.Geometry.SourceErasure
 
 namespace OAI
 

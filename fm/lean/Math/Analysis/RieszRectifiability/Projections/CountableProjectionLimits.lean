@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CountableSignedLimits
-import analysis.riesz_rectifiability.projections.ProjectionCompactness
+import Analysis.RieszRectifiability.Limits.CountableSignedLimits
+import Analysis.RieszRectifiability.Projections.ProjectionCompactness
 
 namespace OAI
 

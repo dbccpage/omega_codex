@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryEpoch
+import Computability.BorderVNP.PackedHistoryEpoch
 
 /-! # Numeric port-arity transport of a finite history circuit -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Projection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Projection
 
 /-! # Derivative Coordinates -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticCodeMean
-import number_theory.cubic_moment.transform.MetaplecticScaledAmplitude
+import NumberTheory.CubicMoment.Transform.MetaplecticCodeMean
+import NumberTheory.CubicMoment.Transform.MetaplecticScaledAmplitude
 
 namespace OAI
 

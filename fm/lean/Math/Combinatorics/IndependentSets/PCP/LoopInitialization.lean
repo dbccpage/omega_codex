@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Body
-import combinatorics.independent_sets.machines.Initialization
+import Combinatorics.IndependentSets.PCP.Body
+import Combinatorics.IndependentSets.Machines.Initialization
 
 namespace OAI
 

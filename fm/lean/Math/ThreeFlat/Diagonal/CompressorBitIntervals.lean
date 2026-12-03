@@ -1,9 +1,9 @@
 import Mathlib.Data.List.Sort
-import three_flat.diagonal.CompressorBitOrdinal
-import three_flat.diagonal.CompressorDemandGather
-import three_flat.diagonal.CompressorBitOrigins
-import three_flat.ram.PhysicalPinsNat
-import three_flat.diagonal.SlotPayload
+import ThreeFlat.Diagonal.CompressorBitOrdinal
+import ThreeFlat.Diagonal.CompressorDemandGather
+import ThreeFlat.Diagonal.CompressorBitOrigins
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.Diagonal.SlotPayload
 
 namespace OAI
 /-! # Correctness of native bounded interval selection for bit addresses -/

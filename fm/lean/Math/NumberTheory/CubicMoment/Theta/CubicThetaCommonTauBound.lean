@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCommonCoefficientBound
-import number_theory.cubic_moment.theta.CubicThetaCubeCancellation
+import NumberTheory.CubicMoment.Theta.CubicThetaCommonCoefficientBound
+import NumberTheory.CubicMoment.Theta.CubicThetaCubeCancellation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexOperator
-import geometry.prescribed_potential.KaehlerClosedDerivatives
-import geometry.prescribed_potential.SymmetricPrincipalFrame
-import geometry.prescribed_potential.TracePositivity
+import Geometry.PrescribedPotential.ComplexOperator
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.SymmetricPrincipalFrame
+import Geometry.PrescribedPotential.TracePositivity
 
 namespace OAI
 

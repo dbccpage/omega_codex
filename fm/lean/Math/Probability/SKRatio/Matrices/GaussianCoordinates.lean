@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.FiniteMax
+import Probability.SKRatio.Matrices.FiniteMax
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.DecodingUpperThreeHalves
-import computability.vertex_cover.analysis.OwnListEnergy
+import Computability.VertexCover.Reduction.DecodingUpperThreeHalves
+import Computability.VertexCover.Analysis.OwnListEnergy
 
 namespace OAI
 

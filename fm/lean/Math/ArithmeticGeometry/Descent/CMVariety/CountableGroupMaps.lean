@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.Faithfulness
-import arithmetic_geometry.descent.cm_variety.Canonical
+import ArithmeticGeometry.Descent.CMVariety.Faithfulness
+import ArithmeticGeometry.Descent.CMVariety.Canonical
 import Mathlib.LinearAlgebra.Countable
 
 /-! # Countable Group Maps -/

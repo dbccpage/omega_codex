@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.HolderApprox
-import analysis.pde.dirichlet.CoordinateTransport
+import Analysis.PDE.Dirichlet.HolderApprox
+import Analysis.PDE.Dirichlet.CoordinateTransport
 
 open Set Filter _root_.MeasureTheory Module
 open scoped Topology ContDiff

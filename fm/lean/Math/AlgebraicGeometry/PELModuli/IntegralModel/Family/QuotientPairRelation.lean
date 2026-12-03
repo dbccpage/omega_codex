@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.family.QuotientOf
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.QuotientOf
 
 /-! # Quotient Pair Relation -/
 

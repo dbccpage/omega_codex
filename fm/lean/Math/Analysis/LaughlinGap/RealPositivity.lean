@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.PhysicalAveraging
+import Analysis.LaughlinGap.PhysicalAveraging
 
 namespace OAI
 

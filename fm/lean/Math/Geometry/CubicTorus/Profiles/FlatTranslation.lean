@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cubic_torus.curvature.MinimizerJacobiEquation
-import geometry.cubic_torus.rigidity.TwoVolumeNodal
-import geometry.cubic_torus.profiles.GainEnclosure150
+import Geometry.CubicTorus.Curvature.MinimizerJacobiEquation
+import Geometry.CubicTorus.Rigidity.TwoVolumeNodal
+import Geometry.CubicTorus.Profiles.GainEnclosure150
 
 namespace OAI
 

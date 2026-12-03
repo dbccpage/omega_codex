@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.IntegralFourierInvMul
+import Analysis.CoulombIonization.Variational.IntegralFourierInvMul
 
 namespace OAI
 

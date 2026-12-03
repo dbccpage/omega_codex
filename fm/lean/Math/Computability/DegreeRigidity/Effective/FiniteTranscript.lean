@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.UniformOracle
+import Computability.DegreeRigidity.Effective.UniformOracle
 
 namespace OAI
 

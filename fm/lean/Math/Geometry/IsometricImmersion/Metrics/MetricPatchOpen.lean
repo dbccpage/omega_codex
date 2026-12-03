@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.SupportedMetricJets
-import geometry.isometric_immersion.assembly.SupportedSmoothComplete
+import Geometry.IsometricImmersion.Assembly.SupportedMetricJets
+import Geometry.IsometricImmersion.Assembly.SupportedSmoothComplete
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

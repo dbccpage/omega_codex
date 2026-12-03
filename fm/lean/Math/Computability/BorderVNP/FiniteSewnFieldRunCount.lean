@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteSewnFieldRuns
+import Computability.BorderVNP.FiniteSewnFieldRuns
 
 /-! # Maximal exterior staging intervals fit any genuine interval cover
 

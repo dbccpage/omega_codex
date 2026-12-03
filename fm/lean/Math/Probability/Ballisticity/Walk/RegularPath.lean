@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.FirstLayerHitRecordIndexTime
-import probability.ballisticity.estimates.GaussianAbsTail
+import Probability.Ballisticity.Crossings.FirstLayerHitRecordIndexTime
+import Probability.Ballisticity.Estimates.GaussianAbsTail
 
 namespace OAI
 

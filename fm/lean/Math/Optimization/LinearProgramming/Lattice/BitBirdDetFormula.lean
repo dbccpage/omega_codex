@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitBirdStep
+import Optimization.LinearProgramming.Lattice.BitBirdStep
 
 /-! A dimension-independent determinant procedure on binary integer matrices. -/
 namespace OAI

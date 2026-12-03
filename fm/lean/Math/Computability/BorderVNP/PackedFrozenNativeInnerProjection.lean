@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNativeFrames
-import computability.border_vnp.PackedFrozenNativeGuard
-import computability.border_vnp.PackedHistoryAllWordProjection
+import Computability.BorderVNP.PackedFrozenNativeFrames
+import Computability.BorderVNP.PackedFrozenNativeGuard
+import Computability.BorderVNP.PackedHistoryAllWordProjection
 
 /-! # Geometry and guard projection for the selected inner steps
 

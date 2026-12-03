@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveGenerationBaseChange
-import algebraic_geometry.divisors.line_bundles.closed.ComplementInduction
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveGenerationBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ComplementInduction
 
 /-! # Generation On Closed -/
 

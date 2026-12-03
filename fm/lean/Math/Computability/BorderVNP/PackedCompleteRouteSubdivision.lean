@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCompleteRoutes
-import computability.border_vnp.ShortenSiteProgram
+import Computability.BorderVNP.PackedCompleteRoutes
+import Computability.BorderVNP.ShortenSiteProgram
 
 /-! # Complete charge masks through physical site subdivision and level reindexing -/
 

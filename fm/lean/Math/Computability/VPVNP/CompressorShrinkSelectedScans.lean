@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkHistoryAccess
-import computability.vpvnp.CompressorShrinkSlotOrdinals
-import computability.vpvnp.CompressorSlotFillFootprint
-import computability.vpvnp.CompressorScanProgress
+import Computability.VPVNP.CompressorShrinkHistoryAccess
+import Computability.VPVNP.CompressorShrinkSlotOrdinals
+import Computability.VPVNP.CompressorSlotFillFootprint
+import Computability.VPVNP.CompressorScanProgress
 
 /-! # Progress and address bounds of selected layout and child-directory scans -/
 

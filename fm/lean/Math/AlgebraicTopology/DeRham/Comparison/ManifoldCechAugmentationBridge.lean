@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
-import analysis.differential_forms.manifold.CechDeRham
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
+import Analysis.DifferentialForms.Manifold.CechDeRham
 
 /-! # Manifold Cech Augmentation Bridge -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.PrimeOrderApproximation
-import algebraic_geometry.divisors.line_bundles.open.FunctionFieldUnits
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PrimeOrderApproximation
+import AlgebraicGeometry.Divisors.LineBundles.Open.FunctionFieldUnits
 
 /-! # Affine Order Approximation -/
 

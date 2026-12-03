@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.Coefficients
+import AlgebraicGeometry.SheafCohomology.Coefficients
 import Mathlib.Algebra.Category.Grp.ZModuleEquivalence
 
 /-! # Integer Coefficients -/

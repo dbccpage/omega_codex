@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatLocalSourceMass
-import geometry.rcd.coordinates.CompactHeatGaugeNormalization
+import Geometry.RCD.Heat.CompactHeatLocalSourceMass
+import Geometry.RCD.Coordinates.CompactHeatGaugeNormalization
 
 namespace OAI
 

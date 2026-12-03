@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BitMemoHeap
-import combinatorics.edit_approximation.binary.BitQueryKeysSpace
-import combinatorics.edit_approximation.binary.BinaryNormalizationSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitMemoHeap
+import Combinatorics.EditApproximation.Binary.BitQueryKeysSpace
+import Combinatorics.EditApproximation.Binary.BinaryNormalizationSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI.EditApproximation.BitQuery

@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.UnboundedCaccioppoli
-import geometry.rcd.sobolev.ConstantLaplacianBochnerInput
-import geometry.rcd.harmonic.RadialDerivativeError
+import Geometry.RCD.Harmonic.UnboundedCaccioppoli
+import Geometry.RCD.Sobolev.ConstantLaplacianBochnerInput
+import Geometry.RCD.Harmonic.RadialDerivativeError
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRepackedInputs
+import Hierarchy.DescentResetRepackedInputs
 
 namespace OAI
 /-! # The split flags, old fields and shared cutoff tables on one native memory -/

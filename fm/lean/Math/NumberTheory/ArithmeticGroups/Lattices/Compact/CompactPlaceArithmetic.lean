@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.compact.PlaceMinkowskiGap
-import number_theory.arithmetic_groups.lattices.CompactTransport
-import number_theory.arithmetic_groups.lattices.compact.Place
+import NumberTheory.ArithmeticGroups.Lattices.Compact.PlaceMinkowskiGap
+import NumberTheory.ArithmeticGroups.Lattices.CompactTransport
+import NumberTheory.ArithmeticGroups.Lattices.Compact.Place
 
 /-! # Compact Place Arithmetic -/
 

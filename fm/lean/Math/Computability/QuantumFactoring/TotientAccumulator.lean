@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TableTotient
+import Computability.QuantumFactoring.TableTotient
 
 namespace OAI
 

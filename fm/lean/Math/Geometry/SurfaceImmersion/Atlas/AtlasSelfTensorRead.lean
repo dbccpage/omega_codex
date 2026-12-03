@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasMetricLocalModel
-import geometry.surface_immersion.atlas.AtlasTensorTransition
+import Geometry.SurfaceImmersion.Correction.AtlasMetricLocalModel
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorTransition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexTotalExact
-import group_theory.polycyclic_recognition.finiteness.HomologyBoundary
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexTotalExact
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyBoundary
 
 namespace OAI
 

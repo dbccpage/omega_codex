@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.SupportedCertificateRelations
-import set_theory.partition_principle.forcing.GroundProjectedRowChooserWitnesses
-import set_theory.partition_principle.transfinite.GroundOrdinaryCountableFunctions
+import SetTheory.PartitionPrinciple.Definability.SupportedCertificateRelations
+import SetTheory.PartitionPrinciple.Forcing.GroundProjectedRowChooserWitnesses
+import SetTheory.PartitionPrinciple.Transfinite.GroundOrdinaryCountableFunctions
 
 namespace OAI
 

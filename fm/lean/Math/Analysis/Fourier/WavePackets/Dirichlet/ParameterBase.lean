@@ -1,7 +1,7 @@
-import analysis.fourier.wave_packets.dirichlet.Closed
-import analysis.fourier.wave_packets.ParameterBaseAlgebra
-import analysis.normed.function.holder.C2HolderEquationLimit
-import analysis.pde.dirichlet.boundary.Tangential
+import Analysis.Fourier.WavePackets.Dirichlet.Closed
+import Analysis.Fourier.WavePackets.ParameterBaseAlgebra
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
+import Analysis.PDE.Dirichlet.Boundary.Tangential
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

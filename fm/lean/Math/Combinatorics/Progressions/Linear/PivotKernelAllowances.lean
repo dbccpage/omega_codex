@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PivotOutputLipschitz
+import Combinatorics.Progressions.Estimates.PivotOutputLipschitz
 
 namespace OAI
 

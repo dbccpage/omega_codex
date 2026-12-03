@@ -1,5 +1,5 @@
-import analysis.planar_packing.Cardinal
-import analysis.planar_packing.MatrixL1
+import Analysis.PlanarPacking.Cardinal
+import Analysis.PlanarPacking.MatrixL1
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.VectorReadDifferential
-import geometry.surface_immersion.geometry.RestoredMetricTensor
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Geometry.RestoredMetricTensor
 
 namespace OAI
 

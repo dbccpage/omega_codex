@@ -1,8 +1,8 @@
-import three_flat.diagonal.CompressorStageAddress
-import three_flat.diagonal.HistoryRelabel
-import three_flat.diagonal.ShrinkOwnerKernel
-import three_flat.diagonal.RefreshWireShapes
-import three_flat.diagonal.SlotRefinement
+import ThreeFlat.Diagonal.CompressorStageAddress
+import ThreeFlat.Diagonal.HistoryRelabel
+import ThreeFlat.Diagonal.ShrinkOwnerKernel
+import ThreeFlat.Diagonal.RefreshWireShapes
+import ThreeFlat.Diagonal.SlotRefinement
 
 namespace OAI
 /-! # Isomorphisms from physical lifted slots to the input of either stage

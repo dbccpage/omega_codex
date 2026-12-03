@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.FaithfulRepresentations
+import Analysis.TracialSplitting.FaithfulRepresentations
 
 namespace OAI
 

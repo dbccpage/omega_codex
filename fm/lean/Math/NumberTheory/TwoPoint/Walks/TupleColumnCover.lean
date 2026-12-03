@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.TupleColumnWords
+import NumberTheory.TwoPoint.Walks.TupleColumnWords
 
 namespace OAI
 

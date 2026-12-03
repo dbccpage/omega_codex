@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Potentials
+import Analysis.DiskMaximal.Potentials
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.WindowStage
-import combinatorics.ramsey_five.geometry.StreamGeometry
+import Combinatorics.RamseyFive.Iteration.WindowStage
+import Combinatorics.RamseyFive.Geometry.StreamGeometry
 
 namespace OAI
 

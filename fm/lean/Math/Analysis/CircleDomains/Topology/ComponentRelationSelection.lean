@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ClosedComponentCorrespondence
-import analysis.circle_domains.topology.ClosedRelationNeighborhood
+import Analysis.CircleDomains.Topology.ClosedComponentCorrespondence
+import Analysis.CircleDomains.Topology.ClosedRelationNeighborhood
 
 namespace OAI
 

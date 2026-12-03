@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.TypeTransport
-import arithmetic_geometry.descent.cm_variety.IntrinsicHodgeMaps
+import AlgebraicGeometry.PELModuli.CMPoints.TypeTransport
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicHodgeMaps
 
 /-! # Realized Maps -/
 

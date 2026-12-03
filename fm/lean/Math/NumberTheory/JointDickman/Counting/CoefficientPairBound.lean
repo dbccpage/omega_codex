@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoefficientPairMajorant
-import number_theory.joint_dickman.amplification.IntervalRemainder
+import NumberTheory.JointDickman.Counting.CoefficientPairMajorant
+import NumberTheory.JointDickman.Amplification.IntervalRemainder
 
 namespace OAI
 

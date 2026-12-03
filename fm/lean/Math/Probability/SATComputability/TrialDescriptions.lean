@@ -1,4 +1,4 @@
-import probability.sat_computability.TrialDisorder
+import Probability.SATComputability.TrialDisorder
 
 namespace OAI
 

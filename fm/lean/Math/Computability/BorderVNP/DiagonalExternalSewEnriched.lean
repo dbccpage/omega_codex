@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalSewNormalized
-import computability.border_vnp.DiagonalExternalSewEpoch
-import computability.border_vnp.PackedHistoryNormalizedEnriched
+import Computability.BorderVNP.DiagonalExternalSewNormalized
+import Computability.BorderVNP.DiagonalExternalSewEpoch
+import Computability.BorderVNP.PackedHistoryNormalizedEnriched
 
 /-! # Original vertex addresses on enriched public histograms -/
 

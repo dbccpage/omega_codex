@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.LatticeMassPacking
-import analysis.riesz_rectifiability.surfaces.PlaneDiskLowerArea
-import analysis.riesz_rectifiability.foundations.NativeHausdorffGrowth
+import Analysis.RieszRectifiability.Packing.LatticeMassPacking
+import Analysis.RieszRectifiability.Surfaces.PlaneDiskLowerArea
+import Analysis.RieszRectifiability.Foundations.NativeHausdorffGrowth
 
 namespace OAI
 

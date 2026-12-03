@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.OneFiberChart
-import geometry.surface_immersion.geometry.LocalNullImage
+import Geometry.SurfaceImmersion.Atlas.OneFiberChart
+import Geometry.SurfaceImmersion.Geometry.LocalNullImage
 
 namespace OAI
 

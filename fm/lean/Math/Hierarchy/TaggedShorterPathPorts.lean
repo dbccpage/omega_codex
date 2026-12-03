@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseSuccessor
-import hierarchy.ProtocolRAMPurchaseDFS
+import Hierarchy.ProtocolRAMPurchaseSuccessor
+import Hierarchy.ProtocolRAMPurchaseDFS
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

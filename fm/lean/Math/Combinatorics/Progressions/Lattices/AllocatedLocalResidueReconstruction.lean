@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedRefinedWholeReference
+import Combinatorics.Progressions.Estimates.AllocatedRefinedWholeReference
 
 namespace OAI
 

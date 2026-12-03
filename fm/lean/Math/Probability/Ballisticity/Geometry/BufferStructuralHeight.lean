@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferStagePacket
-import probability.ballisticity.walk.BufferNormalizedRows
+import Probability.Ballisticity.Estimates.BufferStagePacket
+import Probability.Ballisticity.Walk.BufferNormalizedRows
 
 namespace OAI
 

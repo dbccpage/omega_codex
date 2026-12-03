@@ -1,9 +1,9 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.MachineCloudPrefix
-import computability.unique_games.machines.MachineCloudRankLemmas
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineLookupLemmas
-import computability.unique_games.machines.MachineRegularOriginalRow
+import Computability.UniqueGames.Machines.MachineCloudPrefix
+import Computability.UniqueGames.Machines.MachineCloudRankLemmas
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineLookupLemmas
+import Computability.UniqueGames.Machines.MachineRegularOriginalRow
 
 namespace OAI
 

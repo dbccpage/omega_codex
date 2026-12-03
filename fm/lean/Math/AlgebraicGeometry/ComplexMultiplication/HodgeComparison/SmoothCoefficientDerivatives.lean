@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoefficientDerivative
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothCoefficientExtension
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoefficientDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothCoefficientExtension
 
 /-! # Smooth Coefficient Derivatives -/
 

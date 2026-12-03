@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.UltrapowerFiniteAbelianization
-import analysis.pure_infiniteness.FiniteUltrapowerSaturation
-import analysis.pure_infiniteness.ExactCompressionRelations
+import Analysis.PureInfiniteness.UltrapowerFiniteAbelianization
+import Analysis.PureInfiniteness.FiniteUltrapowerSaturation
+import Analysis.PureInfiniteness.ExactCompressionRelations
 
 namespace OAI
 

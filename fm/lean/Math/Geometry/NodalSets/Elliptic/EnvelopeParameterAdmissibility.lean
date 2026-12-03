@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CorrugationGainStage
-import geometry.nodal_sets.elliptic.EnvelopeParameterJets
-import geometry.nodal_sets.persistence.LocalAdmissibilityPersistence
+import Geometry.NodalSets.Elliptic.CorrugationGainStage
+import Geometry.NodalSets.Elliptic.EnvelopeParameterJets
+import Geometry.NodalSets.Persistence.LocalAdmissibilityPersistence
 
 namespace OAI
 

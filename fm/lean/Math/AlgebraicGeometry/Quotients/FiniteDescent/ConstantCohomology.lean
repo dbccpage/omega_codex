@@ -1,8 +1,8 @@
-import algebraic_geometry.quotients.finite_descent.FieldHomology
-import algebraic_geometry.quotients.finite_descent.FieldExtension
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldHomology
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldExtension
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Finite
-import algebraic_geometry.quotients.finite_descent.HomologyInjective
+import AlgebraicGeometry.Quotients.FiniteDescent.HomologyInjective
 
 /-! # Constant Cohomology -/
 

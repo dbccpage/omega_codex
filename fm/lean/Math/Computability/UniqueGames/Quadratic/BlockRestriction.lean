@@ -1,5 +1,5 @@
-import computability.unique_games.quadratic.BlockKernelLemmas
-import computability.unique_games.quadratic.GenericSeparationLemmas
+import Computability.UniqueGames.Quadratic.BlockKernelLemmas
+import Computability.UniqueGames.Quadratic.GenericSeparationLemmas
 
 namespace OAI
 

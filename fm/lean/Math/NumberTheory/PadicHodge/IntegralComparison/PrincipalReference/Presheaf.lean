@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.PresheafCover
-import number_theory.padic_hodge.integral_comparison.principal_reference.CoverTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafCover
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.CoverTransfer
 
 /-! # Presheaf -/
 

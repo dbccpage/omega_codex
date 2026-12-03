@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.WeightedArgmaxProgram
-import combinatorics.contingency_tables.machines.FiniteGraphCutProgram
+import Combinatorics.ContingencyTables.Machines.WeightedArgmaxProgram
+import Combinatorics.ContingencyTables.Machines.FiniteGraphCutProgram
 
 namespace OAI
 

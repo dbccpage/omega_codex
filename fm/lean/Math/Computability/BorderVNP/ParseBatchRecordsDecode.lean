@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRecords
+import Computability.BorderVNP.ParseBatchRecords
 
 /-! # Unique decoding of a locally checked preorder certificate -/
 

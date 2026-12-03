@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecificLimits.Normed
-import number_theory.siegel_zeros.estimates.AffineAsymptotics
-import number_theory.siegel_zeros.estimates.LowerBoundTransfer
-import number_theory.siegel_zeros.local_algebra.CanonicalQuotient
+import NumberTheory.SiegelZeros.Estimates.AffineAsymptotics
+import NumberTheory.SiegelZeros.Estimates.LowerBoundTransfer
+import NumberTheory.SiegelZeros.LocalAlgebra.CanonicalQuotient
 
 namespace OAI
 

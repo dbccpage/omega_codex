@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.projective.ConstantFamily
-import algebraic_geometry.formal_geometry.completion.polarization.FamilyBundle
-import algebraic_geometry.formal_geometry.completion.GlobalFrameTriviality
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.ConstantFamily
+import AlgebraicGeometry.FormalGeometry.Completion.Polarization.FamilyBundle
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalFrameTriviality
 
 /-! # Chart -/
 

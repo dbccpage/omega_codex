@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.ProcessCompletion
-import combinatorics.k_median.process.RoundParameters
+import Combinatorics.KMedian.Process.ProcessCompletion
+import Combinatorics.KMedian.Process.RoundParameters
 
 namespace OAI
 

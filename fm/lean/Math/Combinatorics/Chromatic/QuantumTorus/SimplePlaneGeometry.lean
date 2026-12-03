@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.PureCutFactorization
+import Combinatorics.Chromatic.Walls.PureCutFactorization
 
 namespace OAI
 

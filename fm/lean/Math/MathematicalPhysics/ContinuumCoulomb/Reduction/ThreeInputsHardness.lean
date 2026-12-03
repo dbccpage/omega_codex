@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.RemainingInputsHardness
-import mathematical_physics.continuum_coulomb.one_particle.VerticalOscillatorGap
+import MathematicalPhysics.ContinuumCoulomb.Reduction.RemainingInputsHardness
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalOscillatorGap
 
 namespace OAI
 

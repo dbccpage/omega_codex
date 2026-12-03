@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.triangular.ConvertedStructure
-import algebra.auslander_reiten.base_change.ScalarExtensionStructure
+import Algebra.AuslanderReiten.Triangular.ConvertedStructure
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionStructure
 
 namespace OAI
 

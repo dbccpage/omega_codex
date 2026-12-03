@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexLevelLocator
-import computability.vpvnp.PairVertexStagePrefix
-import computability.vpvnp.PairVertexSegmentChain
+import Computability.VPVNP.PairVertexLevelLocator
+import Computability.VPVNP.PairVertexStagePrefix
+import Computability.VPVNP.PairVertexSegmentChain
 
 /-!
 # The refresh role's complete vertex image

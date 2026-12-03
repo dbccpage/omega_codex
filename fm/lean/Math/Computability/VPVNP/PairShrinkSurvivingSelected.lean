@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkSurvivingColumn
-import computability.vpvnp.PairShrinkSurvivingRect
+import Computability.VPVNP.PairShrinkSurvivingColumn
+import Computability.VPVNP.PairShrinkSurvivingRect
 
 /-!
 # Surviving slice pointers on the selected shrinking graph

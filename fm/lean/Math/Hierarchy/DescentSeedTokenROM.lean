@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenMap
-import hierarchy.DescentResetStemHeaderROM
+import Hierarchy.DescentSeedTokenMap
+import Hierarchy.DescentResetStemHeaderROM
 
 namespace OAI
 /-! # The literal dictionary and four row columns for reading seed donor tokens -/

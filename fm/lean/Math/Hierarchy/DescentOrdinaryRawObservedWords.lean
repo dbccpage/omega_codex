@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryRawRankFields
+import Hierarchy.DescentOrdinaryRawRankFields
 
 namespace OAI
 /-! # The six ordinary parent fields retained through either capture -/

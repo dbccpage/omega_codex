@@ -1,4 +1,4 @@
-import computability.scheduling.CutoffSimplification
+import Computability.Scheduling.CutoffSimplification
 
 namespace OAI
 

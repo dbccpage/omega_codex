@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.LiftCountingBound
-import number_theory.ostmann.quadratic_center.PrimeProductSampling
+import NumberTheory.Ostmann.QuadraticCenter.LiftCountingBound
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.soft_channel.Window
+import InformationTheory.SoftChannel.Window
 
 namespace OAI
 

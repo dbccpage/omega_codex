@@ -1,10 +1,10 @@
-import combinatorics.sharp_threshold.BlockAverage
-import combinatorics.sharp_threshold.BlockCounting
-import combinatorics.sharp_threshold.BlockRestrictionSymmetry
-import combinatorics.sharp_threshold.FourierBasis
-import combinatorics.sharp_threshold.Probability
-import combinatorics.sharp_threshold.GraphBlockCapture
-import combinatorics.sharp_threshold.BlockLowDegree
+import Combinatorics.SharpThreshold.BlockAverage
+import Combinatorics.SharpThreshold.BlockCounting
+import Combinatorics.SharpThreshold.BlockRestrictionSymmetry
+import Combinatorics.SharpThreshold.FourierBasis
+import Combinatorics.SharpThreshold.Probability
+import Combinatorics.SharpThreshold.GraphBlockCapture
+import Combinatorics.SharpThreshold.BlockLowDegree
 
 namespace OAI
 

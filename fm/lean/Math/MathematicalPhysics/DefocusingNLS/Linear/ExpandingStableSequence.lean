@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingIdentifiedCompactness
-import mathematical_physics.defocusing_nls.linear.ExpandingStableLimitEnergy
-import mathematical_physics.defocusing_nls.linear.WeakLinearCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingIdentifiedCompactness
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStableLimitEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.WeakLinearCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.Publish
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.Recovery.Publish
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 /-! Publish a high logical caller vector through the final ordinary RAM output ABI.
 The raw length is counted from its odd address encoding without converting field data. -/

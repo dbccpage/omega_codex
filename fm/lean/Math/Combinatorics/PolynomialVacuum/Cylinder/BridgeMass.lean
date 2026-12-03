@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.BridgeRenewal
+import Combinatorics.PolynomialVacuum.Cylinder.BridgeRenewal
 
 namespace OAI
 

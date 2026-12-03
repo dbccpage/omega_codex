@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.AssignmentExpectations
-import number_theory.ostmann.construction.AssignmentRestoration
+import NumberTheory.Ostmann.Construction.AssignmentExpectations
+import NumberTheory.Ostmann.Construction.AssignmentRestoration
 
 namespace OAI
 

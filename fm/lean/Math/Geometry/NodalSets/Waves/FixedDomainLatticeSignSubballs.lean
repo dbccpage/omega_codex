@@ -1,7 +1,7 @@
-import geometry.nodal_sets.waves.FixedDomainLatticeGradientExpectation
-import geometry.nodal_sets.waves.FixedDomainLatticeSignMargin
-import geometry.nodal_sets.waves.LatticeSignSubballs
-import geometry.nodal_sets.waves.SignSubballProbability
+import Geometry.NodalSets.Waves.FixedDomainLatticeGradientExpectation
+import Geometry.NodalSets.Waves.FixedDomainLatticeSignMargin
+import Geometry.NodalSets.Waves.LatticeSignSubballs
+import Geometry.NodalSets.Waves.SignSubballProbability
 
 namespace OAI
 

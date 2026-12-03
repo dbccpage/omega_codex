@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.histories.TriangularCommonHistory
-import combinatorics.chromatic.walls.GraphTriangularEmbedding
-import combinatorics.chromatic.quantum_torus.GraphSquarefreeKernel
-import combinatorics.chromatic.walls.ElementaryMatrixDuality
+import Combinatorics.Chromatic.Histories.TriangularCommonHistory
+import Combinatorics.Chromatic.Walls.GraphTriangularEmbedding
+import Combinatorics.Chromatic.QuantumTorus.GraphSquarefreeKernel
+import Combinatorics.Chromatic.Walls.ElementaryMatrixDuality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSupportedSubdivision
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalPauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSupportedSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalPauli
 
 namespace OAI
 

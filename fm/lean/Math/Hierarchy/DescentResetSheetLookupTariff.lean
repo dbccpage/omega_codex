@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalResetCandidateReturn
-import hierarchy.DescentResetRankedInvoice
-import hierarchy.DescentPackedMatchedAll
-import hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentPhysicalResetCandidateReturn
+import Hierarchy.DescentResetRankedInvoice
+import Hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentPackedColumnHardware
 
 namespace OAI
 /-! Word and instruction costs of the authentic two candidate sheets, signed rank return, and node archive. -/

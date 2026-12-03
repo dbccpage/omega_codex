@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.TaggedGrowthLayerRanks
-import set_theory.partition_principle.transfinite.GroundSerializedChronologyTimeEquality
+import SetTheory.PartitionPrinciple.Geometry.TaggedGrowthLayerRanks
+import SetTheory.PartitionPrinciple.Transfinite.GroundSerializedChronologyTimeEquality
 
 namespace OAI
 

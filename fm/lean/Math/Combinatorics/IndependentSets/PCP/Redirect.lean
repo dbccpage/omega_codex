@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineDrainMany
-import combinatorics.independent_sets.machines.FinalCNFRowPlan
+import Combinatorics.IndependentSets.Machines.MachineDrainMany
+import Combinatorics.IndependentSets.Machines.FinalCNFRowPlan
 
 namespace OAI
 

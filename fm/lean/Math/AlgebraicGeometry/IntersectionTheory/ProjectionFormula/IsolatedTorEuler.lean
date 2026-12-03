@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
-import algebraic_geometry.intersection_theory.projection_formula.tor.FiniteLength
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.FiniteLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
 
 /-! # Isolated Tor Euler -/
 

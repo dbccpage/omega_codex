@@ -1,4 +1,4 @@
-import analysis.pde.green.RegularBoundary
+import Analysis.PDE.Green.RegularBoundary
 
 /-! A small value on a regular level set extends with an error linear in the
 defining function. The constants come from the actual inverse function theorem. -/

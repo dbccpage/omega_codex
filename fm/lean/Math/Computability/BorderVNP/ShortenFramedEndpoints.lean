@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenFramedPlacement
-import computability.border_vnp.ShortenCanonicalPlacement
+import Computability.BorderVNP.ShortenFramedPlacement
+import Computability.BorderVNP.ShortenCanonicalPlacement
 
 /-!
 # Signed slots and true quotient lengths for sampled packs

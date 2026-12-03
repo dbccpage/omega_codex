@@ -1,4 +1,4 @@
-import probability.localization.History
+import Probability.Localization.History
 
 namespace OAI
 

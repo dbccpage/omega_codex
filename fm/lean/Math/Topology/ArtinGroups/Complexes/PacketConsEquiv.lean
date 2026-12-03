@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.quivers.PacketIndex
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Quivers.PacketIndex
 
 namespace OAI
 

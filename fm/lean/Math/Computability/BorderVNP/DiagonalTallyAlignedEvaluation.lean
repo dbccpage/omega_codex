@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyAlign
+import Computability.BorderVNP.DiagonalTallyAlign
 
 /-! # Complete fixed-address evaluation on the actual sparse operand count -/
 

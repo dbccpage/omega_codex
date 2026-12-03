@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.LocalAdaptedFrame
+import Geometry.NodalSets.Charts.LocalAdaptedFrame
 
 namespace OAI
 

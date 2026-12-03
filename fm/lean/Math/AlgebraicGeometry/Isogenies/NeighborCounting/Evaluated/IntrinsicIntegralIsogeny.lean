@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PELSourceIso
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ReductionSpecification
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.GenericAction
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PELSourceIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ReductionSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.GenericAction
 
 /-! # Intrinsic Integral Isogeny -/
 

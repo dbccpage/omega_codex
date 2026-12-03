@@ -1,6 +1,6 @@
-import probability.gamma_passage.ConnectorContact
-import probability.gamma_passage.ConnectorEvents
-import probability.gamma_passage.RareFastEvents
+import Probability.GammaPassage.ConnectorContact
+import Probability.GammaPassage.ConnectorEvents
+import Probability.GammaPassage.RareFastEvents
 
 namespace OAI
 

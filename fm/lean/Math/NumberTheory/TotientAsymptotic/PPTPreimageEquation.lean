@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTPreimageSplit
-import number_theory.totient_asymptotic.PPTComparisonBridge
-import number_theory.totient_asymptotic.PPTCoordinateAlignment
+import NumberTheory.TotientAsymptotic.PPTPreimageSplit
+import NumberTheory.TotientAsymptotic.PPTComparisonBridge
+import NumberTheory.TotientAsymptotic.PPTCoordinateAlignment
 
 namespace OAI
 

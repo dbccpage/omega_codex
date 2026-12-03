@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.RestrictedNerve
-import group_theory.simple_amenable.simplicial.IntervalFunctor
+import GroupTheory.SimpleAmenable.Simplicial.RestrictedNerve
+import GroupTheory.SimpleAmenable.Simplicial.IntervalFunctor
 
 namespace OAI
 

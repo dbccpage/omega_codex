@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.FrankWolfeDenominator
+import Optimization.LinearProgramming.Geometry.FrankWolfeDenominator
 
 namespace OAI
 namespace Optimization

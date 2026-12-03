@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.ConsecutiveMinimumSequence
-import probability.invariant_ising.magnetic.RestrictedPriorPressure
-import probability.invariant_ising.cavity.CavityOrientedFamily
+import Probability.InvariantIsing.Cavity.ConsecutiveMinimumSequence
+import Probability.InvariantIsing.Magnetic.RestrictedPriorPressure
+import Probability.InvariantIsing.Cavity.CavityOrientedFamily
 
 namespace OAI
 

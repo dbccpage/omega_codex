@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.ImaginaryExponential2
-import measure_theory.falconer_completion.fourier.QuadraticKernel2
+import MeasureTheory.FalconerCompletion.Angular.ImaginaryExponential2
+import MeasureTheory.FalconerCompletion.Fourier.QuadraticKernel2
 
 namespace OAI
 

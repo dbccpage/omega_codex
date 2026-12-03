@@ -1,8 +1,8 @@
-import topology.artin_groups.parabolic_intersections.PointedResidueZeroLower
-import topology.artin_groups.parabolic_intersections.PointedStrictResidue
-import topology.artin_groups.parabolic_intersections.PointedResidueHeightZero
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueZeroLower
+import Topology.ArtinGroups.ParabolicIntersections.PointedStrictResidue
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueHeightZero
 import Mathlib
-import topology.artin_groups.harmonic.ResidueZeroLowerIso
+import Topology.ArtinGroups.Harmonic.ResidueZeroLowerIso
 
 namespace OAI
 

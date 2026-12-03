@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.TargetBaseChangeIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.OpenPullbackIsomorphismTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.TargetBaseChangeIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.OpenPullbackIsomorphismTransport
 
 /-! # Target Restriction Isomorphism -/
 

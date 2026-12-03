@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealCartanQuotient
+import GroupTheory.PolycyclicRecognition.Geometry.RealCartanQuotient
 
 namespace OAI
 

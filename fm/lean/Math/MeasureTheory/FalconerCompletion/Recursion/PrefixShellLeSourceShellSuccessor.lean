@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.fourier.DistanceSincSpectralIdentity
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.recursion.PrefixDescriptors
-import measure_theory.falconer_completion.shells.PrefixShell
-import measure_theory.falconer_completion.shells.WeightedMaskTransform
+import MeasureTheory.Falconer.Fourier.DistanceSincSpectralIdentity
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Recursion.PrefixDescriptors
+import MeasureTheory.FalconerCompletion.Shells.PrefixShell
+import MeasureTheory.FalconerCompletion.Shells.WeightedMaskTransform
 
 namespace OAI
 

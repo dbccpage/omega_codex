@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledActiveCharacters
-import number_theory.ostmann.construction.ConstituentInvariantCharacter
+import NumberTheory.Ostmann.Construction.ScheduledActiveCharacters
+import NumberTheory.Ostmann.Construction.ConstituentInvariantCharacter
 
 namespace OAI
 

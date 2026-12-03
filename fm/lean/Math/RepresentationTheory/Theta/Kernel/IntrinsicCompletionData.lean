@@ -1,7 +1,7 @@
-import representation_theory.theta.kernel.IntrinsicLagrangianFixedLevel
-import representation_theory.theta.kernel.IntrinsicDeterminantFactorization
-import representation_theory.theta.kernel.IntrinsicPrerequisites
-import representation_theory.theta.kernel.IntrinsicOne
+import RepresentationTheory.Theta.Kernel.IntrinsicLagrangianFixedLevel
+import RepresentationTheory.Theta.Kernel.IntrinsicDeterminantFactorization
+import RepresentationTheory.Theta.Kernel.IntrinsicPrerequisites
+import RepresentationTheory.Theta.Kernel.IntrinsicOne
 
 /-! # Intrinsic Completion Data -/
 

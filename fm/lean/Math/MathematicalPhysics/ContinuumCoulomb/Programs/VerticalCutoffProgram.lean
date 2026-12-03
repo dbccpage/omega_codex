@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.SmoothTransitionProgram
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedWellField
+import MathematicalPhysics.ContinuumCoulomb.Programs.SmoothTransitionProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedWellField
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.UnitaryFiniteSpectrum
+import Analysis.FreeWords.UnitaryFiniteSpectrum
 
 namespace OAI
 

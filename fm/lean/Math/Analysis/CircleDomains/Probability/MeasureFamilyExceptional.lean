@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasureFamilyModulusBasic
+import Analysis.CircleDomains.Probability.MeasureFamilyModulusBasic
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 
 namespace OAI

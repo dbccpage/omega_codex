@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedDonorVisit
-import hierarchy.DescentPrivateCalendarAny
+import Hierarchy.DescentIssuedDonorVisit
+import Hierarchy.DescentPrivateCalendarAny
 
 namespace OAI
 /-! # The same allocated ordinary donor instructions terminate on every input -/

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkSiteArguments
-import computability.multitape_weak_eth.SiteCheck
+import Computability.MultitapeWeakETH.ShrinkSiteArguments
+import Computability.MultitapeWeakETH.SiteCheck
 
 /-! # Acceptance and labels of the ordered list of resident map results -/
 

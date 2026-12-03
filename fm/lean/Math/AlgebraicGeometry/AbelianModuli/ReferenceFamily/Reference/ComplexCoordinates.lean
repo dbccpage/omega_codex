@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.Datum
-import algebraic_geometry.abelian_moduli.reference_family.RankThreeEmbeddingCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RankThreeEmbeddingCoordinates
 
 /-! # Complex Coordinates -/
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.stable.RawSourceStable
+import Algebra.AuslanderReiten.Stable.RawSourceStable
 
 namespace OAI
 

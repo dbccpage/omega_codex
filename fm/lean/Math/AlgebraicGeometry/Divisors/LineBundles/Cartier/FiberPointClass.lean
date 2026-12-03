@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.CycleChow
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleChow
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
 
 /-! # Fiber Point Class -/
 

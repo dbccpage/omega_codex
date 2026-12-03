@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.PathDerivatives
+import Geometry.KahlerSplitting.PathDerivatives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.OutwardCanonicalRows
-import probability.ballisticity.walk.ProfileGrowth
+import Probability.Ballisticity.Walk.OutwardCanonicalRows
+import Probability.Ballisticity.Walk.ProfileGrowth
 
 namespace OAI
 

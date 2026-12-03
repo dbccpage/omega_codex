@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianIBP
+import Analysis.FreeEntropy.GaussianIBP
 
 namespace OAI
 

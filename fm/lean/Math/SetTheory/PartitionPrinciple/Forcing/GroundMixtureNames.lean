@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundHartogs
-import set_theory.partition_principle.geometry.GroundUnionInterpretation
+import SetTheory.PartitionPrinciple.Geometry.GroundHartogs
+import SetTheory.PartitionPrinciple.Geometry.GroundUnionInterpretation
 
 namespace OAI
 

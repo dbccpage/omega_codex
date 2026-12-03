@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.support.ActiveChambers
-import geometry.borsuk.sphere_geometry.TraceSphere
-import geometry.borsuk.matrix_geometry.MatrixFibre
+import Geometry.Borsuk.Support.ActiveChambers
+import Geometry.Borsuk.SphereGeometry.TraceSphere
+import Geometry.Borsuk.MatrixGeometry.MatrixFibre
 
 namespace OAI
 

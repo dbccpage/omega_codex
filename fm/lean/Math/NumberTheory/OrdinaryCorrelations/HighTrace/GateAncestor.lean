@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.MemTakeIndex
-import number_theory.ordinary_correlations.high_trace.BelowChain
-import number_theory.ordinary_correlations.high_trace.DisjointIntervals
-import number_theory.ordinary_correlations.high_trace.IntervalOverlap
+import NumberTheory.OrdinaryCorrelations.HighTrace.MemTakeIndex
+import NumberTheory.OrdinaryCorrelations.HighTrace.BelowChain
+import NumberTheory.OrdinaryCorrelations.HighTrace.DisjointIntervals
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntervalOverlap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.ProjectionFieldReduction
+import Analysis.KadisonSimilarity.Representation.ProjectionFieldReduction
 
 namespace OAI
 

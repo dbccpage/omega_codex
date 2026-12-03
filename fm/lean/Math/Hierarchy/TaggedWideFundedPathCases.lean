@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedPathCutRows
-import hierarchy.WidthSignedPathCertificate
+import Hierarchy.TaggedWideFundedPathCutRows
+import Hierarchy.WidthSignedPathCertificate
 
 namespace OAI
 /-! # Dependent transport from the signed native report on a complete path -/

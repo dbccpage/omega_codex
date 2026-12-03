@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneFluid
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarComparison
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneFluid
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarComparison
 
 namespace OAI
 

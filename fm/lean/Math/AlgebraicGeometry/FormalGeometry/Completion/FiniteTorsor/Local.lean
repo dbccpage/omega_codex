@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.ConstantScheme
-import algebraic_geometry.formal_geometry.completion.finite_torsor.Trivialization
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.ConstantScheme
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.Trivialization
 
 /-! # Local -/
 

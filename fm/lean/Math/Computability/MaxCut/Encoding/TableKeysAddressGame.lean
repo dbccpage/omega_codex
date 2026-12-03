@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.ActualAdviceUpper
-import computability.max_cut.games.CanonicalAddress
+import Computability.MaxCut.Encoding.ActualAdviceUpper
+import Computability.MaxCut.Games.CanonicalAddress
 
 namespace OAI
 

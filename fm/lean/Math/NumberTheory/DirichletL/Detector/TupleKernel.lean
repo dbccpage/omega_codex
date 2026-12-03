@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.TupleRows
+import NumberTheory.DirichletL.Detector.TupleRows
 
 namespace OAI
 

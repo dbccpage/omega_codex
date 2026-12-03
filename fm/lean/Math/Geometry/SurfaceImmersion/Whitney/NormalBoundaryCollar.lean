@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PreferredNormalFromCover
+import Geometry.SurfaceImmersion.Geometry.PreferredNormalFromCover
 
 namespace OAI
 

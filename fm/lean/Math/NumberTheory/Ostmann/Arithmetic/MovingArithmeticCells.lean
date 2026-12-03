@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSupportWeight
-import number_theory.ostmann.arithmetic.RootCellPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSupportWeight
+import NumberTheory.Ostmann.Arithmetic.RootCellPrimeComparison
 
 namespace OAI
 

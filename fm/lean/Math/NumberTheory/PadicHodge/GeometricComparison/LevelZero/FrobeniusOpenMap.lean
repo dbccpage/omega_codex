@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.CrystallineFrobenius
-import number_theory.padic_hodge.integral_comparison.incoming.SectionFunctorMap
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionComplex
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.CrystallineFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SectionFunctorMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionComplex
 
 /-! # Frobenius Open Map -/
 

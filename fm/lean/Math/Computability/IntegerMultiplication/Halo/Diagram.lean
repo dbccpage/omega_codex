@@ -1,5 +1,5 @@
-import computability.integer_multiplication.halo.Minor
-import computability.integer_multiplication.adic.Arrange
+import Computability.IntegerMultiplication.Halo.Minor
+import Computability.IntegerMultiplication.Adic.Arrange
 
 namespace OAI
 namespace Computability

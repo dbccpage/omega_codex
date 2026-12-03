@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularSectionProfiles
-import geometry.surface_immersion.primitive.PhaseLeadingProfileStability
+import Geometry.SurfaceImmersion.Primitive.CircularSectionProfiles
+import Geometry.SurfaceImmersion.Primitive.PhaseLeadingProfileStability
 
 namespace OAI
 

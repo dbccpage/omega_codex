@@ -1,5 +1,5 @@
-import geometry.rcd.metric.InwardDistance
-import analysis.rcd_heat.SobolevTestPlan
+import Geometry.RCD.Metric.InwardDistance
+import Analysis.RCDHeat.SobolevTestPlan
 
 namespace OAI
 

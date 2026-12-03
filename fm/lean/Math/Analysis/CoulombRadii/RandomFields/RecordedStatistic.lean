@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationMatching
+import Analysis.CoulombRadii.RandomFields.ObservationMatching
 
 namespace OAI
 

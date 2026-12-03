@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualGlobalP
-import analysis.affine_bernstein.ActualGlobalD
+import Analysis.AffineBernstein.ActualGlobalP
+import Analysis.AffineBernstein.ActualGlobalD
 
 namespace OAI
 

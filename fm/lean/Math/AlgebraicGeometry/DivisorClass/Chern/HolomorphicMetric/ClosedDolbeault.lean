@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ClosedOperatorCoordinates
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Equivalence
-import algebraic_geometry.divisor_class.chern.holomorphic.ClosedDolbeaultOperator
+import AlgebraicGeometry.DivisorClass.Chern.ClosedOperatorCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Equivalence
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ClosedDolbeaultOperator
 
 /-! # Closed Dolbeault -/
 

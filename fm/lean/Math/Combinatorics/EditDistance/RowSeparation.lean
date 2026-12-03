@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.RowAlignment
+import Combinatorics.EditDistance.RowAlignment
 
 namespace OAI
 

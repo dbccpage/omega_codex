@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.CanonicalBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StructureSheafBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.BaseChangeComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OpenRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.CanonicalBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StructureSheafBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.BaseChangeComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OpenRestriction
 
 /-! # Base Change Affine Restriction -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.TotalCoordinates
-import number_theory.padic_hodge.integral_comparison.module.CochainClasses
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClasses
 
 /-! # Total Filtration -/
 

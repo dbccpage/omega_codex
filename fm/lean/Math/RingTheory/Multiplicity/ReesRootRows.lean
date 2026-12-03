@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.CechCartierRange
-import ring_theory.multiplicity.IdealFilteredRows
-import ring_theory.multiplicity.ReesRootNilpotence
+import RingTheory.Multiplicity.CechCartierRange
+import RingTheory.Multiplicity.IdealFilteredRows
+import RingTheory.Multiplicity.ReesRootNilpotence
 
 namespace OAI
 

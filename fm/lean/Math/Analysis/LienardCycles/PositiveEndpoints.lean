@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveArcs
+import Analysis.LienardCycles.PositiveArcs
 
 namespace OAI
 

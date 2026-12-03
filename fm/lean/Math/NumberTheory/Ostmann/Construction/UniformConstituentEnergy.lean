@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentScheduledEnergy
+import NumberTheory.Ostmann.Construction.ConstituentScheduledEnergy
 
 namespace OAI
 

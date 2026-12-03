@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Naturality
-import algebraic_geometry.abelian_moduli.reference_family.ExponentialEdgesIs
-import algebraic_geometry.hodge_conjecture.degree_two.LoopEvaluationEq
-import algebraic_geometry.abelian_variety.InvariantClosed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Naturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ExponentialEdgesIs
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LoopEvaluationEq
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
 
 /-! # Complex Periods -/
 

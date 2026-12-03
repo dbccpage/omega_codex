@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.ClosedPoints
-import algebraic_geometry.albanese.construction.Smooth
-import geometry.complex_torus.riemann_projectivity.Fin
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
+import AlgebraicGeometry.Albanese.Construction.Smooth
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
 
 /-! # Group From -/
 

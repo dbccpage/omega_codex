@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.FiniteScheme
-import algebraic_geometry.seshadri.geometry.CurveFinite
+import AlgebraicGeometry.Seshadri.Geometry.FiniteScheme
+import AlgebraicGeometry.Seshadri.Geometry.CurveFinite
 
 namespace OAI
 

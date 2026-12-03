@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Degree
+import Geometry.Convex.GeneralMahler.Budget.Degree
 
 namespace OAI
 /-! Budgets on remainder by Hermite degree. -/

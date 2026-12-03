@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSizedIssuedDecoder
+import Computability.BorderVNP.DiagonalSizedIssuedDecoder
 
 /-! # The original report roster for an issued decoder -/
 

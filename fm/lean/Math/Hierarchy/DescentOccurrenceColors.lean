@@ -1,5 +1,5 @@
-import hierarchy.DescentThinPacks
-import hierarchy.DescentPackingColors
+import Hierarchy.DescentThinPacks
+import Hierarchy.DescentPackingColors
 
 namespace OAI
 /-! # Walsh slabs for the actual ordered stream of old vertex occurrences -/

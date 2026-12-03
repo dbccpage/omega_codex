@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.algebraic.Holomorphic
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Holomorphic
 import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-! # Regular Sections -/

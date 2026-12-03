@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.TensorEvaluatedTop
-import algebra.auslander_reiten.fibers.ConcreteFiberComponentMaps
+import Algebra.AuslanderReiten.Evaluation.TensorEvaluatedTop
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberComponentMaps
 
 namespace OAI
 

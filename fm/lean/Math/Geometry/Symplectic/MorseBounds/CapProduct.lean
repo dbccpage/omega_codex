@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.SphereSmooth
+import Geometry.Symplectic.MorseBounds.SphereSmooth
 
 namespace OAI
 

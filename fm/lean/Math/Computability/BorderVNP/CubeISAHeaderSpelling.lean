@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAHeaderOffsets
-import computability.border_vnp.CubeISASelectorRead
-import computability.border_vnp.TransmissionHeaderFields
+import Computability.BorderVNP.CubeISAHeaderOffsets
+import Computability.BorderVNP.CubeISASelectorRead
+import Computability.BorderVNP.TransmissionHeaderFields
 
 /-! # The compact physical spelling of the cube declaration
 

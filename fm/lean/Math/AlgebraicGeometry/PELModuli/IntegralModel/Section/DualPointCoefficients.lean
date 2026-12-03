@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.RelativeLifts
-import algebraic_geometry.pel_moduli.integral_model.DualNumberReduction
-import algebraic_geometry.hilbert_scheme.presentations.PointCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.RelativeLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.DualNumberReduction
+import AlgebraicGeometry.HilbertScheme.Presentations.PointCoefficients
 
 /-! # Dual Point Coefficients -/
 

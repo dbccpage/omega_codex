@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.EquationWitness
-import optimization.linear_programming.recovery.ConstraintBases
-import optimization.linear_programming.elimination.Augmented
+import Optimization.LinearProgramming.Recovery.EquationWitness
+import Optimization.LinearProgramming.Recovery.ConstraintBases
+import Optimization.LinearProgramming.Elimination.Augmented
 
 /-! The marked system, its right-hand side, and the row-major augmented tableau over a field. -/
 

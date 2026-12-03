@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.SchwartzTests
-import algebraic_geometry.divisor_class.chern.holomorphic.Gradient
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.SchwartzTests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Gradient
 
 /-! # Bochner Functional -/
 

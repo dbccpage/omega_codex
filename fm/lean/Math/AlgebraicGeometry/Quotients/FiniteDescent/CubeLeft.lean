@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductBase
-import algebraic_geometry.quotients.finite_descent.ProductMap
-import algebraic_geometry.quotients.finite_descent.FlatBase
-import algebraic_geometry.quotients.finite_descent.Picard
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductBase
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductMap
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatBase
+import AlgebraicGeometry.Quotients.FiniteDescent.Picard
 
 /-! # Cube Left -/
 

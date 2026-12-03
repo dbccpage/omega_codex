@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientSmooth
-import geometry.nodal_sets.coefficients.RoundCoefficientJets
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientSmooth
+import Geometry.NodalSets.Coefficients.RoundCoefficientJets
 
 namespace OAI
 

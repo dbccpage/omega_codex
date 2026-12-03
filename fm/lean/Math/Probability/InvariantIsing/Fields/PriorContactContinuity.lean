@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorSiteModulus
-import probability.invariant_ising.fields.PriorTemperatureModulus
-import probability.invariant_ising.arrays.TensorContactRegion
+import Probability.InvariantIsing.Fields.PriorSiteModulus
+import Probability.InvariantIsing.Fields.PriorTemperatureModulus
+import Probability.InvariantIsing.Arrays.TensorContactRegion
 
 namespace OAI
 

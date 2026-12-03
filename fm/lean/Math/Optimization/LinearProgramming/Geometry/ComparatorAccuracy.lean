@@ -1,7 +1,7 @@
-import optimization.linear_programming.oracle_spec.Companion
-import optimization.linear_programming.geometry.Admissible
-import optimization.linear_programming.geometry.LabelBasis
-import optimization.linear_programming.geometry.BorderWire
+import Optimization.LinearProgramming.OracleSpec.Companion
+import Optimization.LinearProgramming.Geometry.Admissible
+import Optimization.LinearProgramming.Geometry.LabelBasis
+import Optimization.LinearProgramming.Geometry.BorderWire
 
 /-! Transport the sealed, finitely supported four-term comparison to the
 dense finite-index form used by the geometric estimates. -/

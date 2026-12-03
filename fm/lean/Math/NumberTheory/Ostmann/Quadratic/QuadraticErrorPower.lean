@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSecondBlockError
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondBlockError
 
 namespace OAI
 

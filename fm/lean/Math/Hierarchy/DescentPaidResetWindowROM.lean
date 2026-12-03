@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResetWindow
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPaidResetWindow
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Physically reading the reset charges from the posted short stencil and prior census -/

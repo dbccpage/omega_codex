@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ScalarEndpointLatePrimeCommonSide
-import combinatorics.progressions.polynomial.ScalarNestedSourceDegreeGlobalization
+import Combinatorics.Progressions.Lattices.ScalarEndpointLatePrimeCommonSide
+import Combinatorics.Progressions.Polynomial.ScalarNestedSourceDegreeGlobalization
 
 namespace OAI
 

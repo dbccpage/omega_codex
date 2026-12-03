@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.SourceQuestionPhysicalHigh
-import computability.perfect_completeness.decoding.SourceQuestionCollisionTransportLemmas
-import computability.perfect_completeness.decoding.SourceQuestionPhysicalCollision
+import Computability.PerfectCompleteness.Construction.SourceQuestionPhysicalHigh
+import Computability.PerfectCompleteness.Decoding.SourceQuestionCollisionTransportLemmas
+import Computability.PerfectCompleteness.Decoding.SourceQuestionPhysicalCollision
 
 namespace OAI
 

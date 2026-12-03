@@ -1,5 +1,5 @@
-import probability.matroid_prophet.residual.Global
-import probability.matroid_prophet.GroupSafety
+import Probability.MatroidProphet.Residual.Global
+import Probability.MatroidProphet.GroupSafety
 
 namespace OAI
 

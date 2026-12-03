@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.binary.BinaryRepresentativeKernel
-import combinatorics.edit_approximation.binary.BinaryMedianKernel
-import combinatorics.edit_approximation.binary.BinaryGridWork
-import combinatorics.edit_approximation.binary.BinaryActualBandOptimizer
-import combinatorics.edit_approximation.geometry.UnskippedBands
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeKernel
+import Combinatorics.EditApproximation.Binary.BinaryMedianKernel
+import Combinatorics.EditApproximation.Binary.BinaryGridWork
+import Combinatorics.EditApproximation.Binary.BinaryActualBandOptimizer
+import Combinatorics.EditApproximation.Geometry.UnskippedBands
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

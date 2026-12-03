@@ -1,6 +1,6 @@
-import probability.free_ising.critical.NormalizedEnergy
-import probability.free_ising.estimates.NormalizedPositiveWindowRow
-import probability.free_ising.trees.RowEnergyCutoff
+import Probability.FreeIsing.Critical.NormalizedEnergy
+import Probability.FreeIsing.Estimates.NormalizedPositiveWindowRow
+import Probability.FreeIsing.Trees.RowEnergyCutoff
 
 namespace OAI
 

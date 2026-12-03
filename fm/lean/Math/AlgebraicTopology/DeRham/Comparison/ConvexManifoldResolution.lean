@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.ConvexResolution
-import analysis.differential_forms.manifold.LocalNormedFormEquivalence
-import analysis.differential_forms.manifold.OpenDeRham
-import analysis.differential_forms.manifold.LocallyConstant
+import AlgebraicTopology.DeRham.Comparison.ConvexResolution
+import Analysis.DifferentialForms.Manifold.LocalNormedFormEquivalence
+import Analysis.DifferentialForms.Manifold.OpenDeRham
+import Analysis.DifferentialForms.Manifold.LocallyConstant
 
 /-! # Convex Manifold Resolution -/
 

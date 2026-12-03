@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.GOESparse
-import probability.sk_gap.matrix.TanhMatrixBounds
+import Probability.SKGap.Matrix.GOESparse
+import Probability.SKGap.Matrix.TanhMatrixBounds
 
 namespace OAI
 

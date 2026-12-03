@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombTargetRange
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombTargetRange
 
 namespace OAI
 

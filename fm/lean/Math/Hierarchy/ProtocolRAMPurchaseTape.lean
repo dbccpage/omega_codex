@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPurchaseOwners
-import hierarchy.ProtocolRAMPurchaseWalkCost
-import hierarchy.ProtocolRAMPurchaseGateColumns
-import hierarchy.ProtocolRAMPurchasePadding
+import Hierarchy.ProtocolRAMPurchaseOwners
+import Hierarchy.ProtocolRAMPurchaseWalkCost
+import Hierarchy.ProtocolRAMPurchaseGateColumns
+import Hierarchy.ProtocolRAMPurchasePadding
 
 namespace OAI
 /-! # The sampler purchase tape from live CT rows

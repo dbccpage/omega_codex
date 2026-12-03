@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.QuotientConstantForms
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothPeriodMap
-import analysis.differential_forms.manifold.ManifoldDeRhamPullback
-import analysis.differential_forms.manifold.ClosedPullback
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.QuotientConstantForms
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothPeriodMap
+import Analysis.DifferentialForms.Manifold.ManifoldDeRhamPullback
+import Analysis.DifferentialForms.Manifold.ClosedPullback
 
 /-! # Period Map -/
 

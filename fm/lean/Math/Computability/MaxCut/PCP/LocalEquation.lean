@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.Occurrences
+import Computability.MaxCut.PCP.Occurrences
 
 namespace OAI
 

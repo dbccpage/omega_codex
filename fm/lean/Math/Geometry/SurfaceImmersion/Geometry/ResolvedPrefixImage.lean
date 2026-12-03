@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CornerBridgeEmbedding
+import Geometry.SurfaceImmersion.Whitney.CornerBridgeEmbedding
 
 namespace OAI
 

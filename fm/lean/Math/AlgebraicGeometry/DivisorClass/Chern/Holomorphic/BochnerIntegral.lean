@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerFunctional
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerTestDensity
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerFunctional
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerTestDensity
 
 /-! # Bochner Integral -/
 

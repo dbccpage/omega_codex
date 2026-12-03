@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.SmallCirclePositiveCycle
-import algebraic_geometry.divisor_class.chern.CircleOverlapLabels
-import algebraic_geometry.divisor_class.chern.CircleCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.SmallCirclePositiveCycle
+import AlgebraicGeometry.DivisorClass.Chern.CircleOverlapLabels
+import AlgebraicGeometry.DivisorClass.Chern.CircleCoordinates
 
 /-! # Circle Orientation Coefficient -/
 

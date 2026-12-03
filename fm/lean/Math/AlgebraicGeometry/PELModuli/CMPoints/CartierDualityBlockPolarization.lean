@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.BlockPolarization
-import algebraic_geometry.pel_moduli.cm_points.CartierCharacterDuality
+import AlgebraicGeometry.PELModuli.CMPoints.BlockPolarization
+import AlgebraicGeometry.PELModuli.CMPoints.CartierCharacterDuality
 
 /-! # Cartier Duality Block Polarization -/
 

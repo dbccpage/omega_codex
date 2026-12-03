@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.CascadeSeedPath
+import Probability.InvariantIsing.Fields.CascadeSeedPath
 
 namespace OAI
 

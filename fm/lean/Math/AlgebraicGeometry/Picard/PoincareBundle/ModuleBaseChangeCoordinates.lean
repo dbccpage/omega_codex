@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ModuleBaseChangeFunctor
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleBaseChangeFunctor
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Module Base Change Coordinates -/

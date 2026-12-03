@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeMachine
-import computability.quantum_factoring.CompletionPredicateCircuit
-import computability.quantum_factoring.RetainedListFilter
+import Computability.QuantumFactoring.PhysicalTreeMachine
+import Computability.QuantumFactoring.CompletionPredicateCircuit
+import Computability.QuantumFactoring.RetainedListFilter
 
 namespace OAI
 

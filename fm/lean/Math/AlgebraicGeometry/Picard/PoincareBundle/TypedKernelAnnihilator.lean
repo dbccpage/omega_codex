@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicRankAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicRankAnnihilation
 
 /-! # Typed Kernel Annihilator -/
 

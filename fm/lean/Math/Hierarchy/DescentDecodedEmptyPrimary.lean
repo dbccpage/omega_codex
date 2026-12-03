@@ -1,4 +1,4 @@
-import hierarchy.DescentRetainedMovedRange
+import Hierarchy.DescentRetainedMovedRange
 
 namespace OAI
 /-! # An absent primary scalar has zero native range digits -/

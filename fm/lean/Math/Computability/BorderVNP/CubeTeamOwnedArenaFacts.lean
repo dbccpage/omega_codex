@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedPhysicalSetup
-import computability.border_vnp.CubeScatterArenaAllocation
-import computability.border_vnp.CubeISALocalRowArena
+import Computability.BorderVNP.CubeTeamOwnedPhysicalSetup
+import Computability.BorderVNP.CubeScatterArenaAllocation
+import Computability.BorderVNP.CubeISALocalRowArena
 import Mathlib.Data.Nat.Choose.Bounds
 
 /-! # Row directory, table, and pointer bounds for an actual evaluation arena -/

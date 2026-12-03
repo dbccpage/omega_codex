@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefreshActualStep
-import computability.vpvnp.ShrinkPayload
+import Computability.VPVNP.DegreeRefreshActualStep
+import Computability.VPVNP.ShrinkPayload
 
 /-!
 # Reading a surviving motif word at its two packed sites

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPair
-import number_theory.dirichlet_l.moments.ExceptionalAsymmetricSource
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPair
+import NumberTheory.DirichletL.Moments.ExceptionalAsymmetricSource
 
 namespace OAI
 noncomputable section

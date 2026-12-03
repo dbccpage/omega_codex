@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MultiplicationNewtonStep
-import analysis.kadison_kastler.CompleteLinearOperations
+import Analysis.KadisonKastler.MultiplicationNewtonStep
+import Analysis.KadisonKastler.CompleteLinearOperations
 
 namespace OAI
 

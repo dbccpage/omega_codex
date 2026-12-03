@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.NashCellIntrinsicRank
-import analysis.symmetric_domains.SemialgebraicBoundaryFiniteNash
-import analysis.symmetric_domains.CenteredChartGerms
-import analysis.symmetric_domains.Centered
+import Analysis.SymmetricDomains.NashCellIntrinsicRank
+import Analysis.SymmetricDomains.SemialgebraicBoundaryFiniteNash
+import Analysis.SymmetricDomains.CenteredChartGerms
+import Analysis.SymmetricDomains.Centered
 
 namespace OAI
 

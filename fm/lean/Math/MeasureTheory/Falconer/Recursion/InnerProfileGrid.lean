@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileEndpointStability
+import MeasureTheory.Falconer.Recursion.ProfileEndpointStability
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

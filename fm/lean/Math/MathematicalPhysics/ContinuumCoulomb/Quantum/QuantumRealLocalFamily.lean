@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCoordinateSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCoordinateSpectrum
 
 namespace OAI
 

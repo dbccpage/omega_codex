@@ -1,6 +1,6 @@
-import analysis.brenier.Argmax
-import analysis.brenier.MaxCalculus
-import analysis.brenier.Potential
+import Analysis.Brenier.Argmax
+import Analysis.Brenier.MaxCalculus
+import Analysis.Brenier.Potential
 
 namespace OAI
 

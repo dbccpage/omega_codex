@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.conclusions.JacobsthalSourceRounding
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalSourceRounding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 namespace OAI
 namespace Optimization

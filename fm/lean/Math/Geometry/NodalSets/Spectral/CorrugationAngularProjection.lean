@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CorrugationDirectionEvaluations
-import geometry.nodal_sets.elliptic.CorrugationGradientRates
-import geometry.nodal_sets.elliptic.CorrugationProjectedDirections
+import Geometry.NodalSets.Elliptic.CorrugationDirectionEvaluations
+import Geometry.NodalSets.Elliptic.CorrugationGradientRates
+import Geometry.NodalSets.Elliptic.CorrugationProjectedDirections
 
 namespace OAI
 

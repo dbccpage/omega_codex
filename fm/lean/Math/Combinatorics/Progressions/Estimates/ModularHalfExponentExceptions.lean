@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.PreparedSpatialKernelBlocks
+import Combinatorics.Progressions.Linear.PreparedSpatialKernelBlocks
 
 namespace OAI
 

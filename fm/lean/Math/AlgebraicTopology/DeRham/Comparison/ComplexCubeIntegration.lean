@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.Coefficients
-import analysis.differential_forms.manifold.Basic
-import algebraic_topology.de_rham.comparison.StokesF
+import Analysis.DifferentialForms.Manifold.Coefficients
+import Analysis.DifferentialForms.Manifold.Basic
+import AlgebraicTopology.DeRham.Comparison.StokesF
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.Analysis.CStarAlgebra.Classes
 

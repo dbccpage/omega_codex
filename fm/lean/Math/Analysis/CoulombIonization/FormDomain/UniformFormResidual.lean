@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.ApproximateLipschitz
+import Analysis.CoulombIonization.FormDomain.ApproximateLipschitz
 
 namespace OAI
 

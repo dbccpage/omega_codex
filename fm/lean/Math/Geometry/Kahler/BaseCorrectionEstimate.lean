@@ -1,4 +1,4 @@
-import geometry.kahler.BaseCentralComparison
+import Geometry.Kahler.BaseCentralComparison
 
 namespace OAI
 

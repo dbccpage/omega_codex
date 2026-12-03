@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.GlobalOscillatoryModes
-import geometry.surface_immersion.geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Correction.GlobalOscillatoryModes
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
 
 namespace OAI
 

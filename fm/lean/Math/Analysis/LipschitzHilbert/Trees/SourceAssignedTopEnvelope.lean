@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorNodeEnvelope
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopConcentration
-import analysis.lipschitz_hilbert.trees.SourceReferenceBandAll
+import Analysis.LipschitzHilbert.Packets.SourceSelectorNodeEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopConcentration
+import Analysis.LipschitzHilbert.Trees.SourceReferenceBandAll
 
 namespace OAI
 

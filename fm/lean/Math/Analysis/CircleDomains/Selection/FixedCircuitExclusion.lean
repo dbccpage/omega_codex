@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundaryPairNeighborhood
+import Analysis.CircleDomains.Topology.BoundaryPairNeighborhood
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

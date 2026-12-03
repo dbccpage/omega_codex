@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankEstimate
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankEstimate
 
 /-! # Computable time and space coefficients for both compiled check banks -/
 

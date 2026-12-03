@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.EventualEquicontinuityOpenSubset
+import Analysis.SymmetricDomains.EventualEquicontinuityOpenSubset
 
 namespace OAI
 

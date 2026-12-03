@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorExecutionLevels
-import computability.vpvnp.CompressorSourceTransport
-import computability.vpvnp.CompressorRecordRefreshLifetime
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorExecutionLevels
+import Computability.VPVNP.CompressorSourceTransport
+import Computability.VPVNP.CompressorRecordRefreshLifetime
 
 /-!
 # Retaining the data of each selected pass for native site reads

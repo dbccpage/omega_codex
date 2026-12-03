@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.TorusExponential
-import analysis.conductivity.variational.ScaledSmoothSeries
+import Analysis.Conductivity.Geometry.TorusExponential
+import Analysis.Conductivity.Variational.ScaledSmoothSeries
 
 namespace OAI
 

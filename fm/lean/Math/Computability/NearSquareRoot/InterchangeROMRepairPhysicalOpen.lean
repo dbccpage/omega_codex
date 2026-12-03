@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalOpenSchedule
-import computability.near_square_root.InterchangeROMRecursionOpen
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalOpenSchedule
+import Computability.NearSquareRoot.InterchangeROMRecursionOpen
 
 /-! # Parent-independent release with request-specific clocks and space -/
 

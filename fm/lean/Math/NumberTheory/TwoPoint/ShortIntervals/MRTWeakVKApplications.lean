@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTWeakVKScale
-import number_theory.two_point.short_intervals.MRTPrincipalSmallHeight
-import number_theory.two_point.halasz.HalaszHighPrimePhases
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakVKScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrincipalSmallHeight
+import NumberTheory.TwoPoint.Halasz.HalaszHighPrimePhases
 
 namespace OAI
 

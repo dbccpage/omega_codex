@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProgram
-import computability.vpvnp.RAMTapeStacks
-import computability.vpvnp.RAMTapeWordMulValue
+import Computability.VPVNP.RAMProgram
+import Computability.VPVNP.RAMTapeStacks
+import Computability.VPVNP.RAMTapeWordMulValue
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Ring
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HomogeneousMetric
-import analysis.differential_forms.manifold.LocalPullback
-import analysis.differential_forms.manifold.CovectorAction
-import analysis.differential_forms.manifold.Holomorphic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HomogeneousMetric
+import Analysis.DifferentialForms.Manifold.LocalPullback
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.Holomorphic
 
 /-! # Manifold Metric -/
 

@@ -1,4 +1,4 @@
-import computability.space_simulation.one_tape.Supply
+import Computability.SpaceSimulation.OneTape.Supply
 
 namespace OAI
 

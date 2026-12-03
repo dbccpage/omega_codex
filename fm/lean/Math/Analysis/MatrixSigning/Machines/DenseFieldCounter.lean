@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.FiniteControl
-import analysis.matrix_signing.machines.StackTransferSpecs
-import analysis.matrix_signing.machines.InputHeaderPrimitives
-import analysis.matrix_signing.machines.LiteralProgram
+import Analysis.MatrixSigning.Machines.FiniteControl
+import Analysis.MatrixSigning.Machines.StackTransferSpecs
+import Analysis.MatrixSigning.Machines.InputHeaderPrimitives
+import Analysis.MatrixSigning.Machines.LiteralProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.ThirdOrderRemainderBound
-import probability.sk_value.equations.SumStepsSub
+import Probability.SKValue.Equations.ThirdOrderRemainderBound
+import Probability.SKValue.Equations.SumStepsSub
 
 namespace OAI
 

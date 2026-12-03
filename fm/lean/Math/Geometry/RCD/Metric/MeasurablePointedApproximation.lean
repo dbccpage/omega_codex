@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.MeasuredCoordinateInput
+import Geometry.RCD.Coordinates.MeasuredCoordinateInput
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 namespace OAI

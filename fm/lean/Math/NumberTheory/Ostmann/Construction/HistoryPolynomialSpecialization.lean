@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Polynomial
 import Mathlib.Algebra.Polynomial.BigOperators
-import number_theory.ostmann.characters.PolynomialGiantRows
+import NumberTheory.Ostmann.Characters.PolynomialGiantRows
 
 namespace OAI
 

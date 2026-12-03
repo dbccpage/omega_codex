@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.TensorPointTopology
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
-import algebraic_geometry.complex_points.analytic.SchemePointClosedMap
+import AlgebraicGeometry.Comparison.Betti.TensorPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointClosedMap
 
 /-! # Scheme Product Topology -/
 

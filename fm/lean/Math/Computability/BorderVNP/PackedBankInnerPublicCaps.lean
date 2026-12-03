@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPublicSubdivisionEpoch
-import computability.border_vnp.PackedBankProgramCapacity
+import Computability.BorderVNP.PackedBankPublicSubdivisionEpoch
+import Computability.BorderVNP.PackedBankProgramCapacity
 
 /-! # Actual private programs and both tile budgets at each selected inner stage -/
 

@@ -1,4 +1,4 @@
-import algebra.modules.ElementaryDivisorsExistenceLinear
+import Algebra.Modules.ElementaryDivisorsExistenceLinear
 
 /-! # Coset Calculus Arithmetic Measure -/
 

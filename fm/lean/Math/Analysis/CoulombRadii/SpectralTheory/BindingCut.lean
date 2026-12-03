@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.H1VectorL2
-import analysis.coulomb_radii.random_fields.ExteriorIMS
+import Analysis.CoulombRadii.FormDomain.H1VectorL2
+import Analysis.CoulombRadii.RandomFields.ExteriorIMS
 
 namespace OAI
 

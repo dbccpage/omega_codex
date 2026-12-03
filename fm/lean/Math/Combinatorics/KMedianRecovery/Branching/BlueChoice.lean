@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Basic
-import combinatorics.k_median_recovery.machines.CappedFold
+import Combinatorics.KMedianRecovery.Recovery.Basic
+import Combinatorics.KMedianRecovery.Machines.CappedFold
 
 namespace OAI
 

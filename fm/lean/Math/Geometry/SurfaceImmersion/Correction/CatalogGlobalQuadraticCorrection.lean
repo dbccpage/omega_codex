@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.AtlasCatalogCancellation
-import geometry.surface_immersion.atlas.AtlasPhaseCatalog
-import geometry.surface_immersion.geometry.CardinalityQuadraticCancellation
-import geometry.surface_immersion.correction.PolynomialQuadraticTargetBudget
+import Geometry.SurfaceImmersion.Atlas.AtlasCatalogCancellation
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseCatalog
+import Geometry.SurfaceImmersion.Geometry.CardinalityQuadraticCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticTargetBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalPark
-import computability.near_square_root.InterchangeROMRepairPhysicalScript
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalPark
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalScript
 
 /-! # Bounded execution of the ground repair script on P192 packets -/
 

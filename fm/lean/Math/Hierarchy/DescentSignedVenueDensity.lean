@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryVenue
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentNamedOrdinaryVenue
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! # Density and field capacity of the original ordinary signed return bank -/

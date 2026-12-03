@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalRegisteredReportBuilderLabel
+import Computability.BorderVNP.DiagonalRegisteredReportBuilderLabel
 
 /-! # The report continuation required by the original registered site -/
 

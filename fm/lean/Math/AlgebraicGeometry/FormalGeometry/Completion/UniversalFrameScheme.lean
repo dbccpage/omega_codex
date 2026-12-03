@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.UniversalFrameOpen
+import AlgebraicGeometry.FormalGeometry.Completion.UniversalFrameOpen
 
 /-! # Universal Frame Scheme -/
 

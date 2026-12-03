@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionNativeOp
+import Computability.NearSquareRoot.CRTPositionNativeOp
 
 /-! # Position programs on native binary blocks
 

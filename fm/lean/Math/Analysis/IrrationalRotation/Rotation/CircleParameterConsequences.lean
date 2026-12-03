@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.analysis.ParameterTails
-import analysis.irrational_rotation.sampling.SamplingHorizon
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Analysis.ParameterTails
+import Analysis.IrrationalRotation.Sampling.SamplingHorizon
 
 namespace OAI
 

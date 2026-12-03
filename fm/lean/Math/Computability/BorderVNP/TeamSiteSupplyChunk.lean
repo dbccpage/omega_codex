@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteSupplyDeterminism
+import Computability.BorderVNP.TeamSiteSupplyDeterminism
 
 /-! # Equivalence of supplied executions and guarded native chunks
 

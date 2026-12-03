@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryRefreshElectedRoom
-import three_flat.ram.HistoryRefreshElectedBatch
+import ThreeFlat.RAM.HistoryRefreshElectedRoom
+import ThreeFlat.RAM.HistoryRefreshElectedBatch
 
 namespace OAI
 /-! # Execution of an elected refresh party -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpinLinearMoment
-import probability.invariant_ising.cavity.CavityTiltTransport
+import Probability.InvariantIsing.Cavity.CavitySpinLinearMoment
+import Probability.InvariantIsing.Cavity.CavityTiltTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.DVRBranchExpansion
-import number_theory.pi_exponent.jets.DVRBranchOrder
+import NumberTheory.PiExponent.Jets.DVRBranchExpansion
+import NumberTheory.PiExponent.Jets.DVRBranchOrder
 
 namespace OAI
 

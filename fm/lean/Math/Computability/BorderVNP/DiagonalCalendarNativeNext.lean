@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarNativeCalls
-import computability.border_vnp.DiagonalNativeSelectedContinuation
+import Computability.BorderVNP.DiagonalCalendarNativeCalls
+import Computability.BorderVNP.DiagonalNativeSelectedContinuation
 
 /-! # The native calendar continuation on the supported exterior of its chosen boot -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HardyReproducingKernel
+import Analysis.KadisonKastler.HardyReproducingKernel
 
 namespace OAI
 

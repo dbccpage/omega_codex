@@ -3,8 +3,8 @@ import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.NormNum
-import computability.perfect_completeness.Model
-import computability.perfect_completeness.reduction.Target
+import Computability.PerfectCompleteness.Model
+import Computability.PerfectCompleteness.Reduction.Target
 
 namespace OAI
 

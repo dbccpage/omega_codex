@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.FermionFactor
-import linear_algebra.spectral_books.fermion.WickClear
+import LinearAlgebra.SpectralBooks.Fermion.FermionFactor
+import LinearAlgebra.SpectralBooks.Fermion.WickClear
 
 /-! # Coefficients of the clearing polynomial
 

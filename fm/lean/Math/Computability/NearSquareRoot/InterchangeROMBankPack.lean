@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMBankCompose
+import Computability.NearSquareRoot.InterchangeROMBankCompose
 
 /-! # Banking the raw center stream in physical register order -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochRoundPlacedInitial
-import computability.border_vnp.ShortenCatalogBounds
-import computability.border_vnp.ShortenCatalogProgram
+import Computability.BorderVNP.ShortenEpochRoundPlacedInitial
+import Computability.BorderVNP.ShortenCatalogBounds
+import Computability.BorderVNP.ShortenCatalogProgram
 
 /-!
 # Finite relative catalogs of the exact starting subdivision

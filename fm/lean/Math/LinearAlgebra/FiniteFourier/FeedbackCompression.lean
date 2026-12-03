@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.feedback.FeedbackTransfer
-import linear_algebra.finite_fourier.RankSpecialization
-import linear_algebra.finite_fourier.NilpotentChains
-import linear_algebra.finite_fourier.CompressionPolynomial
+import LinearAlgebra.FiniteFourier.Feedback.FeedbackTransfer
+import LinearAlgebra.FiniteFourier.RankSpecialization
+import LinearAlgebra.FiniteFourier.NilpotentChains
+import LinearAlgebra.FiniteFourier.CompressionPolynomial
 
 /-! # Polynomial compression of a binary feedback transfer
 

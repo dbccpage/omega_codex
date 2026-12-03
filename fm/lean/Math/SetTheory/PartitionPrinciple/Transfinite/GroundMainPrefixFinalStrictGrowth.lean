@@ -1,7 +1,7 @@
-import set_theory.partition_principle.forcing.GroundMainPrefixRectangleBoundTransport
-import set_theory.partition_principle.forcing.MainPrefixConditionalTraceLaws
-import set_theory.partition_principle.geometry.GroundTaskBearingSeparation
-import set_theory.partition_principle.geometry.GroundTaskBearingStrictTop
+import SetTheory.PartitionPrinciple.Forcing.GroundMainPrefixRectangleBoundTransport
+import SetTheory.PartitionPrinciple.Forcing.MainPrefixConditionalTraceLaws
+import SetTheory.PartitionPrinciple.Geometry.GroundTaskBearingSeparation
+import SetTheory.PartitionPrinciple.Geometry.GroundTaskBearingStrictTop
 
 namespace OAI
 

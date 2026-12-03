@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialUnitaryAlgebra
-import analysis.commutator.TracialL2Tools
+import Analysis.Commutator.PartialUnitaryAlgebra
+import Analysis.Commutator.TracialL2Tools
 
 namespace OAI
 

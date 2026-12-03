@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapInlineImage
-import computability.vpvnp.PairSimulationMapArgumentWriter
+import Computability.VPVNP.PairSimulationMapInlineImage
+import Computability.VPVNP.PairSimulationMapArgumentWriter
 
 /-!
 # Vertex image of the grid-point and party map handlers

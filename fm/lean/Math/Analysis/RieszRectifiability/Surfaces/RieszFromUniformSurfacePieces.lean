@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.CleanCellChartTargetBridge
+import Analysis.RieszRectifiability.Restart.CleanCellChartTargetBridge
 
 namespace OAI
 

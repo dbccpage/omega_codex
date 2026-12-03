@@ -1,7 +1,7 @@
 import Mathlib.Probability.Kernel.Composition.Comp
 import Mathlib.Probability.Kernel.Composition.MapComap
 import Mathlib.Probability.Kernel.WithDensity
-import number_theory.jacobsthal.paths.FiniteHistorySupport
+import NumberTheory.Jacobsthal.Paths.FiniteHistorySupport
 
 namespace OAI
 

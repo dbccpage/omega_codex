@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedBaseQuotient
-import algebra.auslander_reiten.homology.LinearCokernelMap
+import Algebra.AuslanderReiten.Evaluation.EvaluatedBaseQuotient
+import Algebra.AuslanderReiten.Homology.LinearCokernelMap
 
 namespace OAI
 

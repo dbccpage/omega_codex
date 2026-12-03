@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.NonunitalCompression
+import GroupTheory.FiniteType.NonunitalCompression
 
 namespace OAI
 

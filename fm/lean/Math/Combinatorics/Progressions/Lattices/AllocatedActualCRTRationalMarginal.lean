@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedActualRationalMarginal
+import Combinatorics.Progressions.Estimates.AllocatedActualRationalMarginal
 
 namespace OAI
 

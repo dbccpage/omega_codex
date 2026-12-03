@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarOriginalChart
+import Computability.BorderVNP.DiagonalCalendarOriginalChart
 
 /-! # The original funded report chart at the issued argument address -/
 

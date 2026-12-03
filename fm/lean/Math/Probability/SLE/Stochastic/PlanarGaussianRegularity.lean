@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarKernelMean
+import Probability.SLE.Stochastic.PlanarKernelMean
 
 namespace OAI
 

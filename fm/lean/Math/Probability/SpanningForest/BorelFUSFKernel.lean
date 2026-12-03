@@ -1,7 +1,7 @@
-import probability.spanning_forest.BorelExhaustion
-import probability.spanning_forest.CylinderKernel
-import probability.spanning_forest.GraphEncoding
-import probability.spanning_forest.FiniteUSTMeasure
+import Probability.SpanningForest.BorelExhaustion
+import Probability.SpanningForest.CylinderKernel
+import Probability.SpanningForest.GraphEncoding
+import Probability.SpanningForest.FiniteUSTMeasure
 
 namespace OAI
 

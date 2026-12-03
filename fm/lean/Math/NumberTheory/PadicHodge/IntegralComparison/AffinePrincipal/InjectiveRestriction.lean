@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.Injective
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Injective
 
 /-! # Injective Restriction -/
 

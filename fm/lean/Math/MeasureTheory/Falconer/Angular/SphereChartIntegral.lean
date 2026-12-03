@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.PublishedGnomonic
-import measure_theory.falconer.fourier.CoordinateIntegral
+import MeasureTheory.Falconer.Angular.PublishedGnomonic
+import MeasureTheory.Falconer.Fourier.CoordinateIntegral
 
 namespace OAI
 

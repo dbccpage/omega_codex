@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.AtomEscape
-import combinatorics.sharp_ramsey.windows.GoodPopulation
-import combinatorics.sharp_ramsey.exposure.ZeroExposure
+import Combinatorics.SharpRamsey.Marking.AtomEscape
+import Combinatorics.SharpRamsey.Windows.GoodPopulation
+import Combinatorics.SharpRamsey.Exposure.ZeroExposure
 
 namespace OAI
 

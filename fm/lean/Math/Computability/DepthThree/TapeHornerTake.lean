@@ -1,4 +1,4 @@
-import computability.depth_three.TapeInputBlocks
+import Computability.DepthThree.TapeInputBlocks
 
 namespace OAI
 

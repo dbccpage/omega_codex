@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.InducedCyclicDifference
-import group_theory.polycyclic_recognition.algebra.IntegerQuotientStructure
-import group_theory.polycyclic_recognition.finiteness.CofiberCohomology
+import GroupTheory.PolycyclicRecognition.Algebra.InducedCyclicDifference
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerQuotientStructure
+import GroupTheory.PolycyclicRecognition.Finiteness.CofiberCohomology
 
 namespace OAI
 

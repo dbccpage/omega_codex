@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundSupportedCertificateFamilyDecisions
-import set_theory.partition_principle.forcing.GroundSupportedCertificateProfiles
-import set_theory.partition_principle.geometry.GroundCertificateProfileImageFamilies
+import SetTheory.PartitionPrinciple.Forcing.GroundSupportedCertificateFamilyDecisions
+import SetTheory.PartitionPrinciple.Forcing.GroundSupportedCertificateProfiles
+import SetTheory.PartitionPrinciple.Geometry.GroundCertificateProfileImageFamilies
 
 namespace OAI
 

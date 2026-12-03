@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedRecordStream
-import computability.near_square_root.CRTBalanced
+import Computability.NearSquareRoot.SynchronizedRecordStream
+import Computability.NearSquareRoot.CRTBalanced
 
 /-! # Routing dense streams into the padded Fourier array and back
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.PoweringMachineRelationField
-import combinatorics.independent_sets.machines.PoweringMachineEqualityField
-import combinatorics.independent_sets.expansion.PoweringFieldPlan
+import Combinatorics.IndependentSets.Machines.PoweringMachineRelationField
+import Combinatorics.IndependentSets.Machines.PoweringMachineEqualityField
+import Combinatorics.IndependentSets.Expansion.PoweringFieldPlan
 
 namespace OAI
 

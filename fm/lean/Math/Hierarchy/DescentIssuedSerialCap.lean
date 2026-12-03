@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedAll
-import hierarchy.DescentIssuedOrdinalTarget
+import Hierarchy.DescentResetSignedAll
+import Hierarchy.DescentIssuedOrdinalTarget
 
 namespace OAI
 /-! Separate natural bounds for the stamped candidate serial and the local adjustment. -/

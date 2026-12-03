@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandCoordinates
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentDatedOperandCoordinates
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # Paid scalar key functions for the original ordinary operand coordinates -/

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.OrderedSimplex
+import NumberTheory.JointDickman.Arithmetic.OrderedSimplex
 
 namespace OAI
 

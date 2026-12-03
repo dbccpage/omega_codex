@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
 import Mathlib.Algebra.BigOperators.Field
-import linear_algebra.matrix_exponent.spectral.Rule
-import linear_algebra.matrix_exponent.packing.ResetLocation
-import linear_algebra.matrix_exponent.packing.TetherHost
-import linear_algebra.matrix_exponent.packing.RestoreCost
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.packing.Projection
+import LinearAlgebra.MatrixExponent.Spectral.Rule
+import LinearAlgebra.MatrixExponent.Packing.ResetLocation
+import LinearAlgebra.MatrixExponent.Packing.TetherHost
+import LinearAlgebra.MatrixExponent.Packing.RestoreCost
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Packing.Projection
 
 section
 /-!

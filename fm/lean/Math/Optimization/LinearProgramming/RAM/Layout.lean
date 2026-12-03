@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Execution
+import Optimization.LinearProgramming.RAM.Execution
 
 /-! Relocation of RAM instructions whose implementations occupy variable-width blocks. -/
 

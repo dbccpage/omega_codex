@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.Steinberg
+import GroupTheory.FiniteType.Steinberg
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledPreorderNodes
-import number_theory.ostmann.arithmetic.MovingSlotSystem
-import number_theory.ostmann.construction.HistoryGiantSources
+import NumberTheory.Ostmann.Construction.ScheduledPreorderNodes
+import NumberTheory.Ostmann.Arithmetic.MovingSlotSystem
+import NumberTheory.Ostmann.Construction.HistoryGiantSources
 
 namespace OAI
 

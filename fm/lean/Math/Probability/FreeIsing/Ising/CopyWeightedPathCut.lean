@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyPathBounds
-import probability.free_ising.ising.CopyWeightedCut
+import Probability.FreeIsing.Ising.CopyPathBounds
+import Probability.FreeIsing.Ising.CopyWeightedCut
 
 namespace OAI
 

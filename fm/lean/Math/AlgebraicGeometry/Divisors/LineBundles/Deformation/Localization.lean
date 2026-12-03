@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Maps
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Maps
 import Mathlib.RingTheory.Localization.Ideal
 
 /-! # Localization -/

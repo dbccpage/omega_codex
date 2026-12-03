@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.AtlasMetricBounds
-import geometry.surface_immersion.atlas.AtlasIncrementIdentity
-import geometry.surface_immersion.correction.UnperturbedMeanIdentity
-import geometry.immersion.closed_surface.FiniteIncrement
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasIncrementIdentity
+import Geometry.SurfaceImmersion.Correction.UnperturbedMeanIdentity
+import Geometry.Immersion.ClosedSurface.FiniteIncrement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalRegularPrimeMass
-import number_theory.totient_asymptotic.CandidateProperties
+import NumberTheory.TotientAsymptotic.LocalRegularPrimeMass
+import NumberTheory.TotientAsymptotic.CandidateProperties
 
 namespace OAI
 

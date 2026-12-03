@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.ExtensionBounds
+import Probability.ThorpShuffle.ExtensionBounds
 
 namespace OAI
 

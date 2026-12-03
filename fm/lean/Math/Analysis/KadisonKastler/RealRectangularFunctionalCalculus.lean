@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RectangularFunctionalCalculus
+import Analysis.KadisonKastler.RectangularFunctionalCalculus
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 

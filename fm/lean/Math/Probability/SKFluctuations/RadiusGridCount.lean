@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.UniformActualLaterProjection
+import Probability.SKFluctuations.UniformActualLaterProjection
 
 namespace OAI
 

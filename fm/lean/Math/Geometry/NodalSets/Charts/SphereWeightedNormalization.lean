@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereReferenceMeasurePositive
+import Geometry.NodalSets.Charts.SphereReferenceMeasurePositive
 
 namespace OAI
 

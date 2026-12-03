@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GeneratorChanges
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.ModuleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GeneratorChanges
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.ModuleSheaf
 
 /-! # Constructed Compatible Frames -/
 

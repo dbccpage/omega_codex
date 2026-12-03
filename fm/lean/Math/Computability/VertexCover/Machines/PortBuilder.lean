@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.PortCode
+import Computability.VertexCover.Machines.PortCode
 
 namespace OAI
 

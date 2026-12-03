@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.TorusDiscreteRadius
+import MathematicalPhysics.DefocusingNLS.Linear.TorusDiscreteRadius
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.SemilinearComplexRestriction
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexRestriction
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 import Mathlib.Algebra.Homology.QuasiIso
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointSparseReadback
-import computability.border_vnp.DiagonalSignedSparseVisit
-import computability.border_vnp.DiagonalSignedLaunchedCells
+import Computability.BorderVNP.DiagonalJointSparseReadback
+import Computability.BorderVNP.DiagonalSignedSparseVisit
+import Computability.BorderVNP.DiagonalSignedLaunchedCells
 
 /-! # Sparse packet submission on the exact reached public preparation -/
 

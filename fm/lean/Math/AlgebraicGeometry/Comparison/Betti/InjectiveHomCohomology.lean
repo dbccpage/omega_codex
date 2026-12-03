@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.HomComplexSingleIso
+import AlgebraicGeometry.Comparison.Betti.HomComplexSingleIso
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
 import Mathlib.CategoryTheory.Linear.Basic
 

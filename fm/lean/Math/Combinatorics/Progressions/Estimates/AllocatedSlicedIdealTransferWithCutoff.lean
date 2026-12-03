@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedResidueCoefficientL1WithCutoff
-import combinatorics.progressions.probability.DensityComparisonComposition
+import Combinatorics.Progressions.Lattices.AllocatedResidueCoefficientL1WithCutoff
+import Combinatorics.Progressions.Probability.DensityComparisonComposition
 
 namespace OAI
 

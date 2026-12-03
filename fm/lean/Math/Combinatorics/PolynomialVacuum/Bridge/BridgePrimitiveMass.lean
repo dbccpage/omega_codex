@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.bridge.BridgeWordMass
+import Combinatorics.PolynomialVacuum.Bridge.BridgeWordMass
 
 namespace OAI
 

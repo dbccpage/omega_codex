@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPrivateHome
-import hierarchy.DescentTerminalMaskedRAM
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.DescentTerminalPrivateHome
+import Hierarchy.DescentTerminalMaskedRAM
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
 
 namespace OAI
 /-! # One chronological private-reference lookup per original common host -/

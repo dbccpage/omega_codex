@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FinalReassignments
-import number_theory.ostmann.arithmetic.SymmetrizedPairBound
+import NumberTheory.Ostmann.Construction.FinalReassignments
+import NumberTheory.Ostmann.Arithmetic.SymmetrizedPairBound
 
 namespace OAI
 

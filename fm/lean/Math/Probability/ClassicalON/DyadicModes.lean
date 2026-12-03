@@ -1,4 +1,4 @@
-import probability.classical_on.DyadicSine
+import Probability.ClassicalON.DyadicSine
 
 namespace OAI
 

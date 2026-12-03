@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupportPoints
-import algebraic_geometry.intersection_theory.projection_formula.support.DivisorPrime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupportPoints
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.DivisorPrime
 
 /-! # Nested Prime Comparison -/
 

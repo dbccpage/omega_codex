@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.TwistNormLe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TwistNormLe
 
 namespace OAI
 

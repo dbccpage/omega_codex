@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormSeries
-import number_theory.cubic_gram.FullCubeExtraction
+import NumberTheory.CubicMoment.Estimates.NormSeries
+import NumberTheory.CubicGram.FullCubeExtraction
 
 namespace OAI
 

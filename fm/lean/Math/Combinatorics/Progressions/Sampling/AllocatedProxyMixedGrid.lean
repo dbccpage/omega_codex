@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedProxyL1Averaging
-import combinatorics.progressions.geometry.AllocatedProxyOutputSupport
+import Combinatorics.Progressions.Estimates.AllocatedProxyL1Averaging
+import Combinatorics.Progressions.Geometry.AllocatedProxyOutputSupport
 
 namespace OAI
 

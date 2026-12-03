@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.FirstCutSegment
+import Analysis.BiholderTransport.CostGeometry.FirstCutSegment
 
 namespace OAI
 

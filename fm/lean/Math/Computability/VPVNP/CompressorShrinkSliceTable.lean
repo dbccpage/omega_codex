@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkSliceSweep
+import Computability.VPVNP.CompressorShrinkSliceSweep
 
 /-!
 # Complete surviving width and slice tables of one shrinking step

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortFieldIndex
+import Computability.VPVNP.RAMSortFieldIndex
 
 /-!
 # Identifying distributed sort transcripts with physical send fields

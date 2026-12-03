@@ -1,4 +1,4 @@
-import probability.signed_sweeps.FallingFactorials
+import Probability.SignedSweeps.FallingFactorials
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.InactiveNeighborhoodActions
-import group_theory.simple_amenable.polygon_geometry.FiniteRefiningGrid
-import group_theory.simple_amenable.polygon_geometry.LocalClippedBoxFormula
+import GroupTheory.SimpleAmenable.PolygonGeometry.InactiveNeighborhoodActions
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteRefiningGrid
+import GroupTheory.SimpleAmenable.PolygonGeometry.LocalClippedBoxFormula
 
 namespace OAI
 

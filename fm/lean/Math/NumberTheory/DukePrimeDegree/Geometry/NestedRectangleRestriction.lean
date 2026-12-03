@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.IndependentNestedKernel
-import number_theory.duke_prime_degree.entropy.ConditionalRectangleProducts
+import NumberTheory.DukePrimeDegree.Geometry.IndependentNestedKernel
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalRectangleProducts
 
 namespace OAI
 

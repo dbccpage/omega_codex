@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.Coordinates
-import algebraic_geometry.abelian_moduli.reference_family.affine.OverAlgebraIsomorphism
-import algebraic_geometry.abelian_moduli.reference_family.tensor.AutomorphismFiberIdentity
-import algebraic_geometry.abelian_moduli.reference_family.FunctorFixedAutomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.Coordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OverAlgebraIsomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.AutomorphismFiberIdentity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FunctorFixedAutomorphisms
 
 /-! # Algebra Automorphisms -/
 

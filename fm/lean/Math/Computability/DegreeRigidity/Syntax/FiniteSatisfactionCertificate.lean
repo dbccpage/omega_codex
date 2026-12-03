@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalSatisfactionSlice
-import computability.degree_rigidity.constructibility.ConstructibleSuccessorCode
+import Computability.DegreeRigidity.SetModels.InternalSatisfactionSlice
+import Computability.DegreeRigidity.Constructibility.ConstructibleSuccessorCode
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnFragmentPairGate
+import Computability.BorderVNP.PackedSewnFragmentPairGate
 
 /-! # Size of a two-fragment coalescing frame -/
 

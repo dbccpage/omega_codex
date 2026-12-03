@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTGenericPersistence
-import computability.degree_rigidity.constructibility.ParameterPersistentCollapse
+import Computability.DegreeRigidity.Representation.SourceTGenericPersistence
+import Computability.DegreeRigidity.Constructibility.ParameterPersistentCollapse
 
 namespace OAI
 

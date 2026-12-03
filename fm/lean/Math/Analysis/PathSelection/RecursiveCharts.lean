@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.FirstLevelCharts
+import Analysis.PathSelection.FirstLevelCharts
 
 namespace OAI
 

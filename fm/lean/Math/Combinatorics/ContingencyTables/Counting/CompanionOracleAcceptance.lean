@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseOracleError
-import combinatorics.contingency_tables.transport.FiniteRationalThreshold
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseOracleError
+import Combinatorics.ContingencyTables.Transport.FiniteRationalThreshold
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshCopyPackets
-import computability.vpvnp.CompressorRefreshCopyGeometry
-import computability.vpvnp.CompressorRefreshCopyHeader
-import computability.vpvnp.CompressorBlockLevelFit
-import computability.vpvnp.CompressorRecordRefreshLifetime
+import Computability.VPVNP.CompressorRefreshCopyPackets
+import Computability.VPVNP.CompressorRefreshCopyGeometry
+import Computability.VPVNP.CompressorRefreshCopyHeader
+import Computability.VPVNP.CompressorBlockLevelFit
+import Computability.VPVNP.CompressorRecordRefreshLifetime
 
 /-!
 # The canonical successor incidence of the selected refresh

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteOrbitalComplement
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteOrbitalComplement
 
 namespace OAI
 

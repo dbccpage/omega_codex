@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalRowTerms
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalRowTerms
 
 namespace OAI
 

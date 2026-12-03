@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformProgram
-import computability.degree_rigidity.cohen_forcing.CohenRun
+import Computability.DegreeRigidity.Effective.UniformProgram
+import Computability.DegreeRigidity.CohenForcing.CohenRun
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialProfileSmooth
-import number_theory.cubic_moment.theta.CubicThetaWindowEquation
-import number_theory.cubic_moment.theta.CubicThetaSmoothGlobalWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialProfileSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaWindowEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothGlobalWeak
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoverExpansion
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoverReindexing
-import algebraic_geometry.hilbert_scheme.presentations.finite.EndpointOrders
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoverExpansion
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoverReindexing
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.EndpointOrders
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Polynomial Cover Expansion -/

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
-import computability.degree_rigidity.set_models.InternalInverseGraph
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
+import Computability.DegreeRigidity.SetModels.InternalInverseGraph
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBucketImage
-import three_flat.diagonal.TraceBucketCompare
-import three_flat.ram.TraceBucketEndArgs
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.Diagonal.TraceBucketCompare
+import ThreeFlat.RAM.TraceBucketEndArgs
 
 namespace OAI
 /-! # The compulsory zero checks of the rectangular initial private-bit bank -/

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.InnerSessionGraph
+import Optimization.LinearProgramming.Compression.InnerSessionGraph
 
 /-! A native sign-rounding session can be embedded either as the epoch phase, with one
 zero field added to each ask, or as the request phase, with literally unchanged ask words. -/

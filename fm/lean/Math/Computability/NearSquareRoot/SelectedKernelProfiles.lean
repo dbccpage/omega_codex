@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateJointParameters
-import computability.near_square_root.PhysicalKernelProfiles
-import computability.near_square_root.SelectedPhysicalKernel
+import Computability.NearSquareRoot.FixedCandidateJointParameters
+import Computability.NearSquareRoot.PhysicalKernelProfiles
+import Computability.NearSquareRoot.SelectedPhysicalKernel
 
 /-! # The six physical source files on the common effective parameter tuple
 

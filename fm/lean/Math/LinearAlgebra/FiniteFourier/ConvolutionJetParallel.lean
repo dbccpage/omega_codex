@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.CircuitParallel
 
 /-! # Independent linear circuits on the rows of a jet
 

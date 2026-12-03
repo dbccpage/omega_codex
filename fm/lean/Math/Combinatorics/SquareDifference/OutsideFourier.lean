@@ -1,4 +1,4 @@
-import combinatorics.square_difference.IntervalCounting
+import Combinatorics.SquareDifference.IntervalCounting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.BinaryHaar
+import NumberTheory.Ostmann.Characters.BinaryHaar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.ArithmeticCoefficientHits
-import number_theory.joint_dickman.counting.MaskedCoefficientErrors
+import NumberTheory.JointDickman.Counting.ArithmeticCoefficientHits
+import NumberTheory.JointDickman.Counting.MaskedCoefficientErrors
 
 namespace OAI
 

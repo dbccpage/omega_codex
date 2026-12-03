@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
-import algebraic_geometry.picard.poincare_bundle.kernel.Linearization
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Linearization
 
 /-! # Fiberwise Kernel Coordinates -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.IntegralCochainComparison
-import algebraic_geometry.cycle_class.geometric.SmoothSmallQuasiIso
+import AlgebraicTopology.Cohomology.Singular.IntegralCochainComparison
+import AlgebraicGeometry.CycleClass.Geometric.SmoothSmallQuasiIso
 
 /-! # Manifold Smooth Small Comparison -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.CanonicalGluing
-import algebraic_geometry.picard.poincare_bundle.affine.GluingMorphismTransfer
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CanonicalGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.GluingMorphismTransfer
 
 /-! # Recovered Gluing -/
 

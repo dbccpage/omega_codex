@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FieldSimp
-import geometry.nodal_sets.elliptic.IndependentWeightedMatrix
-import geometry.nodal_sets.elliptic.PositiveMatrixBounds
+import Geometry.NodalSets.Elliptic.IndependentWeightedMatrix
+import Geometry.NodalSets.Elliptic.PositiveMatrixBounds
 
 namespace OAI
 

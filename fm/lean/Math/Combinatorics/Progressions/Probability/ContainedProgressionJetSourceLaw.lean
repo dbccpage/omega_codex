@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ContainedFullIntervalResidueIdentity
+import Combinatorics.Progressions.Lattices.ContainedFullIntervalResidueIdentity
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedTerminalSliceLayout
-import hierarchy.DescentNamedHistoryShape
-import hierarchy.DescentPrefixArgumentCapacity
-import hierarchy.DescentChronologicalBundle
-import hierarchy.DescentDatedSeedOriginalNode
-import hierarchy.DescentPackedSeedLegs
+import Hierarchy.DescentNamedTerminalSliceLayout
+import Hierarchy.DescentNamedHistoryShape
+import Hierarchy.DescentPrefixArgumentCapacity
+import Hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentDatedSeedOriginalNode
+import Hierarchy.DescentPackedSeedLegs
 
 namespace OAI
 /-! Size of the operand array actually posted by the seed or by a later date. -/

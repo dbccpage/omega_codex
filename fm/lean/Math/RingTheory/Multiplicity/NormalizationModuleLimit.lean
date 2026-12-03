@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.IntermediateTensorLength
+import RingTheory.Multiplicity.IntermediateTensorLength
 
 namespace OAI
 

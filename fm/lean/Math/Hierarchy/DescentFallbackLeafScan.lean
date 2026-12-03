@@ -1,5 +1,5 @@
-import hierarchy.DescentUniqueAperture
-import hierarchy.DescentFineTerminals
+import Hierarchy.DescentUniqueAperture
+import Hierarchy.DescentFineTerminals
 
 namespace OAI
 /-! # The true selected fallback leaf as a bounded list of public candidate tests -/

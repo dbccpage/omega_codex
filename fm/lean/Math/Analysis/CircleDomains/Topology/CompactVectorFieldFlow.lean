@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactLevelTangent
+import Analysis.CircleDomains.Topology.CompactLevelTangent
 import Mathlib.Geometry.Manifold.IntegralCurve.UniformTime
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelFunctionPairing
+import Computability.DegreeRigidity.SetModels.SetModelFunctionPairing
 
 namespace OAI
 

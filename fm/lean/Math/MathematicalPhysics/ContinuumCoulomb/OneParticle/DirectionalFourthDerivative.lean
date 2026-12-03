@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombKernelHomogeneity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombKernelHomogeneity
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

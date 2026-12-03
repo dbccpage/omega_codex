@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedCaptureFields
-import hierarchy.DescentOrdinaryRawMass
+import Hierarchy.DescentDatedCaptureFields
+import Hierarchy.DescentOrdinaryRawMass
 
 namespace OAI
 /-! # The two physical capture flags at the actual old outgoing ticket -/

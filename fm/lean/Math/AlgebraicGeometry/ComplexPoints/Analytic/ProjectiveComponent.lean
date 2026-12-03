@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 
 /-! # Projective Component -/
 

@@ -3,7 +3,7 @@ import Mathlib.Topology.Sheaves.Limits
 import Mathlib.Topology.Sheaves.Functors
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
-import algebraic_geometry.sheaf_cohomology.AffineCover
+import AlgebraicGeometry.SheafCohomology.AffineCover
 
 /-! # Affine Local Killing -/
 

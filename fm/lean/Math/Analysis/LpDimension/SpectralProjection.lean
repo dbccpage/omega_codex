@@ -1,4 +1,4 @@
-import analysis.lp_dimension.HeatKernel
+import Analysis.LpDimension.HeatKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.Rigidity
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
-import algebraic_geometry.quotients.finite_descent.GroupIrreducibleOf
+import ArithmeticGeometry.OrdinaryLocus.Openness.Rigidity
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupIrreducibleOf
 
 /-! # Group Rigidity -/
 

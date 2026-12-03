@@ -1,6 +1,6 @@
-import geometry.projection_volume.Basic
-import geometry.projection_volume.Translation
-import geometry.projection_volume.Brightness
+import Geometry.ProjectionVolume.Basic
+import Geometry.ProjectionVolume.Translation
+import Geometry.ProjectionVolume.Brightness
 import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import Mathlib.Tactic.FieldSimp

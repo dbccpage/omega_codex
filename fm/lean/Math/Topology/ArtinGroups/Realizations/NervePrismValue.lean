@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.NervePrismPatch
-import topology.artin_groups.harmonic.PredAboveSuccSucc
+import Topology.ArtinGroups.Realizations.NervePrismPatch
+import Topology.ArtinGroups.Harmonic.PredAboveSuccSucc
 
 namespace OAI
 

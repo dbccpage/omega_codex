@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SectionEvaluationNaturality
-import number_theory.padic_hodge.integral_comparison.finite.FlatCoefficientSections
+import NumberTheory.PadicHodge.IntegralComparison.SectionEvaluationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatCoefficientSections
 
 /-! # Section Evaluation -/
 

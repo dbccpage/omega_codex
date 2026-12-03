@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorFieldInsertionLaw
-import probability.invariant_ising.fields.PriorReplicaAverage
-import probability.invariant_ising.arrays.TensorFieldDerivativeIntegrability
+import Probability.InvariantIsing.Fields.PriorFieldInsertionLaw
+import Probability.InvariantIsing.Fields.PriorReplicaAverage
+import Probability.InvariantIsing.Arrays.TensorFieldDerivativeIntegrability
 
 namespace OAI
 

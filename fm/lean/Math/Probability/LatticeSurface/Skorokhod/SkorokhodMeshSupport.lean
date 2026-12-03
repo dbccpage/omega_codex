@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.skorokhod.SkorokhodStability
-import probability.lattice_surface.skorokhod.SkorokhodVariation
+import Probability.LatticeSurface.Skorokhod.SkorokhodStability
+import Probability.LatticeSurface.Skorokhod.SkorokhodVariation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalarFromCountsPrimitives
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalarNumerator
-import algorithms.subexponential_sat.sqrt_log.LayoutBinomialProgramCell
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarFromCountsPrimitives
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarNumerator
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutBinomialProgramCell
 
 namespace OAI.Algorithms
 

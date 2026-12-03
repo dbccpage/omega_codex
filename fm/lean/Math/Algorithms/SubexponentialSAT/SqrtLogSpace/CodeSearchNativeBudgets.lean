@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeCode
-import algorithms.subexponential_sat.sqrt_log_space.CodeSearchBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CodeSearchBudgets
 
 /-! Numerical bounds for the actual graph-then-local code stage, including
 all physical routing, saved outputs, and reused-bank cleanup. -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticPortNames
-import hierarchy.DescentPackedDonorCheap
+import Hierarchy.DescentStaticPortNames
+import Hierarchy.DescentPackedDonorCheap
 
 namespace OAI
 /-! # Labels, registers and scratch slots of the complete native donor update -/

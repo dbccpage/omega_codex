@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.TateDegree
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreeIs
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TateDegree
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreeIs
 
 /-! # Tate Rank -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingFallbackLayout
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleStagingFallbackLayout
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # Exact physical routing of a positive candidate into the shared fallback bank

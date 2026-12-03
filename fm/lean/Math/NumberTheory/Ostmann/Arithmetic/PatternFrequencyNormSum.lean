@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternUniformBudget
-import number_theory.ostmann.arithmetic.VariableModulusSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternUniformBudget
+import NumberTheory.Ostmann.Arithmetic.VariableModulusSupport
 
 namespace OAI
 

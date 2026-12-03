@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteTorsionPowerSubgroup
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteTorsionPowerSubgroup
 import Mathlib.GroupTheory.QuotientGroup.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualErrorDefs
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualSource
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualErrorDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualSource
 
 namespace OAI
 

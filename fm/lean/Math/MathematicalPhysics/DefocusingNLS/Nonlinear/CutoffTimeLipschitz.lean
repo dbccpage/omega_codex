@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMixedTaylor
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMixedTaylor
 
 namespace OAI
 

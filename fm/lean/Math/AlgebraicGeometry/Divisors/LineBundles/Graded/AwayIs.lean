@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graded.ZeroUnits
-import algebraic_geometry.divisors.line_bundles.graded.LocalizationNumerator
-import algebraic_geometry.divisors.line_bundles.projective.MapBase
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ZeroUnits
+import AlgebraicGeometry.Divisors.LineBundles.Graded.LocalizationNumerator
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MapBase
 
 /-! # Away Is -/
 

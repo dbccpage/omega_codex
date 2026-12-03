@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.Has
-import algebraic_geometry.hilbert_scheme.presentations.GraphLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
+import AlgebraicGeometry.HilbertScheme.Presentations.GraphLocus
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 
 /-! # Graph Tuple Recovery -/

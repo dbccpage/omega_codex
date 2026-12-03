@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.ContinuousGroupPairing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyNaturality
-import algebraic_geometry.abelian_moduli.reference_family.ChernClassOperations
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MultiplicationPeriods
+import RepresentationTheory.Theta.Geometric.ContinuousGroupPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernClassOperations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MultiplicationPeriods
 
 /-! # Algebraic Chern Pairing -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.UniformLocalStep
+import Geometry.TamingCompatibility.Charts.UniformLocalStep
 
 namespace OAI
 

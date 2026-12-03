@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteKernelAscendingBase
-import group_theory.polycyclic_recognition.finiteness.AscendingFinitenessEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteKernelAscendingBase
+import GroupTheory.PolycyclicRecognition.Finiteness.AscendingFinitenessEndgame
 
 namespace OAI
 

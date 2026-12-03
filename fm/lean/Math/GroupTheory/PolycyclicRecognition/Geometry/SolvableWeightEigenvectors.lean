@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SolvableFaithfulRepresentation
-import group_theory.polycyclic_recognition.algebra.DerivationEigenvectors
+import GroupTheory.PolycyclicRecognition.Algebra.SolvableFaithfulRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.DerivationEigenvectors
 
 namespace OAI
 

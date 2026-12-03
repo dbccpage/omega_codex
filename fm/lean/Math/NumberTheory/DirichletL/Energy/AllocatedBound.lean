@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.AllocatedChildren
+import NumberTheory.DirichletL.Energy.AllocatedChildren
 
 namespace OAI
 

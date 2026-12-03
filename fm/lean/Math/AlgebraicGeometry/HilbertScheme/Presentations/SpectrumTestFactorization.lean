@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.TestFactorization
-import algebraic_geometry.hilbert_scheme.presentations.ParameterIsoFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.TestFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.ParameterIsoFactorization
 
 /-! # Spectrum Test Factorization -/
 

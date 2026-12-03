@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarDyadicPowers
+import MeasureTheory.Falconer.Estimates.ScalarDyadicPowers
 
 namespace OAI
 

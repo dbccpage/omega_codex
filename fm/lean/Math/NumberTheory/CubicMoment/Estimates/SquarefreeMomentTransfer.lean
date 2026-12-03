@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeCoordinateErrors
-import number_theory.cubic_moment.estimates.PrimeIndicatorPowers
+import NumberTheory.CubicMoment.Estimates.SquarefreeCoordinateErrors
+import NumberTheory.CubicMoment.Estimates.PrimeIndicatorPowers
 
 namespace OAI
 

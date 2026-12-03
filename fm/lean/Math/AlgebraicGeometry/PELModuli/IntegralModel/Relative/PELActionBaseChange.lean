@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.IntegralActionBaseChange
-import algebraic_geometry.pel_moduli.integral_model.relative.ActionFunctor
-import algebraic_geometry.pel_moduli.integral_model.RosatiRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.IntegralActionBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiRestriction
 
 /-! # PEL Action Base Change -/
 

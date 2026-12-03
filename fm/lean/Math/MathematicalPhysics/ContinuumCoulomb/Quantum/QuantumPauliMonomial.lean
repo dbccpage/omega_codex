@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePauli
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePauli
 
 namespace OAI
 

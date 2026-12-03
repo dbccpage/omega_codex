@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystPurchasedBirth
-import hierarchy.ProbeRetainedLive
-import hierarchy.ProbeObservedReplay
+import Hierarchy.ProtocolRAMCatalystPurchasedBirth
+import Hierarchy.ProbeRetainedLive
+import Hierarchy.ProbeObservedReplay
 
 namespace OAI
 /-! # The same affirmative decisions, tiles and public header at the chronological replay score -/

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.IndependentPhaseProjections
-import geometry.surface_immersion.atlas.CompactCurvePhaseParameters
-import geometry.surface_immersion.atlas.FiniteCriticalQuadraticPhases
+import Geometry.SurfaceImmersion.Atlas.IndependentPhaseProjections
+import Geometry.SurfaceImmersion.Atlas.CompactCurvePhaseParameters
+import Geometry.SurfaceImmersion.Atlas.FiniteCriticalQuadraticPhases
 
 namespace OAI
 

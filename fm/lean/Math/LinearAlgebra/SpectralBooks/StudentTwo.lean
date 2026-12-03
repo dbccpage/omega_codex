@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Dimension
-import linear_algebra.spectral_books.Rank
+import LinearAlgebra.SpectralBooks.Dimension
+import LinearAlgebra.SpectralBooks.Rank
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.Tactic

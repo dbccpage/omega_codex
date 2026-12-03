@@ -1,5 +1,5 @@
-import geometry.anticanonical.CompactSections
-import geometry.anticanonical.Liouville
+import Geometry.Anticanonical.CompactSections
+import Geometry.Anticanonical.Liouville
 
 namespace OAI
 

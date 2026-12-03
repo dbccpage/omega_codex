@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.OddEmbedding
-import representation_theory.theta.geometric.ConsecutiveSections
+import RepresentationTheory.Theta.Geometric.OddEmbedding
+import RepresentationTheory.Theta.Geometric.ConsecutiveSections
 
 /-! # Consecutive Embeddings -/
 

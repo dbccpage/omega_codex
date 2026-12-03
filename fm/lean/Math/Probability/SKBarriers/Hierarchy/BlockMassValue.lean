@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BlockStein
+import Probability.SKBarriers.Gaussian.BlockStein
 
 namespace OAI
 

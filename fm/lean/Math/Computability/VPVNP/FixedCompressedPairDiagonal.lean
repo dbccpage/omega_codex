@@ -1,5 +1,5 @@
-import computability.vpvnp.FixedNativeRealization
-import computability.vpvnp.FixedProgramRoutes
+import Computability.VPVNP.FixedNativeRealization
+import Computability.VPVNP.FixedProgramRoutes
 
 /-!
 # Reducing the final native compiler obligation to the compressed pair

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularNetGeometry
+import Geometry.RCD.Coordinates.RegularNetGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.GeneratedCutoffWaveEndpointRatio
-import geometry.smooth_yau.smoothness.ContDiffSmoothFiniteWave
+import Geometry.SmoothYau.Estimates.GeneratedCutoffWaveEndpointRatio
+import Geometry.SmoothYau.Smoothness.ContDiffSmoothFiniteWave
 
 namespace OAI
 

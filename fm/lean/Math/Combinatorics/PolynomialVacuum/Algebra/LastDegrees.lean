@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.InterpolatedDegrees
+import Combinatorics.PolynomialVacuum.Algebra.InterpolatedDegrees
 
 namespace OAI
 

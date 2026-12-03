@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionPairRealization
-import computability.near_square_root.PhaseProgramRelease
-import computability.near_square_root.SynchronizedDilationPairs
-import computability.integer_multiplication.star.Stroke
+import Computability.NearSquareRoot.PrecisionPairRealization
+import Computability.NearSquareRoot.PhaseProgramRelease
+import Computability.NearSquareRoot.SynchronizedDilationPairs
+import Computability.IntegerMultiplication.Star.Stroke
 
 /-! # Finite-tape setup for all six phases of a dilation pair
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LogMassBilinear
+import NumberTheory.JointDickman.Amplification.LogMassBilinear
 
 namespace OAI
 

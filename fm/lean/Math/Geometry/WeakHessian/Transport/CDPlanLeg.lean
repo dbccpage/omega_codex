@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.FiniteEntropyBoundedSupported
-import geometry.weak_hessian.transport.PlanIncrement
+import Geometry.WeakHessian.Entropy.FiniteEntropyBoundedSupported
+import Geometry.WeakHessian.Transport.PlanIncrement
 
 namespace OAI
 

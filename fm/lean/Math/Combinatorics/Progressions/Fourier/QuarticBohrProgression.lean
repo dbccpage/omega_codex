@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MinkowskiSecondInduction
-import combinatorics.progressions.fourier.ExponentialBohrVolume
+import Combinatorics.Progressions.Estimates.MinkowskiSecondInduction
+import Combinatorics.Progressions.Fourier.ExponentialBohrVolume
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularField
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularField
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

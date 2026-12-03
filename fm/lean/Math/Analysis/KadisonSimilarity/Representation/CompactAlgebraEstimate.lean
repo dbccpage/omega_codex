@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.TracialHaarPerturbation
+import Analysis.KadisonSimilarity.FreeProduct.TracialHaarPerturbation
 
 namespace OAI
 

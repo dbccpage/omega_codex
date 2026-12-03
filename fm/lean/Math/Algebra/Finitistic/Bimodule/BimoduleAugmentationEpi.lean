@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleAugmentedResolution
+import Algebra.Finitistic.Bimodule.BimoduleAugmentedResolution
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRegisteredOperandRows
-import hierarchy.DescentResetPublicationGeometry
-import hierarchy.DescentTerminalResetRoleArity
+import Hierarchy.DescentResetRegisteredOperandRows
+import Hierarchy.DescentResetPublicationGeometry
+import Hierarchy.DescentTerminalResetRoleArity
 
 namespace OAI
 /-! Every live operand, metadata and primitive word read by the final archive lies between

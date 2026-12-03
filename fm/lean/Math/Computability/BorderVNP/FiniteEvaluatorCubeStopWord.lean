@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenRoom
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenRoom
 
 /-! # The cube's last address in a fitted evaluator -/
 

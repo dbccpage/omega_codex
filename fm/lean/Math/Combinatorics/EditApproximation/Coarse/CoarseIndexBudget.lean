@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseIndexedCompare
-import combinatorics.edit_approximation.coarse.CoarseBinaryWeight
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedCompare
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryWeight
 
 namespace OAI
 

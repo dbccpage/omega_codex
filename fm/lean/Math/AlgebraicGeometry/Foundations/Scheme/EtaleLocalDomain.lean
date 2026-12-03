@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.TensorIntegralClosure
-import algebraic_geometry.foundations.scheme.DomainFromGenericFiber
+import AlgebraicGeometry.Foundations.Scheme.TensorIntegralClosure
+import AlgebraicGeometry.Foundations.Scheme.DomainFromGenericFiber
 import Mathlib.RingTheory.Unramified.Field
 import Mathlib.RingTheory.Flat.Localization
 

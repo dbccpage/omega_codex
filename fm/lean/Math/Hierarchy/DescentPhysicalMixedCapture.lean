@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalMixedWords
+import Hierarchy.DescentPhysicalMixedWords
 
 namespace OAI
 /-! # All candidate channels from their original root, contact and peer scans -/

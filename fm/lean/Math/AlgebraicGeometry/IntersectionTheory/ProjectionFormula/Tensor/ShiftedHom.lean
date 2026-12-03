@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.Triangulated
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.Triangulated
 import Mathlib.CategoryTheory.Shift.ShiftedHom
 
 /-! # Shifted Hom -/

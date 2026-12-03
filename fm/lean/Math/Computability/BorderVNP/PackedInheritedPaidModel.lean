@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedPaidState
-import computability.border_vnp.PackedInheritedFieldWeight
-import computability.border_vnp.PackedInheritedRoundValue
-import computability.border_vnp.PackedBankBoxTags
+import Computability.BorderVNP.PackedInheritedPaidState
+import Computability.BorderVNP.PackedInheritedFieldWeight
+import Computability.BorderVNP.PackedInheritedRoundValue
+import Computability.BorderVNP.PackedBankBoxTags
 
 /-! # Paid-site birth on the sewn combining-step layout
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowPointwise
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowPointwise
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Topology.Order.ProjIcc
 

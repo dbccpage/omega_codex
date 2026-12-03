@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FiniteFlatTopDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyEulerCharacteristic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FiniteFlatTopDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyEulerCharacteristic
 
 /-! # Polarization Cohomology -/
 

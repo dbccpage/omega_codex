@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMReservePrefixReplay
-import hierarchy.ProtocolRAMPaidPrefixRank
-import hierarchy.ProtocolRAMCatalystArchiveDirectory
+import Hierarchy.ProtocolRAMReservePrefixReplay
+import Hierarchy.ProtocolRAMPaidPrefixRank
+import Hierarchy.ProtocolRAMCatalystArchiveDirectory
 
 namespace OAI
 /-! # True chronological prefixes of the original owner and debit archive -/

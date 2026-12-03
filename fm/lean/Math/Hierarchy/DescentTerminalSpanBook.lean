@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSpanCounts
-import hierarchy.DescentTerminalBookedGates
+import Hierarchy.DescentTerminalSpanCounts
+import Hierarchy.DescentTerminalBookedGates
 
 namespace OAI
 /-! # One marker per charged site identifies both occupied and unused rows -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentIncidentRankIssue
-import hierarchy.DescentParentFilterRoster
-import hierarchy.DescentOrdinaryParallelSide
+import Hierarchy.DescentIncidentRankIssue
+import Hierarchy.DescentParentFilterRoster
+import Hierarchy.DescentOrdinaryParallelSide
 
 namespace OAI
 /-! # Order all incident parents by their compressed native source, then by their donor ticket -/

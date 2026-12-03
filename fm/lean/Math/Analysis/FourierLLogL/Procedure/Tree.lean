@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Play
+import Analysis.FourierLLogL.Procedure.Play
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

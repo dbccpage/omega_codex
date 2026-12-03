@@ -4,7 +4,7 @@ import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.NormNum
-import algebraic_geometry.plane_curves.Automorphic
+import AlgebraicGeometry.PlaneCurves.Automorphic
 
 namespace OAI
 

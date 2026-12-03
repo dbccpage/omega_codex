@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.GroupedCharactersTransform
-import number_theory.ostmann.supply.UnitWeightPolynomial
+import NumberTheory.Ostmann.Supply.GroupedCharactersTransform
+import NumberTheory.Ostmann.Supply.UnitWeightPolynomial
 
 namespace OAI
 

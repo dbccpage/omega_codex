@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.coloring.Matching
-import linear_algebra.matrix_exponent.coloring.Shift
+import LinearAlgebra.MatrixExponent.Coloring.Matching
+import LinearAlgebra.MatrixExponent.Coloring.Shift
 
 /-!
 # Parallel bisection of a regular bipartite graph

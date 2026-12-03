@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInitialTraceFrame
-import three_flat.diagonal.TraceEndpointSlice
+import ThreeFlat.RAM.HistoryInitialTraceFrame
+import ThreeFlat.Diagonal.TraceEndpointSlice
 
 namespace OAI
 /-! # The selected S12 endpoint words are the actual old and new pair pins -/

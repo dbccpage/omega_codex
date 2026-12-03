@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.ResolutionExactImage
-import algebraic_geometry.comparison.betti.InjectiveFlasque
-import algebraic_geometry.comparison.betti.FlasqueNatQuasiIso
-import algebraic_topology.cohomology.singular.SheafFlasque
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
+import AlgebraicGeometry.Comparison.Betti.InjectiveFlasque
+import AlgebraicGeometry.Comparison.Betti.FlasqueNatQuasiIso
+import AlgebraicTopology.Cohomology.Singular.SheafFlasque
 
 /-! # Singular Injective -/
 

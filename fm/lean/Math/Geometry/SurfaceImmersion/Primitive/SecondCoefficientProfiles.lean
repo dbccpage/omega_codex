@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CoefficientJetBounds
-import geometry.surface_immersion.primitive.PeriodicCoefficientProfiles
-import geometry.surface_immersion.primitive.JetVelocityCoordinates
+import Geometry.SurfaceImmersion.Geometry.CoefficientJetBounds
+import Geometry.SurfaceImmersion.Primitive.PeriodicCoefficientProfiles
+import Geometry.SurfaceImmersion.Primitive.JetVelocityCoordinates
 
 namespace OAI
 

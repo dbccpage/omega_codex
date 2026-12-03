@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.CentralizerFlow
+import NumberTheory.DukePrimeDegree.Dynamics.CentralizerFlow
 
 namespace OAI
 

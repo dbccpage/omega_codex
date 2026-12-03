@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Prod
-import computability.unique_games.pcp.AssignmentTester
+import Computability.UniqueGames.PCP.AssignmentTester
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ObservableDisintegration
-import probability.free_ising.posterior.ProjectedObservationRecovery
+import Probability.FreeIsing.Estimates.ObservableDisintegration
+import Probability.FreeIsing.Posterior.ProjectedObservationRecovery
 
 namespace OAI
 

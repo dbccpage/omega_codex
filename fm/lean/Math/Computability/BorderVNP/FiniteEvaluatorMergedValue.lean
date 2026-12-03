@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorMergedSite
-import computability.border_vnp.FiniteDiagonalOwnedCellProduct
+import Computability.BorderVNP.FiniteEvaluatorMergedSite
+import Computability.BorderVNP.FiniteDiagonalOwnedCellProduct
 
 /-! # Complete staged field packets and their original owned-cell sums -/
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ConjugatedWeightCoordinates
-import number_theory.arithmetic_groups.lattices.AnisotropicIntegerWeights
+import NumberTheory.ArithmeticGroups.Lattices.ConjugatedWeightCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicIntegerWeights
 
 /-! # Conjugated Weight Cocharacter -/
 

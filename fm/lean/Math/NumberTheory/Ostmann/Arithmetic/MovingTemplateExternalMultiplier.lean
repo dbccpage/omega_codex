@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplatePatternMultiplier
-import number_theory.ostmann.arithmetic.MovingWeightedDiagonalRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingTemplatePatternMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedDiagonalRelabel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedDictionaryRoom
-import computability.border_vnp.DiagonalRoutedConstantInstall
-import computability.border_vnp.FiniteEvaluatorSharedCubeSource
+import Computability.BorderVNP.DiagonalSignedDictionaryRoom
+import Computability.BorderVNP.DiagonalRoutedConstantInstall
+import Computability.BorderVNP.FiniteEvaluatorSharedCubeSource
 
 /-! # The actual signed cube operand table at the end of a scheduled delivery -/
 

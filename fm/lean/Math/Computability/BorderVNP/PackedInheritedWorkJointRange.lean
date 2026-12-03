@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointSeedStorage
-import computability.border_vnp.PackedInheritedWorkHorizon
-import computability.border_vnp.PackedHistorySeedWord
+import Computability.BorderVNP.DiagonalJointSeedStorage
+import Computability.BorderVNP.PackedInheritedWorkHorizon
+import Computability.BorderVNP.PackedHistorySeedWord
 
 /-! # Word and rectangle inputs to the width compiler at the chosen processor exponent -/
 

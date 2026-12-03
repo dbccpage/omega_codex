@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.PolarizationFactor
-import representation_theory.theta.geometric.IntegralDualLattice
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationFactor
+import RepresentationTheory.Theta.Geometric.IntegralDualLattice
 import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Integral Dual Le -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticRationalTemplateLower
-import probability.invariant_ising.magnetic.MagneticVariationalContinuity
-import probability.invariant_ising.magnetic.MagneticVariationalBounds
+import Probability.InvariantIsing.Magnetic.MagneticRationalTemplateLower
+import Probability.InvariantIsing.Magnetic.MagneticVariationalContinuity
+import Probability.InvariantIsing.Magnetic.MagneticVariationalBounds
 
 namespace OAI
 

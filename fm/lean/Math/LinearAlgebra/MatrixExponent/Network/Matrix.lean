@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.CompareExchange
+import LinearAlgebra.MatrixExponent.CompareExchange
 import Mathlib.Data.Matrix.Block
 import Mathlib.Data.Nat.Log
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.LinearAlgebra.Matrix.Reindex
 import Mathlib.LinearAlgebra.Matrix.ToLin
-import linear_algebra.matrix_exponent.network.Dense
+import LinearAlgebra.MatrixExponent.Network.Dense
 
 section
 namespace OAI.LinearAlgebra.MatrixExponent

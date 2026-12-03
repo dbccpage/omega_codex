@@ -1,11 +1,11 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.decoding.SumDiagonal
-import combinatorics.ramsey_five.geometry.SampledPoints
-import combinatorics.ramsey_five.geometry.MassHyperplane
-import combinatorics.ramsey_five.geometry.AbsModifiedPointScore
-import combinatorics.ramsey_five.probability.MomentTailRatio
-import combinatorics.ramsey_five.entropy.ValidationBudgetWide
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Decoding.SumDiagonal
+import Combinatorics.RamseyFive.Geometry.SampledPoints
+import Combinatorics.RamseyFive.Geometry.MassHyperplane
+import Combinatorics.RamseyFive.Geometry.AbsModifiedPointScore
+import Combinatorics.RamseyFive.Probability.MomentTailRatio
+import Combinatorics.RamseyFive.Entropy.ValidationBudgetWide
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.LocalFutureKernelConstancy
-import number_theory.duke_prime_degree.entropy.WholeFutureCountableCover
-import number_theory.duke_prime_degree.geometry.RootPrefixCountableAtlas
+import NumberTheory.DukePrimeDegree.Entropy.LocalFutureKernelConstancy
+import NumberTheory.DukePrimeDegree.Entropy.WholeFutureCountableCover
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixCountableAtlas
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import probability.invariant_ising.fields.FieldEntropySequence
-import probability.invariant_ising.fields.FieldPairingContinuity
-import probability.invariant_ising.fields.FieldPartitionSupport
-import probability.invariant_ising.spectral.SpectralPathLimit
-import probability.invariant_ising.core.FiniteVariationalBounds
+import Probability.InvariantIsing.Fields.FieldEntropySequence
+import Probability.InvariantIsing.Fields.FieldPairingContinuity
+import Probability.InvariantIsing.Fields.FieldPartitionSupport
+import Probability.InvariantIsing.Spectral.SpectralPathLimit
+import Probability.InvariantIsing.Core.FiniteVariationalBounds
 
 namespace OAI
 

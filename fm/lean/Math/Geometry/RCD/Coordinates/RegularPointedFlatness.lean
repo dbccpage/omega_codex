@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.UniformRegularFlatnessInput
-import geometry.rcd.metric.VolumeRigidityInput
-import geometry.rcd.metric.VolumeRegime
+import Geometry.RCD.Coordinates.UniformRegularFlatnessInput
+import Geometry.RCD.Metric.VolumeRigidityInput
+import Geometry.RCD.Metric.VolumeRegime
 
 namespace OAI
 

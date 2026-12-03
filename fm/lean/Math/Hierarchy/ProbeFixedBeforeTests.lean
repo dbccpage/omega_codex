@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedGuardPages
 
 namespace OAI
 /-! # Score pages and stock receipts before testing the current trial -/

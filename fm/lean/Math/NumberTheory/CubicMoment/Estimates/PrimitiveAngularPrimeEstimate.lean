@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularSquareCompletion
-import number_theory.cubic_moment.estimates.HeckePrimeSquareDisk
-import number_theory.cubic_moment.estimates.CubicPrimeConductorScale
+import NumberTheory.CubicMoment.Angular.AngularSquareCompletion
+import NumberTheory.CubicMoment.Estimates.HeckePrimeSquareDisk
+import NumberTheory.CubicMoment.Estimates.CubicPrimeConductorScale
 
 namespace OAI
 

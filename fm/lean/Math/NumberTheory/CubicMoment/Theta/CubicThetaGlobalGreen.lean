@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGlobalWeakInverse
-import number_theory.cubic_moment.theta.CubicThetaPositiveContraction
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalWeakInverse
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveContraction
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

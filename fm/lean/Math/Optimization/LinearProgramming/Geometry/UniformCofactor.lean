@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.UniformCopyTable
-import optimization.linear_programming.geometry.UniformGramLayout
-import optimization.linear_programming.compression.UniformDetFrame
+import Optimization.LinearProgramming.Geometry.UniformCopyTable
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
+import Optimization.LinearProgramming.Compression.UniformDetFrame
 
 /-! The fixed cofactor callback for the Gram inverse. It nests a row-substituted
 table construction and one uniform Bird determinant inside the outer table loop. -/

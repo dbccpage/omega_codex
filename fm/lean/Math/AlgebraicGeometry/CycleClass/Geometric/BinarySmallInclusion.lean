@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SmallMayerVietoris
-import algebraic_geometry.cycle_class.geometric.SmallChainImage
+import AlgebraicGeometry.CycleClass.Geometric.SmallMayerVietoris
+import AlgebraicGeometry.CycleClass.Geometric.SmallChainImage
 
 /-! # Binary Small Inclusion -/
 

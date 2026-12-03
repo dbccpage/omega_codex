@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.PartitionAveraging
+import Analysis.TracialSplitting.PartitionAveraging
 
 namespace OAI
 

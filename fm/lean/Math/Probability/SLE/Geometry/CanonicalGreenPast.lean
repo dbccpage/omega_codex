@@ -1,7 +1,7 @@
-import probability.sle.loewner.CanonicalRadiusKernel
-import probability.sle.geometry.SpatialPastKernels
-import probability.sle.stochastic.DriverPastFactorization
-import probability.sle.mass.GreenMeasureSupport
+import Probability.SLE.Loewner.CanonicalRadiusKernel
+import Probability.SLE.Geometry.SpatialPastKernels
+import Probability.SLE.Stochastic.DriverPastFactorization
+import Probability.SLE.Mass.GreenMeasureSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.CDF
+import Probability.GammaPassage.CDF
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 

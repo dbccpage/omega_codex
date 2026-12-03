@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.RealNodeSupport
-import number_theory.ostmann.arithmetic.BulkSlotPolynomials
-import number_theory.ostmann.characters.PolynomialCellSupports
+import NumberTheory.Ostmann.Arithmetic.RealNodeSupport
+import NumberTheory.Ostmann.Arithmetic.BulkSlotPolynomials
+import NumberTheory.Ostmann.Characters.PolynomialCellSupports
 
 namespace OAI
 

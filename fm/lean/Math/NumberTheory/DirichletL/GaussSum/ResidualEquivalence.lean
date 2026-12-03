@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.row_completion.ControlledPrimeStrata
-import number_theory.dirichlet_l.row_completion.FreePrimePools
+import NumberTheory.DirichletL.RowCompletion.ControlledPrimeStrata
+import NumberTheory.DirichletL.RowCompletion.FreePrimePools
 
 namespace OAI
 

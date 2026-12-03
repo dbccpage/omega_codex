@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.WeakProduct
-import analysis.coulomb_ionization.form_domain.CoulombCoercivity
-import analysis.coulomb_ionization.form_domain.FormBottom
-import analysis.coulomb_ionization.variational.L2
+import Analysis.CoulombIonization.FormDomain.WeakProduct
+import Analysis.CoulombIonization.FormDomain.CoulombCoercivity
+import Analysis.CoulombIonization.FormDomain.FormBottom
+import Analysis.CoulombIonization.Variational.L2
 
 namespace OAI
 

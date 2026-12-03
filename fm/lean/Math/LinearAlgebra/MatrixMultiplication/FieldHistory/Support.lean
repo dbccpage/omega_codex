@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_history.Counts
-import linear_algebra.matrix_multiplication.recovery.HistorySupport
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalCW
-import linear_algebra.matrix_multiplication.recovery.InheritedMaskMargins
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Counts
+import LinearAlgebra.MatrixMultiplication.Recovery.HistorySupport
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalCW
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMaskMargins
 
 namespace OAI
 

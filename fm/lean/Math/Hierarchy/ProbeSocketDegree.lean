@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeCoreBoard
 
 namespace OAI
 /-! # Local incidence of the fixed identifications and the public sampler sockets -/

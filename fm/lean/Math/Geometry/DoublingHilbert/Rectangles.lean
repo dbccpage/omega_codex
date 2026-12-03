@@ -1,4 +1,4 @@
-import geometry.doubling_hilbert.Integration
+import Geometry.DoublingHilbert.Integration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.RootDiagonalTransfer
+import Probability.SKGap.Stability.RootDiagonalTransfer
 
 namespace OAI
 

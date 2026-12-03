@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.sheet_flows.FormulaProfiles
-import mathematical_physics.sheet_flows.CircuitPrograms
+import MathematicalPhysics.SheetFlows.FormulaProfiles
+import MathematicalPhysics.SheetFlows.CircuitPrograms
 
 namespace OAI
 

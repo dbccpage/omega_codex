@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.MeanDerivativeContinuous
-import probability.sk_value.processes.StripPaths
-import probability.sk_value.equations.LiteralNormalizer
+import Probability.SKValue.Evolution.MeanDerivativeContinuous
+import Probability.SKValue.Processes.StripPaths
+import Probability.SKValue.Equations.LiteralNormalizer
 
 namespace OAI
 

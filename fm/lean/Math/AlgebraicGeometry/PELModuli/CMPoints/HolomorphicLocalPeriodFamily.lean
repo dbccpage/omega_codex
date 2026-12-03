@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.LocalPeriodLogarithm
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicPeriodExtension
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPeriodLogarithm
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicPeriodExtension
 
 /-! # Holomorphic Local Period Family -/
 

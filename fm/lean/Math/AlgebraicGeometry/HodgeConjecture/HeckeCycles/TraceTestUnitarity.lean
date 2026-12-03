@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FunctionUnitarity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TraceTestHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FunctionUnitarity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TraceTestHeisenberg
 
 /-! # Trace Test Unitarity -/
 

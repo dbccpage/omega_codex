@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityVanishingPenalty
-import probability.invariant_ising.cavity.CavityHaarSpinModel
+import Probability.InvariantIsing.Cavity.CavityVanishingPenalty
+import Probability.InvariantIsing.Cavity.CavityHaarSpinModel
 
 namespace OAI
 

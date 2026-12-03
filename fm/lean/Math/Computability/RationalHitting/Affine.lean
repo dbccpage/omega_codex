@@ -1,4 +1,4 @@
-import computability.rational_hitting.Evaluation
+import Computability.RationalHitting.Evaluation
 
 namespace OAI
 

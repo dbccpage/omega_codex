@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.GeodesicCauchy
-import analysis.rcd_heat.SqrtPairSlope
+import Analysis.RCDHeat.GeodesicCauchy
+import Analysis.RCDHeat.SqrtPairSlope
 
 namespace OAI
 

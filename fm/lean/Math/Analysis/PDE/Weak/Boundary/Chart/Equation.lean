@@ -1,7 +1,7 @@
-import analysis.pde.weak.boundary.chart.Coefficient
-import analysis.pde.weak.boundary.H1BoundedChart
-import analysis.pde.weak.elliptic.SmoothExtension
-import analysis.pde.variational.LocalizedEquation
+import Analysis.PDE.Weak.Boundary.Chart.Coefficient
+import Analysis.PDE.Weak.Boundary.H1BoundedChart
+import Analysis.PDE.Weak.Elliptic.SmoothExtension
+import Analysis.PDE.Variational.LocalizedEquation
 
 noncomputable section
 open Set Filter _root_.MeasureTheory InnerProductSpace

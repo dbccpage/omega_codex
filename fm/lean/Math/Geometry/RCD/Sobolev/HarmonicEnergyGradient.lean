@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.GradientProductInput
-import geometry.rcd.sobolev.PoissonSpanLift
-import geometry.rcd.sobolev.ResidualBochnerMass
+import Geometry.RCD.Sobolev.GradientProductInput
+import Geometry.RCD.Sobolev.PoissonSpanLift
+import Geometry.RCD.Sobolev.ResidualBochnerMass
 
 namespace OAI
 

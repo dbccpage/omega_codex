@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryEq
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryEq
 
 /-! # Period From Graph -/
 

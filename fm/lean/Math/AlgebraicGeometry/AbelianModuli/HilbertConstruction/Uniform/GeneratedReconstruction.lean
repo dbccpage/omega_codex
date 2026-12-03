@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.ProjectiveFamily
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyReconstruction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.ProjectiveFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyReconstruction
 
 /-! # Generated Reconstruction -/
 

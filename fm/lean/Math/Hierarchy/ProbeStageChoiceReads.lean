@@ -1,5 +1,5 @@
-import hierarchy.ProbeStagePreparedWords
-import hierarchy.ProbeStageRecordChoice
+import Hierarchy.ProbeStagePreparedWords
+import Hierarchy.ProbeStageRecordChoice
 
 namespace OAI
 /-! # Physical counter, mask, and string reads at the chooser's two checkpoints -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorWindowSize
-import hierarchy.DescentRetainedOverlapSize
+import Hierarchy.DescentRotorWindowSize
+import Hierarchy.DescentRetainedOverlapSize
 
 namespace OAI
 /-! # Address chart for the sorted donor selector and the fixed-width retile -/

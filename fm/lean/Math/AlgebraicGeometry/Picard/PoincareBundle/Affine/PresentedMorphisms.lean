@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Gluing
-import algebraic_geometry.picard.poincare_bundle.PresentedMapNaturality
-import algebraic_geometry.picard.poincare_bundle.GluingSquares
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Gluing
+import AlgebraicGeometry.Picard.PoincareBundle.PresentedMapNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.GluingSquares
 
 /-! # Presented Morphisms -/
 

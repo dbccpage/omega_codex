@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedTicketWords
-import hierarchy.DescentDatedNativeTicketRead
-import hierarchy.DescentDatedTicketResolve
+import Hierarchy.DescentDatedTicketWords
+import Hierarchy.DescentDatedNativeTicketRead
+import Hierarchy.DescentDatedTicketResolve
 
 namespace OAI
 /-! # Resolving all eight values returned by the native ticket expressions -/

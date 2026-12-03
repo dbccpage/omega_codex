@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.diagonal.OpenZero
-import algebraic_geometry.cycle_class.thom.affine.DiagonalSubmersion
-import algebraic_geometry.cycle_class.thom.BaseOpenLiftAnalytic
-import algebraic_geometry.cycle_class.thom.EquationThomClass
-import algebraic_geometry.cycle_class.thom.BaseVectorNormal
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenZero
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalSubmersion
+import AlgebraicGeometry.CycleClass.Thom.BaseOpenLiftAnalytic
+import AlgebraicGeometry.CycleClass.Thom.EquationThomClass
+import AlgebraicGeometry.CycleClass.Thom.BaseVectorNormal
 
 /-! # Open Normal -/
 

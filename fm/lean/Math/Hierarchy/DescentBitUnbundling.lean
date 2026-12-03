@@ -1,4 +1,4 @@
-import hierarchy.DescentLocalBitHistory
+import Hierarchy.DescentLocalBitHistory
 
 namespace OAI
 /-! # Exact bit readdressing when marked physical cables split into grain-sized cables -/

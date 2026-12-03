@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.coupling.FreshClipping
-import probability.ballisticity.estimates.CellFailure
-import probability.ballisticity.coupling.CellSeedParameters
+import Probability.Ballisticity.Coupling.FreshClipping
+import Probability.Ballisticity.Estimates.CellFailure
+import Probability.Ballisticity.Coupling.CellSeedParameters
 
 namespace OAI
 

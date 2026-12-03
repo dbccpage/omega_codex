@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.PivotAlphabetMembership
-import combinatorics.sharp_ramsey.trees.PivotIndexCost
+import Combinatorics.SharpRamsey.Trees.PivotAlphabetMembership
+import Combinatorics.SharpRamsey.Trees.PivotIndexCost
 
 namespace OAI
 

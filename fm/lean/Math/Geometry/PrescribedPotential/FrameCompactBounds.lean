@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CompactHomogeneousBounds
-import geometry.prescribed_potential.WirtingerCalculus
-import geometry.prescribed_potential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.CompactHomogeneousBounds
+import Geometry.PrescribedPotential.WirtingerCalculus
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
 
 namespace OAI
 

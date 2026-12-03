@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorShrinkSlotFootprint
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorSourceScanned
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorShrinkSlotFootprint
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorSourceScanned
 
 /-!
 # The six successor - incidence copy launches in the refresh script

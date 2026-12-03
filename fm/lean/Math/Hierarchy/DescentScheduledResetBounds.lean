@@ -1,8 +1,8 @@
-import hierarchy.DescentInitialArgumentCapacity
-import hierarchy.DescentCapAtAge
-import hierarchy.DescentResetSignedTokenWidth
-import hierarchy.DescentScheduledEntranceRoom
-import hierarchy.DescentCalibratedResetChart
+import Hierarchy.DescentInitialArgumentCapacity
+import Hierarchy.DescentCapAtAge
+import Hierarchy.DescentResetSignedTokenWidth
+import Hierarchy.DescentScheduledEntranceRoom
+import Hierarchy.DescentCalibratedResetChart
 
 namespace OAI
 /-! # The instantiated complete reset date, from its true previous floor to its final published bank -/

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.BoundaryParity
+import Analysis.LiebThirring.BoundaryParity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ConditionalPositiveField
+import Analysis.CoulombRadii.RandomFields.ConditionalPositiveField
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.MapPureTrace
-import number_theory.padic_hodge.integral_comparison.affine.ChartSections
-import arithmetic_geometry.ordinary_locus.openness.FiniteFlatChartModule
+import NumberTheory.PadicHodge.IntegralComparison.Finite.MapPureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteFlatChartModule
 import Mathlib.RingTheory.Flat.EquationalCriterion
 
 /-! # Flat Coefficient Sections -/

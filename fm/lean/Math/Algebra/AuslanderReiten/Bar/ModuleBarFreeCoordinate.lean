@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.ModuleBar
+import Algebra.AuslanderReiten.Bar.ModuleBar
 
 namespace OAI
 

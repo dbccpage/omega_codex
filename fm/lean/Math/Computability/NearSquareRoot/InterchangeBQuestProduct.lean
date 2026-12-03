@@ -1,4 +1,4 @@
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-!
 # Space-bounded oracle calls on a packed pair

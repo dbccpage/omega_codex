@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.ComplexPhaseCoordinates
-import representation_theory.theta.adelic.FieldFrameTransport
+import RepresentationTheory.Theta.Adelic.ComplexPhaseCoordinates
+import RepresentationTheory.Theta.Adelic.FieldFrameTransport
 
 /-! # Intrinsic Real Phase -/
 

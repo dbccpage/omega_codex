@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombPackets
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombPackets
 
 namespace OAI
 

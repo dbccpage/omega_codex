@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechPushforward
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechPushforward
 
 /-! # Cech Pullback Homology -/
 

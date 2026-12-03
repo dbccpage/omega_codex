@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 namespace OAI

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceLower
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceLower
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedFamily
 
 namespace OAI
 

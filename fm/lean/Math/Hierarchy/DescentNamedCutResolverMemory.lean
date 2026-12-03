@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedResolverWordFrame
-import hierarchy.DescentRegisteredSignedMemory
-import hierarchy.DescentDatedOrdinaryRegisteredOperand
+import Hierarchy.DescentDatedResolverWordFrame
+import Hierarchy.DescentRegisteredSignedMemory
+import Hierarchy.DescentDatedOrdinaryRegisteredOperand
 
 namespace OAI
 /-! The observed physical resolver words on the original ordinary date's argument writer. -/

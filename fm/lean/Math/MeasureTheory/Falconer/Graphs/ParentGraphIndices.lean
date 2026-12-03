@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.ParentBinFamily
-import measure_theory.falconer.graphs.GraphActualQuadCells
-import measure_theory.falconer.graphs.GraphParentDiameter
+import MeasureTheory.Falconer.Recursion.ParentBinFamily
+import MeasureTheory.Falconer.Graphs.GraphActualQuadCells
+import MeasureTheory.Falconer.Graphs.GraphParentDiameter
 
 namespace OAI
 

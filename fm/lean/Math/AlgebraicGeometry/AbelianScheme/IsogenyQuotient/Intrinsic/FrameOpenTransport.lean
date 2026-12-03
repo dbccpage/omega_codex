@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TranslationFrameCoefficients
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.ConcreteFrames
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.SectionEquivalence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TranslationFrameCoefficients
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.ConcreteFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.SectionEquivalence
 
 /-! # Frame Open Transport -/
 

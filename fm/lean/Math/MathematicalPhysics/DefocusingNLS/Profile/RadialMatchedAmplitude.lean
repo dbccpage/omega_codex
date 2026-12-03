@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedVelocity
-import mathematical_physics.defocusing_nls.profile.RadialAmplitudePotentialDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedVelocity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAmplitudePotentialDerivative
 
 namespace OAI
 

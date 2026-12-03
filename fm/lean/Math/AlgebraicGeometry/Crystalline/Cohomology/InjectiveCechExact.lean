@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.InjectiveCechDuality
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveCechDuality
 
 /-! # Injective Cech Exact -/
 

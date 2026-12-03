@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.ShiftedPolynomialDP
-import algebraic_geometry.crystalline.cohomology.free_relative.Poincare
+import AlgebraicGeometry.Crystalline.Cohomology.ShiftedPolynomialDP
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Poincare
 
 /-! # Shifted Polynomial Complex -/
 

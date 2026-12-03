@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.Parameters
-import combinatorics.planar_l1.Execution
+import Combinatorics.PlanarL1.Parameters
+import Combinatorics.PlanarL1.Execution
 
 namespace OAI
 

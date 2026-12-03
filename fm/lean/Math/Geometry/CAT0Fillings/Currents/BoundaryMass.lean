@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.LevelLocality
+import Geometry.CAT0Fillings.Currents.LevelLocality
 
 namespace OAI
 

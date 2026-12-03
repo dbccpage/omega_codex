@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.AffineSelfBound
+import NumberTheory.Ostmann.Tree.AffineSelfBound
 
 namespace OAI
 

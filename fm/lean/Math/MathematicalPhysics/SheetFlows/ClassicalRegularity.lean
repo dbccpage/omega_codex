@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.ScheduledForce
+import MathematicalPhysics.SheetFlows.ScheduledForce
 
 namespace OAI
 

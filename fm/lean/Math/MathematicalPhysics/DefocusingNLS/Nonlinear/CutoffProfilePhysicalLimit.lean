@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMovingPath
-import mathematical_physics.defocusing_nls.linear.SchwartzPhysicalSampling
-import mathematical_physics.defocusing_nls.linear.ExpandingSmoothFilter
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMovingPath
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPhysicalSampling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSmoothFilter
 
 namespace OAI
 

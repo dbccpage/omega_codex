@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannIndependent
+import Computability.VPVNP.GrassmannIndependent
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 
 /-!

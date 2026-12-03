@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.CrystallineTwistNaturality
-import number_theory.padic_hodge.period_invariants.ChangedCoefficientSheafification
-import number_theory.padic_hodge.period_invariants.ConstantCoefficientCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistNaturality
+import NumberTheory.PadicHodge.PeriodInvariants.ChangedCoefficientSheafification
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantCoefficientCoherence
 
 /-! # Crystalline Twist Generators -/
 

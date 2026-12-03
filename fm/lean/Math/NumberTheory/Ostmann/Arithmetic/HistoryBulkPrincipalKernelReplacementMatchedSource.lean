@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalKernelReplacementMatchedFinite
-import number_theory.ostmann.arithmetic.HistoryPairKernelProductReplacementMatched
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalKernelReplacementMatchedFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelProductReplacementMatched
 
 namespace OAI
 

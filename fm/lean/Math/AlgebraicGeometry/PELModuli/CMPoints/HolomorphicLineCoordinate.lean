@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.NegativeLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NegativeLine
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 
 /-! # Holomorphic Line Coordinate -/

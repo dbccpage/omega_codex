@@ -1,10 +1,10 @@
-import geometry.cylinder_covering.beams.MainDefinitions
-import geometry.cylinder_covering.beams.Finite
-import geometry.cylinder_covering.beams.ShortenedBeamStrip
-import geometry.cylinder_covering.beams.Rectangle
-import geometry.cylinder_covering.beams.Cost
-import geometry.cylinder_covering.convexity.CylinderBridge
-import geometry.cylinder_covering.convexity.RegularCounterexamples
+import Geometry.CylinderCovering.Beams.MainDefinitions
+import Geometry.CylinderCovering.Beams.Finite
+import Geometry.CylinderCovering.Beams.ShortenedBeamStrip
+import Geometry.CylinderCovering.Beams.Rectangle
+import Geometry.CylinderCovering.Beams.Cost
+import Geometry.CylinderCovering.Convexity.CylinderBridge
+import Geometry.CylinderCovering.Convexity.RegularCounterexamples
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LineFrameCocycle
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.AssociativityComponents
+import NumberTheory.PadicHodge.IntegralComparison.LineFrameCocycle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.AssociativityComponents
 
 /-! # Line Frame Refinement -/
 

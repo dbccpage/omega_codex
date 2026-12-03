@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryTensorTotalFunctor
-import algebra.finitistic.ordinary.OrdinaryFiniteConeTriangular
-import algebra.finitistic.ordinary.OrdinaryTensorTotalAcyclic
+import Algebra.Finitistic.Ordinary.OrdinaryTensorTotalFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryFiniteConeTriangular
+import Algebra.Finitistic.Ordinary.OrdinaryTensorTotalAcyclic
 import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 
 namespace OAI

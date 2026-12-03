@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleVertex
+import Algebra.Finitistic.Bimodule.BimoduleVertex
 
 namespace OAI
 noncomputable section

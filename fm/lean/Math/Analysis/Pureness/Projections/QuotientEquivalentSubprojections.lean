@@ -1,5 +1,5 @@
-import analysis.pureness.projections.QuotientNonzeroSpectralCorner
-import analysis.pureness.projections.SpectralCornerPartialIsometry
+import Analysis.Pureness.Projections.QuotientNonzeroSpectralCorner
+import Analysis.Pureness.Projections.SpectralCornerPartialIsometry
 
 namespace OAI
 noncomputable section

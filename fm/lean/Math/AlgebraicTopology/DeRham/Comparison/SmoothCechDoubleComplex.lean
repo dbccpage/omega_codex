@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.SmoothCechAugmentation
+import AlgebraicTopology.DeRham.Comparison.SmoothCechAugmentation
 import Mathlib.Algebra.Homology.TotalComplex
 
 /-! # Smooth Cech Double Complex -/

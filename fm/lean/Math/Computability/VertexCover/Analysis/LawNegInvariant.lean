@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.PoincareOne
-import computability.vertex_cover.analysis.RoundingError
+import Computability.VertexCover.Analysis.PoincareOne
+import Computability.VertexCover.Analysis.RoundingError
 
 namespace OAI
 

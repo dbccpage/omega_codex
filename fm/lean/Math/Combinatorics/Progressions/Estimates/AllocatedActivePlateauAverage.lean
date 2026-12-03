@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedJointWindowIntegral
-import combinatorics.progressions.estimates.AllocatedPeriodicAmbientSiteExpansion
+import Combinatorics.Progressions.Estimates.AllocatedJointWindowIntegral
+import Combinatorics.Progressions.Estimates.AllocatedPeriodicAmbientSiteExpansion
 
 namespace OAI
 

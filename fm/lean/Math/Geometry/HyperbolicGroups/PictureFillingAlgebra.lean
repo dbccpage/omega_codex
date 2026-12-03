@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryRotation
+import Geometry.HyperbolicGroups.BoundaryRotation
 
 namespace OAI
 

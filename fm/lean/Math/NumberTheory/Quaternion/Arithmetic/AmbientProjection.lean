@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.Volume
-import number_theory.quaternion.arithmetic.SelectedArithmeticProduct
+import NumberTheory.Quaternion.Arithmetic.Volume
+import NumberTheory.Quaternion.Arithmetic.SelectedArithmeticProduct
 
 /-! # Ambient Projection -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedOrientation
-import hierarchy.TaggedWideDatedRoleSheets
+import Hierarchy.TaggedWideDatedOrientation
+import Hierarchy.TaggedWideDatedRoleSheets
 
 namespace OAI
 /-! # A single observed original inventory determines all three native date columns -/

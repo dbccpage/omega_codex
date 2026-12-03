@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
-import algebraic_geometry.hilbert_scheme.presentations.graded.ScalarRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ScalarRestriction
 import Mathlib.LinearAlgebra.TensorProduct.Decomposition
 
 /-! # Tensor Polynomial Equiv -/

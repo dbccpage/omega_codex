@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.MellinWeights
-import number_theory.cubic_moment.estimates.ModelPartialSummation
-import number_theory.cubic_gram.IntegerBasis
+import NumberTheory.CubicMoment.Estimates.MellinWeights
+import NumberTheory.CubicMoment.Estimates.ModelPartialSummation
+import NumberTheory.CubicGram.IntegerBasis
 
 namespace OAI
 

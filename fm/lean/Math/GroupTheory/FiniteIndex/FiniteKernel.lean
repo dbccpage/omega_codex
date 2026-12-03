@@ -1,4 +1,4 @@
-import group_theory.finite_index.Powers
+import GroupTheory.FiniteIndex.Powers
 import Mathlib.GroupTheory.Schreier
 import Mathlib.GroupTheory.Abelianization.Defs
 import Mathlib.GroupTheory.Commutator.Finite

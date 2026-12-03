@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.ClosedAnnihilatedDescent
-import number_theory.pi_exponent.approximation.GlobalSectionClearing
+import NumberTheory.PiExponent.Approximation.ClosedAnnihilatedDescent
+import NumberTheory.PiExponent.Approximation.GlobalSectionClearing
 
 namespace OAI
 

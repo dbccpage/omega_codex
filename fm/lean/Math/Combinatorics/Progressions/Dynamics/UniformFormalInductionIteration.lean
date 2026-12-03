@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FormalInductionStage
+import Combinatorics.Progressions.Estimates.FormalInductionStage
 
 namespace OAI
 

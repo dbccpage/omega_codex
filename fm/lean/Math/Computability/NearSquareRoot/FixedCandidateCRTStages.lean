@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateCRTRouting
+import Computability.NearSquareRoot.FixedCandidateCRTRouting
 
 /-! # Packed table stages rendered in the original Dusk record order -/
 

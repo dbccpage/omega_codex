@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.ModFivePerronShift
-import number_theory.two_point_correlations.ModFiveSmoothedPsi
+import NumberTheory.TwoPointCorrelations.ModFivePerronShift
+import NumberTheory.TwoPointCorrelations.ModFiveSmoothedPsi
 
 namespace OAI
 

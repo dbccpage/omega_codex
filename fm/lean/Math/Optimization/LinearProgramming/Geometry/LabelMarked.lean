@@ -1,9 +1,9 @@
-import optimization.linear_programming.geometry.ConcreteOracle
-import optimization.linear_programming.geometry.WireConsensus
-import optimization.linear_programming.geometry.OracleUnique
-import optimization.linear_programming.geometry.MarkedNames
-import optimization.linear_programming.geometry.MarkedLabelControl
-import optimization.linear_programming.geometry.BorderMarkedBatch
+import Optimization.LinearProgramming.Geometry.ConcreteOracle
+import Optimization.LinearProgramming.Geometry.WireConsensus
+import Optimization.LinearProgramming.Geometry.OracleUnique
+import Optimization.LinearProgramming.Geometry.MarkedNames
+import Optimization.LinearProgramming.Geometry.MarkedLabelControl
+import Optimization.LinearProgramming.Geometry.BorderMarkedBatch
 
 /-! The true prefix-query local certificates survive the entire geometric label call. -/
 namespace OAI

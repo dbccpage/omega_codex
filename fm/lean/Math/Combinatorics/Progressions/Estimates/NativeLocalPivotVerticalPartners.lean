@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.NativeLocalPivotVerticalBudget
-import combinatorics.progressions.fourier.WeightedTranslationTwistedCentralFrequency
+import Combinatorics.Progressions.Dynamics.NativeLocalPivotVerticalBudget
+import Combinatorics.Progressions.Fourier.WeightedTranslationTwistedCentralFrequency
 
 namespace OAI
 

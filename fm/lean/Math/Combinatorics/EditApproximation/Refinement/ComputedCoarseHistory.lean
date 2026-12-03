@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseRootHistory
-import combinatorics.edit_approximation.refinement.ComputedCoarseArrayStorage
+import Combinatorics.EditApproximation.Coarse.CoarseRootHistory
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseArrayStorage
 
 namespace OAI
 

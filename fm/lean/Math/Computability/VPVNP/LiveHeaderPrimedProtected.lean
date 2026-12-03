@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderPrimedStages
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.LiveHeaderPrimedStages
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-!
 # Protected memory in the primed header stages

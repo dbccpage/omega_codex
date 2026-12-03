@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinaryEntry
-import hierarchy.DescentProfiledOrdinaryUniformPrimitive
+import Hierarchy.DescentProfiledOrdinaryEntry
+import Hierarchy.DescentProfiledOrdinaryUniformPrimitive
 
 namespace OAI
 /-! The original predecessor operand and role pages have common address coefficients

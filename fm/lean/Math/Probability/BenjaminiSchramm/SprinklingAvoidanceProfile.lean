@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.NormalizedEscapeRisk
-import probability.benjamini_schramm.AvoidanceCostProfile
-import probability.benjamini_schramm.PeakSprinklingCell
+import Probability.BenjaminiSchramm.NormalizedEscapeRisk
+import Probability.BenjaminiSchramm.AvoidanceCostProfile
+import Probability.BenjaminiSchramm.PeakSprinklingCell
 
 namespace OAI
 

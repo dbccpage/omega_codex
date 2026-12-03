@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.UnrestrictedCubicSieve
-import number_theory.cubic_moment.estimates.RepeatedPrimeSupport
-import number_theory.cubic_moment.estimates.StructuredMeanValue
-import number_theory.cubic_moment.estimates.PrimePowerSupport
+import NumberTheory.CubicMoment.Estimates.UnrestrictedCubicSieve
+import NumberTheory.CubicMoment.Estimates.RepeatedPrimeSupport
+import NumberTheory.CubicMoment.Estimates.StructuredMeanValue
+import NumberTheory.CubicMoment.Estimates.PrimePowerSupport
 
 namespace OAI
 

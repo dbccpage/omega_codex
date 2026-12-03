@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.ChernLuLocalInequality
+import Geometry.PrescribedPotential.ChernLuLocalInequality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AllocatedCenteredCapped
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceDetectorCapped
+import NumberTheory.DirichletL.Moments.AllocatedCenteredCapped
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceDetectorCapped
 
 namespace OAI
 

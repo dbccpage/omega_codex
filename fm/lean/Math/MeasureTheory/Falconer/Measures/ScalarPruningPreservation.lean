@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPrefixTruncation
+import MeasureTheory.Falconer.Estimates.ScalarPrefixTruncation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshGridLeaves
+import Computability.NearSquareRoot.PhysicalWalshGridLeaves
 
 /-! # Retaining the recursion descriptor across the fixed-grid plan
 

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.ArtinSeries
-import number_theory.prime_packets.PermutationArtin
+import NumberTheory.PrimePackets.ArtinSeries
+import NumberTheory.PrimePackets.PermutationArtin
 
 namespace OAI
 

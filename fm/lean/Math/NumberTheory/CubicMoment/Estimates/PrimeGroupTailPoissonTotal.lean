@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailPoissonDyadic
-import number_theory.cubic_moment.estimates.PrimeGroupTailPoissonTail
-import number_theory.cubic_moment.estimates.SmallBPoissonScale
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailPoissonDyadic
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailPoissonTail
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonScale
 
 namespace OAI
 

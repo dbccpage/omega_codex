@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.SectionPair
-import algebraic_geometry.divisor_class.chern.SmoothZeroFormFunctions
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.SectionPair
+import AlgebraicGeometry.DivisorClass.Chern.SmoothZeroFormFunctions
 
 /-! # Section Metric -/
 

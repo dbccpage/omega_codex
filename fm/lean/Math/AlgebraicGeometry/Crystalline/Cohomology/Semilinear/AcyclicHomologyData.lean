@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.ExactResolution
-import algebraic_geometry.crystalline.cohomology.semilinear.ExtSections
-import algebraic_geometry.crystalline.cohomology.ExtExact
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionHomologyData
-import algebraic_geometry.crystalline.cohomology.mapped.LeftHomologyIso
+import AlgebraicGeometry.Crystalline.Cohomology.ExactResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.ExtSections
+import AlgebraicGeometry.Crystalline.Cohomology.ExtExact
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionHomologyData
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.LeftHomologyIso
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Acyclic Homology Data -/

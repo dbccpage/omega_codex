@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.BoundedCyclicWords
+import NumberTheory.ArithmeticGroups.Lattices.BoundedCyclicWords
 import Mathlib.Analysis.Normed.Operator.Basic
 
 /-! # Cyclic Word Bounds -/

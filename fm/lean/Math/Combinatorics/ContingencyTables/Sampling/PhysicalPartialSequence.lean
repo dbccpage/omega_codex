@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalRetryTail
-import combinatorics.matching_count.machines.PhysicalProgram
+import Combinatorics.ContingencyTables.Sampling.PhysicalRetryTail
+import Combinatorics.MatchingCount.Machines.PhysicalProgram
 
 namespace OAI
 

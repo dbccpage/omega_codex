@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedCircleCost
-import analysis.circle_domains.transfer.RegularCore
+import Analysis.CircleDomains.Rigidity.MaskedCircleCost
+import Analysis.CircleDomains.Transfer.RegularCore
 
 namespace OAI
 

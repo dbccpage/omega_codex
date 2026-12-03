@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientStructure
-import algebraic_geometry.hilbert_scheme.presentations.relative.Coordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientStructure
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Coordinates
 
 /-! # Projective Ideal Sheaves -/
 

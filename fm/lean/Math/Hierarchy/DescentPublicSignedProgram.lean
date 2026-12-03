@@ -1,6 +1,6 @@
-import hierarchy.DescentMaterialProgramEquality
-import hierarchy.DescentOrdinaryVenueCalendarRead
-import hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentMaterialProgramEquality
+import Hierarchy.DescentOrdinaryVenueCalendarRead
+import Hierarchy.DescentNamedSignedDate
 
 namespace OAI
 /-! # Construct the entire signed program from the two dates and their prior word banks -/

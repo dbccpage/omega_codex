@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientUniqueness
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryQuotientPresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointPresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Embedded
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Group
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryQuotientPresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointPresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Embedded
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Group
 
 /-! # Prescribed Quotient Frobenius -/
 

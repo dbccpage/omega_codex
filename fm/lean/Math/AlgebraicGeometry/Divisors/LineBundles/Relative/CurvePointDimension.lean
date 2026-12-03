@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.DimensionGeneric
-import algebraic_geometry.divisors.line_bundles.principal.PushforwardDimensionDrop
+import AlgebraicGeometry.Divisors.LineBundles.Point.DimensionGeneric
+import AlgebraicGeometry.Divisors.LineBundles.Principal.PushforwardDimensionDrop
 
 /-! # Curve Point Dimension -/
 

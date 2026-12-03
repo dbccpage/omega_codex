@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessorRowLive
-import computability.border_vnp.TeamSiteProcessorRowHalt
+import Computability.BorderVNP.TeamSiteProcessorRowLive
+import Computability.BorderVNP.TeamSiteProcessorRowHalt
 
 /-! # Complete physical processor models for all branch supplies
 

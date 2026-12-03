@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SeparableCoordinates
+import Analysis.LipschitzEquivalence.SeparableCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.determinantal.BorderPolars
+import Algebra.Determinantal.BorderPolars
 
 namespace OAI
 

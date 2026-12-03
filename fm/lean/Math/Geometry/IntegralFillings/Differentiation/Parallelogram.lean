@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.integral_fillings.differentiation.TwoPoint
-import geometry.integral_fillings.geometry.Comparison
-import geometry.integral_fillings.differentiation.Density
+import Geometry.IntegralFillings.Differentiation.TwoPoint
+import Geometry.IntegralFillings.Geometry.Comparison
+import Geometry.IntegralFillings.Differentiation.Density
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.GeometricIndexBoundary
-import analysis.circle_domains.selection.RaySideConnectivity
+import Analysis.CircleDomains.Topology.GeometricIndexBoundary
+import Analysis.CircleDomains.Selection.RaySideConnectivity
 
 namespace OAI
 

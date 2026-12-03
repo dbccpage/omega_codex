@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundNiceNameNormalization
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceNameNormalization
 
 namespace OAI
 

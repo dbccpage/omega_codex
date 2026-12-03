@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundCodedBinaryHeights
+import SetTheory.PartitionPrinciple.Geometry.GroundCodedBinaryHeights
 
 namespace OAI
 

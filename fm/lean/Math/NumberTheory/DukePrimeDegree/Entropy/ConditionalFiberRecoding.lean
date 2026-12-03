@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.ConditionalMapEntropy
-import number_theory.duke_prime_degree.entropy.BilateralConditionalSupport
-import number_theory.duke_prime_degree.entropy.PredecessorSymbols
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalMapEntropy
+import NumberTheory.DukePrimeDegree.Entropy.BilateralConditionalSupport
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorSymbols
 
 namespace OAI
 

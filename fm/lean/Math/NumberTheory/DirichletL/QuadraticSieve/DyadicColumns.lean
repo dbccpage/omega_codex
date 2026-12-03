@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ConstantDirichletSeries
+import NumberTheory.DirichletL.Eisenstein.ConstantDirichletSeries
 
 namespace OAI
 

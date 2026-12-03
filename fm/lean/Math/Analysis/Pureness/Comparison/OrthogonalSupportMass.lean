@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.SupportApproximation
-import analysis.pureness.comparison.FiniteOrthogonalSupply
+import Analysis.Pureness.Comparison.SupportApproximation
+import Analysis.Pureness.Comparison.FiniteOrthogonalSupply
 
 namespace OAI
 open scoped BigOperators ComplexOrder

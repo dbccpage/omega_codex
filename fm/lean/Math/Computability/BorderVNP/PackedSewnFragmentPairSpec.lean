@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnFragmentSource
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.PackedSewnFragmentSource
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-! # Two-fragment boundary of the sparse coalescing circuit -/
 

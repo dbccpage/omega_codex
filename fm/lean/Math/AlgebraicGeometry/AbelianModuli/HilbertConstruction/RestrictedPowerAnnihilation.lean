@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.MultiplicationRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.MultiplicationRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineAnnihilation
 
 /-! # Restricted Power Annihilation -/
 

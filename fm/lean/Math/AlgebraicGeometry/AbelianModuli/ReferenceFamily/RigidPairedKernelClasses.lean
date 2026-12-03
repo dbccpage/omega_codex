@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.NumberFieldCountability
-import algebraic_geometry.abelian_moduli.reference_family.paired.HeckeKernelClassification
-import algebraic_geometry.abelian_moduli.reference_family.pure.PullbackIsoUniqueness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NumberFieldCountability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.HeckeKernelClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.PullbackIsoUniqueness
 
 /-! # Rigid Paired Kernel Classes -/
 

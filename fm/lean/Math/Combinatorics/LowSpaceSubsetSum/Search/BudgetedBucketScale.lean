@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.BudgetedBucketLedger
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedBucketLedger
 
 namespace OAI
 

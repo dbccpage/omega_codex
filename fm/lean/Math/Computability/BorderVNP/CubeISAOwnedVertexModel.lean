@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalVertices
+import Computability.BorderVNP.CubePhysicalVertices
 
 /-! # Numbering exactly the packet vertices incident at one group
 

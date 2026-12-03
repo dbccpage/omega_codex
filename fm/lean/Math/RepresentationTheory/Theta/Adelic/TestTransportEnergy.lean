@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FieldCoordinates
+import RepresentationTheory.Weil.Local.FieldCoordinates
 
 /-! # Test Transport Energy -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.Counting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.Counting
 
 /-! # Counting Operators -/
 

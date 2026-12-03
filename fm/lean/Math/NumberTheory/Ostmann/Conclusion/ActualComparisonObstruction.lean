@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ActualComparisonConsumer
-import number_theory.ostmann.construction.InitialEtaConstructionActual
+import NumberTheory.Ostmann.Conclusion.ActualComparisonConsumer
+import NumberTheory.Ostmann.Construction.InitialEtaConstructionActual
 
 namespace OAI
 

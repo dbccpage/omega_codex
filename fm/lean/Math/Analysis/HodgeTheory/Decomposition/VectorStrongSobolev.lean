@@ -1,8 +1,8 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongSobolev
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevInv
-import analysis.hodge_theory.decomposition.VectorDifferenceConvergence
-import analysis.hodge_theory.decomposition.VectorEmbeddingRange
-import analysis.hodge_theory.decomposition.VectorLocalElliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongSobolev
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevInv
+import Analysis.HodgeTheory.Decomposition.VectorDifferenceConvergence
+import Analysis.HodgeTheory.Decomposition.VectorEmbeddingRange
+import Analysis.HodgeTheory.Decomposition.VectorLocalElliptic
 
 /-! # Vector Strong Sobolev -/
 

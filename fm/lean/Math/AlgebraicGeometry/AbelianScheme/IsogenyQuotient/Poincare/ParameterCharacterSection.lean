@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ParameterKernelCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterLineRecovery
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ParameterKernelCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterLineRecovery
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterProducts
 
 /-! # Parameter Character Section -/
 

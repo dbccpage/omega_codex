@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepRows
-import computability.border_vnp.CubeISALocalRowBootMinimum
+import Computability.BorderVNP.RoutingISASignedPrepRows
+import Computability.BorderVNP.CubeISALocalRowBootMinimum
 
 /-! # The unique raw public declaration of every passing routed assignment
 

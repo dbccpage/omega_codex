@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.CharacterComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.LineCharacterIndependence
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
-import algebraic_geometry.picard.poincare_bundle.vertical.KernelDescent
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineCharacterIndependence
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.KernelDescent
 
 /-! # Character Scalars -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelProducerVolumes
-import computability.border_vnp.PackedCableColumns
-import computability.border_vnp.DiagonalExternalSewVolume
+import Computability.BorderVNP.CubeLabelProducerVolumes
+import Computability.BorderVNP.PackedCableColumns
+import Computability.BorderVNP.DiagonalExternalSewVolume
 
 /-! # Reading the physical traffic volume after both sparse tables are published -/
 

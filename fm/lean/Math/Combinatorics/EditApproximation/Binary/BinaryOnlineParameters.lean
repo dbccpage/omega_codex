@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryPowerStorage
-import combinatorics.edit_approximation.geometry.Parameters
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryPowerStorage
+import Combinatorics.EditApproximation.Geometry.Parameters
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

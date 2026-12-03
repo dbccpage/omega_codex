@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicCoinvariants
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicCoinvariants
 import Mathlib.RepresentationTheory.Invariants
 import Mathlib.LinearAlgebra.Finsupp.LSum
 

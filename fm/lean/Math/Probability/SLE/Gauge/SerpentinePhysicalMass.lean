@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineExponentialMass
-import probability.sle.gauge.RibbonStoppedMassLaw
+import Probability.SLE.Gauge.SerpentineExponentialMass
+import Probability.SLE.Gauge.RibbonStoppedMassLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketFields
+import ThreeFlat.RAM.TraceBucketFields
 
 namespace OAI
 /-! # Word-width bounds for each native four-word field selection -/

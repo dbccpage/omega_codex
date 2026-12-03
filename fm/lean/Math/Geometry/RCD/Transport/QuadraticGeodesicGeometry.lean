@@ -1,5 +1,5 @@
-import geometry.rcd.transport.QuadraticGeodesicUniqueness
-import analysis.rcd_heat.CompressionIntegral
+import Geometry.RCD.Transport.QuadraticGeodesicUniqueness
+import Analysis.RCDHeat.CompressionIntegral
 
 namespace OAI
 

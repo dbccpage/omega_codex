@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import geometry.nodal_sets.elliptic.RealEllipticLocalityLemmas
+import Geometry.NodalSets.Elliptic.RealEllipticLocalityLemmas
 
 namespace OAI
 

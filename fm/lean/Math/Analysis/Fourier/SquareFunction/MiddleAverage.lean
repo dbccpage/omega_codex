@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.LocalizedL2
+import Analysis.Fourier.SquareFunction.LocalizedL2
 
 open OAI.Analysis.Fourier.Wave
 

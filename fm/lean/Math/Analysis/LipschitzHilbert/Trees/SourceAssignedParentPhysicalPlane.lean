@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedPlaneIntegral
-import analysis.lipschitz_hilbert.trees.SourceOriginalPathRegularity
-import analysis.lipschitz_hilbert.trees.SourceAssignedParentMarkedBound
+import Analysis.LipschitzHilbert.Trees.SourceAssignedPlaneIntegral
+import Analysis.LipschitzHilbert.Trees.SourceOriginalPathRegularity
+import Analysis.LipschitzHilbert.Trees.SourceAssignedParentMarkedBound
 
 namespace OAI
 /-! Literal physical reference events imply the original per-top plane bound.

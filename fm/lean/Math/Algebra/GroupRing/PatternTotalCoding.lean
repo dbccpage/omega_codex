@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ComparisonCoding
+import Algebra.GroupRing.ComparisonCoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.ProbeLimits
+import Combinatorics.InfiniteMatroid.ProbeLimits
 
 namespace OAI
 

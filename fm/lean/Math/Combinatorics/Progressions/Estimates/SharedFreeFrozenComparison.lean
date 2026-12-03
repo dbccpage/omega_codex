@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.SharedFreeLowerComparisonBudget
+import Combinatorics.Progressions.Dynamics.SharedFreeLowerComparisonBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UnconditionalStepDrop
-import combinatorics.progressions.nilpotent.RankBracketFactorizationMonotone
+import Combinatorics.Progressions.Estimates.UnconditionalStepDrop
+import Combinatorics.Progressions.Nilpotent.RankBracketFactorizationMonotone
 
 namespace OAI
 

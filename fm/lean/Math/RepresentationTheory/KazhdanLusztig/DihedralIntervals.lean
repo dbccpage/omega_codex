@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.ReflectionOrders
+import RepresentationTheory.KazhdanLusztig.ReflectionOrders
 
 namespace OAI
 

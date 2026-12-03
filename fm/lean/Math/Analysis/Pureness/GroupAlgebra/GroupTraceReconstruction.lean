@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.GroupTraceGNS
-import analysis.pureness.group_algebra.ReducedGroupTrace
-import analysis.pureness.comparison.FaithfulGNS
+import Analysis.Pureness.GroupAlgebra.GroupTraceGNS
+import Analysis.Pureness.GroupAlgebra.ReducedGroupTrace
+import Analysis.Pureness.Comparison.FaithfulGNS
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.IntersectionLaurentCoordinates
-import algebraic_geometry.comparison.betti.projective_twist.CechConeEvaluation
-import algebraic_geometry.comparison.betti.projective.ConeRestriction
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionLaurentCoordinates
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechConeEvaluation
+import AlgebraicGeometry.Comparison.Betti.Projective.ConeRestriction
 
 /-! # Laurent Evaluation -/
 

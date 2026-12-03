@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.ActualGeometryConclusion
+import Analysis.CoulombTransport.ActualGeometryConclusion
 
 namespace OAI
 

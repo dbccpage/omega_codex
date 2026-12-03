@@ -1,6 +1,6 @@
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Topology.ContinuousMap.Weierstrass
-import combinatorics.progressions.fixed_density.Energy
+import Combinatorics.Progressions.FixedDensity.Energy
 
 namespace OAI
 

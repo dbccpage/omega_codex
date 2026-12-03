@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SeedPairRecursion
+import Probability.InvariantIsing.Fields.SeedPairRecursion
 
 namespace OAI
 

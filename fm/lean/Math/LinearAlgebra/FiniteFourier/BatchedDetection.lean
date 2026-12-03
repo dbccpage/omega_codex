@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.BatchedGramValue
-import linear_algebra.finite_fourier.BatchedListPrice
+import LinearAlgebra.FiniteFourier.BatchedGramValue
+import LinearAlgebra.FiniteFourier.BatchedListPrice
 import Mathlib.Tactic
 
 /-! # Quantitative detection of a high-rank projection of the doubled list -/

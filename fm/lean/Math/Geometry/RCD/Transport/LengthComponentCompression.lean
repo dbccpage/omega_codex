@@ -1,6 +1,6 @@
-import geometry.rcd.transport.LengthComponentNode
-import geometry.rcd.transport.LengthComponentDyadic
-import geometry.rcd.transport.MaximalTreeCompression
+import Geometry.RCD.Transport.LengthComponentNode
+import Geometry.RCD.Transport.LengthComponentDyadic
+import Geometry.RCD.Transport.MaximalTreeCompression
 
 namespace OAI
 

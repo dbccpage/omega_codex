@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalSignedFinish
+import Computability.BorderVNP.CubePhysicalSignedFinish
 
 /-! # Inverting an arbitrary common claim at the physical signed native tail -/
 

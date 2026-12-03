@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.ReusePrefix
+import Combinatorics.BalancedRyser.Local.ReusePrefix
 
 namespace OAI
 

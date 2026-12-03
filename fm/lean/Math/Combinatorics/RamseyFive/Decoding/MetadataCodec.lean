@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.FlatAtlas
-import combinatorics.ramsey_five.entropy.MetadataBudget
-import combinatorics.ramsey_five.geometry.FlatPoints
-import combinatorics.ramsey_five.decoding.PublicTraining
+import Combinatorics.RamseyFive.Geometry.FlatAtlas
+import Combinatorics.RamseyFive.Entropy.MetadataBudget
+import Combinatorics.RamseyFive.Geometry.FlatPoints
+import Combinatorics.RamseyFive.Decoding.PublicTraining
 
 namespace OAI
 

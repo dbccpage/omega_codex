@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedNativeDemandRows
+import Computability.BorderVNP.PackedNativeDemandRows
 
 /-! # Reindexing the private and live placement tables of native demands -/
 

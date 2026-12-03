@@ -1,4 +1,4 @@
-import representation_theory.saxl.SizedStrips
+import RepresentationTheory.Saxl.SizedStrips
 
 namespace OAI
 

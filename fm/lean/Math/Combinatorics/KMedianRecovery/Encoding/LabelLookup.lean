@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.HistoryBits
-import combinatorics.k_median_recovery.encoding.LabelMember
+import Combinatorics.KMedianRecovery.Encoding.HistoryBits
+import Combinatorics.KMedianRecovery.Encoding.LabelMember
 
 namespace OAI
 

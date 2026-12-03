@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderPhases
+import Computability.VPVNP.LiveHeaderPhases
 
 /-!
 # Field intervals for the live incident cuts

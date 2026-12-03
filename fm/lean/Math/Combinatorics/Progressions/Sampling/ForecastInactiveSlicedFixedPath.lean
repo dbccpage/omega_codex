@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.AllocatedInactiveResidueScale
-import combinatorics.progressions.lattices.AllocatedSupportedSlicedResidueJet
-import combinatorics.progressions.linear.ContainedSupportedProgressionKernels
+import Combinatorics.Progressions.Lattices.AllocatedInactiveResidueScale
+import Combinatorics.Progressions.Lattices.AllocatedSupportedSlicedResidueJet
+import Combinatorics.Progressions.Linear.ContainedSupportedProgressionKernels
 
 namespace OAI
 

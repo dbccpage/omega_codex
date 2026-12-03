@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinSieveRegularity
-import number_theory.joint_dickman.analysis.MellinSieveQuadratic
+import NumberTheory.JointDickman.Analysis.MellinSieveRegularity
+import NumberTheory.JointDickman.Analysis.MellinSieveQuadratic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.UniformSamples
-import measure_theory.falconer.incidence.IncidenceSampling
-import measure_theory.falconer.estimates.PointSamples
+import MeasureTheory.Falconer.Estimates.UniformSamples
+import MeasureTheory.Falconer.Incidence.IncidenceSampling
+import MeasureTheory.Falconer.Estimates.PointSamples
 
 namespace OAI
 

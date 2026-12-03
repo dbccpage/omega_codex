@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterDistanceTransfer
-import number_theory.joint_dickman.arithmetic.FinitePrimeWeight
+import NumberTheory.JointDickman.Analysis.CharacterDistanceTransfer
+import NumberTheory.JointDickman.Arithmetic.FinitePrimeWeight
 
 namespace OAI
 

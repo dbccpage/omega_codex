@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderServiceHistory
-import optimization.linear_programming.geometry.RecordedHistory
+import Optimization.LinearProgramming.Geometry.BorderServiceHistory
+import Optimization.LinearProgramming.Geometry.RecordedHistory
 
 /-! Lift admissibility of the persistent service from typed histories to a physical scalar
 oracle RAM execution. In particular one common extension fits every answer in an epoch. -/

@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.HalfWave
-import analysis.pde.concentration.CellBoundary
-import analysis.pde.concentration.cylinder.Monotone
+import Analysis.PDE.Concentration.Packet.HalfWave
+import Analysis.PDE.Concentration.CellBoundary
+import Analysis.PDE.Concentration.Cylinder.Monotone
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

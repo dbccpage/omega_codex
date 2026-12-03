@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
-import linear_algebra.matrix_exponent.assembly.history.Reads
-import linear_algebra.matrix_exponent.shaving.FieldStage
-import linear_algebra.matrix_exponent.packing.Beat
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+import LinearAlgebra.MatrixExponent.Assembly.History.Reads
+import LinearAlgebra.MatrixExponent.Shaving.FieldStage
+import LinearAlgebra.MatrixExponent.Packing.Beat
 
 /-! # The dyadic banks and their child channels fit the sorting range -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastPreparedScaleBudget
+import Combinatorics.Progressions.Sampling.ForecastPreparedScaleBudget
 
 namespace OAI
 

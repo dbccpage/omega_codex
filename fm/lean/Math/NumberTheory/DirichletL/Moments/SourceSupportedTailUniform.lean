@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SourceProfileMassUniform
-import number_theory.dirichlet_l.moments.SupportedTailAggregate
-import number_theory.dirichlet_l.moments.SourceZeroEnergy
+import NumberTheory.DirichletL.Moments.SourceProfileMassUniform
+import NumberTheory.DirichletL.Moments.SupportedTailAggregate
+import NumberTheory.DirichletL.Moments.SourceZeroEnergy
 
 namespace OAI
 

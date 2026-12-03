@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.Chow
-import algebraic_geometry.divisors.line_bundles.TopDimensionChow
-import algebraic_geometry.divisors.line_bundles.open.PrincipalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Chow
+import AlgebraicGeometry.Divisors.LineBundles.TopDimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Open.PrincipalRestriction
 
 /-! # Codimension Point Class -/
 

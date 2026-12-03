@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceMixedReference
-import analysis.lipschitz_hilbert.trees.SourceReferenceThreshold
+import Analysis.LipschitzHilbert.Trees.SourceMixedReference
+import Analysis.LipschitzHilbert.Trees.SourceReferenceThreshold
 
 namespace OAI
 

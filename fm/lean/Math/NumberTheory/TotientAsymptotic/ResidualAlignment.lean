@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.OrderedAlignment
+import NumberTheory.TotientAsymptotic.OrderedAlignment
 
 namespace OAI
 

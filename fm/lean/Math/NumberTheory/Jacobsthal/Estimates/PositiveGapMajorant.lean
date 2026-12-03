@@ -1,5 +1,5 @@
 import Mathlib.Topology.UrysohnsLemma
-import number_theory.jacobsthal.primes.PrimeOccupationDensity
+import NumberTheory.Jacobsthal.Primes.PrimeOccupationDensity
 
 namespace OAI
 

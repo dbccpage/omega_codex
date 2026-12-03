@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationRegularSections
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionSectionMorphism
-import algebraic_geometry.abelian_moduli.reference_family.regular.SectionTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationRegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionSectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.SectionTransport
 
 /-! # Presentation Section Morphism -/
 

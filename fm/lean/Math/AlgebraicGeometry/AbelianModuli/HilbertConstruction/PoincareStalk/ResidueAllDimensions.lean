@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ModelResidueDimensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.DualResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ModelResidueDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.DualResolution
 
 /-! # Residue All Dimensions -/
 

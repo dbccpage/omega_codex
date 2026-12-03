@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TracialFiniteAveraging
-import analysis.kadison_kastler.MatrixAveraging
-import analysis.kadison_kastler.FiniteMatrixPolar
+import Analysis.KadisonKastler.TracialFiniteAveraging
+import Analysis.KadisonKastler.MatrixAveraging
+import Analysis.KadisonKastler.FiniteMatrixPolar
 import Mathlib.Data.Matrix.Composition
 
 namespace OAI

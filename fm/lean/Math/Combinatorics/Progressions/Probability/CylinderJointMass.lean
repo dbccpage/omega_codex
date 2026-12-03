@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.ProductMeanPullback
-import combinatorics.progressions.estimates.RegularCylinderDecomposition
-import combinatorics.progressions.geometry.ProductEquivTransport
-import combinatorics.progressions.linear.FiniteCenteredKernel
+import Combinatorics.Progressions.Estimates.ProductMeanPullback
+import Combinatorics.Progressions.Estimates.RegularCylinderDecomposition
+import Combinatorics.Progressions.Geometry.ProductEquivTransport
+import Combinatorics.Progressions.Linear.FiniteCenteredKernel
 
 namespace OAI
 

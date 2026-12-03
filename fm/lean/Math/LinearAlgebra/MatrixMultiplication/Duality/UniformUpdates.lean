@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.duality.UniformConditioning
-import linear_algebra.matrix_multiplication.duality.UniformProducts
+import LinearAlgebra.MatrixMultiplication.Duality.UniformConditioning
+import LinearAlgebra.MatrixMultiplication.Duality.UniformProducts
 
 namespace OAI
 

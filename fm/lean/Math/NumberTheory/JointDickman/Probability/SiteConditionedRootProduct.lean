@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.OccupiedRootComparison
+import NumberTheory.JointDickman.Amplification.OccupiedRootComparison
 
 namespace OAI
 

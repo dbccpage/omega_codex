@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.WeightedPeakSlabComparison
-import probability.benjamini_schramm.GeneralCriticalFiniteness
+import Probability.BenjaminiSchramm.WeightedPeakSlabComparison
+import Probability.BenjaminiSchramm.GeneralCriticalFiniteness
 
 namespace OAI
 

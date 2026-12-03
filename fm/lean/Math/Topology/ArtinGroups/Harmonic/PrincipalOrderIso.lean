@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.LiftedDeckOrderHom
-import topology.artin_groups.realizations.WeightUpperCone
-import topology.artin_groups.coxeter.AmbientCoxeterFace
+import Topology.ArtinGroups.Harmonic.LiftedDeckOrderHom
+import Topology.ArtinGroups.Realizations.WeightUpperCone
+import Topology.ArtinGroups.Coxeter.AmbientCoxeterFace
 
 namespace OAI
 

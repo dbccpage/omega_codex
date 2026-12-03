@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.constant.PresheafSectionComposition
-import number_theory.padic_hodge.integral_comparison.constant_section.Homotopy
-import number_theory.padic_hodge.integral_comparison.HomologyMapPostcomposition
+import NumberTheory.PadicHodge.IntegralComparison.Constant.PresheafSectionComposition
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.Homotopy
+import NumberTheory.PadicHodge.IntegralComparison.HomologyMapPostcomposition
 
 /-! # Presheaf Section Homotopy -/
 

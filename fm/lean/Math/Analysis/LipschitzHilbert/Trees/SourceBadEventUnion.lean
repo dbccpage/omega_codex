@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceTailOrder
+import Analysis.LipschitzHilbert.Trees.SourceReferenceTailOrder
 import Mathlib.MeasureTheory.Measure.Real
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 

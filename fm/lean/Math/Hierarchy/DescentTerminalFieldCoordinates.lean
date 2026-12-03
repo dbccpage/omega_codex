@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalFieldSize
-import hierarchy.DescentTerminalPrintedFields
+import Hierarchy.DescentTerminalFieldSize
+import Hierarchy.DescentTerminalPrintedFields
 
 namespace OAI
 /-! # Digits and their order in a printed terminal field record -/

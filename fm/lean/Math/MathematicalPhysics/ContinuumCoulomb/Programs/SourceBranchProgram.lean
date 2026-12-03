@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.SingleSpinSource
-import mathematical_physics.continuum_coulomb.reduction.SourcePositiveCorrectness
-import mathematical_physics.continuum_coulomb.programs.UnitBinaryProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SingleSpinSource
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePositiveCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Programs.UnitBinaryProgram
 
 namespace OAI
 

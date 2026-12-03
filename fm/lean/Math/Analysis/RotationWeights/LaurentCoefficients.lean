@@ -1,4 +1,4 @@
-import analysis.rotation_weights.TailBounds
+import Analysis.RotationWeights.TailBounds
 
 namespace OAI
 

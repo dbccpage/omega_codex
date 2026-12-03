@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTaggedHistory
-import computability.border_vnp.DiagonalEpochTransport
-import computability.border_vnp.ShortenEpochRoundHistory
+import Computability.BorderVNP.DiagonalTaggedHistory
+import Computability.BorderVNP.DiagonalEpochTransport
+import Computability.BorderVNP.ShortenEpochRoundHistory
 
 /-! # Flattening a replay on the physically installed terminal pack -/
 

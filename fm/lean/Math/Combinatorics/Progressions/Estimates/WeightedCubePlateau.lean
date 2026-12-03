@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.WeightedPlateauMixture
+import Combinatorics.Progressions.Probability.WeightedPlateauMixture
 
 namespace OAI
 

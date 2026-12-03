@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedClipChoice
-import hierarchy.DescentReturnUnitRate
+import Hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentReturnUnitRate
 
 namespace OAI
 /-! # A common public lane amount for the signed, funded, and next-event banks -/

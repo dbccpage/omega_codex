@@ -1,10 +1,10 @@
-import number_theory.pi_exponent.ampleness.AmpleFromCover
-import number_theory.pi_exponent.ampleness.AmpleIso
-import number_theory.pi_exponent.ampleness.BlowupAffineSections
-import number_theory.pi_exponent.ampleness.BlowupProperIntegral
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.ampleness.RelativeAffineSectionAmple
-import number_theory.pi_exponent.geometry.ProjectiveSectionsPullback
+import NumberTheory.PiExponent.Ampleness.AmpleFromCover
+import NumberTheory.PiExponent.Ampleness.AmpleIso
+import NumberTheory.PiExponent.Ampleness.BlowupAffineSections
+import NumberTheory.PiExponent.Ampleness.BlowupProperIntegral
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Ampleness.RelativeAffineSectionAmple
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionsPullback
 
 namespace OAI
 

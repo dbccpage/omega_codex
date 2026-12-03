@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.IncidenceHaar
+import NumberTheory.Ostmann.Arithmetic.IncidenceHaar
 
 namespace OAI
 

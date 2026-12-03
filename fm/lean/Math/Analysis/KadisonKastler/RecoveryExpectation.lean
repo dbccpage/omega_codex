@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ClosedExpectation
-import analysis.kadison_kastler.RecoveryJointLaw
-import analysis.kadison_kastler.AffineExpectationAverage
+import Analysis.KadisonKastler.ClosedExpectation
+import Analysis.KadisonKastler.RecoveryJointLaw
+import Analysis.KadisonKastler.AffineExpectationAverage
 
 namespace OAI
 

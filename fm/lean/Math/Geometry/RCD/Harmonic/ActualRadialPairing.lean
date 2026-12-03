@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ActualPoissonMass
-import geometry.rcd.sobolev.PoissonPairSpan
-import geometry.rcd.sobolev.PoissonSpanLift
+import Geometry.RCD.Sobolev.ActualPoissonMass
+import Geometry.RCD.Sobolev.PoissonPairSpan
+import Geometry.RCD.Sobolev.PoissonSpanLift
 
 namespace OAI
 

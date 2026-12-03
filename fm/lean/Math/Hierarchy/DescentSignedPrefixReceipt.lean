@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedPrefix
+import Hierarchy.DescentSignedPrefix
 
 namespace OAI
 /-! Every physically emitted column in an append-only signed date can be

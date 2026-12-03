@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.moments.SquareEquation
-import probability.sk_support.regularity.TimeFields
+import Probability.SKSupport.Moments.SquareEquation
+import Probability.SKSupport.Regularity.TimeFields
 
 namespace OAI
 

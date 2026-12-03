@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.PartnerProjection
-import computability.max_cut.games.MatrixNoise
-import computability.max_cut.games.RankAdditivity
+import Computability.MaxCut.Games.PartnerProjection
+import Computability.MaxCut.Games.MatrixNoise
+import Computability.MaxCut.Games.RankAdditivity
 
 namespace OAI
 

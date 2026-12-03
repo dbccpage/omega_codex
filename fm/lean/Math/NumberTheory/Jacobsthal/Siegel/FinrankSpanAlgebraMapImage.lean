@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.EvalOneInvariantJetMonomial
-import number_theory.jacobsthal.siegel.GreedyPivots
+import NumberTheory.Jacobsthal.Siegel.EvalOneInvariantJetMonomial
+import NumberTheory.Jacobsthal.Siegel.GreedyPivots
 
 namespace OAI
 

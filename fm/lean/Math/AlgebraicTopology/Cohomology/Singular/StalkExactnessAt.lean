@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Basic
+import AlgebraicTopology.Cohomology.Singular.Basic
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Topology.Sheaves.Abelian

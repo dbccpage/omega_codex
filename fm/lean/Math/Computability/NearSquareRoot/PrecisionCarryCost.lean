@@ -1,4 +1,4 @@
-import computability.integer_multiplication.bits.Word
+import Computability.IntegerMultiplication.Bits.Word
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.Linarith
 

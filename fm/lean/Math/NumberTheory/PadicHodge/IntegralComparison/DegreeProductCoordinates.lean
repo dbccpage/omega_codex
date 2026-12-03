@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.MultivariateTailIdentity
+import NumberTheory.PadicHodge.IntegralComparison.MultivariateTailIdentity
 
 /-! # Degree Product Coordinates -/
 

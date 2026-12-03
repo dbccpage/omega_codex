@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.BallAverage
+import Geometry.QuadricBundles.BallAverage
 
 namespace OAI
 

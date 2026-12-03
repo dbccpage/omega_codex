@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeSparseNeighbors
-import combinatorics.matching_count.graphs.TreeCycleTable
+import Combinatorics.MatchingCount.Tapes.TreeSparseNeighbors
+import Combinatorics.MatchingCount.Graphs.TreeCycleTable
 
 namespace OAI
 

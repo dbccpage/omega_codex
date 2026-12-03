@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RationalPSDDecision
+import Analysis.MatrixSigning.Matrices.RationalPSDDecision
 
 namespace OAI
 

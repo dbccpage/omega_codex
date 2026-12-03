@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RawFrameLaws
+import Combinatorics.HadwigerCounterexample.RawFrameLaws
 
 namespace OAI
 

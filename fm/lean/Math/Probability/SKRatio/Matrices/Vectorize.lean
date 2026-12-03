@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.LinEquiv
-import probability.sk_ratio.matrices.ClosedConvexNonempty
+import Probability.SKRatio.Matrices.LinEquiv
+import Probability.SKRatio.Matrices.ClosedConvexNonempty
 
 namespace OAI
 

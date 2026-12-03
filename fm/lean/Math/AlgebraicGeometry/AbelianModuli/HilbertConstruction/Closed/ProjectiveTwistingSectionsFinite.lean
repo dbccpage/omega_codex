@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveHomogeneousPresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.SectionsFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.LineBundleSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveHomogeneousPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.SectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.LineBundleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorPowers
 
 /-! # Projective Twisting Sections Finite -/
 

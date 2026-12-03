@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.AntiDolbeault
-import algebraic_geometry.comparison.betti.AntiFormExtVanishing
+import AlgebraicGeometry.Comparison.Betti.Complex.AntiDolbeault
+import AlgebraicGeometry.Comparison.Betti.AntiFormExtVanishing
 
 /-! # Anti Resolution -/
 

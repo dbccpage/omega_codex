@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceRefinementCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGeometric
-import number_theory.padic_hodge.integral_comparison.witt.RestrictedHomologyCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceRefinementEquality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceRefinementCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGeometric
+import NumberTheory.PadicHodge.IntegralComparison.Witt.RestrictedHomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceRefinementEquality
 
 /-! # Morphism Source Refinement Additive -/
 

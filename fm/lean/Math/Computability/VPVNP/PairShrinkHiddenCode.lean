@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairNodeChildLoop
 
 /-!
 # Native loop control for absorbed shrinking fields

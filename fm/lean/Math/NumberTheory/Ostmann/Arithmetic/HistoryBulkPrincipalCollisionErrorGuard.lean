@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreSourceMeanValues
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreSourceMeanValues
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionSelected
 
 namespace OAI
 

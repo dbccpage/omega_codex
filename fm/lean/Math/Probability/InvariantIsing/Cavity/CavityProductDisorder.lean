@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRegularizedKernel
-import probability.invariant_ising.cavity.CavityHaarSpinModel
+import Probability.InvariantIsing.Cavity.CavityRegularizedKernel
+import Probability.InvariantIsing.Cavity.CavityHaarSpinModel
 
 namespace OAI
 

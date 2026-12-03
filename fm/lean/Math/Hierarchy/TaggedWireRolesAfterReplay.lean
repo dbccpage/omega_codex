@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRoleInventory
+import Hierarchy.TaggedWireRoleInventory
 
 namespace OAI
 /-! # The signed role and inventory operands through the concrete prefix replay -/

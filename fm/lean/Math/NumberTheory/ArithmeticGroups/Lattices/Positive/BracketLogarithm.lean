@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.positive.BracketSquareRoot
-import number_theory.arithmetic_groups.lattices.SpectralOperatorExponential
+import NumberTheory.ArithmeticGroups.Lattices.Positive.BracketSquareRoot
+import NumberTheory.ArithmeticGroups.Lattices.SpectralOperatorExponential
 
 /-! # Bracket Logarithm -/
 

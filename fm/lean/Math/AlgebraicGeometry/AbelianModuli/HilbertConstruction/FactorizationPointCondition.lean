@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactorizationPointLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactorizationPointLift
 
 /-! # Factorization Point Condition -/
 

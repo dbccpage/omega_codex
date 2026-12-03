@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DifferentialJetEvaluation
-import representation_theory.theta.geometric.InvariantAlgebraicForms
-import representation_theory.theta.geometric.SchemeTangents
+import RepresentationTheory.Theta.Geometric.DifferentialJetEvaluation
+import RepresentationTheory.Theta.Geometric.InvariantAlgebraicForms
+import RepresentationTheory.Theta.Geometric.SchemeTangents
 
 /-! # Cotangent Identity Evaluation -/
 

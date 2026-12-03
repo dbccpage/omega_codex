@@ -1,6 +1,6 @@
-import computability.unique_games.reduction.AddressOutcomeSpecs
-import computability.unique_games.reduction.AddressTupleCleanupLemmas
-import computability.unique_games.reduction.MachineAddressEdgeLemmas
+import Computability.UniqueGames.Reduction.AddressOutcomeSpecs
+import Computability.UniqueGames.Reduction.AddressTupleCleanupLemmas
+import Computability.UniqueGames.Reduction.MachineAddressEdgeLemmas
 
 namespace OAI
 

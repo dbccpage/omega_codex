@@ -1,4 +1,4 @@
-import analysis.cotype.FiniteL2DualNorm
+import Analysis.Cotype.FiniteL2DualNorm
 
 namespace OAI
 

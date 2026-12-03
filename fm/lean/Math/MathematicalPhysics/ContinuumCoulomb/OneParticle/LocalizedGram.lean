@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedDualMatrix
-import mathematical_physics.continuum_coulomb.one_particle.CoulombPacketCoercivity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedDualMatrix
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombPacketCoercivity
 
 namespace OAI
 

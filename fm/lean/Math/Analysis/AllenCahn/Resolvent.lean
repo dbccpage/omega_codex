@@ -1,5 +1,5 @@
-import analysis.allen_cahn.DefectLimits
-import analysis.allen_cahn.SchwartzResolvent
+import Analysis.AllenCahn.DefectLimits
+import Analysis.AllenCahn.SchwartzResolvent
 
 namespace OAI
 

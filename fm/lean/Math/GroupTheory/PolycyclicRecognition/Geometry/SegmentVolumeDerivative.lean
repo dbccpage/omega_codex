@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportTemplates
+import GroupTheory.PolycyclicRecognition.Analysis.SupportTemplates
 import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.Convex.Topology
 

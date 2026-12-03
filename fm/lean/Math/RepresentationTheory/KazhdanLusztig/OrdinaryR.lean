@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.Hecke
+import RepresentationTheory.KazhdanLusztig.Hecke
 
 namespace OAI
 

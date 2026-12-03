@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteExposureVariance
+import Combinatorics.ContingencyTables.Transport.FiniteExposureVariance
 
 namespace OAI
 

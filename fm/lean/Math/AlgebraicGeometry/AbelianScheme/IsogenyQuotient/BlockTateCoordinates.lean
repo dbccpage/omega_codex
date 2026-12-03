@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ExactResidueCoordinates
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockExactness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ExactResidueCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockExactness
 
 /-! # Block Tate Coordinates -/
 

@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.TwoPopulationSampling
+import Combinatorics.Ryser.LineCover.TwoPopulationSampling
 
 namespace OAI
 

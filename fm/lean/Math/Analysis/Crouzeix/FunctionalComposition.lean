@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.HolomorphicSpectrum
+import Analysis.Crouzeix.HolomorphicSpectrum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.LocalSections
-import algebraic_geometry.divisor_class.chern.sheaf.LocalResolutionLifts
+import AlgebraicGeometry.DivisorClass.Chern.Cech.LocalSections
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.LocalResolutionLifts
 
 /-! # Transition Cech Coordinates -/
 

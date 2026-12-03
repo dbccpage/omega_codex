@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.DirectionalAdjointCoordinate
-import probability.log_concave.jet_estimates.Lipschitz
+import Probability.LogConcave.Sampling.DirectionalAdjointCoordinate
+import Probability.LogConcave.JetEstimates.Lipschitz
 
 namespace OAI
 

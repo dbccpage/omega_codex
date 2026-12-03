@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryFinalChart
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentOrdinaryFinalChart
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Address bound for normalization of the resolved ordinary keys -/

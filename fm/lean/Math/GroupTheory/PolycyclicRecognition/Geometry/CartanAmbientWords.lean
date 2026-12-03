@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorHeight
-import group_theory.polycyclic_recognition.geometry.CartanCompactWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCompactWords
 
 namespace OAI
 

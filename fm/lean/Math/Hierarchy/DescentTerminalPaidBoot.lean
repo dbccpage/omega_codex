@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalAppendixNumbers
-import hierarchy.DescentTerminalBoot
-import hierarchy.DescentTerminalDenseGraphRead
-import hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentTerminalBoot
+import Hierarchy.DescentTerminalDenseGraphRead
+import Hierarchy.DescentTerminalPrimitiveSpace
 
 namespace OAI
 /-! # The paid raw payload beside the two shared chip proposals and public dictionaries -/

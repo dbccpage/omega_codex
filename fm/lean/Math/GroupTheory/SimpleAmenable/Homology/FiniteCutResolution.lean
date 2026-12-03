@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.FinitePrimitiveResolution
+import GroupTheory.SimpleAmenable.Homology.FinitePrimitiveResolution
 
 namespace OAI
 

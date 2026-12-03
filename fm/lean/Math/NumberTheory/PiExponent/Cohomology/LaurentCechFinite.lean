@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.CechLinear
-import number_theory.pi_exponent.cohomology.ProjectiveMonomialCohomology
-import number_theory.pi_exponent.cohomology.ProjectiveTwistCech
+import NumberTheory.PiExponent.Cohomology.CechLinear
+import NumberTheory.PiExponent.Cohomology.ProjectiveMonomialCohomology
+import NumberTheory.PiExponent.Cohomology.ProjectiveTwistCech
 
 namespace OAI
 

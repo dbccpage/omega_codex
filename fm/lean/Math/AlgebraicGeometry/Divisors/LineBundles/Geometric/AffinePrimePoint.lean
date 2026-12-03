@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.geometric.AffinePrimeExtension
-import algebraic_geometry.divisors.line_bundles.FlatPrimeExtension
-import algebraic_geometry.divisors.line_bundles.integral.FiberFieldNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.AffinePrimeExtension
+import AlgebraicGeometry.Divisors.LineBundles.FlatPrimeExtension
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFieldNaturality
 
 /-! # Affine Prime Point -/
 

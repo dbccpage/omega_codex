@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.MarketGraph
-import optimization.linear_programming.price_game.MarketExistence
-import optimization.linear_programming.price_game.MarketAugmentPath
-import optimization.linear_programming.price_game.MarketAugmentBits
+import Optimization.LinearProgramming.PriceGame.MarketGraph
+import Optimization.LinearProgramming.PriceGame.MarketExistence
+import Optimization.LinearProgramming.PriceGame.MarketAugmentPath
+import Optimization.LinearProgramming.PriceGame.MarketAugmentBits
 
 /-! The integral update along a simple augmenting path in the expert–good residual graph. -/
 

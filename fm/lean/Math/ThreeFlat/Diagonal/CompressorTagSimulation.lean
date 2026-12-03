@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorNativeTags
-import three_flat.diagonal.CompressorSweepSimulation
+import ThreeFlat.Diagonal.CompressorNativeTags
+import ThreeFlat.Diagonal.CompressorSweepSimulation
 
 namespace OAI
 /-! # The native first-free tag row agrees with the graph's canonical offset scan -/

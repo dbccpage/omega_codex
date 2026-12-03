@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactBochnerTest
+import Geometry.RCD.Sobolev.CompactBochnerTest
 
 namespace OAI
 

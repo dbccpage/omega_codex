@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideFundedSize
-import hierarchy.ProbeFixedWidePaidRun
-import hierarchy.ProbeFixedWideStockRun
+import Hierarchy.ProbeFixedWideFundedSize
+import Hierarchy.ProbeFixedWidePaidRun
+import Hierarchy.ProbeFixedWideStockRun
 
 namespace OAI
 /-! # One funded run from the original finite signed input and paid date directories -/

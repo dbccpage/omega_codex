@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingListFamily
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingScaleProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumListPathStep
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingListFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingScaleProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListPathStep
 
 namespace OAI
 

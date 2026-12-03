@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AffineRationalExists
-import algebraic_geometry.quotients.finite_descent.PoleDivisor
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineRationalExists
+import AlgebraicGeometry.Quotients.FiniteDescent.PoleDivisor
 
 /-! # Affine Complement -/
 

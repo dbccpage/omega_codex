@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.FiniteSupport
+import Computability.DegreeRigidity.SetModels.FiniteSupport
 
 namespace OAI
 

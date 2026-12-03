@@ -1,5 +1,5 @@
-import computability.unique_games.decoding.CoefficientSampling
-import computability.unique_games.decoding.Experiment
+import Computability.UniqueGames.Decoding.CoefficientSampling
+import Computability.UniqueGames.Decoding.Experiment
 
 namespace OAI
 

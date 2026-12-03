@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportClosure
-import algebraic_geometry.intersection_theory.projection_formula.open.PositiveParameterFiber
-import algebraic_geometry.intersection_theory.projection_formula.CompactSupportPencil
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportClosure
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.PositiveParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CompactSupportPencil
 
 /-! # Compact Family Component -/
 

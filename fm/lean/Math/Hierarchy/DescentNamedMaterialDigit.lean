@@ -1,8 +1,8 @@
-import hierarchy.DescentSelectedSignedRates
-import hierarchy.DescentNamedSignedDate
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentOrdinaryTicketChart
-import hierarchy.DescentSignedDigitWidth
+import Hierarchy.DescentSelectedSignedRates
+import Hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentOrdinaryTicketChart
+import Hierarchy.DescentSignedDigitWidth
 
 namespace OAI
 /-! # The public signed width seen by each actual prior operand lookup -/

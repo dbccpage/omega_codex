@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.RadialTupleTransversality
-import measure_theory.falconer.incidence.CommonTupleIncidence
-import measure_theory.falconer.radial.GeneralTubeMass
+import MeasureTheory.Falconer.Radial.RadialTupleTransversality
+import MeasureTheory.Falconer.Incidence.CommonTupleIncidence
+import MeasureTheory.Falconer.Radial.GeneralTubeMass
 
 namespace OAI
 

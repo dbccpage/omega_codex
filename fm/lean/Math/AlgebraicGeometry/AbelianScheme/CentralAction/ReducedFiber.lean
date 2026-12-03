@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.ReducedFiberAlgebra
+import AlgebraicGeometry.AbelianScheme.CentralAction.ReducedFiberAlgebra
 import Mathlib.AlgebraicGeometry.Group.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 

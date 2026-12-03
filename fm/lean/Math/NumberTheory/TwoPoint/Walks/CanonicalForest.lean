@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ForestRepresentation
-import number_theory.two_point.bounds.PreorderNumbering
+import NumberTheory.TwoPoint.Walks.ForestRepresentation
+import NumberTheory.TwoPoint.Bounds.PreorderNumbering
 import Mathlib.Data.List.NodupEquivFin
 
 namespace OAI

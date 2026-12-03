@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ActualRealZeroExpansion
+import NumberTheory.Ostmann.ZeroDensity.ActualRealZeroExpansion
 
 namespace OAI
 

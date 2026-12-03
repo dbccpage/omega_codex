@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PowersetCardTriple
-import combinatorics.triangle_removal.process.History
+import Combinatorics.TriangleRemoval.Process.PowersetCardTriple
+import Combinatorics.TriangleRemoval.Process.History
 
 namespace OAI
 

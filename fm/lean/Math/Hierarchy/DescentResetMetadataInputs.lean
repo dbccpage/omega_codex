@@ -1,5 +1,5 @@
-import hierarchy.DescentMetadataInputCore
-import hierarchy.DescentDatedResetOperands
+import Hierarchy.DescentMetadataInputCore
+import Hierarchy.DescentDatedResetOperands
 
 namespace OAI
 /-! # Authentic scalar span pages of the dated reset operand publisher -/

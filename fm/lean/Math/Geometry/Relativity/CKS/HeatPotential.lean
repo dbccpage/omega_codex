@@ -1,4 +1,4 @@
-import geometry.relativity.cks.HeatEquation
+import Geometry.Relativity.CKS.HeatEquation
 
 namespace OAI
 

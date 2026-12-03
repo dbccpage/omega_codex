@@ -1,1 +1,1 @@
-import analysis.hyperinvariant.Main
+import Analysis.Hyperinvariant.Main

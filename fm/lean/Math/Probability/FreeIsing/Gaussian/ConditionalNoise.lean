@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.PlantedSymmetry
-import probability.free_ising.spins.Moments
+import Probability.FreeIsing.Posterior.PlantedSymmetry
+import Probability.FreeIsing.Spins.Moments
 
 namespace OAI
 

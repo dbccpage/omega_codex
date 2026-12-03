@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramPrimeSeparation
+import NumberTheory.DirichletL.Detector.GramPrimeSeparation
 
 namespace OAI
 

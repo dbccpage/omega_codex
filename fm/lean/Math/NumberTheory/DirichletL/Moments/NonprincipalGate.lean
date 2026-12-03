@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondReducedPredicate
+import NumberTheory.DirichletL.Moments.SecondReducedPredicate
 
 namespace OAI
 

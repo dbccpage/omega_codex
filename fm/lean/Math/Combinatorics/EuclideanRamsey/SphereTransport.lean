@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.Congruence
+import Combinatorics.EuclideanRamsey.Congruence
 import Mathlib.Geometry.Euclidean.Sphere.Basic
 
 namespace OAI

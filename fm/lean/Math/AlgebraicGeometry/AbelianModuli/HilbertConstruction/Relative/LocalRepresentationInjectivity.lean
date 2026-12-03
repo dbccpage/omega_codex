@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.LocalRepresentationSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.LocalRepresentationSection
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 
 /-! # Local Representation Injectivity -/

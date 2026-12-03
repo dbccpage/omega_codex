@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.FreeSimpleZeros
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeSimpleZeros
 
 namespace OAI
 

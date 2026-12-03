@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ChartArbitraryPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ChartArbitraryPullback
 
 /-! # Morphism Open Frame -/
 

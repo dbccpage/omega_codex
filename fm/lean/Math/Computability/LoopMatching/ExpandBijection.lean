@@ -1,4 +1,4 @@
-import computability.loop_matching.ChoiceCounts
+import Computability.LoopMatching.ChoiceCounts
 
 namespace OAI
 

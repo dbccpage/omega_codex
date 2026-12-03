@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledPanelTransport
-import hierarchy.DescentScheduledPanelTags
+import Hierarchy.DescentScheduledPanelTransport
+import Hierarchy.DescentScheduledPanelTags
 
 namespace OAI
 /-! # Reset tags on the original board selected by the calendar -/

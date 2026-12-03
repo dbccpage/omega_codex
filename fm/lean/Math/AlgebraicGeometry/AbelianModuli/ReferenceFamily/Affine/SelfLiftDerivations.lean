@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftConormal
 
 /-! # Self Lift Derivations -/
 

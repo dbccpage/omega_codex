@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeCyclicExtension
-import group_theory.polycyclic_recognition.algebra.CyclicKernelSplitting
-import group_theory.polycyclic_recognition.algebra.NilpotentPolyZ
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeCyclicExtension
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicKernelSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPolyZ
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryVenueIngressRead
-import hierarchy.DescentOrdinaryVenueClip
-import hierarchy.DescentOverlapTariff
+import Hierarchy.DescentOrdinaryVenueIngressRead
+import Hierarchy.DescentOrdinaryVenueClip
+import Hierarchy.DescentOverlapTariff
 
 namespace OAI
 /-! # Execute both changes of pitch before the ordinary receiving program -/

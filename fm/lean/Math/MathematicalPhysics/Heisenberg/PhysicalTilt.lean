@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CubeSurface
+import MathematicalPhysics.Heisenberg.CubeSurface
 
 namespace OAI
 

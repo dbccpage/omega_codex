@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.RegularMatrices
+import Geometry.QuadricBundles.RegularMatrices
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryParameterBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawOutputSize
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryLattice
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryParameterBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawOutputSize
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryLattice
 
 namespace OAI
 

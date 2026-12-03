@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedCoefficientCounting
-import combinatorics.progressions.lattices.EuclideanShortLatticeBasis
+import Combinatorics.Progressions.Estimates.MixedCoefficientCounting
+import Combinatorics.Progressions.Lattices.EuclideanShortLatticeBasis
 
 namespace OAI
 

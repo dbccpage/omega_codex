@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualInduction
+import Probability.SKGap.Localization.ResidualInduction
 
 namespace OAI
 

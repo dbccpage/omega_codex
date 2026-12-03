@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.sampling.ProductSamplingNumericalBudget
-import analysis.irrational_rotation.analysis.TestedKernelUnifiedMoments
-import analysis.irrational_rotation.sampling.ScalarSamplingTestVariation
-import analysis.irrational_rotation.analysis.TestedTriangularVariation
+import Analysis.IrrationalRotation.Sampling.ProductSamplingNumericalBudget
+import Analysis.IrrationalRotation.Analysis.TestedKernelUnifiedMoments
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingTestVariation
+import Analysis.IrrationalRotation.Analysis.TestedTriangularVariation
 
 namespace OAI
 

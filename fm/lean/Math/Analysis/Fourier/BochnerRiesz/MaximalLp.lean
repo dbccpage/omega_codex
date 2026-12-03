@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.BoundedExtension
+import Analysis.Fourier.BochnerRiesz.BoundedExtension
 
 open OAI.Analysis.Fourier.Wave
 

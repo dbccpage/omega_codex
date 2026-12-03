@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseUniformLog
-import number_theory.dirichlet_l.dictionary.InverseUniformScale
+import NumberTheory.DirichletL.Dictionary.InverseUniformLog
+import NumberTheory.DirichletL.Dictionary.InverseUniformScale
 
 namespace OAI
 

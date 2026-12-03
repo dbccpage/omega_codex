@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PatchingNearFull
+import Analysis.FreeWords.PatchingNearFull
 
 namespace OAI
 

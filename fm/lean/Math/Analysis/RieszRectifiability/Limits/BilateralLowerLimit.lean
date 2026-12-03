@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BilateralBetaWitnesses
-import analysis.riesz_rectifiability.flatness.LocalFlatBallExclusion
+import Analysis.RieszRectifiability.Flatness.BilateralBetaWitnesses
+import Analysis.RieszRectifiability.Flatness.LocalFlatBallExclusion
 
 namespace OAI
 

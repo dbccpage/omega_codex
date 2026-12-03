@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.IntegerScales
+import Combinatorics.SharpRamsey.Parameters.IntegerScales
 
 namespace OAI
 

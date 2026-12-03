@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DescendedLinearMapBounds
-import combinatorics.progressions.estimates.MarkedPureEvaluation
+import Combinatorics.Progressions.Estimates.DescendedLinearMapBounds
+import Combinatorics.Progressions.Estimates.MarkedPureEvaluation
 
 namespace OAI
 

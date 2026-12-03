@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SymmetricIntervalDilation
-import combinatorics.progressions.probability.DenseProductDensity
+import Combinatorics.Progressions.Estimates.SymmetricIntervalDilation
+import Combinatorics.Progressions.Probability.DenseProductDensity
 
 namespace OAI
 

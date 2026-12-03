@@ -1,12 +1,12 @@
 import Mathlib
-import number_theory.pi_exponent.approximation.LinePullback
-import number_theory.pi_exponent.cohomology.EulerExact
-import number_theory.pi_exponent.cohomology.EulerSupportDimension
-import number_theory.pi_exponent.cohomology.EulerZeroDimensional
-import number_theory.pi_exponent.cohomology.FiniteLineEuler
-import number_theory.pi_exponent.geometry.CartierPowerFrames
-import number_theory.pi_exponent.geometry.CartierSequence
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Approximation.LinePullback
+import NumberTheory.PiExponent.Cohomology.EulerExact
+import NumberTheory.PiExponent.Cohomology.EulerSupportDimension
+import NumberTheory.PiExponent.Cohomology.EulerZeroDimensional
+import NumberTheory.PiExponent.Cohomology.FiniteLineEuler
+import NumberTheory.PiExponent.Geometry.CartierPowerFrames
+import NumberTheory.PiExponent.Geometry.CartierSequence
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

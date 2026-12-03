@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.ImmersionNormalForm
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
-import algebraic_geometry.cycle_class.geometric.EmbeddedSupportComplement
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionNormalForm
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
+import AlgebraicGeometry.CycleClass.Geometric.EmbeddedSupportComplement
 
 /-! # Complex Normal Atlas -/
 

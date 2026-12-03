@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConePolarTemplate
-import group_theory.polycyclic_recognition.geometry.PositiveWeightCones
+import GroupTheory.PolycyclicRecognition.Algebra.ConePolarTemplate
+import GroupTheory.PolycyclicRecognition.Geometry.PositiveWeightCones
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 namespace OAI

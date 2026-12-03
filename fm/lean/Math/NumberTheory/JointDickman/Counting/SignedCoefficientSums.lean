@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoefficientRegularityLoss
-import number_theory.joint_dickman.counting.CoefficientTripleBound
+import NumberTheory.JointDickman.Counting.CoefficientRegularityLoss
+import NumberTheory.JointDickman.Counting.CoefficientTripleBound
 
 namespace OAI
 

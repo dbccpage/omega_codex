@@ -1,5 +1,5 @@
-import number_theory.prime_packets.RootInvariance
-import number_theory.duke_prime_degree.MainConditional
+import NumberTheory.PrimePackets.RootInvariance
+import NumberTheory.DukePrimeDegree.MainConditional
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.QuotientNaturality
-import algebraic_geometry.resolution.blowups.etale.CenterDescent
+import AlgebraicGeometry.Resolution.Blowups.Etale.QuotientNaturality
+import AlgebraicGeometry.Resolution.Blowups.Etale.CenterDescent
 
 /-! # Center Descent -/
 

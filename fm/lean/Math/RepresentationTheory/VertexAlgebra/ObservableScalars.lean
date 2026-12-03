@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.LocalNormalMap
+import RepresentationTheory.VertexAlgebra.LocalNormalMap
 
 namespace OAI
 

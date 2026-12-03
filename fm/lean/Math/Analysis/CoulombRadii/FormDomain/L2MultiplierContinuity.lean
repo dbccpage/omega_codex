@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.Add
-import analysis.coulomb_radii.form_domain.L2TightCompact
-import analysis.coulomb_radii.field_analysis.FiniteSubsequence
-import analysis.coulomb_radii.form_domain.H1VectorL2
+import Analysis.CoulombRadii.FormDomain.Add
+import Analysis.CoulombRadii.FormDomain.L2TightCompact
+import Analysis.CoulombRadii.FieldAnalysis.FiniteSubsequence
+import Analysis.CoulombRadii.FormDomain.H1VectorL2
 
 namespace OAI
 

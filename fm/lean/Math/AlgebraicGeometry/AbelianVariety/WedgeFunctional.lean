@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.TensorRestriction
-import algebraic_topology.kunneth.SimplexWedgeIntegral
-import algebraic_topology.de_rham.comparison.SimplexIntegrationCochain
+import AlgebraicGeometry.AbelianVariety.TensorRestriction
+import AlgebraicTopology.Kunneth.SimplexWedgeIntegral
+import AlgebraicTopology.DeRham.Comparison.SimplexIntegrationCochain
 
 /-! # Wedge Functional -/
 

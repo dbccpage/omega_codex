@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.resolution.CoefficientShift
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionCohomology
-import number_theory.padic_hodge.integral_comparison.cochain.HomologyTripleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Resolution.CoefficientShift
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomologyTripleNaturality
 
 /-! # Coefficient Naturality -/
 

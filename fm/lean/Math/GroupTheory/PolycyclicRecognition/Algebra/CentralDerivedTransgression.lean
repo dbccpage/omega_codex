@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalCentralQuotientAction
-import group_theory.polycyclic_recognition.algebra.FiniteRepresentationQuotients
+import GroupTheory.PolycyclicRecognition.Algebra.NormalCentralQuotientAction
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteRepresentationQuotients
 
 namespace OAI
 

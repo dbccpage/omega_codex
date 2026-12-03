@@ -1,4 +1,4 @@
-import geometry.rcd.transport.BoundedEntropyClosed
+import Geometry.RCD.Transport.BoundedEntropyClosed
 
 namespace OAI
 

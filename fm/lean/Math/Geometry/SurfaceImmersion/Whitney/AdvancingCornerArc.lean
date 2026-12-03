@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.AdvancingCornerParameters
-import geometry.surface_immersion.geometry.ScaledGraphJoin
-import geometry.surface_immersion.whitney.SmoothArcChartTransport
+import Geometry.SurfaceImmersion.Whitney.AdvancingCornerParameters
+import Geometry.SurfaceImmersion.Geometry.ScaledGraphJoin
+import Geometry.SurfaceImmersion.Whitney.SmoothArcChartTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sat_variance.FiberRefresh
+import Probability.SATVariance.FiberRefresh
 
 namespace OAI
 

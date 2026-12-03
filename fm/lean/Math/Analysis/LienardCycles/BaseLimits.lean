@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.RadiusLimits
+import Analysis.LienardCycles.RadiusLimits
 
 namespace OAI
 

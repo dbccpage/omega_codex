@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireSpillMatrix
+import Hierarchy.TaggedWireSpillMatrix
 
 namespace OAI
 /-! # The tensor action of a balanced feed transfer -/

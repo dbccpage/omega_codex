@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IdealHistoryNorm
-import number_theory.ostmann.construction.HistorySmoothBound
+import NumberTheory.Ostmann.Arithmetic.IdealHistoryNorm
+import NumberTheory.Ostmann.Construction.HistorySmoothBound
 
 namespace OAI
 

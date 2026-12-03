@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.MatrixDiagonal
-import analysis.pureness.comparison.RankCutFamily
+import Analysis.Pureness.Comparison.MatrixDiagonal
+import Analysis.Pureness.Comparison.RankCutFamily
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

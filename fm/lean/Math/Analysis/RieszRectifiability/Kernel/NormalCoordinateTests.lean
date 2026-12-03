@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NormalizedNormalCoordinates
+import Analysis.RieszRectifiability.Kernel.NormalizedNormalCoordinates
 
 namespace OAI
 

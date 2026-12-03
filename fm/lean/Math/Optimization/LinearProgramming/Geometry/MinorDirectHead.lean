@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.MinorDirectWord
-import optimization.linear_programming.ram.CallablePrepareBase
+import Optimization.LinearProgramming.Geometry.MinorDirectWord
+import Optimization.LinearProgramming.RAM.CallablePrepareBase
 
 /-! Decode the fixed first two or four request words directly from the scalar packet.
 The first tag is supplied by the dispatch branch after its scalar word has been parked. -/

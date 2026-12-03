@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CountablePathTimes
-import analysis.circle_domains.probability.DyadicMeasurePartition
+import Analysis.CircleDomains.Topology.CountablePathTimes
+import Analysis.CircleDomains.Probability.DyadicMeasurePartition
 
 namespace OAI
 

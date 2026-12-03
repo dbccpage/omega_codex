@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyMassPrefix
+import Probability.SKBarriers.Hierarchy.HierarchyMassPrefix
 
 namespace OAI
 

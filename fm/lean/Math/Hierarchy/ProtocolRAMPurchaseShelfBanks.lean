@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseSignedDispatch
-import hierarchy.ProtocolRAMPurchaseShelfUpper
-import hierarchy.ProtocolRAMPurchaseRuntimeOperands
+import Hierarchy.ProtocolRAMPurchaseSignedDispatch
+import Hierarchy.ProtocolRAMPurchaseShelfUpper
+import Hierarchy.ProtocolRAMPurchaseRuntimeOperands
 
 namespace OAI
 /-! # Decision-bank addresses and word bounds on the executing purchase shelf -/

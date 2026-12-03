@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreCatalogueSource
-import hierarchy.ProtocolRAMCataloguePruning
+import Hierarchy.ProtocolRAMCoreCatalogueSource
+import Hierarchy.ProtocolRAMCataloguePruning
 
 namespace OAI
 /-! # Core endpoint decoding for geometric pruning -/

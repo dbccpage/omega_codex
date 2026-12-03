@@ -1,4 +1,4 @@
-import computability.border_vnp.CellTeamGeometryCharge
+import Computability.BorderVNP.CellTeamGeometryCharge
 
 /-! # Complete sparse input charge for the Section 11 owned cell tasks
 

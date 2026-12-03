@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalPeerRegions
-import hierarchy.DescentDatedReturnMetadata
-import hierarchy.DescentPrimitiveCheckpointShape
-import hierarchy.DescentPrimitiveBirthLayout
+import Hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentDatedReturnMetadata
+import Hierarchy.DescentPrimitiveCheckpointShape
+import Hierarchy.DescentPrimitiveBirthLayout
 
 namespace OAI
 /-! # Paid widths and dimensions of the returned node, role, and argument fields -/

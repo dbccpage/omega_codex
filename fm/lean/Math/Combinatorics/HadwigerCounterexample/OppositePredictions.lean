@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SyntheticFailureBounds
+import Combinatorics.HadwigerCounterexample.SyntheticFailureBounds
 
 namespace OAI
 

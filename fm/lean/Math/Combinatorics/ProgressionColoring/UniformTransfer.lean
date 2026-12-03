@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.DigitProductBounds
-import combinatorics.progression_coloring.GrowthConsequences
+import Combinatorics.ProgressionColoring.DigitProductBounds
+import Combinatorics.ProgressionColoring.GrowthConsequences
 
 namespace OAI
 

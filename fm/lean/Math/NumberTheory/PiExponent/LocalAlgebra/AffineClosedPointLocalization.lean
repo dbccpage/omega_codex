@@ -1,8 +1,8 @@
 import Mathlib.RingTheory.FiniteType
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 import Mathlib.RingTheory.Localization.Ideal
-import number_theory.pi_exponent.local_algebra.QuotientLocalizedLength
-import number_theory.pi_exponent.polynomials.PolynomialPrimeClosedPointEquiv
+import NumberTheory.PiExponent.LocalAlgebra.QuotientLocalizedLength
+import NumberTheory.PiExponent.Polynomials.PolynomialPrimeClosedPointEquiv
 
 namespace OAI
 

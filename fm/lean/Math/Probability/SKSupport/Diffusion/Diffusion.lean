@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.moments.StripSquareMoment
+import Probability.SKSupport.Moments.StripSquareMoment
 
 namespace OAI
 

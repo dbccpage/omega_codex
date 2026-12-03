@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.MasterPosteriorPotential
-import analysis.coulomb_ionization.variational.OriginalKernelEvent
+import Analysis.CoulombIonization.Ionization.MasterPosteriorPotential
+import Analysis.CoulombIonization.Variational.OriginalKernelEvent
 
 namespace OAI
 

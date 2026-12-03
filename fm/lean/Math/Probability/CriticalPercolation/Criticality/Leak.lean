@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.BoundaryCount
-import probability.critical_percolation.criticality.CutInside
+import Probability.CriticalPercolation.Criticality.BoundaryCount
+import Probability.CriticalPercolation.Criticality.CutInside
 
 namespace OAI
 

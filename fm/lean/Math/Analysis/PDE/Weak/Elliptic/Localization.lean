@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.Coefficient
-import analysis.pde.weak.elliptic.Derivative
+import Analysis.PDE.Weak.Elliptic.Coefficient
+import Analysis.PDE.Weak.Elliptic.Derivative
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedExternalCandidateSpatialNativeBudget
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeBudget
 
 namespace OAI
 

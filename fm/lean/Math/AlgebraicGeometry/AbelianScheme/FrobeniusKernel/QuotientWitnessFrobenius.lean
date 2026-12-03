@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessUniqueness
 
 /-! # Quotient Witness Frobenius -/
 

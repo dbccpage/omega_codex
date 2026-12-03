@@ -1,5 +1,5 @@
-import linear_algebra.moore.Elliptic
-import analysis.pde.dirichlet.Quaternion
+import LinearAlgebra.Moore.Elliptic
+import Analysis.PDE.Dirichlet.Quaternion
 
 /-! The faithful complex representation preserves the actual quaternionic quadratic form. -/
 

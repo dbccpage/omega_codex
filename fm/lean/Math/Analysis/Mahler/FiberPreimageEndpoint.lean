@@ -1,4 +1,4 @@
-import analysis.mahler.FiberEndpoint
+import Analysis.Mahler.FiberEndpoint
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.IntermediateUniformBounds
-import geometry.weak_mtw.potentials.PositiveEnvelope
+import Geometry.WeakMTW.Potentials.IntermediateUniformBounds
+import Geometry.WeakMTW.Potentials.PositiveEnvelope
 
 namespace OAI
 

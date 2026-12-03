@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.PositionLemmas
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineTransducerCopy
+import Computability.PerfectCompleteness.Machines.PositionLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineTransducerCopy
 
 namespace OAI
 

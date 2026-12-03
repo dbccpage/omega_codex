@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.DescendedInvariance
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.WeilData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.DescendedInvariance
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.WeilData
 
 /-! # Scalar Calibration -/
 

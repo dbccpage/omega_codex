@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TensorGradeFunctor
+import Combinatorics.Chromatic.Walls.TensorGradeFunctor
 
 namespace OAI
 

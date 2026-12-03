@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationProfiles
-import number_theory.dirichlet_l.hecke.DetectorRowwiseMarked
+import NumberTheory.DirichletL.Hecke.InverseAmplificationProfiles
+import NumberTheory.DirichletL.Hecke.DetectorRowwiseMarked
 
 namespace OAI
 

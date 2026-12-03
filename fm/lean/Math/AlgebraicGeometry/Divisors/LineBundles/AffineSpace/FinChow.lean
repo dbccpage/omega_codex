@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SuccChow
-import algebraic_geometry.divisors.line_bundles.DimensionChowReindex
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SuccChow
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChowReindex
 
 /-! # Fin Chow -/
 

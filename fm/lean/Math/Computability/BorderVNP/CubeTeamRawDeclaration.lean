@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamDeclarationReturn
-import computability.border_vnp.CubeScatterSelectorPrefix
+import Computability.BorderVNP.CubeTeamDeclarationReturn
+import Computability.BorderVNP.CubeScatterSelectorPrefix
 
 /-! # Recovering one global selector tuple from real canonical-owner returns -/
 

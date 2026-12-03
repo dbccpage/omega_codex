@@ -1,5 +1,5 @@
-import computability.vpvnp.PackedShrinkStep
-import computability.vpvnp.ShrinkLayout
+import Computability.VPVNP.PackedShrinkStep
+import Computability.VPVNP.ShrinkLayout
 
 /-!
 # Exact contraction of the shrinking step

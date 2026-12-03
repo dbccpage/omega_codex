@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OverlapDerivationMap
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentAffineLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OverlapDerivationMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentAffineLifts
 
 /-! # Base Tangent Overlap Derivations -/
 

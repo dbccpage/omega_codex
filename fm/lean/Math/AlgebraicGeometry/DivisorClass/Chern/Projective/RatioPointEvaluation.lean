@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.ChartSectionMap
-import algebraic_geometry.divisor_class.chern.AnalyticCover
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveScheme
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ChartSectionMap
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveScheme
 
 /-! # Ratio Point Evaluation -/
 

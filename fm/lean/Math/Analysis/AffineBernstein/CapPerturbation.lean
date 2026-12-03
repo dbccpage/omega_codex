@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ConvexSmoothMax
+import Analysis.AffineBernstein.ConvexSmoothMax
 
 namespace OAI
 

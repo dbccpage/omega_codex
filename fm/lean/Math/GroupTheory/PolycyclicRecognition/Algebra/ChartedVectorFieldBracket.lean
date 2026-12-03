@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RelatedVectorFieldBracket
-import group_theory.polycyclic_recognition.geometry.SmoothIntegralCurve
+import GroupTheory.PolycyclicRecognition.Algebra.RelatedVectorFieldBracket
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothIntegralCurve
 import Mathlib.Geometry.Manifold.VectorField.LieBracket
 
 namespace OAI

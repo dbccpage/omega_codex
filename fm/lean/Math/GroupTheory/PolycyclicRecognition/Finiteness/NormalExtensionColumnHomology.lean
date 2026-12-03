@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.FreeRightCoefficientHomology
-import group_theory.polycyclic_recognition.algebra.BarCoefficientNaturality
-import group_theory.polycyclic_recognition.finiteness.NormalDerivedHomologyFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.FreeRightCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Algebra.BarCoefficientNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalDerivedHomologyFiniteness
 
 namespace OAI
 

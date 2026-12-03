@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.HalfspaceExtension
+import Analysis.Calculus.SmoothExtension.HalfspaceExtension
 
 noncomputable section
 open Set Metric

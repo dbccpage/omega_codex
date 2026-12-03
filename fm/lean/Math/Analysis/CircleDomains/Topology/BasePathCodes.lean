@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.PhysicalLengthCharacterization
-import analysis.circle_domains.topology.PathGates
+import Analysis.CircleDomains.Modulus.PhysicalLengthCharacterization
+import Analysis.CircleDomains.Topology.PathGates
 
 namespace OAI
 

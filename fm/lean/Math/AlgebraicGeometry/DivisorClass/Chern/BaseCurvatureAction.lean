@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.OperatorConnectionCurvature
-import algebraic_geometry.divisor_class.chern.OneCovectorCurvature
-import algebraic_geometry.divisor_class.chern.line.CurvatureContraction
+import AlgebraicGeometry.DivisorClass.Chern.OperatorConnectionCurvature
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorCurvature
+import AlgebraicGeometry.DivisorClass.Chern.Line.CurvatureContraction
 
 /-! # Base Curvature Action -/
 

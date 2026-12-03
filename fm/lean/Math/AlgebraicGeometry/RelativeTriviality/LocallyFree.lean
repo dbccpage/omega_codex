@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.FiniteSections
+import AlgebraicGeometry.RelativeTriviality.FiniteSections
 
 namespace OAI
 

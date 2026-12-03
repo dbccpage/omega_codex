@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.SelfConditionalKernelMap
+import NumberTheory.DukePrimeDegree.Entropy.SelfConditionalKernelMap
 
 namespace OAI
 

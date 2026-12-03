@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTWeakVKScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakVKScale
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.SourceFieldMap
-import algebraic_geometry.cycle_class.thom.normalization.GoodSmoothMap
-import algebraic_geometry.cycle_class.thom.open.SectionBasic
+import AlgebraicGeometry.CycleClass.Thom.Normalization.SourceFieldMap
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GoodSmoothMap
+import AlgebraicGeometry.CycleClass.Thom.Open.SectionBasic
 
 /-! # Section Function -/
 

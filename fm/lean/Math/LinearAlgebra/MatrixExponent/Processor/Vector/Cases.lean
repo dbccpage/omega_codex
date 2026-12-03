@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.coloring.Add
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.processor.Guard
-import linear_algebra.matrix_exponent.control.BucketNet
+import LinearAlgebra.MatrixExponent.Coloring.Add
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Processor.Guard
+import LinearAlgebra.MatrixExponent.Control.BucketNet
 
 section
 /-!

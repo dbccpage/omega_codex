@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.EvalRealCoe
+import Geometry.WeakHessian.LocalBounds.EvalRealCoe
 
 namespace OAI
 

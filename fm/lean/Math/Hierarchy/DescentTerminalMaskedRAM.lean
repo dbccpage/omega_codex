@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskPage
-import hierarchy.DescentTerminalReachedPanels
+import Hierarchy.DescentTerminalMaskPage
+import Hierarchy.DescentTerminalReachedPanels
 
 namespace OAI
 /-! # Direct native per-host issue from the true sparse group-and-block fields -/

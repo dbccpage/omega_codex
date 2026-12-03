@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.EndpointsExterior
+import Analysis.HardSphere.Geometry.EndpointsExterior
 
 namespace OAI
 

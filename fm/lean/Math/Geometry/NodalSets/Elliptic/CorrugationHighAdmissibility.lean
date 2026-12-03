@@ -1,8 +1,8 @@
-import geometry.nodal_sets.elliptic.CompactHessianUnitBound
-import geometry.nodal_sets.elliptic.CorrugationHighScalar
-import geometry.nodal_sets.elliptic.CorrugationRadialLoss
-import geometry.nodal_sets.elliptic.CorrugationUnitRegimeErrors
-import geometry.nodal_sets.spectral.CorrugationAngularProjection
+import Geometry.NodalSets.Elliptic.CompactHessianUnitBound
+import Geometry.NodalSets.Elliptic.CorrugationHighScalar
+import Geometry.NodalSets.Elliptic.CorrugationRadialLoss
+import Geometry.NodalSets.Elliptic.CorrugationUnitRegimeErrors
+import Geometry.NodalSets.Spectral.CorrugationAngularProjection
 
 namespace OAI
 

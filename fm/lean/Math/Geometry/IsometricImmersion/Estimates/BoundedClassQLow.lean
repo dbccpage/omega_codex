@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.estimates.BoundedClassQFloor
-import geometry.isometric_immersion.calculus.ShearMetricJets
-import geometry.isometric_immersion.darboux.QLowActualBounds
+import Geometry.IsometricImmersion.Estimates.BoundedClassQFloor
+import Geometry.IsometricImmersion.Calculus.ShearMetricJets
+import Geometry.IsometricImmersion.Darboux.QLowActualBounds
 
 namespace OAI
 

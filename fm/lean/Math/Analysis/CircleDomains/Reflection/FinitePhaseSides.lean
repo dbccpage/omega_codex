@@ -1,6 +1,6 @@
-import analysis.circle_domains.reflection.ActualPhaseReflection
-import analysis.circle_domains.topology.AnalyticCircleImage
-import analysis.circle_domains.reflection.MovingCircleReflectionSides
+import Analysis.CircleDomains.Reflection.ActualPhaseReflection
+import Analysis.CircleDomains.Topology.AnalyticCircleImage
+import Analysis.CircleDomains.Reflection.MovingCircleReflectionSides
 
 namespace OAI
 

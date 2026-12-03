@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.high_trace.DivisorFamily
-import number_theory.ordinary_correlations.high_trace.SourceSystem
-import number_theory.ordinary_correlations.high_trace.FreeResidues
-import number_theory.ordinary_correlations.high_trace.LocalIndicator
-import number_theory.ordinary_correlations.high_trace.DensitySizeLeTestSize
-import number_theory.ordinary_correlations.high_trace.IntegerResiduesAdd
-import number_theory.ordinary_correlations.absolute_defect.AmplitudeSecondSum
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.LocalIndicator
+import NumberTheory.OrdinaryCorrelations.HighTrace.DensitySizeLeTestSize
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResiduesAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AmplitudeSecondSum
 
 namespace OAI
 

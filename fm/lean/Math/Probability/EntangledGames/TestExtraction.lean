@@ -1,4 +1,4 @@
-import probability.entangled_games.ConditionedStep
+import Probability.EntangledGames.ConditionedStep
 
 namespace OAI
 

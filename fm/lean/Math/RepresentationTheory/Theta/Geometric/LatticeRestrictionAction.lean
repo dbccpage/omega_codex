@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.finite.LatticeCongruence
+import RepresentationTheory.Theta.Geometric.Finite.LatticeCongruence
 
 /-! # Lattice Restriction Action -/
 

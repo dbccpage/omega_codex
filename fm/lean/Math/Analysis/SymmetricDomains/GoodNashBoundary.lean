@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicChartBoundaryData
-import analysis.symmetric_domains.NashNormalGraphBoundary
+import Analysis.SymmetricDomains.SemialgebraicChartBoundaryData
+import Analysis.SymmetricDomains.NashNormalGraphBoundary
 
 namespace OAI
 

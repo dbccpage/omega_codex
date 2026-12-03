@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.HypersurfaceBlowupChart
-import algebraic_geometry.resolution.blowups.coordinate.BoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceBlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BoundaryTransform
 
 /-! # Hypersurface Blowup Kernel -/
 

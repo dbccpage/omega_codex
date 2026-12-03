@@ -1,6 +1,6 @@
-import analysis.pde.green.localized.Flux
-import analysis.pde.green.WeightedCoordinates
-import analysis.pde.green.EuclideanCell
+import Analysis.PDE.Green.Localized.Flux
+import Analysis.PDE.Green.WeightedCoordinates
+import Analysis.PDE.Green.EuclideanCell
 
 /-! Coordinate transport of the localized quantitative divergence estimate. -/
 

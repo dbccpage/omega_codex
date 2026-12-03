@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.InducedFree
-import group_theory.finite_type.ProductCriterion
+import GroupTheory.FiniteType.InducedFree
+import GroupTheory.FiniteType.ProductCriterion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCollisionPointValueDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCollisionPointValueDefs
 
 namespace OAI
 

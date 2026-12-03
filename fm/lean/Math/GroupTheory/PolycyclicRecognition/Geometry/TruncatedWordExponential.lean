@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.TruncatedRationalScalars
-import group_theory.polycyclic_recognition.geometry.PrimitiveNilpotentExponential
-import group_theory.polycyclic_recognition.geometry.ScalarNilpotentExponential
-import group_theory.polycyclic_recognition.geometry.WordLieProjection
+import GroupTheory.PolycyclicRecognition.Algebra.TruncatedRationalScalars
+import GroupTheory.PolycyclicRecognition.Geometry.PrimitiveNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ScalarNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.WordLieProjection
 
 namespace OAI
 

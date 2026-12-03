@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.TensorFrames
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.FrameIndependence
-import algebraic_geometry.abelian_moduli.reference_family.pullback.TensorTransition
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechProducts
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorCechCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.TensorFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.FrameIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.TensorTransition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorCechCoefficients
 
 /-! # Tensor Additivity -/
 

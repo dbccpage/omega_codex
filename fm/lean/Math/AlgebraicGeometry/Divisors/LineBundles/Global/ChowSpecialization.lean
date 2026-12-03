@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.punctured.SupportExtension
-import algebraic_geometry.divisors.line_bundles.deformation.ChowSpecialization
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.SupportExtension
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.ChowSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Chow Specialization -/
 

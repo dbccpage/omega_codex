@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Polarized Objects -/
 

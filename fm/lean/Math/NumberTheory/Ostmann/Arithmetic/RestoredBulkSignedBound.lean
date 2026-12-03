@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RestoredPrimeCellExpansion
-import number_theory.ostmann.arithmetic.BulkWeightedCellComparison
+import NumberTheory.Ostmann.Arithmetic.RestoredPrimeCellExpansion
+import NumberTheory.Ostmann.Arithmetic.BulkWeightedCellComparison
 
 namespace OAI
 

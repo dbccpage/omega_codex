@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.BitStackListMapWith
-import computability.quantum_factoring.BitStackListWords
-import computability.quantum_factoring.CircuitEmissionModel
-import computability.quantum_factoring.BitStackBoundedUnary
+import Computability.QuantumFactoring.BitStackListMapWith
+import Computability.QuantumFactoring.BitStackListWords
+import Computability.QuantumFactoring.CircuitEmissionModel
+import Computability.QuantumFactoring.BitStackBoundedUnary
 
 namespace OAI
 

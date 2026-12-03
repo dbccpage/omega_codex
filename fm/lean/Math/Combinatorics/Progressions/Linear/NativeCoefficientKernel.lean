@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.CommonSubspaceFamily
-import combinatorics.progressions.estimates.ProjectedHorizontalFactorization
-import combinatorics.progressions.fourier.RealLayerHorizontalFrequency
-import combinatorics.progressions.geometry.NativeCoordinateEstimates
-import combinatorics.progressions.linear.RankProductOrbitCoefficients
+import Combinatorics.Progressions.Estimates.CommonSubspaceFamily
+import Combinatorics.Progressions.Estimates.ProjectedHorizontalFactorization
+import Combinatorics.Progressions.Fourier.RealLayerHorizontalFrequency
+import Combinatorics.Progressions.Geometry.NativeCoordinateEstimates
+import Combinatorics.Progressions.Linear.RankProductOrbitCoefficients
 
 namespace OAI
 

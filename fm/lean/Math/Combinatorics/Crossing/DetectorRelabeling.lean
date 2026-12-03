@@ -1,4 +1,4 @@
-import combinatorics.crossing.RankDetector
+import Combinatorics.Crossing.RankDetector
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

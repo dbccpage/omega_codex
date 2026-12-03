@@ -1,6 +1,6 @@
-import computability.vpvnp.JointLabelSystem
-import computability.vpvnp.GrammarCoefficientBounds
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.JointLabelSystem
+import Computability.VPVNP.GrammarCoefficientBounds
+import Computability.VPVNP.PolynomialBounds
 import Mathlib.Data.Nat.Size
 
 /-!

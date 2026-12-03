@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.CommonClass
-import algebraic_geometry.divisors.line_bundles.scheme.SupportNeighborhoodDetection
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.CommonClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportNeighborhoodDetection
 
 /-! # Closed Cycle Gysin Class -/
 

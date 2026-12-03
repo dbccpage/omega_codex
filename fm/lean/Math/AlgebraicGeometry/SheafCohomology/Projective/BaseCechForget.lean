@@ -6,8 +6,8 @@ This file has been modified.
 -/
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.Algebra.Homology.Linear
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechProducts
-import algebraic_geometry.sheaf_cohomology.Module
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechProducts
+import AlgebraicGeometry.SheafCohomology.Module
 
 /-! # Base Cech Forget -/
 

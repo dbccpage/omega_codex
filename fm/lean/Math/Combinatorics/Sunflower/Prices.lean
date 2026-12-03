@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.MaskDiagonalPrice
-import linear_algebra.spectral_books.PlacedSpectralWires
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.PlacedSpectralWires
 
 /-! # Diagonal prices and the equality-filter cost recurrence -/
 

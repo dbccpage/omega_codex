@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DifferentialNaturality
-import algebraic_geometry.comparison.betti.KaehlerEquivalence
-import algebraic_geometry.comparison.betti.open.SmoothForms
+import RepresentationTheory.Theta.Geometric.DifferentialNaturality
+import AlgebraicGeometry.Comparison.Betti.KaehlerEquivalence
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothForms
 
 /-! # Kaehler -/
 

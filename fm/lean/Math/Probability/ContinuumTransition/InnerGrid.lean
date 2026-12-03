@@ -1,4 +1,4 @@
-import probability.continuum_transition.UpperKac
+import Probability.ContinuumTransition.UpperKac
 
 namespace OAI
 

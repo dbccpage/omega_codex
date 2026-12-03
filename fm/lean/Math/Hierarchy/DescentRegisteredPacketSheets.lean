@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetSample
-import hierarchy.DescentNamedPacketFactorScale
-import hierarchy.DescentResetSelectedReceipt
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentRegisteredResetSample
+import Hierarchy.DescentNamedPacketFactorScale
+import Hierarchy.DescentResetSelectedReceipt
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! # Both native packet pulls at the registered reset date's word size -/

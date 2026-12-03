@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMaskedData
-import hierarchy.DescentPackedMatchProfileMenu
+import Hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentPackedMatchProfileMenu
 
 namespace OAI
 /-! # Matched incidence handles and dense profile words in one native execution -/

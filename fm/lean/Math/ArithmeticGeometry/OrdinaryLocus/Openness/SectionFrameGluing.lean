@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionFrameApps
-import algebraic_geometry.quotients.finite_descent.ModuleGluingIs
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionFrameApps
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleGluingIs
 
 /-! # Section Frame Gluing -/
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 
 /-! # Raising Exponential -/

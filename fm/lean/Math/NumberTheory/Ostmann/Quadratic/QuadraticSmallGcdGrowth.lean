@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticGcdCorrectionPowerSaving
-import number_theory.ostmann.quadratic.QuadraticMainPowerCost
-import number_theory.ostmann.quadratic.QuadraticSmallGcdAssembly
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdCorrectionPowerSaving
+import NumberTheory.Ostmann.Quadratic.QuadraticMainPowerCost
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallGcdAssembly
 
 namespace OAI
 

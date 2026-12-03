@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.parameter.Hessian
-import analysis.pde.schauder.calculus.ImplicitFamily
-import analysis.pde.schauder.calculus.HolderPositivity
+import Analysis.PDE.Schauder.Calculus.Parameter.Hessian
+import Analysis.PDE.Schauder.Calculus.ImplicitFamily
+import Analysis.PDE.Schauder.Calculus.HolderPositivity
 
 open Set Metric Filter Module
 open scoped Topology ContDiff Matrix.Norms.Elementwise

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.FixedSlicePacking
+import GroupTheory.PolycyclicRecognition.Analysis.FixedSlicePacking
 
 namespace OAI
 

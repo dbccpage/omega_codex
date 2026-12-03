@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionPreparation
-import computability.near_square_root.CRTPositionTailTable
+import Computability.NearSquareRoot.CRTPositionPreparation
+import Computability.NearSquareRoot.CRTPositionTailTable
 
 /-! # Uniform preparation of both bit-position routing rounds
 

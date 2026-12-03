@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalPreviousFieldFrame
-import hierarchy.DescentResetSignedMemory
+import Hierarchy.DescentPhysicalPreviousFieldFrame
+import Hierarchy.DescentResetSignedMemory
 
 namespace OAI
 /-! # Genuine selected candidate fields at the fresh input pitch of the operand LUT -/

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorPenalty
-import mathematical_physics.continuum_coulomb.many_body.OrthogonalBlockDecomposition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorPenalty
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.OrthogonalBlockDecomposition
 
 namespace OAI
 

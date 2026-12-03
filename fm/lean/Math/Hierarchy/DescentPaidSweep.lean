@@ -1,4 +1,4 @@
-import hierarchy.DescentPaidSweepFields
+import Hierarchy.DescentPaidSweepFields
 
 namespace OAI
 /-! # Native all-label paid-row sweep with one fixed mask book and one funded sum book -/

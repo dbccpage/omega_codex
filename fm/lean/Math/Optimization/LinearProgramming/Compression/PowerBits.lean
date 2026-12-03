@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Basic
-import optimization.linear_programming.compression.Proxy
+import Optimization.LinearProgramming.RAM.Basic
+import Optimization.LinearProgramming.Compression.Proxy
 import Mathlib.Data.Rat.Lemmas
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic

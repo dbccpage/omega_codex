@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.scheme.RationalDivisorNeighborhood
-import algebraic_geometry.cycle_class.thom.scheme.RationalBoundary
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Isolation
-import algebraic_geometry.cycle_class.thom.scheme.PrimeNeighborhood
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorSmooth
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RationalDivisorNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RationalBoundary
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Isolation
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrimeNeighborhood
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorSmooth
 
 /-! # Principal Divisor Comparison -/
 

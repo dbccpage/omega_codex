@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankPacketBox
-import computability.border_vnp.PackedBankPacketProfiles
-import computability.border_vnp.ShortenStaticRowsAccess
+import Computability.BorderVNP.PackedBankPacketBox
+import Computability.BorderVNP.PackedBankPacketProfiles
+import Computability.BorderVNP.ShortenStaticRowsAccess
 
 /-! # Shared preparation of all sparse packets in one seed bank
 

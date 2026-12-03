@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Component
-import algebraic_geometry.pel_moduli.integral_model.NumberFieldComponentAlbanese
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerDenominatorMap
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Component
+import AlgebraicGeometry.PELModuli.IntegralModel.NumberFieldComponentAlbanese
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerDenominatorMap
 
 /-! # Component Precomparison -/
 

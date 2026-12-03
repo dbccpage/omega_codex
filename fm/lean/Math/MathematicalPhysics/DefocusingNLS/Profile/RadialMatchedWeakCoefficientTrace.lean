@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedKernelLine
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedKernelLine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewEnriched
-import computability.border_vnp.ShortenEpochRoundDenseExecutionRecords
+import Computability.BorderVNP.DiagonalExternalSewEnriched
+import Computability.BorderVNP.ShortenEpochRoundDenseExecutionRecords
 
 /-! # Original box data at its retained site in the selected sorted history
 

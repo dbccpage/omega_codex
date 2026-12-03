@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateCommutatorAlgebra
-import analysis.kadison_kastler.WOTVectorLowerSemicontinuity
+import Analysis.KadisonKastler.StateCommutatorAlgebra
+import Analysis.KadisonKastler.WOTVectorLowerSemicontinuity
 import Mathlib.Analysis.Convex.Topology
 
 namespace OAI

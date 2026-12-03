@@ -1,7 +1,7 @@
-import analysis.fourier.bochner_riesz.shell.Operator
-import analysis.fourier.bochner_riesz.SymbolLimit
-import analysis.fourier.bochner_riesz.SymbolPartition
-import analysis.fourier.bochner_riesz.Basic
+import Analysis.Fourier.BochnerRiesz.Shell.Operator
+import Analysis.Fourier.BochnerRiesz.SymbolLimit
+import Analysis.Fourier.BochnerRiesz.SymbolPartition
+import Analysis.Fourier.BochnerRiesz.Basic
 
 open OAI.Analysis.Fourier.Wave
 

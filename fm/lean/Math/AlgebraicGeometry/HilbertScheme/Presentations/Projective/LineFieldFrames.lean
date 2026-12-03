@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.FrameAtPoint
-import algebraic_geometry.hilbert_scheme.presentations.projective.FieldPointFactors
-import algebraic_geometry.hilbert_scheme.presentations.projective.LineTransitionPowers
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameAtPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.FieldPointFactors
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.LineTransitionPowers
 
 /-! # Line Field Frames -/
 

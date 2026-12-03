@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.WeightPerturbation
+import NumberTheory.TotientAsymptotic.WeightPerturbation
 
 namespace OAI
 

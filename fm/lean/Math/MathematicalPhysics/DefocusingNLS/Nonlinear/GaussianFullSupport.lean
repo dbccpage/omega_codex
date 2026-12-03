@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.GaussianRealization
-import mathematical_physics.defocusing_nls.nonlinear.GaussianSmallBalls
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianRealization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianSmallBalls
 
 namespace OAI
 

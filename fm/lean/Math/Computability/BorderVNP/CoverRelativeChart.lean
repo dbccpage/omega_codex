@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverRelativePlacement
-import computability.border_vnp.CoverFrameDisintegration
-import computability.border_vnp.ShortenEpochDirichlet
-import computability.border_vnp.CoverChartBins
+import Computability.BorderVNP.CoverRelativePlacement
+import Computability.BorderVNP.CoverFrameDisintegration
+import Computability.BorderVNP.ShortenEpochDirichlet
+import Computability.BorderVNP.CoverChartBins
 
 /-!
 # Recovering the actual relative frame from the quotient

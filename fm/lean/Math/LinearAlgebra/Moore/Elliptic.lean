@@ -1,4 +1,4 @@
-import linear_algebra.moore.Inverse
+import LinearAlgebra.Moore.Inverse
 
 /-! Positivity of the Moore linearization through the faithful representation. -/
 

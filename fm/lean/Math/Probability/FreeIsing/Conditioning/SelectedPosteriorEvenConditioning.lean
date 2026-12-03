@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.NoisyBranchConditionalLaw
-import probability.free_ising.gaussian.LinearSignalTilt
-import probability.free_ising.posterior.SelectedPosteriorSymmetry
-import probability.free_ising.spins.PosteriorTilt
+import Probability.FreeIsing.Conditioning.NoisyBranchConditionalLaw
+import Probability.FreeIsing.Gaussian.LinearSignalTilt
+import Probability.FreeIsing.Posterior.SelectedPosteriorSymmetry
+import Probability.FreeIsing.Spins.PosteriorTilt
 
 namespace OAI
 

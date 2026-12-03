@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Picard
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Picard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Translation Base Change -/
 

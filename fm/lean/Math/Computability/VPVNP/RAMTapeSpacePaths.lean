@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSpaceTravel
+import Computability.VPVNP.RAMTapeSpaceTravel
 
 /-!
 # Head positions along a branching physical execution

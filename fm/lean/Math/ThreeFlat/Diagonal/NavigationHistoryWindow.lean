@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationArchiveDirectory
-import three_flat.ram.PackedStageArchive
+import ThreeFlat.Diagonal.NavigationArchiveDirectory
+import ThreeFlat.RAM.PackedStageArchive
 
 namespace OAI
 /-! # Physical source and destination of a chronological histogram -/

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.ArcFourier
-import analysis.kadison_similarity.free_product.DihedralPositiveDensity
-import analysis.kadison_similarity.tracial.TracialCornerExpectations
+import Analysis.KadisonSimilarity.FreeProduct.ArcFourier
+import Analysis.KadisonSimilarity.FreeProduct.DihedralPositiveDensity
+import Analysis.KadisonSimilarity.Tracial.TracialCornerExpectations
 
 namespace OAI
 

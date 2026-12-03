@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFourierTest
-import mathematical_physics.defocusing_nls.linear.ExpandingSmoothFilter
-import mathematical_physics.defocusing_nls.linear.SchwartzPairingLimit
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalFourierTest
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourierTest
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSmoothFilter
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPairingLimit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalFourierTest
 
 namespace OAI
 

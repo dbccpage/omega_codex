@@ -1,4 +1,4 @@
-import geometry.hirsch.SpineBounds
+import Geometry.Hirsch.SpineBounds
 
 noncomputable section
 

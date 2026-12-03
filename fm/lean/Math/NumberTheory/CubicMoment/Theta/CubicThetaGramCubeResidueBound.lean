@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramCubeRecurrence
-import number_theory.cubic_moment.theta.CubicThetaGramResidueBound
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeRecurrence
+import NumberTheory.CubicMoment.Theta.CubicThetaGramResidueBound
 
 namespace OAI
 

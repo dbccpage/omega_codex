@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.NormalizedTwistLocalizedFourierSelection
+import Combinatorics.Progressions.Fourier.NormalizedTwistLocalizedFourierSelection
 
 namespace OAI
 

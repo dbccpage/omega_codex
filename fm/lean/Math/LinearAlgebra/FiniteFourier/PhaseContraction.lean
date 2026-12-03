@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.SwapPrice
-import linear_algebra.finite_fourier.PhaseKernel
+import LinearAlgebra.FiniteFourier.SwapPrice
+import LinearAlgebra.FiniteFourier.PhaseKernel
 import Mathlib.Tactic
 
 /-! # Local contraction of two controlled phases

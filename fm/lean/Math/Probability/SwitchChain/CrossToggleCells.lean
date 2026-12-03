@@ -1,5 +1,5 @@
-import probability.switch_chain.CrossTogglePairs
-import probability.switch_chain.DisjointCellGlobal
+import Probability.SwitchChain.CrossTogglePairs
+import Probability.SwitchChain.DisjointCellGlobal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
 
 /-! # Specializing a physical Walsh command to two fixed parameters
 

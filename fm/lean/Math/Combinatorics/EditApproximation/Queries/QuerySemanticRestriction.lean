@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryBoundedWork
-import combinatorics.edit_approximation.queries.QueryHistorySemantic
+import Combinatorics.EditApproximation.Queries.QueryBoundedWork
+import Combinatorics.EditApproximation.Queries.QueryHistorySemantic
 
 namespace OAI
 

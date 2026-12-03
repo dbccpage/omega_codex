@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorSweepImage
-import three_flat.diagonal.CompressorNodeRecipe
-import three_flat.diagonal.SlotImage
+import ThreeFlat.Diagonal.CompressorSweepImage
+import ThreeFlat.Diagonal.CompressorNodeRecipe
+import ThreeFlat.Diagonal.SlotImage
 
 namespace OAI
 /-! # Materialization of the shrinking successor by the real native passes -/

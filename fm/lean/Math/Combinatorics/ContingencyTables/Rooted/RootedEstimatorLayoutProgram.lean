@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedEstimatorExecution
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorExecution
 
 namespace OAI
 

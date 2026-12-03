@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.ruled.Retention
+import Geometry.CylinderCovering.Ruled.Retention
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.pde.weak.boundary.halfspace.LocalNeighborhood
-import analysis.pde.weak.boundary.NormalRegularity
-import analysis.pde.weak.boundary.RegularityEntries
-import analysis.pde.weak.boundary.weak.Uniqueness
-import analysis.pde.weak.elliptic.RegularSource
+import Analysis.PDE.Weak.Boundary.Halfspace.LocalNeighborhood
+import Analysis.PDE.Weak.Boundary.NormalRegularity
+import Analysis.PDE.Weak.Boundary.RegularityEntries
+import Analysis.PDE.Weak.Boundary.Weak.Uniqueness
+import Analysis.PDE.Weak.Elliptic.RegularSource
 
 /-! Arbitrary finite-order boundary regularity for the genuine weak
 zero-Dirichlet equation on a halfspace. -/

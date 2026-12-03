@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumScaledDirection
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumScaledDirection
 
 namespace OAI
 

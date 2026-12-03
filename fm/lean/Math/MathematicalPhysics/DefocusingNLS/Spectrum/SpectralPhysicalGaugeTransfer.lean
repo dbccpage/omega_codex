@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeGaugeExtension
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeGaugeExtension
 
 namespace OAI
 

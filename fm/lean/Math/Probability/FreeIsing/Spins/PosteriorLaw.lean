@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.LinearSignalTilt
-import probability.free_ising.spins.PosteriorTilt
+import Probability.FreeIsing.Gaussian.LinearSignalTilt
+import Probability.FreeIsing.Spins.PosteriorTilt
 
 namespace OAI
 

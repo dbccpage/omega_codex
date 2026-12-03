@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalBatchEnumeration
+import Combinatorics.KMedian.Rounding.RationalBatchEnumeration
 
 namespace OAI
 

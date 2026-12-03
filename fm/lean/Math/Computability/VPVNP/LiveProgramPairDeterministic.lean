@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramTerminalStage
+import Computability.VPVNP.LiveProgramTerminalStage
 
 /-!
 # Indexing a deterministic stage by its verified empty-choice execution

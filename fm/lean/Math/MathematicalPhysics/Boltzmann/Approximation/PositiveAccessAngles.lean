@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.LocalMomentIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.LocalMomentIntegrability
 
 namespace OAI
 

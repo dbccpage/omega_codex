@@ -2,7 +2,7 @@ import Mathlib.Analysis.Calculus.LogDeriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.entire_functions.ZeroContribution
+import NumberTheory.SiegelZeros.EntireFunctions.ZeroContribution
 
 namespace OAI
 

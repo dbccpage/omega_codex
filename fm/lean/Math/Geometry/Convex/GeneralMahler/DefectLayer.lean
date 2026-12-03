@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.ProfileGrowth
-import geometry.convex.general_mahler.ScatterField
-import geometry.convex.general_mahler.LayerMeasure
+import Geometry.Convex.GeneralMahler.ProfileGrowth
+import Geometry.Convex.GeneralMahler.ScatterField
+import Geometry.Convex.GeneralMahler.LayerMeasure
 
 namespace OAI
 /-! μ functionals and integrable density algebra for Section §03-04. -/

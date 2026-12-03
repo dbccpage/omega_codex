@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.LargeMarginProgram
-import combinatorics.contingency_tables.machines.CompletionEnumerationProgram
+import Combinatorics.ContingencyTables.Rooted.LargeMarginProgram
+import Combinatorics.ContingencyTables.Machines.CompletionEnumerationProgram
 
 namespace OAI
 

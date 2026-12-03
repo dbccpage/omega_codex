@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.PiolaAlgebra
+import Analysis.AffineBernstein.PiolaAlgebra
 
 namespace OAI
 

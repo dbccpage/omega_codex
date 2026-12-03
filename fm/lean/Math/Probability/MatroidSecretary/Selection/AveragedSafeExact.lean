@@ -1,4 +1,4 @@
-import probability.matroid_secretary.selection.AssignedSafe
+import Probability.MatroidSecretary.Selection.AssignedSafe
 
 namespace OAI
 

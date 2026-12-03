@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledOrdinaryPopulation
-import hierarchy.DescentResetPublicationGeometry
-import hierarchy.DescentPrefixArgumentCapacity
-import hierarchy.DescentNamedArchivePrefix
-import hierarchy.DescentMatchedFreshHeaders
+import Hierarchy.DescentProfiledOrdinaryPopulation
+import Hierarchy.DescentResetPublicationGeometry
+import Hierarchy.DescentPrefixArgumentCapacity
+import Hierarchy.DescentNamedArchivePrefix
+import Hierarchy.DescentMatchedFreshHeaders
 
 namespace OAI
 /-! # Operand host and arity bounds on a profiled reset -/

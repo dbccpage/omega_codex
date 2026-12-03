@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CodeLawAbsoluteContinuity
+import Analysis.CircleDomains.Probability.CodeLawAbsoluteContinuity
 
 namespace OAI
 

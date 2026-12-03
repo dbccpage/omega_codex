@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.CountedBinomial
-import combinatorics.low_space_subset_sum.representation.RepresentationLeafWork
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedBinomial
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLeafWork
 
 namespace OAI
 

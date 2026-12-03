@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PushforwardCohomology
-import algebraic_geometry.comparison.betti.smooth.AffineAcyclicity
+import AlgebraicGeometry.Comparison.Betti.PushforwardCohomology
+import AlgebraicGeometry.Comparison.Betti.Smooth.AffineAcyclicity
 
 /-! # Form Pushforward Acyclic -/
 

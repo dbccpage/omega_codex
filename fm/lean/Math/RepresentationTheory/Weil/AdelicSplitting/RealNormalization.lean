@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.RealCharacters
-import representation_theory.weil.adelic_splitting.FourierIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.RealCharacters
+import RepresentationTheory.Weil.AdelicSplitting.FourierIntertwiner
 
 /-! # Real Normalization -/
 

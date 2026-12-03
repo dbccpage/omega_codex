@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentRootCoefficient
-import number_theory.ostmann.construction.TransferHistorySquare
+import NumberTheory.Ostmann.Construction.ConstituentRootCoefficient
+import NumberTheory.Ostmann.Construction.TransferHistorySquare
 
 namespace OAI
 

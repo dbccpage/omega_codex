@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSelectedRange
+import Hierarchy.DescentResetSelectedRange
 
 namespace OAI
 /-! # The exact newborn source contributing each installed range field -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ModuleScalarsApp
-import algebraic_geometry.quotients.finite_descent.LineEndomorphismsComm
-import algebraic_geometry.quotients.finite_descent.PullbackScalarsValue
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleScalarsApp
+import AlgebraicGeometry.Quotients.FiniteDescent.LineEndomorphismsComm
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackScalarsValue
 
 /-! # Line Scalars Eq -/
 

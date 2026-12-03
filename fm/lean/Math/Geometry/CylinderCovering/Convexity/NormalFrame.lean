@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.convexity.NormalFrameDefinitions
+import Geometry.CylinderCovering.Convexity.NormalFrameDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ExteriorDerivative
-import analysis.differential_forms.manifold.SquareZero
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
+import Analysis.DifferentialForms.Manifold.SquareZero
 
 /-! # Square Zero D -/
 

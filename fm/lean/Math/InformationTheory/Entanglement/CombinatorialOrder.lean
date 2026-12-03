@@ -1,5 +1,5 @@
-import information_theory.entanglement.CombinatorialQuestions
-import information_theory.entanglement.ParityData
+import InformationTheory.Entanglement.CombinatorialQuestions
+import InformationTheory.Entanglement.ParityData
 
 namespace OAI
 

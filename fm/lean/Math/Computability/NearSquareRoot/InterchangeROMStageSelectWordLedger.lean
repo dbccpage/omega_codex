@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageSelectWordUniform
-import computability.near_square_root.InterchangeROMStageVerifyLedger
+import Computability.NearSquareRoot.InterchangeROMStageSelectWordUniform
+import Computability.NearSquareRoot.InterchangeROMStageVerifyLedger
 
 /-! # The exact recursive docket of all native words in one selected stage -/
 

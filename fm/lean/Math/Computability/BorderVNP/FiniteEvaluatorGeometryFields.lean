@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySignedFields
-import computability.border_vnp.FiniteEvaluatorPrepareReports
+import Computability.BorderVNP.CellPacketGeometrySignedFields
+import Computability.BorderVNP.FiniteEvaluatorPrepareReports
 
 /-! # Actual bit-major field report pins and opaque original-site pointers
 

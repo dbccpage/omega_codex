@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralPasting
-import mathematical_physics.boltzmann.branching.AttenuationGap
-import mathematical_physics.boltzmann.branching.DampedBranchingBlocks
-import mathematical_physics.boltzmann.compactness.PeriodicMildApproximation
-import mathematical_physics.boltzmann.jets.SpatialDilationAE
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralPasting
+import MathematicalPhysics.Boltzmann.Branching.AttenuationGap
+import MathematicalPhysics.Boltzmann.Branching.DampedBranchingBlocks
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMildApproximation
+import MathematicalPhysics.Boltzmann.Jets.SpatialDilationAE
 
 namespace OAI
 

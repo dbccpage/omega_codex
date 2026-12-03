@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedSaving
-import number_theory.cubic_moment.decomposition.StoppedPrimeScale
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeScale
 
 namespace OAI
 

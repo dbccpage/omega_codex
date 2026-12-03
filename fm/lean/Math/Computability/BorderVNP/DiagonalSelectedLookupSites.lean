@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateLookupPublication
+import Computability.BorderVNP.DiagonalCandidateLookupPublication
 
 /-! # Keeping each attained signed site when forming an admissible lookup frame -/
 

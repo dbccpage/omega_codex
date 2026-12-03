@@ -1,4 +1,4 @@
-import probability.gamma_passage.ContourCounts
+import Probability.GammaPassage.ContourCounts
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Finset.Prod
 

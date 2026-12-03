@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Nat.Choose.Cast
 import Mathlib.Tactic.Linarith
-import number_theory.catalan.analysis.RealEnergyLogMajorants
-import number_theory.catalan.estimates.RealEnergyDampedDual
-import number_theory.catalan.estimates.RealEnergyDiagonalSums
+import NumberTheory.Catalan.Analysis.RealEnergyLogMajorants
+import NumberTheory.Catalan.Estimates.RealEnergyDampedDual
+import NumberTheory.Catalan.Estimates.RealEnergyDiagonalSums
 
 namespace OAI
 

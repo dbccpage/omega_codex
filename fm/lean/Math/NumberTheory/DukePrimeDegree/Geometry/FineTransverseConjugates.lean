@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.TransverseRootFibers
-import number_theory.duke_prime_degree.geometry.WeakStableFactorization
+import NumberTheory.DukePrimeDegree.Geometry.TransverseRootFibers
+import NumberTheory.DukePrimeDegree.Geometry.WeakStableFactorization
 
 namespace OAI
 

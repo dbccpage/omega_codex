@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusSectionMap
-import number_theory.padic_hodge.geometric_comparison.ExactInjective
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.ExactInjective
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
 
 /-! # Frobenius Injective Section Map -/
 

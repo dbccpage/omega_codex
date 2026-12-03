@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
-import algebraic_topology.duality.poincare.ProperCompactSupportPullback
-import algebraic_geometry.cycle_class.geometric.ComplexFundamentalNaturality
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
+import AlgebraicTopology.Duality.Poincare.ProperCompactSupportPullback
+import AlgebraicGeometry.CycleClass.Geometric.ComplexFundamentalNaturality
 
 /-! # Complex Manifold Trace Dimension -/
 

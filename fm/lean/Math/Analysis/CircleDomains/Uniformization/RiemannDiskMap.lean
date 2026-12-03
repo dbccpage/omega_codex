@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.RiemannDiskExtremal
-import analysis.circle_domains.uniformization.RiemannDiskImprovement
+import Analysis.CircleDomains.Uniformization.RiemannDiskExtremal
+import Analysis.CircleDomains.Uniformization.RiemannDiskImprovement
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarBill
-import hierarchy.ProtocolRAMReportedChargeKeys
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMCalendarBill
+import Hierarchy.ProtocolRAMReportedChargeKeys
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Resource bounds for the signed stock commit from its actual operands -/

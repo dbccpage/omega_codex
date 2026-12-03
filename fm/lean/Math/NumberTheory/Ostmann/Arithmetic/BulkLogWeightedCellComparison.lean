@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkLogWeightedSlice
-import number_theory.ostmann.arithmetic.BulkKernelCellComparison
+import NumberTheory.Ostmann.Arithmetic.BulkLogWeightedSlice
+import NumberTheory.Ostmann.Arithmetic.BulkKernelCellComparison
 
 namespace OAI
 

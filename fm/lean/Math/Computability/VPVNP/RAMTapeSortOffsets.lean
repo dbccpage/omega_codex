@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortOffsetsCode
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.RAMTapeSortOffsetsCode
+import Computability.VPVNP.StructuredStackLoop
 
 /-!
 # Visiting the physical rows of a sorting layer

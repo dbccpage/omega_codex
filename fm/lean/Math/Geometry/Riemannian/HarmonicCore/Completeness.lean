@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.Model
+import Geometry.Riemannian.HarmonicCore.Model
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.GeneratedClosed
-import algebraic_geometry.foundations.scheme.ProjectiveVectorPoint
+import AlgebraicGeometry.Albanese.Construction.GeneratedClosed
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorPoint
 
 /-! # Trivial -/
 

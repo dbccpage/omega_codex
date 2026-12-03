@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteSignFourthMoment
-import analysis.kadison_kastler.FiniteAveraging
-import analysis.kadison_kastler.TracialProducts
+import Analysis.KadisonKastler.FiniteSignFourthMoment
+import Analysis.KadisonKastler.FiniteAveraging
+import Analysis.KadisonKastler.TracialProducts
 
 namespace OAI
 

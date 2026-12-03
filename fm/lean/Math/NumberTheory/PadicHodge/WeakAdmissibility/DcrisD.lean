@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.Galois
+import NumberTheory.PadicHodge.WeakAdmissibility.Galois
 
 /-! # Dcris D -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ModelVolumeComparison
-import geometry.rcd.transport.CurvatureCompressionBound
+import Geometry.RCD.Metric.ModelVolumeComparison
+import Geometry.RCD.Transport.CurvatureCompressionBound
 
 namespace OAI
 

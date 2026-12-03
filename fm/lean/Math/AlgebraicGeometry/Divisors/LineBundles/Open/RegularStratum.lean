@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.smooth.StratumIso
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.StratumIso
 
 /-! # Regular Stratum -/
 

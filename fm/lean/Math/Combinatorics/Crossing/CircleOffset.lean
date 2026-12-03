@@ -1,5 +1,5 @@
-import combinatorics.crossing.CircleParameterChart
-import combinatorics.crossing.OffsetVectors
+import Combinatorics.Crossing.CircleParameterChart
+import Combinatorics.Crossing.OffsetVectors
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

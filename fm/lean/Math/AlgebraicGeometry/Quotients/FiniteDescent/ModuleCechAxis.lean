@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ModuleCechSections
-import algebraic_geometry.quotients.finite_descent.StructureCech
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleCechSections
+import AlgebraicGeometry.Quotients.FiniteDescent.StructureCech
 
 /-! # Module Cech Axis -/
 

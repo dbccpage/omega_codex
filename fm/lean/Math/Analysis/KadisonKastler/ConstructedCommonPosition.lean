@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CommonPositionFiniteIsomorphism
-import analysis.kadison_kastler.ConstructedFiniteSpatial
-import analysis.kadison_kastler.CommonPositionSpatial
+import Analysis.KadisonKastler.CommonPositionFiniteIsomorphism
+import Analysis.KadisonKastler.ConstructedFiniteSpatial
+import Analysis.KadisonKastler.CommonPositionSpatial
 
 namespace OAI
 

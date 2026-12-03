@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CompactFieldSobolev
-import analysis.hodge_theory.decomposition.ComplexOperatorLift
+import Analysis.HodgeTheory.Decomposition.CompactFieldSobolev
+import Analysis.HodgeTheory.Decomposition.ComplexOperatorLift
 
 /-! # Local Field Cutoff -/
 

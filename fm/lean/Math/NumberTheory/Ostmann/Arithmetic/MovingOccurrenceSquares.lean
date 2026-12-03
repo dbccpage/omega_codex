@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSquareSupport
-import number_theory.ostmann.arithmetic.MovingSquareLines
+import NumberTheory.Ostmann.Arithmetic.MovingSquareSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSquareLines
 
 namespace OAI
 

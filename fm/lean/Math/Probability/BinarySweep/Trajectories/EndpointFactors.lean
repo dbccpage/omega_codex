@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.trajectories.EndpointPlacement
-import probability.binary_sweep.trajectories.EndpointValidity
-import probability.binary_sweep.finite_laws.OccurrenceMoment
+import Probability.BinarySweep.Trajectories.EndpointPlacement
+import Probability.BinarySweep.Trajectories.EndpointValidity
+import Probability.BinarySweep.FiniteLaws.OccurrenceMoment
 
 namespace OAI
 

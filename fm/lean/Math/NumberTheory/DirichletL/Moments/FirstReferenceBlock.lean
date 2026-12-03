@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstDivisorCommonBound
-import number_theory.dirichlet_l.moments.FirstMixedWindow
+import NumberTheory.DirichletL.Moments.FirstDivisorCommonBound
+import NumberTheory.DirichletL.Moments.FirstMixedWindow
 
 namespace OAI
 

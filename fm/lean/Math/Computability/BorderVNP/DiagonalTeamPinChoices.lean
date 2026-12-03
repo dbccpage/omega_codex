@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeGuessImage
+import Computability.BorderVNP.DiagonalNativeGuessImage
 
 /-! # One substituted pin in the joint product of all team prefixes -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticUnitDivisor
-import number_theory.ostmann.quadratic.QuadraticWeightedGaussBound
+import NumberTheory.Ostmann.Quadratic.QuadraticUnitDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticWeightedGaussBound
 
 namespace OAI
 

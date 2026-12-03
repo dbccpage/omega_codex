@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Cartan
-import algebraic_geometry.abelian_scheme.tate_comparison.Gelfand
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cartan
+import AlgebraicGeometry.AbelianScheme.TateComparison.Gelfand
 
 /-! # Commutativity -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ModifiedShortSums
+import NumberTheory.TwoPoint.Bounds.ModifiedShortSums
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.Complex.ExponentialBounds
 

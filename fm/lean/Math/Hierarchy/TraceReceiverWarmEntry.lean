@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverWarmSources
+import Hierarchy.TraceReceiverWarmSources
 
 namespace OAI
 /-! # Reading a bounded native journal after the low owner and high codebook mounts -/

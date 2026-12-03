@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.BandOptimizerWork
-import combinatorics.edit_approximation.refinement.ComputedNumericalParameters
+import Combinatorics.EditApproximation.Geometry.BandOptimizerWork
+import Combinatorics.EditApproximation.Refinement.ComputedNumericalParameters
 
 namespace OAI
 

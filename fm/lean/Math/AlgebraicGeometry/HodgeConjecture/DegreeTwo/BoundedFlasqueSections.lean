@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueInjectives
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueInjectives
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-! # Bounded Flasque Sections -/

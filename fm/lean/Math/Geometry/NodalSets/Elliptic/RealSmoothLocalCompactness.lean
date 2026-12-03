@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealJetLimitDerivative
-import geometry.nodal_sets.elliptic.RealJetUniformDerivative
-import geometry.nodal_sets.elliptic.RealLocalJetLimits
+import Geometry.NodalSets.Elliptic.RealJetLimitDerivative
+import Geometry.NodalSets.Elliptic.RealJetUniformDerivative
+import Geometry.NodalSets.Elliptic.RealLocalJetLimits
 
 namespace OAI
 

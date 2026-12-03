@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CoordinatePolynomialPullback
+import Geometry.SurfaceImmersion.Correction.CoordinatePolynomialPullback
 
 namespace OAI
 

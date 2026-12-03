@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.DerivativeEstimates
-import analysis.path_selection.LossPullbacks
+import Analysis.PathSelection.DerivativeEstimates
+import Analysis.PathSelection.LossPullbacks
 
 namespace OAI
 

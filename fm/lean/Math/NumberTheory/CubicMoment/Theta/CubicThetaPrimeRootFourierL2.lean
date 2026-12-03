@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootL2Algebra
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootFourierResolution
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootL2Algebra
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootFourierResolution
 
 namespace OAI
 

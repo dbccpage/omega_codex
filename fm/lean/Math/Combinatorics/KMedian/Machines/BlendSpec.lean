@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.GraphMix
+import Combinatorics.KMedian.Expanders.GraphMix
 
 namespace OAI
 

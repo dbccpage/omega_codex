@@ -1,12 +1,12 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.ChangedModel
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralPolarizationType
-import algebraic_geometry.abelian_moduli.reference_family.LieRank
-import algebraic_geometry.abelian_moduli.reference_family.PeriodActionLieRanks
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.OrderedLatticeLevel
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.DivisionNaturality
-import representation_theory.theta.geometric.LevelLabels
-import algebraic_geometry.abelian_moduli.reference_family.pel.Objects
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.ChangedModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralPolarizationType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRank
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodActionLieRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.OrderedLatticeLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.DivisionNaturality
+import RepresentationTheory.Theta.Geometric.LevelLabels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Objects
 
 /-! # Changed PEL Model -/
 

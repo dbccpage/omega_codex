@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodProjectionHolomorphic
-import algebraic_geometry.complex_multiplication.hodge_comparison.QuotientManifold
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodMapGluing
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodProjectionHolomorphic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.QuotientManifold
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodMapGluing
 
 /-! # Holomorphic Period Map -/
 

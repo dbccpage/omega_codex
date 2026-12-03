@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedHeaderLayout
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentTerminalNativeLimits
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentBundleTagKeys
-import hierarchy.DescentTerminalScalarHeader
+import Hierarchy.DescentSeedHeaderLayout
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentTerminalNativeLimits
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentBundleTagKeys
+import Hierarchy.DescentTerminalScalarHeader
 
 namespace OAI
 /-! # The original cut supplies its actual appendix and initial circuit -/

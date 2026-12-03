@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 
 /-! # Local Test -/
 

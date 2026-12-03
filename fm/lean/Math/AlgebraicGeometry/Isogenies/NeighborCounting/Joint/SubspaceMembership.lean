@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.joint.EvaluatedSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.ProjectorSubspaceMembership
-import algebraic_geometry.isogenies.neighbor_counting.CompositePointInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.EvaluatedSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProjectorSubspaceMembership
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompositePointInclusion
 
 /-! # Subspace Membership -/
 

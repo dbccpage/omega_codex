@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakMapCompact
-import analysis.kadison_kastler.FiniteRowOrbit
+import Analysis.KadisonKastler.WeakMapCompact
+import Analysis.KadisonKastler.FiniteRowOrbit
 
 namespace OAI
 

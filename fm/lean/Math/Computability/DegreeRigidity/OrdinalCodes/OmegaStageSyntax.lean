@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OmegaPowerDefinability
+import Computability.DegreeRigidity.OrdinalCodes.OmegaPowerDefinability
 
 namespace OAI
 

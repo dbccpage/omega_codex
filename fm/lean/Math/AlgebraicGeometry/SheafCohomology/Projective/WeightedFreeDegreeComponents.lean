@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousPolynomialMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousPolynomialMatrix
 
 /-! # Weighted Free Degree Components -/
 

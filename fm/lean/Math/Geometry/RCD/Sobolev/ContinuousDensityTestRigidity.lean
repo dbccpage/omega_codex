@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.EuclideanWeakHarmonicRegularity
+import Geometry.RCD.Coordinates.EuclideanWeakHarmonicRegularity
 import Mathlib.Topology.ContinuousMap.BoundedCompactlySupported
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 

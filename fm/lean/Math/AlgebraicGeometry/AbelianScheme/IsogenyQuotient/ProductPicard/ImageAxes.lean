@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageLine
 
 /-! # Image Axes -/
 

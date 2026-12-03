@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallablePrepareHigh
-import optimization.linear_programming.ram.CallablePrepareLow
-import optimization.linear_programming.ram.CallableRawTapes
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.RAM.CallablePrepareHigh
+import Optimization.LinearProgramming.RAM.CallablePrepareLow
+import Optimization.LinearProgramming.RAM.CallableRawTapes
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! Preparation of an arbitrary ordinary native input from two arrays in a live caller.
 The same fixed block handles short, empty and shrinking tapes, including clearing any

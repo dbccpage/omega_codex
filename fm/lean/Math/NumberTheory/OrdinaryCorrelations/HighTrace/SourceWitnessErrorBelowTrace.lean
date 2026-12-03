@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.EventuallyConstPowLeExp
+import NumberTheory.OrdinaryCorrelations.HighTrace.EventuallyConstPowLeExp
 
 namespace OAI
 

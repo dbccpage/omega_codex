@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import linear_algebra.matrix_exponent.packing.Reservations
-import linear_algebra.matrix_exponent.packing.Delivery
+import LinearAlgebra.MatrixExponent.Packing.Reservations
+import LinearAlgebra.MatrixExponent.Packing.Delivery
 
 section
 /-!

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanConeInvariance
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.algebra.FactorQuotientAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeInvariance
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Algebra.FactorQuotientAction
 
 namespace OAI
 

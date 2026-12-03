@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QSameStripMargins
-import geometry.isometric_immersion.pulses.ForcingCoefficientSign
+import Geometry.IsometricImmersion.Darboux.QSameStripMargins
+import Geometry.IsometricImmersion.Pulses.ForcingCoefficientSign
 
 namespace OAI
 

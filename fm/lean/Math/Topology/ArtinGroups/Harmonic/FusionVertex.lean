@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.quivers.ExtArrow
-import topology.artin_groups.harmonic.FusionLabel
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Quivers.ExtArrow
+import Topology.ArtinGroups.Harmonic.FusionLabel
 
 namespace OAI
 

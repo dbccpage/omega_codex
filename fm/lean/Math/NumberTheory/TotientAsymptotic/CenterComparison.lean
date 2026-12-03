@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PublishedConcentration
+import NumberTheory.TotientAsymptotic.PublishedConcentration
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.AmplificationRadicalChoice
-import number_theory.dirichlet_l.moments.SecondChildRadialWidth
-import number_theory.dirichlet_l.moments.CommonRadiusSaving
-import number_theory.dirichlet_l.moments.FirstPhysicalLedger
+import NumberTheory.DirichletL.Moments.AmplificationRadicalChoice
+import NumberTheory.DirichletL.Moments.SecondChildRadialWidth
+import NumberTheory.DirichletL.Moments.CommonRadiusSaving
+import NumberTheory.DirichletL.Moments.FirstPhysicalLedger
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicFiniteConeFibers
-import geometry.complex_torus.riemann_projectivity.DenseFiber
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicFiniteConeFibers
+import Geometry.ComplexTorus.RiemannProjectivity.DenseFiber
 
 /-! # Algebraic Cone Dense Preimage -/
 

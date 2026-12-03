@@ -1,7 +1,7 @@
-import algebraic_topology.kunneth.AcyclicModelsF
-import algebraic_topology.kunneth.TensorHomologyD
-import algebraic_topology.cohomology.singular.ChainDual
-import algebraic_geometry.cycle_class.geometric.SimplexFillings
+import AlgebraicTopology.Kunneth.AcyclicModelsF
+import AlgebraicTopology.Kunneth.TensorHomologyD
+import AlgebraicTopology.Cohomology.Singular.ChainDual
+import AlgebraicGeometry.CycleClass.Geometric.SimplexFillings
 import Mathlib.Topology.Category.TopCat.Limits.Products
 
 /-! # Product Models As -/

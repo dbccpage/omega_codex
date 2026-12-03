@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.SweepAverage
+import Dynamics.ConditionalShuffle.SweepAverage
 
 namespace OAI
 

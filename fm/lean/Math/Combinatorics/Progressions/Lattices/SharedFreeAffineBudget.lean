@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.SharedFreeRecoveryBudget
-import combinatorics.progressions.estimates.LocalizedSiftingAlmostPeriods
-import combinatorics.progressions.probability.RoundedModelDensityBudget
+import Combinatorics.Progressions.Dynamics.SharedFreeRecoveryBudget
+import Combinatorics.Progressions.Estimates.LocalizedSiftingAlmostPeriods
+import Combinatorics.Progressions.Probability.RoundedModelDensityBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.FourierDerivatives
+import NumberTheory.PrimeGaps.FourierDerivatives
 
 namespace OAI
 

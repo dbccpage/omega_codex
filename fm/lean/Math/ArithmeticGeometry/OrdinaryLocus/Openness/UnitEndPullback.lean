@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorUnit
-import arithmetic_geometry.ordinary_locus.openness.ModuleSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorUnit
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleSections
 import Mathlib.CategoryTheory.Endomorphism
 
 /-! # Unit End Pullback -/

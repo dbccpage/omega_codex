@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ReciprocalDomainCaps
-import combinatorics.ramsey_five.marking.WindowTargetRetention
-import combinatorics.ramsey_five.marking.ReciprocalNumerics
+import Combinatorics.RamseyFive.Marking.ReciprocalDomainCaps
+import Combinatorics.RamseyFive.Marking.WindowTargetRetention
+import Combinatorics.RamseyFive.Marking.ReciprocalNumerics
 
 namespace OAI
 

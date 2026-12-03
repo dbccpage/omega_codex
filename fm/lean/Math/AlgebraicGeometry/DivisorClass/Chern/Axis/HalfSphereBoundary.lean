@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfChartNaturality
-import algebraic_geometry.divisor_class.chern.MappedCrossBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfChartNaturality
+import AlgebraicGeometry.DivisorClass.Chern.MappedCrossBoundary
 
 /-! # Half Sphere Boundary -/
 

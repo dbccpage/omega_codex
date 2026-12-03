@@ -1,10 +1,10 @@
-import number_theory.pi_exponent.cohomology.CechZero
-import number_theory.pi_exponent.cohomology.GradedH0
-import number_theory.pi_exponent.cohomology.ProjectiveCoordinateAcyclicity
-import number_theory.pi_exponent.geometry.ProjectiveGlobalPolynomialAlgebra
-import number_theory.pi_exponent.geometry.ProjectiveO1Identity
-import number_theory.pi_exponent.geometry.ProjectiveRepresentedCoefficient
-import number_theory.pi_exponent.geometry.ProjectiveVertexCompatibility
+import NumberTheory.PiExponent.Cohomology.CechZero
+import NumberTheory.PiExponent.Cohomology.GradedH0
+import NumberTheory.PiExponent.Cohomology.ProjectiveCoordinateAcyclicity
+import NumberTheory.PiExponent.Geometry.ProjectiveGlobalPolynomialAlgebra
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Identity
+import NumberTheory.PiExponent.Geometry.ProjectiveRepresentedCoefficient
+import NumberTheory.PiExponent.Geometry.ProjectiveVertexCompatibility
 
 namespace OAI
 

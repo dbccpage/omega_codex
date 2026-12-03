@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DiagonalMellin
+import NumberTheory.Ostmann.Tree.DiagonalMellin
 
 namespace OAI
 

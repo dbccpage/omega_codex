@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonNativeSquareFactors
-import combinatorics.progressions.linear.BasisFamilyLogHeight
+import Combinatorics.Progressions.Estimates.CommonNativeSquareFactors
+import Combinatorics.Progressions.Linear.BasisFamilyLogHeight
 
 namespace OAI
 

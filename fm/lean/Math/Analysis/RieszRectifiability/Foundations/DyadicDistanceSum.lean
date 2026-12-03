@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PlaneDistanceTransfer
+import Analysis.RieszRectifiability.Flatness.PlaneDistanceTransfer
 
 namespace OAI
 

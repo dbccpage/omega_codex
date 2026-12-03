@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionSiteAdvice
+import Computability.BorderVNP.TransmissionSiteAdvice
 
 /-! # The advised reference index in the literal packet of §11 -/
 

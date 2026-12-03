@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicLocalResidualEquiv
-import representation_theory.theta.kernel.IntrinsicPositionFixedShear
-import representation_theory.weil.local.QuadraticIntertwiner
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalResidualEquiv
+import RepresentationTheory.Theta.Kernel.IntrinsicPositionFixedShear
+import RepresentationTheory.Weil.Local.QuadraticIntertwiner
 
 /-! # Intrinsic Local Residual Action -/
 

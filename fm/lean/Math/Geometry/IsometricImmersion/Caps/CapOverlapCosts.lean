@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.DirectedDefectCost
+import Geometry.IsometricImmersion.Energy.DirectedDefectCost
 
 namespace OAI
 

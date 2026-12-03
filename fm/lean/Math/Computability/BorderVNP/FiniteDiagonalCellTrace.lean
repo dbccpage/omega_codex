@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCellTraceBurst
-import computability.vpvnp.RAMTapeWord
+import Computability.BorderVNP.FiniteDiagonalCellTraceBurst
+import Computability.VPVNP.RAMTapeWord
 
 /-! # Native field factors of fully assigned sparse cells
 

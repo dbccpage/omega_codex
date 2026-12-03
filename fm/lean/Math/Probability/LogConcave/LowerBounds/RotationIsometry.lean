@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.lower_bounds.TranscriptRejection
-import probability.log_concave.sampling.MapProdFiberLaw
+import Probability.LogConcave.LowerBounds.TranscriptRejection
+import Probability.LogConcave.Sampling.MapProdFiberLaw
 
 namespace OAI
 

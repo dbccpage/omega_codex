@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFundedReportAddresses
-import computability.border_vnp.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalCalendarFundedReportAddresses
+import Computability.BorderVNP.DiagonalProducedRoster
 
 /-! # The original planner addresses of the supported funded roster -/
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.FrozenAverage
+import Analysis.AncientFlat.Evolution.FrozenAverage
 
 namespace OAI
 noncomputable section

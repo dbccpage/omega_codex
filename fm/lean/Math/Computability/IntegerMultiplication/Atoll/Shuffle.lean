@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Tariff
-import computability.integer_multiplication.moira.Cube
+import Computability.IntegerMultiplication.Atoll.Tariff
+import Computability.IntegerMultiplication.Moira.Cube
 
 namespace OAI
 namespace Computability

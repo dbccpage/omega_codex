@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatIntrinsicSecondVariation
-import geometry.rcd.sobolev.CanonicalHessianInnerPairing
+import Geometry.RCD.Heat.CompactHeatIntrinsicSecondVariation
+import Geometry.RCD.Sobolev.CanonicalHessianInnerPairing
 
 namespace OAI
 

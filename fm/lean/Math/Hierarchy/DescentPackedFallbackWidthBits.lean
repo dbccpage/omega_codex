@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedResetImage
-import hierarchy.DescentResetPaletteCode
+import Hierarchy.DescentPackedResetImage
+import Hierarchy.DescentResetPaletteCode
 
 namespace OAI
 /-! # Reset private-tree records store short multiplicities and share the original grain width -/

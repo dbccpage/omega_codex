@@ -1,7 +1,7 @@
-import hierarchy.GridPinPrefixMemory
-import hierarchy.GridPinOrdinalRows
-import hierarchy.FactorPinClassOrder
-import hierarchy.FactorBucketSlots
+import Hierarchy.GridPinPrefixMemory
+import Hierarchy.GridPinOrdinalRows
+import Hierarchy.FactorPinClassOrder
+import Hierarchy.FactorBucketSlots
 
 namespace OAI
 /-! # Published physical factor and bucket prefixes in the original input tape -/

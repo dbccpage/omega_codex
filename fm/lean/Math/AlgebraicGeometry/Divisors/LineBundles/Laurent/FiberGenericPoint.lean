@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.laurent.DivisorPrimes
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.DivisorPrimes
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Fiber Generic Point -/

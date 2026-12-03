@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryMaximizerWork
+import Combinatorics.EditApproximation.Binary.BinaryMaximizerWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.CodeOperationCertificates
-import computability.degree_rigidity.ordinal_codes.OrdinalPairSyntax
+import Computability.DegreeRigidity.OrdinalCodes.CodeOperationCertificates
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalPairSyntax
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.SliceIntegration
+import Combinatorics.SparsestCut.SliceIntegration
 
 namespace OAI
 

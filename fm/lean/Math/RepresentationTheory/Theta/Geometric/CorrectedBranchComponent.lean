@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.CorrectedCorrespondenceTrace
-import representation_theory.theta.geometric.PrincipalBranchStability
-import representation_theory.theta.geometric.complex.ComponentLabels
+import RepresentationTheory.Theta.Geometric.CorrectedCorrespondenceTrace
+import RepresentationTheory.Theta.Geometric.PrincipalBranchStability
+import RepresentationTheory.Theta.Geometric.Complex.ComponentLabels
 
 /-! # Corrected Branch Component -/
 

@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.SweepPoint
+import Dynamics.ConditionalShuffle.SweepPoint
 
 namespace OAI
 

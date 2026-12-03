@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.IntrinsicKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.IntrinsicKernel
 
 /-! # Normalized Intrinsic Kernel -/
 

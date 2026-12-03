@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTaylorControl
-import algorithms.subexponential_sat.SubexpDensePolynomial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTaylorControl
+import Algorithms.SubexponentialSAT.SubexpDensePolynomial
 
 namespace OAI.Algorithms
 

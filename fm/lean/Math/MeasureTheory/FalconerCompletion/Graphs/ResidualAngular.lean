@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.ResidualSourceSymbol
-import measure_theory.falconer_completion.graphs.FarPairDirectionMeasurable
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.ResidualSourceSymbol
+import MeasureTheory.FalconerCompletion.Graphs.FarPairDirectionMeasurable
 
 namespace OAI
 

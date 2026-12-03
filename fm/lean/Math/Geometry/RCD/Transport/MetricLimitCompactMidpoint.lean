@@ -1,6 +1,6 @@
-import geometry.rcd.transport.MetricLimitSetMidpoint
-import geometry.rcd.transport.MidpointThickening
-import geometry.rcd.metric.ClosedThickeningMass
+import Geometry.RCD.Transport.MetricLimitSetMidpoint
+import Geometry.RCD.Transport.MidpointThickening
+import Geometry.RCD.Metric.ClosedThickeningMass
 
 namespace OAI
 

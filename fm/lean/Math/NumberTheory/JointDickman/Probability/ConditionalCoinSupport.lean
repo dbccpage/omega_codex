@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ConditionalCoinAverage
-import number_theory.joint_dickman.probability.SplitSupport
+import NumberTheory.JointDickman.Probability.ConditionalCoinAverage
+import NumberTheory.JointDickman.Probability.SplitSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized.OpenFrameCriterion
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.OpenFrameCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenFrames
 
 /-! # Frame Restriction -/
 

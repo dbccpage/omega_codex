@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CentralBarProjection
+import GroupTheory.PolycyclicRecognition.Algebra.CentralBarProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicEtale
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicEtale
 import Mathlib.Topology.Covering.Basic
 import Mathlib.Topology.Maps.Proper.Basic
 

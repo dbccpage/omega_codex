@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalRegular
-import algebraic_geometry.resolution.blowups.global.ClosedCarrierBoundaryAtlas
-import algebraic_geometry.resolution.blowups.open.CoverDimension
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalRegular
+import AlgebraicGeometry.Resolution.Blowups.Global.ClosedCarrierBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Open.CoverDimension
 import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 
 /-! # Cartier Dimension -/

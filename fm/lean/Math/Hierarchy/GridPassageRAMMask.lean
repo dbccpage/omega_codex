@@ -1,4 +1,4 @@
-import hierarchy.GridPassageRAMStep
+import Hierarchy.GridPassageRAMStep
 
 namespace OAI
 /-! # Native finalizer for direction-dependent passage widths -/

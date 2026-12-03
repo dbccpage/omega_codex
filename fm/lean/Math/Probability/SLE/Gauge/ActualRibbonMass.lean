@@ -1,4 +1,4 @@
-import probability.sle.gauge.PublishedRibbonIteration
+import Probability.SLE.Gauge.PublishedRibbonIteration
 
 namespace OAI
 

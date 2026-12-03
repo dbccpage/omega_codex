@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.CircuitErrorCutoff
-import number_theory.two_point.circuits.CircuitMixedLaw
-import number_theory.two_point.circuits.CircuitApproximationDegree
+import NumberTheory.TwoPoint.Circuits.CircuitErrorCutoff
+import NumberTheory.TwoPoint.Circuits.CircuitMixedLaw
+import NumberTheory.TwoPoint.Circuits.CircuitApproximationDegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalOrdinaryMap
-import number_theory.padic_hodge.integral_comparison.principal.DeRhamSectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalOrdinaryMap
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DeRhamSectionUnit
 
 /-! # Principal Sheaf Iso -/
 

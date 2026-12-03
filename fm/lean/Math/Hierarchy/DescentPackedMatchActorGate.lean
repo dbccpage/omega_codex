@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchedGeometry
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentPackedMatchedGeometry
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # Gate every selected winner by the actual prior row's actor bit -/

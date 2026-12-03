@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.coloring.Shift
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.Shift
 
 section
 /-! # Ripple-carry addition of addresses modulo `2^n` -/

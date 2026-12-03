@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PolicyEnergyInduction
+import MeasureTheory.Falconer.Estimates.PolicyEnergyInduction
 
 namespace OAI
 

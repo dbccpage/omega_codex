@@ -1,4 +1,4 @@
-import dynamics.standard_map.BandCoboundary
+import Dynamics.StandardMap.BandCoboundary
 
 namespace OAI
 

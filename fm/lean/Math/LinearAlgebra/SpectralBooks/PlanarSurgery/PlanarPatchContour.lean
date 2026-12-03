@@ -1,6 +1,6 @@
-import geometry.hyperbolic_groups.PairingForest
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
-import geometry.hyperbolic_groups.BoundaryEnumeration
+import Geometry.HyperbolicGroups.PairingForest
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.BoundaryEnumeration
 
 /-! # Spanning-tree boundary orders in the patch replacement
 

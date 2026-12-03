@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicLinearity
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportNormalized
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicLinearity
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportNormalized
 
 namespace OAI
 

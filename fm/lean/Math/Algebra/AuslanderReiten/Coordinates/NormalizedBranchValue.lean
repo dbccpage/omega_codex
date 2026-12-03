@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.ConcreteBranchTop
+import Algebra.AuslanderReiten.Evaluation.ConcreteBranchTop
 
 namespace OAI
 

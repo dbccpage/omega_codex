@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.IntervalPairCount
-import number_theory.jacobsthal.primes.PrimeHitRepresentative
+import NumberTheory.Jacobsthal.Partitions.IntervalPairCount
+import NumberTheory.Jacobsthal.Primes.PrimeHitRepresentative
 
 namespace OAI
 

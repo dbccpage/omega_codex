@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGridGainRates
+import MeasureTheory.Falconer.Geometry.ScalarGridGainRates
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

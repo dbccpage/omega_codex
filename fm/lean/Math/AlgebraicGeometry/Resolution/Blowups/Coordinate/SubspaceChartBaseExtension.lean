@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global.CoordinateSubspaceChart
+import AlgebraicGeometry.Resolution.Blowups.Global.CoordinateSubspaceChart
 
 /-! # Subspace Chart Base Extension -/
 

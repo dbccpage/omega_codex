@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.intersection_theory.projection_formula.GlobalHorizontalCycle
-import algebraic_geometry.intersection_theory.projection_formula.projective.EndpointFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalHorizontalCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.EndpointFiber
 
 /-! # Global Endpoint Cycle Coefficient -/
 

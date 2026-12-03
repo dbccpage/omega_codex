@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.ModeScaling
+import Geometry.Immersion.ClosedSurface.ModeScaling
 
 namespace OAI
 

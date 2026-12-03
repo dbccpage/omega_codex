@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicImmersionNormalPair
-import algebraic_geometry.complex_points.analytic.NormalPairTransition
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicImmersionNormalPair
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairTransition
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Normal Coordinates Differentiable -/

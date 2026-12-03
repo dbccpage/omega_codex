@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.RawInitialTables
-import computability.vertex_cover.pcp.GraphTableComplexity
+import Computability.VertexCover.PCP.RawInitialTables
+import Computability.VertexCover.PCP.GraphTableComplexity
 
 namespace OAI
 

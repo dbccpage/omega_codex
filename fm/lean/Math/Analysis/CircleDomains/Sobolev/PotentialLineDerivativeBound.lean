@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PotentialLineRegularity
-import analysis.circle_domains.sobolev.LineLIntegralDerivativeBound
+import Analysis.CircleDomains.Sobolev.PotentialLineRegularity
+import Analysis.CircleDomains.Sobolev.LineLIntegralDerivativeBound
 
 namespace OAI
 

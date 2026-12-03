@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FixedPivotScheduledEnergy
+import NumberTheory.Ostmann.Construction.FixedPivotScheduledEnergy
 
 namespace OAI
 

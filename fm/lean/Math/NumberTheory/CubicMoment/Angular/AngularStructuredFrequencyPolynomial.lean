@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.estimates.StructuredFrequencyPolynomial
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.StructuredFrequencyPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyGuardContextCanonical
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationMask
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyGuardContextCanonical
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationMask
 
 namespace OAI
 

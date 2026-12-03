@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.LinearResolutionPurity
-import number_theory.padic_hodge.integral_comparison.LinearHomOrientedPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LinearResolutionPurity
+import NumberTheory.PadicHodge.IntegralComparison.LinearHomOrientedPurity
 
 /-! # Oriented Purity -/
 

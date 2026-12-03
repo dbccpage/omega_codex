@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.CodingColumns
+import Computability.DegreeRigidity.Effective.CodingColumns
 
 namespace OAI
 

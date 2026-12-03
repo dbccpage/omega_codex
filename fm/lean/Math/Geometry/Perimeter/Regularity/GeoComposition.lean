@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.GeoAlgebra
+import Geometry.Perimeter.Regularity.GeoAlgebra
 
 namespace OAI
 

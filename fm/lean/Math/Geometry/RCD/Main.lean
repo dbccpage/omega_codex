@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.VolumeRigidityMain
+import Geometry.RCD.Coordinates.VolumeRigidityMain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UniformCommutingCircleDecomposition
+import Combinatorics.Progressions.Estimates.UniformCommutingCircleDecomposition
 
 namespace OAI
 

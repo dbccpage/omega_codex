@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.RealOperator
-import linear_algebra.moore.Smooth
-import analysis.pde.dirichlet.C2HolderPositive
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.PDE.Dirichlet.RealOperator
+import LinearAlgebra.Moore.Smooth
+import Analysis.PDE.Dirichlet.C2HolderPositive
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 open Set Filter InnerProductSpace
 open scoped Topology Matrix.Norms.Elementwise MatrixOrder ComplexOrder ContDiff

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorTablePayloadMeaning
-import algorithms.subexponential_sat.sqrt_log_space.FactorCacheProgram
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorInput
-import algorithms.subexponential_sat.sqrt_log_space.QueryJetCanonical
-import algorithms.subexponential_sat.sqrt_log.RingProgramSerialization
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblySourceStored
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTablePayloadMeaning
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorCacheProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorInput
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryJetCanonical
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramSerialization
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblySourceStored
 
 /-! The actual normalized incidence payload has the canonical scalarized
 source denotation. Source arrays are witnesses produced by the finite source

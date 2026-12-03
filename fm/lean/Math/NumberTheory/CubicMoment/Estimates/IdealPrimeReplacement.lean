@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealPrimePowerCount
+import NumberTheory.CubicMoment.Estimates.IdealPrimePowerCount
 
 namespace OAI
 

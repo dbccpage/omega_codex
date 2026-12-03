@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.TupleRestrictions
-import algebraic_geometry.abelian_moduli.hilbert_construction.PulledBackFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.TupleRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PulledBackFrameTransitions
 
 /-! # Pullback Tuples -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketGatheredGate
-import hierarchy.TaggedWirePacketGatheredOpcode
-import hierarchy.TaggedWirePacketGatheredRoom
+import Hierarchy.TaggedWirePacketGatheredGate
+import Hierarchy.TaggedWirePacketGatheredOpcode
+import Hierarchy.TaggedWirePacketGatheredRoom
 
 namespace OAI
 /-! # The native intra-packet installation factor on the selected row of the full physical pass -/

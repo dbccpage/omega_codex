@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.InitializationTemplateLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.reduction.MachineSubstitution
+import Computability.PerfectCompleteness.Machines.InitializationTemplateLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Reduction.MachineSubstitution
 
 namespace OAI
 

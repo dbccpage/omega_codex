@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldPartitionSupport
+import Probability.InvariantIsing.Fields.FieldPartitionSupport
 
 namespace OAI
 

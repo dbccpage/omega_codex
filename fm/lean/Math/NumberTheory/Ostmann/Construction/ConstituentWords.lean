@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import number_theory.ostmann.construction.ConstituentScheduleEquiv
-import number_theory.ostmann.construction.ExpandedScheduledTemplate
+import NumberTheory.Ostmann.Construction.ConstituentScheduleEquiv
+import NumberTheory.Ostmann.Construction.ExpandedScheduledTemplate
 
 namespace OAI
 

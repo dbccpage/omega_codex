@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyPenalty
-import probability.sk_barriers.gaussian.GaussianStepCalculus
+import Probability.SKBarriers.Hierarchy.HierarchyPenalty
+import Probability.SKBarriers.Gaussian.GaussianStepCalculus
 
 namespace OAI
 

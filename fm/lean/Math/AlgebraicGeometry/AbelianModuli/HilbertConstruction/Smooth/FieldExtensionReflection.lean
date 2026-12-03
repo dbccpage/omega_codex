@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FpqcReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FpqcReflection
 
 /-! # Field Extension Reflection -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RankedTree
+import Combinatorics.UniformKServer.RankedTree
 
 namespace OAI
 

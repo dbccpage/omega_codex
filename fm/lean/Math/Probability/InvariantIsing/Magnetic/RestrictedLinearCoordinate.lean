@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorProjectedPair
-import probability.invariant_ising.magnetic.RestrictedBlockMeasurability
-import probability.invariant_ising.cavity.CavityLinearSpinEvaluation
+import Probability.InvariantIsing.Fields.PriorProjectedPair
+import Probability.InvariantIsing.Magnetic.RestrictedBlockMeasurability
+import Probability.InvariantIsing.Cavity.CavityLinearSpinEvaluation
 
 namespace OAI
 

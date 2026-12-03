@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedMarketReady
-import hierarchy.ProtocolRAMCalendarStripBootSize
+import Hierarchy.ProbeFixedMarketReady
+import Hierarchy.ProtocolRAMCalendarStripBootSize
 
 namespace OAI
 /-! # The finite market pages loaded by the fixed chronological bootstrap -/

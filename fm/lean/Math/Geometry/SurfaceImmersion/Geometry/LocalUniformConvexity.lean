@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.UniformAtlasConvexPhases
-import geometry.surface_immersion.atlas.PrescribedAtlasPatch
-import geometry.surface_immersion.atlas.CrossAtlasTensorBounds
+import Geometry.SurfaceImmersion.Atlas.UniformAtlasConvexPhases
+import Geometry.SurfaceImmersion.Atlas.PrescribedAtlasPatch
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasTensorBounds
 
 namespace OAI
 

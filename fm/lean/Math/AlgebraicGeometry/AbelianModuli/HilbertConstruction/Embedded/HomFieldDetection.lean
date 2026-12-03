@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.HomFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.StalkPullbackDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.HomFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StalkPullbackDetection
 
 /-! # Hom Field Detection -/
 

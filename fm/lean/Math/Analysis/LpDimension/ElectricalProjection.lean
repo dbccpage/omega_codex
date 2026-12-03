@@ -1,4 +1,4 @@
-import analysis.lp_dimension.HeatLocalization
+import Analysis.LpDimension.HeatLocalization
 
 namespace OAI
 

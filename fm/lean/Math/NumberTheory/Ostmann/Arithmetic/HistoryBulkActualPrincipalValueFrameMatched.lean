@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyMatchedMetadata
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalValueFrameScalars
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyMatchedMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalValueFrameScalars
 
 namespace OAI
 

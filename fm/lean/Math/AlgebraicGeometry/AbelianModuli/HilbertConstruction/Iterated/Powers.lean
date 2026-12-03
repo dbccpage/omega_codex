@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MultilinearComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultilinearComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Powers -/
 

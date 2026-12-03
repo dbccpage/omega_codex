@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PrincipalDensityStability
+import Analysis.CircleDomains.Probability.PrincipalDensityStability
 
 namespace OAI
 

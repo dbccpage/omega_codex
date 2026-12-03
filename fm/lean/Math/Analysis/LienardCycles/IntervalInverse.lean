@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.SharpPhysical
+import Analysis.LienardCycles.SharpPhysical
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticOddWeightPoisson
-import number_theory.ostmann.quadratic.QuadraticSmallMomentError
+import NumberTheory.Ostmann.Quadratic.QuadraticOddWeightPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallMomentError
 
 namespace OAI
 

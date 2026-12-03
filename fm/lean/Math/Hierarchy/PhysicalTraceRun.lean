@@ -1,6 +1,6 @@
-import hierarchy.PhysicalTraceContraction
-import hierarchy.PhysicalTracePins
-import three_flat.diagonal.PhysicalTerminalWidths
+import Hierarchy.PhysicalTraceContraction
+import Hierarchy.PhysicalTracePins
+import ThreeFlat.Diagonal.PhysicalTerminalWidths
 
 namespace OAI
 /-! # Repeated compression of the actual weighted verifier network -/

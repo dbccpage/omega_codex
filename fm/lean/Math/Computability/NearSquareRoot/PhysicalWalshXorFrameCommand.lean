@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorFrames
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshXorFrames
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Generated command for packing, permuting, and unpacking a Walsh row -/
 

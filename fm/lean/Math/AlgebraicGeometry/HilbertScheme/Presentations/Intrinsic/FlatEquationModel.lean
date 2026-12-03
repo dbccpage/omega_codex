@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.ModelCartesianRecovery
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.HomogeneousFamilyConstruction
-import algebraic_geometry.hilbert_scheme.presentations.projective.SaturationBaseChangeEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ModelCartesianRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.HomogeneousFamilyConstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SaturationBaseChangeEquality
 
 /-! # Flat Equation Model -/
 

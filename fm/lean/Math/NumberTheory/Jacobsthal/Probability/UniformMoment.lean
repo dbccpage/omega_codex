@@ -1,5 +1,5 @@
 import Mathlib.Analysis.PSeries
-import number_theory.jacobsthal.primes.PrimeLaw
+import NumberTheory.Jacobsthal.Primes.PrimeLaw
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMChoicePrefix
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.PrimedCounterGuessWord
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.RAMChoicePrefix
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.PrimedCounterGuessWord
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Native binary nominations in a first-half live group

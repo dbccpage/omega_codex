@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.BoxDetectionExponents
+import Combinatorics.Progressions.Geometry.BoxDetectionExponents
 
 namespace OAI
 

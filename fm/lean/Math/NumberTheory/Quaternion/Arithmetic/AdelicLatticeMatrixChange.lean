@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.FiniteAdelicEq
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicEq
 
 /-! # Adelic Lattice Matrix Change -/
 

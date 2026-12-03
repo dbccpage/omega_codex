@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.PhysicalBlockDomain
+import Analysis.Conductivity.Sources.PhysicalBlockDomain
 
 namespace OAI
 

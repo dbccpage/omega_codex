@@ -1,7 +1,7 @@
-import analysis.pure_infiniteness.SpectralRowSampling
-import analysis.pure_infiniteness.SpectralMaps
-import analysis.pure_infiniteness.MappedSpectralEstimates
-import analysis.nuclearity.UnitizedCompression
+import Analysis.PureInfiniteness.SpectralRowSampling
+import Analysis.PureInfiniteness.SpectralMaps
+import Analysis.PureInfiniteness.MappedSpectralEstimates
+import Analysis.Nuclearity.UnitizedCompression
 
 namespace OAI
 

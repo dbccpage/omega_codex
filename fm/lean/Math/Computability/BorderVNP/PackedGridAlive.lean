@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridOwnerBank
+import Computability.BorderVNP.PackedGridOwnerBank
 
 /-! # Exact survival criterion for private Boolean and unary seed-grid factors -/
 

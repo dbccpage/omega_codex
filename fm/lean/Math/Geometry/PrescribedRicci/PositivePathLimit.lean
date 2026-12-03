@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.PathLocalizedDensity
-import geometry.prescribed_ricci.SmoothPathLimit
+import Geometry.PrescribedRicci.PathLocalizedDensity
+import Geometry.PrescribedRicci.SmoothPathLimit
 
 namespace OAI
 

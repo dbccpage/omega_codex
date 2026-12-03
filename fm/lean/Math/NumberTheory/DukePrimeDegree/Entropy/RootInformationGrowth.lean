@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootLeafLowerBound
-import number_theory.duke_prime_degree.dynamics.HopfMeanBound
+import NumberTheory.DukePrimeDegree.Geometry.RootLeafLowerBound
+import NumberTheory.DukePrimeDegree.Dynamics.HopfMeanBound
 
 namespace OAI
 

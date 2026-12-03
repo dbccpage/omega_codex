@@ -1,11 +1,11 @@
-import hierarchy.DescentSeedWideBundleRead
-import hierarchy.DescentSeedCensusStamp
+import Hierarchy.DescentSeedWideBundleRead
+import Hierarchy.DescentSeedCensusStamp
 
-import hierarchy.DescentEpochTagKeys
-import hierarchy.DescentSeedTokenPlan
-import hierarchy.DescentSeedTokenNumbers
-import hierarchy.DescentSeedChoiceBits
-import hierarchy.DescentSeedOriginalRoleData
+import Hierarchy.DescentEpochTagKeys
+import Hierarchy.DescentSeedTokenPlan
+import Hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentSeedChoiceBits
+import Hierarchy.DescentSeedOriginalRoleData
 
 namespace OAI
 /-! # Numeric primitive roles from the one packed initial census shelf -/

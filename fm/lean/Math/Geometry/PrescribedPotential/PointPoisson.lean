@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalStrongEmbedding
-import geometry.prescribed_potential.HigherMetricOperator
-import geometry.prescribed_potential.HigherPoisson
-import geometry.prescribed_potential.KaehlerClosedDerivatives
-import geometry.prescribed_potential.PoissonEquivalence
+import Geometry.PrescribedPotential.GlobalStrongEmbedding
+import Geometry.PrescribedPotential.HigherMetricOperator
+import Geometry.PrescribedPotential.HigherPoisson
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.PoissonEquivalence
 
 namespace OAI
 

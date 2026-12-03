@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.Charts
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Charts
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Isomorphic Blowup Chart Etale -/

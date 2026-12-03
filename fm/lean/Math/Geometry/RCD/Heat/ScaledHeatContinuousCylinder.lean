@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatLimitPointwiseTime
-import geometry.rcd.sobolev.RemoveExceptionalTimes
+import Geometry.RCD.Heat.ScaledHeatLimitPointwiseTime
+import Geometry.RCD.Sobolev.RemoveExceptionalTimes
 
 namespace OAI
 

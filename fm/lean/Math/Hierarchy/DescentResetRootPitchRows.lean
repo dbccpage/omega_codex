@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentPackedCanvasCopy
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentPackedCanvasCopy
 
 namespace OAI
 /-! # Paying the complete original row at the clipped root and receiver pitch -/

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CorrelationDerivative
-import combinatorics.progressions.estimates.WeightedPatchReparam
-import combinatorics.progressions.lattices.BufferedIntegerLift
+import Combinatorics.Progressions.Estimates.CorrelationDerivative
+import Combinatorics.Progressions.Estimates.WeightedPatchReparam
+import Combinatorics.Progressions.Lattices.BufferedIntegerLift
 
 namespace OAI
 

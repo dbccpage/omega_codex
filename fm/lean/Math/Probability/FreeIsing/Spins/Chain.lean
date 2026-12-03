@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteChain
-import probability.free_ising.spins.Kernel
+import Probability.FreeIsing.Estimates.FiniteChain
+import Probability.FreeIsing.Spins.Kernel
 
 namespace OAI
 

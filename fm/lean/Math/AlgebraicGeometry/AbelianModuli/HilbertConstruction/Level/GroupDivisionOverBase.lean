@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionAnnihilatorDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidHomEpiDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfullyFlatTensorEpi
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionAnnihilatorDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidHomEpiDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfullyFlatTensorEpi
 
 /-! # Group Division Over Base -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.UnitaryPolynomialEquations
-import number_theory.arithmetic_groups.lattices.Algebraic
+import RepresentationTheory.Theta.Adelic.UnitaryPolynomialEquations
+import NumberTheory.ArithmeticGroups.Lattices.Algebraic
 
 /-! # Unitary Algebraic Model -/
 

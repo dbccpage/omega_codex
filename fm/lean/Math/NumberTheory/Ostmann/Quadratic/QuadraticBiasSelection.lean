@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.MertensPrimeBands
-import number_theory.ostmann.quadratic.QuadraticResidueTests
+import NumberTheory.Ostmann.Preliminaries.MertensPrimeBands
+import NumberTheory.Ostmann.Quadratic.QuadraticResidueTests
 
 namespace OAI
 

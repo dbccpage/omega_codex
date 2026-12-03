@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedArchiveWord
-import hierarchy.DescentDatedRetainedRoleSource
-import hierarchy.DescentEarlierRootPlacement
+import Hierarchy.DescentRetainedArchiveWord
+import Hierarchy.DescentDatedRetainedRoleSource
+import Hierarchy.DescentEarlierRootPlacement
 
 namespace OAI
 /-! # The physical retained register of a complete reset date -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.MatrixParity
-import computability.max_cut.games.MatrixFourier
+import Computability.MaxCut.PCP.MatrixParity
+import Computability.MaxCut.Games.MatrixFourier
 
 namespace OAI
 

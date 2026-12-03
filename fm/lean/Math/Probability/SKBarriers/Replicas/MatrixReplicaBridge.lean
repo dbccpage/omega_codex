@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.PressureGapFiniteInf
-import probability.sk_barriers.replicas.MatrixSKGuerra
+import Probability.SKBarriers.Coverage.PressureGapFiniteInf
+import Probability.SKBarriers.Replicas.MatrixSKGuerra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2MeasurableExtension
+import Analysis.KadisonKastler.L2MeasurableExtension
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

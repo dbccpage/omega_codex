@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.GraphSpectralTransfer
-import number_theory.two_point.walks.BlockOperatorSpectrum
+import NumberTheory.TwoPoint.Bounds.GraphSpectralTransfer
+import NumberTheory.TwoPoint.Walks.BlockOperatorSpectrum
 
 namespace OAI
 

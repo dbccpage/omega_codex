@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.MapRealizationIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.MapRealizationIso
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 
 /-! # Pullback Recovered Iso -/

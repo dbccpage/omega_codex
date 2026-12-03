@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.FramedHom
-import algebraic_geometry.isogenies.neighbor_counting.PullbackUnitCoherence
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedHom
+import AlgebraicGeometry.Isogenies.NeighborCounting.PullbackUnitCoherence
 
 /-! # Framed Pullback -/
 

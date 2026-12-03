@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.ParameterNumericalConstruction
+import Combinatorics.EditApproximation.Geometry.ParameterNumericalConstruction
 
 namespace OAI
 

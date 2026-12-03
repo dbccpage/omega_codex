@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.jet.LiftBounded
-import analysis.pde.schauder.boundary.jet.LiftJets
+import Analysis.PDE.Schauder.Boundary.Jet.LiftBounded
+import Analysis.PDE.Schauder.Boundary.Jet.LiftJets
 
 noncomputable section
 open Set Metric InnerProductSpace Laplacian

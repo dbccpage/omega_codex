@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterKernelPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterKernelPoints
 
 /-! # Parameter Base Change Points -/
 

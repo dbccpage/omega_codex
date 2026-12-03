@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateCountScale
-import number_theory.joint_dickman.amplification.CandidateWeightCap
+import NumberTheory.JointDickman.Amplification.CandidateCountScale
+import NumberTheory.JointDickman.Amplification.CandidateWeightCap
 
 namespace OAI
 

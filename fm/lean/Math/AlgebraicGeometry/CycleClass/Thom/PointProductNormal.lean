@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.supported.PointProjection
-import algebraic_geometry.cycle_class.thom.CanonicalLocalDualCoordinates
-import algebraic_geometry.cycle_class.thom.normal.Product
+import AlgebraicGeometry.CycleClass.Thom.Supported.PointProjection
+import AlgebraicGeometry.CycleClass.Thom.CanonicalLocalDualCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Normal.Product
 
 /-! # Point Product Normal -/
 

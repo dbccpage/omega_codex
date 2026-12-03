@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterTargetWords
-import number_theory.ostmann.characters.CharacterDepthChoice
-import number_theory.ostmann.characters.AnchorNonbulkBudget
+import NumberTheory.Ostmann.Characters.CharacterTargetWords
+import NumberTheory.Ostmann.Characters.CharacterDepthChoice
+import NumberTheory.Ostmann.Characters.AnchorNonbulkBudget
 
 namespace OAI
 

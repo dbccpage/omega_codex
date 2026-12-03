@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ParameterPointTo
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ParameterPointEquiv
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupFunctor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ParameterPointTo
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ParameterPointEquiv
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupFunctor
 
 /-! # Parameter Subgroup Properties -/
 

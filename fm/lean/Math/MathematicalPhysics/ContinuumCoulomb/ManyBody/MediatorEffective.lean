@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorCompression
-import mathematical_physics.continuum_coulomb.reduction.SourcePauli
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorCompression
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePauli
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 namespace OAI

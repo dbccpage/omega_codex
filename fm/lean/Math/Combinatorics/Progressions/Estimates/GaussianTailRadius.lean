@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.WeightedFourierExtraction
-import combinatorics.progressions.lattices.GaussianLatticeDistance
+import Combinatorics.Progressions.Fourier.WeightedFourierExtraction
+import Combinatorics.Progressions.Lattices.GaussianLatticeDistance
 
 namespace OAI
 

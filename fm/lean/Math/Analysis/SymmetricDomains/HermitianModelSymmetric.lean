@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.QuadraticModelResidualFiber
-import analysis.symmetric_domains.IsotropyRepresentationUnitsCompact
-import analysis.symmetric_domains.ModelAxisNegativeIsotropy
+import Analysis.SymmetricDomains.QuadraticModelResidualFiber
+import Analysis.SymmetricDomains.IsotropyRepresentationUnitsCompact
+import Analysis.SymmetricDomains.ModelAxisNegativeIsotropy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.LogCoef
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogCoef
 
 namespace OAI
 

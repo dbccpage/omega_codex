@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FiniteQuadraticPieces
+import RepresentationTheory.Weil.Local.FiniteQuadraticPieces
 
 /-! # Finite Quadratic Phase -/
 

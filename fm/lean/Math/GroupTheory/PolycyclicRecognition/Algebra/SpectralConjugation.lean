@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleSquareLog
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleSquareLog
 import Mathlib.Algebra.Star.Module
 
 namespace OAI

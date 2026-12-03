@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.WeightedMonotoneBound
-import number_theory.jacobsthal.primes.HighPrimeRemoval
+import NumberTheory.Jacobsthal.Estimates.WeightedMonotoneBound
+import NumberTheory.Jacobsthal.Primes.HighPrimeRemoval
 
 namespace OAI
 

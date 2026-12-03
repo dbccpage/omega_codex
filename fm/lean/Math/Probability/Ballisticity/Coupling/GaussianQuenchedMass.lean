@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.coupling.QuenchedSuccessComparison
-import probability.ballisticity.walk.PathWindowTest
-import probability.ballisticity.coupling.GaussianQuenchedTube
-import probability.ballisticity.estimates.ProbabilityLowerTransfer
+import Probability.Ballisticity.Coupling.QuenchedSuccessComparison
+import Probability.Ballisticity.Walk.PathWindowTest
+import Probability.Ballisticity.Coupling.GaussianQuenchedTube
+import Probability.Ballisticity.Estimates.ProbabilityLowerTransfer
 
 namespace OAI
 

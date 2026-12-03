@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceThreeGridMaximal
-import analysis.lipschitz_hilbert.trees.SourceAllStrongMaximal
+import Analysis.LipschitzHilbert.Trees.SourceThreeGridMaximal
+import Analysis.LipschitzHilbert.Trees.SourceAllStrongMaximal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorCollision
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementUncorrectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorCollision
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementUncorrectedDefs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateSectionKernel
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSequence
-import algebraic_geometry.crystalline.cohomology.EtaleCoordinate
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateSectionKernel
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSequence
+import AlgebraicGeometry.Crystalline.Cohomology.EtaleCoordinate
 
 /-! # Centered Parameter Regularity -/
 

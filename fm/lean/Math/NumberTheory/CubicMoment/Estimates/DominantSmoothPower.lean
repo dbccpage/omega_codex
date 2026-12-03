@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MixedSmoothMoment
-import number_theory.cubic_moment.estimates.ShortFactorMoments
+import NumberTheory.CubicMoment.Estimates.MixedSmoothMoment
+import NumberTheory.CubicMoment.Estimates.ShortFactorMoments
 
 namespace OAI
 

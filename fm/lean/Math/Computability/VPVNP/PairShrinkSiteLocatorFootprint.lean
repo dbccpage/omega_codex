@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkPhysicalSiteBank
-import computability.vpvnp.PairShrinkRoleSelectedChildren
-import computability.vpvnp.PairTerminalSiteDirectories
-import computability.vpvnp.PairVertexLevelReads
-import computability.vpvnp.PairRefreshVertexInputWrites
+import Computability.VPVNP.PairShrinkPhysicalSiteBank
+import Computability.VPVNP.PairShrinkRoleSelectedChildren
+import Computability.VPVNP.PairTerminalSiteDirectories
+import Computability.VPVNP.PairVertexLevelReads
+import Computability.VPVNP.PairRefreshVertexInputWrites
 
 /-! # Locator reads at a physical shrinking site -/
 

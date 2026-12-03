@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicRotationROM
+import Hierarchy.DescentPublicRotationROM
 
-import hierarchy.DescentExteriorPrime
+import Hierarchy.DescentExteriorPrime
 
 namespace OAI
 

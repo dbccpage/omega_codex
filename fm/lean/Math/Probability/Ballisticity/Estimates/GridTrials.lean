@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.CrossingGap
+import Probability.Ballisticity.Crossings.CrossingGap
 
 namespace OAI
 

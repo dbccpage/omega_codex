@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.ProperAmbient
-import arithmetic_geometry.models.spreading_out.ClosedImmersionDescent
+import ArithmeticGeometry.Models.SpreadingOut.ProperAmbient
+import ArithmeticGeometry.Models.SpreadingOut.ClosedImmersionDescent
 
 /-! # Proper Cover -/
 

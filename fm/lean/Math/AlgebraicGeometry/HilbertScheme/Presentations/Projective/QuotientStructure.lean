@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
 
 /-! # Quotient Structure -/
 

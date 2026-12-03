@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.ResolutionDerived
-import algebra.finitistic.bar.TotalBarComparison
+import Algebra.Finitistic.Bar.ResolutionDerived
+import Algebra.Finitistic.Bar.TotalBarComparison
 
 namespace OAI
 open CategoryTheory CategoryTheory.Functor HomologicalComplex

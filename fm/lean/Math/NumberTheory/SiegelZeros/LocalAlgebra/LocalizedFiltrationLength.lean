@@ -7,7 +7,7 @@ import Mathlib.RingTheory.Length
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.SimpleModule.Basic
-import number_theory.siegel_zeros.structure.CyclicPrimeFactor
+import NumberTheory.SiegelZeros.Structure.CyclicPrimeFactor
 
 namespace OAI
 

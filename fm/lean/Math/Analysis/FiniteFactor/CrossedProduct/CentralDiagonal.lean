@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.WeightedShiftField
-import analysis.finite_factor.crossed_product.FreeRotation
+import Analysis.FiniteFactor.CrossedProduct.WeightedShiftField
+import Analysis.FiniteFactor.CrossedProduct.FreeRotation
 
 namespace OAI
 

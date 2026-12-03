@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CountingPhaseParametersProgram
-import combinatorics.contingency_tables.counting.CountingTerminalProgram
-import combinatorics.contingency_tables.counting.CountingLabelCountProgram
-import combinatorics.contingency_tables.rooted.ComputedRootedInput
+import Combinatorics.ContingencyTables.Counting.CountingPhaseParametersProgram
+import Combinatorics.ContingencyTables.Counting.CountingTerminalProgram
+import Combinatorics.ContingencyTables.Counting.CountingLabelCountProgram
+import Combinatorics.ContingencyTables.Rooted.ComputedRootedInput
 
 namespace OAI
 

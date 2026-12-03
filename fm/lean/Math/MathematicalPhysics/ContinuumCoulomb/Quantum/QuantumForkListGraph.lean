@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListMatrix
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ResidentForest
-import computability.multitape_weak_eth.IntegralStream
-import computability.multitape_weak_eth.TerminalLayout
+import Computability.MultitapeWeakETH.ResidentForest
+import Computability.MultitapeWeakETH.IntegralStream
+import Computability.MultitapeWeakETH.TerminalLayout
 
 /-! # Common denominator for all physical terminal products -/
 

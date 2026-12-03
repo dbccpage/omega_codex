@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideInstalledWindowGeometry
-import hierarchy.TaggedWideWindowWords
-import hierarchy.TaggedWideDatedROM
-import hierarchy.ProbeFixedWideFundedSpace
-import hierarchy.ProbeFixedWideFunded
-import hierarchy.ProbeFixedBroadcastCap
+import Hierarchy.TaggedWideInstalledWindowGeometry
+import Hierarchy.TaggedWideWindowWords
+import Hierarchy.TaggedWideDatedROM
+import Hierarchy.ProbeFixedWideFundedSpace
+import Hierarchy.ProbeFixedWideFunded
+import Hierarchy.ProbeFixedBroadcastCap
 
 namespace OAI
 /-! # A common mounted layout for the original signed admission and paid readout -/

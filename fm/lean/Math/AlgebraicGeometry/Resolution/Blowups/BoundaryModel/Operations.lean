@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.BoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryModel
 
 /-! # Operations -/
 

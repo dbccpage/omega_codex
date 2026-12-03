@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.RestrictOccurrence
+import Geometry.HyperbolicGroups.RestrictOccurrence
 
 namespace OAI
 

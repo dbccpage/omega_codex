@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.CoefficientTopDual
+import Topology.ArtinGroups.Complexes.CoefficientTopDual
 
 namespace OAI
 

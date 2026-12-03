@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.UnitKernelBasis
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
-import algebraic_geometry.quotients.finite_descent.RelativeFunctionsIs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.UnitKernelBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
+import AlgebraicGeometry.Quotients.FiniteDescent.RelativeFunctionsIs
 
 /-! # Fiber Unit Kernel -/
 

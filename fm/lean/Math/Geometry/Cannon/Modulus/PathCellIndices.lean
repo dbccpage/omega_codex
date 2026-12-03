@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.PolynomialPacking
-import geometry.cannon.modulus.Clip
+import Geometry.Cannon.Boundary.PolynomialPacking
+import Geometry.Cannon.Modulus.Clip
 
 namespace OAI
 

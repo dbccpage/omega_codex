@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerMeasureProduct
+import Geometry.RCD.Sobolev.BochnerMeasureProduct
 
 namespace OAI
 

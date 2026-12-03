@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.AbelianCyclicUnipotentNilpotence
-import group_theory.polycyclic_recognition.algebra.IntegerConjugationUnipotent
-import group_theory.polycyclic_recognition.algebra.CyclicKernelSplitting
-import group_theory.polycyclic_recognition.algebra.CyclicPowerIndex
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianCyclicUnipotentNilpotence
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerConjugationUnipotent
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicKernelSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicPowerIndex
 
 namespace OAI
 

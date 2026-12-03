@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPrimitiveRead
-import hierarchy.DescentDatedPrimitiveFunding
-import hierarchy.DescentOrdinaryOriginPersistence
-import hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentDatedPrimitiveRead
+import Hierarchy.DescentDatedPrimitiveFunding
+import Hierarchy.DescentOrdinaryOriginPersistence
+import Hierarchy.DescentOrdinaryDatedEntry
 
 namespace OAI
 /-! Both the chamber limits and the actual receiver row capacities come from

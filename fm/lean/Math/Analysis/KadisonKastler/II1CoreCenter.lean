@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TracialCoreCenter
-import analysis.kadison_kastler.TraceRepresentationNormal
-import analysis.kadison_kastler.NormalCoreIsomorphism
-import analysis.kadison_kastler.FactorIsomorphism
+import Analysis.KadisonKastler.TracialCoreCenter
+import Analysis.KadisonKastler.TraceRepresentationNormal
+import Analysis.KadisonKastler.NormalCoreIsomorphism
+import Analysis.KadisonKastler.FactorIsomorphism
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalParameterL2
-import mathematical_physics.defocusing_nls.profile.RadialSymmetryIndependence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalParameterL2
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSymmetryIndependence
 
 namespace OAI
 

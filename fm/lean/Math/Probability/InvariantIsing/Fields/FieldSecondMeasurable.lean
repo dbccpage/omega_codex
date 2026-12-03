@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSecondTangentDerivative
+import Probability.InvariantIsing.Fields.FieldSecondTangentDerivative
 
 namespace OAI
 

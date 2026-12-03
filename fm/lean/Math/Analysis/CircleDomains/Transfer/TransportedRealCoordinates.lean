@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.TransportedCircleCoordinates
+import Analysis.CircleDomains.Topology.TransportedCircleCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.OpenLineImageMeasure
-import analysis.circle_domains.sobolev.SmoothCutoffLinePayment
+import Analysis.CircleDomains.Probability.OpenLineImageMeasure
+import Analysis.CircleDomains.Sobolev.SmoothCutoffLinePayment
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

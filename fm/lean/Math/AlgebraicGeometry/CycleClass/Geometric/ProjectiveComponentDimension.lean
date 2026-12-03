@@ -1,7 +1,7 @@
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
-import algebraic_geometry.cycle_class.geometric.StratumClosure
-import algebraic_geometry.cycle_class.geometric.DimensionCycles
-import algebraic_geometry.foundations.scheme.OpenFunctionField
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
+import AlgebraicGeometry.CycleClass.Geometric.DimensionCycles
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
 
 /-! # Projective Component Dimension -/
 

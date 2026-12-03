@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.HessianTangent
+import Combinatorics.SharpRamsey.Geometry.HessianTangent
 
 namespace OAI
 

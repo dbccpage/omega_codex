@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ScalarBundle
-import algebraic_geometry.sheaf_cohomology.projective.ComplexBase
-import arithmetic_geometry.ordinary_locus.openness.AmpleEmbeddingPower
+import AlgebraicGeometry.SheafCohomology.Projective.ScalarBundle
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexBase
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleEmbeddingPower
 
 /-! # Ample Complex Embedding -/
 

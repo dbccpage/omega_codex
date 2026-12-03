@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEnergyRegularDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyRegularDomain
 
 namespace OAI
 

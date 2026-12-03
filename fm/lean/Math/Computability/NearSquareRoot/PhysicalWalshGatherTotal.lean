@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSelectedCommand
-import computability.near_square_root.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.PhysicalWalshSelectedCommand
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
 
 /-! # The selected-bit controller with unrestricted subroutine clocks
 

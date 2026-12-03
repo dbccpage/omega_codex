@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ImageSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeFromAffineSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ImageSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeFromAffineSections
 
 /-! # Image Type -/
 

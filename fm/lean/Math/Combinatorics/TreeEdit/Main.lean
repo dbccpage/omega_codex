@@ -1,6 +1,6 @@
-import combinatorics.tree_edit.FiniteLowerBound
-import combinatorics.tree_edit.TorusLowerBound
-import combinatorics.tree_edit.RandomCode
+import Combinatorics.TreeEdit.FiniteLowerBound
+import Combinatorics.TreeEdit.TorusLowerBound
+import Combinatorics.TreeEdit.RandomCode
 
 /-!
 # Binary edit-distance distortion

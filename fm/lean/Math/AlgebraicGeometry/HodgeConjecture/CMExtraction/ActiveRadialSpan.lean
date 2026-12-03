@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryRadialHecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.TensorSpan
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryRadialHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.TensorSpan
 
 /-! # Active Radial Span -/
 

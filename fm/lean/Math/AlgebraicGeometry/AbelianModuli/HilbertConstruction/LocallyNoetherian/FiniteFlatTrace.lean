@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatTraceBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.BasisStructureTrace
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatTraceBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.BasisStructureTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackUnits
 
 /-! # Finite Flat Trace -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.BorderRank
+import LinearAlgebra.SpectralBooks.BorderRank
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Closure of the tensor-power span

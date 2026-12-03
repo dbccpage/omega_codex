@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagPruningBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagPruningBasic
 
 namespace OAI
 

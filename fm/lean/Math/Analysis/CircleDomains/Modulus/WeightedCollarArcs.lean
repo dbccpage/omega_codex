@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ProjectedRegularLevelArcs
-import analysis.circle_domains.modulus.WeightedCollarNeighborhoods
+import Analysis.CircleDomains.Topology.ProjectedRegularLevelArcs
+import Analysis.CircleDomains.Modulus.WeightedCollarNeighborhoods
 
 namespace OAI
 

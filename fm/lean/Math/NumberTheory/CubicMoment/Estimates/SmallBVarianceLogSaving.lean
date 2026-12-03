@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBFullVariance
-import number_theory.cubic_moment.estimates.SmallBLogScale
+import NumberTheory.CubicMoment.Estimates.SmallBFullVariance
+import NumberTheory.CubicMoment.Estimates.SmallBLogScale
 
 namespace OAI
 

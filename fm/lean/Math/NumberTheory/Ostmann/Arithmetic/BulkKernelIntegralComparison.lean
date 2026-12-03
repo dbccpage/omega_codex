@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkKernelJointComparison
-import number_theory.ostmann.arithmetic.BulkCoordinateInsertion
+import NumberTheory.Ostmann.Arithmetic.BulkKernelJointComparison
+import NumberTheory.Ostmann.Arithmetic.BulkCoordinateInsertion
 
 namespace OAI
 

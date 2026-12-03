@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.DegreeIdealRelations
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.DegreeIdealRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedIdeal
 
 /-! # Degree Generated Relations -/
 

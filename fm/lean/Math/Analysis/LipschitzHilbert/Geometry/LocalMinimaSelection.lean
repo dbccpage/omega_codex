@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.FirstArrival
-import analysis.lipschitz_hilbert.estimates.OrderDistribution
-import analysis.lipschitz_hilbert.phase.PhaseSelection
+import Analysis.LipschitzHilbert.Estimates.FirstArrival
+import Analysis.LipschitzHilbert.Estimates.OrderDistribution
+import Analysis.LipschitzHilbert.Phase.PhaseSelection
 
 namespace OAI
 

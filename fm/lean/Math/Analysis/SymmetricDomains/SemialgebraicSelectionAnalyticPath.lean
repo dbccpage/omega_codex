@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicOffsetLimits
+import Analysis.SymmetricDomains.SemialgebraicOffsetLimits
 
 namespace OAI
 

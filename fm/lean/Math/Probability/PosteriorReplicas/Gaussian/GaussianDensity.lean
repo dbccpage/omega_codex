@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.GaussianFiber
-import probability.posterior_replicas.measures.DensityTools
+import Probability.PosteriorReplicas.Gaussian.GaussianFiber
+import Probability.PosteriorReplicas.Measures.DensityTools
 
 namespace OAI
 

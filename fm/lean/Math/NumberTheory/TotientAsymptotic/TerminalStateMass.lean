@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TerminalStateCount
-import number_theory.totient_asymptotic.SmoothResidualMass
+import NumberTheory.TotientAsymptotic.TerminalStateCount
+import NumberTheory.TotientAsymptotic.SmoothResidualMass
 
 namespace OAI
 

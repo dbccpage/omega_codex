@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphSlabGluing
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelRestart
-import mathematical_physics.defocusing_nls.linear.ExpandingGlobalTrajectory
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphSlabGluing
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelRestart
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingGlobalTrajectory
 
 namespace OAI
 

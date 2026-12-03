@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.DefinedPrefixRemoval
-import computability.degree_rigidity.representation.OwnSourceEquation
+import Computability.DegreeRigidity.Syntax.DefinedPrefixRemoval
+import Computability.DegreeRigidity.Representation.OwnSourceEquation
 
 namespace OAI
 

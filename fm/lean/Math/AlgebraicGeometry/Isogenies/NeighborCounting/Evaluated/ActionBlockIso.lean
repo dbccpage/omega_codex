@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SupportedIntrinsicSubgroup
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PairingSourceMaps
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.GenericBlockInclusion
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActionBlockTorsionInclusion
-import algebraic_geometry.isogenies.neighbor_counting.ActionBlockPairingIso
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PairingBlockIso
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActionPairingSource
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SupportedIntrinsicSubgroup
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PairingSourceMaps
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.GenericBlockInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActionBlockTorsionInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionBlockPairingIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PairingBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActionPairingSource
 
 /-! # Action Block Iso -/
 

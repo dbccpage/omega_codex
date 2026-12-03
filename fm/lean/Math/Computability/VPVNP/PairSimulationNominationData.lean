@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationOrdinalData
-import computability.vpvnp.PairSimulationNominationJobs
+import Computability.VPVNP.PairSimulationOrdinalData
+import Computability.VPVNP.PairSimulationNominationJobs
 
 /-! # Complete native ordinal phase data for the virtual nomination counter -/
 

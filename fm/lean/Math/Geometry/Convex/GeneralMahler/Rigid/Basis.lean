@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.Gauss
+import Geometry.Convex.GeneralMahler.Linear.Gauss
 
 namespace OAI
 /-! Joint eigenbasis and transfer of diagonality to projection.

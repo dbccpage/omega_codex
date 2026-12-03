@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.NestedL2
-import analysis.ancient_flat.regularity.GeneralAbsorption
-import analysis.ancient_flat.evolution.SupNorm
+import Analysis.AncientFlat.Regularity.NestedL2
+import Analysis.AncientFlat.Regularity.GeneralAbsorption
+import Analysis.AncientFlat.Evolution.SupNorm
 
 namespace OAI
 noncomputable section

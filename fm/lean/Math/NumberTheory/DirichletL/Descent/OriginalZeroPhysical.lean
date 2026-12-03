@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ReopenedZeroEnergy
-import number_theory.dirichlet_l.descent.PhysicalExponents
+import NumberTheory.DirichletL.Descent.ReopenedZeroEnergy
+import NumberTheory.DirichletL.Descent.PhysicalExponents
 
 namespace OAI
 

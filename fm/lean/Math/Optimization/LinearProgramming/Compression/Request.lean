@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Signed
+import Optimization.LinearProgramming.Compression.Signed
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Tactic.FieldSimp

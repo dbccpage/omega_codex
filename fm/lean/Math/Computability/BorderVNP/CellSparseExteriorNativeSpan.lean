@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorNativeFields
+import Computability.BorderVNP.CellSparseExteriorNativeFields
 
 /-! # The native reads and writes for one live sparse exterior interval -/
 

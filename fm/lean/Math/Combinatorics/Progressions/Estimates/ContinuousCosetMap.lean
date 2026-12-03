@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RightCosetMetricMap
+import Combinatorics.Progressions.Geometry.RightCosetMetricMap
 
 namespace OAI
 

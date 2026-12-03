@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.SectionCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.SectionExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.SectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.SectionExtension
 
 /-! # Chart Section Extension -/
 

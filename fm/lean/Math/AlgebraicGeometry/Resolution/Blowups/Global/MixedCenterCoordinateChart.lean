@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.MixedAtlasOpenGluing
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.etale.MonomialFrame
-import algebraic_geometry.resolution.blowups.modeled.MixedCenterChart
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedAtlasOpenGluing
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialFrame
+import AlgebraicGeometry.Resolution.Blowups.Modeled.MixedCenterChart
 
 /-! # Mixed Center Coordinate Chart -/
 

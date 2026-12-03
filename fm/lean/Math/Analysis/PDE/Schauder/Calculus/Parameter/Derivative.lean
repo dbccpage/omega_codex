@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.InverseJets
+import Analysis.PDE.Dirichlet.Rough.Boundary.InverseJets
 
 open Set Filter
 open scoped Topology ContDiff

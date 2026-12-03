@@ -1,5 +1,5 @@
-import combinatorics.ryser.field.Extension
-import combinatorics.ryser.field.SubfieldBound
+import Combinatorics.Ryser.Field.Extension
+import Combinatorics.Ryser.Field.SubfieldBound
 
 namespace OAI
 

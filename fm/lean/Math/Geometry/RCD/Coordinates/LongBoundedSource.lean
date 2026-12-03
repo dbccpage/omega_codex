@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.BoundedSourceHeatBounds
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.BoundedSourceHeatBounds
 
 namespace OAI
 

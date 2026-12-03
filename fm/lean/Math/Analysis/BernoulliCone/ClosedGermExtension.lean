@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.SeamHeight
+import Analysis.BernoulliCone.SeamHeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetArchiveValues
-import hierarchy.DescentPackedSourceUnique
+import Hierarchy.DescentResetArchiveValues
+import Hierarchy.DescentPackedSourceUnique
 
 namespace OAI
 /-! Any certified native reset operand reports the same value on the same packed input. -/

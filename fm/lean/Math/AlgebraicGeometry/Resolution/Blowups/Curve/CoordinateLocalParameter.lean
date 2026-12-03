@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.LocalCoordinatePrime
-import algebraic_geometry.resolution.blowups.HypersurfaceDimension
-import algebraic_geometry.resolution.blowups.etale.Derivation
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.LocalCoordinatePrime
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceDimension
+import AlgebraicGeometry.Resolution.Blowups.Etale.Derivation
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Coordinate Local Parameter -/

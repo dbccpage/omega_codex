@@ -1,4 +1,4 @@
-import probability.classical_on.CylindricalLaw
+import Probability.ClassicalON.CylindricalLaw
 
 namespace OAI
 

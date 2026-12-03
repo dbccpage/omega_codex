@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Group.Basic
-import combinatorics.progressions.estimates.LinearCutoff
+import Combinatorics.Progressions.Estimates.LinearCutoff
 
 namespace OAI
 

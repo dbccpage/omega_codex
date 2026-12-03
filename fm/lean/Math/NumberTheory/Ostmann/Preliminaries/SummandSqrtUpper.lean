@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Sqrt
-import number_theory.ostmann.preliminaries.SummandSquareUpper
+import NumberTheory.Ostmann.Preliminaries.SummandSquareUpper
 
 namespace OAI
 

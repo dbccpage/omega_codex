@@ -1,4 +1,4 @@
-import probability.first_passage.Paths
+import Probability.FirstPassage.Paths
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.Finset.Prod
 import Mathlib.Tactic.Abel

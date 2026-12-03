@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteSewnFieldRunCount
-import computability.border_vnp.FiniteSewnFieldLanes
+import Computability.BorderVNP.FiniteSewnFieldRunCount
+import Computability.BorderVNP.FiniteSewnFieldLanes
 
 /-! # Combining retained cable and free-word interval rows at a sewn site
 

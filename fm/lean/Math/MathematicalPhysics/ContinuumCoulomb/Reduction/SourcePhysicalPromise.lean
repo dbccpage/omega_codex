@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePositiveMargin
-import mathematical_physics.continuum_coulomb.reduction.SourceUnitCoulomb
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePositiveMargin
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceUnitCoulomb
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.discrete_convexity.CoveringBasic
-import combinatorics.discrete_convexity.Bernoulli
+import Combinatorics.DiscreteConvexity.CoveringBasic
+import Combinatorics.DiscreteConvexity.Bernoulli
 
 namespace OAI
 

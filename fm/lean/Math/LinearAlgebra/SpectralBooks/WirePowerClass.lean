@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.BasisSumClass
-import linear_algebra.spectral_books.WireCutRank
-import linear_algebra.spectral_books.MaskDiagonal
-import linear_algebra.spectral_books.GroupedPower
-import linear_algebra.spectral_books.site_tensor.Diagonal
+import LinearAlgebra.SpectralBooks.BasisSumClass
+import LinearAlgebra.SpectralBooks.WireCutRank
+import LinearAlgebra.SpectralBooks.MaskDiagonal
+import LinearAlgebra.SpectralBooks.GroupedPower
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
 
 /-!
 # Restriction classes of direct sums of wire powers

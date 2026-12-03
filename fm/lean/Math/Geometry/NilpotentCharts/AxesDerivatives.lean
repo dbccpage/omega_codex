@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nilpotent_charts.AdjointPolynomials
+import Geometry.NilpotentCharts.AdjointPolynomials
 
 namespace OAI
 

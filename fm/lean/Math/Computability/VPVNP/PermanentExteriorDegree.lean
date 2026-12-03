@@ -1,4 +1,4 @@
-import computability.vpvnp.PermanentGraph
+import Computability.VPVNP.PermanentGraph
 
 /-!
 # The exterior column coefficient of the exact-one graph

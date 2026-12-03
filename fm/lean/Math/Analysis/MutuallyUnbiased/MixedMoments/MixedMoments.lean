@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.moments.EmbeddedCharge
+import Analysis.MutuallyUnbiased.Moments.EmbeddedCharge
 
 namespace OAI
 

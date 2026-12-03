@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPoisson
-import number_theory.dirichlet_l.detector.CalibrationFourier
-import number_theory.dirichlet_l.detector.PhysicalCoefficient
+import NumberTheory.DirichletL.Moments.FirstPoisson
+import NumberTheory.DirichletL.Detector.CalibrationFourier
+import NumberTheory.DirichletL.Detector.PhysicalCoefficient
 
 namespace OAI
 

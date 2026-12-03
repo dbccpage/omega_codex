@@ -1,4 +1,4 @@
-import analysis.triangular.taylor.TaylorWave
+import Analysis.Triangular.Taylor.TaylorWave
 
 namespace OAI
 

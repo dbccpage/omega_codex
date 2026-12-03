@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFresnelPhase
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelPhase
 
 namespace OAI
 

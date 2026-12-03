@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.EvolutionAlgebra
+import Analysis.AncientFlat.Evolution.EvolutionAlgebra
 
 namespace OAI
 open Set Filter

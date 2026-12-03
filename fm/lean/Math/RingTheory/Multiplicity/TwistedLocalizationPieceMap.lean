@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechPiIso
+import RingTheory.Multiplicity.LechPiIso
 
 namespace OAI
 

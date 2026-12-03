@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GeometricOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricOpen
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.Noetherian
 

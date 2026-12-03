@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorStageBlocks
-import three_flat.ram.WordSegment
+import ThreeFlat.Diagonal.CompressorStageBlocks
+import ThreeFlat.RAM.WordSegment
 
 namespace OAI
 /-! # Materializing the physical word files produced by a shrinking sweep -/

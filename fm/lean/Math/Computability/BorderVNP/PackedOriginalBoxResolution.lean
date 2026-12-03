@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketGeometryOriginalRoster
-import computability.border_vnp.PackedProgramBoxRoster
-import computability.border_vnp.PackedOriginalDescriptionRows
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.CellPacketGeometryOriginalRoster
+import Computability.BorderVNP.PackedProgramBoxRoster
+import Computability.BorderVNP.PackedOriginalDescriptionRows
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Resolving opaque original boxes at their retained terminal sites -/
 

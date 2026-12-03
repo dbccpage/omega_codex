@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PhysicalMeanIndexSobolev
-import analysis.circle_domains.sobolev.WeightedSobolevTransport
+import Analysis.CircleDomains.Sobolev.PhysicalMeanIndexSobolev
+import Analysis.CircleDomains.Sobolev.WeightedSobolevTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.ForestMatching
+import Combinatorics.Hamiltonian.ForestMatching
 
 namespace OAI
 

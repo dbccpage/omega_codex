@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphHilbertBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ScalarExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphHilbertBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ScalarExtension
 
 /-! # Projective Criterion -/
 

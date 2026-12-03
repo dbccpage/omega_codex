@@ -1,6 +1,6 @@
-import geometry.rcd.metric.PositiveSquaredDistance
-import geometry.rcd.sobolev.PoissonSourceEstimates
-import geometry.rcd.sobolev.ConstantLaplacianBochnerInput
+import Geometry.RCD.Metric.PositiveSquaredDistance
+import Geometry.RCD.Sobolev.PoissonSourceEstimates
+import Geometry.RCD.Sobolev.ConstantLaplacianBochnerInput
 
 namespace OAI
 

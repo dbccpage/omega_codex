@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.CoherentCohomology
-import number_theory.padic_hodge.integral_comparison.projective.CoherentFiniteness
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.CoherentCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Projective.CoherentFiniteness
 
 /-! # Proper Coherent Coefficient -/
 

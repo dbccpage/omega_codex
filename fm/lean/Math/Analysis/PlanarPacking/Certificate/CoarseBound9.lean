@@ -1,4 +1,4 @@
-import analysis.planar_packing.CoarseTaylor
+import Analysis.PlanarPacking.CoarseTaylor
 
 namespace OAI
 

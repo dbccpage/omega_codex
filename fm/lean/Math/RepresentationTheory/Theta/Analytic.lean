@@ -1,5 +1,5 @@
-import representation_theory.theta.Definitions
-import representation_theory.theta.AnalyticSeries
+import RepresentationTheory.Theta.Definitions
+import RepresentationTheory.Theta.AnalyticSeries
 
 /-! # Analytic -/
 

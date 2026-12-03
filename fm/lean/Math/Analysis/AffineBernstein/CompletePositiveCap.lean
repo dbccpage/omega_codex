@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.CapGeometry
-import analysis.affine_bernstein.UniformSphericalCap
+import Analysis.AffineBernstein.CapGeometry
+import Analysis.AffineBernstein.UniformSphericalCap
 
 namespace OAI
 

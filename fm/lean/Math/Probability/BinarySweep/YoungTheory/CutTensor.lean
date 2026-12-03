@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.young_theory.CutColumns
+import Probability.BinarySweep.YoungTheory.CutColumns
 
 namespace OAI
 

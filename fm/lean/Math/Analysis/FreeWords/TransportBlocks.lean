@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.AmplifiedCyclicApprox
-import analysis.free_words.ControlledMatrixConjugation
-import analysis.free_words.HaarEndpoints
+import Analysis.FreeWords.AmplifiedCyclicApprox
+import Analysis.FreeWords.ControlledMatrixConjugation
+import Analysis.FreeWords.HaarEndpoints
 
 namespace OAI
 

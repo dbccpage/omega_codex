@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelMeasure
+import Geometry.EinsteinFour.ScalarPoissonKernelMeasure
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.Topology.LocallyConstant.Basic
 

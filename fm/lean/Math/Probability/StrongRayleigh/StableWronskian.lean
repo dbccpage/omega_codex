@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.AffineSlopeStability
-import probability.strong_rayleigh.PolynomialPick
-import probability.strong_rayleigh.PickSquareRoot
+import Probability.StrongRayleigh.AffineSlopeStability
+import Probability.StrongRayleigh.PolynomialPick
+import Probability.StrongRayleigh.PickSquareRoot
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SmoothAmplificationMoments
+import NumberTheory.JointDickman.Arithmetic.SmoothAmplificationMoments
 
 namespace OAI
 

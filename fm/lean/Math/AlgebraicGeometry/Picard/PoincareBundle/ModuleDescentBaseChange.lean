@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.ModuleBaseChangeMate
-import algebraic_geometry.picard.poincare_bundle.InvariantRestriction
-import algebraic_geometry.picard.poincare_bundle.BeckDescent
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleBaseChangeMate
+import AlgebraicGeometry.Picard.PoincareBundle.InvariantRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.BeckDescent
 
 /-! # Module Descent Base Change -/
 

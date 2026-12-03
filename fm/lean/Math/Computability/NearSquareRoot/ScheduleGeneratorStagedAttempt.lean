@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorStaged
-import computability.near_square_root.ScheduleGeneratorStagingReject
-import computability.near_square_root.ScheduleStagingReject
-import computability.near_square_root.ScheduleGeneratorTemplateMachine
+import Computability.NearSquareRoot.ScheduleGeneratorStaged
+import Computability.NearSquareRoot.ScheduleGeneratorStagingReject
+import Computability.NearSquareRoot.ScheduleStagingReject
+import Computability.NearSquareRoot.ScheduleGeneratorTemplateMachine
 
 /-! # Effective rows and emitted ROMs for complete split attempts -/
 

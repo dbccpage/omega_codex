@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricChartEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricChartEquiv
 
 /-! # Affine Compactification -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMValidatorPaths
+import Computability.VPVNP.RAMValidatorPaths
 
 /-!
 # Finiteness of the private path count for arbitrary incident bits

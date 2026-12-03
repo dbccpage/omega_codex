@@ -1,7 +1,7 @@
-import measure_theory.falconer.measures.PairCorePruning
-import measure_theory.falconer.estimates.SourceClassOriginalLaws
-import measure_theory.falconer.radial.OccupiedRadialTree
-import measure_theory.falconer.recursion.ProfileBalls
+import MeasureTheory.Falconer.Measures.PairCorePruning
+import MeasureTheory.Falconer.Estimates.SourceClassOriginalLaws
+import MeasureTheory.Falconer.Radial.OccupiedRadialTree
+import MeasureTheory.Falconer.Recursion.ProfileBalls
 
 namespace OAI
 

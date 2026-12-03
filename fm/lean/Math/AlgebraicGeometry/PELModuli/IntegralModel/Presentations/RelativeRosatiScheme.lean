@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.RelativeActionAmbient
-import algebraic_geometry.pel_moduli.integral_model.relative.RosatiActionCutdown
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.RelativeActionAmbient
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.RosatiActionCutdown
 
 /-! # Relative Rosati Scheme -/
 

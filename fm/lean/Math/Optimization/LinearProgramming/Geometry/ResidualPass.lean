@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.UniformResidual
+import Optimization.LinearProgramming.Geometry.UniformResidual
 
 /-! Complete uniform pass from a computed projector table to its residual matrix. -/
 namespace OAI

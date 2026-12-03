@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SamplingTransfer
+import NumberTheory.JointDickman.Counting.SamplingTransfer
 
 namespace OAI
 

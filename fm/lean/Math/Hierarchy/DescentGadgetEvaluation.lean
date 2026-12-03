@@ -1,4 +1,4 @@
-import hierarchy.DescentGadgetNetwork
+import Hierarchy.DescentGadgetNetwork
 
 namespace OAI
 /-! # Exact open contraction of the selected physical motif graph -/

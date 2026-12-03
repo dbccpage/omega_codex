@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Taylor
-import linear_algebra.finite_fourier.ConvolutionJetQuadratic
+import LinearAlgebra.FiniteFourier.ConvolutionJetQuadratic
 
 /-! # Coefficient recursion for denominator-free Taylor shifts
 

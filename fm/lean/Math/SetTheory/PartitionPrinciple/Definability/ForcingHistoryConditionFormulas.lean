@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.ForcingHistoryTestDecomposition
+import SetTheory.PartitionPrinciple.Forcing.ForcingHistoryTestDecomposition
 
 namespace OAI
 

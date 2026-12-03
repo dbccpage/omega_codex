@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ReducedDistortionNonpositive
+import Geometry.RCD.Transport.ReducedDistortionNonpositive
 
 namespace OAI
 

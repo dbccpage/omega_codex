@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientOrder
-import analysis.pureness.quasitrace.QuasitraceQuotientMetric
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientOrder
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientMetric
 
 namespace OAI
 noncomputable section

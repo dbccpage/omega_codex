@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.CurvatureClass
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntegrationCechTotal
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCechClass
-import algebraic_topology.cohomology.singular.ManifoldSmoothCechComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.CurvatureClass
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntegrationCechTotal
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCechClass
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothCechComparison
 
 /-! # Chern Integration -/
 

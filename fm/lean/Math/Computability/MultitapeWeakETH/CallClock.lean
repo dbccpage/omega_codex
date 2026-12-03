@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.CallCapacity
+import Computability.MultitapeWeakETH.CallCapacity
 
 /-! # A polynomially charged tape program for each full descriptor call -/
 

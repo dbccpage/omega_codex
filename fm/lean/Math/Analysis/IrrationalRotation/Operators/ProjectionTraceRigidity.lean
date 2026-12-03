@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.TracialFiniteness
-import analysis.irrational_rotation.model.NormalAffiliation
+import Analysis.IrrationalRotation.Operators.TracialFiniteness
+import Analysis.IrrationalRotation.Model.NormalAffiliation
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Algebra.Star.StarProjection
 import Mathlib.Tactic

@@ -1,10 +1,10 @@
-import hierarchy.TaggedWireReportedPath
-import hierarchy.TaggedWideRoleMaskSlots
-import hierarchy.TaggedWireMiddleRoleLayout
-import hierarchy.TaggedWireFundedMiddleReplay
-import hierarchy.TaggedWireNumberedPreclip
-import hierarchy.TaggedWireFundedSpillAmount
-import hierarchy.ProbeFixedWideSpillRolePages
+import Hierarchy.TaggedWireReportedPath
+import Hierarchy.TaggedWideRoleMaskSlots
+import Hierarchy.TaggedWireMiddleRoleLayout
+import Hierarchy.TaggedWireFundedMiddleReplay
+import Hierarchy.TaggedWireNumberedPreclip
+import Hierarchy.TaggedWireFundedSpillAmount
+import Hierarchy.ProbeFixedWideSpillRolePages
 
 namespace OAI
 /-! # The actual corrected width sheet is the signed operator’s intermediate state -/

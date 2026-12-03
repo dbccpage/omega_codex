@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreAt
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Projection
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AnalyticFibers
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Projection
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AnalyticFibers
 
 /-! # Segre Projection -/
 

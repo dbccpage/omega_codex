@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.MonoidHomParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.MonoidHomParameters
 
 /-! # Monoid Hom Representation -/
 

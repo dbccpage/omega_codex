@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.PrimeAvoidance
-import algebraic_geometry.divisors.line_bundles.DVRMaximalSquare
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PrimeAvoidance
+import AlgebraicGeometry.Divisors.LineBundles.DVRMaximalSquare
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-! # Uniformizer Prime Avoidance -/

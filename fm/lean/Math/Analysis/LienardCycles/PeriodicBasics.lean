@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.FiniteFlow
+import Analysis.LienardCycles.FiniteFlow
 
 namespace OAI
 

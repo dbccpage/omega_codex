@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.PhysicalSpinSpectrum
-import analysis.laughlin_gap.ThreeBounds
+import Analysis.LaughlinGap.PhysicalSpinSpectrum
+import Analysis.LaughlinGap.ThreeBounds
 
 namespace OAI
 

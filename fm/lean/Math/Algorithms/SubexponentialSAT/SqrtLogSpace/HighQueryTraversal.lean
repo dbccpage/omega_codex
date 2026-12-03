@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryLoop
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryLoop
 
 /-! The actual fixed high-counter loop. The induction index and prefix sum
 are proof data only; executable syntax retains one bounded-width odometer and

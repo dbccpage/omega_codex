@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Factorial.BigOperators
-import combinatorics.progressions.estimates.RationalPowerHeight
+import Combinatorics.Progressions.Estimates.RationalPowerHeight
 
 namespace OAI
 

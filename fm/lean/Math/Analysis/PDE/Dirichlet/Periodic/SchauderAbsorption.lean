@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.CompactSchauderAbsorption
-import analysis.pde.dirichlet.LatticeHolder
+import Analysis.PDE.Schauder.Dirichlet.CompactSchauderAbsorption
+import Analysis.PDE.Dirichlet.LatticeHolder
 
 open Set Metric Module
 noncomputable section

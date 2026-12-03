@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactEnergyCorrection
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactEnergyCorrection
 
 namespace OAI
 

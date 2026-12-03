@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MorphismGraphBundleSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.IntrinsicPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MorphismGraphBundleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.IntrinsicPolynomial
 
 /-! # Morphism Graph Sections -/
 

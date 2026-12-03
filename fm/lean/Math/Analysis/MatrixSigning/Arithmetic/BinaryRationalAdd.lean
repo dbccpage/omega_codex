@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.BinaryRationalCore
+import Analysis.MatrixSigning.Arithmetic.BinaryRationalCore
 
 namespace OAI
 

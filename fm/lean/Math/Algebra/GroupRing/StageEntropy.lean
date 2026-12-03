@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.TypedGraphs
+import Algebra.GroupRing.TypedGraphs
 
 namespace OAI
 

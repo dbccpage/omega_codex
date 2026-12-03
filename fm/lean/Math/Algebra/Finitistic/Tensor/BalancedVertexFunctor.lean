@@ -1,4 +1,4 @@
-import algebra.finitistic.tensor.BalancedVertexImage
+import Algebra.Finitistic.Tensor.BalancedVertexImage
 
 namespace OAI
 noncomputable section

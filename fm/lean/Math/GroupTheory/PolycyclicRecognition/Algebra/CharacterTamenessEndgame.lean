@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CharacterScaling
-import group_theory.polycyclic_recognition.lattices.LatticeCharacterSeparation
-import group_theory.polycyclic_recognition.algebra.CharacterHemisphereEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.CharacterScaling
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeCharacterSeparation
+import GroupTheory.PolycyclicRecognition.Algebra.CharacterHemisphereEndgame
 
 namespace OAI
 

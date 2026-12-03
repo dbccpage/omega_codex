@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.radial.ProjectionShapes
-import geometry.cylinder_covering.caps.TrapezoidShapes
-import geometry.cylinder_covering.caps.FiniteShapes
-import geometry.cylinder_covering.radial.PolygonProjection
+import Geometry.CylinderCovering.Radial.ProjectionShapes
+import Geometry.CylinderCovering.Caps.TrapezoidShapes
+import Geometry.CylinderCovering.Caps.FiniteShapes
+import Geometry.CylinderCovering.Radial.PolygonProjection
 
 

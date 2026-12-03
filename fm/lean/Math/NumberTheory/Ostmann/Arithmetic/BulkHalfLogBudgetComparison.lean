@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkLogWeightedKernelPairComparison
+import NumberTheory.Ostmann.Arithmetic.BulkLogWeightedKernelPairComparison
 
 namespace OAI
 

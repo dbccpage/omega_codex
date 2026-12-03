@@ -1,4 +1,4 @@
-import hierarchy.DescentNetworkWorld
+import Hierarchy.DescentNetworkWorld
 
 namespace OAI
 /-! # Bounding all newly born matrix atoms by the widths of the actually picked core wires -/

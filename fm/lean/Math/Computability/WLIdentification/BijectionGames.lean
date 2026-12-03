@@ -1,4 +1,4 @@
-import computability.wl_identification.CycleSums
+import Computability.WLIdentification.CycleSums
 
 namespace OAI
 

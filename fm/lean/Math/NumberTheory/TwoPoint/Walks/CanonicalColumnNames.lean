@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnRepresentatives
-import number_theory.two_point.walks.ColumnRunEncoding
+import NumberTheory.TwoPoint.Walks.ColumnRepresentatives
+import NumberTheory.TwoPoint.Walks.ColumnRunEncoding
 
 namespace OAI
 

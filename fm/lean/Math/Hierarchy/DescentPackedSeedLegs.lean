@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedSeedHeader
-import hierarchy.DescentBundleSeed
+import Hierarchy.DescentPackedSeedHeader
+import Hierarchy.DescentBundleSeed
 
 namespace OAI
 /-! # Immutable operand names in the genuine seed bit-recipe -/

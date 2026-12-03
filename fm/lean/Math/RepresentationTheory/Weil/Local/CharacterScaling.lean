@@ -1,5 +1,5 @@
-import representation_theory.weil.local.DeterminantMeasure
-import representation_theory.weil.local.FourierTensor
+import RepresentationTheory.Weil.Local.DeterminantMeasure
+import RepresentationTheory.Weil.Local.FourierTensor
 
 /-! # Character Scaling -/
 

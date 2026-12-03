@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.CharacteristicCutoffGeometry
-import mathematical_physics.boltzmann.branching.LateBoxAccessMeasure
-import mathematical_physics.boltzmann.branching.OuterTightness
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
-import mathematical_physics.boltzmann.jets.TorusTailRegions
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicCutoffGeometry
+import MathematicalPhysics.Boltzmann.Branching.LateBoxAccessMeasure
+import MathematicalPhysics.Boltzmann.Branching.OuterTightness
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Jets.TorusTailRegions
 
 namespace OAI
 

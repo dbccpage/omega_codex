@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseMarketRun
-import hierarchy.ProtocolRAMRunMemory
+import Hierarchy.ProtocolRAMPurchaseMarketRun
+import Hierarchy.ProtocolRAMRunMemory
 
 namespace OAI
 /-! # Deterministic all-stage purchase result for a mutable commodity address -/

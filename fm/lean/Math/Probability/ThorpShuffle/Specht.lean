@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Tableaux
+import Probability.ThorpShuffle.Tableaux
 
 namespace OAI
 

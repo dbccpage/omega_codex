@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarCTAgree
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.TaggedWireHeaderRestore
+import Hierarchy.ProtocolRAMCalendarCTAgree
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.TaggedWireHeaderRestore
 
 namespace OAI
 /-! # Original private choices commute with the concrete CT and controller boot -/

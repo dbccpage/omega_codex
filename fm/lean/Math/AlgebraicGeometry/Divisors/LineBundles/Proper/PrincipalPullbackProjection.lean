@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.relative.PrincipalDivisor
-import algebraic_geometry.divisors.line_bundles.proper.DivisorNorm
-import algebraic_geometry.divisors.line_bundles.finite.DivisorNorm
+import AlgebraicGeometry.Divisors.LineBundles.Relative.PrincipalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Proper.DivisorNorm
+import AlgebraicGeometry.Divisors.LineBundles.Finite.DivisorNorm
 
 /-! # Principal Pullback Projection -/
 

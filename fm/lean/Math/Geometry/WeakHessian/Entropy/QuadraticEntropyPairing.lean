@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.entropy.EntropyPairingLimits
-import geometry.weak_hessian.local_bounds.WeightedPairing2
-import geometry.weak_hessian.local_bounds.RadialRoots
-import geometry.weak_hessian.local_bounds.QuadraticPairing
+import Geometry.WeakHessian.Entropy.EntropyPairingLimits
+import Geometry.WeakHessian.LocalBounds.WeightedPairing2
+import Geometry.WeakHessian.LocalBounds.RadialRoots
+import Geometry.WeakHessian.LocalBounds.QuadraticPairing
 
 namespace OAI
 

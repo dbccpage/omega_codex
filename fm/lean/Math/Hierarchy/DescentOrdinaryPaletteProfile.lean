@@ -1,4 +1,4 @@
-import hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentSixPartyGadget
 
 namespace OAI
 /-! # Recovering the original eight supply multiplicities of the six-party gadget -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedCoefficientScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedCoefficientScaling
 
 namespace OAI
 

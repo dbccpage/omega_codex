@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.SparseCodeConstruct
-import algorithms.subexponential_sat.sqrt_log_space.CodeChecks
-import algorithms.subexponential_sat.sqrt_log_space.Enumerators
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeConstruct
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CodeChecks
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Enumerators
 
 /-!
 # Sparse rows from the candidates actually selected by the search

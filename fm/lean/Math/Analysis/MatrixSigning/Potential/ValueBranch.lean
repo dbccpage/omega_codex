@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.UnpackKkt
+import Analysis.MatrixSigning.Potential.UnpackKkt
 
 namespace OAI
 

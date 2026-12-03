@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Scalar
-import computability.vpvnp.GraphRounding
+import Computability.MultitapeWeakETH.Scalar
+import Computability.VPVNP.GraphRounding
 
 /-! # Superimposing a scalar expander on the supply graph -/
 

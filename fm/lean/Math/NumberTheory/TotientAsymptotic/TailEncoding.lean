@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.TailArray
-import number_theory.totient_asymptotic.CofactorMass
-import number_theory.totient_asymptotic.PrimeBoxGeometry
+import NumberTheory.TotientAsymptotic.TailArray
+import NumberTheory.TotientAsymptotic.CofactorMass
+import NumberTheory.TotientAsymptotic.PrimeBoxGeometry
 
 namespace OAI
 

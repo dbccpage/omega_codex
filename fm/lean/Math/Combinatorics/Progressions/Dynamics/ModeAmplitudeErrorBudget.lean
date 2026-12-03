@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ModeRemovalThresholds
+import Combinatorics.Progressions.Estimates.ModeRemovalThresholds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.OpenImmersionOverLift
+import AlgebraicGeometry.FormalGeometry.Completion.OpenImmersionOverLift
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.AlgebraicGeometry.Birational.Dominant
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp

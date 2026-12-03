@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.CechComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.CechScalarLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ScalarExtensionKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.CechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.CechScalarLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ScalarExtensionKernel
 
 /-! # Cech Scalar Extension -/
 

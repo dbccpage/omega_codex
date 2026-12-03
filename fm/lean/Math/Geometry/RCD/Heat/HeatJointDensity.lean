@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatDensityL1Continuity
+import Geometry.RCD.Heat.HeatDensityL1Continuity
 import Mathlib.Probability.Kernel.RadonNikodym
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
 

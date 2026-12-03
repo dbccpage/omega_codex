@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedGroupRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationPoincareComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.RelativeAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedGroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationPoincareComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.RelativeAnnihilator
 
 /-! # Reduced Polarization Adapter -/
 

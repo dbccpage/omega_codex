@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CoherentCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CoherentCohomology
 
 /-! # Affine Coherent Cohomology -/
 

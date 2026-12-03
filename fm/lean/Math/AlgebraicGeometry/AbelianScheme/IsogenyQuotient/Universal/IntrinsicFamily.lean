@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Markings
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Markings
 
 /-! # Intrinsic Family -/
 

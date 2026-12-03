@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkRowAction
-import computability.vpvnp.PairShrinkGatherQuiet
+import Computability.VPVNP.PairSimulationShrinkRowAction
+import Computability.VPVNP.PairShrinkGatherQuiet
 
 /-!
 # Reads and writes of a complete selected shrinking row

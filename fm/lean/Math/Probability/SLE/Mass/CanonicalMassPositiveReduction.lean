@@ -1,5 +1,5 @@
-import probability.sle.mass.PositiveMassGerm
-import probability.sle.mass.CanonicalMassNontrivial
+import Probability.SLE.Mass.PositiveMassGerm
+import Probability.SLE.Mass.CanonicalMassNontrivial
 
 namespace OAI
 

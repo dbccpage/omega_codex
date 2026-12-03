@@ -1,4 +1,4 @@
-import information_theory.entanglement.BooleanSpan
+import InformationTheory.Entanglement.BooleanSpan
 
 namespace OAI
 

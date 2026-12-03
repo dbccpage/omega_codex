@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalAbelianRank
+import GroupTheory.PolycyclicRecognition.Algebra.RationalAbelianRank
 
 namespace OAI
 

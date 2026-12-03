@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Copy one old census slab to the fixed pre-estimator site window -/

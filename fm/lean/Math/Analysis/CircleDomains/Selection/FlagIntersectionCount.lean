@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PathImageCount
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Topology.PathImageCount
+import Analysis.CircleDomains.Probability.PathHitLaws
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

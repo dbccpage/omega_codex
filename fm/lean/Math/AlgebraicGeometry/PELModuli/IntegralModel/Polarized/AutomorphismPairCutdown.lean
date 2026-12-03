@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.EndomorphismEquationLocus
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismEquationCriterion
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.EndomorphismEquationLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismEquationCriterion
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismRestriction
 
 /-! # Automorphism Pair Cutdown -/
 

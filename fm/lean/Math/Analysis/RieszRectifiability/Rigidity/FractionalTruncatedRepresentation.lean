@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.TranslatedFarTestIntegral
-import analysis.riesz_rectifiability.rigidity.FractionalTruncatedTests
+import Analysis.RieszRectifiability.Kernel.TranslatedFarTestIntegral
+import Analysis.RieszRectifiability.Rigidity.FractionalTruncatedTests
 
 namespace OAI
 

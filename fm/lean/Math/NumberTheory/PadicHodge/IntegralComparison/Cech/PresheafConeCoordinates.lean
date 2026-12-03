@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Homology.Functor
-import number_theory.padic_hodge.integral_comparison.cech.DiagramAugmentationCoordinates
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeTotal
+import NumberTheory.PadicHodge.IntegralComparison.Cech.DiagramAugmentationCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeTotal
 
 /-! # Presheaf Cone Coordinates -/
 

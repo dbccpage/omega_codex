@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalAdmissibleRange
-import computability.border_vnp.CellPacketGlobalClock
-import computability.border_vnp.FiniteProcessorScale
+import Computability.BorderVNP.DiagonalAdmissibleRange
+import Computability.BorderVNP.CellPacketGlobalClock
+import Computability.BorderVNP.FiniteProcessorScale
 
 /-! # A common admissible batch exponent for the private packet and finite field processor
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.Coefficients
+import Analysis.Calculus.Current.Coefficients
 
 namespace OAI.Analysis.Calculus.Current
 

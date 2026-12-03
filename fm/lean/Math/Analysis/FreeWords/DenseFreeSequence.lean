@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.CenteredMatrixDensity
-import analysis.free_words.CountableFreeLift
-import analysis.free_words.DenseFreeSequenceDefinitions
+import Analysis.FreeWords.CenteredMatrixDensity
+import Analysis.FreeWords.CountableFreeLift
+import Analysis.FreeWords.DenseFreeSequenceDefinitions
 
 namespace OAI
 

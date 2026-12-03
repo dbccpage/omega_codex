@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.HighFromMoments
-import number_theory.dirichlet_l.detector.FinalAssemblyCollected
+import NumberTheory.DirichletL.PrimeRows.HighFromMoments
+import NumberTheory.DirichletL.Detector.FinalAssemblyCollected
 
 namespace OAI
 

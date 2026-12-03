@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwoStagePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.TwoStagePresentation
 
 /-! # Negative Presentation -/
 

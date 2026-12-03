@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.GridStabilityFin
-import measure_theory.dyadic_avoidance.WindowPlacement
+import MeasureTheory.DyadicAvoidance.GridStabilityFin
+import MeasureTheory.DyadicAvoidance.WindowPlacement
 
 namespace OAI
 

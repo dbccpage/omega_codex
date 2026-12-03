@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalPreparedInputBounds
-import combinatorics.edit_approximation.geometry.RefinementBufferRanges
+import Combinatorics.EditApproximation.Refinement.PhysicalPreparedInputBounds
+import Combinatorics.EditApproximation.Geometry.RefinementBufferRanges
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.Coordinates
-import analysis.matrix_signing.matrices.NormRetractH
-import analysis.matrix_signing.calculus.NormSmulRightId
-import analysis.matrix_signing.arithmetic.EventuallyInterior
+import Analysis.MatrixSigning.Potential.Coordinates
+import Analysis.MatrixSigning.Matrices.NormRetractH
+import Analysis.MatrixSigning.Calculus.NormSmulRightId
+import Analysis.MatrixSigning.Arithmetic.EventuallyInterior
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.period.SmoothTheta
-import representation_theory.theta.geometric.BidegreeCoverReflection
-import representation_theory.theta.geometric.holomorphic.CovectorDerivative
+import RepresentationTheory.Theta.Geometric.Period.SmoothTheta
+import RepresentationTheory.Theta.Geometric.BidegreeCoverReflection
+import RepresentationTheory.Theta.Geometric.Holomorphic.CovectorDerivative
 
 /-! # Derivative -/
 

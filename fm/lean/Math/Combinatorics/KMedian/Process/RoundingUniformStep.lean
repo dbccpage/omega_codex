@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseWeightedPartial
-import combinatorics.k_median.rounding.SignedListOperations
-import combinatorics.k_median.sparse.SparseBranchProgram
+import Combinatorics.KMedian.Sparse.SparseWeightedPartial
+import Combinatorics.KMedian.Rounding.SignedListOperations
+import Combinatorics.KMedian.Sparse.SparseBranchProgram
 
 namespace OAI
 

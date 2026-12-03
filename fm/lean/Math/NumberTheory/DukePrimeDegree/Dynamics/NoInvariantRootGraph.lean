@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootSourceOrder
-import number_theory.duke_prime_degree.geometry.CommutatorInvariance
-import number_theory.duke_prime_degree.entropy.LowEntropyInvariant
+import NumberTheory.DukePrimeDegree.Geometry.RootSourceOrder
+import NumberTheory.DukePrimeDegree.Geometry.CommutatorInvariance
+import NumberTheory.DukePrimeDegree.Entropy.LowEntropyInvariant
 
 namespace OAI
 

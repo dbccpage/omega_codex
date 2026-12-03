@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.ExtremalPropagation
+import Analysis.SphereIsometry.ExtremalPropagation
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

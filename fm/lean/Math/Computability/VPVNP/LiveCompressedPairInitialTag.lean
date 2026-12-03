@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramPairPreparation
-import computability.vpvnp.LiveProgramCompressedPair
+import Computability.VPVNP.LiveProgramPairPreparation
+import Computability.VPVNP.LiveProgramCompressedPair
 
 /-!
 # The compressed pair starts in its row-count stage

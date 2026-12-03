@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.FiniteGramIsometricLimit
-import geometry.rcd.harmonic.PointedAffineLimitApproximation
-import geometry.rcd.sobolev.EverySubsequenceEventual
+import Geometry.RCD.Harmonic.FiniteGramIsometricLimit
+import Geometry.RCD.Harmonic.PointedAffineLimitApproximation
+import Geometry.RCD.Sobolev.EverySubsequenceEventual
 
 namespace OAI
 

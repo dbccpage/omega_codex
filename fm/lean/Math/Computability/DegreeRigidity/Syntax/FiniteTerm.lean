@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.FiniteCodeBound
+import Computability.DegreeRigidity.Effective.FiniteCodeBound
 import Mathlib.SetTheory.ZFC.Rank
 
 namespace OAI

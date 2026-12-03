@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.HaarLogIntegration
-import probability.invariant_ising.haar.HaarHeatLogGradient
-import probability.invariant_ising.haar.HaarHeatTestLimit
+import Probability.InvariantIsing.Haar.HaarLogIntegration
+import Probability.InvariantIsing.Haar.HaarHeatLogGradient
+import Probability.InvariantIsing.Haar.HaarHeatTestLimit
 
 namespace OAI
 

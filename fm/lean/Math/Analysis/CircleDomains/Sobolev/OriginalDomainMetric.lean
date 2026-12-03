@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.FilledMetric
-import analysis.circle_domains.uniformization.ConformalMetric
+import Analysis.CircleDomains.Transfer.FilledMetric
+import Analysis.CircleDomains.Uniformization.ConformalMetric
 
 namespace OAI
 

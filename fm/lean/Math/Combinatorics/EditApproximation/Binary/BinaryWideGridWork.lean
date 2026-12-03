@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryWideGrid
-import combinatorics.edit_approximation.binary.BinaryLocalGridWork
+import Combinatorics.EditApproximation.Binary.BinaryWideGrid
+import Combinatorics.EditApproximation.Binary.BinaryLocalGridWork
 
 namespace OAI
 

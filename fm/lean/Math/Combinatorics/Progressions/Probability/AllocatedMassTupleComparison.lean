@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedGoodKernelSpatialDensity
-import combinatorics.progressions.probability.AllocatedReferenceJetMass
+import Combinatorics.Progressions.Linear.AllocatedGoodKernelSpatialDensity
+import Combinatorics.Progressions.Probability.AllocatedReferenceJetMass
 
 namespace OAI
 

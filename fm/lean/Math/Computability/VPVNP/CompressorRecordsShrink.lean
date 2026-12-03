@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordRefreshOldWidths
-import computability.vpvnp.BitSlotXor
-import computability.vpvnp.CompressorRecordPlacement
-import computability.vpvnp.ShrinkStateInput
+import Computability.VPVNP.CompressorRecordRefreshOldWidths
+import Computability.VPVNP.BitSlotXor
+import Computability.VPVNP.CompressorRecordPlacement
+import Computability.VPVNP.ShrinkStateInput
 
 /-!
 # Numeric addresses in the shrinking placement pass

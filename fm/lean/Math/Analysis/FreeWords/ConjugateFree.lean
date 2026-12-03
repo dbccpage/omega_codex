@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FreeWordCore
+import Analysis.FreeWords.FreeWordCore
 
 namespace OAI
 

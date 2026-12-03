@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ShearConvexity
+import Analysis.BiholderTransport.LinearAlgebra.ShearConvexity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.BinBands
-import measure_theory.falconer.fourier.BinKernel
+import MeasureTheory.Falconer.Geometry.BinBands
+import MeasureTheory.Falconer.Fourier.BinKernel
 
 namespace OAI
 

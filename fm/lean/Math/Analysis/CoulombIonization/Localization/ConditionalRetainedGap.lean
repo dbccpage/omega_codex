@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.PatchMass
-import analysis.coulomb_ionization.thomas_fermi.PatchRandomVariables
-import analysis.coulomb_ionization.field_analysis.ConditionalObservables
-import analysis.coulomb_ionization.ionization.ConditionalPatchMinimizer
-import analysis.coulomb_ionization.field_analysis.RetainedFieldIdentity
+import Analysis.CoulombIonization.RadialBounds.PatchMass
+import Analysis.CoulombIonization.ThomasFermi.PatchRandomVariables
+import Analysis.CoulombIonization.FieldAnalysis.ConditionalObservables
+import Analysis.CoulombIonization.Ionization.ConditionalPatchMinimizer
+import Analysis.CoulombIonization.FieldAnalysis.RetainedFieldIdentity
 
 namespace OAI
 

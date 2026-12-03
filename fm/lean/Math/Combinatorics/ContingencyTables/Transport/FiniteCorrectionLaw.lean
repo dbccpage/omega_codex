@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.RealKernelApproximation
-import combinatorics.contingency_tables.sampling.FirstPaperFiniteSampler
-import combinatorics.contingency_tables.sampling.FirstPaperCorrectionBudget
+import Combinatorics.ContingencyTables.Transport.RealKernelApproximation
+import Combinatorics.ContingencyTables.Sampling.FirstPaperFiniteSampler
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCorrectionBudget
 
 namespace OAI
 

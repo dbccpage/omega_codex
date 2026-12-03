@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.intrinsic.RecoveryComponents
-import algebraic_geometry.picard.poincare_bundle.OverFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.RecoveryComponents
+import AlgebraicGeometry.Picard.PoincareBundle.OverFiberComposition
 
 /-! # Square Components -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.L2Coefficient
+import Analysis.PDE.Dirichlet.L2Coefficient
 
 /-! Rectangular bounded coefficient fields on the actual L² spaces. -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.derived.ResolutionFunctor
+import AlgebraicGeometry.Comparison.Betti.Derived.ResolutionFunctor
 
 /-! # Resolution Naturality -/
 

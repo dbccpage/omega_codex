@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.WindowData
-import measure_theory.dyadic_avoidance.PreorderIndex
-import measure_theory.dyadic_avoidance.TreeSpanBridge
+import MeasureTheory.DyadicAvoidance.WindowData
+import MeasureTheory.DyadicAvoidance.PreorderIndex
+import MeasureTheory.DyadicAvoidance.TreeSpanBridge
 
 namespace OAI
 

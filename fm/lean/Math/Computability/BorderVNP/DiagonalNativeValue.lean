@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeSequence
-import computability.border_vnp.DiagonalNativeUnit
-import computability.border_vnp.TransmissionPinSlots
+import Computability.BorderVNP.DiagonalNativeSequence
+import Computability.BorderVNP.DiagonalNativeUnit
+import Computability.BorderVNP.TransmissionPinSlots
 
 /-! # The signed native evaluator on the true processor initialization
 

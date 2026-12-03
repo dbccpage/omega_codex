@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionComputedProposal
-import combinatorics.contingency_tables.counting.CompanionTraceProgram
-import combinatorics.contingency_tables.counting.CompanionRationalUpdates
+import Combinatorics.ContingencyTables.Counting.CompanionComputedProposal
+import Combinatorics.ContingencyTables.Counting.CompanionTraceProgram
+import Combinatorics.ContingencyTables.Counting.CompanionRationalUpdates
 
 namespace OAI
 

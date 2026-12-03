@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.OneFiberAugmentation
+import Geometry.SurfaceImmersion.Geometry.OneFiberAugmentation
 
 namespace OAI
 

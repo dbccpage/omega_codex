@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.PowerIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Ampleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.PowerIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Ampleness
 
 /-! # Quadratic -/
 

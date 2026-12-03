@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CoefficientSearchGeneration
-import algorithms.subexponential_sat.subexp.CoefficientSearchScan
-import algorithms.subexponential_sat.subexp.PairScoreBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearchGeneration
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearchScan
+import Algorithms.SubexponentialSAT.Subexp.PairScoreBounds
 
 namespace OAI.Algorithms
 

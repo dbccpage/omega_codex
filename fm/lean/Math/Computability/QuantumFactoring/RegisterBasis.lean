@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RegisterCircuit
+import Computability.QuantumFactoring.RegisterCircuit
 
 namespace OAI
 

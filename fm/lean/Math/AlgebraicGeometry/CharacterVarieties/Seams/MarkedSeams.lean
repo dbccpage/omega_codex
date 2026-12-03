@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.seams.PortEquations
-import algebraic_geometry.character_varieties.frames.BoundaryMarking
+import AlgebraicGeometry.CharacterVarieties.Seams.PortEquations
+import AlgebraicGeometry.CharacterVarieties.Frames.BoundaryMarking
 
 namespace OAI
 

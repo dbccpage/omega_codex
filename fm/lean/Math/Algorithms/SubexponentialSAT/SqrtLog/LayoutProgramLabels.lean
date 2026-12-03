@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingVertexLabels
-import algorithms.subexponential_sat.subexp.AssignmentLabelSerialization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingVertexLabels
+import Algorithms.SubexponentialSAT.Subexp.AssignmentLabelSerialization
 
 namespace OAI.Algorithms
 

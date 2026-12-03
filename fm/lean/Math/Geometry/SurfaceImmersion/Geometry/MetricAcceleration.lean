@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ConvexQuadraticPhase
-import geometry.surface_immersion.geometry.RealMetricDerivatives
+import Geometry.SurfaceImmersion.Atlas.ConvexQuadraticPhase
+import Geometry.SurfaceImmersion.Geometry.RealMetricDerivatives
 
 namespace OAI
 

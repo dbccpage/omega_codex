@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.AngularWordOperatorBound
-import measure_theory.falconer_completion.estimates.CasimirWords2
-import measure_theory.falconer_completion.graphs.NormalizedAngularWord2
-import measure_theory.falconer_completion.sphere.SphereLPolynomial2
+import MeasureTheory.FalconerCompletion.Angular.AngularWordOperatorBound
+import MeasureTheory.FalconerCompletion.Estimates.CasimirWords2
+import MeasureTheory.FalconerCompletion.Graphs.NormalizedAngularWord2
+import MeasureTheory.FalconerCompletion.Sphere.SphereLPolynomial2
 
 namespace OAI
 

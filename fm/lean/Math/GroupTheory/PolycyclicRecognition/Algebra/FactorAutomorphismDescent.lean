@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanMultiplication
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMultiplication
 
 namespace OAI
 

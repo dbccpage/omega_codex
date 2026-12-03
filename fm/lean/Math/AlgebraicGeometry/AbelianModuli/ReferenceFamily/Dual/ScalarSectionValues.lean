@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.Scalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Scalars
 
 /-! # Scalar Section Values -/
 

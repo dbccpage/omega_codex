@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaNonzeroHeat
-import number_theory.cubic_moment.theta.CubicThetaRowGaussBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaNonzeroHeat
+import NumberTheory.CubicMoment.Theta.CubicThetaRowGaussBounds
 
 namespace OAI
 

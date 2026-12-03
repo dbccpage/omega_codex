@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryOriginMask
-import hierarchy.DescentOrdinaryRoleControlFields
+import Hierarchy.DescentOrdinaryOriginMask
+import Hierarchy.DescentOrdinaryRoleControlFields
 
 namespace OAI
 /-! Counting the one-based origins already written by the ordinary operand pass. -/

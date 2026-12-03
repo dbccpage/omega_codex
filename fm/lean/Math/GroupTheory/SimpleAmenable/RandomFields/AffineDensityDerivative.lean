@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.MatrixInverseCalculus
+import GroupTheory.SimpleAmenable.PolygonGeometry.MatrixInverseCalculus
 
 namespace OAI
 

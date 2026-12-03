@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.TransportCorrectionMajorant
+import Probability.LogConcave.Sampling.TransportCorrectionMajorant
 
 namespace OAI
 

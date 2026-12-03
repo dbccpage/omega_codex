@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeightedGammaYoung
+import Geometry.RCD.Sobolev.WeightedGammaYoung
 
 namespace OAI
 

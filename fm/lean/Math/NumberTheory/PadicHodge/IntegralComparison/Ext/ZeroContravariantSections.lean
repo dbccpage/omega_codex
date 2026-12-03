@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ext.ContravariantModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ContravariantModuleFunctor
 import Mathlib.CategoryTheory.Linear.Yoneda
 import Mathlib.Algebra.Category.ModuleCat.Ulift
 

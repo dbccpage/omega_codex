@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ArchIntegrals
+import Combinatorics.StripMass.ArchIntegrals
 
 namespace OAI
 

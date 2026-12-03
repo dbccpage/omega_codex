@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.CutFamilyCode
-import number_theory.duke_prime_degree.geometry.TemperedCutBoundary
-import number_theory.duke_prime_degree.entropy.VaryingCutItinerary
+import NumberTheory.DukePrimeDegree.Geometry.CutFamilyCode
+import NumberTheory.DukePrimeDegree.Geometry.TemperedCutBoundary
+import NumberTheory.DukePrimeDegree.Entropy.VaryingCutItinerary
 
 namespace OAI
 

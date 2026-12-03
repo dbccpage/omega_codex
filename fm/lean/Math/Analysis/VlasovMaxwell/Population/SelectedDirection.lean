@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.SelectedRemainderPhysical
+import Analysis.VlasovMaxwell.Geometry.SelectedRemainderPhysical
 
 namespace OAI
 

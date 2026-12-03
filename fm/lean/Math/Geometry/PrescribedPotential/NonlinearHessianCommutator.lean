@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.HessianCommutator
-import geometry.prescribed_potential.SobolevDeterminant
+import Geometry.PrescribedPotential.HessianCommutator
+import Geometry.PrescribedPotential.SobolevDeterminant
 
 namespace OAI
 

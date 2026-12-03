@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.FamilyDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProjectiveFamilyDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.FamilyDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProjectiveFamilyDescent
 
 /-! # Family Descent -/
 

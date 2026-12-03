@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.FiniteRecipeControl
+import Probability.SKGap.Localization.FiniteRecipeControl
 
 namespace OAI
 

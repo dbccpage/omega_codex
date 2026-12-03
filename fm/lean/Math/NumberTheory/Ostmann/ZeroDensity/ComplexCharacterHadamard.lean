@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.CompletedCharacterConjugation
-import number_theory.ostmann.characters.CharacterSelfReflection
-import number_theory.ostmann.zero_density.ShiftedRealHadamard
+import NumberTheory.Ostmann.ZeroDensity.CompletedCharacterConjugation
+import NumberTheory.Ostmann.Characters.CharacterSelfReflection
+import NumberTheory.Ostmann.ZeroDensity.ShiftedRealHadamard
 
 namespace OAI
 

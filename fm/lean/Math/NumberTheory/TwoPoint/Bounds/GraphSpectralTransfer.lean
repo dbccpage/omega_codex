@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualCenterDegree
-import number_theory.two_point.bounds.CoordinateProjection
-import number_theory.two_point.bounds.PrimeFamilyGraph
+import NumberTheory.TwoPoint.Bounds.ActualCenterDegree
+import NumberTheory.TwoPoint.Bounds.CoordinateProjection
+import NumberTheory.TwoPoint.Bounds.PrimeFamilyGraph
 
 namespace OAI
 

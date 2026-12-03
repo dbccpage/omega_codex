@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialVelocityLocal
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVelocityLocal
 
 namespace OAI
 

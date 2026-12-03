@@ -1,4 +1,4 @@
-import analysis.disk_maximal.DirectionLaws
+import Analysis.DiskMaximal.DirectionLaws
 
 namespace OAI
 

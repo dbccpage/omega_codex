@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalEndLocalLipschitz
+import Analysis.Conductivity.Variational.PhysicalEndLocalLipschitz
 
 namespace OAI
 

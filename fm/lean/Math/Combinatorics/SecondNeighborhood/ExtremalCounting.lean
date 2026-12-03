@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.PruningDefinitions
+import Combinatorics.SecondNeighborhood.PruningDefinitions
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.Powerset
 

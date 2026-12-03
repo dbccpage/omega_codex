@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.FreshExternalCounting
-import combinatorics.balanced_ryser.probability.FreshWitnessProbability
+import Combinatorics.BalancedRyser.Candidates.FreshExternalCounting
+import Combinatorics.BalancedRyser.Probability.FreshWitnessProbability
 
 namespace OAI
 

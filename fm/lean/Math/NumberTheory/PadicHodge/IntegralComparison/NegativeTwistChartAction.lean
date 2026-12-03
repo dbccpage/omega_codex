@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.NegativeTwistFrameNormalization
-import number_theory.padic_hodge.integral_comparison.frame.MapRestriction
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistHomChart
-import algebraic_geometry.sheaf_cohomology.projective.ChartPolynomialMap
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTwistFrameNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Frame.MapRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistHomChart
+import AlgebraicGeometry.SheafCohomology.Projective.ChartPolynomialMap
 
 /-! # Negative Twist Chart Action -/
 

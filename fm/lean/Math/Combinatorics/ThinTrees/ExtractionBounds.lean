@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.ExtractionCriterion
+import Combinatorics.ThinTrees.ExtractionCriterion
 
 namespace OAI
 

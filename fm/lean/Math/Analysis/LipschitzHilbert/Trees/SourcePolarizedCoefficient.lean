@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarizationSpectrum
-import analysis.lipschitz_hilbert.trees.SourceCoefficientIntegrability
-import analysis.lipschitz_hilbert.estimates.SynthesisPolarization
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarizationSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceCoefficientIntegrability
+import Analysis.LipschitzHilbert.Estimates.SynthesisPolarization
 
 namespace OAI
 

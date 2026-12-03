@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredClipRoom
-import hierarchy.DescentDatedPhysicalObservation
+import Hierarchy.DescentRegisteredClipRoom
+import Hierarchy.DescentDatedPhysicalObservation
 
 namespace OAI
 /-! # The reached original venue in the physical matcher's incoming coordinates -/

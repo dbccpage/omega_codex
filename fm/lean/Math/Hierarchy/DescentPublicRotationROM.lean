@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorReelPrograms
+import Hierarchy.DescentExteriorReelPrograms
 
 namespace OAI
 /-! # The native exterior matrix tables for the entire public calendar -/

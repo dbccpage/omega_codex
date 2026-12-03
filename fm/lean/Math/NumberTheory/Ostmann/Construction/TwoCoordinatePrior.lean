@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.TwoVertexReindex
-import number_theory.ostmann.construction.FiniteProductPrior
+import NumberTheory.Ostmann.Tree.TwoVertexReindex
+import NumberTheory.Ostmann.Construction.FiniteProductPrior
 
 namespace OAI
 

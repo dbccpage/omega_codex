@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.GeneratingPower
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.GeneratingPower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
 
 /-! # Pointwise Generating Power -/
 

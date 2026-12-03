@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordStateTransfer
-import number_theory.totient_asymptotic.FordInitialCount
+import NumberTheory.TotientAsymptotic.FordStateTransfer
+import NumberTheory.TotientAsymptotic.FordInitialCount
 
 namespace OAI
 

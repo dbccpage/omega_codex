@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.cubical.Arguments
-import representation_theory.theta.geometric.cubical.ComparisonGauges
-import representation_theory.theta.geometric.ProductValues
+import RepresentationTheory.Theta.Geometric.Cubical.Arguments
+import RepresentationTheory.Theta.Geometric.Cubical.ComparisonGauges
+import RepresentationTheory.Theta.Geometric.ProductValues
 
 /-! # Gauge Transitions -/
 

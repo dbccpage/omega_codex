@@ -1,14 +1,14 @@
 import Mathlib
-import probability.sk_ratio.certificates.CertifiedConstants
-import probability.sk_ratio.certificates.CertifiedMomentAssembly
-import probability.sk_ratio.certificates.ScalarDataJ2K0
-import probability.sk_ratio.certificates.ScalarDataJ2K1
-import probability.sk_ratio.certificates.ScalarDataJ2K2
-import probability.sk_ratio.certificates.ScalarDataJ2K3
-import probability.sk_ratio.certificates.ScalarDataJ2K4
-import probability.sk_ratio.certificates.ScalarDataJ2K5
-import probability.sk_ratio.certificates.ScalarDataJ2K6
-import probability.sk_ratio.certificates.ScalarDataJ2K7
+import Probability.SKRatio.Certificates.CertifiedConstants
+import Probability.SKRatio.Certificates.CertifiedMomentAssembly
+import Probability.SKRatio.Certificates.ScalarDataJ2K0
+import Probability.SKRatio.Certificates.ScalarDataJ2K1
+import Probability.SKRatio.Certificates.ScalarDataJ2K2
+import Probability.SKRatio.Certificates.ScalarDataJ2K3
+import Probability.SKRatio.Certificates.ScalarDataJ2K4
+import Probability.SKRatio.Certificates.ScalarDataJ2K5
+import Probability.SKRatio.Certificates.ScalarDataJ2K6
+import Probability.SKRatio.Certificates.ScalarDataJ2K7
 
 namespace OAI
 

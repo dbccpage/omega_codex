@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.ModuleMaps
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Augmentation
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.ModuleMaps
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Augmentation
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
 
 /-! # Module Complex -/
 

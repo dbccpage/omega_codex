@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.ActiveSmoothedSource
-import number_theory.dirichlet_l.moments.CanonicalRetainedSource
-import number_theory.dirichlet_l.moments.SecondSourceCost
-import number_theory.dirichlet_l.moments.SourceRectangle
-import number_theory.dirichlet_l.moments.CommonRawScale
+import NumberTheory.DirichletL.Moments.ActiveSmoothedSource
+import NumberTheory.DirichletL.Moments.CanonicalRetainedSource
+import NumberTheory.DirichletL.Moments.SecondSourceCost
+import NumberTheory.DirichletL.Moments.SourceRectangle
+import NumberTheory.DirichletL.Moments.CommonRawScale
 
 namespace OAI
 

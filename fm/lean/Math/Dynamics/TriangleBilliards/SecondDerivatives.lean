@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.FourierEnergy
+import Dynamics.TriangleBilliards.FourierEnergy
 
 namespace OAI
 

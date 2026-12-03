@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointStatement
-import combinatorics.progressions.estimates.AllocatedChosenFunctionalCoarsening
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointStatement
+import Combinatorics.Progressions.Estimates.AllocatedChosenFunctionalCoarsening
 
 namespace OAI
 

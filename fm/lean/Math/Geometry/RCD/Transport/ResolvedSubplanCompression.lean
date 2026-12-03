@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ResolvedSubplanOptimality
+import Geometry.RCD.Transport.ResolvedSubplanOptimality
 
 namespace OAI
 

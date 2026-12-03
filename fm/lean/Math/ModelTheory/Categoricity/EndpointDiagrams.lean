@@ -1,4 +1,4 @@
-import model_theory.categoricity.Colors
+import ModelTheory.Categoricity.Colors
 
 namespace OAI
 

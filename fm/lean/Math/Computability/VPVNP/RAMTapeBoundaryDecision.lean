@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeBoundaryBits
-import computability.vpvnp.RAMValidatorBoundary
+import Computability.VPVNP.RAMTapeBoundaryBits
+import Computability.VPVNP.RAMValidatorBoundary
 
 /-!
 # Decision of the RAM boundary tape pass

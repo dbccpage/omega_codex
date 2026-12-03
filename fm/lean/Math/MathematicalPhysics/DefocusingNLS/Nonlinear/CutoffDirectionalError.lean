@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzCutoffDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzCutoffDerivative
 
 namespace OAI
 

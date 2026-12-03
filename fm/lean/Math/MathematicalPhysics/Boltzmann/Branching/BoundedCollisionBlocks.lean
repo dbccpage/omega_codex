@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.approximation.RegularizedEntropyIntegrability
-import mathematical_physics.boltzmann.branching.MediumStateCollision
-import mathematical_physics.boltzmann.branching.PerturbedFiniteBlock
-import mathematical_physics.boltzmann.collision.ScalarEntropyConvex
-import mathematical_physics.boltzmann.compactness.PhysicalEntropyProduction
-import mathematical_physics.boltzmann.jets.TorusTransport
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Approximation.RegularizedEntropyIntegrability
+import MathematicalPhysics.Boltzmann.Branching.MediumStateCollision
+import MathematicalPhysics.Boltzmann.Branching.PerturbedFiniteBlock
+import MathematicalPhysics.Boltzmann.Collision.ScalarEntropyConvex
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEntropyProduction
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.Normed.Lp.lpSpace
 
 namespace OAI

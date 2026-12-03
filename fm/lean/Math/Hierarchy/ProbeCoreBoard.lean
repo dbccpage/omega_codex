@@ -1,7 +1,7 @@
-import hierarchy.ProbeFabricBoard
-import hierarchy.ProbeFixedNeighbors
-import hierarchy.ProbeCorePayment
-import hierarchy.ProbeAdvisedCost
+import Hierarchy.ProbeFabricBoard
+import Hierarchy.ProbeFixedNeighbors
+import Hierarchy.ProbeCorePayment
+import Hierarchy.ProbeAdvisedCost
 
 namespace OAI
 /-! # The core links of the advised routing board and their initial charge -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HeightOne
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HeightOne
 
 /-! # Etale Dual Height One -/
 

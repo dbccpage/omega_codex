@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.RationalMixing
-import representation_theory.weil.adelic_splitting.CompactCharacter
-import representation_theory.weil.adelic_splitting.BaseChange
-import representation_theory.weil.adelic_splitting.UnramifiedCharacter
+import RepresentationTheory.Weil.AdelicSplitting.RationalMixing
+import RepresentationTheory.Weil.AdelicSplitting.CompactCharacter
+import RepresentationTheory.Weil.AdelicSplitting.BaseChange
+import RepresentationTheory.Weil.AdelicSplitting.UnramifiedCharacter
 
 /-! # Unramified Annihilator -/
 

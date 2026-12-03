@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.control.ControlledGrid
+import Probability.SKSupport.Control.ControlledGrid
 
 namespace OAI
 

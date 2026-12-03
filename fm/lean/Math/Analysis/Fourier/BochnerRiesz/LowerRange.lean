@@ -1,6 +1,6 @@
-import analysis.fourier.bochner_riesz.DualBound
-import analysis.fourier.bochner_riesz.InteriorUniform
-import analysis.fourier.bochner_riesz.StrictRange
+import Analysis.Fourier.BochnerRiesz.DualBound
+import Analysis.Fourier.BochnerRiesz.InteriorUniform
+import Analysis.Fourier.BochnerRiesz.StrictRange
 
 open OAI.Analysis.Fourier.Wave
 

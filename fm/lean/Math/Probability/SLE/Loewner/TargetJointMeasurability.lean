@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetPotentialMeasurability
-import probability.sle.angle.TargetDiskRadius
+import Probability.SLE.Angle.TargetPotentialMeasurability
+import Probability.SLE.Angle.TargetDiskRadius
 
 namespace OAI
 

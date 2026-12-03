@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.BilateralBeta
-import analysis.riesz_rectifiability.flatness.BlowupAffineGeometry
+import Analysis.RieszRectifiability.Flatness.BilateralBeta
+import Analysis.RieszRectifiability.Flatness.BlowupAffineGeometry
 
 namespace OAI
 

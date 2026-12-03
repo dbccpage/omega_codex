@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.AdjointPair
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothPoisson
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AdjointPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothPoisson
 
 /-! # Harmonic One Forms -/
 

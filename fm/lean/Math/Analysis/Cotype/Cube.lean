@@ -1,4 +1,4 @@
-import analysis.cotype.Model
+import Analysis.Cotype.Model
 
 namespace OAI
 

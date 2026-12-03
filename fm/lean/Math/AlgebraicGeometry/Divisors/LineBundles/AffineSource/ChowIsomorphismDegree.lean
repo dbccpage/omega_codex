@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowIsoPushforward
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowIsoPushforward
 
 /-! # Chow Isomorphism Degree -/
 

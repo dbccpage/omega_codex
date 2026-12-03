@@ -1,4 +1,4 @@
-import probability.radial_transition.PhaseGeometry
+import Probability.RadialTransition.PhaseGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PositiveSmoothingAtlas
-import geometry.surface_immersion.atlas.TensorPhaseDifferential
+import Geometry.SurfaceImmersion.Correction.PositiveSmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.TensorPhaseDifferential
 
 namespace OAI
 

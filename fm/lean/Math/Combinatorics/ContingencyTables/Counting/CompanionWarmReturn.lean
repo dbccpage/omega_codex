@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionTargetTrace
-import combinatorics.contingency_tables.transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Counting.CompanionTargetTrace
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralDuhamelActionError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDuhamelActionError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedGoodMainBudgetBasic
-import number_theory.ostmann.arithmetic.HistorySelectedGoodMainBudgetSpectator
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedGoodMainBudgetBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedGoodMainBudgetSpectator
 
 namespace OAI
 

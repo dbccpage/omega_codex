@@ -1,8 +1,8 @@
-import computability.logspace.AffineSampling
-import computability.logspace.ConfigurationGraph
-import computability.logspace.DyadicArithmetic
-import computability.logspace.ProbabilityDecision
-import computability.logspace.RecursivePrograms
+import Computability.Logspace.AffineSampling
+import Computability.Logspace.ConfigurationGraph
+import Computability.Logspace.DyadicArithmetic
+import Computability.Logspace.ProbabilityDecision
+import Computability.Logspace.RecursivePrograms
 import Mathlib.NumberTheory.Bertrand
 
 namespace OAI

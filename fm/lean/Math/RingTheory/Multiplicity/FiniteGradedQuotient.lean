@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.GradedLinearNormalization
+import RingTheory.Multiplicity.GradedLinearNormalization
 
 namespace OAI
 

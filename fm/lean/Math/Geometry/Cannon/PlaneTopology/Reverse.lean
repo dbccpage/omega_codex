@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.plane_topology.Lift
-import geometry.cannon.plane_topology.FiniteSupport
-import geometry.cannon.plane_topology.TameGraphFlatChart
-import geometry.cannon.planar_graphs.ClosureRegionInside
+import Geometry.Cannon.PlaneTopology.Lift
+import Geometry.Cannon.PlaneTopology.FiniteSupport
+import Geometry.Cannon.PlaneTopology.TameGraphFlatChart
+import Geometry.Cannon.PlanarGraphs.ClosureRegionInside
 
 namespace OAI
 

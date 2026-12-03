@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.CechPushforward
-import number_theory.padic_hodge.integral_comparison.ordered_cech.ReindexSingle
-import number_theory.padic_hodge.integral_comparison.principal.MappedSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CechPushforward
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.ReindexSingle
+import NumberTheory.PadicHodge.IntegralComparison.Principal.MappedSingleCoordinates
 
 /-! # Cech Pushforward Single -/
 

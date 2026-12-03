@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.BoundedDegreeMonomials
+import Geometry.SmoothYau.Smoothness.BoundedDegreeMonomials
 
 namespace OAI
 

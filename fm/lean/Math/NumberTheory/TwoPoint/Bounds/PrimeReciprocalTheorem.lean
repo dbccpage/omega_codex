@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MertensScale
+import NumberTheory.TwoPoint.Bounds.MertensScale
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
 
 namespace OAI

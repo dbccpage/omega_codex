@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralLogGaugeCoefficients
-import mathematical_physics.defocusing_nls.profile.RadialMatchedMultiplierLimit
-import mathematical_physics.defocusing_nls.profile.RadialMassDivergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLogGaugeCoefficients
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedMultiplierLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMassDivergence
 
 namespace OAI
 

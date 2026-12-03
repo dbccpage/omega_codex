@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakFieldNorm
-import analysis.kadison_kastler.WeakOperatorCoefficients
+import Analysis.KadisonKastler.WeakFieldNorm
+import Analysis.KadisonKastler.WeakOperatorCoefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.WeightedInner
-import analysis.coulomb_radii.localization.DeletionEnvelope
+import Analysis.CoulombRadii.FieldAnalysis.WeightedInner
+import Analysis.CoulombRadii.Localization.DeletionEnvelope
 
 namespace OAI
 

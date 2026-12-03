@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarEconomicBoot
+import Hierarchy.ProtocolRAMCalendarEconomicBoot
 
 namespace OAI
 /-! # The actual lower subdivision and catalogue input coexists with every upper economic page -/

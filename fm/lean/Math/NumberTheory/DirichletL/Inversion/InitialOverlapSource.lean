@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialOverlapInputFourier
-import number_theory.dirichlet_l.inversion.InitialOverlapFresh
+import NumberTheory.DirichletL.Inversion.InitialOverlapInputFourier
+import NumberTheory.DirichletL.Inversion.InitialOverlapFresh
 
 namespace OAI
 

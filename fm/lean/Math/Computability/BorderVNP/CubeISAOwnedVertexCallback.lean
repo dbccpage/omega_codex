@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedVertexEmit
+import Computability.BorderVNP.CubeISAOwnedVertexEmit
 
 /-! # Restoring static selector widths inside the owned packet scan
 

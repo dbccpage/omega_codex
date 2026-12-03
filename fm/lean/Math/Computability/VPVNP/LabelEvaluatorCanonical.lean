@@ -1,5 +1,5 @@
-import computability.vpvnp.LabelEvaluatorIndexedPins
-import computability.vpvnp.MacaulaySliceBasis
+import Computability.VPVNP.LabelEvaluatorIndexedPins
+import Computability.VPVNP.MacaulaySliceBasis
 
 /-!
 # The graded monomial basis of the label evaluator

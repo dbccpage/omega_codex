@@ -1,4 +1,4 @@
-import analysis.littlewood.ProductProbability
+import Analysis.Littlewood.ProductProbability
 
 namespace OAI
 

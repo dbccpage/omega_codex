@@ -1,7 +1,7 @@
-import category_theory.thomason.simplicial.FinitePosetUnitReduction
-import category_theory.thomason.simplicial.TruncatedLocalPresentability
-import category_theory.thomason.strict.OrientalFiniteCells
-import category_theory.thomason.transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Simplicial.FinitePosetUnitReduction
+import CategoryTheory.Thomason.Simplicial.TruncatedLocalPresentability
+import CategoryTheory.Thomason.Strict.OrientalFiniteCells
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.Congruence
+import Combinatorics.EuclideanRamsey.Congruence
 
 namespace OAI
 

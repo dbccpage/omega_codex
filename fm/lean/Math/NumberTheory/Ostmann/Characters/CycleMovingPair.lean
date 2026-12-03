@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CycleQuartets
+import NumberTheory.Ostmann.Characters.CycleQuartets
 
 namespace OAI
 

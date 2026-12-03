@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LiteralRegularity
-import probability.sk_gap.terminal.TerminalRates
+import Probability.SKGap.Localization.LiteralRegularity
+import Probability.SKGap.Terminal.TerminalRates
 
 namespace OAI
 

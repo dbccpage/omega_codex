@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoutingPlaced
-import computability.border_vnp.PackedRoutingIncidence
-import computability.border_vnp.PackedRoutingTeamAgreement
+import Computability.BorderVNP.PackedRoutingPlaced
+import Computability.BorderVNP.PackedRoutingIncidence
+import Computability.BorderVNP.PackedRoutingTeamAgreement
 
 /-! # Native delivery rows determined by the sewn history before any team runs -/
 

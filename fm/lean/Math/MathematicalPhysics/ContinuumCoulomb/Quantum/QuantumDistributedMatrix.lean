@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedWitness
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalDecomposition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedWitness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalDecomposition
 
 namespace OAI
 

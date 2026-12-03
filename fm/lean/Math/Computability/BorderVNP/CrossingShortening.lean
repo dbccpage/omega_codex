@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingParallel
-import computability.border_vnp.CrossingSelector
-import computability.border_vnp.CrossingSpan
+import Computability.BorderVNP.CrossingParallel
+import Computability.BorderVNP.CrossingSelector
+import Computability.BorderVNP.CrossingSpan
 
 /-!
 # Turning a border identity into an exact network identity

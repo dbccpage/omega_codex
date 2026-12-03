@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMProgram
 
 namespace OAI
 /-! # The two memory banks of a local RAM trace

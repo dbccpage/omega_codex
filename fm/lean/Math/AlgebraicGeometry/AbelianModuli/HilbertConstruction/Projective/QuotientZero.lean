@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedProjectiveIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedProjectiveIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChange
 
 /-! # Quotient Zero -/
 

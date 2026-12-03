@@ -1,6 +1,6 @@
-import hierarchy.ChainABP
-import hierarchy.GraphFamilyBounds
-import hierarchy.PathContractionDP
+import Hierarchy.ChainABP
+import Hierarchy.GraphFamilyBounds
+import Hierarchy.PathContractionDP
 
 namespace OAI
 /-! # Polynomial-size branching programs for path contractions -/

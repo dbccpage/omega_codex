@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.surfaces.QuadricAnnulusDomain
-import geometry.ball_packing.forms.ManifoldMapDifferential
+import Geometry.BallPacking.Surfaces.QuadricAnnulusDomain
+import Geometry.BallPacking.Forms.ManifoldMapDifferential
 
 namespace OAI
 

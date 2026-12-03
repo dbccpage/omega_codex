@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.AdelicClosure
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.StrongApproximation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.AdelicClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.StrongApproximation
 
 /-! # Positive Closure -/
 

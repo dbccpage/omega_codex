@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TupleSuffix
-import number_theory.totient_asymptotic.FordKernel
+import NumberTheory.TotientAsymptotic.TupleSuffix
+import NumberTheory.TotientAsymptotic.FordKernel
 
 namespace OAI
 

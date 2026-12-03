@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitBernoulli
-import number_theory.two_point.bounds.PrimeRowSecondMoment
+import NumberTheory.TwoPoint.Circuits.CircuitBernoulli
+import NumberTheory.TwoPoint.Bounds.PrimeRowSecondMoment
 
 namespace OAI
 

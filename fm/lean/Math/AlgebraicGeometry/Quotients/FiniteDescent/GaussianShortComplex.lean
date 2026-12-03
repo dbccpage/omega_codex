@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GaussianContraction
+import AlgebraicGeometry.Quotients.FiniteDescent.GaussianContraction
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.Preadditive
 

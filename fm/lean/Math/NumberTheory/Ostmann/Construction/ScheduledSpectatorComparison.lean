@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledTreeBulkCoordinates
-import number_theory.ostmann.construction.TransferConjugations
-import number_theory.ostmann.construction.NormalizedSpectatorComparison
+import NumberTheory.Ostmann.Construction.ScheduledTreeBulkCoordinates
+import NumberTheory.Ostmann.Construction.TransferConjugations
+import NumberTheory.Ostmann.Construction.NormalizedSpectatorComparison
 
 namespace OAI
 

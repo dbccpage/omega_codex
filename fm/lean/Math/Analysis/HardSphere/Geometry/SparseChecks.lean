@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.PairedChecks
-import analysis.hard_sphere.allocation.Allocation
+import Analysis.HardSphere.Conditioning.PairedChecks
+import Analysis.HardSphere.Allocation.Allocation
 
 namespace OAI
 

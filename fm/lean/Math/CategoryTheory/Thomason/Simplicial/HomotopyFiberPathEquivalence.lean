@@ -1,7 +1,7 @@
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.SingularKanComplex
-import category_theory.thomason.simplicial.SingularPathSpaceAdjunction
-import category_theory.thomason.simplicial.SubdivisionFaceImages
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.SingularKanComplex
+import CategoryTheory.Thomason.Simplicial.SingularPathSpaceAdjunction
+import CategoryTheory.Thomason.Simplicial.SubdivisionFaceImages
 
 namespace OAI
 

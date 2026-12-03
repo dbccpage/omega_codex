@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.RawTiledTables
+import LinearAlgebra.SpectralBooks.RawTiledTables
 
 namespace OAI
 /-! # Ordinary contractions of specified named-site matrices -/

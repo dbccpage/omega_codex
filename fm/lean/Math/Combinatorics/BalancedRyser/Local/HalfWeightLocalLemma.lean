@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.MeasureLocalLemma
-import combinatorics.balanced_ryser.probability.PatternMomentsLemmas
+import Combinatorics.BalancedRyser.Local.MeasureLocalLemma
+import Combinatorics.BalancedRyser.Probability.PatternMomentsLemmas
 
 namespace OAI
 

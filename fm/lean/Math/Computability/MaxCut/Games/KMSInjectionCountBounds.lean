@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSFourthMomentZoomInvariant
+import Computability.MaxCut.Games.KMSFourthMomentZoomInvariant
 
 namespace OAI
 

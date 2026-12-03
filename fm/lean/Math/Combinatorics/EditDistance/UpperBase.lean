@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.WindowRecursion
+import Combinatorics.EditDistance.WindowRecursion
 
 namespace OAI
 

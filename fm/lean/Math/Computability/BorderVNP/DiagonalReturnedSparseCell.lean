@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPhysicalSparseReportRead
+import Computability.BorderVNP.DiagonalPhysicalSparseReportRead
 
 /-! # Sparse cell launch from the actual returned weighted-use report -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularFiniteLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularFiniteLimit
 
 namespace OAI
 

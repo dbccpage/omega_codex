@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPinnedIssuedReportFrame
-import computability.border_vnp.DiagonalEmittedReportFrame
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.DiagonalSignedSparseVisit
+import Computability.BorderVNP.DiagonalPinnedIssuedReportFrame
+import Computability.BorderVNP.DiagonalEmittedReportFrame
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalSignedSparseVisit
 
 /-! # The fragment emitter on the original joint return's report memory -/
 

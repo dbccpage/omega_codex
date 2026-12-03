@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedNativeBoards
-import hierarchy.ProbeFixedTerminalCash
-import hierarchy.ProbeFailedCoordinates
-import hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProbeFixedNativeBoards
+import Hierarchy.ProbeFixedTerminalCash
+import Hierarchy.ProbeFailedCoordinates
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
 
 namespace OAI
 /-! # Word-address reads supplying the stock endpoints of each actual failed trial -/

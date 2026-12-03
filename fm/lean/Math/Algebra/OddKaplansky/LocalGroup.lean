@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.GraphEdges
+import Algebra.OddKaplansky.GraphEdges
 
 namespace OAI
 

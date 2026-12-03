@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.Positive
-import analysis.laughlin.operators.ComplexCompression
+import Analysis.Laughlin.Operators.ComplexCompression
 
 namespace OAI
 

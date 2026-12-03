@@ -1,11 +1,11 @@
-import hierarchy.ProbeStripDirectoryCore
-import hierarchy.ProbeStripPortDestination
-import hierarchy.ProbeStripMenuDebitFields
-import hierarchy.ProbeStripMenuLookup
-import hierarchy.ProtocolRAMNativeOccurrenceFormat
-import hierarchy.ProtocolRAMNativeGlobalTests
-import hierarchy.ProtocolRAMStripFailureWords
-import hierarchy.TaggedWireShelf
+import Hierarchy.ProbeStripDirectoryCore
+import Hierarchy.ProbeStripPortDestination
+import Hierarchy.ProbeStripMenuDebitFields
+import Hierarchy.ProbeStripMenuLookup
+import Hierarchy.ProtocolRAMNativeOccurrenceFormat
+import Hierarchy.ProtocolRAMNativeGlobalTests
+import Hierarchy.ProtocolRAMStripFailureWords
+import Hierarchy.TaggedWireShelf
 
 namespace OAI
 /-! # The original native finite-menu repair, stock sources and signed strip board -/

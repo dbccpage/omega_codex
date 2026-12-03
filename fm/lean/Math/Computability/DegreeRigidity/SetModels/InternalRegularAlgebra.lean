@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalRegularOperations
+import Computability.DegreeRigidity.SetModels.InternalRegularOperations
 
 namespace OAI
 

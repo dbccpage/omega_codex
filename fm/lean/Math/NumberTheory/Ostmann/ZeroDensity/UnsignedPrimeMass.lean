@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.VonMangoldtPole
-import number_theory.ostmann.zero_density.RealPrimeSeries
+import NumberTheory.Ostmann.ZeroDensity.VonMangoldtPole
+import NumberTheory.Ostmann.ZeroDensity.RealPrimeSeries
 
 namespace OAI
 

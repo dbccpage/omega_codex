@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.InteriorBounds
+import Geometry.Riemannian.HarmonicCore.InteriorBounds
 
 namespace OAI
 

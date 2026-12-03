@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeReportFiber
-import computability.border_vnp.RoutingISASignedPrepReportDirectory
-import computability.border_vnp.FiniteEvaluatorOwnedControlReturns
-import computability.border_vnp.PackedFinalAssignedReport
+import Computability.BorderVNP.DiagonalNativeReportFiber
+import Computability.BorderVNP.RoutingISASignedPrepReportDirectory
+import Computability.BorderVNP.FiniteEvaluatorOwnedControlReturns
+import Computability.BorderVNP.PackedFinalAssignedReport
 
 /-! # Preparing actual signed report guesses after a returning owned-control program
 

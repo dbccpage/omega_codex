@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HuxleyPhase
+import NumberTheory.CubicMoment.Estimates.HuxleyPhase
 import Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.sle.geometry.MarkedWindowRoutes
-import probability.sle.geometry.FiniteExitArcAt
+import Probability.SLE.Geometry.MarkedWindowRoutes
+import Probability.SLE.Geometry.FiniteExitArcAt
 
 namespace OAI
 

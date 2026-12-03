@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.TripleTimePairing
-import geometry.weak_hessian.local_bounds.GammaRepresentativePairing
+import Geometry.WeakHessian.LocalBounds.TripleTimePairing
+import Geometry.WeakHessian.LocalBounds.GammaRepresentativePairing
 
 namespace OAI
 

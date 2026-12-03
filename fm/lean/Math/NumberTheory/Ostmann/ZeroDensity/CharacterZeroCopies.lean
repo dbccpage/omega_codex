@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterEnumerationCount
+import NumberTheory.Ostmann.Characters.CharacterEnumerationCount
 
 namespace OAI
 

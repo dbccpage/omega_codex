@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.integral.Model
+import LinearAlgebra.MatrixExponent.Integral.Model
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 import Mathlib.LinearAlgebra.Vandermonde

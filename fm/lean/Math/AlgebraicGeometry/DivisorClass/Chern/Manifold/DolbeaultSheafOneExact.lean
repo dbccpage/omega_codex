@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PureManifoldDolbeaultSheaf
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultPoincare
-import algebraic_geometry.divisor_class.chern.abelian.SheafLocalExact
+import AlgebraicGeometry.DivisorClass.Chern.PureManifoldDolbeaultSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultPoincare
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SheafLocalExact
 
 /-! # Dolbeault Sheaf One Exact -/
 

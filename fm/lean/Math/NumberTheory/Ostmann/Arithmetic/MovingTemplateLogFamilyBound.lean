@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateLogFamilyPatterns
-import number_theory.ostmann.arithmetic.MovingWeightedMatchedHistories
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogFamilyPatterns
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedMatchedHistories
 
 namespace OAI
 

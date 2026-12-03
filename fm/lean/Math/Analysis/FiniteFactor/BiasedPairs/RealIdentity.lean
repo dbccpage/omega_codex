@@ -1,4 +1,4 @@
-import analysis.finite_factor.biased_pairs.CommonConull
+import Analysis.FiniteFactor.BiasedPairs.CommonConull
 
 namespace OAI
 

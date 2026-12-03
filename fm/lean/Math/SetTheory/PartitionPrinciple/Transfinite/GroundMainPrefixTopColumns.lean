@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitChronologyCore
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitChronologyCore
 
 namespace OAI
 

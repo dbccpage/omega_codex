@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.branching.TransportCutoff
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.compactness.PhysicalCharacteristic
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Branching.TransportCutoff
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalCharacteristic
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

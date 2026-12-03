@@ -1,5 +1,5 @@
-import hierarchy.DescentStageReindex
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentStageReindex
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # Whole histories expressed in their physically numbered old graph -/

@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredOperandReshape
-import hierarchy.DescentOrdinaryOriginMask
-import hierarchy.DescentOrdinaryFinalLaw
-import hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentRegisteredOperandReshape
+import Hierarchy.DescentOrdinaryOriginMask
+import Hierarchy.DescentOrdinaryFinalLaw
+import Hierarchy.DescentRetainedRangeDigits
 
 namespace OAI
 /-! # Actual ordinary compaction keeps the original range on the same marked candidate -/

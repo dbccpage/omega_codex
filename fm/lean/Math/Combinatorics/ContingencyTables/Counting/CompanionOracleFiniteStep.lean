@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.counting.CompanionOracleKernel
-import combinatorics.contingency_tables.dense.DenseAxisBits
-import combinatorics.contingency_tables.transport.DyadicAcceptance
-import combinatorics.contingency_tables.transport.FiniteMetropolis
-import combinatorics.contingency_tables.machines.FiniteWordWalk
+import Combinatorics.ContingencyTables.Counting.CompanionOracleKernel
+import Combinatorics.ContingencyTables.Dense.DenseAxisBits
+import Combinatorics.ContingencyTables.Transport.DyadicAcceptance
+import Combinatorics.ContingencyTables.Transport.FiniteMetropolis
+import Combinatorics.ContingencyTables.Machines.FiniteWordWalk
 
 namespace OAI
 

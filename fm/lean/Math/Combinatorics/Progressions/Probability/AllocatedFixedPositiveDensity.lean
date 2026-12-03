@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedFixedKernelCover
-import combinatorics.progressions.linear.FixedKernelEuclideanDensity
+import Combinatorics.Progressions.Linear.AllocatedFixedKernelCover
+import Combinatorics.Progressions.Linear.FixedKernelEuclideanDensity
 
 namespace OAI
 

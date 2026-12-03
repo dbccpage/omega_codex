@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ParallelGood
-import measure_theory.falconer.angular.AngularTubeMean
+import MeasureTheory.Falconer.Estimates.ParallelGood
+import MeasureTheory.Falconer.Angular.AngularTubeMean
 
 namespace OAI
 

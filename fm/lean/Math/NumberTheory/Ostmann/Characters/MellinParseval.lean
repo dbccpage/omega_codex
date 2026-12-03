@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import Mathlib.Analysis.Complex.Polynomial.Basic
-import number_theory.ostmann.characters.Mellin
+import NumberTheory.Ostmann.Characters.Mellin
 
 namespace OAI
 

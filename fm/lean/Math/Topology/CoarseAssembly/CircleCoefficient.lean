@@ -1,5 +1,5 @@
-import topology.coarse_assembly.NegativeCircleCycle
-import topology.coarse_assembly.CircleInputReduction
+import Topology.CoarseAssembly.NegativeCircleCycle
+import Topology.CoarseAssembly.CircleInputReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.ExternalTranslation
+import SetTheory.PartitionPrinciple.Geometry.ExternalTranslation
 
 namespace OAI
 

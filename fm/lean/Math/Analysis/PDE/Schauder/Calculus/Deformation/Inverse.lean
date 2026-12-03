@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.deformation.Differential
-import analysis.pde.dirichlet.C2HolderPeriodicDerivative
+import Analysis.PDE.Schauder.Calculus.Deformation.Differential
+import Analysis.PDE.Dirichlet.C2HolderPeriodicDerivative
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise

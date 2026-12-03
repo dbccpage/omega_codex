@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.EmpiricalPower
+import Probability.SKValue.GroundState.EmpiricalPower
 
 namespace OAI
 

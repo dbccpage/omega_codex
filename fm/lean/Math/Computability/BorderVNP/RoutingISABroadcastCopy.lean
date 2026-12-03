@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISABroadcastRead
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISABroadcastRead
+import Computability.BorderVNP.RoutingISATableState
 
 /-!
 # Exact memory image after copying the reference prefix

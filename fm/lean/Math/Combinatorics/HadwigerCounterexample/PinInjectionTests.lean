@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PhaseParameters
+import Combinatorics.HadwigerCounterexample.PhaseParameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMixedWordRAM
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentResetMixedWordRAM
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # The fixed shared six-page initializer and original mixed parent-word tariff -/

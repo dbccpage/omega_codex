@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SubdivisionGeometry
-import probability.unimodular_percolation.subdivision.Operator
+import Probability.BenjaminiSchramm.SubdivisionGeometry
+import Probability.UnimodularPercolation.Subdivision.Operator
 
 namespace OAI
 

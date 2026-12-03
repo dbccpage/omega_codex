@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.OpenRealizationFrames
-import algebraic_geometry.comparison.betti.affine.OpenChartRestriction
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenRealizationFrames
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenChartRestriction
 
 /-! # Scheme Holomorphic Local Bases -/
 

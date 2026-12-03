@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityExtraReplicas
-import probability.ising_perceptron.RetainedDisplacement
+import Probability.InvariantIsing.Cavity.CavityExtraReplicas
+import Probability.IsingPerceptron.RetainedDisplacement
 
 namespace OAI
 

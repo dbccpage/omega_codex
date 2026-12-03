@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.FiniteVitali
+import Analysis.TriangularHilbert.FiniteVitali
 
 namespace OAI
 

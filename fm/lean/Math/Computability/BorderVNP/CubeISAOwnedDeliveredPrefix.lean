@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedDeliveredView
-import computability.border_vnp.CubeISAOwnedRawPacketStage
+import Computability.BorderVNP.CubeISAOwnedDeliveredView
+import Computability.BorderVNP.CubeISAOwnedRawPacketStage
 
 /-! # The raw prefix observed at an actual unvalidated receiver view -/
 

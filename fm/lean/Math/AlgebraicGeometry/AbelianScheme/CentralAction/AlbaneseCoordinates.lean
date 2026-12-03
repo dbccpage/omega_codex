@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.Interface
-import algebraic_geometry.pel_moduli.integral_model.group.PointsBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.Subgroup
+import AlgebraicGeometry.AbelianScheme.CentralAction.Interface
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.PointsBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.Subgroup
 
 /-! # Albanese Coordinates -/
 

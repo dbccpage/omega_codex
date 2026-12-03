@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.CenteredSphereMetricLemmas
-import geometry.nodal_sets.charts.LocalMetricJets
-import geometry.nodal_sets.charts.RoundChartConnection
-import geometry.nodal_sets.elliptic.SeedLogConcreteJets
+import Geometry.NodalSets.Charts.CenteredSphereMetricLemmas
+import Geometry.NodalSets.Charts.LocalMetricJets
+import Geometry.NodalSets.Charts.RoundChartConnection
+import Geometry.NodalSets.Elliptic.SeedLogConcreteJets
 
 namespace OAI
 

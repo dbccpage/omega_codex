@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CircleStaircaseGradient
-import analysis.circle_domains.rigidity.MaskedCircleMetric
+import Analysis.CircleDomains.Sobolev.CircleStaircaseGradient
+import Analysis.CircleDomains.Rigidity.MaskedCircleMetric
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorOnlineWorkerSegment
+import Computability.VPVNP.CompressorOnlineWorkerSegment
 
 /-! # The directory frame of a complete ordinal worker stream
 

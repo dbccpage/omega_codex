@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.AffineLocalKilling
-import algebraic_geometry.sheaf_cohomology.DimensionShift
+import AlgebraicGeometry.SheafCohomology.AffineLocalKilling
+import AlgebraicGeometry.SheafCohomology.DimensionShift
 
 /-! # Affine One -/
 

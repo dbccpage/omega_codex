@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.MatrixFunctional
-import analysis.pde.schauder.calculus.schauder.PerturbationInverse
-import analysis.pde.schauder.calculus.schauder.MatrixMaximum
+import Analysis.PDE.Schauder.Calculus.Schauder.MatrixFunctional
+import Analysis.PDE.Schauder.Calculus.Schauder.PerturbationInverse
+import Analysis.PDE.Schauder.Calculus.Schauder.MatrixMaximum
 
 /-! Matrix-coefficient solvability and C²→C²,α regularity without a prior Hölder-Hessian premise. -/
 

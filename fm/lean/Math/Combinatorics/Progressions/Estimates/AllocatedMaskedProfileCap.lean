@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedSiteEnvelopeKernel
-import combinatorics.progressions.probability.AllocatedLongIntegralMass
+import Combinatorics.Progressions.Linear.AllocatedSiteEnvelopeKernel
+import Combinatorics.Progressions.Probability.AllocatedLongIntegralMass
 
 namespace OAI
 

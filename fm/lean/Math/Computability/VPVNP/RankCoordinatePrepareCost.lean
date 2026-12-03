@@ -1,4 +1,4 @@
-import computability.vpvnp.RankCoordinatePreparePorts
+import Computability.VPVNP.RankCoordinatePreparePorts
 
 /-! # Clock and peak height of the live two-root preparation -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeDeck
+import Computability.BorderVNP.FiniteEvaluatorCubeDeck
 
 /-! # Physical memory words needed by the field cube lookup
 

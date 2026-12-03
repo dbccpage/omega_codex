@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.StageComparisonCharges
+import Combinatorics.EditApproximation.Refinement.StageComparisonCharges
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiDualScore
+import Geometry.RCD.Transport.RenyiDualScore
 
 namespace OAI
 

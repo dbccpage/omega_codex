@@ -1,4 +1,4 @@
-import hierarchy.TaggedSortLiftStage
+import Hierarchy.TaggedSortLiftStage
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetHeaderGeometry
-import hierarchy.DescentIssuedTerminalId
-import hierarchy.DescentInstalledRotorHeader
+import Hierarchy.DescentResetHeaderGeometry
+import Hierarchy.DescentIssuedTerminalId
+import Hierarchy.DescentInstalledRotorHeader
 
 namespace OAI
 /-! # Sparse headers of the non-private wires on the true reset shelf -/

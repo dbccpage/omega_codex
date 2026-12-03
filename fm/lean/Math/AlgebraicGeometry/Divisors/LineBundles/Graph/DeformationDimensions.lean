@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.PuncturedClass
-import algebraic_geometry.divisors.line_bundles.graph.SpecialFiberSection
+import AlgebraicGeometry.Divisors.LineBundles.Graph.PuncturedClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecialFiberSection
 
 /-! # Deformation Dimensions -/
 

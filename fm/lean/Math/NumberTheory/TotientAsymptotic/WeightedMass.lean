@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.WeightedPrimeCount
-import number_theory.totient_asymptotic.PrefixWeight
-import number_theory.totient_asymptotic.TupleCoefficient
+import NumberTheory.TotientAsymptotic.WeightedPrimeCount
+import NumberTheory.TotientAsymptotic.PrefixWeight
+import NumberTheory.TotientAsymptotic.TupleCoefficient
 
 namespace OAI
 

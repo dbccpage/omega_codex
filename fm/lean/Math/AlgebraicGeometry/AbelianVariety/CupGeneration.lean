@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.CupRange
-import algebraic_geometry.abelian_variety.DoublingDifference
-import algebraic_geometry.abelian_variety.ProductSpanning
+import AlgebraicGeometry.AbelianVariety.CupRange
+import AlgebraicGeometry.AbelianVariety.DoublingDifference
+import AlgebraicGeometry.AbelianVariety.ProductSpanning
 
 /-! # Cup Generation -/
 

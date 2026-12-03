@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.LocalQuotients
+import SetTheory.PartitionConsistency.Models.LocalQuotients
 
 namespace OAI
 

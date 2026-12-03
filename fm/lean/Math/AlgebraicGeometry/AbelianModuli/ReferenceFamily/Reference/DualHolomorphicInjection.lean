@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.LiftedGaugeTranslation
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.LiftedGaugeTranslation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationRigidity
 
 /-! # Dual Holomorphic Injection -/
 

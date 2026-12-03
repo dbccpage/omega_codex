@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.EnergyCutoff
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffPairLocality
-import algebraic_geometry.divisor_class.chern.holomorphic.WeakLaplacian
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.EnergyCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffPairLocality
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.WeakLaplacian
 
 /-! # Energy Cutoff Laplacian -/
 

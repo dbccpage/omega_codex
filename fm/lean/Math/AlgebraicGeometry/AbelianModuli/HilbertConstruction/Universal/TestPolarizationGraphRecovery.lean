@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.PolarizedDualFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.PolarizationGraphPowerRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosureFieldPullbackEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.PolarizedDualFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.PolarizationGraphPowerRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosureFieldPullbackEquality
 
 /-! # Test Polarization Graph Recovery -/
 

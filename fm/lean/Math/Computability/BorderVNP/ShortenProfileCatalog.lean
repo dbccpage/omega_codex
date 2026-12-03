@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenRelativeEndpoints
-import computability.border_vnp.ShortenCombiningConcentration
+import Computability.BorderVNP.ShortenRelativeEndpoints
+import Computability.BorderVNP.ShortenCombiningConcentration
 
 /-!
 # Catalogs for the output of an arbitrary actual combining step

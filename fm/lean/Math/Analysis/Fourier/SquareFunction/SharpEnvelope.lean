@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.EuclideanSharp
-import analysis.fourier.square_function.EuclideanMaximal
+import Analysis.Fourier.SquareFunction.EuclideanSharp
+import Analysis.Fourier.SquareFunction.EuclideanMaximal
 
 open OAI.Analysis.Fourier.Wave
 

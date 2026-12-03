@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.HeightCuts
-import probability.critical_percolation.product_measure.ClosedCutProbability
+import Probability.CriticalPercolation.Criticality.HeightCuts
+import Probability.CriticalPercolation.ProductMeasure.ClosedCutProbability
 
 namespace OAI
 

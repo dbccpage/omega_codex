@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.OriginalSlotSupport
-import number_theory.dirichlet_l.reflection.OriginalTransport
+import NumberTheory.DirichletL.Reflection.OriginalSlotSupport
+import NumberTheory.DirichletL.Reflection.OriginalTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.RealInverses
+import Analysis.PathSelection.RealInverses
 
 namespace OAI
 

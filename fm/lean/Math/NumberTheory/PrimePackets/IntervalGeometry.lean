@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.LocalEuler
+import NumberTheory.PrimePackets.LocalEuler
 
 namespace OAI
 

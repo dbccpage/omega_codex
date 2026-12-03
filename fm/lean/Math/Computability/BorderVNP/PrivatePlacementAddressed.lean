@@ -1,6 +1,6 @@
-import computability.border_vnp.PrivatePlacementBank
-import computability.border_vnp.PrivatePlacementProof
-import computability.border_vnp.PackedDirectoryEval
+import Computability.BorderVNP.PrivatePlacementBank
+import Computability.BorderVNP.PrivatePlacementProof
+import Computability.BorderVNP.PackedDirectoryEval
 
 /-! # The populated native frame supplies the separated cell-bank placement -/
 

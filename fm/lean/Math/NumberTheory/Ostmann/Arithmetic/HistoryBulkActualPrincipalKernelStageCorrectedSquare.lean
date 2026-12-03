@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedAmplitude
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferenceSplice
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferenceSplice
 
 namespace OAI
 

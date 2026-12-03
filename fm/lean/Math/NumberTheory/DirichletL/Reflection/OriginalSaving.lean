@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SurvivingGate
-import number_theory.dirichlet_l.reflection.OptionalWidth
+import NumberTheory.DirichletL.Reflection.SurvivingGate
+import NumberTheory.DirichletL.Reflection.OptionalWidth
 
 namespace OAI
 

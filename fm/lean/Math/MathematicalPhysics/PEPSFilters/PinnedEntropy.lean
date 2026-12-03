@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.Phases
-import mathematical_physics.peps_filters.Interpolation
+import MathematicalPhysics.PEPSFilters.Phases
+import MathematicalPhysics.PEPSFilters.Interpolation
 
 namespace OAI
 

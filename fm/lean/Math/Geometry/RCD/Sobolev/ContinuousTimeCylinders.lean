@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.GoodTimeExtension
+import Geometry.RCD.Sobolev.GoodTimeExtension
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 namespace OAI

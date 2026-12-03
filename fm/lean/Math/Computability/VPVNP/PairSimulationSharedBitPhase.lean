@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationFinalBitScan
-import computability.vpvnp.PairSimulationTerminalBlocks
-import computability.vpvnp.PairSimulationTerminalProgram
-import computability.vpvnp.PairSimulationTerminalPhaseBuild
+import Computability.VPVNP.PairSimulationFinalBitScan
+import Computability.VPVNP.PairSimulationTerminalBlocks
+import Computability.VPVNP.PairSimulationTerminalProgram
+import Computability.VPVNP.PairSimulationTerminalPhaseBuild
 
 /-!
 # The completed shared-bit phase of the terminal machine

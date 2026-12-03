@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.cook_levin.ClashMachine
+import Computability.BinPacking.CookLevin.ClashMachine
 
 namespace OAI
 

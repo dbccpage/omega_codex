@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SmoothCompositionScale
+import MeasureTheory.Falconer.Estimates.SmoothCompositionScale
 
 namespace OAI
 

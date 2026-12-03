@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPeerCandidates
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetPeerCandidates
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Raw stem-neighbor evidence in the relative old-self socket -/

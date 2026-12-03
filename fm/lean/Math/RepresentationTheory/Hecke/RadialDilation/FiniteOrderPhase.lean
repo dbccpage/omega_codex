@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.hecke.radial_dilation.SimultaneousFinitePhase
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.SimultaneousFinitePhase
 
 /-! # Finite Order Phase -/
 

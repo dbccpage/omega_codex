@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernLuAlgebra
-import geometry.prescribed_ricci.ChernLuDifferential
-import geometry.prescribed_ricci.CurvatureCompactBounds
-import geometry.prescribed_ricci.KaehlerLogTrace
-import geometry.prescribed_ricci.MatrixComponentBounds
-import geometry.prescribed_ricci.TraceEntryBounds
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.ChernLuAlgebra
+import Geometry.PrescribedRicci.ChernLuDifferential
+import Geometry.PrescribedRicci.CurvatureCompactBounds
+import Geometry.PrescribedRicci.KaehlerLogTrace
+import Geometry.PrescribedRicci.MatrixComponentBounds
+import Geometry.PrescribedRicci.TraceEntryBounds
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

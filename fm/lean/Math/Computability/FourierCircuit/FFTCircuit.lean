@@ -1,4 +1,4 @@
-import computability.fourier_circuit.ClearedCircuit
+import Computability.FourierCircuit.ClearedCircuit
 
 namespace OAI
 

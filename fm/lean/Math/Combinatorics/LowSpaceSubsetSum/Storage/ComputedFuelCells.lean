@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.FiniteSetCells
-import combinatorics.low_space_subset_sum.search.ComputedParentFuels
+import Combinatorics.LowSpaceSubsetSum.Storage.FiniteSetCells
+import Combinatorics.LowSpaceSubsetSum.Search.ComputedParentFuels
 
 namespace OAI
 

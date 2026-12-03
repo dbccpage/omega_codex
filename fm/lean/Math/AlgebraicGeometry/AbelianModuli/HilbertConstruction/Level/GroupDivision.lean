@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionAnnihilatorDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.PointedMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionAnnihilatorDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.PointedMorphisms
 
 /-! # Group Division -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CommonStrideCoordinates
-import combinatorics.progressions.geometry.FiniteSupportCutoffTransfer
+import Combinatorics.Progressions.Geometry.CommonStrideCoordinates
+import Combinatorics.Progressions.Geometry.FiniteSupportCutoffTransfer
 
 namespace OAI
 

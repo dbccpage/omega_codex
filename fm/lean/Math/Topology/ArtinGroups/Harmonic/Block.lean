@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetSum
-import topology.artin_groups.harmonic.PositiveComponent
+import Topology.ArtinGroups.Harmonic.CosetSum
+import Topology.ArtinGroups.Harmonic.PositiveComponent
 
 namespace OAI
 

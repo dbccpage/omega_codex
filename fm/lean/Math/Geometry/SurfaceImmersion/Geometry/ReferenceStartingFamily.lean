@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.FixedAtlasStartingFamily
+import Geometry.SurfaceImmersion.Atlas.FixedAtlasStartingFamily
 
 namespace OAI
 

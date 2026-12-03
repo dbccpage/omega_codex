@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.CloudCountingDecomposition
+import Probability.JammingConcavity.CloudCountingDecomposition
 
 namespace OAI
 

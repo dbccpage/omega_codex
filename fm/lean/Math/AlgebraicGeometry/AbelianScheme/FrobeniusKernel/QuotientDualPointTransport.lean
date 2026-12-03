@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualTransportNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FamilyPointIsomorphisms
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualTransportNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FamilyPointIsomorphisms
 
 /-! # Quotient Dual Point Transport -/
 

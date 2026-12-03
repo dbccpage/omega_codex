@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkSiteOrdinal
-import computability.vpvnp.PairVertexRoleNativeShrink
-import computability.vpvnp.PairShrinkRoleCanonicalExecution
-import computability.vpvnp.PairShrinkCallFrameStores
+import Computability.VPVNP.PairShrinkSiteOrdinal
+import Computability.VPVNP.PairVertexRoleNativeShrink
+import Computability.VPVNP.PairShrinkRoleCanonicalExecution
+import Computability.VPVNP.PairShrinkCallFrameStores
 
 /-! # Canonical shrinking families at the actual selected directory addresses -/
 

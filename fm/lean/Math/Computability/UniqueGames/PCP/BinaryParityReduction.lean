@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineBinaryInputReductionLemmas
-import computability.unique_games.machines.MachineClone100
-import computability.unique_games.pcp.SourceIncidence
+import Computability.UniqueGames.Machines.MachineBinaryInputReductionLemmas
+import Computability.UniqueGames.Machines.MachineClone100
+import Computability.UniqueGames.PCP.SourceIncidence
 
 namespace OAI
 

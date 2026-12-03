@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.HeckeTwist
+import NumberTheory.DirichletL.Moments.HeckeTwist
 
 namespace OAI
 

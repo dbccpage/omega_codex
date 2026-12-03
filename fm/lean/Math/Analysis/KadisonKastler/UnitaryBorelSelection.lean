@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BaireMeasureSection
-import analysis.kadison_kastler.PublishedBorelSelection
+import Analysis.KadisonKastler.BaireMeasureSection
+import Analysis.KadisonKastler.PublishedBorelSelection
 
 namespace OAI
 

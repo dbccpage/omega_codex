@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteSeparation
-import analysis.markov_type.FiniteCoupling
+import Analysis.MarkovType.FiniteSeparation
+import Analysis.MarkovType.FiniteCoupling
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Topology.Instances.Real.Lemmas
 

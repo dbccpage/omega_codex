@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarMartingale
+import Probability.SLE.Stochastic.PlanarMartingale
 
 namespace OAI
 

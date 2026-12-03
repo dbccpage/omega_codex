@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCayleyIsometry
-import representation_theory.weil.adelic_splitting.EnergyIntertwinerRealization
-import representation_theory.weil.unitary_splitting.RealCayleyOperator
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCayleyIsometry
+import RepresentationTheory.Weil.AdelicSplitting.EnergyIntertwinerRealization
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyOperator
 
 /-! # Real Weak Unitary -/
 

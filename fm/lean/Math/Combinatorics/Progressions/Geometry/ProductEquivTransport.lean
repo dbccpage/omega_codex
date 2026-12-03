@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ObservedSourceEquivalence
-import combinatorics.progressions.linear.ProductANOVAEnergyOrder
+import Combinatorics.Progressions.Estimates.ObservedSourceEquivalence
+import Combinatorics.Progressions.Linear.ProductANOVAEnergyOrder
 
 namespace OAI
 

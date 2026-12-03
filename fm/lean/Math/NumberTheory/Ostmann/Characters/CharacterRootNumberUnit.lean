@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterRootNumberBound
-import number_theory.ostmann.characters.PrimitiveGaussFourier
+import NumberTheory.Ostmann.Characters.CharacterRootNumberBound
+import NumberTheory.Ostmann.Characters.PrimitiveGaussFourier
 
 namespace OAI
 

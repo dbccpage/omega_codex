@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CentralProduct
-import representation_theory.weil.adelic_splitting.Vacuum
+import RepresentationTheory.Weil.AdelicSplitting.CentralProduct
+import RepresentationTheory.Weil.AdelicSplitting.Vacuum
 
 /-! # Scalars -/
 

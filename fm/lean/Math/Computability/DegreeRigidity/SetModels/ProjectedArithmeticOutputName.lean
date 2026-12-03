@@ -1,8 +1,8 @@
-import computability.degree_rigidity.cohen_forcing.CohenProjectedNameLift
-import computability.degree_rigidity.set_models.ExtensionArithmeticRepresentative
-import computability.degree_rigidity.representation.SourceTTreeAbsoluteness
-import computability.degree_rigidity.representation.SourceTheory
-import computability.degree_rigidity.set_models.SetModelJoin
+import Computability.DegreeRigidity.CohenForcing.CohenProjectedNameLift
+import Computability.DegreeRigidity.SetModels.ExtensionArithmeticRepresentative
+import Computability.DegreeRigidity.Representation.SourceTTreeAbsoluteness
+import Computability.DegreeRigidity.Representation.SourceTheory
+import Computability.DegreeRigidity.SetModels.SetModelJoin
 
 namespace OAI
 

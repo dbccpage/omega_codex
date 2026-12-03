@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.GraphSquareMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.SquareSectionMultiplicationSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.GraphSquareMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SquareSectionMultiplicationSurjectivity
 
 /-! # Graph Section Multiplication -/
 

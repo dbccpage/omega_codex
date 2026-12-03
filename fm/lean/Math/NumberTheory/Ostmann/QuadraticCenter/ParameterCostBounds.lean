@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.ParameterMomentBounds
+import NumberTheory.Ostmann.QuadraticCenter.ParameterMomentBounds
 
 namespace OAI
 

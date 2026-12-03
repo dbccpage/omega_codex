@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.SmallWitness
-import probability.benjamini_schramm.OperatorSusceptibility
-import probability.benjamini_schramm.EventMeasurability
+import Probability.BenjaminiSchramm.SmallWitness
+import Probability.BenjaminiSchramm.OperatorSusceptibility
+import Probability.BenjaminiSchramm.EventMeasurability
 
 namespace OAI
 

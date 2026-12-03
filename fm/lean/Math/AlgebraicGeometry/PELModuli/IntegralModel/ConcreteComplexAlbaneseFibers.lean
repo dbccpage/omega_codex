@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.ComponentBaseChange
-import algebraic_geometry.pel_moduli.integral_model.EmbeddedAbelianVarieties
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.abelian_scheme.tate_comparison.GroupAmple
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.EmbeddedAbelianVarieties
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianScheme.TateComparison.GroupAmple
 
 /-! # Concrete Complex Albanese Fibers -/
 

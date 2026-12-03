@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.ProductGaussianDensity
-import probability.sk_gap.posterior.GaussianChannel
+import Probability.SKGap.Gaussian.ProductGaussianDensity
+import Probability.SKGap.Posterior.GaussianChannel
 
 namespace OAI
 

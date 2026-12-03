@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.CircleGeometry
+import Combinatorics.EuclideanRamsey.CircleGeometry
 import Mathlib.Data.Set.Finite.Basic
 import Mathlib.Data.Fintype.EquivFin
 

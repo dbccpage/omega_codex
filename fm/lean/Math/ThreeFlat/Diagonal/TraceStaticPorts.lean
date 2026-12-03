@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePublicMemoryControls
-import three_flat.diagonal.TraceUniformAddress
+import ThreeFlat.Diagonal.TracePublicMemoryControls
+import ThreeFlat.Diagonal.TraceUniformAddress
 
 namespace OAI
 /-! # Physical ports of the common RAM gate table -/

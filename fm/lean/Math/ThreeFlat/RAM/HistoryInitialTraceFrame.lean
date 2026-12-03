@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInitialRecordScan
-import three_flat.ram.TraceSuffixPrepared
+import ThreeFlat.RAM.HistoryInitialRecordScan
+import ThreeFlat.RAM.TraceSuffixPrepared
 
 namespace OAI
 /-! # The immutable banks used while a selected trace atom is being scanned -/

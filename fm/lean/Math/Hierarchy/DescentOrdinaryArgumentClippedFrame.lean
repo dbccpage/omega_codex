@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryInletFrames
+import Hierarchy.DescentOrdinaryInletFrames
 
 namespace OAI
 /-! # The paid and occupied actor raster survives the full ordinary argument program -/

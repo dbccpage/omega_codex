@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.ActualDensityDyadic
-import number_theory.ostmann.zero_density.DensityNumerics
-import number_theory.ostmann.zero_density.MultiplicityLog
+import NumberTheory.Ostmann.ZeroDensity.ActualDensityDyadic
+import NumberTheory.Ostmann.ZeroDensity.DensityNumerics
+import NumberTheory.Ostmann.ZeroDensity.MultiplicityLog
 
 namespace OAI
 

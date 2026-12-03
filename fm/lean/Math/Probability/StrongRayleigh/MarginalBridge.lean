@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.FiniteMarginal
+import Probability.StrongRayleigh.FiniteMarginal
 
 namespace OAI
 

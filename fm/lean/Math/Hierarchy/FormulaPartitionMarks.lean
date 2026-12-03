@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitionThreshold
-import hierarchy.FormulaPartitionColor
+import Hierarchy.FormulaPartitionThreshold
+import Hierarchy.FormulaPartitionColor
 import Mathlib.Order.Fin.Basic
 import Mathlib.Data.Finset.Max
 

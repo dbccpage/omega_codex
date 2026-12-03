@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.CommonBlowupChartMaps
-import algebraic_geometry.resolution.blowups.blowup.CenterPreservingComparison
+import AlgebraicGeometry.Resolution.Blowups.CommonBlowupChartMaps
+import AlgebraicGeometry.Resolution.Blowups.Blowup.CenterPreservingComparison
 
 /-! # Common Blowup Tangent Comparison -/
 

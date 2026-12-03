@@ -1,5 +1,5 @@
-import computability.bin_packing.inventory.PackingExclusions
-import computability.bin_packing.trees.InventoryRowGeometry
+import Computability.BinPacking.Inventory.PackingExclusions
+import Computability.BinPacking.Trees.InventoryRowGeometry
 
 namespace OAI
 

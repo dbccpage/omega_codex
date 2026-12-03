@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.Main
+import Combinatorics.EuclideanRamsey.Main
 
 namespace OAI
 

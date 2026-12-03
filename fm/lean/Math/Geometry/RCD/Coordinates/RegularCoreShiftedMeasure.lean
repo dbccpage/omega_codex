@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularCoreShiftedHessian
-import geometry.rcd.sobolev.BochnerCurvatureDensity
+import Geometry.RCD.Coordinates.RegularCoreShiftedHessian
+import Geometry.RCD.Sobolev.BochnerCurvatureDensity
 
 namespace OAI
 

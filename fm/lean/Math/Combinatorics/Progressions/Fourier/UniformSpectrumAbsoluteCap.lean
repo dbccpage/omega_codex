@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PositiveModerateBudget
-import combinatorics.progressions.fourier.AffineShortCoefficientMajorArc
+import Combinatorics.Progressions.Dynamics.PositiveModerateBudget
+import Combinatorics.Progressions.Fourier.AffineShortCoefficientMajorArc
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryPortBit
-import three_flat.diagonal.SlotRefinement
+import ThreeFlat.Diagonal.HistoryPortBit
+import ThreeFlat.Diagonal.SlotRefinement
 
 namespace OAI
 /-! # Stages with ordinary binary words on all incident edges -/

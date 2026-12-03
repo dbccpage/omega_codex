@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.TensorForms
+import Algebra.FiniteTensor.TensorForms
 
 namespace OAI
 

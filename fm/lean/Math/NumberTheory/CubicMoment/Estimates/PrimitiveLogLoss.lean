@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimitiveRetainedMoment
-import number_theory.cubic_moment.estimates.PrimePowerMoments
+import NumberTheory.CubicMoment.Estimates.PrimitiveRetainedMoment
+import NumberTheory.CubicMoment.Estimates.PrimePowerMoments
 
 namespace OAI
 

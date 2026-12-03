@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.CyclicOrbitBasis
-import linear_algebra.finite_fourier.PrimeAxisAction
-import linear_algebra.finite_fourier.PrimeAxisCosets
-import linear_algebra.finite_fourier.PrimeAxisMonomials
+import LinearAlgebra.FiniteFourier.CyclicOrbitBasis
+import LinearAlgebra.FiniteFourier.PrimeAxisAction
+import LinearAlgebra.FiniteFourier.PrimeAxisCosets
+import LinearAlgebra.FiniteFourier.PrimeAxisMonomials
 
 /-! # Fourier eigenvectors on the signed prime-axis orbits
 

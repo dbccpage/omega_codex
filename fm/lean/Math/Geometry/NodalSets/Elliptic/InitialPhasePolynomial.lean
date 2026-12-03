@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.PhaseJet
-import geometry.nodal_sets.elliptic.UniformEikonal
+import Geometry.NodalSets.Elliptic.PhaseJet
+import Geometry.NodalSets.Elliptic.UniformEikonal
 
 namespace OAI
 

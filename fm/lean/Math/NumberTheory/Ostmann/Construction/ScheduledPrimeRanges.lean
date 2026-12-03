@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CompletedCompensationPrior
-import number_theory.ostmann.construction.SelectedInitialPrimeLower
+import NumberTheory.Ostmann.ZeroDensity.CompletedCompensationPrior
+import NumberTheory.Ostmann.Construction.SelectedInitialPrimeLower
 
 namespace OAI
 

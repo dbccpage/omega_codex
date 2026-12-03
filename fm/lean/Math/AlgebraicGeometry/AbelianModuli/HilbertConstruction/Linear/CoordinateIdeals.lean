@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.CoordinateChangeEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedLinearCoordinateIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.CoordinateChangeEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedLinearCoordinateIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Coordinate Ideals -/
 

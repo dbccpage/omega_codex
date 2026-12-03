@@ -1,8 +1,8 @@
-import hierarchy.DescentScanMinimum
-import hierarchy.DescentMultiplierSeeds
-import hierarchy.DescentColonyEstimate
-import hierarchy.DescentColonyScanLeaves
-import hierarchy.DescentColonyMultipliers
+import Hierarchy.DescentScanMinimum
+import Hierarchy.DescentMultiplierSeeds
+import Hierarchy.DescentColonyEstimate
+import Hierarchy.DescentColonyScanLeaves
+import Hierarchy.DescentColonyMultipliers
 
 namespace OAI
 /-! # Minimizing the actual propagated leaf count over the field multiplier family -/

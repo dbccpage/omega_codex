@@ -1,5 +1,5 @@
-import hierarchy.DescentDenseHostOrder
-import hierarchy.DescentStageEdgeReceipt
+import Hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentStageEdgeReceipt
 
 namespace OAI
 /-! # Executing the survivor prefix of the bounded reset-host slot table -/

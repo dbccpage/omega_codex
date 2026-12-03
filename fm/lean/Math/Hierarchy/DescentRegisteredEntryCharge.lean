@@ -1,9 +1,9 @@
-import hierarchy.DescentIssuedOrdinaryInvoice
-import hierarchy.DescentRegisteredResolverFee
-import hierarchy.DescentFundedIngressBill
-import hierarchy.DescentFundedGatherCharge
-import hierarchy.DescentPhysicalInputFee
-import hierarchy.DescentOriginalSourcePaid
+import Hierarchy.DescentIssuedOrdinaryInvoice
+import Hierarchy.DescentRegisteredResolverFee
+import Hierarchy.DescentFundedIngressBill
+import Hierarchy.DescentFundedGatherCharge
+import Hierarchy.DescentPhysicalInputFee
+import Hierarchy.DescentOriginalSourcePaid
 
 namespace OAI
 /-! # The operative twelve-phase operand price on the fully registered chronological date -/

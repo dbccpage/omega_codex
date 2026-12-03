@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalPrimitiveLimits
-import hierarchy.DescentResetLookupTraffic
-import hierarchy.DescentDatedRetainedPitches
+import Hierarchy.DescentOriginalPrimitiveLimits
+import Hierarchy.DescentResetLookupTraffic
+import Hierarchy.DescentDatedRetainedPitches
 
 namespace OAI
 /-! # Size of the nine actual lookup domains on every selected reset date -/

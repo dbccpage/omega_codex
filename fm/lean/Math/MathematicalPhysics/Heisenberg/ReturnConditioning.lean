@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.HittingEnergy
+import MathematicalPhysics.Heisenberg.HittingEnergy
 
 namespace OAI
 

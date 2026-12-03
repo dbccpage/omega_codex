@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.Popular
-import combinatorics.sharp_ramsey.marking.MarkingMessage
+import Combinatorics.SharpRamsey.Marking.Popular
+import Combinatorics.SharpRamsey.Marking.MarkingMessage
 
 namespace OAI
 

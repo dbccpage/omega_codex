@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWCompatibilityTransfer
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWCompatibilityTransfer
 
 namespace OAI
 

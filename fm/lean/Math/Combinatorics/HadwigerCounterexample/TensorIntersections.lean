@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SparseCutProfiles
+import Combinatorics.HadwigerCounterexample.SparseCutProfiles
 
 namespace OAI
 

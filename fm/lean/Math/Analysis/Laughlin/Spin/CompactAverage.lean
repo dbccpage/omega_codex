@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FunProp
-import analysis.laughlin.spin.MatrixAverage
+import Analysis.Laughlin.Spin.MatrixAverage
 
 namespace OAI
 

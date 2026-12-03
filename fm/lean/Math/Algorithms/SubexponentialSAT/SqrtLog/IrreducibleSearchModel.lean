@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearch
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchTable
-import algorithms.subexponential_sat.sqrt_log.RingModel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearch
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchTable
+import Algorithms.SubexponentialSAT.SqrtLog.RingModel
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.TimeTaylorKernel
-import geometry.isometric_immersion.darboux.QSpatialJets
+import Geometry.IsometricImmersion.Taylor.TimeTaylorKernel
+import Geometry.IsometricImmersion.Darboux.QSpatialJets
 
 namespace OAI
 

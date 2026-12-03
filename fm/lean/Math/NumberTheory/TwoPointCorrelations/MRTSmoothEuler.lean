@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.MRTEulerProducts
-import number_theory.two_point_correlations.MRTTypicalRamare
-import number_theory.two_point_correlations.MRTDyadicMeanSquare
+import NumberTheory.TwoPointCorrelations.MRTEulerProducts
+import NumberTheory.TwoPointCorrelations.MRTTypicalRamare
+import NumberTheory.TwoPointCorrelations.MRTDyadicMeanSquare
 import Mathlib.NumberTheory.EulerProduct.Basic
 
 namespace OAI

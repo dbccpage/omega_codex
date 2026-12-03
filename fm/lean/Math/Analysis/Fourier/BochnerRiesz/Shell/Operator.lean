@@ -1,6 +1,6 @@
-import analysis.fourier.bochner_riesz.MaximalShell
-import analysis.fourier.bochner_riesz.FiniteFourier
-import analysis.fourier.bochner_riesz.SmoothFactor
+import Analysis.Fourier.BochnerRiesz.MaximalShell
+import Analysis.Fourier.BochnerRiesz.FiniteFourier
+import Analysis.Fourier.BochnerRiesz.SmoothFactor
 
 open OAI.Analysis.Fourier.Wave
 

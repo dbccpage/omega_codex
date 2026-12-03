@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineOperators
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineOperators
 
 /-! # Abelian Crystalline Adapter -/
 

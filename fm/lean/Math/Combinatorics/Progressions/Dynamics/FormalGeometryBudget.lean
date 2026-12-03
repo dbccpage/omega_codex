@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RationalFormalStageGeometry
+import Combinatorics.Progressions.Estimates.RationalFormalStageGeometry
 
 namespace OAI
 

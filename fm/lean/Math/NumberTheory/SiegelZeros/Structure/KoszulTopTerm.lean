@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.LinearAlgebra.Prod
-import number_theory.siegel_zeros.estimates.KoszulBounded
+import NumberTheory.SiegelZeros.Estimates.KoszulBounded
 
 namespace OAI
 

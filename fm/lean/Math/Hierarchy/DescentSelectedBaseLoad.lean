@@ -1,5 +1,5 @@
-import hierarchy.DescentBadBaseEstimate
-import hierarchy.DescentMixingLayout
+import Hierarchy.DescentBadBaseEstimate
+import Hierarchy.DescentMixingLayout
 
 namespace OAI
 /-! # An actual invertible block placement with a paid exceptional base set -/

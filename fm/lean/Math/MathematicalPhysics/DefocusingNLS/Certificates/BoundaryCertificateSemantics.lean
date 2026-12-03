@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryCertificateArithmetic
-import mathematical_physics.defocusing_nls.certificates.BoundaryHermitianPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryCertificateArithmetic
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryHermitianPolynomial
 
 namespace OAI
 

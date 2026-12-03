@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedSelectedClock
-import hierarchy.DescentSeedOriginRateNumbers
-import hierarchy.DescentMeasuredResetLaneNumbers
+import Hierarchy.DescentSeedSelectedClock
+import Hierarchy.DescentSeedOriginRateNumbers
+import Hierarchy.DescentMeasuredResetLaneNumbers
 
 namespace OAI
 /-! # Charging the actual seed initializer at the same cutoffs as the native epoch -/

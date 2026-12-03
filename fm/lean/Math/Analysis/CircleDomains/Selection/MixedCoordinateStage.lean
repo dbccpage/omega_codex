@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MaskedCoordinateStage
-import analysis.circle_domains.sobolev.ModelRealEnergy
-import analysis.circle_domains.transfer.RealTransferStage
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateStage
+import Analysis.CircleDomains.Sobolev.ModelRealEnergy
+import Analysis.CircleDomains.Transfer.RealTransferStage
 
 namespace OAI
 

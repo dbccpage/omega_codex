@@ -1,6 +1,6 @@
-import probability.sle.gauge.RibbonRouteLifting
-import probability.sle.gauge.RibbonSideCorridors
-import probability.sle.geometry.CompactTubeProbability
+import Probability.SLE.Gauge.RibbonRouteLifting
+import Probability.SLE.Gauge.RibbonSideCorridors
+import Probability.SLE.Geometry.CompactTubeProbability
 
 namespace OAI
 

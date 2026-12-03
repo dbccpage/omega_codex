@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.UnitPairCount
+import Analysis.HardSphere.Conditioning.UnitPairCount
 
 namespace OAI
 

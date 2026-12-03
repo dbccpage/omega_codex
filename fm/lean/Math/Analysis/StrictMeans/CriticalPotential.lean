@@ -1,4 +1,4 @@
-import analysis.strict_means.BoundaryEscape
+import Analysis.StrictMeans.BoundaryEscape
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.AssemblyRootGraph
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.AssemblyRootGraph
 
 namespace OAI
 

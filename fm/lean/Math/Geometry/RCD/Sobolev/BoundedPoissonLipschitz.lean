@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatPoissonAverage
+import Geometry.RCD.Heat.HeatPoissonAverage
 
 namespace OAI
 

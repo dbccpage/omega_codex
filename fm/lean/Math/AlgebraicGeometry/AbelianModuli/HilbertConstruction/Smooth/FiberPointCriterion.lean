@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SchemeSmoothFiberCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FiberRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SchemeSmoothFiberCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FiberRestriction
 
 /-! # Fiber Point Criterion -/
 

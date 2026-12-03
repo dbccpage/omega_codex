@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.NilpotentLatticeDuality
-import group_theory.polycyclic_recognition.lattices.LatticeTopLine
+import GroupTheory.PolycyclicRecognition.Finiteness.NilpotentLatticeDuality
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeTopLine
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementStageData
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentFibreReferenceDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementStageData
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentFibreReferenceDefs
 
 namespace OAI
 

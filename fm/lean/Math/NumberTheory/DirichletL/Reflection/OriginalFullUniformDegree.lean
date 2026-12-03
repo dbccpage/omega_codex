@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.OriginalFull
-import number_theory.dirichlet_l.reflection.RetainedBudgetUniformDegree
-import number_theory.dirichlet_l.reflection.WholeTailUniformDegree
+import NumberTheory.DirichletL.Reflection.OriginalFull
+import NumberTheory.DirichletL.Reflection.RetainedBudgetUniformDegree
+import NumberTheory.DirichletL.Reflection.WholeTailUniformDegree
 
 namespace OAI
 

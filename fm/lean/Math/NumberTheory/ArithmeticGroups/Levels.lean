@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.Congruence
-import number_theory.arithmetic_groups.Data
+import NumberTheory.ArithmeticGroups.Congruence
+import NumberTheory.ArithmeticGroups.Data
 
 /-! # Levels -/
 

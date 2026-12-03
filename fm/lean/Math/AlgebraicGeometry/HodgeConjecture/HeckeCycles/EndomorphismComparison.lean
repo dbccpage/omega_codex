@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
 
 /-! # Endomorphism Comparison -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarGlobalTests
-import hierarchy.ProtocolRAMCalendarLinearRoom
+import Hierarchy.ProtocolRAMCalendarGlobalTests
+import Hierarchy.ProtocolRAMCalendarLinearRoom
 
 namespace OAI
 /-! # Bounding the two global score words uniformly over all retained stocks -/

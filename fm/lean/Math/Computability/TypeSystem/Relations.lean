@@ -1,4 +1,4 @@
-import computability.type_system.Channels
+import Computability.TypeSystem.Channels
 
 namespace OAI
 

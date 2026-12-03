@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnedMetadataPaid
-import hierarchy.DescentOrdinaryPackedMetadata
+import Hierarchy.DescentReturnedMetadataPaid
+import Hierarchy.DescentOrdinaryPackedMetadata
 
 namespace OAI
 /-! # Normalized metadata rows at the input of the registered pointer writer -/

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.LiftedPuncturedBoundary
-import topology.artin_groups.realizations.RestrictedLiftedCell
-import topology.artin_groups.realizations.PositiveCellPoset
+import Topology.ArtinGroups.Harmonic.LiftedPuncturedBoundary
+import Topology.ArtinGroups.Realizations.RestrictedLiftedCell
+import Topology.ArtinGroups.Realizations.PositiveCellPoset
 
 namespace OAI
 

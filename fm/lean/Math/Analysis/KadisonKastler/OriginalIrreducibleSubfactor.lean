@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedIncreasingMatrixInjectivity
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.PublishedIncreasingMatrixInjectivity
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

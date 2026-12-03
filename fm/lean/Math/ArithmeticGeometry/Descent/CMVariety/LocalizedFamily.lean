@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.AbelianFamilyPoints
-import arithmetic_geometry.descent.cm_variety.AnalyticSchemeFamilies
-import arithmetic_geometry.descent.cm_variety.RelativeProductMaps
+import ArithmeticGeometry.Descent.CMVariety.AbelianFamilyPoints
+import ArithmeticGeometry.Descent.CMVariety.AnalyticSchemeFamilies
+import ArithmeticGeometry.Descent.CMVariety.RelativeProductMaps
 
 /-! # Localized Family -/
 

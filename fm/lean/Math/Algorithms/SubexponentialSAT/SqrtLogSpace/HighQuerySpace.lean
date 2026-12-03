@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryAdapter
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSBoundarySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSBoundarySpace
 
 /-! Separate the retained caller envelope from each physical local input cap.
 The local transient bound is never recycled as the next iteration's input. -/

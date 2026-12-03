@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.CuntzDenseMaps
-import analysis.jiang_su.trace_cone.MatrixBlockNorm
-import analysis.jiang_su.c_star_algebras.CompletedRootRank
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.CuntzDenseMaps
+import Analysis.JiangSu.TraceCone.MatrixBlockNorm
+import Analysis.JiangSu.CStarAlgebras.CompletedRootRank
 
 namespace OAI
 

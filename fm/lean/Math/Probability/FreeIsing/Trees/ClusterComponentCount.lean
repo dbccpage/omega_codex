@@ -1,5 +1,5 @@
-import probability.free_ising.trees.Cardinality
-import probability.free_ising.trees.ClusterRestriction
+import Probability.FreeIsing.Trees.Cardinality
+import Probability.FreeIsing.Trees.ClusterRestriction
 
 namespace OAI
 

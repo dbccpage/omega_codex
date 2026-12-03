@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarOuterRead
-import hierarchy.TaggedWirePacketNeighborSlots
-import hierarchy.TaggedWidePassApertures
+import Hierarchy.TaggedWideCalendarOuterRead
+import Hierarchy.TaggedWirePacketNeighborSlots
+import Hierarchy.TaggedWidePassApertures
 
 namespace OAI
 /-! # Reading a complete carried role bank from the original dated state -/

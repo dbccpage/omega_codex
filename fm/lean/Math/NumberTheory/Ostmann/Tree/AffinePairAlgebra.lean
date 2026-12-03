@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PairCoordinates
-import number_theory.ostmann.tree.PairMobius
+import NumberTheory.Ostmann.Tree.PairCoordinates
+import NumberTheory.Ostmann.Tree.PairMobius
 
 namespace OAI
 

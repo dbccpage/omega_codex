@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Polytabloids
+import Probability.ThorpShuffle.Polytabloids
 
 namespace OAI
 

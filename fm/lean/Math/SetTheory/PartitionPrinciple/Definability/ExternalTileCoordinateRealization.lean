@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundExternalLocalHeightFamilies
-import set_theory.partition_principle.geometry.GroundExternalTileSlotSupports
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalLocalHeightFamilies
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalTileSlotSupports
 
 namespace OAI
 

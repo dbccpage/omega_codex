@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.MobiusInverse
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MobiusInverse
 
 namespace OAI
 

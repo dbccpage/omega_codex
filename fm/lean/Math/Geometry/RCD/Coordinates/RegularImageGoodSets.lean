@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularBoundedCoarseFineSets
-import geometry.rcd.coordinates.CoarseFineCoordinateDistance
-import geometry.rcd.coordinates.SplittingCoordinateLipschitz
+import Geometry.RCD.Coordinates.RegularBoundedCoarseFineSets
+import Geometry.RCD.Coordinates.CoarseFineCoordinateDistance
+import Geometry.RCD.Coordinates.SplittingCoordinateLipschitz
 
 namespace OAI
 

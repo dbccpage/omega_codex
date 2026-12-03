@@ -1,5 +1,5 @@
-import computability.depth_three.FiniteProbability
-import computability.depth_three.RestrictionNormalization
+import Computability.DepthThree.FiniteProbability
+import Computability.DepthThree.RestrictionNormalization
 import Mathlib.Data.List.Basic
 
 namespace OAI

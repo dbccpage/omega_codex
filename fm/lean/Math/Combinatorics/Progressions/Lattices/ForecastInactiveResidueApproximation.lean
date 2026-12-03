@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedOriginalSampleResidueMixtureForecast
-import combinatorics.progressions.sampling.ForecastInactiveProduct
+import Combinatorics.Progressions.Lattices.AllocatedOriginalSampleResidueMixtureForecast
+import Combinatorics.Progressions.Sampling.ForecastInactiveProduct
 
 namespace OAI
 

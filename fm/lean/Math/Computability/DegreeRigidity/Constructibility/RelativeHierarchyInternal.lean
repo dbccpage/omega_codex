@@ -1,7 +1,7 @@
-import computability.degree_rigidity.syntax.CheckedHierarchySyntax
-import computability.degree_rigidity.constructibility.CollectionHierarchyInternal
-import computability.degree_rigidity.constructibility.RelativeDefCertificates
-import computability.degree_rigidity.constructibility.RelativeModelOrdinals
+import Computability.DegreeRigidity.Syntax.CheckedHierarchySyntax
+import Computability.DegreeRigidity.Constructibility.CollectionHierarchyInternal
+import Computability.DegreeRigidity.Constructibility.RelativeDefCertificates
+import Computability.DegreeRigidity.Constructibility.RelativeModelOrdinals
 
 namespace OAI
 

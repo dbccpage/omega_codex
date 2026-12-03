@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.DescendedPicardRepresentation
-import algebraic_geometry.abelian_moduli.reference_family.CartesianPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DescendedPicardRepresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianPoints
 
 /-! # Descended Picard Origin -/
 

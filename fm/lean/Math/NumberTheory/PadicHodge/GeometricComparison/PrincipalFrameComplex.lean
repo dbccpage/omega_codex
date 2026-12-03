@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameRingFunctor
-import number_theory.padic_hodge.integral_comparison.principal.BaseNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameRingFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseNaturality
 
 /-! # Principal Frame Complex -/
 

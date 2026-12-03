@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechMorphismCoordinates
-import algebraic_geometry.picard.poincare_bundle.cech.MorphismDescent
-import algebraic_geometry.picard.poincare_bundle.affine.Factorization
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechMorphismCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.MorphismDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Factorization
 
 /-! # Cech Morphism Descent -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportBundleStep
+import Computability.BorderVNP.DiagonalTallyReportBundleStep
 
 /-! # Scanning every retained bundle of an owned cell, including empty sections -/
 

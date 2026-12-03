@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FieldCohomologyBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.CochainVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.GeometricMinimalModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FieldCohomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.CochainVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.GeometricMinimalModel
 
 /-! # Model Cohomology Bound -/
 

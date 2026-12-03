@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScoreUpdates
-import computability.border_vnp.CubeGreedy
+import Computability.BorderVNP.CubeScoreUpdates
+import Computability.BorderVNP.CubeGreedy
 
 /-!
 # Executable rational public label choice

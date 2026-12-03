@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ParserProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.StackRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ParserProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.StackRoutines
 
 namespace OAI.Algorithms
 

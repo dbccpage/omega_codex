@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.CommonRankFieldClosure
-import analysis.kadison_kastler.RepresentationCommutantInclusion
-import analysis.kadison_kastler.BlockFieldDecomposition
-import analysis.kadison_kastler.RegularTensorGap
-import analysis.kadison_kastler.HilbertSumFieldTransport
+import Analysis.KadisonKastler.CommonRankFieldClosure
+import Analysis.KadisonKastler.RepresentationCommutantInclusion
+import Analysis.KadisonKastler.BlockFieldDecomposition
+import Analysis.KadisonKastler.RegularTensorGap
+import Analysis.KadisonKastler.HilbertSumFieldTransport
 
 namespace OAI
 

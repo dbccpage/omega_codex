@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointSchedule
-import computability.border_vnp.RoutingISAScheduleClockWindows
-import computability.border_vnp.DiagonalAdmissibleRange
+import Computability.BorderVNP.DiagonalJointSchedule
+import Computability.BorderVNP.RoutingISAScheduleClockWindows
+import Computability.BorderVNP.DiagonalAdmissibleRange
 
 /-! # One signed clock window on the physical team sequence before the stretch is chosen -/
 

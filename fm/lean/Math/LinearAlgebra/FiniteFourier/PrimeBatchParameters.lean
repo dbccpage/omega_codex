@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeFixedRepair
-import linear_algebra.finite_fourier.PrimeRectangleSystem
-import linear_algebra.finite_fourier.PrimeSpectrumRepair
+import LinearAlgebra.FiniteFourier.PrimeFixedRepair
+import LinearAlgebra.FiniteFourier.PrimeRectangleSystem
+import LinearAlgebra.FiniteFourier.PrimeSpectrumRepair
 
 /-! # Parameters and ordinary stages of the repaired Fourier batch -/
 

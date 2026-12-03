@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.UniformBalanced
+import NumberTheory.Ostmann.Supply.UniformBalanced
 
 namespace OAI
 

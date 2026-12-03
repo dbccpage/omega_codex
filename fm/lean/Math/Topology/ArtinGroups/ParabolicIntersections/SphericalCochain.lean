@@ -1,5 +1,5 @@
-import topology.artin_groups.complexes.PositiveWordActionTest
-import topology.artin_groups.parabolic_intersections.PointedFamily
+import Topology.ArtinGroups.Complexes.PositiveWordActionTest
+import Topology.ArtinGroups.ParabolicIntersections.PointedFamily
 
 namespace OAI
 

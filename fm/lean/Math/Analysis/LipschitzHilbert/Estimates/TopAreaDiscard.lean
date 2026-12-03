@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopFamilyException
+import Analysis.LipschitzHilbert.Estimates.TopFamilyException
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

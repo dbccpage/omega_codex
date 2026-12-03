@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszNearRenormalization
-import number_theory.two_point.short_intervals.MRTWeightedPrefix
-import number_theory.two_point.short_intervals.MRTDyadicMeanSquare
+import NumberTheory.TwoPoint.Halasz.HalaszNearRenormalization
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeightedPrefix
+import NumberTheory.TwoPoint.ShortIntervals.MRTDyadicMeanSquare
 
 namespace OAI
 

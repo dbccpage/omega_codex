@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.OpenRestriction
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeTopology
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.OpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeTopology
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
 
 /-! # Sheaf Restriction -/
 

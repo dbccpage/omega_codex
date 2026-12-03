@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiBochner
-import geometry.prescribed_ricci.CalabiTensorBounds
-import geometry.prescribed_ricci.HermitianCoercivity
-import geometry.prescribed_ricci.MatrixWirtinger
+import Geometry.PrescribedRicci.CalabiBochner
+import Geometry.PrescribedRicci.CalabiTensorBounds
+import Geometry.PrescribedRicci.HermitianCoercivity
+import Geometry.PrescribedRicci.MatrixWirtinger
 
 namespace OAI
 

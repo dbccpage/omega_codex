@@ -1,4 +1,4 @@
-import combinatorics.square_difference.MixedEnergy
+import Combinatorics.SquareDifference.MixedEnergy
 
 namespace OAI
 

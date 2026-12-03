@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedMountedGoodSpan
-import hierarchy.DescentMountedRotorAbsent
-import hierarchy.DescentMeasuredBankBadge
+import Hierarchy.DescentIssuedMountedGoodSpan
+import Hierarchy.DescentMountedRotorAbsent
+import Hierarchy.DescentMeasuredBankBadge
 
 namespace OAI
 /-! # Padded primitive rows on a physically occupied good bank -/

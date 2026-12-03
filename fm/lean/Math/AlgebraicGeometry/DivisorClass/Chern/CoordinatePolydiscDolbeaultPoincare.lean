@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.CoordinatePullbackIdentities
-import algebraic_geometry.divisor_class.chern.CoordinatePolydiscUpdate
-import algebraic_geometry.divisor_class.chern.AntiOneFormBasis
+import AlgebraicGeometry.DivisorClass.Chern.CoordinatePullbackIdentities
+import AlgebraicGeometry.DivisorClass.Chern.CoordinatePolydiscUpdate
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormBasis
 
 /-! # Coordinate Polydisc Dolbeault Poincare -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.DummyIndependence
+import Analysis.Fourier.WavePackets.DummyIndependence
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

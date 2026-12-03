@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cone.Emit
+import Computability.IntegerMultiplication.Cone.Emit
 
 namespace OAI
 namespace Computability

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeOwnerBank
-import computability.border_vnp.DiagonalSourceReceivedRows
-import computability.border_vnp.DiagonalTallyAllocatedInputsTape
-import computability.border_vnp.RoutingISASignedPrepSourceRows
+import Computability.BorderVNP.DiagonalNativeOwnerBank
+import Computability.BorderVNP.DiagonalSourceReceivedRows
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsTape
+import Computability.BorderVNP.RoutingISASignedPrepSourceRows
 
 /-! # The signed receiving-cell roster at the real fragment bucket output -/
 

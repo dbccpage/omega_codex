@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.HessianMixedOperator
-import analysis.biholder_transport.linear_algebra.RescaledJoinOperator
-import analysis.biholder_transport.regularity.InverseDifferenceGain
+import Analysis.BiholderTransport.LinearAlgebra.HessianMixedOperator
+import Analysis.BiholderTransport.LinearAlgebra.RescaledJoinOperator
+import Analysis.BiholderTransport.Regularity.InverseDifferenceGain
 
 namespace OAI
 

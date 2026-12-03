@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
-import algebraic_geometry.picard.homomorphisms.Etale
-import algebraic_geometry.picard.homomorphisms.Group
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.Etale
+import AlgebraicGeometry.Picard.Homomorphisms.Group
 import Mathlib.CategoryTheory.IsomorphismClasses
 
 /-! # Quotient Graphs -/

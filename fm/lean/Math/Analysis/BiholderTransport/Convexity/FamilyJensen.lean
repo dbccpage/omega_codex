@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.convexity.JensenAt
-import analysis.biholder_transport.regularity.FamilyComparison
+import Analysis.BiholderTransport.Convexity.JensenAt
+import Analysis.BiholderTransport.Regularity.FamilyComparison
 
 namespace OAI
 

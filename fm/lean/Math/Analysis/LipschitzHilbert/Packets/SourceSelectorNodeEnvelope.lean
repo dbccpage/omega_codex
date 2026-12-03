@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalInsignificant
-import analysis.lipschitz_hilbert.trees.SourceLabeledCoefficientSplit
-import analysis.lipschitz_hilbert.trees.SourceResidualMask
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalInsignificant
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCoefficientSplit
+import Analysis.LipschitzHilbert.Trees.SourceResidualMask
 
 namespace OAI
 

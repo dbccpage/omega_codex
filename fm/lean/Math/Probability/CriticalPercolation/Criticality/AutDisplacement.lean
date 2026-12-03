@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.BallIncidence
-import probability.critical_percolation.gluing.OpenTrialBound
+import Probability.CriticalPercolation.Exploration.BallIncidence
+import Probability.CriticalPercolation.Gluing.OpenTrialBound
 
 namespace OAI
 

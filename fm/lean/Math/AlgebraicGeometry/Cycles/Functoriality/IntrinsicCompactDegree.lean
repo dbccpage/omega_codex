@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.FundamentalDegreeTransport
-import algebraic_geometry.cycles.functoriality.ImageOpen
+import AlgebraicGeometry.Cycles.Functoriality.FundamentalDegreeTransport
+import AlgebraicGeometry.Cycles.Functoriality.ImageOpen
 
 /-! # Intrinsic Compact Degree -/
 

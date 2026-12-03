@@ -1,4 +1,4 @@
-import probability.sle.loewner.CapacityRightLoewner
+import Probability.SLE.Loewner.CapacityRightLoewner
 import Mathlib.Topology.Order.LeftRightNhds
 import Mathlib.Analysis.Calculus.TangentCone.Real
 

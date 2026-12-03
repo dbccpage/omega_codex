@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodDomain
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaScalar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodDomain
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaScalar
 
 /-! # Family Theta -/
 

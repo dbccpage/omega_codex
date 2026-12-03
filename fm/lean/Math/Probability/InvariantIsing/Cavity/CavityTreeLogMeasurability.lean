@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityProjectorLog
-import probability.invariant_ising.cavity.CavityRotationLogMean
-import probability.invariant_ising.cavity.CavityRotationProbability
+import Probability.InvariantIsing.Cavity.CavityProjectorLog
+import Probability.InvariantIsing.Cavity.CavityRotationLogMean
+import Probability.InvariantIsing.Cavity.CavityRotationProbability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectZero
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsMono
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsSurjective
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectZero
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsMono
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsSurjective
 
 /-! # Twisted Sections Detect Mono -/
 

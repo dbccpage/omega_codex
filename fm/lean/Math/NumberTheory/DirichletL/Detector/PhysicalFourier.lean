@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LiftedFourier
-import number_theory.dirichlet_l.detector.Physical
+import NumberTheory.DirichletL.Detector.LiftedFourier
+import NumberTheory.DirichletL.Detector.Physical
 
 namespace OAI
 

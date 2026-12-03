@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredSignedMemory
-import hierarchy.DescentRegisteredSelectedBoard
-import hierarchy.DescentDatedSignedSelectedBoard
+import Hierarchy.DescentRegisteredSignedMemory
+import Hierarchy.DescentRegisteredSelectedBoard
+import Hierarchy.DescentDatedSignedSelectedBoard
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

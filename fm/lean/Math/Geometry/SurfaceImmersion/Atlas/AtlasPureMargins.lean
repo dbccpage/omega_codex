@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.AtlasWeights
-import geometry.immersion.closed_surface.PhaseDifferentials
+import Geometry.Immersion.ClosedSurface.AtlasWeights
+import Geometry.Immersion.ClosedSurface.PhaseDifferentials
 
 namespace OAI
 

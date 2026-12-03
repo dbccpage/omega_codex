@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.AtomicBranches
-import probability.perceptron.cascade.IndexedTiltedWeights
+import Probability.Perceptron.Variational.AtomicBranches
+import Probability.Perceptron.Cascade.IndexedTiltedWeights
 
 namespace OAI
 

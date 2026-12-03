@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.immersions.NormalField
+import Geometry.IsometricImmersion.Immersions.NormalField
 import Mathlib.Tactic.Linarith
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ChartImage
-import number_theory.padic_hodge.geometric_comparison.smooth.WittFrameClosed
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ChartImage
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.WittFrameClosed
 
 /-! # Frame Closed -/
 

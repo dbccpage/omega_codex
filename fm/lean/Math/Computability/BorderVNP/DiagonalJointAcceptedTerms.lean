@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalJointPositiveProgram
+import Computability.BorderVNP.DiagonalJointPositiveProgram
 
 /-! # Accepting preparation and tally fibers of the genuine positive body -/
 

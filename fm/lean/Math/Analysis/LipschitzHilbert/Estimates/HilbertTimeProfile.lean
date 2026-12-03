@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.HilbertCutoffNormalization
-import analysis.lipschitz_hilbert.fourier.SchwartzDilation
-import analysis.lipschitz_hilbert.fourier.SchwartzProfileBounds
+import Analysis.LipschitzHilbert.Fourier.HilbertCutoffNormalization
+import Analysis.LipschitzHilbert.Fourier.SchwartzDilation
+import Analysis.LipschitzHilbert.Fourier.SchwartzProfileBounds
 
 namespace OAI
 

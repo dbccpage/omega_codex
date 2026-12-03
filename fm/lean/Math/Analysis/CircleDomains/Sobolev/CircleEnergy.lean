@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CovectorMetric
-import analysis.circle_domains.transfer.CoreGeometry
+import Analysis.CircleDomains.Sobolev.CovectorMetric
+import Analysis.CircleDomains.Transfer.CoreGeometry
 
 namespace OAI
 

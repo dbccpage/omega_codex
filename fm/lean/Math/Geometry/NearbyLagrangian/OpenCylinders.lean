@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.RadialTrapping
-import geometry.nearby_lagrangian.HamiltonianCharts
+import Geometry.NearbyLagrangian.RadialTrapping
+import Geometry.NearbyLagrangian.HamiltonianCharts
 
 namespace OAI
 

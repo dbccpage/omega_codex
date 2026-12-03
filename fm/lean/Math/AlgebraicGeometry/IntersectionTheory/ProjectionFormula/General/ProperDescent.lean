@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ProperLeftDescent
-import algebraic_geometry.intersection_theory.projection_formula.MovedComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ProperLeftDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovedComparison
 
 /-! # Proper Descent -/
 

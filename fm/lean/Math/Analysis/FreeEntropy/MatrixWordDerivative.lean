@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixOperator
+import Analysis.FreeEntropy.MatrixOperator
 
 namespace OAI
 

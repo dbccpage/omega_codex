@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.unitarizability.Model
+import Analysis.Unitarizability.Model
 
 namespace OAI
 

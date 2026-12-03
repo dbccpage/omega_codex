@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.QuasilinearJetBasics
+import Geometry.PrescribedPotential.QuasilinearJetBasics
 
 namespace OAI
 

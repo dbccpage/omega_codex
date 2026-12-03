@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ExceptionalChartPullbackValue
-import number_theory.pi_exponent.cohomology.ReesSheafCechBase
+import NumberTheory.PiExponent.Ampleness.ExceptionalChartPullbackValue
+import NumberTheory.PiExponent.Cohomology.ReesSheafCechBase
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.SmallFormalGlobal
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.central_covers.GridPrimitiveInputs
+import GroupTheory.SimpleAmenable.CentralCovers.SmallFormalGlobal
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.CentralCovers.GridPrimitiveInputs
 
 namespace OAI
 

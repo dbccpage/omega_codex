@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedSample
-import number_theory.ostmann.arithmetic.HistoryProductWindowsNormalize
-import number_theory.ostmann.arithmetic.HistoryProductWindowsSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedSample
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsNormalize
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsSupport
 
 namespace OAI
 

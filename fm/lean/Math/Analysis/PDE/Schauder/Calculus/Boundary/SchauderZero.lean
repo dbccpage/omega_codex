@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.Laplacian
-import analysis.pde.schauder.calculus.boundary.Compact
+import Analysis.PDE.Schauder.Calculus.Boundary.Laplacian
+import Analysis.PDE.Schauder.Calculus.Boundary.Compact
 
 /-! The sharp flat-boundary Schauder estimate when the forcing has zero trace. -/
 

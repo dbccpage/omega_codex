@@ -1,6 +1,6 @@
-import analysis.laughlin.fock.EnergyRotation
-import analysis.laughlin.operators.PairNormalOrder
-import analysis.laughlin.three_body.FockHaar
+import Analysis.Laughlin.Fock.EnergyRotation
+import Analysis.Laughlin.Operators.PairNormalOrder
+import Analysis.Laughlin.ThreeBody.FockHaar
 
 namespace OAI
 

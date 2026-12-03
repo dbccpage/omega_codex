@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.SpinCorrelated
-import analysis.coulomb_ionization.fermionic.Pauli
-import analysis.coulomb_ionization.ionization.PullAdjoint
+import Analysis.CoulombIonization.Localization.SpinCorrelated
+import Analysis.CoulombIonization.Fermionic.Pauli
+import Analysis.CoulombIonization.Ionization.PullAdjoint
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.BruhatSiegelCoordinates
-import number_theory.arithmetic_groups.lattices.PermutationApproximationQRBound
-import number_theory.arithmetic_groups.lattices.QRCompactTriangularTranslations
+import NumberTheory.ArithmeticGroups.Lattices.BruhatSiegelCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.PermutationApproximationQRBound
+import NumberTheory.ArithmeticGroups.Lattices.QRCompactTriangularTranslations
 
 /-! # QR Matrix Reconstruction -/
 

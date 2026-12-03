@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.GraphJoinArc
-import geometry.surface_immersion.geometry.SmallGraphBlends
+import Geometry.SurfaceImmersion.Whitney.GraphJoinArc
+import Geometry.SurfaceImmersion.Geometry.SmallGraphBlends
 
 namespace OAI
 

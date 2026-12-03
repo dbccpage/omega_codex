@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionModules
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FunctionsBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.RingPushoutTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FunctionsBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RingPushoutTensorComparison
 
 /-! # Tensor Section Comparison -/
 

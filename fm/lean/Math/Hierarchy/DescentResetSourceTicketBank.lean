@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceTicketCompare
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentResetSourceTicketCompare
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # A single reset ticket comparison table and the full host-major query range -/

@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionDigitInput
-import computability.near_square_root.PrecisionDigitRelease
-import computability.near_square_root.BoxMaskProgram
-import computability.near_square_root.BoxMaskedRecords
+import Computability.NearSquareRoot.PrecisionDigitInput
+import Computability.NearSquareRoot.PrecisionDigitRelease
+import Computability.NearSquareRoot.BoxMaskProgram
+import Computability.NearSquareRoot.BoxMaskedRecords
 
 /-! # Placement of two MSF operands into the padded coprime box -/
 

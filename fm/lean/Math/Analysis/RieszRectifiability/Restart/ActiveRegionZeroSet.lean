@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelCover
+import Analysis.RieszRectifiability.Restart.ActiveLevelCover
 
 namespace OAI
 

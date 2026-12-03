@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.BankRead
-import optimization.linear_programming.ram.CallableScopedAccess
+import Optimization.LinearProgramming.Recovery.BankRead
+import Optimization.LinearProgramming.RAM.CallableScopedAccess
 
 /-! Export the successful rectangular solve's contiguous vector from the native even
 bank to a caller-selected data interval in the odd bank. The copy uses address

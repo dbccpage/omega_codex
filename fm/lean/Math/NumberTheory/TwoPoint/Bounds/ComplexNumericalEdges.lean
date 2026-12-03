@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ComplexPrefixBound
-import number_theory.two_point.walks.RetainedDeletionBridge
+import NumberTheory.TwoPoint.Bounds.ComplexPrefixBound
+import NumberTheory.TwoPoint.Walks.RetainedDeletionBridge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.AdaptiveAlpha
-import combinatorics.uniform_k_server.CoreFiltering
+import Combinatorics.UniformKServer.AdaptiveAlpha
+import Combinatorics.UniformKServer.CoreFiltering
 
 namespace OAI
 

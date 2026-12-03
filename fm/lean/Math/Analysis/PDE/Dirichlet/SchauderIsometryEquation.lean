@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.SchauderIsometry
-import analysis.pde.elliptic.boundary.Pullback
+import Analysis.PDE.Dirichlet.SchauderIsometry
+import Analysis.PDE.Elliptic.Boundary.Pullback
 
 open Set InnerProductSpace
 open scoped ContDiff

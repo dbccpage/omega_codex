@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TfRawVariation
+import Analysis.CoulombRadii.ThomasFermi.TfRawVariation
 
 namespace OAI
 

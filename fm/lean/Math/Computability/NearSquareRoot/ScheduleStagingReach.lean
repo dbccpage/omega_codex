@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingOuterOutput
+import Computability.NearSquareRoot.ScheduleStagingOuterOutput
 
 /-! # Publishing at the same radius as the digit workspace
 

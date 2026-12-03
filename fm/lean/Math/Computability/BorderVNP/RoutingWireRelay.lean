@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingWireReads
-import computability.border_vnp.TransmissionAcross
+import Computability.BorderVNP.RoutingWireReads
+import Computability.BorderVNP.TransmissionAcross
 
 /-! # The native relay test on the two physical message positions
 

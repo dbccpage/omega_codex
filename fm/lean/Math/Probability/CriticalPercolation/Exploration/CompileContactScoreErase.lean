@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.ClosedFresh
-import probability.critical_percolation.graph_geometry.CutEdgesSubsetIncident
-import probability.critical_percolation.product_measure.ExposureLaw
+import Probability.CriticalPercolation.Exploration.ClosedFresh
+import Probability.CriticalPercolation.GraphGeometry.CutEdgesSubsetIncident
+import Probability.CriticalPercolation.ProductMeasure.ExposureLaw
 
 namespace OAI
 

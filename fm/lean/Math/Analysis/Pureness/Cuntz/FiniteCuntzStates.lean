@@ -1,6 +1,6 @@
-import analysis.pureness.cuntz.FiniteCuntzAlmostUnperforation
-import analysis.pureness.cuntz.SemigroupComparisonArithmetic
-import analysis.pureness.cuntz.SemigroupStateBounds
+import Analysis.Pureness.Cuntz.FiniteCuntzAlmostUnperforation
+import Analysis.Pureness.Cuntz.SemigroupComparisonArithmetic
+import Analysis.Pureness.Cuntz.SemigroupStateBounds
 
 namespace OAI
 noncomputable section

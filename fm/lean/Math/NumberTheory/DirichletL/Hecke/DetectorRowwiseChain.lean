@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRowwise
+import NumberTheory.DirichletL.Hecke.DetectorRowwise
 
 namespace OAI
 

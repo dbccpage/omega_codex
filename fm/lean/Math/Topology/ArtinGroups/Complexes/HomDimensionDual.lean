@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.ProbeSwapIso
+import Topology.ArtinGroups.Quivers.ProbeSwapIso
 
 namespace OAI
 

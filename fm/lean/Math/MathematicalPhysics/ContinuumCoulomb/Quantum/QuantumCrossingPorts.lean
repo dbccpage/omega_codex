@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedSharedEdge
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedSharedEdge
 
 namespace OAI
 

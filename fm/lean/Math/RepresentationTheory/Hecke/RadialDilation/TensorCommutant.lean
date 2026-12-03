@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.TestSections
+import RepresentationTheory.Hecke.RadialDilation.TestSections
 
 /-! # Tensor Commutant -/
 

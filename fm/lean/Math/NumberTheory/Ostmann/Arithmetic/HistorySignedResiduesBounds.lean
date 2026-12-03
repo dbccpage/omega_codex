@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNormBasic
-import number_theory.ostmann.arithmetic.HistorySignedResiduesLift
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNormBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesLift
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.tensor.BalancedTensorEquiv
-import algebra.auslander_reiten.bar.BarScalarCoordinates
-import algebra.auslander_reiten.tensor.ExternalTensorScalar
-import algebra.auslander_reiten.bar.BarBalancedCompatibility
+import Algebra.AuslanderReiten.Tensor.BalancedTensorEquiv
+import Algebra.AuslanderReiten.Bar.BarScalarCoordinates
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalar
+import Algebra.AuslanderReiten.Bar.BarBalancedCompatibility
 
 namespace OAI
 

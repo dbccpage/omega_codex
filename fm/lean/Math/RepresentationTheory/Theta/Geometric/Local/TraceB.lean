@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.LocalBasis
-import representation_theory.theta.geometric.local.TraceIntegrality
-import representation_theory.theta.geometric.reference.PolarizationMultiple
+import RepresentationTheory.Theta.Geometric.Reference.LocalBasis
+import RepresentationTheory.Theta.Geometric.Local.TraceIntegrality
+import RepresentationTheory.Theta.Geometric.Reference.PolarizationMultiple
 
 /-! # Trace B -/
 

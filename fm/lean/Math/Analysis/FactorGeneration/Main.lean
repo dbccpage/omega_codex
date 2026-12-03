@@ -1,6 +1,6 @@
-import analysis.factor_generation.Generation
-import analysis.factor_generation.PredualContinuity
-import analysis.factor_generation.TraceTransport
+import Analysis.FactorGeneration.Generation
+import Analysis.FactorGeneration.PredualContinuity
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

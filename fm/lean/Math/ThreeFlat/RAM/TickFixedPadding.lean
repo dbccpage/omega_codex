@@ -1,5 +1,5 @@
-import three_flat.ram.TickPaddedBankRun
-import three_flat.ram.HistoryCompiledRows
+import ThreeFlat.RAM.TickPaddedBankRun
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # One terminal initializer for every forest of a fixed-capacity tick -/

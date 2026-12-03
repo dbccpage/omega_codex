@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.GeometricBlockIso
-import algebraic_geometry.isogenies.neighbor_counting.StandardResidueSplitting
-import algebraic_geometry.isogenies.neighbor_counting.lifted.BlockRank
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.GeometricBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.StandardResidueSplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.BlockRank
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveSubspaces
 
 /-! # Ordinary Splitting -/
 

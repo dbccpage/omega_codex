@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.HaarPolynomialGamma
-import probability.invariant_ising.haar.HaarPolynomialCurve
-import probability.invariant_ising.haar.HaarHessianBound
+import Probability.InvariantIsing.Haar.HaarPolynomialGamma
+import Probability.InvariantIsing.Haar.HaarPolynomialCurve
+import Probability.InvariantIsing.Haar.HaarHessianBound
 
 namespace OAI
 

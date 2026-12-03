@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.site_tensor.Ops
-import linear_algebra.spectral_books.site_tensor.Quotient
-import linear_algebra.spectral_books.site_tensor.Sum
-import linear_algebra.spectral_books.site_tensor.AddLaws
-import linear_algebra.spectral_books.site_tensor.MulLaws
-import linear_algebra.spectral_books.site_tensor.Distrib
+import LinearAlgebra.SpectralBooks.SiteTensor.Ops
+import LinearAlgebra.SpectralBooks.SiteTensor.Quotient
+import LinearAlgebra.SpectralBooks.SiteTensor.Sum
+import LinearAlgebra.SpectralBooks.SiteTensor.AddLaws
+import LinearAlgebra.SpectralBooks.SiteTensor.MulLaws
+import LinearAlgebra.SpectralBooks.SiteTensor.Distrib
 
 /-! # The semiring of tensors up to mutual restriction
 

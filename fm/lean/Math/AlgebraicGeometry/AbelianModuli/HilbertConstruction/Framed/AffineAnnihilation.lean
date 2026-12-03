@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.TransitionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.TransitionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
 
 /-! # Affine Annihilation -/
 

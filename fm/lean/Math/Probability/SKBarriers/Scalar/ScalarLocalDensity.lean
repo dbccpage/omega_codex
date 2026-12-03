@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyScoreBound
-import probability.sk_barriers.scalar.ScalarLevelRepresentation
+import Probability.SKBarriers.Hierarchy.HierarchyScoreBound
+import Probability.SKBarriers.Scalar.ScalarLevelRepresentation
 
 namespace OAI
 

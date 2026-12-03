@@ -1,9 +1,9 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import computability.quantum_factoring.BitStackListFold
-import computability.quantum_factoring.BitStackListOps
-import optimization.linear_programming.price_game.ControlEncodingBounds
-import optimization.linear_programming.price_game.MarketDenominator
-import optimization.linear_programming.price_game.MomentRational
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Computability.QuantumFactoring.BitStackListFold
+import Computability.QuantumFactoring.BitStackListOps
+import Optimization.LinearProgramming.PriceGame.ControlEncodingBounds
+import Optimization.LinearProgramming.PriceGame.MarketDenominator
+import Optimization.LinearProgramming.PriceGame.MomentRational
 
 /-! # Compiled rational and binary weight folds for a trial preparation -/
 

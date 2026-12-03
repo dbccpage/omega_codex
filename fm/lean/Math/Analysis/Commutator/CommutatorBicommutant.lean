@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CStarContractiveLifts
-import analysis.commutator.CommutatorPerturbation
-import analysis.commutator.MatrixTowerGNS
+import Analysis.Commutator.CStarContractiveLifts
+import Analysis.Commutator.CommutatorPerturbation
+import Analysis.Commutator.MatrixTowerGNS
 
 namespace OAI
 

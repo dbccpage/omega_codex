@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.ProductMerge
-import probability.sk_barriers.replicas.TripleSchedule
+import Probability.SKBarriers.Replicas.ProductMerge
+import Probability.SKBarriers.Replicas.TripleSchedule
 
 namespace OAI
 

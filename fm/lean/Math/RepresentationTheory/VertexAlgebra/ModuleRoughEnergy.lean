@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleBootstrap
-import representation_theory.vertex_algebra.ModuleSpectralNorms
+import RepresentationTheory.VertexAlgebra.ModuleBootstrap
+import RepresentationTheory.VertexAlgebra.ModuleSpectralNorms
 
 namespace OAI
 

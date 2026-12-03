@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.VaughanTypeI
-import number_theory.egyptian_fractions.RealTypeI
+import NumberTheory.EgyptianFractions.VaughanTypeI
+import NumberTheory.EgyptianFractions.RealTypeI
 
 namespace OAI
 /-!

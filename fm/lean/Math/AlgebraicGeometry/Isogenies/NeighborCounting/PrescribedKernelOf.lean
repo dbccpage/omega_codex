@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescription
-import algebraic_geometry.isogenies.neighbor_counting.ProjectorLevels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescription
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProjectorLevels
 
 /-! # Prescribed Kernel Of -/
 

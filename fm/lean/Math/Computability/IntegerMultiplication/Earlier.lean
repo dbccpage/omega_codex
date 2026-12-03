@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Fleet
-import computability.integer_multiplication.adic.Suffix
+import Computability.IntegerMultiplication.Strip.Fleet
+import Computability.IntegerMultiplication.Adic.Suffix
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeODEUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeODEUniqueness
 
 namespace OAI
 

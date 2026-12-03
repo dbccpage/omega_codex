@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.machines.RegisterOperators
+import GroupTheory.PeriodicGroups.Machines.RegisterOperators
 
 namespace OAI
 

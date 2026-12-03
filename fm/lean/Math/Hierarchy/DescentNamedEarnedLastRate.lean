@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedEarnedCalendarRates
-import hierarchy.DescentTerminalEarnedFrontier
+import Hierarchy.DescentNamedEarnedCalendarRates
+import Hierarchy.DescentTerminalEarnedFrontier
 
 namespace OAI
 /-! # One terminal address exponent before selecting the calendar and the aperture -/

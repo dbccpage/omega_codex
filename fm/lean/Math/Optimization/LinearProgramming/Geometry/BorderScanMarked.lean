@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderCandidateMarked
-import optimization.linear_programming.geometry.BorderScanLoopMarked
-import optimization.linear_programming.geometry.BorderScan
+import Optimization.LinearProgramming.Geometry.BorderCandidateMarked
+import Optimization.LinearProgramming.Geometry.BorderScanLoopMarked
+import Optimization.LinearProgramming.Geometry.BorderScan
 
 /-! The actual rational triple materializer for one prefix of a signed-minor family. -/
 namespace OAI

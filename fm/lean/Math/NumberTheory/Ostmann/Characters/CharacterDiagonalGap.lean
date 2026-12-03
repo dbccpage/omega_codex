@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterIntervalGeometry
-import number_theory.ostmann.characters.CharacterDiagonalBudget
+import NumberTheory.Ostmann.Characters.CharacterIntervalGeometry
+import NumberTheory.Ostmann.Characters.CharacterDiagonalBudget
 
 namespace OAI
 

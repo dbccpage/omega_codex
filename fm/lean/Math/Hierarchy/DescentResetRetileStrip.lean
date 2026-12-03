@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetainedChart
-import hierarchy.DescentOverlapBooks
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentResetRetainedChart
+import Hierarchy.DescentOverlapBooks
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # A shared static stride for arbitrary lane changes of all physical predecessor banks -/

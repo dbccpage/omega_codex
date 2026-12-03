@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatAbs
-import geometry.weak_hessian.local_bounds.CostContinuity
-import geometry.weak_hessian.local_bounds.RadialCost
-import geometry.weak_hessian.entropy.CostTopology
+import Geometry.WeakHessian.HeatFlow.CheegerHeatAbs
+import Geometry.WeakHessian.LocalBounds.CostContinuity
+import Geometry.WeakHessian.LocalBounds.RadialCost
+import Geometry.WeakHessian.Entropy.CostTopology
 
 namespace OAI
 

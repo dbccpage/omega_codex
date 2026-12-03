@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state.Negative
-import probability.three_state.Supercritical
+import Probability.ThreeState.Negative
+import Probability.ThreeState.Supercritical
 
 namespace OAI
 

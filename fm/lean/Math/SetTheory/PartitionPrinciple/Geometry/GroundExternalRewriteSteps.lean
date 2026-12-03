@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.ExternalWordRewriteFormulas
+import SetTheory.PartitionPrinciple.Definability.ExternalWordRewriteFormulas
 
 namespace OAI
 

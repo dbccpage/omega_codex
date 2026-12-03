@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.UniformGroundStateCountControl
+import Analysis.CoulombRadii.LimitTheory.UniformGroundStateCountControl
 
 namespace OAI
 

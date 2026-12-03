@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridLanes
-import computability.border_vnp.CellPacketInputSize
+import Computability.BorderVNP.PackedGridLanes
+import Computability.BorderVNP.CellPacketInputSize
 
 /-! # Stored metadata and expanded visits of an initial private cell
 

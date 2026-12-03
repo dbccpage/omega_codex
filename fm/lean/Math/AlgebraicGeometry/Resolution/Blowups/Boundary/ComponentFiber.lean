@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.boundary.TransverseCoordinateFiber
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.boundary_model.EquationCongruence
-import algebraic_geometry.resolution.blowups.boundary.OpenChartComposition
-import algebraic_geometry.resolution.blowups.boundary.ChartEtaleBaseChange
-import algebraic_geometry.resolution.blowups.QuotientPrincipalOpenEquiv
-import algebraic_geometry.resolution.blowups.PrincipalOpenFactorization
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TransverseCoordinateFiber
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.EquationCongruence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartComposition
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ChartEtaleBaseChange
+import AlgebraicGeometry.Resolution.Blowups.QuotientPrincipalOpenEquiv
+import AlgebraicGeometry.Resolution.Blowups.PrincipalOpenFactorization
 
 /-! # Component Fiber -/
 

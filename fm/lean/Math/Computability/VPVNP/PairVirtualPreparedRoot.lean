@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVirtualRootBudget
-import computability.vpvnp.PairVirtualVertexRoot
-import computability.vpvnp.PairVertexRootEntry
-import computability.vpvnp.PairVertexRootEntryRows
+import Computability.VPVNP.PairVirtualRootBudget
+import Computability.VPVNP.PairVirtualVertexRoot
+import Computability.VPVNP.PairVertexRootEntry
+import Computability.VPVNP.PairVertexRootEntryRows
 
 /-!
 # The selected calendar reaches its actual native root

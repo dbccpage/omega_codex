@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenUntouchedGeneric
-import computability.degree_rigidity.cohen_forcing.CohenFactorReconstruction
+import Computability.DegreeRigidity.CohenForcing.CohenUntouchedGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenFactorReconstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualWordInputs
-import number_theory.two_point.walks.ClosedWordStateMask
-import number_theory.two_point.walks.WordDegreeSupport
+import NumberTheory.TwoPoint.Bounds.ActualWordInputs
+import NumberTheory.TwoPoint.Walks.ClosedWordStateMask
+import NumberTheory.TwoPoint.Walks.WordDegreeSupport
 
 namespace OAI
 

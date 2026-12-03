@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineRegularMetadata
+import Computability.DirectedFeedback.Machines.MachineRegularMetadata
 
 namespace OAI
 

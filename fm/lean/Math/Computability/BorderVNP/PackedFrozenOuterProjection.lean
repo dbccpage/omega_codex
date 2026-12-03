@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryWrappedProjection
-import computability.border_vnp.PackedFrozenBoundaryProjection
+import Computability.BorderVNP.PackedHistoryWrappedProjection
+import Computability.BorderVNP.PackedFrozenBoundaryProjection
 
 /-! # Projecting the real subdivision and return around all inner histogram words -/
 

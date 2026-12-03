@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SquareExponent
-import linear_algebra.spectral_books.CircuitRankSpecialization
+import LinearAlgebra.SpectralBooks.SquareExponent
+import LinearAlgebra.SpectralBooks.CircuitRankSpecialization
 
 /-! # The lower bound for circuits allowing division
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientDiagram
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientDiagram
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 

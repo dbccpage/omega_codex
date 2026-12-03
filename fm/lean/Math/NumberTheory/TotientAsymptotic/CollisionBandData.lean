@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CommonSquarefreeMass
-import number_theory.totient_asymptotic.DistinctLargestMass
+import NumberTheory.TotientAsymptotic.CommonSquarefreeMass
+import NumberTheory.TotientAsymptotic.DistinctLargestMass
 
 namespace OAI
 

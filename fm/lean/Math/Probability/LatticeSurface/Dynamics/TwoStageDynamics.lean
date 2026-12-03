@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.convexity.ClusterDynamics
+import Probability.LatticeSurface.Convexity.ClusterDynamics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceLineTails
+import Analysis.CircleDomains.Rigidity.TraceLineTails
 
 namespace OAI
 

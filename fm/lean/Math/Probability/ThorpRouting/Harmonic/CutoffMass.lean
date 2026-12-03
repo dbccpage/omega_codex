@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.SandwichShuffle
+import Probability.ThorpRouting.Harmonic.SandwichShuffle
 
 namespace OAI
 

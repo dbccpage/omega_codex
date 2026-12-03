@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingLevels
-import combinatorics.independent_sets.machines.MachineExpanderTable
+import Combinatorics.IndependentSets.Expansion.PreprocessingLevels
+import Combinatorics.IndependentSets.Machines.MachineExpanderTable
 
 namespace OAI
 

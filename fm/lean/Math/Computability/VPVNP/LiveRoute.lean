@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveStageLinkPaths
+import Computability.VPVNP.LiveStageLinkPaths
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.FinCases
 

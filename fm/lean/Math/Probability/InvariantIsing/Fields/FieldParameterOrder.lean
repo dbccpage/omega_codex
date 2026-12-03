@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianFamilyLocal
-import probability.invariant_ising.fields.FieldScalarOrder
+import Probability.InvariantIsing.Fields.FieldGaussianFamilyLocal
+import Probability.InvariantIsing.Fields.FieldScalarOrder
 
 namespace OAI
 

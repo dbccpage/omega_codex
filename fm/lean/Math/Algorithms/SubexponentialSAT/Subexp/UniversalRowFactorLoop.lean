@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.UniversalRowFactors
-import algorithms.subexponential_sat.subexp.CollisionStreamProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowFactors
+import Algorithms.SubexponentialSAT.Subexp.CollisionStreamProgram
 
 namespace OAI.Algorithms
 

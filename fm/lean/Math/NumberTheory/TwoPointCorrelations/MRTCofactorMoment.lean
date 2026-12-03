@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.MRTMixedPolynomial
-import number_theory.two_point_correlations.MRTShortEuler
-import number_theory.two_point_correlations.MRTCofactorMean
+import NumberTheory.TwoPointCorrelations.MRTMixedPolynomial
+import NumberTheory.TwoPointCorrelations.MRTShortEuler
+import NumberTheory.TwoPointCorrelations.MRTCofactorMean
 
 namespace OAI
 

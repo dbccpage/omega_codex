@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.DualPair
-import representation_theory.weil.local.FunctionsMetaplectic
+import RepresentationTheory.Weil.UnitarySplitting.DualPair
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
 
 /-! # Oscillator -/
 

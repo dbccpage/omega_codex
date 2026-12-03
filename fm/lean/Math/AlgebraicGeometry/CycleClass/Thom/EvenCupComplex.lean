@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupHomotopy
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupHomotopy
 
 /-! # Even Cup Complex -/
 

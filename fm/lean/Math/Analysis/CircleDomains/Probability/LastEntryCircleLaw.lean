@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.LastEntryLaw
-import analysis.circle_domains.probability.CircleSupportedLaw
+import Analysis.CircleDomains.Probability.LastEntryLaw
+import Analysis.CircleDomains.Probability.CircleSupportedLaw
 
 namespace OAI
 

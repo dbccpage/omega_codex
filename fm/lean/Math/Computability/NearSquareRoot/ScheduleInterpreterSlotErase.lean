@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterSlotTracks
+import Computability.NearSquareRoot.ScheduleInterpreterSlotTracks
 
 /-! # Erasing a scheduler tally and rewinding to its marked origin -/
 

@@ -1,6 +1,6 @@
-import hierarchy.GridReceiverTickDirectory
-import hierarchy.GridSimulationPadding
-import hierarchy.TickResourceBounds
+import Hierarchy.GridReceiverTickDirectory
+import Hierarchy.GridSimulationPadding
+import Hierarchy.TickResourceBounds
 
 namespace OAI
 /-! # The receiving tick's common startup fuel -/

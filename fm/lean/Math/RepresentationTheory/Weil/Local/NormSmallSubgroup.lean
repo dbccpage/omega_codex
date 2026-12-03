@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NormChartOperations
+import RepresentationTheory.Weil.Local.NormChartOperations
 import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-! # Norm Small Subgroup -/

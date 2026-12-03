@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphAlgebraicDirections
-import measure_theory.falconer.estimates.FrechetCompositionScale
+import MeasureTheory.Falconer.Graphs.GraphAlgebraicDirections
+import MeasureTheory.Falconer.Estimates.FrechetCompositionScale
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 
 namespace OAI

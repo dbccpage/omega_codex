@@ -1,4 +1,4 @@
-import number_theory.catalan.determinants.TwoAdicSmoothedMinor
+import NumberTheory.Catalan.Determinants.TwoAdicSmoothedMinor
 
 namespace OAI
 

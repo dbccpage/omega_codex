@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointsOrdinaryKernelData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RestrictedPlace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FixedLieCharacter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsFixedPoint
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsPointHeights
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointsOrdinaryKernelData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RestrictedPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FixedLieCharacter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsFixedPoint
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsPointHeights
 
 /-! # Restricted Ordinary Kernel Data -/
 

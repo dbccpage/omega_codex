@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodFamilies
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicSections
-import algebraic_geometry.comparison.betti.KaehlerEquivalence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodFamilies
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicSections
+import AlgebraicGeometry.Comparison.Betti.KaehlerEquivalence
 
 /-! # Period Smooth Comparison -/
 

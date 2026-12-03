@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.EndpointSupports
+import Combinatorics.SharpRamsey.Selection.EndpointSupports
 
 namespace OAI
 

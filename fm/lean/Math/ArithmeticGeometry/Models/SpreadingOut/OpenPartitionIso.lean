@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.SplitCoproducts
+import ArithmeticGeometry.Models.SpreadingOut.SplitCoproducts
 
 /-! # Open Partition Iso -/
 

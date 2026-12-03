@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.Magnitudes
-import combinatorics.low_space_subset_sum.streams.DictionaryPrefixes
+import Combinatorics.LowSpaceSubsetSum.Counting.Magnitudes
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryPrefixes
 import Mathlib.Data.Nat.Bitwise
 import Mathlib.Data.List.OfFn
 

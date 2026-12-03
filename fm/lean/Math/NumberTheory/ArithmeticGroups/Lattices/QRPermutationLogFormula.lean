@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PermutationMatrixUnits
-import number_theory.arithmetic_groups.lattices.OperatorQRLogTranslation
+import NumberTheory.ArithmeticGroups.Lattices.PermutationMatrixUnits
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRLogTranslation
 
 /-! # QR Permutation Log Formula -/
 

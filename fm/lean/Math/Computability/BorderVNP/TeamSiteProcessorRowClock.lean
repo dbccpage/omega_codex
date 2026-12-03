@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteProcessorRowIff
+import Computability.BorderVNP.TeamSiteProcessorRowIff
 
 /-! # The measured clock for a native certificate on the physical input row
 

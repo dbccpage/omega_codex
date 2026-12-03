@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.Emission
-import computability.quantum_factoring.NativeAIGVector
-import computability.quantum_factoring.NativeAIGBounds
+import Computability.QuantumFactoring.Emission
+import Computability.QuantumFactoring.NativeAIGVector
+import Computability.QuantumFactoring.NativeAIGBounds
 
 namespace OAI
 

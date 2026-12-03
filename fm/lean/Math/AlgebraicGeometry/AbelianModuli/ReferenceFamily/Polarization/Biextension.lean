@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.BiextensionFormulaTransport
-import algebraic_geometry.abelian_moduli.reference_family.polarization.Adjoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BiextensionFormulaTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.Adjoints
 
 /-! # Biextension -/
 

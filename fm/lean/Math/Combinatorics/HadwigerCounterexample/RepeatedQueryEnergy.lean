@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.EmpiricalInformation
+import Combinatorics.HadwigerCounterexample.EmpiricalInformation
 
 namespace OAI
 

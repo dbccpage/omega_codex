@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.ConcreteTensorFiberMaps
-import algebra.auslander_reiten.hom_complex.FullHomZeroProjection
+import Algebra.AuslanderReiten.Evaluation.ConcreteTensorFiberMaps
+import Algebra.AuslanderReiten.HomComplex.FullHomZeroProjection
 
 namespace OAI
 

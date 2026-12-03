@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MetadataStart
-import optimization.linear_programming.bit_ram.NativeMetadataEffect
+import Optimization.LinearProgramming.Compression.MetadataStart
+import Optimization.LinearProgramming.BitRAM.NativeMetadataEffect
 
 /-! Link an appended wire with the configured bit-machine entry, without touching its numerical cache. -/
 namespace OAI

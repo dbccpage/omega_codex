@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalShrinkAdmission
-import three_flat.diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.PhysicalShrinkAdmission
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
 
 namespace OAI
 /-! # Word-space bounds for the actual shrinking stage and its integral layout scores -/

@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarWeights
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Representatives
-import representation_theory.hecke.radial_dilation.Cm
-import representation_theory.hecke.radial_dilation.Mem
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarWeights
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Representatives
+import RepresentationTheory.Hecke.RadialDilation.Cm
+import RepresentationTheory.Hecke.RadialDilation.Mem
 
 /-! # Dilation -/
 

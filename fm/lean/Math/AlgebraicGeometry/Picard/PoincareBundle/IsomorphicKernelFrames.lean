@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.Rigidity
-import algebraic_geometry.picard.poincare_bundle.vertical.KernelFrameRigidity
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.Rigidity
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.KernelFrameRigidity
 
 /-! # Isomorphic Kernel Frames -/
 

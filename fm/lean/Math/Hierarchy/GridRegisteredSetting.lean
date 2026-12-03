@@ -1,13 +1,13 @@
-import hierarchy.GridRegisteredRunData
-import hierarchy.GridRegisteredCosts
-import hierarchy.GridPhysicalSelectorOrder
-import hierarchy.GridSelector
-import hierarchy.TickResourceBounds
-import hierarchy.GridIdleLayout
-import hierarchy.GridProgrammed
-import hierarchy.GridThroughScheduled
-import hierarchy.NativeFactorOrdinal
-import hierarchy.FactorPinBudget
+import Hierarchy.GridRegisteredRunData
+import Hierarchy.GridRegisteredCosts
+import Hierarchy.GridPhysicalSelectorOrder
+import Hierarchy.GridSelector
+import Hierarchy.TickResourceBounds
+import Hierarchy.GridIdleLayout
+import Hierarchy.GridProgrammed
+import Hierarchy.GridThroughScheduled
+import Hierarchy.NativeFactorOrdinal
+import Hierarchy.FactorPinBudget
 
 namespace OAI
 /-! # The settings selected by the registered costs of the actual compressed machine

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalTileLookup
-import computability.border_vnp.DiagonalExternalGridHosts
-import computability.border_vnp.FiniteSewnFieldLanes
+import Computability.BorderVNP.DiagonalExternalTileLookup
+import Computability.BorderVNP.DiagonalExternalGridHosts
+import Computability.BorderVNP.FiniteSewnFieldLanes
 
 /-! # The actual grouped field lane at a team, tile, and copy offset
 

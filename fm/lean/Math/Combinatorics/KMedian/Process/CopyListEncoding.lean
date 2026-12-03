@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalKernel
-import combinatorics.k_median.geometry.GraphListOperations
+import Combinatorics.KMedian.Rounding.RationalPhysicalKernel
+import Combinatorics.KMedian.Geometry.GraphListOperations
 
 namespace OAI
 

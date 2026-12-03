@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.LargeChord
-import analysis.sphere_isometry.SmallChord
+import Analysis.SphereIsometry.LargeChord
+import Analysis.SphereIsometry.SmallChord
 
 namespace OAI
 

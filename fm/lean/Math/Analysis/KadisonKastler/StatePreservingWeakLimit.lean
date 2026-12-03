@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ContractiveWeakLimit
-import analysis.kadison_kastler.TomiyamaDenseProjections
-import analysis.kadison_kastler.ProjectionModuleMaps
+import Analysis.KadisonKastler.ContractiveWeakLimit
+import Analysis.KadisonKastler.TomiyamaDenseProjections
+import Analysis.KadisonKastler.ProjectionModuleMaps
 
 namespace OAI
 

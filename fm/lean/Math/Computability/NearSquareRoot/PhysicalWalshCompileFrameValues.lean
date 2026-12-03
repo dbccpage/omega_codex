@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileFrameHeader
-import computability.near_square_root.PhysicalWalshNodeBase
+import Computability.NearSquareRoot.PhysicalWalshCompileFrameHeader
+import Computability.NearSquareRoot.PhysicalWalshNodeBase
 
 /-! # Values and storage expenses of the compiled recursive Walsh frames -/
 

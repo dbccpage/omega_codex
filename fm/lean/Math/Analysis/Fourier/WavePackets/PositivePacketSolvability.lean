@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.SectorSolutionAdapter
-import analysis.fourier.wave_packets.packet.SmoothAssembly
-import analysis.fourier.wave_packets.rough.packet.LocalSmooth
+import Analysis.Fourier.WavePackets.SectorSolutionAdapter
+import Analysis.Fourier.WavePackets.Packet.SmoothAssembly
+import Analysis.Fourier.WavePackets.Rough.Packet.LocalSmooth
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticParameterGrid
+import NumberTheory.Ostmann.Quadratic.QuadraticParameterGrid
 
 namespace OAI
 

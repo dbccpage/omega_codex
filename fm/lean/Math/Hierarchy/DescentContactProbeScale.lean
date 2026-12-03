@@ -1,5 +1,5 @@
-import hierarchy.DescentContactCostUnit
-import hierarchy.DescentContactPreROMPrice
+import Hierarchy.DescentContactCostUnit
+import Hierarchy.DescentContactPreROMPrice
 
 namespace OAI
 /-! # Direct-contact probes from the original host and its finite installed shapes -/

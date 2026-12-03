@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.similarity.CompletelyBounded
+import Analysis.KadisonSimilarity.Similarity.CompletelyBounded
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
 
 namespace OAI

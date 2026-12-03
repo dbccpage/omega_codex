@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ShortTransformMeasurable
+import Analysis.LipschitzHilbert.Estimates.ShortTransformMeasurable
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import Mathlib.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
 

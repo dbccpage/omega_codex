@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPublishedRows
+import Hierarchy.DescentOrdinaryPublishedRows
 
 namespace OAI
 /-! # The original registered geometry, prior role counts and operand words at a single native cell -/

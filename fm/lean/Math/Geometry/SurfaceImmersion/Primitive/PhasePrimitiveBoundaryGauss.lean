@@ -1,11 +1,11 @@
-import geometry.surface_immersion.primitive.PhasePrimitiveMetricRead
-import geometry.surface_immersion.geometry.AmplitudeBoundaryMetric
-import geometry.surface_immersion.geometry.OrderedBoundaryInvariant
-import geometry.surface_immersion.atlas.PhaseMetricRegularity
-import geometry.surface_immersion.geometry.InverseTensorPullback
-import geometry.surface_immersion.atlas.PhaseMetricRead
-import geometry.surface_immersion.geometry.LocalizedTensorPullbackBound
-import geometry.surface_immersion.atlas.AtlasTensorTransition
+import Geometry.SurfaceImmersion.Primitive.PhasePrimitiveMetricRead
+import Geometry.SurfaceImmersion.Geometry.AmplitudeBoundaryMetric
+import Geometry.SurfaceImmersion.Geometry.OrderedBoundaryInvariant
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRegularity
+import Geometry.SurfaceImmersion.Geometry.InverseTensorPullback
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRead
+import Geometry.SurfaceImmersion.Geometry.LocalizedTensorPullbackBound
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorTransition
 
 namespace OAI
 

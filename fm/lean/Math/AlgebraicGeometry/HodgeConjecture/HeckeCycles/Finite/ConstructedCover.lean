@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BareKernelFin
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.OscillatorReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BareKernelFin
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.OscillatorReindex
 
 /-! # Constructed Cover -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedPushforwardExactness
-import algebraic_geometry.hodge_conjecture.degree_two.SingularSheafZeroResolution
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedPushforwardExactness
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularSheafZeroResolution
 
 /-! # Closed Source Resolution -/
 

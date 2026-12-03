@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.ClassPairingNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyNaturality
-import algebraic_geometry.abelian_moduli.reference_family.HomologyPairingAntisymmetry
-import representation_theory.theta.geometric.QuotientDifferenceFibers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ClassPairingNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomologyPairingAntisymmetry
+import RepresentationTheory.Theta.Geometric.QuotientDifferenceFibers
 
 /-! # Line Period Pairing -/
 

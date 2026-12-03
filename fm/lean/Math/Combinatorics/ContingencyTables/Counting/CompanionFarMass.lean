@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionPhysicalNormalizer
+import Combinatorics.ContingencyTables.Counting.CompanionPhysicalNormalizer
 
 namespace OAI
 

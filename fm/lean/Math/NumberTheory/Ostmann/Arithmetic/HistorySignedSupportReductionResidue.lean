@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedSupportReductionShape
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSupportReductionShape
 
 namespace OAI
 

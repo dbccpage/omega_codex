@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPhysicalSparseReportRead
-import computability.border_vnp.RoutingISAScheduleClockPublishedFields
+import Computability.BorderVNP.DiagonalPhysicalSparseReportRead
+import Computability.BorderVNP.RoutingISAScheduleClockPublishedFields
 
 /-! # The native builder's ordered sidecar on every sampled report path -/
 

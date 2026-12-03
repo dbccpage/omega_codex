@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.ClassUnits
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.ClassUnits
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
 
 /-! # Power Classes -/
 

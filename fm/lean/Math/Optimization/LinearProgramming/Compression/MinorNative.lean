@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.MinorAssignments
-import optimization.linear_programming.compression.ComputedEpoch
-import optimization.linear_programming.compression.RequestNative
+import Optimization.LinearProgramming.Compression.MinorAssignments
+import Optimization.LinearProgramming.Compression.ComputedEpoch
+import Optimization.LinearProgramming.Compression.RequestNative
 
 /-! An executed generator commitment and native lattice-reduced request procedure on the
 nonzero minors of a rational complementary matrix pair. -/

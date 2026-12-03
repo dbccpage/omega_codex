@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.NonarchimedeanNormGaussian
-import representation_theory.theta.adelic.RealNormGaussian
-import representation_theory.theta.adelic.QuadraticNormTransport
-import representation_theory.weil.local.Analytic
+import RepresentationTheory.Theta.Adelic.NonarchimedeanNormGaussian
+import RepresentationTheory.Theta.Adelic.RealNormGaussian
+import RepresentationTheory.Theta.Adelic.QuadraticNormTransport
+import RepresentationTheory.Weil.Local.Analytic
 
 /-! # Local Norm Gaussian -/
 

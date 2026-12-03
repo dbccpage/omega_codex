@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceEnvelopeWeightComparison
+import Analysis.LipschitzHilbert.Trees.SourceEnvelopeWeightComparison
 
 namespace OAI
 

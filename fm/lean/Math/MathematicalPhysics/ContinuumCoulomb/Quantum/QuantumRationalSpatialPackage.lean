@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalFork
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPlaced
-import mathematical_physics.continuum_coulomb.quantum.QuantumAnchorDensity
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalFork
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPlaced
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAnchorDensity
 
 namespace OAI
 

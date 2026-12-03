@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.selection.SelectionFirstAbortFinal
-import combinatorics.balanced_ryser.selection.SelectionHistoryFinalLaw
-import combinatorics.balanced_ryser.selection.SelectionPostabort
+import Combinatorics.BalancedRyser.Selection.SelectionFirstAbortFinal
+import Combinatorics.BalancedRyser.Selection.SelectionHistoryFinalLaw
+import Combinatorics.BalancedRyser.Selection.SelectionPostabort
 
 namespace OAI
 

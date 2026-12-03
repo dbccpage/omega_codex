@@ -1,8 +1,8 @@
-import analysis.mass_action.SignTolerance
-import analysis.mass_action.SmallParameter
-import analysis.mass_action.MonomialOrder
-import analysis.mass_action.PlateauCertificate
-import analysis.mass_action.MassActionFlux
+import Analysis.MassAction.SignTolerance
+import Analysis.MassAction.SmallParameter
+import Analysis.MassAction.MonomialOrder
+import Analysis.MassAction.PlateauCertificate
+import Analysis.MassAction.MassActionFlux
 
 namespace OAI
 

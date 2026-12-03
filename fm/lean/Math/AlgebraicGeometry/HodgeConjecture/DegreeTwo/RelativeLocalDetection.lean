@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
-import algebraic_geometry.cycle_class.geometric.SupportedGerms
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
+import AlgebraicGeometry.CycleClass.Geometric.SupportedGerms
 
 /-! # Relative Local Detection -/
 

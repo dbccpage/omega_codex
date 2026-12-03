@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.InvariantPullbackChart
-import algebraic_geometry.complex_multiplication.ManifoldScalarRestriction
-import analysis.differential_forms.manifold.Bidegree
-import analysis.differential_forms.manifold.ComplexCharts
+import AlgebraicGeometry.ComplexMultiplication.InvariantPullbackChart
+import AlgebraicGeometry.ComplexMultiplication.ManifoldScalarRestriction
+import Analysis.DifferentialForms.Manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.ComplexCharts
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 
 /-! # Invariant Pullback -/

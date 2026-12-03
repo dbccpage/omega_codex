@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationCharts
-import algebraic_geometry.divisors.line_bundles.integral.ClosureLocalization
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ResidueDegree
-import algebraic_geometry.divisors.line_bundles.LocalizationRationalOrder
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationCharts
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosureLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ResidueDegree
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationRationalOrder
 
 /-! # Normalization Stalks -/
 

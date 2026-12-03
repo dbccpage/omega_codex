@@ -3,11 +3,11 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.SingularFlasqueOn
-import algebraic_geometry.cohomology.AmbientInjectiveResolution
-import algebraic_geometry.complex_point.ProjectiveHausdorff
-import algebraic_geometry.complex_point.ProjectiveParacompact
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.SingularFlasqueOn
+import AlgebraicGeometry.Cohomology.AmbientInjectiveResolution
+import AlgebraicGeometry.ComplexPoint.ProjectiveHausdorff
+import AlgebraicGeometry.ComplexPoint.ProjectiveParacompact
 
 /-! # Supported Singular Model -/
 

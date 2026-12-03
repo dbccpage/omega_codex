@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SeparableAlgebraPair
-import analysis.kadison_kastler.SeparableReducingSpace
+import Analysis.KadisonKastler.SeparableAlgebraPair
+import Analysis.KadisonKastler.SeparableReducingSpace
 
 namespace OAI
 

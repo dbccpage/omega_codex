@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.HighRankReplacement
-import combinatorics.sharp_ramsey.exposure.DominatedMixture
-import combinatorics.sharp_ramsey.selection.MixedLoss
+import Combinatorics.SharpRamsey.Execution.HighRankReplacement
+import Combinatorics.SharpRamsey.Exposure.DominatedMixture
+import Combinatorics.SharpRamsey.Selection.MixedLoss
 
 namespace OAI
 

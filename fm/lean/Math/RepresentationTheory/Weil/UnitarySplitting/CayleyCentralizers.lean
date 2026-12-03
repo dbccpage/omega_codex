@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.WeakGaussianCovariance
-import representation_theory.weil.unitary_splitting.PositiveCommutation
-import representation_theory.weil.unitary_splitting.CanonicalCayleyLift
+import RepresentationTheory.Weil.UnitarySplitting.WeakGaussianCovariance
+import RepresentationTheory.Weil.UnitarySplitting.PositiveCommutation
+import RepresentationTheory.Weil.UnitarySplitting.CanonicalCayleyLift
 
 /-! # Cayley Centralizers -/
 

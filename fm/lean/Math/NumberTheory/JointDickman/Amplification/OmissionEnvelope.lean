@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RegularOmissionEntropy
+import NumberTheory.JointDickman.Amplification.RegularOmissionEntropy
 
 namespace OAI
 

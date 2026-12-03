@@ -1,8 +1,8 @@
-import hierarchy.CorrectionFrame
-import three_flat.bit_network.CopyTables
-import three_flat.bit_network.CopyDegree
-import three_flat.bit_network.PinMap
-import three_flat.routing.TypedWiring
+import Hierarchy.CorrectionFrame
+import ThreeFlat.BitNetwork.CopyTables
+import ThreeFlat.BitNetwork.CopyDegree
+import ThreeFlat.BitNetwork.PinMap
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Exposed catalyst ports for independent rows

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TateAction
-import algebraic_geometry.abelian_scheme.tate_comparison.Evaluation
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.Evaluation
 
 /-! # Torsion Action -/
 

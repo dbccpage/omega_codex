@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.IntegralDeformation
-import algebraic_geometry.divisors.line_bundles.global.SpecialFiberCartier
-import algebraic_geometry.divisors.line_bundles.scheme.PrincipalImmersionPair
+import AlgebraicGeometry.Divisors.LineBundles.Graph.IntegralDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecialFiberCartier
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PrincipalImmersionPair
 
 /-! # Special Fiber Section -/
 

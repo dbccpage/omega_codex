@@ -1,7 +1,7 @@
-import measure_theory.dyadic_avoidance.WindowExceptionalTransfer
-import measure_theory.dyadic_avoidance.WindowFixedScale
-import measure_theory.dyadic_avoidance.RoutedExposure
-import measure_theory.dyadic_avoidance.CenterFailureBound
+import MeasureTheory.DyadicAvoidance.WindowExceptionalTransfer
+import MeasureTheory.DyadicAvoidance.WindowFixedScale
+import MeasureTheory.DyadicAvoidance.RoutedExposure
+import MeasureTheory.DyadicAvoidance.CenterFailureBound
 
 namespace OAI
 

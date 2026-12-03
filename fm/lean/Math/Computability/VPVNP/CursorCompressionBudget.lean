@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressionBudget
-import computability.vpvnp.CursorBounds
+import Computability.VPVNP.CompressionBudget
+import Computability.VPVNP.CursorBounds
 
 /-!
 # Communication of the routed cursor network after compression

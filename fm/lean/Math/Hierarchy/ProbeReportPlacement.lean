@@ -1,6 +1,6 @@
-import hierarchy.ProbePurchaseSockets
-import hierarchy.ProbeReportSockets
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.ProbePurchaseSockets
+import Hierarchy.ProbeReportSockets
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Positive reported links in the fixed supergroup table -/

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.ComputableInitial
+import MathematicalPhysics.NavierStokes.BalancedTransport.ComputableInitial
 
 namespace OAI
 

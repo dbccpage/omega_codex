@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.StageRetention
+import Probability.Ballisticity.Estimates.StageRetention
 
 namespace OAI
 

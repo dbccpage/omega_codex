@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingQuadraticWeight
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingQuadraticWeight
 
 namespace OAI
 

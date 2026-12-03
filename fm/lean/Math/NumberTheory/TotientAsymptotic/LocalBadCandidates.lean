@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalCandidateLists
-import number_theory.totient_asymptotic.PPTPrefixGrouping
+import NumberTheory.TotientAsymptotic.LocalCandidateLists
+import NumberTheory.TotientAsymptotic.PPTPrefixGrouping
 
 namespace OAI
 

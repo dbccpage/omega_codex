@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BudgetMeasurable
-import probability.ballisticity.estimates.GlobalProfile
+import Probability.Ballisticity.Estimates.BudgetMeasurable
+import Probability.Ballisticity.Estimates.GlobalProfile
 
 namespace OAI
 

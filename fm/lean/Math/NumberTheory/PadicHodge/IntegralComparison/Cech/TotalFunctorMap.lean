@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.TotalQuasiIso
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalQuasiIso
 
 /-! # Total Functor Map -/
 

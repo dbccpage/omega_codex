@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.GridProgram
+import Computability.MultitapeWeakETH.GridProgram
 
 /-! # Computing the exact real-power cutoff by integer comparisons -/
 

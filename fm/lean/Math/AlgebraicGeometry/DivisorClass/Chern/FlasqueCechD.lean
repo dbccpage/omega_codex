@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.abelian.CechComparison
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechComparison
 
 /-! # Flasque Cech D -/
 

@@ -1,5 +1,5 @@
-import probability.gamma_passage.GridCounting
-import probability.gamma_passage.GridConnection
+import Probability.GammaPassage.GridCounting
+import Probability.GammaPassage.GridConnection
 
 namespace OAI
 

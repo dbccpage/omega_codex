@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ConcreteSpectral
-import analysis.irrational_rotation.operators.VectorTraceState
-import analysis.irrational_rotation.spectral.SpectralNaturality
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
+import Analysis.IrrationalRotation.Operators.VectorTraceState
+import Analysis.IrrationalRotation.Spectral.SpectralNaturality
 
 namespace OAI
 

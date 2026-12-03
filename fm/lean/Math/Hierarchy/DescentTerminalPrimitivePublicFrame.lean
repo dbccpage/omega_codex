@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPrimitiveAny
+import Hierarchy.DescentTerminalPrimitiveAny
 
 namespace OAI
 /-! # Public field retained by the original primitive row procedure -/

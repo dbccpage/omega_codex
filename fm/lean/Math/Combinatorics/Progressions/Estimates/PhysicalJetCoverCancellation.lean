@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedResidueLabelCount
-import combinatorics.progressions.linear.AllocatedErrorAmbientKernel
+import Combinatorics.Progressions.Lattices.AllocatedResidueLabelCount
+import Combinatorics.Progressions.Linear.AllocatedErrorAmbientKernel
 
 namespace OAI
 

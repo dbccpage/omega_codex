@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.ChartSections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartSections
 
 /-! # Isomorphism -/
 

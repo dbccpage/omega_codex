@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CountableLawRestriction
+import Analysis.CircleDomains.Probability.CountableLawRestriction
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.Measure.Sum
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric

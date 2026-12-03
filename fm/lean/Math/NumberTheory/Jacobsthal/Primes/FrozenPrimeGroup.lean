@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.MovingStopMargins
+import NumberTheory.Jacobsthal.Paths.MovingStopMargins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.EncodedPaddingUnion
-import number_theory.two_point.bounds.FiniteSupportAverage
+import NumberTheory.TwoPoint.Bounds.EncodedPaddingUnion
+import NumberTheory.TwoPoint.Bounds.FiniteSupportAverage
 
 namespace OAI
 

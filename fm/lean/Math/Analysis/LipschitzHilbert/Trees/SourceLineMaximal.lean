@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineNesting
-import analysis.lipschitz_hilbert.estimates.MartingaleMaximalL2
+import Analysis.LipschitzHilbert.Fourier.DyadicLineNesting
+import Analysis.LipschitzHilbert.Estimates.MartingaleMaximalL2
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 

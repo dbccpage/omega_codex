@@ -1,4 +1,4 @@
-import analysis.triangular.energy.Basic
+import Analysis.Triangular.Energy.Basic
 
 namespace OAI
 

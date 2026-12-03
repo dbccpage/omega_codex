@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Annihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Annihilator
 
 /-! # Isotropy -/
 

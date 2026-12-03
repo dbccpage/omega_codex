@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ProductEuclideanCoordinates
+import Combinatorics.Progressions.Geometry.ProductEuclideanCoordinates
 
 namespace OAI
 

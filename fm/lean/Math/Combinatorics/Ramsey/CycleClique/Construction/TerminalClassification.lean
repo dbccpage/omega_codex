@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalIncrement
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalIncrement
 
 namespace OAI
 

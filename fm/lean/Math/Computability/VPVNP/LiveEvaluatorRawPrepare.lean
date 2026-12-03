@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorRAMPrepareImage
+import Computability.VPVNP.LiveEvaluatorRAMPrepareImage
 
 /-!
 # Preparing a transition from raw configuration words

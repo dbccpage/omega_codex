@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalPreparedInsertionProfiles
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalPreparedInsertionProfiles
 
 namespace OAI
 

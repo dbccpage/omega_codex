@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.IntegralEvalDifference
+import Geometry.WeakHessian.Calculus.IntegralEvalDifference
 
 namespace OAI
 

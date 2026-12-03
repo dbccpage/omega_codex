@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryNormalizedSubdivision
-import computability.border_vnp.PackedHistoryNormalizedReturn
-import computability.border_vnp.ShortenEnrichedNamedProgram
-import computability.border_vnp.PackedHistoryBoundaryBudget
+import Computability.BorderVNP.PackedHistoryNormalizedSubdivision
+import Computability.BorderVNP.PackedHistoryNormalizedReturn
+import Computability.BorderVNP.ShortenEnrichedNamedProgram
+import Computability.BorderVNP.PackedHistoryBoundaryBudget
 
 /-! # Compiling the actual enriched epoch on its routed input rows
 

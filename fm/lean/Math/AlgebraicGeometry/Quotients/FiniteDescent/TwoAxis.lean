@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.PairCohomology
-import algebraic_geometry.quotients.finite_descent.CechBoundary
-import algebraic_geometry.quotients.finite_descent.LocalCycleDetection
+import AlgebraicGeometry.Quotients.FiniteDescent.PairCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBoundary
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalCycleDetection
 
 /-! # Two Axis -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GlobalSections
 
 /-! # Coefficient Sections -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringLazy
-import computability.vertex_cover.pcp.PoweringLabels
-import computability.vertex_cover.pcp.PoweringDecoding
-import computability.vertex_cover.pcp.PoweringReturn
+import Computability.VertexCover.PCP.PoweringLazy
+import Computability.VertexCover.PCP.PoweringLabels
+import Computability.VertexCover.PCP.PoweringDecoding
+import Computability.VertexCover.PCP.PoweringReturn
 
 namespace OAI
 

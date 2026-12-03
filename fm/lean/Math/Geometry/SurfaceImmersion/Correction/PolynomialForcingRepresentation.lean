@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialGeometry
-import geometry.surface_immersion.correction.PolynomialCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialGeometry
+import Geometry.SurfaceImmersion.Correction.PolynomialCancellation
 
 namespace OAI
 

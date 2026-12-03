@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianFullRank
-import measure_theory.falconer.slicing.GaussianMultiband
-import measure_theory.falconer.slicing.SliceCoordinates
+import MeasureTheory.Falconer.Slicing.GaussianFullRank
+import MeasureTheory.Falconer.Slicing.GaussianMultiband
+import MeasureTheory.Falconer.Slicing.SliceCoordinates
 
 namespace OAI
 

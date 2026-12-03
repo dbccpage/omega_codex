@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ConditionalBalls
+import MeasureTheory.Falconer.Geometry.ConditionalBalls
 
 namespace OAI
 

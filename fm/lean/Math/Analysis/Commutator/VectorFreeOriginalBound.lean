@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeOriginalBound
-import analysis.commutator.RepresentedCornerBound
-import analysis.commutator.VectorStageGeneration
+import Analysis.Commutator.FreeOriginalBound
+import Analysis.Commutator.RepresentedCornerBound
+import Analysis.Commutator.VectorStageGeneration
 
 namespace OAI
 

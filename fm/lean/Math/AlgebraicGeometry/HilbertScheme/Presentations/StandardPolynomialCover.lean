@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoverModule
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoverModule
 
 /-! # Standard Polynomial Cover -/
 

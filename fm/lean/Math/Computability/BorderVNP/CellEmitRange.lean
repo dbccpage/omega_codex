@@ -1,6 +1,6 @@
-import computability.quantum_factoring.BitStackListMapIdx
-import computability.quantum_factoring.BitStackListMapWith
-import computability.quantum_factoring.BitStackListWords
+import Computability.QuantumFactoring.BitStackListMapIdx
+import Computability.QuantumFactoring.BitStackListMapWith
+import Computability.QuantumFactoring.BitStackListWords
 
 /-! # Native iteration for concatenating compact descriptor fragments
 

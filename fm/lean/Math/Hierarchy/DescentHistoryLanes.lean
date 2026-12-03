@@ -1,6 +1,6 @@
-import hierarchy.DescentKernelHistory
-import hierarchy.DescentCableUnbundling
-import hierarchy.DescentQuotientHistory
+import Hierarchy.DescentKernelHistory
+import Hierarchy.DescentCableUnbundling
+import Hierarchy.DescentQuotientHistory
 import Mathlib.Data.List.OfFn
 
 namespace OAI

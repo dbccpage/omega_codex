@@ -1,5 +1,5 @@
-import probability.matroid_prophet.pivots.Guarantee
-import probability.matroid_prophet.pivots.Existence
+import Probability.MatroidProphet.Pivots.Guarantee
+import Probability.MatroidProphet.Pivots.Existence
 
 namespace OAI
 

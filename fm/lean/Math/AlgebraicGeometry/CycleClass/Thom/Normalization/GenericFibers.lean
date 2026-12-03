@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.GoodSmoothMap
-import algebraic_geometry.cycle_class.thom.normalization.AmbientTopology
-import algebraic_geometry.cycle_class.thom.EtaleGraphOpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GoodSmoothMap
+import AlgebraicGeometry.CycleClass.Thom.Normalization.AmbientTopology
+import AlgebraicGeometry.CycleClass.Thom.EtaleGraphOpenImmersion
 
 /-! # Generic Fibers -/
 

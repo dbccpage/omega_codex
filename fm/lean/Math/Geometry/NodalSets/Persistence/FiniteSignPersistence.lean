@@ -1,5 +1,5 @@
 import Mathlib.Topology.Order.Compact
-import geometry.nodal_sets.hausdorff.FiniteNodalCylinder
+import Geometry.NodalSets.Hausdorff.FiniteNodalCylinder
 
 namespace OAI
 

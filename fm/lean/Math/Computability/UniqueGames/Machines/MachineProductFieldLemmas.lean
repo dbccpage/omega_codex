@@ -1,13 +1,13 @@
 import Mathlib.Algebra.Polynomial.Inductions
 import Mathlib.Data.List.FinRange
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.machines.MachineLookupDiscard
-import computability.unique_games.machines.MachineLookupLemmas
-import computability.unique_games.machines.MachineProductGatherBoundsLemmas
-import computability.unique_games.machines.MachineRadixStepLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.MachineUnaryMultiply
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.Machines.MachineLookupDiscard
+import Computability.UniqueGames.Machines.MachineLookupLemmas
+import Computability.UniqueGames.Machines.MachineProductGatherBoundsLemmas
+import Computability.UniqueGames.Machines.MachineRadixStepLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineUnaryMultiply
 
 namespace OAI
 

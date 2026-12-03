@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.RootedCompletionMax
-import combinatorics.triangle_removal.tracking.BalancedJump
-import combinatorics.triangle_removal.process.TriangleIndex
+import Combinatorics.TriangleRemoval.Tracking.RootedCompletionMax
+import Combinatorics.TriangleRemoval.Tracking.BalancedJump
+import Combinatorics.TriangleRemoval.Process.TriangleIndex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.relative.Normalization
+import AlgebraicGeometry.Divisors.LineBundles.Relative.Normalization
 
 /-! # Normalization Local -/
 

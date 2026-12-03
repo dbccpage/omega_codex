@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.Average
-import analysis.commutator.CompactAverage
-import analysis.commutator.MainMatrix
-import analysis.commutator.UnitaryHaar
+import Analysis.Commutator.Average
+import Analysis.Commutator.CompactAverage
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.UnitaryHaar
 
 namespace OAI
 

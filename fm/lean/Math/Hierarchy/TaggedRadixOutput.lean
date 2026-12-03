@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixPins
-import hierarchy.CatalystSubstitutionHost
+import Hierarchy.TaggedRadixPins
+import Hierarchy.CatalystSubstitutionHost
 
 namespace OAI
 /-! # The exact outer host on the exposed data of a radix checker -/

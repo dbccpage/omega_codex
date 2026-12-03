@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.Cover
-import algebraic_geometry.resolution.blowups.blowup.Localization
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Cover
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Localization
 import Mathlib.AlgebraicGeometry.Birational.Birational
 
 /-! # Birational -/

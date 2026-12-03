@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCorrectionLimit
-import geometry.taming_compatibility.hodge.HodgeSeparatingMass
+import Geometry.TamingCompatibility.Hodge.HodgeCorrectionLimit
+import Geometry.TamingCompatibility.Hodge.HodgeSeparatingMass
 
 namespace OAI
 

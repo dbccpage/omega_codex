@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWalkErasure
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteProgram
-import computability.quantum_factoring.BitStackListFold
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWalkErasure
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteProgram
+import Computability.QuantumFactoring.BitStackListFold
 
 namespace OAI
 

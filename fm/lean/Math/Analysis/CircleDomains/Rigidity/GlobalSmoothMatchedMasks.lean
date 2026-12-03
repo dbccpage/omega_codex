@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.SmoothMatchedScalar
-import analysis.circle_domains.rigidity.MatchedRealMaskConstruction
-import analysis.circle_domains.rigidity.MatchedMaskGlobalSobolev
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.SmoothMatchedScalar
+import Analysis.CircleDomains.Rigidity.MatchedRealMaskConstruction
+import Analysis.CircleDomains.Rigidity.MatchedMaskGlobalSobolev
 
 namespace OAI
 

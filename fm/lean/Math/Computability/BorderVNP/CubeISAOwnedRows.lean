@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedFiniteScan
-import computability.border_vnp.CubeISAOwnedPrepare
+import Computability.BorderVNP.CubeISAOwnedFiniteScan
+import Computability.BorderVNP.CubeISAOwnedPrepare
 
 /-! # Executing the physical packet and singleton iterators
 

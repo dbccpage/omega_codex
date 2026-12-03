@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateFourierGrowth
-import number_theory.ostmann.QuadraticSieveDualAggregateFourierRaw
-import number_theory.ostmann.QuadraticSieveDualAggregateFourierWeights
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateFourierGrowth
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateFourierRaw
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateFourierWeights
 
 namespace OAI
 

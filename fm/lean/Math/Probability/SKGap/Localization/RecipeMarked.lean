@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.RecipeGraph
-import probability.sk_gap.matrix.ClosedTrace
+import Probability.SKGap.Localization.RecipeGraph
+import Probability.SKGap.Matrix.ClosedTrace
 
 namespace OAI
 

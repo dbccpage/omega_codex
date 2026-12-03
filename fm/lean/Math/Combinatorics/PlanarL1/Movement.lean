@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.CoupledState
+import Combinatorics.PlanarL1.CoupledState
 
 namespace OAI
 

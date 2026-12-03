@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SurfaceChartRepresentative
-import geometry.surface_immersion.atlas.ChartGermImmersion
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartRepresentative
+import Geometry.SurfaceImmersion.Atlas.ChartGermImmersion
 
 namespace OAI
 

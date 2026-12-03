@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.Manuscript
-import linear_algebra.spectral_books.WireMetricBaseChange
-import linear_algebra.spectral_books.TreeGridCompression
-import linear_algebra.spectral_books.TreeIndependentSetHardness
+import LinearAlgebra.SpectralBooks.Manuscript
+import LinearAlgebra.SpectralBooks.WireMetricBaseChange
+import LinearAlgebra.SpectralBooks.TreeGridCompression
+import LinearAlgebra.SpectralBooks.TreeIndependentSetHardness
 
 /-! # The matrix theorems from the companion border-stretch lemma
 

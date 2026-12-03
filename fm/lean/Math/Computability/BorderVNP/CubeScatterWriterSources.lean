@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterArenaDelivered
-import computability.border_vnp.RoutingISACellBankProof
-import computability.border_vnp.CubePairDirectory
-import computability.border_vnp.TransmissionDataProgram
+import Computability.BorderVNP.CubeScatterArenaDelivered
+import Computability.BorderVNP.RoutingISACellBankProof
+import Computability.BorderVNP.CubePairDirectory
+import Computability.BorderVNP.TransmissionDataProgram
 
 /-! # The shared row writer reads the declaration and owners of the actual group schedule
 

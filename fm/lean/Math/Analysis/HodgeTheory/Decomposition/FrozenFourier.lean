@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.FourierOperator
-import analysis.hodge_theory.decomposition.Symbol
-import analysis.hodge_theory.decomposition.PrincipalAdjoint
+import Analysis.HodgeTheory.Decomposition.FourierOperator
+import Analysis.HodgeTheory.Decomposition.Symbol
+import Analysis.HodgeTheory.Decomposition.PrincipalAdjoint
 
 /-! # Frozen Fourier -/
 

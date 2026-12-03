@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ClosedSupportFunctor
-import algebraic_geometry.divisor_class.chern.FlasqueSupportedComparison
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedComparison
+import AlgebraicGeometry.DivisorClass.Chern.ClosedSupportFunctor
+import AlgebraicGeometry.DivisorClass.Chern.FlasqueSupportedComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedComparison
 
 /-! # Derived Comparison -/
 

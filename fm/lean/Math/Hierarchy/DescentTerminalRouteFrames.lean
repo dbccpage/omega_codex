@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedLiteral
-import hierarchy.DescentTerminalRowArenaSortHigh
+import Hierarchy.DescentTerminalPlacedLiteral
+import Hierarchy.DescentTerminalRowArenaSortHigh
 
 namespace OAI
 /-! # The allocator columns survive the sort, sparse event publication and incoming flights -/

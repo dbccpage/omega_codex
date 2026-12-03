@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.CartierChowIntersection
-import algebraic_geometry.divisors.line_bundles.proper.ChowNe
+import AlgebraicGeometry.Divisors.LineBundles.Integral.CartierChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowNe
 
 /-! # Isomorphic Divisor Degree -/
 

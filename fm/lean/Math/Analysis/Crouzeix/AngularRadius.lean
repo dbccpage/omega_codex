@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.CircleAnalytic
+import Analysis.Crouzeix.CircleAnalytic
 
 namespace OAI
 

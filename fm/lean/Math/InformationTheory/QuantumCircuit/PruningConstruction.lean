@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.ProductState
+import InformationTheory.QuantumCircuit.ProductState
 
 namespace OAI
 

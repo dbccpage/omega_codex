@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepRange
-import computability.border_vnp.CubeRouteCanonicalWriters
+import Computability.BorderVNP.RoutingISASignedPrepRange
+import Computability.BorderVNP.CubeRouteCanonicalWriters
 
 /-! # A common signed source directory on physically different pinned memories -/
 

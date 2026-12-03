@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.assembly.AccumulatingDisks
+import Geometry.IsometricImmersion.Assembly.AccumulatingDisks
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.TwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.IntrinsicPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.IntrinsicPolynomial
 
 /-! # Intrinsic Polynomial -/
 

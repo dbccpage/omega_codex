@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarSelectedForks
-import measure_theory.falconer.estimates.ScalarBinaryGeometric
+import MeasureTheory.Falconer.Estimates.ScalarSelectedForks
+import MeasureTheory.Falconer.Estimates.ScalarBinaryGeometric
 
 namespace OAI
 

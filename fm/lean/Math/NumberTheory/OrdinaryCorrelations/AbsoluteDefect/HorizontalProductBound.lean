@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.NormCauchy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NormCauchy
 
 namespace OAI
 

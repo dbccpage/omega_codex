@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementErrorSelected
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralFiniteBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementErrorSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralFiniteBounds
 
 namespace OAI
 

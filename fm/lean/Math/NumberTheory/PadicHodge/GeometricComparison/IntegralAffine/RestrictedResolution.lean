@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.integral.FlasqueVanishing
-import number_theory.padic_hodge.geometric_comparison.integral_affine.FormExtVanishing
-import number_theory.padic_hodge.geometric_comparison.affine.ChartExtVanishing
-import number_theory.padic_hodge.geometric_comparison.OpenForms
-import number_theory.padic_hodge.geometric_comparison.module.AcyclicResolutionSections
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FlasqueVanishing
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.FormExtVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Affine.ChartExtVanishing
+import NumberTheory.PadicHodge.GeometricComparison.OpenForms
+import NumberTheory.PadicHodge.GeometricComparison.Module.AcyclicResolutionSections
 
 /-! # Restricted Resolution -/
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.metrics.RemainderCoefficientBounds
+import Geometry.IsometricImmersion.Metrics.RemainderCoefficientBounds
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

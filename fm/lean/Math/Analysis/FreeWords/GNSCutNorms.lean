@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.FreeWordCore
-import analysis.free_words.CutNorms
-import analysis.free_words.GNSRows
-import analysis.free_words.GNSCutBridge
+import Analysis.FreeWords.FreeWordCore
+import Analysis.FreeWords.CutNorms
+import Analysis.FreeWords.GNSRows
+import Analysis.FreeWords.GNSCutBridge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ExplicitFamilyFilling
-import topology.coarse_assembly.ExplicitPersistence
-import topology.coarse_assembly.BoundaryConclusion
+import Topology.CoarseAssembly.ExplicitFamilyFilling
+import Topology.CoarseAssembly.ExplicitPersistence
+import Topology.CoarseAssembly.BoundaryConclusion
 
 namespace OAI
 

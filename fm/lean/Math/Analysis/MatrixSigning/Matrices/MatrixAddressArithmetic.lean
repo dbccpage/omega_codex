@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.matrix_signing.machines.StackTransferSpecs
-import analysis.matrix_signing.arithmetic.MultiplicationLoop
-import analysis.matrix_signing.arithmetic.MultiplicationNormalize
-import analysis.matrix_signing.encoding.ReusableArrayLookup
-import analysis.matrix_signing.arithmetic.FixedBinaryAdder
-import analysis.matrix_signing.matrices.MatrixCursorPreparation
+import Analysis.MatrixSigning.Machines.StackTransferSpecs
+import Analysis.MatrixSigning.Arithmetic.MultiplicationLoop
+import Analysis.MatrixSigning.Arithmetic.MultiplicationNormalize
+import Analysis.MatrixSigning.Encoding.ReusableArrayLookup
+import Analysis.MatrixSigning.Arithmetic.FixedBinaryAdder
+import Analysis.MatrixSigning.Matrices.MatrixCursorPreparation
 
 namespace OAI
 

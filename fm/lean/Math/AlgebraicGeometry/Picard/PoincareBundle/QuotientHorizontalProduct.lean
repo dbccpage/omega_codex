@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.CoordinateQuotientTransport
-import algebraic_geometry.picard.poincare_bundle.product.TargetTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateQuotientTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Product.TargetTranslations
 
 /-! # Quotient Horizontal Product -/
 

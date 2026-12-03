@@ -1,9 +1,9 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.selection.MixedCoordinateStage
-import analysis.circle_domains.selection.RealCoordinateSubfamily
-import analysis.circle_domains.transfer.AssembledMixedModel
-import analysis.circle_domains.transfer.ModelRealTerminals
-import analysis.circle_domains.selection.SubfamilyOverride
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Selection.MixedCoordinateStage
+import Analysis.CircleDomains.Selection.RealCoordinateSubfamily
+import Analysis.CircleDomains.Transfer.AssembledMixedModel
+import Analysis.CircleDomains.Transfer.ModelRealTerminals
+import Analysis.CircleDomains.Selection.SubfamilyOverride
 
 namespace OAI
 

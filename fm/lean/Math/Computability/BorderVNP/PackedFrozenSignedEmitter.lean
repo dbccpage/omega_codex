@@ -1,9 +1,9 @@
-import computability.border_vnp.PackedTerminalSignedGridEmitterCost
-import computability.border_vnp.PackedSignedBundleOutput
-import computability.border_vnp.PackedTerminalGroupedHosts
-import computability.border_vnp.PackedFrozenSeedInitial
-import computability.border_vnp.PackedHistoryBoxErasure
-import computability.border_vnp.FiniteCandidateSewnRows
+import Computability.BorderVNP.PackedTerminalSignedGridEmitterCost
+import Computability.BorderVNP.PackedSignedBundleOutput
+import Computability.BorderVNP.PackedTerminalGroupedHosts
+import Computability.BorderVNP.PackedFrozenSeedInitial
+import Computability.BorderVNP.PackedHistoryBoxErasure
+import Computability.BorderVNP.FiniteCandidateSewnRows
 
 /-! # The fixed public signed terminal packet for the selected cover and copy counts -/
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.PrincipalSectionAlgebra
-import number_theory.padic_hodge.integral_comparison.etale.CenteredParameterRegularity
-import number_theory.padic_hodge.integral_comparison.CompositeSectionKernel
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.PrincipalSectionAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CenteredParameterRegularity
+import NumberTheory.PadicHodge.IntegralComparison.CompositeSectionKernel
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
 
 /-! # Point Parameter Neighborhood -/
 

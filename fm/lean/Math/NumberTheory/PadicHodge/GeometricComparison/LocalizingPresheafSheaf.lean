@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Modules.Tilde
-import number_theory.padic_hodge.geometric_comparison.LocalizedModule
+import NumberTheory.PadicHodge.GeometricComparison.LocalizedModule
 
 /-! # Localizing Presheaf Sheaf -/
 

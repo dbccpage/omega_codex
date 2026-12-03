@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.BitRestart
-import optimization.linear_programming.geometry.SubspaceDecision
+import Optimization.LinearProgramming.Recovery.BitRestart
+import Optimization.LinearProgramming.Geometry.SubspaceDecision
 
 /-! Geometric labels on the literal finite PCG word stream. Each completed epoch's
 simultaneous minor commitment gives one finite hidden instance for exactly its exchanges. -/

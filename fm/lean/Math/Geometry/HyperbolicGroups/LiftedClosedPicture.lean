@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.GlobalClosedPicture
-import geometry.hyperbolic_groups.WalkCover
+import Geometry.HyperbolicGroups.GlobalClosedPicture
+import Geometry.HyperbolicGroups.WalkCover
 
 namespace OAI
 

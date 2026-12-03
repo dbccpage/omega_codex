@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPolynomialRelabel
-import number_theory.ostmann.arithmetic.MovingInternalBaseAverage
+import NumberTheory.Ostmann.Arithmetic.MovingPolynomialRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingInternalBaseAverage
 
 namespace OAI
 

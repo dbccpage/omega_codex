@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Decompose
+import Computability.IntegerMultiplication.Code.Decompose
 
 namespace OAI
 namespace Computability

@@ -1,8 +1,8 @@
-import analysis.planar_packing.certificate.LowBlock19_0
-import analysis.planar_packing.certificate.LowBlock19_1
-import analysis.planar_packing.certificate.LowBlock19_10
-import analysis.planar_packing.certificate.LowBlock19_11
-import analysis.planar_packing.certificate.CoarseBound19
+import Analysis.PlanarPacking.Certificate.LowBlock19_0
+import Analysis.PlanarPacking.Certificate.LowBlock19_1
+import Analysis.PlanarPacking.Certificate.LowBlock19_10
+import Analysis.PlanarPacking.Certificate.LowBlock19_11
+import Analysis.PlanarPacking.Certificate.CoarseBound19
 
 namespace OAI
 

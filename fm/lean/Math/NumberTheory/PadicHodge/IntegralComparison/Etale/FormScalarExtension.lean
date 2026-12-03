@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
-import number_theory.padic_hodge.integral_comparison.OrdinaryFormScalars
-import number_theory.padic_hodge.integral_comparison.BasisBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryFormScalars
+import NumberTheory.PadicHodge.IntegralComparison.BasisBaseChange
 import Mathlib.RingTheory.Localization.BaseChange
 
 /-! # Form Scalar Extension -/

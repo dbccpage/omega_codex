@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.Coordinates
+import Analysis.TriangularHilbert.Coordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalLifted
+import Analysis.HardSphere.Allocation.PhysicalLifted
 
 namespace OAI
 

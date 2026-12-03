@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.FormQuasicoherence
-import number_theory.padic_hodge.integral_comparison.affine_section.Detection
-import algebraic_geometry.sheaf_cohomology.projective.RankOneMapCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import NumberTheory.PadicHodge.IntegralComparison.Projective.FormQuasicoherence
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.Detection
+import AlgebraicGeometry.SheafCohomology.Projective.RankOneMapCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 
 /-! # Top Form Iso -/
 

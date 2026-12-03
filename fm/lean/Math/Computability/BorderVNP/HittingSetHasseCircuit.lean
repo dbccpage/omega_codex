@@ -1,5 +1,5 @@
-import computability.border_vnp.ModelSubstitute
-import computability.border_vnp.HittingSetHybrid
+import Computability.BorderVNP.ModelSubstitute
+import Computability.BorderVNP.HittingSetHybrid
 import Mathlib.Algebra.Polynomial.Taylor
 import Mathlib.LinearAlgebra.Lagrange
 

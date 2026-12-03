@@ -1,7 +1,7 @@
-import geometry.rcd.metric.L2ClippingApproximation
-import geometry.rcd.sobolev.WeightedGammaGradientBound
-import geometry.rcd.sobolev.GammaL2Bound
-import geometry.rcd.metric.UniformApproximationLimit
+import Geometry.RCD.Metric.L2ClippingApproximation
+import Geometry.RCD.Sobolev.WeightedGammaGradientBound
+import Geometry.RCD.Sobolev.GammaL2Bound
+import Geometry.RCD.Metric.UniformApproximationLimit
 
 namespace OAI
 

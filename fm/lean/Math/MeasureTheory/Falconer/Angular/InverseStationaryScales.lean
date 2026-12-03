@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularNonstationaryPower
+import MeasureTheory.Falconer.Angular.AngularNonstationaryPower
 
 namespace OAI
 

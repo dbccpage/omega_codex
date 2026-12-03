@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Characters
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Characters
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.LinearAlgebra.Dimension.LinearMap
 

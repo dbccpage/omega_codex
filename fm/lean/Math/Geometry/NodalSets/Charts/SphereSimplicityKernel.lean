@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereSimplicityRigidity
-import geometry.nodal_sets.persistence.SphereWeakUniqueContinuation
-import geometry.nodal_sets.spectral.IntrinsicEigenfunctionLinearity
+import Geometry.NodalSets.Charts.SphereSimplicityRigidity
+import Geometry.NodalSets.Persistence.SphereWeakUniqueContinuation
+import Geometry.NodalSets.Spectral.IntrinsicEigenfunctionLinearity
 
 namespace OAI
 

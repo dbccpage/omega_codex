@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicPlacePairing
-import representation_theory.theta.kernel.IntrinsicLocalJacobiPhase
-import representation_theory.theta.kernel.IntrinsicFrameOn
+import RepresentationTheory.Theta.Kernel.IntrinsicPlacePairing
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalJacobiPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicFrameOn
 
 /-! # Intrinsic Period Projection -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialODEGrowthRegularity
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialODEGrowthRegularity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularField
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import Mathlib.Analysis.Calculus.Deriv.Star
 

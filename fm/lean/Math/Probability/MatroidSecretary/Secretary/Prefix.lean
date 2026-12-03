@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.sampling.UniformPermutationImage
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Sampling.UniformPermutationImage
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Logic.Equiv.Fintype

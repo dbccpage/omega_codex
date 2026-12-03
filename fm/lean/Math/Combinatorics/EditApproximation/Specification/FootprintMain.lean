@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.specification.ConcreteFootprintBridges
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.ConcreteFootprintBridges
+import Combinatorics.EditApproximation.Definitions
 
 namespace OAI.EditApproximation
 open Filter MeasureTheory

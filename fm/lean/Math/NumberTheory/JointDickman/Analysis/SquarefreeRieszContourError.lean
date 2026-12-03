@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszCutIdentification
-import number_theory.joint_dickman.analysis.SquarefreeRieszContourShift
-import number_theory.joint_dickman.analysis.SquarefreePerronTruncation
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszCutIdentification
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszContourShift
+import NumberTheory.JointDickman.Analysis.SquarefreePerronTruncation
 
 namespace OAI
 

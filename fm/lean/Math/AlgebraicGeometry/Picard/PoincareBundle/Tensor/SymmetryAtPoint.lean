@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LineIsoCoherence
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrComposition
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
-import algebraic_geometry.picard.poincare_bundle.line.SymmetryFibers
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineIsoCoherence
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.Line.SymmetryFibers
 
 /-! # Symmetry At Point -/
 

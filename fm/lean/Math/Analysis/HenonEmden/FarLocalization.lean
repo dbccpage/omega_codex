@@ -1,4 +1,4 @@
-import analysis.henon_emden.FarInteraction
+import Analysis.HenonEmden.FarInteraction
 
 namespace OAI
 

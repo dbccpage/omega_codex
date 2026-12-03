@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ChartCoordinates
+import MeasureTheory.Falconer.Geometry.ChartCoordinates
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Sqrt

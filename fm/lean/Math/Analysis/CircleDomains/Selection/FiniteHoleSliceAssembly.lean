@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.GapFluxTelescoping
-import analysis.circle_domains.sobolev.ClosedGapIntegrals
-import analysis.circle_domains.selection.FiniteGapTollSum
+import Analysis.CircleDomains.Rigidity.GapFluxTelescoping
+import Analysis.CircleDomains.Sobolev.ClosedGapIntegrals
+import Analysis.CircleDomains.Selection.FiniteGapTollSum
 
 namespace OAI
 

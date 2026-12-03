@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.CurvatureBounds
-import information_theory.soft_channel.CurvatureCertificates
+import InformationTheory.BooleanNoise.CurvatureBounds
+import InformationTheory.SoftChannel.CurvatureCertificates
 
 namespace OAI
 

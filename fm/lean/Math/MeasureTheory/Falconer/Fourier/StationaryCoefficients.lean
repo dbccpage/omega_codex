@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.QuadraticStationary
+import MeasureTheory.Falconer.Fourier.QuadraticStationary
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Algebra.Algebra.Hom
 

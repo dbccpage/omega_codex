@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseReductionMap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComparisonPolynomial
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionTargetIdentification
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseReductionMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComparisonPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionTargetIdentification
 
 /-! # Aligned Reduction -/
 

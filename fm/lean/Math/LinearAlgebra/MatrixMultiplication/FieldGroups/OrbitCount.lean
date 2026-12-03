@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.OrbitCount
-import linear_algebra.matrix_multiplication.field_history.Priority
+import LinearAlgebra.MatrixMultiplication.FieldHistory.OrbitCount
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Priority
 
 namespace OAI
 

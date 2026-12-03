@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.smooth.IntegralSections
-import number_theory.padic_hodge.integral_comparison.module.SheafLinear
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.IntegralSections
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinear
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Integral Sheaf Regular -/

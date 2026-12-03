@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexSplitEquivariance
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedSourceDecomposition
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexSplitEquivariance
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedSourceDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberLattices
 
 /-! # Complex Integral Blocks -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanConeTrace
-import group_theory.polycyclic_recognition.geometry.NilpotentLieModel
-import group_theory.polycyclic_recognition.algebra.NilpotentQuotientIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeTrace
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLieModel
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentQuotientIntegration
 
 namespace OAI
 

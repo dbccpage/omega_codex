@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.assembly.InitialAssemblyMetric
-import geometry.isometric_immersion.metrics.PatchTensorPositivity
-import geometry.isometric_immersion.obstructions.PatchAdmissibilityRestriction
-import geometry.isometric_immersion.obstructions.UniversalPatchSelection
+import Geometry.IsometricImmersion.Assembly.InitialAssemblyMetric
+import Geometry.IsometricImmersion.Metrics.PatchTensorPositivity
+import Geometry.IsometricImmersion.Obstructions.PatchAdmissibilityRestriction
+import Geometry.IsometricImmersion.Obstructions.UniversalPatchSelection
 
 namespace OAI
 

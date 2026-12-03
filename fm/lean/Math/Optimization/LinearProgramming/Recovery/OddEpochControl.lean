@@ -1,7 +1,7 @@
-import optimization.linear_programming.bit_ram.DispatchLoop
-import optimization.linear_programming.bit_ram.Ops
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.ram.CallableControl
+import Optimization.LinearProgramming.BitRAM.DispatchLoop
+import Optimization.LinearProgramming.BitRAM.Ops
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.RAM.CallableControl
 
 namespace OAI
 namespace Optimization

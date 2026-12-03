@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimaryConstant
-import number_theory.cubic_moment.theta.CubicThetaRamifiedPrimaryContinuation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryConstant
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedPrimaryContinuation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationIntegers
-import algebraic_geometry.isogenies.neighbor_counting.AdicTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationIntegers
+import AlgebraicGeometry.Isogenies.NeighborCounting.AdicTransport
 import Mathlib.RingTheory.LocalRing.Quotient
 
 /-! # Evaluation Integers Henselian -/

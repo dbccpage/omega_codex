@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.Bidegree
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import Mathlib.LinearAlgebra.Determinant

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.ChartSectionAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartSectionAlgebra
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Section Base -/

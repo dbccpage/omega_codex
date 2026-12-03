@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Trace
-import algebraic_geometry.cycle_class.thom.scheme.PrincipalPointSum
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Trace
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrincipalPointSum
 
 /-! # Principal -/
 

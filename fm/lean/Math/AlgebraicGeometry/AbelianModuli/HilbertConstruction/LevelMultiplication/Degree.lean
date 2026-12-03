@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.DegreeField
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TorsionDegree
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.Cartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.DegreeField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TorsionDegree
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.Cartesian
 
 /-! # Degree -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.NaturalityCriterion
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.NaturalityCriterion
 
 /-! # Naturality -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentVenueExprBill
-import hierarchy.DescentVenueExprSlabs
-import hierarchy.DescentOverlapTariff
+import Hierarchy.DescentVenueExprBill
+import Hierarchy.DescentVenueExprSlabs
+import Hierarchy.DescentOverlapTariff
 
 namespace OAI
 /-! # Cost of gathering live operand expressions and changing their packing width -/

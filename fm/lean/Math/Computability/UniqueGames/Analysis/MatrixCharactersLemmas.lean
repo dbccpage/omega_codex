@@ -6,8 +6,8 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.LinearAlgebra.Trace
-import computability.unique_games.analysis.ParityLemmas
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Analysis.ParityLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

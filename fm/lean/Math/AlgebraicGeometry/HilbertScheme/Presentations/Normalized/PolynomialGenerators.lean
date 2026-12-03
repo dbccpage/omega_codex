@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoordinateBasis
-import algebraic_geometry.hilbert_scheme.presentations.normalized.KernelBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoordinateBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.KernelBaseChange
 
 /-! # Polynomial Generators -/
 

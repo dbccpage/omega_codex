@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.LocalizedSectionCharts
-import algebraic_geometry.hodge_conjecture.degree_two.AffineOpenChartDimension
-import algebraic_geometry.foundations.scheme.PresentationDimension
+import ArithmeticGeometry.Descent.CMVariety.LocalizedSectionCharts
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AffineOpenChartDimension
+import AlgebraicGeometry.Foundations.Scheme.PresentationDimension
 
 /-! # Complex Presentation Dimension -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
 import Mathlib.LinearAlgebra.Multilinear.Curry
 
 /-! # Forms Equivalence D -/

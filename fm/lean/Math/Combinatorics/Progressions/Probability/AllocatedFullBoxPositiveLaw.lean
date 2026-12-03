@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
 
 namespace OAI
 

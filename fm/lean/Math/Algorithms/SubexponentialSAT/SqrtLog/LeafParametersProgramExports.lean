@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramExportsTable
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramCache
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramBanked
-import algorithms.subexponential_sat.BankRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramExportsTable
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramCache
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramBanked
+import Algorithms.SubexponentialSAT.BankRoutines
 
 namespace OAI.Algorithms
 

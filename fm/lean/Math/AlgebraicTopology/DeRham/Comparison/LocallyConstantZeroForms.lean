@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DegreeZeroExactness
-import analysis.differential_forms.manifold.OpenD
+import AlgebraicTopology.DeRham.Comparison.DegreeZeroExactness
+import Analysis.DifferentialForms.Manifold.OpenD
 import Mathlib.Topology.LocallyConstant.Algebra
 
 /-! # Locally Constant Zero Forms -/

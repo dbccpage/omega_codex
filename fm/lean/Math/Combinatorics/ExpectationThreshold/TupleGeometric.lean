@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.TupleCoefficients
+import Combinatorics.ExpectationThreshold.TupleCoefficients
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Algebra.BigOperators.Ring.Finset

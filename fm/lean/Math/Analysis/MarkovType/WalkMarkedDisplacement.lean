@@ -1,5 +1,5 @@
-import analysis.markov_type.WalkDisplacement
-import analysis.markov_type.ChartPathProbability
+import Analysis.MarkovType.WalkDisplacement
+import Analysis.MarkovType.ChartPathProbability
 import Mathlib.Data.List.OfFn
 
 namespace OAI

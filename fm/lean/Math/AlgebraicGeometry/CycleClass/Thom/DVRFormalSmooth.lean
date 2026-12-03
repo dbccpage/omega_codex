@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.local.ParameterMap
+import AlgebraicGeometry.CycleClass.Thom.Local.ParameterMap
 import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-! # DVR Formal Smooth -/

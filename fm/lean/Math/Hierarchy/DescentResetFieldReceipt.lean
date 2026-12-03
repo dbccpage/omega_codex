@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCandidateMeta
-import hierarchy.DescentResetSignedAll
+import Hierarchy.DescentResetCandidateMeta
+import Hierarchy.DescentResetSignedAll
 
 namespace OAI
 /-! # The signed lookup table consumes the original mixed fields and the three issued offsets -/

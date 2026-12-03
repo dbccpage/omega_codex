@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.OriginalProfileEntries
-import combinatorics.contingency_tables.sampling.GreedyPublicProgram
-import combinatorics.contingency_tables.sampling.FirstPaperPreparedProposal
-import combinatorics.contingency_tables.dense.DenseIntegerProgram
+import Combinatorics.ContingencyTables.Sampling.OriginalProfileEntries
+import Combinatorics.ContingencyTables.Sampling.GreedyPublicProgram
+import Combinatorics.ContingencyTables.Sampling.FirstPaperPreparedProposal
+import Combinatorics.ContingencyTables.Dense.DenseIntegerProgram
 
 namespace OAI
 

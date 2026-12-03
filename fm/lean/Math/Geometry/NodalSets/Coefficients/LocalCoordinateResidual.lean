@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.TransportedOperator
+import Geometry.NodalSets.Elliptic.TransportedOperator
 
 namespace OAI
 

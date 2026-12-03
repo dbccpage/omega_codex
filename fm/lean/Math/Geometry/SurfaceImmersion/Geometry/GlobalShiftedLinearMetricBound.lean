@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.GlobalCubicRemainder
-import geometry.surface_immersion.geometry.VectorReadPrefixBounds
-import geometry.surface_immersion.geometry.LinearMetricDerivativeBounds
+import Geometry.SurfaceImmersion.Geometry.GlobalCubicRemainder
+import Geometry.SurfaceImmersion.Geometry.VectorReadPrefixBounds
+import Geometry.SurfaceImmersion.Geometry.LinearMetricDerivativeBounds
 
 namespace OAI
 

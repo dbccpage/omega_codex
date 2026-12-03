@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalOperandLaws
-import hierarchy.DescentPhysicalResetAtlas
-import hierarchy.DescentResetRetainedPriorBanks
-import hierarchy.DescentResetWindowColumns
-import hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentPhysicalOperandLaws
+import Hierarchy.DescentPhysicalResetAtlas
+import Hierarchy.DescentResetRetainedPriorBanks
+import Hierarchy.DescentResetWindowColumns
+import Hierarchy.DescentPreparedRootInputs
 
 namespace OAI
 /-! Native operands of the reset ROM. Only the selected date's earlier numeric bank offsets are needed. -/

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.BallAverageBad
-import geometry.rcd.sobolev.CompactBadAverage
+import Geometry.RCD.Metric.BallAverageBad
+import Geometry.RCD.Sobolev.CompactBadAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeightedBallEnergyLiminf
-import geometry.rcd.sobolev.WeightedRecoveryEnergy
+import Geometry.RCD.Sobolev.WeightedBallEnergyLiminf
+import Geometry.RCD.Sobolev.WeightedRecoveryEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Haar.Basic
-import analysis.laughlin.spin.Compact
-import analysis.laughlin.spin.CompactAverage
+import Analysis.Laughlin.Spin.Compact
+import Analysis.Laughlin.Spin.CompactAverage
 
 namespace OAI
 

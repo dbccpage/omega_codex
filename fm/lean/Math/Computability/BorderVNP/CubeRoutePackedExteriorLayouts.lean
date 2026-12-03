@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeRouteExteriorTables
+import Computability.BorderVNP.CubeRouteExteriorTables
 
 /-! # Physical wire-layout independence for genuine exterior-indexed public executions -/
 

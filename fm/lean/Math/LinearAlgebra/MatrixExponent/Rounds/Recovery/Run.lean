@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.assembly.restore.Rate
-import linear_algebra.matrix_exponent.assembly.reset.Repost
-import linear_algebra.matrix_exponent.assembly.attachment.Carry
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Rate
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Repost
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
 
 /-! # Restoring the frozen border after the final contraction -/
 

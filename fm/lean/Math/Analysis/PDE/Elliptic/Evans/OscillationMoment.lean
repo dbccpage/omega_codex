@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.evans.MomentPoint
+import Analysis.PDE.Elliptic.Evans.MomentPoint
 
 open Set _root_.MeasureTheory
 open scoped ENNReal

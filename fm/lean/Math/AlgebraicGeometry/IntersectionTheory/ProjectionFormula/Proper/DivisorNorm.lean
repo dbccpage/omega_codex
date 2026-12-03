@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.BirationalPrincipalDivisor
-import algebraic_geometry.intersection_theory.projection_formula.BirationalFactorFields
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationDivisor
-import algebraic_geometry.intersection_theory.projection_formula.normalization.DivisorComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalPrincipalDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalFactorFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.DivisorComparison
 
 /-! # Divisor Norm -/
 

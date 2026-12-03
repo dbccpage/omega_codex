@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.TernaryPair
-import linear_algebra.finite_fourier.TernaryShearIsolation
-import linear_algebra.finite_fourier.GridFactor
-import linear_algebra.finite_fourier.WorkingLengths
-import linear_algebra.finite_fourier.ExtensionCircuit
-import linear_algebra.finite_fourier.PrimeKernel
+import LinearAlgebra.FiniteFourier.TernaryPair
+import LinearAlgebra.FiniteFourier.TernaryShearIsolation
+import LinearAlgebra.FiniteFourier.GridFactor
+import LinearAlgebra.FiniteFourier.WorkingLengths
+import LinearAlgebra.FiniteFourier.ExtensionCircuit
+import LinearAlgebra.FiniteFourier.PrimeKernel
 
 /-! # Descending the ternary shear circuit in characteristic two
 

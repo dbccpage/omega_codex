@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DiscreteUnipotentAbelian
-import group_theory.polycyclic_recognition.analysis.IntrinsicKernelPacking
+import GroupTheory.PolycyclicRecognition.Algebra.DiscreteUnipotentAbelian
+import GroupTheory.PolycyclicRecognition.Analysis.IntrinsicKernelPacking
 
 namespace OAI
 

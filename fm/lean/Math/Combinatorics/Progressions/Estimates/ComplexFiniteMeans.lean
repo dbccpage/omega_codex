@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import combinatorics.progressions.results.Basic
+import Combinatorics.Progressions.Results.Basic
 
 namespace OAI
 

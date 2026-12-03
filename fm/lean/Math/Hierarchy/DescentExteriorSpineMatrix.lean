@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorSpinePromotion
-import hierarchy.DescentExteriorMatrixUpdate
+import Hierarchy.DescentExteriorSpinePromotion
+import Hierarchy.DescentExteriorMatrixUpdate
 
 namespace OAI
 /-! # The same frozen-first exterior matrix accumulates every selected local remix -/

@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.entropy.PhysicalVolume
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Entropy.PhysicalVolume
 
 namespace OAI
 

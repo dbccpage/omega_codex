@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalSheetRoom
-import hierarchy.DescentResetCanvasIngress
+import Hierarchy.DescentPhysicalSheetRoom
+import Hierarchy.DescentResetCanvasIngress
 
 namespace OAI
 /-! Monotonicity of all memory regions traversed by the fixed reset program. -/

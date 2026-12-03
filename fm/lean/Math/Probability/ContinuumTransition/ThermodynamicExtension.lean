@@ -1,4 +1,4 @@
-import probability.continuum_transition.QuadraticLaplace
+import Probability.ContinuumTransition.QuadraticLaplace
 
 namespace OAI
 

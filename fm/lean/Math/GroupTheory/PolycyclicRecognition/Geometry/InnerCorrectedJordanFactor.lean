@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialInnerUnipotence
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialInnerUnipotence
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
 
 namespace OAI
 

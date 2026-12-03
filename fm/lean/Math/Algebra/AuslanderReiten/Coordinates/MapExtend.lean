@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.ProjectiveResolutionFunctor
+import Algebra.AuslanderReiten.Resolutions.ProjectiveResolutionFunctor
 
 namespace OAI
 

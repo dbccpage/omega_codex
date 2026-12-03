@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTRouting
-import computability.near_square_root.CRTTree
+import Computability.NearSquareRoot.CRTRouting
+import Computability.NearSquareRoot.CRTTree
 import Mathlib.Data.List.Sort
 
 /-! # Assembly of the padded CRT routing tree -/

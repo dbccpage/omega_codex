@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentRootDimension
-import group_theory.polycyclic_recognition.algebra.AbelianQuotientDimension
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentRootDimension
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianQuotientDimension
 
 namespace OAI
 

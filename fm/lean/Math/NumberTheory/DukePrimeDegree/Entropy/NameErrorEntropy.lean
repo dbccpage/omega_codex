@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RareLabelEntropy
+import NumberTheory.DukePrimeDegree.Entropy.RareLabelEntropy
 
 namespace OAI
 

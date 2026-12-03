@@ -1,5 +1,5 @@
-import probability.sle.loewner.ActualRadiusStopsRegular
-import probability.sle.angle.ActualAngleWarmup
+import Probability.SLE.Loewner.ActualRadiusStopsRegular
+import Probability.SLE.Angle.ActualAngleWarmup
 
 namespace OAI
 

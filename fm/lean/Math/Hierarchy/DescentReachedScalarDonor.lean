@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedAtomHaloRAM
-import hierarchy.DescentReachedAtomFieldRAM
-import hierarchy.DescentSortedHaloRaster
+import Hierarchy.DescentReachedAtomHaloRAM
+import Hierarchy.DescentReachedAtomFieldRAM
+import Hierarchy.DescentSortedHaloRaster
 
 namespace OAI
 /-! # Actual sorted halo ports feeding previous-book and born-role operands -/

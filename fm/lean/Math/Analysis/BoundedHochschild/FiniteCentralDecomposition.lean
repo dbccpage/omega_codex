@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CentralProjectionSuprema
-import analysis.bounded_hochschild.Conditional
+import Analysis.BoundedHochschild.CentralProjectionSuprema
+import Analysis.BoundedHochschild.Conditional
 
 namespace OAI
 

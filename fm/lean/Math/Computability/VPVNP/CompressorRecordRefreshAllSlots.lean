@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshNewSlots
-import computability.vpvnp.CompressorRecordIncidenceLayout
-import computability.vpvnp.DegreeRefreshPass
+import Computability.VPVNP.CompressorRecordRefreshNewSlots
+import Computability.VPVNP.CompressorRecordIncidenceLayout
+import Computability.VPVNP.DegreeRefreshPass
 
 /-!
 # All actual incidence columns of a degree refresh

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDimension
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Power
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryQuotients
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDimension
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Power
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryQuotients
 
 /-! # Constructed Quotient Data -/
 

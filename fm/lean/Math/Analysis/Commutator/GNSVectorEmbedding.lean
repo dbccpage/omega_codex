@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FiniteHankel
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.FiniteHankel
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

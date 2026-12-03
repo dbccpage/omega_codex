@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeSupport
 
 /-! # Point Ideal -/
 

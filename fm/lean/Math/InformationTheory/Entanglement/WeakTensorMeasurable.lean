@@ -1,4 +1,4 @@
-import information_theory.entanglement.PhysicalProductStep
+import InformationTheory.Entanglement.PhysicalProductStep
 
 namespace OAI
 

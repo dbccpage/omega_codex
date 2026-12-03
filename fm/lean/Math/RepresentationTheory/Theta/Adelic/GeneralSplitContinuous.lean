@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.GeneralSplitCharacter
-import representation_theory.theta.adelic.GeneralSplitTensorAction
-import representation_theory.theta.adelic.SplitUnitary
+import RepresentationTheory.Theta.Adelic.GeneralSplitCharacter
+import RepresentationTheory.Theta.Adelic.GeneralSplitTensorAction
+import RepresentationTheory.Theta.Adelic.SplitUnitary
 
 /-! # General Split Continuous -/
 

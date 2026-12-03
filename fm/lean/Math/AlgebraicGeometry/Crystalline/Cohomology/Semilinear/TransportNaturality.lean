@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.semilinear.AllDegreesNaturality
-import algebraic_geometry.crystalline.cohomology.acyclic.AllDegreesNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.AllDegreesNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.AllDegreesNaturality
 
 /-! # Transport Naturality -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeChargesValue
-import computability.vpvnp.RAMTapeStacks
+import Computability.VPVNP.RAMTapeChargesValue
+import Computability.VPVNP.RAMTapeStacks
 import Mathlib.Tactic.DeriveFintype
 
 /-!

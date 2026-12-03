@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.LawsBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.GroupObjectClassifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.LawsBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.GroupObjectClassifier
 
 /-! # Operation Group Isomorphisms -/
 

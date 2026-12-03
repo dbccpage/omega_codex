@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.PhaseEqOneIffInteger
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseEqOneIffInteger
 
 namespace OAI
 

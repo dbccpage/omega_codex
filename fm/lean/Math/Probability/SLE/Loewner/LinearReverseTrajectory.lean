@@ -1,5 +1,5 @@
-import probability.sle.loewner.SmoothRawTraceContinuity
-import probability.sle.loewner.PositiveReverseUniqueness
+import Probability.SLE.Loewner.SmoothRawTraceContinuity
+import Probability.SLE.Loewner.PositiveReverseUniqueness
 
 namespace OAI
 

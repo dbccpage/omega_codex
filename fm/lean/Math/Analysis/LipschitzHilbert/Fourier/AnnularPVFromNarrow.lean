@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.NarrowPartitionBound
-import analysis.lipschitz_hilbert.fourier.AnnularEnlargement
+import Analysis.LipschitzHilbert.Estimates.NarrowPartitionBound
+import Analysis.LipschitzHilbert.Fourier.AnnularEnlargement
 
 namespace OAI
 

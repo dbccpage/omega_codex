@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicDirectoryStage
-import computability.border_vnp.ShortenPublicPreBatchSample
+import Computability.BorderVNP.ShortenPublicDirectoryStage
+import Computability.BorderVNP.ShortenPublicPreBatchSample
 
 /-!
 # Shared physical input of the cut directory and the moved site table

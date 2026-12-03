@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.BridgeLayout
-import optimization.linear_programming.primal_dual.Gather
-import optimization.linear_programming.primal_dual.CompactDecoder
+import Optimization.LinearProgramming.PrimalDual.BridgeLayout
+import Optimization.LinearProgramming.PrimalDual.Gather
+import Optimization.LinearProgramming.PrimalDual.CompactDecoder
 
 /-! Return directly from an infeasible first call using its actual even-register
 certificate. No joint system is constructed along this path. -/

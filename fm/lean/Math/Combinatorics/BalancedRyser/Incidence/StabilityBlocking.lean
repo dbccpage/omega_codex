@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.incidence.StabilityDegreeBudget
+import Combinatorics.BalancedRyser.Incidence.StabilityDegreeBudget
 
 namespace OAI
 

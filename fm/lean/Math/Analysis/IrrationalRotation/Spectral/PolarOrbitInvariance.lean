@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ConcreteSpectral
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

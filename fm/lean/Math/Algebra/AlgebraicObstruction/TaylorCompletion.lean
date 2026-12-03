@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.TaylorShift
-import algebra.algebraic_obstruction.ScalarCompletion
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.TaylorShift
+import Algebra.AlgebraicObstruction.ScalarCompletion
 
 namespace OAI
 

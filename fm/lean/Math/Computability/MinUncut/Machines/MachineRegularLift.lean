@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.PoweringMachineRow
-import computability.min_uncut.machines.MachineCloudPrefix
+import Computability.MinUncut.Machines.PoweringMachineRow
+import Computability.MinUncut.Machines.MachineCloudPrefix
 
 namespace OAI
 

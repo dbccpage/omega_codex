@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BasicExceptionCount
-import number_theory.totient_asymptotic.PrefixPreimage
+import NumberTheory.TotientAsymptotic.BasicExceptionCount
+import NumberTheory.TotientAsymptotic.PrefixPreimage
 
 namespace OAI
 

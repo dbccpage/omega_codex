@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.Scales
+import NumberTheory.Ostmann.Conclusion.Scales
 
 namespace OAI
 

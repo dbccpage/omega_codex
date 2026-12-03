@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPairViews
-import computability.border_vnp.TransmissionAssignedProgram
+import Computability.BorderVNP.TransmissionPairViews
+import Computability.BorderVNP.TransmissionAssignedProgram
 
 /-! # Every actual hop of a returned nonlocal data row carries the forced input bit -/
 

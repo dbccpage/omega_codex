@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.PowerBoundedUnipotent
+import Probability.CriticalPercolation.LinearGroups.PowerBoundedUnipotent
 
 namespace OAI
 

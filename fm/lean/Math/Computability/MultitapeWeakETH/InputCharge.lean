@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.FieldColumns
-import linear_algebra.matrix_multiplication.duality.EntropyHelpers
-import linear_algebra.matrix_multiplication.entropy.ComplexEntropyContinuity
+import Computability.MultitapeWeakETH.FieldColumns
+import LinearAlgebra.MatrixMultiplication.Duality.EntropyHelpers
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexEntropyContinuity
 
 /-! # Charging only the low input coordinates at the original sites -/
 

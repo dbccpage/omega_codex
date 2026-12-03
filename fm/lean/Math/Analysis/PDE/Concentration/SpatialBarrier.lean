@@ -1,5 +1,5 @@
-import analysis.pde.concentration.SpatialHessian
-import analysis.pde.concentration.DirichletComparison
+import Analysis.PDE.Concentration.SpatialHessian
+import Analysis.PDE.Concentration.DirichletComparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

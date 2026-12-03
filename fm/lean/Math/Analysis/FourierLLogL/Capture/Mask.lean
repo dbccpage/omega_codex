@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.capture.MaskKernel
-import analysis.fourier_l_log_l.finite.Tail
+import Analysis.FourierLLogL.Capture.MaskKernel
+import Analysis.FourierLLogL.Finite.Tail
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate
 noncomputable section

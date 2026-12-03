@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenPrepBatch
+import Computability.BorderVNP.PackedFrozenPrepBatch
 
 /-! # Complete record images in the attained child subdivision -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HistorySmoothBound
+import NumberTheory.Ostmann.Construction.HistorySmoothBound
 
 namespace OAI
 

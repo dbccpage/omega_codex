@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveAuxiliaryHeaderPreparation
-import computability.vpvnp.PrimedCounterData
-import computability.vpvnp.PrimedCounterGuessWord
-import computability.vpvnp.PairSimulationLeafCoordinates
+import Computability.VPVNP.LiveAuxiliaryHeaderPreparation
+import Computability.VPVNP.PrimedCounterData
+import Computability.VPVNP.PrimedCounterGuessWord
+import Computability.VPVNP.PairSimulationLeafCoordinates
 
 /-!
 # The native leaf address and auxiliary header reader

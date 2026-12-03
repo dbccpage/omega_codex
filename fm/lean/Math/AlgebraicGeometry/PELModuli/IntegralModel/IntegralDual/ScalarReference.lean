@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.ScalarRelation
-import algebraic_geometry.pel_moduli.integral_model.pel.ReferenceDualTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.ScalarRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.ReferenceDualTransport
 
 /-! # Scalar Reference -/
 

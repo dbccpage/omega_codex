@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedFrontWords
-import hierarchy.DescentDatedScheduleSpace
+import Hierarchy.DescentNamedFrontWords
+import Hierarchy.DescentDatedScheduleSpace
 
 namespace OAI
 /-! # Public scalar counts of the original reset peer, ticket, and stem directories -/

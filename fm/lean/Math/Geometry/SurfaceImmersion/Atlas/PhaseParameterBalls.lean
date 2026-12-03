@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.UniformCircularPhaseCharts
-import geometry.immersion.closed_surface.PhaseStock
+import Geometry.SurfaceImmersion.Primitive.UniformCircularPhaseCharts
+import Geometry.Immersion.ClosedSurface.PhaseStock
 
 namespace OAI
 

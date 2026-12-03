@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedBudgetedPlateau
-import combinatorics.progressions.estimates.WeightedPlateauSiteApproximation
-import combinatorics.progressions.geometry.AllocatedNaturalChartScale
+import Combinatorics.Progressions.Dynamics.AllocatedBudgetedPlateau
+import Combinatorics.Progressions.Estimates.WeightedPlateauSiteApproximation
+import Combinatorics.Progressions.Geometry.AllocatedNaturalChartScale
 
 namespace OAI
 

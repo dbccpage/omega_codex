@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.SectionCartierPower
+import NumberTheory.PiExponent.Geometry.SectionCartierPower
 
 namespace OAI
 

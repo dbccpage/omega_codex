@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimeRangeOperators
-import number_theory.joint_dickman.counting.AdditionRatioWindow
-import number_theory.joint_dickman.probability.AmplificationHighCoins
+import NumberTheory.JointDickman.Arithmetic.PrimeRangeOperators
+import NumberTheory.JointDickman.Counting.AdditionRatioWindow
+import NumberTheory.JointDickman.Probability.AmplificationHighCoins
 
 namespace OAI
 

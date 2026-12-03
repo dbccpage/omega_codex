@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFirstFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFirstFlux
 
 namespace OAI
 

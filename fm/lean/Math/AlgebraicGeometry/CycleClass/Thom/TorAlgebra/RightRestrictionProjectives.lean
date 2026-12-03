@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.RestrictionProjectives
-import algebraic_geometry.cycle_class.thom.tensor.ProductRightAlgebra
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.RestrictionProjectives
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductRightAlgebra
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # Right Restriction Projectives -/

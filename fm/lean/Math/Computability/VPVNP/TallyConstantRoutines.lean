@@ -1,4 +1,4 @@
-import computability.vpvnp.TallyStacks
+import Computability.VPVNP.TallyStacks
 
 /-! # Fixed literal and clear instructions for unary parameters -/
 

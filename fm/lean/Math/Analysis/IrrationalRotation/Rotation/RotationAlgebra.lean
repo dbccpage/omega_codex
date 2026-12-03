@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.Rotation
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
-import analysis.irrational_rotation.rotation.ContinuousCircleImage
+import Analysis.IrrationalRotation.Rotation.Rotation
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Rotation.ContinuousCircleImage
 
 namespace OAI
 

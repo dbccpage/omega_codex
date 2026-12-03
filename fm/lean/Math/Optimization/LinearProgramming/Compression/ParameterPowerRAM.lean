@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.Loops
 import Mathlib.Tactic.Ring
 
 /-! A counted loop producing a dyadic scalar and its explicit binary digits. -/

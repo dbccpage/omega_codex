@@ -1,5 +1,5 @@
-import number_theory.ostmann.prime_progression.CountToHarmonicCutoff
-import number_theory.ostmann.prime_progression.CountToHarmonicFinite
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicCutoff
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicFinite
 
 namespace OAI
 

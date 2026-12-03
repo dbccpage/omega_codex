@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemProjectGather
+import Hierarchy.DescentResetStemProjectGather
 
 namespace OAI
 /-! # Gathering directly from evaluated expressions of the original window -/

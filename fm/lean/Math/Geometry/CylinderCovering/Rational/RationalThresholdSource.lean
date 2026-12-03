@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.Coverage
-import geometry.cylinder_covering.rational.ThresholdExpansion
+import Geometry.CylinderCovering.Rational.Coverage
+import Geometry.CylinderCovering.Rational.ThresholdExpansion
 
 namespace OAI
 

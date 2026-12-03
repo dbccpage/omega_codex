@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.StepComplete
+import Combinatorics.StripMass.StepComplete
 
 namespace OAI
 

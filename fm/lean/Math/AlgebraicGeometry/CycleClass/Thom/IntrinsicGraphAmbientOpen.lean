@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphAmbientEmbedding
-import algebraic_geometry.cycle_class.thom.open.HolomorphicEmbeddingRestriction
-import algebraic_geometry.cycle_class.thom.open.ProductHomeomorphAnalytic
-import algebraic_geometry.cycle_class.thom.product.Immersion
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphAmbientEmbedding
+import AlgebraicGeometry.CycleClass.Thom.Open.HolomorphicEmbeddingRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.ProductHomeomorphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Product.Immersion
 
 /-! # Intrinsic Graph Ambient Open -/
 

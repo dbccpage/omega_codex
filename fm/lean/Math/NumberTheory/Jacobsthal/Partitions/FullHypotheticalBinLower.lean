@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.SubbinAggregation
-import number_theory.jacobsthal.estimates.SubbinScaleInheritance
-import number_theory.jacobsthal.primes.PrimeWordArithmetic
+import NumberTheory.Jacobsthal.Estimates.SubbinAggregation
+import NumberTheory.Jacobsthal.Estimates.SubbinScaleInheritance
+import NumberTheory.Jacobsthal.Primes.PrimeWordArithmetic
 
 namespace OAI
 

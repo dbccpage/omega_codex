@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.LeafMargin
+import Geometry.HyperbolicGroups.LeafMargin
 
 namespace OAI
 

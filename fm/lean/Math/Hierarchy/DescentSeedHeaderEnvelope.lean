@@ -1,10 +1,10 @@
-import hierarchy.DescentSeedHeaderLayout
-import hierarchy.DescentSeedPublicFrontRate
-import hierarchy.DescentSeedSelectedAperture
-import hierarchy.DescentSeedRoleFloor
-import hierarchy.DescentTerminalPublicImageRate
-import hierarchy.DescentRoundQuota
-import hierarchy.DescentPackedEpochBill
+import Hierarchy.DescentSeedHeaderLayout
+import Hierarchy.DescentSeedPublicFrontRate
+import Hierarchy.DescentSeedSelectedAperture
+import Hierarchy.DescentSeedRoleFloor
+import Hierarchy.DescentTerminalPublicImageRate
+import Hierarchy.DescentRoundQuota
+import Hierarchy.DescentPackedEpochBill
 
 namespace OAI
 /-! # One address exponent for the original dated seed over all terminal cutoffs -/

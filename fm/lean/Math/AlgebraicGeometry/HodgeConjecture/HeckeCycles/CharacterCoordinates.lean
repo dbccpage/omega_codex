@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineCharacterGroups
-import algebraic_geometry.abelian_scheme.cartier_duality.Evaluation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineCharacterGroups
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Evaluation
 
 /-! # Character Coordinates -/
 

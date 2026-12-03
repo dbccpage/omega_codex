@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleZeroCover
-import algebraic_geometry.sheaf_cohomology.projective.ModuleRestrictLimits
-import algebraic_geometry.sheaf_cohomology.projective.OpenRestrictionComposition
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleZeroCover
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleRestrictLimits
+import AlgebraicGeometry.SheafCohomology.Projective.OpenRestrictionComposition
 
 /-! # Module Vanishing Open -/
 

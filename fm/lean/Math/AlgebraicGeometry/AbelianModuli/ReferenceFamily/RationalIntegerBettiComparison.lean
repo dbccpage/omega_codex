@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.RationalIntegerSheafComparison
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientComparisonDiagrams
-import algebraic_geometry.divisor_class.chern.intrinsic.BettiSheafMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RationalIntegerSheafComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientComparisonDiagrams
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.BettiSheafMaps
 
 /-! # Rational Integer Betti Comparison -/
 

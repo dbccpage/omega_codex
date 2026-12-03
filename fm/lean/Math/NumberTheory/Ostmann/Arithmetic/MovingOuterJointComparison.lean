@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingOuterKernelRates
-import number_theory.ostmann.arithmetic.MovingKernelTransport
-import number_theory.ostmann.arithmetic.MovingOuterIntegerRate
+import NumberTheory.Ostmann.Arithmetic.MovingOuterKernelRates
+import NumberTheory.Ostmann.Arithmetic.MovingKernelTransport
+import NumberTheory.Ostmann.Arithmetic.MovingOuterIntegerRate
 
 namespace OAI
 

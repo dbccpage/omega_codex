@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.potentials.PotentialGraphGlobal
+import Geometry.WeakMTW.Potentials.PotentialGraphGlobal
 
 namespace OAI
 

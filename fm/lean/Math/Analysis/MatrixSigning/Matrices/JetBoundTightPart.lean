@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.calculus.NormSmulRightId
-import analysis.matrix_signing.matrices.JetBoundInverseSandwich
+import Analysis.MatrixSigning.Calculus.NormSmulRightId
+import Analysis.MatrixSigning.Matrices.JetBoundInverseSandwich
 
 namespace OAI
 

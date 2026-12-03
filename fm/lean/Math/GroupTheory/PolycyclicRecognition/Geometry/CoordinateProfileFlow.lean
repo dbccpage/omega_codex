@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.GradedFlowLimit
-import group_theory.polycyclic_recognition.analysis.CoordinateChartSampling
-import group_theory.polycyclic_recognition.analysis.BasisDynkinHaar
-import group_theory.polycyclic_recognition.algebra.MappedBasisBrackets
+import GroupTheory.PolycyclicRecognition.Geometry.GradedFlowLimit
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateChartSampling
+import GroupTheory.PolycyclicRecognition.Analysis.BasisDynkinHaar
+import GroupTheory.PolycyclicRecognition.Algebra.MappedBasisBrackets
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.NullConeFlux
-import analysis.vlasov_maxwell.retarded.RetardedPhaseDomain
+import Analysis.VlasovMaxwell.Population.NullConeFlux
+import Analysis.VlasovMaxwell.Retarded.RetardedPhaseDomain
 
 namespace OAI
 

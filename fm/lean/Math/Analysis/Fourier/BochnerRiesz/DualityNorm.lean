@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.DualityPartner
+import Analysis.Fourier.BochnerRiesz.DualityPartner
 
 open _root_.MeasureTheory
 open scoped ENNReal

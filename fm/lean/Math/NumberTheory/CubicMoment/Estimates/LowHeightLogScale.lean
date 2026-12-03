@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CoreIndexLogCount
-import number_theory.cubic_moment.estimates.LogarithmicWeightFamily
+import NumberTheory.CubicMoment.Estimates.CoreIndexLogCount
+import NumberTheory.CubicMoment.Estimates.LogarithmicWeightFamily
 
 namespace OAI
 

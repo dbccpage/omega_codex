@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SharedFreeAffineBudget
+import Combinatorics.Progressions.Lattices.SharedFreeAffineBudget
 
 namespace OAI
 

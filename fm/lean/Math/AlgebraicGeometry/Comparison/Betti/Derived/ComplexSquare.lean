@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.derived.FunctorSquare
-import algebraic_geometry.comparison.betti.derived.ResolutionNaturality
+import AlgebraicGeometry.Comparison.Betti.Derived.FunctorSquare
+import AlgebraicGeometry.Comparison.Betti.Derived.ResolutionNaturality
 
 /-! # Complex Square -/
 

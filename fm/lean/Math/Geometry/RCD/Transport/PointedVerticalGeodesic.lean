@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ProductVerticalDeviation
+import Geometry.RCD.Metric.ProductVerticalDeviation
 
 namespace OAI
 

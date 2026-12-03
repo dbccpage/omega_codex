@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Localization
+import Analysis.DiskMaximal.Localization
 
 namespace OAI
 

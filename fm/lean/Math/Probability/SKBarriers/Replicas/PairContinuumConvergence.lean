@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFChainAverage
-import probability.sk_barriers.scalar.ScalarSplit
-import probability.sk_barriers.parisi.CDFOverlap
-import probability.sk_barriers.scalar.DyadicVaryingTerminal
-import probability.sk_barriers.scalar.DyadicPenalty
+import Probability.SKBarriers.Parisi.CDFChainAverage
+import Probability.SKBarriers.Scalar.ScalarSplit
+import Probability.SKBarriers.Parisi.CDFOverlap
+import Probability.SKBarriers.Scalar.DyadicVaryingTerminal
+import Probability.SKBarriers.Scalar.DyadicPenalty
 
 namespace OAI
 

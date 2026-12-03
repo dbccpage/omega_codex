@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Fintype
-import analysis.mutually_unbiased.mixed_moments.MixedReduction
+import Analysis.MutuallyUnbiased.MixedMoments.MixedReduction
 
 namespace OAI
 

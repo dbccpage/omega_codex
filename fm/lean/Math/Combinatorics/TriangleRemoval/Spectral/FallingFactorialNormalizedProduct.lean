@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.UnitTime
+import Combinatorics.TriangleRemoval.Coupling.UnitTime
 
 namespace OAI
 

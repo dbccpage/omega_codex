@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.BinaryGCD
-import optimization.linear_programming.compression.BinaryGCDConcrete
-import optimization.linear_programming.compression.ProjectionCramer
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.BinaryGCD
+import Optimization.LinearProgramming.Compression.BinaryGCDConcrete
+import Optimization.LinearProgramming.Compression.ProjectionCramer
+import Optimization.LinearProgramming.RAM.Array
 import Mathlib.Tactic
 
 /-! # Canonical rational numerator and denominator as RAM scalars

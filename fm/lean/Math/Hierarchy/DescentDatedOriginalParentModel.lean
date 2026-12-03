@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOriginalParentSource
-import hierarchy.DescentOrdinaryNamedModel
+import Hierarchy.DescentDatedOriginalParentSource
+import Hierarchy.DescentOrdinaryNamedModel
 
 namespace OAI
 /-! Original normalized presentation and incoming route banks on one actual ordinary date. -/

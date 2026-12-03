@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.RelativeErrors
+import Analysis.PathSelection.RelativeErrors
 
 namespace OAI
 

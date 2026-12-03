@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.SmallProjections
+import Analysis.TracialSplitting.SmallProjections
 
 namespace OAI
 

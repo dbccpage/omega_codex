@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.SieveCRT
-import number_theory.two_point_correlations.FiniteAverages
+import NumberTheory.TwoPointCorrelations.SieveCRT
+import NumberTheory.TwoPointCorrelations.FiniteAverages
 
 namespace OAI
 

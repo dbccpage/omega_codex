@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.AnchoredEpochVisit
-import combinatorics.progressions.dynamics.ControlledAdaptedEpochChild
-import combinatorics.progressions.dynamics.RetainedEpochTransition
-import combinatorics.progressions.estimates.PhysicalChildComparison
-import combinatorics.progressions.estimates.PhysicalOrbitRecovery
+import Combinatorics.Progressions.Dynamics.AnchoredEpochVisit
+import Combinatorics.Progressions.Dynamics.ControlledAdaptedEpochChild
+import Combinatorics.Progressions.Dynamics.RetainedEpochTransition
+import Combinatorics.Progressions.Estimates.PhysicalChildComparison
+import Combinatorics.Progressions.Estimates.PhysicalOrbitRecovery
 
 namespace OAI
 

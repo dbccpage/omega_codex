@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.BooleanAlgebra
-import computability.quantum_factoring.EncodedStates
-import computability.quantum_factoring.OracleLayout
-import computability.quantum_factoring.PhasePreparation
+import Computability.QuantumFactoring.BooleanAlgebra
+import Computability.QuantumFactoring.EncodedStates
+import Computability.QuantumFactoring.OracleLayout
+import Computability.QuantumFactoring.PhasePreparation
 
 namespace OAI
 

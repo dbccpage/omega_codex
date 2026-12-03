@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkTriangleTransport
-import geometry.hyperbolic_groups.RelativeRawPosition
-import geometry.hyperbolic_groups.RelativeInstanceAt
-import geometry.hyperbolic_groups.RelativeFrozenSide
-import geometry.hyperbolic_groups.RelativeRadialBoundary
+import Geometry.HyperbolicGroups.WalkTriangleTransport
+import Geometry.HyperbolicGroups.RelativeRawPosition
+import Geometry.HyperbolicGroups.RelativeInstanceAt
+import Geometry.HyperbolicGroups.RelativeFrozenSide
+import Geometry.HyperbolicGroups.RelativeRadialBoundary
 
 namespace OAI
 

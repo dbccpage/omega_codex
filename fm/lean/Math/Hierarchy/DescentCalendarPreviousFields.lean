@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalPreviousFields
-import hierarchy.DescentPhysicalResetSignedFrame
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentResetRankIntake
+import Hierarchy.DescentPhysicalPreviousFields
+import Hierarchy.DescentPhysicalResetSignedFrame
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetRankIntake
 
 namespace OAI
 /-! # The original public calendar on the installed candidate sheets -/

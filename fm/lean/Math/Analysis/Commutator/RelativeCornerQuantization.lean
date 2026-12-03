@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.CornerPolarTransfer
-import analysis.commutator.LocalQuantization
-import analysis.commutator.PolarSupport
-import analysis.commutator.TracialConjugation
-import analysis.commutator.TracialL2Tools
+import Analysis.Commutator.CornerPolarTransfer
+import Analysis.Commutator.LocalQuantization
+import Analysis.Commutator.PolarSupport
+import Analysis.Commutator.TracialConjugation
+import Analysis.Commutator.TracialL2Tools
 
 namespace OAI
 

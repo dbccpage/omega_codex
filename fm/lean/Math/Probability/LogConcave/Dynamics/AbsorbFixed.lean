@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.ChainTaylor
-import probability.log_concave.dynamics.Squared
+import Probability.LogConcave.Numerics.ChainTaylor
+import Probability.LogConcave.Dynamics.Squared
 
 namespace OAI
 

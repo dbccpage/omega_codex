@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentPhysicalMixedCapture
 
 namespace OAI
 /-! # Retaining the physical stem and trunk headers through all later candidate writers -/

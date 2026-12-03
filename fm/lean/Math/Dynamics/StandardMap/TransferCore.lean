@@ -1,4 +1,4 @@
-import dynamics.standard_map.PlaneTransfer
+import Dynamics.StandardMap.PlaneTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordDecisionBranches
-import combinatorics.low_space_subset_sum.search.DecisionRound
+import Combinatorics.LowSpaceSubsetSum.Word.WordDecisionBranches
+import Combinatorics.LowSpaceSubsetSum.Search.DecisionRound
 
 namespace OAI
 

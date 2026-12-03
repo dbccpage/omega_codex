@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorArrayWard
-import probability.invariant_ising.arrays.TensorGGRate
+import Probability.InvariantIsing.Arrays.TensorArrayWard
+import Probability.InvariantIsing.Arrays.TensorGGRate
 
 namespace OAI
 

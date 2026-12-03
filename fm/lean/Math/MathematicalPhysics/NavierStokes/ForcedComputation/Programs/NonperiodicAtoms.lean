@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NonperiodicBounds
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedFieldBalls
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NonperiodicBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedFieldBalls
 
 namespace OAI
 

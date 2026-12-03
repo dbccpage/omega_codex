@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarBoundedBessel
+import Geometry.EinsteinFour.ScalarBoundedBessel
 
 namespace OAI
 

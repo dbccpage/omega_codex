@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.ProjectivePoint
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionImageEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.ProjectivePoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionImageEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Polynomial Point Embedding -/
 

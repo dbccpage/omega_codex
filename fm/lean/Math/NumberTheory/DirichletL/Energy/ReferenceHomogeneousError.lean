@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ReferenceHomogeneous
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceAllocatedErrorMass
+import NumberTheory.DirichletL.Energy.ReferenceHomogeneous
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceAllocatedErrorMass
 
 namespace OAI
 

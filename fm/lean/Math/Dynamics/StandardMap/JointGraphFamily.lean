@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphParameterContinuity
+import Dynamics.StandardMap.GraphParameterContinuity
 
 namespace OAI
 

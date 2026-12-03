@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRowCountEndpoint
+import NumberTheory.DirichletL.Hecke.DetectorRowCountEndpoint
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 

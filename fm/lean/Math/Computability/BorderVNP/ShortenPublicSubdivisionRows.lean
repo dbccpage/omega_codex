@@ -1,8 +1,8 @@
-import computability.border_vnp.ShortenPublicPaddedCapacity
-import computability.border_vnp.ShortenPublicParallelNames
-import computability.border_vnp.ShortenEpochRoundPlacedInitial
-import computability.border_vnp.ShortenEpochRoundFlatSites
-import computability.border_vnp.ShortenPublicEndpointDense
+import Computability.BorderVNP.ShortenPublicPaddedCapacity
+import Computability.BorderVNP.ShortenPublicParallelNames
+import Computability.BorderVNP.ShortenEpochRoundPlacedInitial
+import Computability.BorderVNP.ShortenEpochRoundFlatSites
+import Computability.BorderVNP.ShortenPublicEndpointDense
 
 /-!
 # Physical row embeddings at epoch boundaries

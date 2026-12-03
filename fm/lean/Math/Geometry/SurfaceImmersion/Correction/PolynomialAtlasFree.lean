@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.FiniteAtlasFreeRestore
-import geometry.surface_immersion.correction.PolynomialChartedFreeFamily
-import geometry.surface_immersion.correction.AtlasFreeResidual
+import Geometry.SurfaceImmersion.Correction.FiniteAtlasFreeRestore
+import Geometry.SurfaceImmersion.Correction.PolynomialChartedFreeFamily
+import Geometry.SurfaceImmersion.Correction.AtlasFreeResidual
 
 namespace OAI
 

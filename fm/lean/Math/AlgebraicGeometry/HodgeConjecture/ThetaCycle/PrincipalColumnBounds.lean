@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalCovers
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDenominators
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalCovers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDenominators
 
 /-! # Principal Column Bounds -/
 

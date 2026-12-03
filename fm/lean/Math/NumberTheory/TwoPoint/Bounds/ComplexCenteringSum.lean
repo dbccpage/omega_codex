@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ComplexTupleProfiles
-import number_theory.two_point.bounds.PartialCenteringSum
+import NumberTheory.TwoPoint.Bounds.ComplexTupleProfiles
+import NumberTheory.TwoPoint.Bounds.PartialCenteringSum
 
 namespace OAI
 

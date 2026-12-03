@@ -1,4 +1,4 @@
-import measure_theory.compact_factors.Kernels
+import MeasureTheory.CompactFactors.Kernels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourcePhaseNorm
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Phase.SourcePhaseNorm
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
 
 namespace OAI
 

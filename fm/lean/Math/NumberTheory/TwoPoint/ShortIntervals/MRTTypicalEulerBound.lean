@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTSmoothTypical
-import number_theory.two_point.short_intervals.MRTSmoothDistance
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmoothTypical
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmoothDistance
 
 namespace OAI
 

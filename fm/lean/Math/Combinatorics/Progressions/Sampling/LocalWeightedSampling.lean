@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FlatWeightedComparison
+import Combinatorics.Progressions.Estimates.FlatWeightedComparison
 
 namespace OAI
 

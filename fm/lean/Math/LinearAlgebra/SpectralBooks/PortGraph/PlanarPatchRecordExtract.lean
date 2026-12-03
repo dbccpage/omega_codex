@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecord
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
 
 /-! # Reading the canonical old record from an induced patch
 

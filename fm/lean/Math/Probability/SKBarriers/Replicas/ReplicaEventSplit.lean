@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.ReplicaFlip
+import Probability.SKBarriers.Replicas.ReplicaFlip
 
 namespace OAI
 

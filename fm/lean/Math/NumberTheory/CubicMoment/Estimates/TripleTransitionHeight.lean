@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeTransitionHeight
+import NumberTheory.CubicMoment.Estimates.PrimeTransitionHeight
 
 namespace OAI
 

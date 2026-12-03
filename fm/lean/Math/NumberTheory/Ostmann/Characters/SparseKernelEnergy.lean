@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseAdditiveKernel
-import number_theory.ostmann.characters.GaussFourier
+import NumberTheory.Ostmann.Characters.SparseAdditiveKernel
+import NumberTheory.Ostmann.Characters.GaussFourier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.TickMemoryLayout
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.TickMemoryLayout
+import ThreeFlat.RAM.DescriptorExpr
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

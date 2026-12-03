@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorResolution
-import algebra.auslander_reiten.tensor.ExternalTensorCubicDifferential
+import Algebra.AuslanderReiten.Tensor.ExternalTensorResolution
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCubicDifferential
 
 namespace OAI
 

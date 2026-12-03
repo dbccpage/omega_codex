@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicTriangularRealization
-import group_theory.polycyclic_recognition.geometry.SmoothFaithfulRepresentation
-import group_theory.polycyclic_recognition.geometry.AlgebraRepresentationDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicTriangularRealization
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothFaithfulRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraRepresentationDerivative
 
 namespace OAI
 

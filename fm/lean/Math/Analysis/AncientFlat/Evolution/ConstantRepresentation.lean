@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.ConstantResidual
-import analysis.ancient_flat.regularity.CorrectionSourceClassical
-import analysis.ancient_flat.regularity.SchauderKernel
+import Analysis.AncientFlat.Regularity.ConstantResidual
+import Analysis.AncientFlat.Regularity.CorrectionSourceClassical
+import Analysis.AncientFlat.Regularity.SchauderKernel
 
 namespace OAI
 noncomputable section

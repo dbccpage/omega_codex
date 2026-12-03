@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.LocalGaloisNormCurve
-import number_theory.quaternion.arithmetic.IntegralWeightPoints
-import number_theory.quaternion.arithmetic.GaloisNormMatrixProduct
+import NumberTheory.Quaternion.Arithmetic.LocalGaloisNormCurve
+import NumberTheory.Quaternion.Arithmetic.IntegralWeightPoints
+import NumberTheory.Quaternion.Arithmetic.GaloisNormMatrixProduct
 
 /-! # Rational Norm Curve Values -/
 

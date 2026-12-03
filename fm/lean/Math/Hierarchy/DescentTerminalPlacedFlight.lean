@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedCurrent
-import hierarchy.DescentTerminalObservedFlight
+import Hierarchy.DescentTerminalPlacedCurrent
+import Hierarchy.DescentTerminalObservedFlight
 
 namespace OAI
 /-! # Pin, execution and genuine chip observations of the physically placed terminal flight -/

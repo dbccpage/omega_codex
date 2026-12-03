@@ -1,6 +1,6 @@
-import computability.near_square_root.BoundedIndexedSweep
-import computability.near_square_root.CRTControlledBenesParallel
-import computability.near_square_root.BoundedProduct
+import Computability.NearSquareRoot.BoundedIndexedSweep
+import Computability.NearSquareRoot.CRTControlledBenesParallel
+import Computability.NearSquareRoot.BoundedProduct
 
 /-! # Physical directory sweeps acting on one permuted array
 

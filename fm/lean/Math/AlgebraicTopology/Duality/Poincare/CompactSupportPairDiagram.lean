@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.CompactSupportPairIndex
+import AlgebraicTopology.Duality.Poincare.CompactSupportPairIndex
 import Mathlib.CategoryTheory.Limits.FunctorCategory.BinaryBiproducts
 
 /-! # Compact Support Pair Diagram -/

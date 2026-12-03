@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.DetectorMomentFiberGates
-import number_theory.dirichlet_l.inversion.InitialPhysicalSlots
-import number_theory.dirichlet_l.detector.RayPoolDisjoint
+import NumberTheory.DirichletL.Detector.DetectorMomentFiberGates
+import NumberTheory.DirichletL.Inversion.InitialPhysicalSlots
+import NumberTheory.DirichletL.Detector.RayPoolDisjoint
 
 namespace OAI
 

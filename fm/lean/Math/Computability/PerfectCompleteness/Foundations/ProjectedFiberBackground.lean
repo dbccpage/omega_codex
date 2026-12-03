@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.LowerCutFiberDisintegrationLemmas
-import computability.perfect_completeness.foundations.ProjectedFiberRawPair
+import Computability.PerfectCompleteness.Decoding.LowerCutFiberDisintegrationLemmas
+import Computability.PerfectCompleteness.Foundations.ProjectedFiberRawPair
 
 namespace OAI
 

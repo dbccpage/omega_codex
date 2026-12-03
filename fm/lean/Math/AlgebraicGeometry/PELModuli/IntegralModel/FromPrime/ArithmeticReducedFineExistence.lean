@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ArithmeticAbelianPairExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReducedFine
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ArithmeticAbelianPairExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReducedFine
 
 /-! # Arithmetic Reduced Fine Existence -/
 

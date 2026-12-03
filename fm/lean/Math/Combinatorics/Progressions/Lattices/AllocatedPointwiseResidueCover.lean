@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedIdealPhysicalCover
-import combinatorics.progressions.lattices.AllocatedResidueSitePrimitiveAverage
+import Combinatorics.Progressions.Estimates.AllocatedIdealPhysicalCover
+import Combinatorics.Progressions.Lattices.AllocatedResidueSitePrimitiveAverage
 
 namespace OAI
 

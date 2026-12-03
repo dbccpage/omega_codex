@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformGeneration
-import group_theory.polycyclic_recognition.algebra.DominatedWordPrefixes
-import group_theory.polycyclic_recognition.algebra.GeneratorWordPadding
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.DominatedWordPrefixes
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorWordPadding
 
 namespace OAI
 

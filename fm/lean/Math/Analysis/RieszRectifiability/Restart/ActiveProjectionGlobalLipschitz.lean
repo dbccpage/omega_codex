@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionAmbientBounds
-import analysis.riesz_rectifiability.projections.ProjectionAverageGlobalIncrement
+import Analysis.RieszRectifiability.Restart.ActiveProjectionAmbientBounds
+import Analysis.RieszRectifiability.Projections.ProjectionAverageGlobalIncrement
 
 namespace OAI
 

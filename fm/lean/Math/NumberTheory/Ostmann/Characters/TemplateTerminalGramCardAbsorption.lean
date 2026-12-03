@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateTerminalGramAbsorption
+import NumberTheory.Ostmann.Characters.TemplateTerminalGramAbsorption
 
 namespace OAI
 

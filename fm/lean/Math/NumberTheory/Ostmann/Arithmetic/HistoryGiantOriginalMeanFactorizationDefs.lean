@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceCorrectedMeanOriginal
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanMetadata
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualDefs
-import number_theory.ostmann.construction.AssignmentReinsert
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceCorrectedMeanOriginal
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualDefs
+import NumberTheory.Ostmann.Construction.AssignmentReinsert
 
 namespace OAI
 

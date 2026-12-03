@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.GaussianEnergy
+import Probability.FreeIsing.Posterior.GaussianEnergy
 
 namespace OAI
 

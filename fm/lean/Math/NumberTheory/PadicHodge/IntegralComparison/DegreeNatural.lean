@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.DegreeCoordinateUniqueness
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreeLaw
+import NumberTheory.PadicHodge.IntegralComparison.DegreeCoordinateUniqueness
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreeLaw
 
 /-! # Degree Natural -/
 

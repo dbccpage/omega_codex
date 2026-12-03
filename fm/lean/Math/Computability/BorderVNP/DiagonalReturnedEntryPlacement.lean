@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenReadback
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenReadback
 
 /-! # Transporting a returned placement to the observed public frame -/
 

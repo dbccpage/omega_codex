@@ -1,4 +1,4 @@
-import linear_algebra.moore.Form
+import LinearAlgebra.Moore.Form
 
 /-! Maximum principles for the actual linearized quaternionic Monge–Ampère operator. -/
 

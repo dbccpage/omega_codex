@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceArithmeticWord
+import Computability.VPVNP.SliceArithmeticWord
 import Mathlib.Tactic.FinCases
 import Mathlib.Data.ZMod.Defs
 

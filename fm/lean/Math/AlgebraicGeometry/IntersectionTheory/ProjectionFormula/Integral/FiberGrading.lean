@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralAffineSourceCharts
-import algebraic_geometry.divisors.line_bundles.geometric.AffinePrimePoint
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralAffineSourceCharts
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.AffinePrimePoint
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
 
 /-! # Fiber Grading -/
 

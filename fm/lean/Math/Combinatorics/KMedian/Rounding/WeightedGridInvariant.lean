@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalWeightedStep
-import combinatorics.k_median.optimization.GradientDenominator
+import Combinatorics.KMedian.Rounding.RationalWeightedStep
+import Combinatorics.KMedian.Optimization.GradientDenominator
 
 namespace OAI
 

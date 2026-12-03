@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.ThetaDensity
+import NumberTheory.DirichletL.MeanSquare.ThetaDensity
 
 namespace OAI
 

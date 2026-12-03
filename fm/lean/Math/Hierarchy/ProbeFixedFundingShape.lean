@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedPacketRates
+import Hierarchy.ProbeFixedPacketRates
 
 namespace OAI
 /-! # Funding rates and actual menu widths on both frozen layout shapes -/

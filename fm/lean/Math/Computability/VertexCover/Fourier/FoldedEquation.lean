@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.fourier.Folding
-import computability.vertex_cover.reduction.CloneGap
+import Computability.VertexCover.Fourier.Folding
+import Computability.VertexCover.Reduction.CloneGap
 
 namespace OAI
 

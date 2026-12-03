@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ZeroRealCoordinate
-import analysis.circle_domains.selection.DelayedSelection
+import Analysis.CircleDomains.Selection.ZeroRealCoordinate
+import Analysis.CircleDomains.Selection.DelayedSelection
 
 namespace OAI
 

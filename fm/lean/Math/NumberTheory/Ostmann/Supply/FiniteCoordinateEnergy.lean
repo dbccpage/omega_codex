@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.AveragedKernelPairing
-import number_theory.ostmann.supply.CenteredRamanujanKernel
+import NumberTheory.Ostmann.Supply.AveragedKernelPairing
+import NumberTheory.Ostmann.Supply.CenteredRamanujanKernel
 
 namespace OAI
 

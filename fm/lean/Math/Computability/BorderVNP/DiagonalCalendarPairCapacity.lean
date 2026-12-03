@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalSelectedPairCapacity
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalSelectedPairCapacity
 
 /-! # Pair traffic on the selected signed calendar -/
 

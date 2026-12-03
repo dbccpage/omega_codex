@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.RestrictedForms
-import analysis.differential_forms.manifold.DegreeZero
+import AlgebraicTopology.Kunneth.RestrictedForms
+import Analysis.DifferentialForms.Manifold.DegreeZero
 import Mathlib.Analysis.Calculus.MeanValue
 
 /-! # Restricted Forms Zero -/

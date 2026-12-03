@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.ModuleFunctor
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientTotal
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Additive Sections -/

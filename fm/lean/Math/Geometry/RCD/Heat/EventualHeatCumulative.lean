@@ -1,4 +1,4 @@
-import geometry.rcd.heat.UniformCumulativeConstants
+import Geometry.RCD.Heat.UniformCumulativeConstants
 
 namespace OAI
 

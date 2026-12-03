@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.TreeCanonical
-import computability.perfect_completeness.foundations.CutTerminalZero
-import computability.perfect_completeness.repetition.CleanCountingLemmas
-import computability.perfect_completeness.sampling.CutSamplerLocality
+import Computability.PerfectCompleteness.Construction.TreeCanonical
+import Computability.PerfectCompleteness.Foundations.CutTerminalZero
+import Computability.PerfectCompleteness.Repetition.CleanCountingLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerLocality
 
 namespace OAI
 

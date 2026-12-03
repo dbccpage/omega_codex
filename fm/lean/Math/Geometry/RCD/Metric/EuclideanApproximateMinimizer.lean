@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PointedHopfLaxUpper
+import Geometry.RCD.Transport.PointedHopfLaxUpper
 
 namespace OAI
 

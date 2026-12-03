@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketFlowMachineRows
-import optimization.linear_programming.price_game.MarketFlowMachinePaths
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineRows
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachinePaths
 import Mathlib.Data.List.OfFn
 
 /-! Concrete dense input words for the residual network and pointwise agreement of

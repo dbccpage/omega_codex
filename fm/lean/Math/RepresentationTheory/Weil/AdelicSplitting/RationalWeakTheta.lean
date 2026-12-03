@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.CayleyCoefficientRelation
-import representation_theory.weil.adelic_splitting.NormalizationNonvanishing
-import representation_theory.weil.adelic_splitting.WeylTheta
-import representation_theory.weil.adelic_splitting.TestFamilyAction
+import RepresentationTheory.Weil.AdelicSplitting.CayleyCoefficientRelation
+import RepresentationTheory.Weil.AdelicSplitting.NormalizationNonvanishing
+import RepresentationTheory.Weil.AdelicSplitting.WeylTheta
+import RepresentationTheory.Weil.AdelicSplitting.TestFamilyAction
 
 /-! # Rational Weak Theta -/
 

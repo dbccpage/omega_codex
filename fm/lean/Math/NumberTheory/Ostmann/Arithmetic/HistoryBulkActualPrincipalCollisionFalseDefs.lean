@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalReference
-import number_theory.ostmann.arithmetic.HistoryBulkFibreIntegralReplacementFrameWeighted
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreIntegralReplacementFrameWeighted
 
 namespace OAI
 

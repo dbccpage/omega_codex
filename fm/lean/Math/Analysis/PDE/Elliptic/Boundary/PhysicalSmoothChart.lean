@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.calculus.SmoothCoordinateChart
+import Analysis.PDE.Elliptic.Calculus.SmoothCoordinateChart
 
 /-! Smooth normalized boundary charts in the original coordinate space,
 with a separately chosen Euclidean indexing isometry. -/

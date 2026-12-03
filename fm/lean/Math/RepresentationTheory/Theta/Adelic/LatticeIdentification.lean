@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.SupportLattice
-import representation_theory.theta.adelic.GeometricGaussians
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.SupportLattice
+import RepresentationTheory.Theta.Adelic.GeometricGaussians
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Lattice Identification -/
 

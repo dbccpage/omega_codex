@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.EnhancedParameterComplex
-import arithmetic_geometry.descent.cm_variety.FamilyRigidity
+import ArithmeticGeometry.Descent.CMVariety.EnhancedParameterComplex
+import ArithmeticGeometry.Descent.CMVariety.FamilyRigidity
 
 /-! # Enhanced Parameter Rigidity -/
 

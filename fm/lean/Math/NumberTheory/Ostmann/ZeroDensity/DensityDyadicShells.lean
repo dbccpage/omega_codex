@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecificLimits.Basic
-import number_theory.ostmann.zero_density.DensityFatou
+import NumberTheory.Ostmann.ZeroDensity.DensityFatou
 
 namespace OAI
 

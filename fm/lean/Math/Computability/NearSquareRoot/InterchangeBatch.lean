@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeLabelBudget
-import computability.near_square_root.InterchangeRecurrence
-import computability.near_square_root.KernelSwapRepair
+import Computability.NearSquareRoot.InterchangeLabelBudget
+import Computability.NearSquareRoot.InterchangeRecurrence
+import Computability.NearSquareRoot.KernelSwapRepair
 
 /-!
 # Selecting constants for the batched interchange

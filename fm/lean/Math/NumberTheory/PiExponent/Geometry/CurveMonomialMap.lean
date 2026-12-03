@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.WeightedAffineParametrization
-import number_theory.pi_exponent.geometry.CurveProperExtension
+import NumberTheory.PiExponent.Approximation.WeightedAffineParametrization
+import NumberTheory.PiExponent.Geometry.CurveProperExtension
 
 namespace OAI
 

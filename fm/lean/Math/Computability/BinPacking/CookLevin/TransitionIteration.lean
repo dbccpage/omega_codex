@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.ClashMachine
-import computability.bin_packing.cook_levin.TransitionArena
+import Computability.BinPacking.CookLevin.ClashMachine
+import Computability.BinPacking.CookLevin.TransitionArena
 
 namespace OAI
 

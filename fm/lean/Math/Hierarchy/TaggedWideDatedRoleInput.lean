@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRoleInventory
-import hierarchy.TaggedWideDatedRows
-import hierarchy.TaggedWideReserveCell
+import Hierarchy.TaggedWireRoleInventory
+import Hierarchy.TaggedWideDatedRows
+import Hierarchy.TaggedWideReserveCell
 
 namespace OAI
 /-! # Dated stock amounts and sparse identifiers on physical original-row ordinals -/

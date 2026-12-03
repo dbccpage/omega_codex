@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.HausdorffPayment
+import Analysis.CircleDomains.Modulus.HausdorffPayment
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.UniformSpace.HeineCantor
 

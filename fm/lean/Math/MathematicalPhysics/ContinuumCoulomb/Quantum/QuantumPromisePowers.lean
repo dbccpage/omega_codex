@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeEnvelope
 
 namespace OAI
 

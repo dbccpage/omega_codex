@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.ChosenUnitaryMatrix
-import analysis.free_words.MatrixAverageCycle
-import analysis.free_words.MatrixAverageTrace
-import analysis.free_words.SimultaneousDispersion
+import Analysis.FreeWords.ChosenUnitaryMatrix
+import Analysis.FreeWords.MatrixAverageCycle
+import Analysis.FreeWords.MatrixAverageTrace
+import Analysis.FreeWords.SimultaneousDispersion
 
 namespace OAI
 

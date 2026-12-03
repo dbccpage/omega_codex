@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.InstrumentMap
+import Dynamics.ConditionalShuffle.InstrumentMap
 
 namespace OAI
 

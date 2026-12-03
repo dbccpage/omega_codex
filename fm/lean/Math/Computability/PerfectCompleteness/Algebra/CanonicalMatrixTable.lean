@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.EvaluationMatrix
-import computability.perfect_completeness.foundations.LinearEvaluationLemmas
-import computability.perfect_completeness.foundations.QuotientTableAgreementLemmas
+import Computability.PerfectCompleteness.Algebra.EvaluationMatrix
+import Computability.PerfectCompleteness.Foundations.LinearEvaluationLemmas
+import Computability.PerfectCompleteness.Foundations.QuotientTableAgreementLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BoundaryDiagonal
+import Analysis.KadisonKastler.BoundaryDiagonal
 
 namespace OAI
 

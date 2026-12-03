@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.reduction.LocalCompletion
+import Combinatorics.KMedian.Reduction.LocalCompletion
 
 namespace OAI
 

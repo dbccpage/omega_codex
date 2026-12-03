@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.MvPolynomialRelativeLine
+import AlgebraicGeometry.Resolution.Blowups.MvPolynomialRelativeLine
 
 /-! # Mv Polynomial Retraction -/
 

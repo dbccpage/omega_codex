@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixFamilies
+import Analysis.Pureness.Stabilization.MatrixFamilies
 import Mathlib.Topology.Algebra.NonUnitalStarAlgebra
 
 namespace OAI

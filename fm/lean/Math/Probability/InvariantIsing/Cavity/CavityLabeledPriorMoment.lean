@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLabeledPriorLaw
-import probability.invariant_ising.cavity.CavityLinearGaussianMoment
+import Probability.InvariantIsing.Cavity.CavityLabeledPriorLaw
+import Probability.InvariantIsing.Cavity.CavityLinearGaussianMoment
 
 namespace OAI
 

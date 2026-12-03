@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialExchange
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialReindex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialExchange
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialReindex
 
 namespace OAI
 

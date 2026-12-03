@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaIncomingLocalFinite
-import number_theory.cubic_moment.theta.CubicThetaMobiusSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingLocalFinite
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusSmooth
 
 namespace OAI
 

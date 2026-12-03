@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FourierAveragingMixture
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingMixture
 
 namespace OAI
 

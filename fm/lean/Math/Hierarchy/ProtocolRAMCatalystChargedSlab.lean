@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMBootHigh
-import hierarchy.ProtocolRAMCatalystSlabLayout
-import hierarchy.ProtocolRAMCalendarChargePages
-import hierarchy.ProtocolRAMCalendarStripBootSize
-import hierarchy.ProtocolRAMCatalystStripSpace
+import Hierarchy.ProtocolRAMBootHigh
+import Hierarchy.ProtocolRAMCatalystSlabLayout
+import Hierarchy.ProtocolRAMCalendarChargePages
+import Hierarchy.ProtocolRAMCalendarStripBootSize
+import Hierarchy.ProtocolRAMCatalystStripSpace
 
 namespace OAI
 /-! # Allocating the signed terminal banks before constructing the actual event arenas -/

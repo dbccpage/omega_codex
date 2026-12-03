@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalStageBinary
 
 namespace OAI
 /-! # Base cardinality under a lane cast and a binary refresh -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.MixedTensor
-import algebraic_geometry.intersection_theory.projection_formula.tor.Symmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MixedTensor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Symmetry
 
 /-! # One Sided Tor -/
 

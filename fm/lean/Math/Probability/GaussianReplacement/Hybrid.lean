@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Telescopes
+import Probability.GaussianReplacement.Telescopes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.renewal.Decay
-import probability.renewal.TiltMoments
+import Probability.Renewal.Decay
+import Probability.Renewal.TiltMoments
 
 namespace OAI
 

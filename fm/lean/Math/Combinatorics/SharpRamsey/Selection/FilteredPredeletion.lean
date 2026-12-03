@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.PredeletionMean
+import Combinatorics.SharpRamsey.Selection.PredeletionMean
 
 namespace OAI
 

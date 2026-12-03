@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.path_selection.MonicFamilies
-import analysis.path_selection.RootClusters
-import analysis.path_selection.ScalarFields
+import Analysis.PathSelection.MonicFamilies
+import Analysis.PathSelection.RootClusters
+import Analysis.PathSelection.ScalarFields
 
 namespace OAI
 

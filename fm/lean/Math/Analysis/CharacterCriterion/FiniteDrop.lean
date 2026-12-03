@@ -1,4 +1,4 @@
-import analysis.character_criterion.FullComparison
+import Analysis.CharacterCriterion.FullComparison
 
 namespace OAI
 

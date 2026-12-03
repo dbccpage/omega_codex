@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedIncidence
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelTable
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighbors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedIncidence
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighbors
 
 namespace OAI
 

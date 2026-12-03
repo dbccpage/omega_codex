@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootedProfilePublication
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.DiagonalBootedProfilePublication
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # Reading the actual independently selected epoch and public writer memory -/
 

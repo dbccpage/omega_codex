@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.ShiftedRootPullback
+import NumberTheory.DukePrimeDegree.Geometry.ShiftedRootPullback
 
 namespace OAI
 

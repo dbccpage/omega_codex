@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.Mod139Model
+import Analysis.Quantum.DimensionTen.Mod139Model
 
 namespace OAI
 

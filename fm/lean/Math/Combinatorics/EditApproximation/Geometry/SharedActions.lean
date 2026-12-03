@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ActualActionValues
-import combinatorics.edit_approximation.geometry.Grid
+import Combinatorics.EditApproximation.Geometry.ActualActionValues
+import Combinatorics.EditApproximation.Geometry.Grid
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentCalendarOriginalPeers
-import hierarchy.DescentNamedOriginalDonors
-import hierarchy.DescentOriginalDonorActorWords
-import hierarchy.DescentOriginalDonorWordWidths
-import hierarchy.DescentCalendarOriginalContact
+import Hierarchy.DescentCalendarOriginalPeers
+import Hierarchy.DescentNamedOriginalDonors
+import Hierarchy.DescentOriginalDonorActorWords
+import Hierarchy.DescentOriginalDonorWordWidths
+import Hierarchy.DescentCalendarOriginalContact
 
 namespace OAI
 /-! # Original donor words reached from the selected root packet and previous actor flags -/

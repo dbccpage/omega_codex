@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ZetaCutoff
-import number_theory.joint_dickman.analysis.DirichletGrowth
+import NumberTheory.JointDickman.Analysis.ZetaCutoff
+import NumberTheory.JointDickman.Analysis.DirichletGrowth
 
 namespace OAI
 

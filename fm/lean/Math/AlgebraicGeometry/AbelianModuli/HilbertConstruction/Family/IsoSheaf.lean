@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.IsoFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MorphismSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.IsoFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MorphismSheaf
 
 /-! # Iso Sheaf -/
 

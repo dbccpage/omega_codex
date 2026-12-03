@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.BlowupComplement
-import number_theory.pi_exponent.geometry.CurveImageOpenLocus
-import number_theory.pi_exponent.geometry.CurveProperImageDimension
-import number_theory.pi_exponent.local_algebra.OpenIsoFunctionField
+import NumberTheory.PiExponent.Ampleness.BlowupComplement
+import NumberTheory.PiExponent.Geometry.CurveImageOpenLocus
+import NumberTheory.PiExponent.Geometry.CurveProperImageDimension
+import NumberTheory.PiExponent.LocalAlgebra.OpenIsoFunctionField
 
 namespace OAI
 

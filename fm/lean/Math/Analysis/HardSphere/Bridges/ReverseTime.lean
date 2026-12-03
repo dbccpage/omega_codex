@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PartialIndex
+import Analysis.HardSphere.Bridges.PartialIndex
 
 namespace OAI
 

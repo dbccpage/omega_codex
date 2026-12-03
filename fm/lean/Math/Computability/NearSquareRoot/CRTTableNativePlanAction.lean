@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableNativePlanReads
-import computability.near_square_root.SynchronizedPermutationBatchBits
+import Computability.NearSquareRoot.CRTTableNativePlanReads
+import Computability.NearSquareRoot.SynchronizedPermutationBatchBits
 
 /-! # The native masked XOR acting on the original padded CRT records -/
 

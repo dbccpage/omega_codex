@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.SourceStrongRationality
+import RepresentationTheory.VertexAlgebra.SourceStrongRationality
 
 namespace OAI
 

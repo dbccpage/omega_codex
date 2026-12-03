@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.TableMoments
+import Combinatorics.MatchingPSD.TableMoments
 
 namespace OAI
 

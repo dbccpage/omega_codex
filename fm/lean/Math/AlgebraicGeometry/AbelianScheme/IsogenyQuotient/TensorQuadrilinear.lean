@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearCurry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearCurry
 
 /-! # Tensor Quadrilinear -/
 

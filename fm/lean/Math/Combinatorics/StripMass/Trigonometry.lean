@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.StieltjesLimits
+import Combinatorics.StripMass.StieltjesLimits
 
 namespace OAI
 

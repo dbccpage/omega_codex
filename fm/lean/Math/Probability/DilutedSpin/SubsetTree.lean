@@ -1,4 +1,4 @@
-import probability.diluted_spin.QTopologyBound
+import Probability.DilutedSpin.QTopologyBound
 
 namespace OAI
 

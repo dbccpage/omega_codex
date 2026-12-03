@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialL2Closure
-import analysis.kadison_similarity.free_product.TracialFreeCornerModel
+import Analysis.KadisonSimilarity.Tracial.TracialL2Closure
+import Analysis.KadisonSimilarity.FreeProduct.TracialFreeCornerModel
 
 namespace OAI
 

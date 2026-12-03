@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.Transmission
+import Geometry.HarmonicGrowth.Transmission
 
 namespace OAI
 

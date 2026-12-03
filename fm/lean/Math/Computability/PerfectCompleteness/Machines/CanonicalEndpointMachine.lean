@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.CanonicalDictionaryNames
-import computability.perfect_completeness.machines.CanonicalKeyMachine
-import computability.unique_games.machines.MachineDrain
+import Computability.PerfectCompleteness.Foundations.CanonicalDictionaryNames
+import Computability.PerfectCompleteness.Machines.CanonicalKeyMachine
+import Computability.UniqueGames.Machines.MachineDrain
 
 namespace OAI
 

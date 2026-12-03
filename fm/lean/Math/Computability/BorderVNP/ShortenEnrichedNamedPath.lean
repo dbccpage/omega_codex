@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEnrichedNode
-import computability.border_vnp.ShortenEnrichedRecordClosure
+import Computability.BorderVNP.ShortenEnrichedNode
+import Computability.BorderVNP.ShortenEnrichedRecordClosure
 
 /-!
 # The assigned state and physical kernel family of a finite prepared path

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.Congruence
-import representation_theory.theta.adelic.SubringCongruence
+import NumberTheory.ArithmeticGroups.Congruence
+import RepresentationTheory.Theta.Adelic.SubringCongruence
 
 /-! # Finite Ring Torsion -/
 

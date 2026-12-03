@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.separator.Normalization
+import Combinatorics.PolynomialVacuum.Separator.Normalization
 
 namespace OAI
 

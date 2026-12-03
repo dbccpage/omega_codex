@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricEnergyInvariant
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricBochnerIntegration
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricNormalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartTestDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricEnergyInvariant
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricBochnerIntegration
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricNormalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartTestDifferential
 
 /-! # Smooth Energy Chart -/
 

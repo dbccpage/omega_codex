@@ -1,4 +1,4 @@
-import three_flat.diagonal.Scheduling
+import ThreeFlat.Diagonal.Scheduling
 
 namespace OAI
 /-! # Streaming the greedy group and processor-slot assignments -/

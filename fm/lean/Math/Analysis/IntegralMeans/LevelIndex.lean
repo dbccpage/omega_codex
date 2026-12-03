@@ -1,4 +1,4 @@
-import analysis.integral_means.Turning
+import Analysis.IntegralMeans.Turning
 
 namespace OAI
 

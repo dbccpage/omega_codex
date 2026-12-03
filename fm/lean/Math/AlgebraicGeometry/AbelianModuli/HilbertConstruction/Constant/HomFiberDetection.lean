@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.FamilyMapRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.FamilyMapRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Hom Fiber Detection -/
 

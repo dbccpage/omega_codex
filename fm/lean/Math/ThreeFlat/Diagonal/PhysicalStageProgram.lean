@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalStageBinary
 
 namespace OAI
 /-! # Repeated chronological compression on the actual dyadic degree sequence -/

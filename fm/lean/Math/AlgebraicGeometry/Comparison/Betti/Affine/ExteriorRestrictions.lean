@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.exterior.ModuleLocalization
-import algebraic_geometry.comparison.betti.exterior.ModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleLocalization
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleSheaf
 
 /-! # Exterior Restrictions -/
 

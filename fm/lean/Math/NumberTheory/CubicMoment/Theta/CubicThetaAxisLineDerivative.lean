@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaAxisDifferentials
+import NumberTheory.CubicMoment.Theta.CubicThetaAxisDifferentials
 
 namespace OAI
 

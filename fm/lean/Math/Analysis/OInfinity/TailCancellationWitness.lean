@@ -1,6 +1,6 @@
-import analysis.o_infinity.BufferedRelativeWitness
-import analysis.o_infinity.CanonicalBufferAbsorption
-import analysis.pure_infiniteness.TailCancellationRows
+import Analysis.OInfinity.BufferedRelativeWitness
+import Analysis.OInfinity.CanonicalBufferAbsorption
+import Analysis.PureInfiniteness.TailCancellationRows
 
 namespace OAI
 

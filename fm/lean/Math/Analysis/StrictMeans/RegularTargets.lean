@@ -1,4 +1,4 @@
-import analysis.strict_means.MeasurableGeometry
+import Analysis.StrictMeans.MeasurableGeometry
 
 namespace OAI
 

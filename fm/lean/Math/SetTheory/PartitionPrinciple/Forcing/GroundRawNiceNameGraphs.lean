@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundDefinableRelationProducts
+import SetTheory.PartitionPrinciple.Definability.GroundDefinableRelationProducts
 
 namespace OAI
 

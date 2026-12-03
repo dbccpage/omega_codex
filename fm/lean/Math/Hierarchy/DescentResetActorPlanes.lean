@@ -1,9 +1,9 @@
-import hierarchy.DescentActorRootOffset
-import hierarchy.DescentResetActorNext
-import hierarchy.DescentResetActorDirectory
-import hierarchy.DescentRecordedActorBits
-import hierarchy.DescentScalarBookReshape
-import hierarchy.DescentActorDenseRead
+import Hierarchy.DescentActorRootOffset
+import Hierarchy.DescentResetActorNext
+import Hierarchy.DescentResetActorDirectory
+import Hierarchy.DescentRecordedActorBits
+import Hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentActorDenseRead
 
 namespace OAI
 /-! # The physical reset actor planes at terminal group and block coordinates -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastDensityPhysicalApproximation
+import Combinatorics.Progressions.Sampling.ForecastDensityPhysicalApproximation
 
 namespace OAI
 

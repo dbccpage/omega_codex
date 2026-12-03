@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.CKSPhysicalCoefficients
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.CKSPhysicalCoefficients
 
 namespace OAI
 

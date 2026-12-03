@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SubsolutionCaccioppoli
+import Geometry.RCD.Sobolev.SubsolutionCaccioppoli
 
 namespace OAI
 

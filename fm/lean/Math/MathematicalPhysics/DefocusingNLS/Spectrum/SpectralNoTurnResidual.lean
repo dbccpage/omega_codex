@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnGeometry
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleRelativeResidual
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleRelativeResidual
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

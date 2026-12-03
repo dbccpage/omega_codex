@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RegularLevelFlow
+import Analysis.CircleDomains.Selection.RegularLevelFlow
 import Mathlib.Analysis.Calculus.Deriv.Shift
 
 namespace OAI

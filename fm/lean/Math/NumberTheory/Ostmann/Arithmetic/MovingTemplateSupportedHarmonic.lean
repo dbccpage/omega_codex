@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingTemplateDiagonal
-import number_theory.ostmann.arithmetic.MovingHarmonicDiagonal
-import number_theory.ostmann.construction.SmoothGiantPrior
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicDiagonal
+import NumberTheory.Ostmann.Construction.SmoothGiantPrior
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorFlattening
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorFlattening
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!

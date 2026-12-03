@@ -1,4 +1,4 @@
-import hierarchy.DescentTicketFragment
+import Hierarchy.DescentTicketFragment
 
 namespace OAI
 /-! # Reading the prior pointer from its four stored scalar fields -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RationalFlowBoxes
-import group_theory.polycyclic_recognition.geometry.ContinuousFlowAffinity
+import GroupTheory.PolycyclicRecognition.Geometry.RationalFlowBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.ContinuousFlowAffinity
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

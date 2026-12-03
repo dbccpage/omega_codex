@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RegularCoreInjective
-import analysis.kadison_kastler.TypeIIIMatrixCorner
-import analysis.kadison_kastler.MatrixNearInclusion
-import analysis.kadison_kastler.AmenableEmbedding
+import Analysis.KadisonKastler.RegularCoreInjective
+import Analysis.KadisonKastler.TypeIIIMatrixCorner
+import Analysis.KadisonKastler.MatrixNearInclusion
+import Analysis.KadisonKastler.AmenableEmbedding
 
 namespace OAI
 

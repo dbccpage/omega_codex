@@ -1,4 +1,4 @@
-import geometry.translative_covering.TargetSampling
+import Geometry.TranslativeCovering.TargetSampling
 
 namespace OAI
 

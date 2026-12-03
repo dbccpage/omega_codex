@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.AnchoredPatternDefinitions
-import combinatorics.progression_coloring.RecordedSupport
+import Combinatorics.ProgressionColoring.AnchoredPatternDefinitions
+import Combinatorics.ProgressionColoring.RecordedSupport
 
 namespace OAI
 

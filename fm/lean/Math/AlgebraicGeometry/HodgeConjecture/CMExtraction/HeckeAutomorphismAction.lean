@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeAutomorphism
-import algebraic_geometry.hodge_conjecture.cm_extraction.Contragredient
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeAutomorphism
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Contragredient
 
 /-! # Hecke Automorphism Action -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.NormalizedPhysical
-import number_theory.dirichlet_l.descent.MarkBounds
+import NumberTheory.DirichletL.Reflection.NormalizedPhysical
+import NumberTheory.DirichletL.Descent.MarkBounds
 
 namespace OAI
 

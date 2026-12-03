@@ -1,5 +1,5 @@
-import analysis.group_determinants.CompanionTransfer
-import ring_theory.direct_finiteness.Main
+import Analysis.GroupDeterminants.CompanionTransfer
+import RingTheory.DirectFiniteness.Main
 
 namespace OAI
 

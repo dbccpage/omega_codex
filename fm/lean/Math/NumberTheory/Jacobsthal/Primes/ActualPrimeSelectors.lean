@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ActualModelTargets
+import NumberTheory.Jacobsthal.Estimates.ActualModelTargets
 
 namespace OAI
 

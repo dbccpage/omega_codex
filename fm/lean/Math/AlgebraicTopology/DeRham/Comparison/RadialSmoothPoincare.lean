@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.RadialHomotopyIdentity
-import algebraic_topology.de_rham.comparison.RadialHomotopySmooth
-import algebraic_topology.de_rham.comparison.RadialLinearity
-import analysis.differential_forms.manifold.ExteriorDerivative
+import AlgebraicTopology.DeRham.Comparison.RadialHomotopyIdentity
+import AlgebraicTopology.DeRham.Comparison.RadialHomotopySmooth
+import AlgebraicTopology.DeRham.Comparison.RadialLinearity
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
 
 /-! # Radial Smooth Poincare -/
 

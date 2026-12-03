@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.Model
+import Analysis.NuclearUltrapower.Model
 
 namespace OAI
 

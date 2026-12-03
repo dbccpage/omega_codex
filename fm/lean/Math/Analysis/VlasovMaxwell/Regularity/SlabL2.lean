@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.PicardContraction
+import Analysis.VlasovMaxwell.LocalPDE.PicardContraction
 
 namespace OAI
 

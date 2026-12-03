@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.PacketFrame
-import analysis.coulomb_radii.packets.PacketStateJointSquareIntegrable
-import analysis.coulomb_radii.packets.PacketSynthesis
-import analysis.coulomb_radii.form_domain.L2KernelIntegral
+import Analysis.CoulombRadii.ThomasFermi.PacketFrame
+import Analysis.CoulombRadii.Packets.PacketStateJointSquareIntegrable
+import Analysis.CoulombRadii.Packets.PacketSynthesis
+import Analysis.CoulombRadii.FormDomain.L2KernelIntegral
 
 namespace OAI
 

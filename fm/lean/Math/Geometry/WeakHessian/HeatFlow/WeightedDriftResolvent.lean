@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedDriftFixedPoint
+import Geometry.WeakHessian.LocalBounds.BoundedDriftFixedPoint
 
 namespace OAI
 

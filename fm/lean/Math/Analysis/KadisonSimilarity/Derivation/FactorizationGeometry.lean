@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.FactorizationSpace
+import Analysis.KadisonSimilarity.Derivation.FactorizationSpace
 
 namespace OAI
 

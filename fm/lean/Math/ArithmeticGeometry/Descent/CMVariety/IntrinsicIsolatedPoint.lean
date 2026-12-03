@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.AnalyticIsolatedDimension
-import arithmetic_geometry.descent.cm_variety.SmoothBaseNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.AnalyticIsolatedDimension
+import ArithmeticGeometry.Descent.CMVariety.SmoothBaseNeighborhood
 
 /-! # Intrinsic Isolated Point -/
 

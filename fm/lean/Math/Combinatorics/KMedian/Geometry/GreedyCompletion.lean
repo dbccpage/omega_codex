@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CopyState
-import combinatorics.k_median.geometry.GreedyPacking
+import Combinatorics.KMedian.Process.CopyState
+import Combinatorics.KMedian.Geometry.GreedyPacking
 
 namespace OAI
 

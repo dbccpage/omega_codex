@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanPositionChart
-import representation_theory.weil.adelic_splitting.FiniteTestSupport
-import representation_theory.weil.adelic_splitting.RapidFunctions
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPositionChart
+import RepresentationTheory.Weil.AdelicSplitting.FiniteTestSupport
+import RepresentationTheory.Weil.AdelicSplitting.RapidFunctions
 
 /-! # Theta Test -/
 

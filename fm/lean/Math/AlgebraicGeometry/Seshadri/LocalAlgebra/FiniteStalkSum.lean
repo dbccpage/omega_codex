@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.FiniteScheme
-import algebraic_geometry.seshadri.local_algebra.ArtinianLength
+import AlgebraicGeometry.Seshadri.Geometry.FiniteScheme
+import AlgebraicGeometry.Seshadri.LocalAlgebra.ArtinianLength
 
 namespace OAI
 

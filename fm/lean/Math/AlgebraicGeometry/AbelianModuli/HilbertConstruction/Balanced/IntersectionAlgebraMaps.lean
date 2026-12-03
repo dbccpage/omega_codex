@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.IntersectionMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartAlgebraEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.IntersectionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartAlgebraEvaluation
 
 /-! # Intersection Algebra Maps -/
 

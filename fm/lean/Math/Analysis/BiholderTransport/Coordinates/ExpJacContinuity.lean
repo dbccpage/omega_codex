@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.FixedJoinSpectrum
-import analysis.biholder_transport.coordinates.ExpVertical
-import analysis.biholder_transport.regularity.FrameDet
+import Analysis.BiholderTransport.LinearAlgebra.FixedJoinSpectrum
+import Analysis.BiholderTransport.Coordinates.ExpVertical
+import Analysis.BiholderTransport.Regularity.FrameDet
 
 namespace OAI
 

@@ -14,14 +14,14 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.foundations.ProjectiveSpaceIs
+import AlgebraicGeometry.Foundations.ProjectiveSpaceIs
 import Mathlib.Algebra.Category.Ring.Topology
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.RingTheory.Valuation.ValuationRing
 import Mathlib.Topology.Algebra.IsOpenUnits
-import category_theory.concrete_category.Notation
-import topology.algebra.IsOpenUnits
+import CategoryTheory.ConcreteCategory.Notation
+import Topology.Algebra.IsOpenUnits
 
 /-! # Basic -/
 

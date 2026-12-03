@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshFrontSquareElementary
-import computability.near_square_root.PhysicalWalshFrontSquareNativeJoint
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareElementary
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareNativeJoint
 
 /-! # Complete canonical XOR command from a native three-slot program -/
 

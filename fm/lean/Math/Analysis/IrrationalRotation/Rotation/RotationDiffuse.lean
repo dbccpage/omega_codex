@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.rotation.RotationMeasurable
-import analysis.irrational_rotation.rotation.RotationTrace
-import analysis.irrational_rotation.rotation.RotationCenter
-import analysis.irrational_rotation.analysis.DiffuseFromSmallPartitions
+import Analysis.IrrationalRotation.Rotation.RotationMeasurable
+import Analysis.IrrationalRotation.Rotation.RotationTrace
+import Analysis.IrrationalRotation.Rotation.RotationCenter
+import Analysis.IrrationalRotation.Analysis.DiffuseFromSmallPartitions
 import Mathlib.MeasureTheory.Measure.Regular
 
 namespace OAI

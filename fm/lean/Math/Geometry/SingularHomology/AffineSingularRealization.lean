@@ -1,7 +1,7 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.AffineSimplexCone
-import geometry.singular_homology.SingularChainsFinsupp
-import geometry.singular_homology.SingularSubdivision
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.AffineSimplexCone
+import Geometry.SingularHomology.SingularChainsFinsupp
+import Geometry.SingularHomology.SingularSubdivision
 
 namespace OAI
 

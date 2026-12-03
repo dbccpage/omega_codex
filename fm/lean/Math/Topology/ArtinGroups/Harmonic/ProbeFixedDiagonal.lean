@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.CandidateBlockNonpos
-import topology.artin_groups.complexes.ProbeFixedNoDiagonal
-import topology.artin_groups.complexes.GeneratorArrayZeroLevel
+import Topology.ArtinGroups.Harmonic.CandidateBlockNonpos
+import Topology.ArtinGroups.Complexes.ProbeFixedNoDiagonal
+import Topology.ArtinGroups.Complexes.GeneratorArrayZeroLevel
 
 namespace OAI
 

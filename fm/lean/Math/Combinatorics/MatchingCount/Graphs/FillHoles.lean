@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.AffineWeights
+import Combinatorics.MatchingCount.Algorithm.AffineWeights
 
 namespace OAI
 

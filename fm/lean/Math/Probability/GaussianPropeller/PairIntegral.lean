@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.GaussianCoordinates
+import Probability.GaussianPropeller.GaussianCoordinates
 
 namespace OAI
 

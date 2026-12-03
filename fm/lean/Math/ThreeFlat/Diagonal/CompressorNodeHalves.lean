@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorStageHeader
+import ThreeFlat.Diagonal.CompressorStageHeader
 
 namespace OAI
 /-! # Word-indexed successor half records

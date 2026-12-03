@@ -1,4 +1,4 @@
-import probability.classical_on.GibbsCovariance
+import Probability.ClassicalON.GibbsCovariance
 
 namespace OAI
 

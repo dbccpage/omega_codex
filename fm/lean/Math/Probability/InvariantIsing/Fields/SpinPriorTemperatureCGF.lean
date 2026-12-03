@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorExponential
-import probability.invariant_ising.arrays.TensorTemperatureCGF
+import Probability.InvariantIsing.Fields.SpinPriorExponential
+import Probability.InvariantIsing.Arrays.TensorTemperatureCGF
 
 namespace OAI
 

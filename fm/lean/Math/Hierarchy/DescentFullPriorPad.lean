@@ -1,8 +1,8 @@
-import hierarchy.DescentDatePortArchiveFits
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentPriorNodePresence
-import hierarchy.DescentResetHostPadRegisters
-import hierarchy.DescentResetPriorHostPadRead
+import Hierarchy.DescentDatePortArchiveFits
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentPriorNodePresence
+import Hierarchy.DescentResetHostPadRegisters
+import Hierarchy.DescentResetPriorHostPadRead
 
 namespace OAI
 /-! # Host padding followed by the two true node columns at a reset entrance -/

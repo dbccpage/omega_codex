@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.BrownianIncrementIndepPast
+import Probability.SKValue.Equations.BrownianIncrementIndepPast
 
 namespace OAI
 

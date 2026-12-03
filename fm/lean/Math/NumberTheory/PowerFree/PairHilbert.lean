@@ -1,4 +1,4 @@
-import number_theory.power_free.PairAlgebras
+import NumberTheory.PowerFree.PairAlgebras
 
 namespace OAI
 

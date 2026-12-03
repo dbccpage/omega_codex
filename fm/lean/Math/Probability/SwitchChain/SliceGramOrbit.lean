@@ -1,5 +1,5 @@
-import probability.switch_chain.PairOrbit
-import probability.switch_chain.SliceMoments
+import Probability.SwitchChain.PairOrbit
+import Probability.SwitchChain.SliceMoments
 
 namespace OAI
 

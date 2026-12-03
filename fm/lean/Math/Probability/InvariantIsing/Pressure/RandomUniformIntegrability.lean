@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.RandomPressureProbability
+import Probability.InvariantIsing.Pressure.RandomPressureProbability
 import Mathlib.MeasureTheory.Function.UniformIntegrable
 
 namespace OAI

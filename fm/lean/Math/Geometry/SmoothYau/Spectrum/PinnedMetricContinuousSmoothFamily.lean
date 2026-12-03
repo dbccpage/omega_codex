@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.geometry.PinnedMetricJointGradientPair
-import geometry.smooth_yau.smoothness.ChartTensorCoordLocal1
-import geometry.smooth_yau.smoothness.PinningTensorSpace
+import Geometry.SmoothYau.Geometry.PinnedMetricJointGradientPair
+import Geometry.SmoothYau.Smoothness.ChartTensorCoordLocal1
+import Geometry.SmoothYau.Smoothness.PinningTensorSpace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinPacketScale
+import NumberTheory.JointDickman.Analysis.MellinPacketScale
 import Mathlib.Analysis.PSeries
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiRightComponent
-import geometry.rcd.transport.LocalRenyiMaximality
+import Geometry.RCD.Transport.RenyiRightComponent
+import Geometry.RCD.Transport.LocalRenyiMaximality
 
 namespace OAI
 

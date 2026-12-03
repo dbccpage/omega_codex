@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.BaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseChange
 import Mathlib.RingTheory.RingHom.FinitePresentation
 
 /-! # Finite Presentation -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularSquarefreeCoordinateErrors
-import number_theory.cubic_moment.estimates.SquarefreeMomentTransfer
+import NumberTheory.CubicMoment.Angular.AngularSquarefreeCoordinateErrors
+import NumberTheory.CubicMoment.Estimates.SquarefreeMomentTransfer
 
 namespace OAI
 

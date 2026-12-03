@@ -1,6 +1,6 @@
-import analysis.triangular.envelope.TailEnvelopeSeries
-import analysis.triangular.construction.CurvatureBoxes
-import analysis.triangular.construction.AtomicCurvature
+import Analysis.Triangular.Envelope.TailEnvelopeSeries
+import Analysis.Triangular.Construction.CurvatureBoxes
+import Analysis.Triangular.Construction.AtomicCurvature
 
 namespace OAI
 

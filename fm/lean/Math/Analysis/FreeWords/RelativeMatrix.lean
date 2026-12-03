@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.EntryWords
-import analysis.free_words.RelativeMatrixDefinitions
-import analysis.free_words.ScalarFreeApprox
+import Analysis.FreeWords.EntryWords
+import Analysis.FreeWords.RelativeMatrixDefinitions
+import Analysis.FreeWords.ScalarFreeApprox
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.SortedCut
-import analysis.coulomb_radii.field_analysis.RawObservable
-import analysis.coulomb_radii.screening.CountMoments
+import Analysis.CoulombRadii.FormDomain.SortedCut
+import Analysis.CoulombRadii.FieldAnalysis.RawObservable
+import Analysis.CoulombRadii.Screening.CountMoments
 
 namespace OAI
 

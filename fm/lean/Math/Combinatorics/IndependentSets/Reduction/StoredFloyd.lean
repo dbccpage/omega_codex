@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Represented
-import combinatorics.independent_sets.expansion.Capped
+import Combinatorics.IndependentSets.Machines.Represented
+import Combinatorics.IndependentSets.Expansion.Capped
 
 namespace OAI
 

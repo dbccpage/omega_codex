@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.ManifoldOpenIntegration
-import algebraic_topology.de_rham.comparison.ManifoldCechAugmentationBridge
-import algebraic_topology.de_rham.comparison.CechColumns
-import algebraic_topology.cohomology.singular.ManifoldSmoothSections
+import AlgebraicTopology.DeRham.Comparison.ManifoldOpenIntegration
+import AlgebraicTopology.DeRham.Comparison.ManifoldCechAugmentationBridge
+import AlgebraicTopology.DeRham.Comparison.CechColumns
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSections
 
 /-! # Integration Evaluation -/
 

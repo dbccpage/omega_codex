@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.general.family.Boundary
+import Analysis.Fourier.WavePackets.General.Family.Boundary
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

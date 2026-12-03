@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.UniversalTables
+import Combinatorics.SharpRamsey.Selection.UniversalTables
 
 namespace OAI
 

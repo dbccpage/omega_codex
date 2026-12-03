@@ -1,5 +1,5 @@
-import combinatorics.snaky_certificate.Cache
-import combinatorics.snaky_certificate.TableList
+import Combinatorics.SnakyCertificate.Cache
+import Combinatorics.SnakyCertificate.TableList
 
 namespace OAI
 

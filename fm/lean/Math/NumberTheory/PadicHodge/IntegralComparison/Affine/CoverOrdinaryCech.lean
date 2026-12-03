@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.CoverDeRhamUnit
-import number_theory.padic_hodge.integral_comparison.small.OrdinaryCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoverDeRhamUnit
+import NumberTheory.PadicHodge.IntegralComparison.Small.OrdinaryCechTotal
 
 /-! # Cover Ordinary Cech -/
 

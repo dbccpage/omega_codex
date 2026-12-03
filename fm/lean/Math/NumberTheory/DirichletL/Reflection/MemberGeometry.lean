@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.MemberBudget
-import number_theory.dirichlet_l.reflection.TupleMembers
-import number_theory.dirichlet_l.reflection.GlobalEnergy
+import NumberTheory.DirichletL.Reflection.MemberBudget
+import NumberTheory.DirichletL.Reflection.TupleMembers
+import NumberTheory.DirichletL.Reflection.GlobalEnergy
 
 namespace OAI
 

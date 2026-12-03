@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.CharacterBasis
-import linear_algebra.finite_fourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.CharacterBasis
+import LinearAlgebra.FiniteFourier.CircuitReindex
 
 /-! # Complexity of the inverse character transform
 

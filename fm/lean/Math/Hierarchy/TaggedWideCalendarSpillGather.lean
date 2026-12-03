@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarDateRead
-import hierarchy.TaggedWideCalendarDateCost
+import Hierarchy.TaggedWideCalendarDateRead
+import Hierarchy.TaggedWideCalendarDateCost
 
 namespace OAI
 /-! # The two dated physical gathers on the shared spill comparator -/

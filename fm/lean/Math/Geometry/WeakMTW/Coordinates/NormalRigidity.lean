@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalDifferential
-import geometry.weak_mtw.coordinates.NormalFlowLength
-import geometry.weak_mtw.coordinates.NormalNeighborhood
-import geometry.weak_mtw.coordinates.RadialRigidity
+import Geometry.WeakMTW.Coordinates.NormalDifferential
+import Geometry.WeakMTW.Coordinates.NormalFlowLength
+import Geometry.WeakMTW.Coordinates.NormalNeighborhood
+import Geometry.WeakMTW.Coordinates.RadialRigidity
 
 namespace OAI
 

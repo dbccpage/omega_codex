@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.CyclicNiltestApproximation
-import combinatorics.progressions.nilpotent.NativeNilsequenceExpansion
+import Combinatorics.Progressions.Nilpotent.CyclicNiltestApproximation
+import Combinatorics.Progressions.Nilpotent.NativeNilsequenceExpansion
 
 namespace OAI
 

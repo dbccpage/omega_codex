@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.PlanarRefinement
-import combinatorics.chromatic.walls.WallLineInitial
+import Combinatorics.Chromatic.Walls.PlanarRefinement
+import Combinatorics.Chromatic.Walls.WallLineInitial
 
 namespace OAI
 

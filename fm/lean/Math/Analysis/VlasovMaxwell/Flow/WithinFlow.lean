@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.ExtendedField
-import analysis.vlasov_maxwell.maxwell.FiniteFlow
+import Analysis.VlasovMaxwell.Maxwell.ExtendedField
+import Analysis.VlasovMaxwell.Maxwell.FiniteFlow
 
 namespace OAI
 

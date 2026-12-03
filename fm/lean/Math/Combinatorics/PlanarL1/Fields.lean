@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Distance
+import Combinatorics.PlanarL1.Distance
 
 namespace OAI
 

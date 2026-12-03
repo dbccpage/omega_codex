@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.PartialUnitaryAlgebra
-import analysis.free_words.PartialUnitaryNorm
-import analysis.free_words.TraceL2Convergence
+import Analysis.FreeWords.PartialUnitaryAlgebra
+import Analysis.FreeWords.PartialUnitaryNorm
+import Analysis.FreeWords.TraceL2Convergence
 
 namespace OAI
 

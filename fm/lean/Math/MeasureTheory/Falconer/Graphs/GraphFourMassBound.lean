@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphFourTransformExpansion
+import MeasureTheory.Falconer.Graphs.GraphFourTransformExpansion
 
 namespace OAI
 

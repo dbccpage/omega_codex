@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.GraphSlotTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.DoubleAltBasis
-import algebraic_geometry.hodge_conjecture.theta_cycle.ApproximationCoefficient
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.GraphSlotTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DoubleAltBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ApproximationCoefficient
 
 /-! # Split Coefficient Covariance -/
 

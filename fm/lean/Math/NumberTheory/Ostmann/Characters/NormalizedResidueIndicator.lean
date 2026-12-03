@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityFourier
-import number_theory.ostmann.characters.MixedFourier
+import NumberTheory.Ostmann.ZeroDensity.DensityFourier
+import NumberTheory.Ostmann.Characters.MixedFourier
 
 namespace OAI
 

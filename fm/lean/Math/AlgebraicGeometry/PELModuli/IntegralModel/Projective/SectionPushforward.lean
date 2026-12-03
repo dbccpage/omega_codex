@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
-import algebraic_geometry.sheaf_cohomology.projective.TwistProjectionFormula
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistProjectionFormula
 
 /-! # Section Pushforward -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBinaryHalo
-import computability.near_square_root.InterchangeROMBinaryHaloOrdinals
+import Computability.NearSquareRoot.InterchangeROMBinaryHalo
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloOrdinals
 
 /-! # Linear register execution on lexicographically addressed records -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.Main
+import MathematicalPhysics.CriticalSK.Main
 
 namespace OAI
 

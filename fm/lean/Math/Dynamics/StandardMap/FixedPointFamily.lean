@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphCalculus
+import Dynamics.StandardMap.GraphCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.SpinSchur
+import Analysis.LaughlinFock.SpinSchur
 
 namespace OAI
 

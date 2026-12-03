@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticGraphPair
-import number_theory.joint_dickman.amplification.CandidateModularRoots
+import NumberTheory.JointDickman.Amplification.ArithmeticGraphPair
+import NumberTheory.JointDickman.Amplification.CandidateModularRoots
 
 namespace OAI
 

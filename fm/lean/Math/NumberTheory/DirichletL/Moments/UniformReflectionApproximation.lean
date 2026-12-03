@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.OriginalReflectionApproximation
-import number_theory.dirichlet_l.moments.UniformReflectionProfile
+import NumberTheory.DirichletL.Moments.OriginalReflectionApproximation
+import NumberTheory.DirichletL.Moments.UniformReflectionProfile
 
 namespace OAI
 

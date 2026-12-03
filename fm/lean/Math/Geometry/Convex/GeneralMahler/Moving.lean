@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Parameter
-import geometry.convex.general_mahler.Cutoff
+import Geometry.Convex.GeneralMahler.Parameter
+import Geometry.Convex.GeneralMahler.Cutoff
 
 namespace OAI
 /-! Continuity for the normalization update. -/

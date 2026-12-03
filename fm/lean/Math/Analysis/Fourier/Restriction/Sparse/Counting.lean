@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.FiniteNet
+import Analysis.Fourier.Restriction.FiniteNet
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Tactic.Linarith
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.RowAssignmentTransitionFamilies
+import SetTheory.PartitionPrinciple.Geometry.RowAssignmentTransitionFamilies
 
 namespace OAI
 

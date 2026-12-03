@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeModuleTriangles
-import algebra.auslander_reiten.coordinates.IteratedShiftNaturality
+import Algebra.AuslanderReiten.Cones.TwoConeModuleTriangles
+import Algebra.AuslanderReiten.Coordinates.IteratedShiftNaturality
 
 namespace OAI
 

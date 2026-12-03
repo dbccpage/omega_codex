@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalAttachedAssembly
-import analysis.conductivity.fourier.AngularPeriodization
+import Analysis.Conductivity.Branching.PhysicalAttachedAssembly
+import Analysis.Conductivity.Fourier.AngularPeriodization
 
 namespace OAI
 

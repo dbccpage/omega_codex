@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.ContDiffClmDet
+import Analysis.Conductivity.Variational.ContDiffClmDet
 
 namespace OAI
 

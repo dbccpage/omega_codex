@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CentralExtensionTransgressionKernel
-import group_theory.polycyclic_recognition.analysis.IntegralBarNaturality
-import group_theory.polycyclic_recognition.algebra.CentralTransgressionSectionIndependence
+import GroupTheory.PolycyclicRecognition.Algebra.CentralExtensionTransgressionKernel
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralBarNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.CentralTransgressionSectionIndependence
 
 namespace OAI
 

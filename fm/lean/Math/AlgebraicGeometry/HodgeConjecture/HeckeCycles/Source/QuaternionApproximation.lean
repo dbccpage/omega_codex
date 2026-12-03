@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RealPlace
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.StrongApproximation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RealPlace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.StrongApproximation
 
 /-! # Quaternion Approximation -/
 

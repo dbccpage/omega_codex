@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.sphere_geometry.TraceSphere
-import geometry.borsuk.simplicial.OddHomotopySurjective
+import Geometry.Borsuk.SphereGeometry.TraceSphere
+import Geometry.Borsuk.Simplicial.OddHomotopySurjective
 
 namespace OAI
 

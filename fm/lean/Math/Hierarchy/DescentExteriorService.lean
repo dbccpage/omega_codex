@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorMount
-import hierarchy.DescentExteriorInitialWires
+import Hierarchy.DescentExteriorMount
+import Hierarchy.DescentExteriorInitialWires
 
 namespace OAI
 /-! # Physical native realization and price of the exterior reindexing -/

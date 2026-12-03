@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.CycleLinearExpansion
-import algebraic_geometry.intersection_theory.projection_formula.ProperTripleProduct
-import algebraic_geometry.intersection_theory.projection_formula.ChowSymmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleLinearExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperTripleProduct
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowSymmetry
 
 /-! # Triple Cycles -/
 

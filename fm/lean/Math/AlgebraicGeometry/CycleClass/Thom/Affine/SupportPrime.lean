@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SpecSupportKernel
-import algebraic_geometry.cycle_class.thom.affine.SupportCoordinates
+import AlgebraicGeometry.CycleClass.Thom.SpecSupportKernel
+import AlgebraicGeometry.CycleClass.Thom.Affine.SupportCoordinates
 
 /-! # Support Prime -/
 

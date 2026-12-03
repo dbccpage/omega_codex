@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.FreeAbelianDescent
+import Probability.CriticalPercolation.Nilpotent.FreeAbelianDescent
 
 namespace OAI
 

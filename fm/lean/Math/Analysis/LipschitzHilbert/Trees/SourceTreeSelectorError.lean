@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledSynthesisEnvelope
-import analysis.lipschitz_hilbert.estimates.MultiplierError
+import Analysis.LipschitzHilbert.Trees.SourceLabeledSynthesisEnvelope
+import Analysis.LipschitzHilbert.Estimates.MultiplierError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.FunctionalStability
-import probability.diluted_spin.NormalizedCutoff
+import Probability.DilutedSpin.FunctionalStability
+import Probability.DilutedSpin.NormalizedCutoff
 
 namespace OAI
 

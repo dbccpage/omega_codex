@@ -1,10 +1,10 @@
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Fin.Basic
-import linear_algebra.matrix_exponent.lookup.Scan
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.control.Address
+import LinearAlgebra.MatrixExponent.Lookup.Scan
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Control.Address
 
 section
 /-! # Occurrence ranks in a finite sequence -/

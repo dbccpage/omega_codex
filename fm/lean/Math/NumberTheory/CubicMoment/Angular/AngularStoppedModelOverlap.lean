@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.decomposition.StoppedModelOverlap
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
-import number_theory.cubic_moment.estimates.CubeModelOverlap
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedModelOverlap
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Estimates.CubeModelOverlap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.DualFrame
-import algebraic_geometry.resolution.blowups.curve.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.DualFrame
+import AlgebraicGeometry.Resolution.Blowups.Curve.CenterPointedFrame
 
 /-! # Unit Boundary Normal Center -/
 

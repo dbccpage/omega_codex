@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittResolutionReduction
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainFunctorNaturality
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittResolutionReduction
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameCohomology
 
 /-! # Witt Resolution Level Cohomology -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.MeanSmoothPhysicalCount
-import analysis.circle_domains.topology.CountableClosedLevelCount
+import Analysis.CircleDomains.Sobolev.MeanSmoothPhysicalCount
+import Analysis.CircleDomains.Topology.CountableClosedLevelCount
 
 namespace OAI
 

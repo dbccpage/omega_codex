@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedPDDetection
-import algebra.finitistic.dimension.PDBaseBarConsumer
+import Algebra.Finitistic.Selected.SelectedPDDetection
+import Algebra.Finitistic.Dimension.PDBaseBarConsumer
 
 namespace OAI
 noncomputable section

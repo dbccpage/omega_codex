@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.StalkRetractionScalars
-import algebraic_geometry.cycle_class.thom.FieldBaseStalk
+import AlgebraicGeometry.CycleClass.Thom.StalkRetractionScalars
+import AlgebraicGeometry.CycleClass.Thom.FieldBaseStalk
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Smooth Retract -/

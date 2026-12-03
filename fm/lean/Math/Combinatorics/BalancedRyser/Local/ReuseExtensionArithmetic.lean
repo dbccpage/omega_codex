@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.ReuseExtensionTable
+import Combinatorics.BalancedRyser.Local.ReuseExtensionTable
 
 namespace OAI
 

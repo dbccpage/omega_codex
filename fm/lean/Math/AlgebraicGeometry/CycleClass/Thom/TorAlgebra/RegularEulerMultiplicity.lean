@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.PrimeEulerLength
-import algebraic_geometry.cycle_class.thom.PrimeFiltrationMultiplicity
-import algebraic_geometry.cycle_class.thom.SupportNonminimalDimension
-import algebraic_geometry.cycle_class.thom.tor_algebra.RegularSequenceVanishing
-import algebraic_geometry.cycle_class.thom.MinimalSupportPrimes
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.PrimeEulerLength
+import AlgebraicGeometry.CycleClass.Thom.PrimeFiltrationMultiplicity
+import AlgebraicGeometry.CycleClass.Thom.SupportNonminimalDimension
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.RegularSequenceVanishing
+import AlgebraicGeometry.CycleClass.Thom.MinimalSupportPrimes
 
 /-! # Regular Euler Multiplicity -/
 

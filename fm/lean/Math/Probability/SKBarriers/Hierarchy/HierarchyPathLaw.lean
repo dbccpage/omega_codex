@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.FiberGaussian
-import probability.sk_barriers.gaussian.GaussianAverage
+import Probability.SKBarriers.Gaussian.FiberGaussian
+import Probability.SKBarriers.Gaussian.GaussianAverage
 
 namespace OAI
 

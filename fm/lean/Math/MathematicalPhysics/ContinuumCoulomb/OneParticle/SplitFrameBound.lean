@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSliceProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSliceProjection
 
 namespace OAI
 

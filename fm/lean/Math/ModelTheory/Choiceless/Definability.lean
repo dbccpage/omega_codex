@@ -1,4 +1,4 @@
-import model_theory.choiceless.Operational
+import ModelTheory.Choiceless.Operational
 
 namespace OAI
 

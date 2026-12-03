@@ -1,4 +1,4 @@
-import representation_theory.saxl.CoordinateSector
+import RepresentationTheory.Saxl.CoordinateSector
 
 namespace OAI
 

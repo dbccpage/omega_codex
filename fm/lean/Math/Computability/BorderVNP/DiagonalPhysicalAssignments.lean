@@ -1,7 +1,7 @@
-import computability.border_vnp.CubePhysicalTally
-import computability.border_vnp.CubeMeanPacked
-import computability.border_vnp.DiagonalNumberedTallies
-import computability.border_vnp.DiagonalTaggedStep
+import Computability.BorderVNP.CubePhysicalTally
+import Computability.BorderVNP.CubeMeanPacked
+import Computability.BorderVNP.DiagonalNumberedTallies
+import Computability.BorderVNP.DiagonalTaggedStep
 
 /-!
 # Actual fully assigned terms of the packed substituted row

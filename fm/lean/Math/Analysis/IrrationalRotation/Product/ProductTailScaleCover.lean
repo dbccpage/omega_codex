@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.TailScaleCover
-import analysis.irrational_rotation.model.PhaseFailure
+import Analysis.IrrationalRotation.Analysis.TailScaleCover
+import Analysis.IrrationalRotation.Model.PhaseFailure
 
 namespace OAI
 

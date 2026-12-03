@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.DiagonalWeightIntegration
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalWeightIntegration
 
 /-! # Anisotropic Integer Weights -/
 

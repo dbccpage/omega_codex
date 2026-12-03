@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AdaptiveSmallArray
-import number_theory.ostmann.quadratic_center.PrimeProductArrays
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveSmallArray
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductArrays
 
 namespace OAI
 

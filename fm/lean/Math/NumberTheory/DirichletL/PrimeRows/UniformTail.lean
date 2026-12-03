@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.TailIntegral
-import number_theory.dirichlet_l.prime_rows.FirstTransport
-import number_theory.dirichlet_l.prime_rows.CoarseAmplitude
+import NumberTheory.DirichletL.PrimeRows.TailIntegral
+import NumberTheory.DirichletL.PrimeRows.FirstTransport
+import NumberTheory.DirichletL.PrimeRows.CoarseAmplitude
 
 namespace OAI
 

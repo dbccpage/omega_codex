@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.DisjointPolygonAtoms
-import group_theory.simple_amenable.polygon_geometry.SortedAxisCuts
+import GroupTheory.SimpleAmenable.CentralCovers.DisjointPolygonAtoms
+import GroupTheory.SimpleAmenable.PolygonGeometry.SortedAxisCuts
 
 namespace OAI
 

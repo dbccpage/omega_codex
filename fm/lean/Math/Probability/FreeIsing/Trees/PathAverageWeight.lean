@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.BoundedAverageConcentration
-import probability.free_ising.estimates.DependentWeight
+import Probability.FreeIsing.Estimates.BoundedAverageConcentration
+import Probability.FreeIsing.Estimates.DependentWeight
 
 namespace OAI
 

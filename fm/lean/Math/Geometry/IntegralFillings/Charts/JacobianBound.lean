@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.integral_fillings.differentiation.ScalarBound
-import geometry.integral_fillings.geometry.Polarization
-import geometry.integral_fillings.geometry.Determinant
+import Geometry.IntegralFillings.Differentiation.ScalarBound
+import Geometry.IntegralFillings.Geometry.Polarization
+import Geometry.IntegralFillings.Geometry.Determinant
 
 namespace OAI
 

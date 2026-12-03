@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.TupleMeasureScaling
-import group_theory.polycyclic_recognition.geometry.ExponentialSubsetVolume
+import GroupTheory.PolycyclicRecognition.Analysis.TupleMeasureScaling
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSubsetVolume
 
 namespace OAI
 

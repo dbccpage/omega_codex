@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.module.TotalHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Module.TotalHomotopy
 
 /-! # Flipped Total Homotopy -/
 

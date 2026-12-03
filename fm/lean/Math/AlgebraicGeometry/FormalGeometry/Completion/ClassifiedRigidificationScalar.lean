@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ClassifiedFramePullback
-import algebraic_geometry.formal_geometry.completion.UniversalRigidificationScalar
+import AlgebraicGeometry.FormalGeometry.Completion.ClassifiedFramePullback
+import AlgebraicGeometry.FormalGeometry.Completion.UniversalRigidificationScalar
 
 /-! # Classified Rigidification Scalar -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.ArithmeticComplexity
+import LinearAlgebra.MatrixFields.Arithmetic.ArithmeticComplexity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceLattice
-import analysis.lipschitz_hilbert.trees.SourceSlottedLattice
+import Analysis.LipschitzHilbert.Trees.SourceReferenceLattice
+import Analysis.LipschitzHilbert.Trees.SourceSlottedLattice
 
 namespace OAI
 

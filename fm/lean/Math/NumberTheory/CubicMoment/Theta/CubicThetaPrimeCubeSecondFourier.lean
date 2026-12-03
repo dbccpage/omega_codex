@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierAffine
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeUnitMean
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierAffine
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeUnitMean
 
 namespace OAI
 

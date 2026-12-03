@@ -1,6 +1,6 @@
-import linear_algebra.circulant_hadamard.CyclotomicLocalBase
-import linear_algebra.circulant_hadamard.CyclotomicRings
-import linear_algebra.circulant_hadamard.LocalizationMaps
+import LinearAlgebra.CirculantHadamard.CyclotomicLocalBase
+import LinearAlgebra.CirculantHadamard.CyclotomicRings
+import LinearAlgebra.CirculantHadamard.LocalizationMaps
 
 namespace OAI
 

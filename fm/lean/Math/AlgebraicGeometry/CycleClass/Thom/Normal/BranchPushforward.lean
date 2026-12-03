@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normal.AffineOrder
-import algebraic_geometry.cycle_class.thom.affine.ResidueDegree
-import algebraic_geometry.cycle_class.thom.Point
+import AlgebraicGeometry.CycleClass.Thom.Normal.AffineOrder
+import AlgebraicGeometry.CycleClass.Thom.Affine.ResidueDegree
+import AlgebraicGeometry.CycleClass.Thom.Point
 
 /-! # Branch Pushforward -/
 

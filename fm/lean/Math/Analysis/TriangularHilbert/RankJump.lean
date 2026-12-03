@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SignedConvolution
+import Analysis.TriangularHilbert.SignedConvolution
 
 namespace OAI
 

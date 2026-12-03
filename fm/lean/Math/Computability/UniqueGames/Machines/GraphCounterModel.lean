@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineLogCounter
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineLogCounter
 
 namespace OAI
 

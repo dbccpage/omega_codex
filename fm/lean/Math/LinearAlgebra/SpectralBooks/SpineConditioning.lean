@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Increment
+import LinearAlgebra.SpectralBooks.Increment
 
 /-!
 # Conditioning a finite family of tips on a spine

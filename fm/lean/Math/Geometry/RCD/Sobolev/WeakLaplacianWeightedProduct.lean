@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakLaplacianProduct
-import geometry.rcd.sobolev.WeightedGammaGradientBound
+import Geometry.RCD.Sobolev.WeakLaplacianProduct
+import Geometry.RCD.Sobolev.WeightedGammaGradientBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.tree_edit.CircleParameters
-import combinatorics.tree_edit.Delimiter
-import combinatorics.tree_edit.DistortionTransfer
-import combinatorics.tree_edit.CapInversion
+import Combinatorics.TreeEdit.CircleParameters
+import Combinatorics.TreeEdit.Delimiter
+import Combinatorics.TreeEdit.DistortionTransfer
+import Combinatorics.TreeEdit.CapInversion
 
 namespace OAI
 

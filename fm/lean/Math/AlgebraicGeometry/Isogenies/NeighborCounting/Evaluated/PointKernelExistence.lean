@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointIsogeny
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointIsogeny
 
 /-! # Point Kernel Existence -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalObservedDispatchReportRows
-import computability.border_vnp.DiagonalRoutedHostAtPacket
+import Computability.BorderVNP.DiagonalObservedDispatchReportRows
+import Computability.BorderVNP.DiagonalRoutedHostAtPacket
 
 /-! # The complete original report scan on the labels of the signed packet -/
 

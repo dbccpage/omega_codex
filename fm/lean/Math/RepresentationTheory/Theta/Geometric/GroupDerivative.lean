@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.IntrinsicTangentNaturality
+import RepresentationTheory.Theta.Geometric.IntrinsicTangentNaturality
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-! # Group Derivative -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SeparatingChainPotential
-import analysis.circle_domains.selection.GeometricGatePenalty
+import Analysis.CircleDomains.Topology.SeparatingChainPotential
+import Analysis.CircleDomains.Selection.GeometricGatePenalty
 
 namespace OAI
 

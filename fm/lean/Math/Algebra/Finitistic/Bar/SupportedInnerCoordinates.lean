@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.RecursiveSuffixInduction
-import algebra.finitistic.bar.BarPatternEmbedding
+import Algebra.Finitistic.Bar.RecursiveSuffixInduction
+import Algebra.Finitistic.Bar.BarPatternEmbedding
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

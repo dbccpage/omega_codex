@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPrefixGenerator
-import computability.border_vnp.CellTermCost
+import Computability.BorderVNP.CellPrefixGenerator
+import Computability.BorderVNP.CellTermCost
 
 /-! # Explicit private clock bounds for one-hot prefix tables -/
 

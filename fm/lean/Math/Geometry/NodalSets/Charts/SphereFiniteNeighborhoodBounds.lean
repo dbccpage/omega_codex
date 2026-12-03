@@ -1,5 +1,5 @@
-import geometry.nodal_sets.spectral.SphereEigenGlobalNormalization
-import geometry.nodal_sets.spectral.SphereEigenNeighborhoodPointwise
+import Geometry.NodalSets.Spectral.SphereEigenGlobalNormalization
+import Geometry.NodalSets.Spectral.SphereEigenNeighborhoodPointwise
 
 namespace OAI
 

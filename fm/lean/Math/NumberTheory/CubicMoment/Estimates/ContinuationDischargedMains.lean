@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeInputsDischargedMains
-import number_theory.cubic_moment.transform.MetaplecticContinuationProof
+import NumberTheory.CubicMoment.Estimates.PrimeInputsDischargedMains
+import NumberTheory.CubicMoment.Transform.MetaplecticContinuationProof
 
 namespace OAI
 

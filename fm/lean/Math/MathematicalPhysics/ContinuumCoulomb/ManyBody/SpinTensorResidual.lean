@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorTotalReplacement
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorNorm
-import mathematical_physics.continuum_coulomb.one_particle.FullSpinTensorCoefficients
-import mathematical_physics.continuum_coulomb.one_particle.RealSpinOrbitals
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorTotalReplacement
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorNorm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.FullSpinTensorCoefficients
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RealSpinOrbitals
 
 namespace OAI
 

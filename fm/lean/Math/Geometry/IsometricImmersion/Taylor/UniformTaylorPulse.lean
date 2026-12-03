@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.UniformTaylorStrip
+import Geometry.IsometricImmersion.Taylor.UniformTaylorStrip
 
 namespace OAI
 

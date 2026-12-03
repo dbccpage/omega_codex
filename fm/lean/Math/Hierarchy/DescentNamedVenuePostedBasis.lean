@@ -1,5 +1,5 @@
-import hierarchy.DescentStemPostedBasis
-import hierarchy.DescentNamedVenueActorDirectory
+import Hierarchy.DescentStemPostedBasis
+import Hierarchy.DescentNamedVenueActorDirectory
 
 namespace OAI
 /-! # The posted stem basis from the paid venue's measured and classified memories -/

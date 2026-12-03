@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HilbertSumIsometryMap
-import analysis.kadison_kastler.CountableConjugacyAssembly
-import analysis.kadison_kastler.CanonicalAmplification
+import Analysis.KadisonKastler.HilbertSumIsometryMap
+import Analysis.KadisonKastler.CountableConjugacyAssembly
+import Analysis.KadisonKastler.CanonicalAmplification
 
 namespace OAI
 

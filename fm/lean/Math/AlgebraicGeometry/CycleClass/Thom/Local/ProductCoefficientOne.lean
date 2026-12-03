@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.local.ProductTo
-import algebraic_geometry.divisor_class.chern.LocalProductCoefficientOne
+import AlgebraicGeometry.CycleClass.Thom.Local.ProductTo
+import AlgebraicGeometry.DivisorClass.Chern.LocalProductCoefficientOne
 
 /-! # Product Coefficient One -/
 

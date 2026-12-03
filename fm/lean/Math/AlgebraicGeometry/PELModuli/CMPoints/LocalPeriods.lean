@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.LocalRationalBallPoint
-import algebraic_geometry.pel_moduli.cm_points.HermitianOrthogonalBasis
-import algebraic_geometry.pel_moduli.cm_points.PeriodOnBall
+import AlgebraicGeometry.PELModuli.CMPoints.LocalRationalBallPoint
+import AlgebraicGeometry.PELModuli.CMPoints.HermitianOrthogonalBasis
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodOnBall
 
 /-! # Local Periods -/
 

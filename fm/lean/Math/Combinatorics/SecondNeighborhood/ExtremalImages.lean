@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.PruningDefinitions
-import combinatorics.second_neighborhood.ReductionCore
+import Combinatorics.SecondNeighborhood.PruningDefinitions
+import Combinatorics.SecondNeighborhood.ReductionCore
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

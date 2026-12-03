@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleLanes
-import hierarchy.DescentBatchedReentry
+import Hierarchy.DescentBundleLanes
+import Hierarchy.DescentBatchedReentry
 
 namespace OAI
 /-! # Installed ordered rotor coefficients with a bounded number of whole payload addresses -/

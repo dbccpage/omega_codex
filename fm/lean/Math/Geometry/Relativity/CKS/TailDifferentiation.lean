@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ADMTail
+import Geometry.Relativity.CKS.ADMTail
 
 namespace OAI
 

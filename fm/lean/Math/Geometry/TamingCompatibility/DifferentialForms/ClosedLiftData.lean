@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.SmoothUnitEvaluation
-import geometry.taming_compatibility.differential_forms.SmoothGeometricInverse
+import Geometry.TamingCompatibility.DifferentialForms.SmoothUnitEvaluation
+import Geometry.TamingCompatibility.DifferentialForms.SmoothGeometricInverse
 
 namespace OAI
 

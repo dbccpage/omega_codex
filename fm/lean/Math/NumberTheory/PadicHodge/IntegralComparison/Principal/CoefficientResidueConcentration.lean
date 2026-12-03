@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientResidueSurvivor
-import number_theory.padic_hodge.integral_comparison.principal.ConcentrationSingle
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientResidueSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ConcentrationSingle
 
 /-! # Coefficient Residue Concentration -/
 

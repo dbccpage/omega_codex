@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.Comparison
-import analysis.pde.elliptic.boundary.LocalExtension
+import Analysis.PDE.Dirichlet.Periodic.Comparison
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
 
 open Set Filter Module
 open scoped Topology Matrix ComplexOrder

@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.ExternalCopyRelations
-import set_theory.partition_principle.definability.RootedSupportOwnerFunction
-import set_theory.partition_principle.forcing.RequestedSupportOwners
+import SetTheory.PartitionPrinciple.Definability.ExternalCopyRelations
+import SetTheory.PartitionPrinciple.Definability.RootedSupportOwnerFunction
+import SetTheory.PartitionPrinciple.Forcing.RequestedSupportOwners
 
 namespace OAI
 

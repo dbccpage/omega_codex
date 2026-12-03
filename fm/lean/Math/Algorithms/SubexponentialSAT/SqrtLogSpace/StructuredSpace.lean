@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.VisitedTape
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.VisitedTape
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 /-! Prefix resource preservation for the actual finite instruction linker.
 The source bound concerns every intermediate configuration. Unassigned caller

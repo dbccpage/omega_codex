@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.Levels
+import NumberTheory.ArithmeticGroups.Levels
 
 /-! # Torsion Free Level -/
 

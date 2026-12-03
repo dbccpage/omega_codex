@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.CutAlgebra
-import analysis.free_words.TupleCombinatorics
+import Analysis.FreeWords.CutAlgebra
+import Analysis.FreeWords.TupleCombinatorics
 
 namespace OAI
 

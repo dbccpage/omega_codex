@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryOpaqueTerminal
-import computability.border_vnp.PackedFinalReportSpare
+import Computability.BorderVNP.CellPacketGeometryOpaqueTerminal
+import Computability.BorderVNP.PackedFinalReportSpare
 
 /-! # Physical private sizes, signed count addresses, and original one-copy source pointers -/
 

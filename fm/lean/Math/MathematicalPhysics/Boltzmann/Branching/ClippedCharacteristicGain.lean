@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.ClippedProductionLimit
-import mathematical_physics.boltzmann.branching.WindowCollisionMarginal
-import mathematical_physics.boltzmann.compactness.PeriodicJointBudgetLimit
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.jets.TorusVelocityWindowAE
+import MathematicalPhysics.Boltzmann.Branching.ClippedProductionLimit
+import MathematicalPhysics.Boltzmann.Branching.WindowCollisionMarginal
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicJointBudgetLimit
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Jets.TorusVelocityWindowAE
 
 namespace OAI
 

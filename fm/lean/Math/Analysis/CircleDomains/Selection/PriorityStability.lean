@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PriorityWeights
+import Analysis.CircleDomains.Modulus.PriorityWeights
 
 namespace OAI
 

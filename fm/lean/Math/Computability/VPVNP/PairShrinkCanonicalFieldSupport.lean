@@ -1,9 +1,9 @@
-import computability.vpvnp.PairShrinkVisitFootprint
-import computability.vpvnp.PairShrinkRoleCanonicalReader
-import computability.vpvnp.PairShrinkSiteRouteBounds
-import computability.vpvnp.PairShrinkSiteHiddenFootprint
-import computability.vpvnp.PairShrinkHiddenNoWrites
-import computability.vpvnp.PairShrinkHiddenSetupNoWrites
+import Computability.VPVNP.PairShrinkVisitFootprint
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkSiteRouteBounds
+import Computability.VPVNP.PairShrinkSiteHiddenFootprint
+import Computability.VPVNP.PairShrinkHiddenNoWrites
+import Computability.VPVNP.PairShrinkHiddenSetupNoWrites
 
 /-!
 # External memory of a canonical shrinking visit

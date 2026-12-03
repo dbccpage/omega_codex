@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.CoverShiftedMap
-import number_theory.padic_hodge.integral_comparison.principal_point.RelativeGeometry
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.CoverShiftedMap
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.RelativeGeometry
 
 /-! # Shifted Map -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGNot
+import Computability.QuantumFactoring.NativeAIGNot
 
 namespace OAI
 

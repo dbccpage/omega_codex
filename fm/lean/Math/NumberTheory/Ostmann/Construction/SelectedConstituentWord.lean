@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedWordReversal
-import number_theory.ostmann.construction.ConstituentCopiedAssignment
+import NumberTheory.Ostmann.Construction.SelectedWordReversal
+import NumberTheory.Ostmann.Construction.ConstituentCopiedAssignment
 
 namespace OAI
 

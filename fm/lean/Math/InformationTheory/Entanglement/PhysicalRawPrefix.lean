@@ -1,5 +1,5 @@
-import information_theory.entanglement.PhysicalRightAdaptive
-import information_theory.entanglement.WeakLawTrace
+import InformationTheory.Entanglement.PhysicalRightAdaptive
+import InformationTheory.Entanglement.WeakLawTrace
 
 namespace OAI
 

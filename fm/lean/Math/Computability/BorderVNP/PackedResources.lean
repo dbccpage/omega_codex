@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedPotential
+import Computability.BorderVNP.PackedPotential
 
 /-! # Local storage and public traversal budgets of Proposition 7.2
 

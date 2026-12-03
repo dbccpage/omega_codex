@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.SingleDegreeProjectiveEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.SingleDegreeProjectiveEquations
 
 /-! # High Degree Projective Equations -/
 

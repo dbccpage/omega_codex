@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightSlow
+import Dynamics.StandardMap.WeightSlow
 
 namespace OAI
 

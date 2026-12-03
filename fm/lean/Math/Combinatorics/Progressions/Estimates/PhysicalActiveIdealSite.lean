@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ActiveAveragedProfileComparison
-import combinatorics.progressions.probability.AnisotropicCanonicalDensity
+import Combinatorics.Progressions.Estimates.ActiveAveragedProfileComparison
+import Combinatorics.Progressions.Probability.AnisotropicCanonicalDensity
 
 namespace OAI
 

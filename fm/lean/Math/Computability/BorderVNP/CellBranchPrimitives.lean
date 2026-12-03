@@ -1,4 +1,4 @@
-import computability.border_vnp.CellLoopCounter
+import Computability.BorderVNP.CellLoopCounter
 
 /-! # Nondestructive empty-stack dispatch for cell fragments
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticVaryingUnit
-import number_theory.ostmann.quadratic.QuadraticRootDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticVaryingUnit
+import NumberTheory.Ostmann.Quadratic.QuadraticRootDivisor
 
 namespace OAI
 

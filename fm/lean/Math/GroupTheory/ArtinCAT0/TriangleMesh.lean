@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Presentation
+import GroupTheory.ArtinCAT0.Presentation
 
 namespace OAI
 

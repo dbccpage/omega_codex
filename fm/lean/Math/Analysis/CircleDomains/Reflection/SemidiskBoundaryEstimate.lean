@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.UpperSemidisk
+import Analysis.CircleDomains.Reflection.UpperSemidisk
 
 namespace OAI
 

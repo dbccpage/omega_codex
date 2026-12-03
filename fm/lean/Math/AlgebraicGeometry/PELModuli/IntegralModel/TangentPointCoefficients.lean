@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.TangentBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.projective.Point
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.TangentBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Point
 
 /-! # Tangent Point Coefficients -/
 

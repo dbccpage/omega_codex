@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.product_measure.Prob
-import probability.critical_percolation.exploration.PivotalComparison
-import probability.critical_percolation.graph_geometry.IsolateThree
-import probability.critical_percolation.clusters.ThreeClusterAvoidanceSecond
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.ProductMeasure.Prob
+import Probability.CriticalPercolation.Exploration.PivotalComparison
+import Probability.CriticalPercolation.GraphGeometry.IsolateThree
+import Probability.CriticalPercolation.Clusters.ThreeClusterAvoidanceSecond
 
 namespace OAI
 

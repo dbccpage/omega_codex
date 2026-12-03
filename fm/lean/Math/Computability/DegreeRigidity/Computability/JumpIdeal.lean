@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.PersistentLocality
-import computability.degree_rigidity.representation.GlobalLocality
+import Computability.DegreeRigidity.Constructibility.PersistentLocality
+import Computability.DegreeRigidity.Representation.GlobalLocality
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.MatrixUnitHom
-import analysis.free_words.ProjectionPartition
-import analysis.free_words.ProjectionRound
+import Analysis.FreeWords.MatrixUnitHom
+import Analysis.FreeWords.ProjectionPartition
+import Analysis.FreeWords.ProjectionRound
 
 namespace OAI
 

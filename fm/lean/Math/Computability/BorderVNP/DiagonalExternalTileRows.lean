@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalTileRuns
-import computability.border_vnp.DiagonalExternalSewOrdinal
+import Computability.BorderVNP.DiagonalExternalTileRuns
+import Computability.BorderVNP.DiagonalExternalSewOrdinal
 
 /-! # Length-dependent frozen operands for reconstructing one grouped input tile
 

@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.AuxiliarySamplingSupport
-import geometry.heilbronn_triangle.WeightedZeroPartition
-import geometry.heilbronn_triangle.LiftedBadEvent
+import Geometry.HeilbronnTriangle.AuxiliarySamplingSupport
+import Geometry.HeilbronnTriangle.WeightedZeroPartition
+import Geometry.HeilbronnTriangle.LiftedBadEvent
 
 namespace OAI
 

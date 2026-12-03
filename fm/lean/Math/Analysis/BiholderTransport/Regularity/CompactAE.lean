@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.duality.CompactDual
-import analysis.biholder_transport.regularity.ContinuousClosedRelationSelector
+import Analysis.BiholderTransport.Duality.CompactDual
+import Analysis.BiholderTransport.Regularity.ContinuousClosedRelationSelector
 
 namespace OAI
 

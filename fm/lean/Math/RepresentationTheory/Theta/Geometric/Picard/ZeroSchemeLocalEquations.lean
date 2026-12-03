@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.picard.ZeroChartEquations
-import representation_theory.theta.geometric.SubobjectPullbackPoints
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductZeroScheme
+import RepresentationTheory.Theta.Geometric.Picard.ZeroChartEquations
+import RepresentationTheory.Theta.Geometric.SubobjectPullbackPoints
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductZeroScheme
 
 /-! # Zero Scheme Local Equations -/
 

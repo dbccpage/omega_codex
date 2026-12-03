@@ -1,10 +1,10 @@
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.simplicial.RealizationSubcomplexSemantics
-import category_theory.thomason.simplicial.TruncationQuotientComposition
-import category_theory.thomason.strict.StrictTerminalConeFunctor
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Simplicial.RealizationSubcomplexSemantics
+import CategoryTheory.Thomason.Simplicial.TruncationQuotientComposition
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 
 namespace OAI
 

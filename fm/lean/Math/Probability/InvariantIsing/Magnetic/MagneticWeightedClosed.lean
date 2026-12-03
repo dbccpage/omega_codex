@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticWeightedBoundary
-import probability.invariant_ising.magnetic.MagneticWeightedSpatial
-import probability.invariant_ising.magnetic.MagneticSlabClosedDerivatives
+import Probability.InvariantIsing.Magnetic.MagneticWeightedBoundary
+import Probability.InvariantIsing.Magnetic.MagneticWeightedSpatial
+import Probability.InvariantIsing.Magnetic.MagneticSlabClosedDerivatives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportRegularImmersion
-import algebraic_geometry.cycle_class.thom.immersion.SheafPurity
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportRegularImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SheafPurity
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Support Neighborhood Detection -/
 

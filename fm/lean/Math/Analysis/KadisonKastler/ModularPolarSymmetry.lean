@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularFixedVectors
-import analysis.kadison_kastler.ConjugationFunctionalCalculus
+import Analysis.KadisonKastler.ModularFixedVectors
+import Analysis.KadisonKastler.ConjugationFunctionalCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkABSliceVisits
-import computability.vpvnp.CompressorSourceOnline
+import Computability.VPVNP.CompressorShrinkABSliceVisits
+import Computability.VPVNP.CompressorSourceOnline
 
 /-!
 # External reads of a whole-level AB slice visit

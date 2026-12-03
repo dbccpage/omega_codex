@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentOpenShape
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
 import Mathlib.Data.List.NodupEquivFin
 
 /-! # Retaining the original boundary names in the tree replacement -/

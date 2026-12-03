@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TranslatedCompletion
+import Combinatorics.Chromatic.Walls.TranslatedCompletion
 
 namespace OAI
 

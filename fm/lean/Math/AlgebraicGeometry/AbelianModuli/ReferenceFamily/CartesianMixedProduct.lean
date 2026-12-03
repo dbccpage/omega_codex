@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.CartesianFiberComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianFiberComparison
 
 /-! # Cartesian Mixed Product -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ScalarAffineCovers
+import MeasureTheory.Falconer.Radial.ScalarAffineCovers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HalfPrimeStatistic
+import NumberTheory.Ostmann.Construction.HalfPrimeStatistic
 
 namespace OAI
 

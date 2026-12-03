@@ -1,7 +1,7 @@
-import probability.spanning_forest.USTDeterminant
-import probability.spanning_forest.FUSFExistenceReduction
-import probability.spanning_forest.ExhaustionExistence
-import probability.spanning_forest.EquivariantFUSFKernel
+import Probability.SpanningForest.USTDeterminant
+import Probability.SpanningForest.FUSFExistenceReduction
+import Probability.SpanningForest.ExhaustionExistence
+import Probability.SpanningForest.EquivariantFUSFKernel
 
 namespace OAI
 

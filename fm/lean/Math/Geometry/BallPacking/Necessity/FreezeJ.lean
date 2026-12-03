@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.rigidity.CompatibleStructures
+import Geometry.BallPacking.Rigidity.CompatibleStructures
 
 namespace OAI
 

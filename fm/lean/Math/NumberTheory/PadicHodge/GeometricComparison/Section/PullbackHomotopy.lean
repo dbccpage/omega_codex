@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
-import number_theory.padic_hodge.geometric_comparison.section.HomotopySquare
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
+import NumberTheory.PadicHodge.GeometricComparison.Section.HomotopySquare
 
 /-! # Pullback Homotopy -/
 

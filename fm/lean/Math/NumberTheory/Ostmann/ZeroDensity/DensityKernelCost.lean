@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityFiniteSquareEnergy
+import NumberTheory.Ostmann.ZeroDensity.DensityFiniteSquareEnergy
 
 namespace OAI
 

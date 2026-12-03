@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.LineDescent
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.IsoNormalization
-import algebraic_geometry.pel_moduli.integral_model.MappedRelationGluing
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareTransportOver
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescentOnOver
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.LineDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.IsoNormalization
+import AlgebraicGeometry.PELModuli.IntegralModel.MappedRelationGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareTransportOver
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescentOnOver
 
 /-! # Descent Gluing -/
 

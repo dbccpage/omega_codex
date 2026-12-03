@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.ExactLines
+import Dynamics.MultipleMixing.ExactLines
 
 namespace OAI
 

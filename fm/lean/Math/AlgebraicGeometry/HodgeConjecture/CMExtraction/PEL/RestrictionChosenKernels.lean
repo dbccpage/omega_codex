@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.RestrictionSubgroups
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.RestrictionKernel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.RestrictionSubgroups
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.RestrictionKernel
 
 /-! # Restriction Chosen Kernels -/
 

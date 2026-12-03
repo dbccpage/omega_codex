@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReserveFourRun
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.CRTControlledReserveFourRun
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
 
 /-! # Named four-stage position program
 

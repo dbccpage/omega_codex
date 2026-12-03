@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleSound
-import computability.border_vnp.CubeTeamOwnedDiagonalSound
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleSound
+import Computability.BorderVNP.CubeTeamOwnedDiagonalSound
 
 /-! # Survival of the original packed geometry in each native owner callback
 

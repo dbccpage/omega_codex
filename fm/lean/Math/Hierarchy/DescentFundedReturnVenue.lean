@@ -1,7 +1,7 @@
-import hierarchy.DescentFundedReturnShelves
-import hierarchy.DescentSignedVenueDensity
-import hierarchy.DescentIssuedOrdinaryVenuePitch
-import hierarchy.DescentTerminalWingPitch
+import Hierarchy.DescentFundedReturnShelves
+import Hierarchy.DescentSignedVenueDensity
+import Hierarchy.DescentIssuedOrdinaryVenuePitch
+import Hierarchy.DescentTerminalWingPitch
 
 namespace OAI
 /-! # The three source pitches of the final venue publisher on the actual funded ordinary date -/

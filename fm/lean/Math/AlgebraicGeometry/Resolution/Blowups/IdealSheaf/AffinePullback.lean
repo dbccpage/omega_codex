@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
-import algebraic_geometry.resolution.blowups.global_coefficient.ComponentGluing
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ComponentGluing
 
 /-! # Affine Pullback -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ReconstructedCubeNativePartner
+import Combinatorics.Progressions.Estimates.ReconstructedCubeNativePartner
 
 namespace OAI
 

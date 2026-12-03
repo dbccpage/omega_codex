@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedGroupedCappedLog
-import probability.invariant_ising.cavity.CavityCanonicalGroupAverage
+import Probability.InvariantIsing.Magnetic.RestrictedGroupedCappedLog
+import Probability.InvariantIsing.Cavity.CavityCanonicalGroupAverage
 
 namespace OAI
 

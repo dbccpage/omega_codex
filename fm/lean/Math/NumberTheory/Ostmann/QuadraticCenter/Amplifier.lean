@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.QuotientRing
-import number_theory.ostmann.supply.Fourier
+import NumberTheory.Ostmann.Supply.Fourier
 
 namespace OAI
 

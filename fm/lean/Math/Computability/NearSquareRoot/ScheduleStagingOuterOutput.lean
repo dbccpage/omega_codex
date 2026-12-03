@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingPublish
-import computability.near_square_root.ScheduleStagingOuter
+import Computability.NearSquareRoot.ScheduleStagingPublish
+import Computability.NearSquareRoot.ScheduleStagingOuter
 
 /-! # Literal output from the complete staged chunk controller -/
 

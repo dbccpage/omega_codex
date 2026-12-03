@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.weak_hessian.measure.CurvatureTail
-import geometry.weak_hessian.transport.PerturbedPlanDual
-import geometry.weak_hessian.local_bounds.LocalOffset
-import geometry.weak_hessian.transport.LocalizedActionBound
-import geometry.weak_hessian.transport.WeightedEntropyCoupling
-import geometry.weak_hessian.transport.SmoothedPlanSupport
+import Geometry.WeakHessian.Measure.CurvatureTail
+import Geometry.WeakHessian.Transport.PerturbedPlanDual
+import Geometry.WeakHessian.LocalBounds.LocalOffset
+import Geometry.WeakHessian.Transport.LocalizedActionBound
+import Geometry.WeakHessian.Transport.WeightedEntropyCoupling
+import Geometry.WeakHessian.Transport.SmoothedPlanSupport
 
 namespace OAI
 

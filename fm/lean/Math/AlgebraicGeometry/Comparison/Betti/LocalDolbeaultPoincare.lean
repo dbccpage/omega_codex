@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.coordinate.DolbeaultPoincare
-import algebraic_geometry.divisor_class.chern.CoordinatePolydiscDolbeaultPoincare
+import AlgebraicGeometry.Comparison.Betti.Coordinate.DolbeaultPoincare
+import AlgebraicGeometry.DivisorClass.Chern.CoordinatePolydiscDolbeaultPoincare
 
 /-! # Local Dolbeault Poincare -/
 

@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.CubeOscillation
-import analysis.fourier.square_function.EnvelopeLp
+import Analysis.Fourier.SquareFunction.CubeOscillation
+import Analysis.Fourier.SquareFunction.EnvelopeLp
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.curtain.Freedom
+import Computability.IntegerMultiplication.Curtain.Freedom
 
 namespace OAI
 namespace Computability

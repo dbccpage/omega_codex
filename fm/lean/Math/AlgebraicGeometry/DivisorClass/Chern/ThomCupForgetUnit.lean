@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupSheaf
-import algebraic_topology.cohomology.singular.SupportedRelativeComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupSheaf
+import AlgebraicTopology.Cohomology.Singular.SupportedRelativeComparison
 
 /-! # Thom Cup Forget Unit -/
 

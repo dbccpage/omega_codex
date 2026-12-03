@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.LinearKernel
-import analysis.fourier.wave_packets.Young
+import Analysis.Fourier.WavePackets.LinearKernel
+import Analysis.Fourier.WavePackets.Young
 
 namespace OAI.Analysis.Fourier.WavePackets
 

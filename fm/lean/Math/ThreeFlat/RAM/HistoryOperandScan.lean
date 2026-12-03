@@ -1,7 +1,7 @@
-import three_flat.ram.HistoryBatchProgram
-import three_flat.ram.HistoryPartyGather
-import three_flat.ram.HistoryMotifMaps
-import three_flat.ram.HeaderScan
+import ThreeFlat.RAM.HistoryBatchProgram
+import ThreeFlat.RAM.HistoryPartyGather
+import ThreeFlat.RAM.HistoryMotifMaps
+import ThreeFlat.RAM.HeaderScan
 
 namespace OAI
 /-! # Mounting the numerical fields of selected range generators in scratch -/

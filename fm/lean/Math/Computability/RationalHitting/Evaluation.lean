@@ -1,4 +1,4 @@
-import computability.rational_hitting.Model
+import Computability.RationalHitting.Model
 
 namespace OAI
 

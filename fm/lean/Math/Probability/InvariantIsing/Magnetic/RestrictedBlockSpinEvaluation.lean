@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinEvaluation
-import probability.invariant_ising.cavity.CavityReplicaLinearity
+import Probability.InvariantIsing.Magnetic.RestrictedSpinEvaluation
+import Probability.InvariantIsing.Cavity.CavityReplicaLinearity
 
 namespace OAI
 

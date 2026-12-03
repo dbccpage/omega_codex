@@ -1,7 +1,7 @@
-import three_flat.TilingBudget
-import three_flat.CrossingRemainder
-import linear_algebra.spectral_books.RepeatWireTile
-import three_flat.TilingArithmetic
+import ThreeFlat.TilingBudget
+import ThreeFlat.CrossingRemainder
+import LinearAlgebra.SpectralBooks.RepeatWireTile
+import ThreeFlat.TilingArithmetic
 
 namespace OAI
 /-! # Repetition of a fixed six-terminal crossing tile -/

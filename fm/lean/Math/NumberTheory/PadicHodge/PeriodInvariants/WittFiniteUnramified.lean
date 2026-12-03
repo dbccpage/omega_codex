@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.WittAlgebraFunctor
+import NumberTheory.PadicHodge.PeriodInvariants.WittAlgebraFunctor
 import Mathlib.RingTheory.Nakayama
 import Mathlib.RingTheory.AdicCompletion.LocalRing
 import Mathlib.RingTheory.Unramified.Basic

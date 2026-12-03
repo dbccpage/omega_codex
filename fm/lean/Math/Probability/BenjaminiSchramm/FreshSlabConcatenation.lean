@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.FreshSlabCrossing
+import Probability.BenjaminiSchramm.FreshSlabCrossing
 
 namespace OAI
 

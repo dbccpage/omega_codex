@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Sheaves
-import number_theory.padic_hodge.period_invariants.ExtTransport
-import algebraic_geometry.crystalline.cohomology.ExactInjective
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Sheaves
+import NumberTheory.PadicHodge.PeriodInvariants.ExtTransport
+import AlgebraicGeometry.Crystalline.Cohomology.ExactInjective
 
 /-! # Integral -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateEdgeCounter
-import hierarchy.DescentPrivateIssued
+import Hierarchy.DescentPrivateEdgeCounter
+import Hierarchy.DescentPrivateIssued
 
 namespace OAI
 /-! # The hardware increment of one authentic ordinary stage, including padded edge capacity -/

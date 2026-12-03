@@ -1,6 +1,6 @@
-import computability.border_vnp.CellGuardedObservations
-import computability.border_vnp.CellPacketFieldMonotone
-import computability.border_vnp.CellGadgetSteps
+import Computability.BorderVNP.CellGuardedObservations
+import Computability.BorderVNP.CellPacketFieldMonotone
+import Computability.BorderVNP.CellGadgetSteps
 
 /-! # Range and size of a genuine observed scalar count word -/
 

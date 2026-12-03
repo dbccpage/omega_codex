@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.LaurentSupport
-import algebraic_geometry.seshadri.cohomology.CechPresentation
+import AlgebraicGeometry.Seshadri.Cohomology.LaurentSupport
+import AlgebraicGeometry.Seshadri.Cohomology.CechPresentation
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.SymmetricEntries
-import geometry.borsuk.support.PurityGeometry
-import geometry.borsuk.local_parity.Sard
-import geometry.borsuk.sphere_geometry.HemisphereChart
-import geometry.borsuk.projectors.SimplexPoint
+import Geometry.Borsuk.MatrixGeometry.SymmetricEntries
+import Geometry.Borsuk.Support.PurityGeometry
+import Geometry.Borsuk.LocalParity.Sard
+import Geometry.Borsuk.SphereGeometry.HemisphereChart
+import Geometry.Borsuk.Projectors.SimplexPoint
 
 namespace OAI
 

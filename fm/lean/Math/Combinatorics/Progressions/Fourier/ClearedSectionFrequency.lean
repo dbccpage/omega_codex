@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ArrayFunctionalSection
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Estimates.ArrayFunctionalSection
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

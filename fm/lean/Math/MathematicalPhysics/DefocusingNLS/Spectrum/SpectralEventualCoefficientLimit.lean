@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeightedCoefficientLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeightedCoefficientLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.StratumNormalSpace
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
-import algebraic_geometry.cycle_class.geometric.StratumDimension
+import AlgebraicGeometry.ComplexPoints.Analytic.StratumNormalSpace
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.CycleClass.Geometric.StratumDimension
 
 /-! # Support Regular Boundary -/
 

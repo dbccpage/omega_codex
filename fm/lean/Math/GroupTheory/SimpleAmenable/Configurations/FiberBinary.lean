@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.StageBinary
-import group_theory.simple_amenable.homology.PiBinary
+import GroupTheory.SimpleAmenable.Configurations.StageBinary
+import GroupTheory.SimpleAmenable.Homology.PiBinary
 
 namespace OAI
 

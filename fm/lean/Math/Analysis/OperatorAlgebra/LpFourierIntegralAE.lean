@@ -1,4 +1,4 @@
-import analysis.operator_algebra.LpFourierIntegral
+import Analysis.OperatorAlgebra.LpFourierIntegral
 
 namespace OAI
 

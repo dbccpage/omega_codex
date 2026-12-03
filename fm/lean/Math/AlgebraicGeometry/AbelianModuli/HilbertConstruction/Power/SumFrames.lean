@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.FrameCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundleFrameMapTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundleFrameMapTransport
 
 /-! # Sum Frames -/
 

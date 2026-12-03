@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.SequentialResolutionVanishing
-import group_theory.polycyclic_recognition.finiteness.NormalizedSyzygyFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.SequentialResolutionVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedSyzygyFunctor
 
 namespace OAI
 

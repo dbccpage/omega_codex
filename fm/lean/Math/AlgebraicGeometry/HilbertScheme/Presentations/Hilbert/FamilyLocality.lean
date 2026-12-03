@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.AmbientCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.AmbientCover
 
 /-! # Family Locality -/
 

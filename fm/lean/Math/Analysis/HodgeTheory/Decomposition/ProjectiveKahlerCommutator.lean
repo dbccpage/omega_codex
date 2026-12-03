@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.KahlerCommutator
-import analysis.hodge_theory.decomposition.ProjectiveCovariantCodifferential
+import Analysis.HodgeTheory.Decomposition.KahlerCommutator
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovariantCodifferential
 
 /-! # Projective Kahler Commutator -/
 

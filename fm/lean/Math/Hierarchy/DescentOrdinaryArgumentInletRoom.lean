@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryArgumentGatherRoom
-import hierarchy.DescentOrdinaryPriorGatherPorts
+import Hierarchy.DescentOrdinaryArgumentGatherRoom
+import Hierarchy.DescentOrdinaryPriorGatherPorts
 
 namespace OAI
 /-! The ordinary inlet hardware from the preceding date's actual three input families. -/

@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.estimates.KoszulBounded
+import NumberTheory.SiegelZeros.Estimates.KoszulBounded
 
 namespace OAI
 

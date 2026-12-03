@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
-import number_theory.pi_exponent.local_algebra.ConeLocalLength
-import number_theory.pi_exponent.local_algebra.LocalizedLengthEquivalence
+import NumberTheory.PiExponent.LocalAlgebra.ConeLocalLength
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedLengthEquivalence
 
 namespace OAI
 

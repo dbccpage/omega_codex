@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.CompressionRanks
-import algebraic_geometry.seshadri.jets.JetVanishing
+import AlgebraicGeometry.Seshadri.Interpolation.CompressionRanks
+import AlgebraicGeometry.Seshadri.Jets.JetVanishing
 
 namespace OAI
 

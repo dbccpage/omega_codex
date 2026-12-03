@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CollisionLogImbalance
-import number_theory.ostmann.construction.TailBudgetNegligible
+import NumberTheory.Ostmann.Supply.CollisionLogImbalance
+import NumberTheory.Ostmann.Construction.TailBudgetNegligible
 
 namespace OAI
 

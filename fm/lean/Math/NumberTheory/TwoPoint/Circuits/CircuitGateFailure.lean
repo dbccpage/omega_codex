@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitRandomGate
-import number_theory.two_point.circuits.CircuitSamplingGrid
+import NumberTheory.TwoPoint.Circuits.CircuitRandomGate
+import NumberTheory.TwoPoint.Circuits.CircuitSamplingGrid
 
 namespace OAI
 

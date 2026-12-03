@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.TriangularInverseBounds
-import group_theory.polycyclic_recognition.analysis.MatrixPacking
-import group_theory.polycyclic_recognition.analysis.ChainWords
-import group_theory.polycyclic_recognition.analysis.MeasurePacking
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularInverseBounds
+import GroupTheory.PolycyclicRecognition.Analysis.MatrixPacking
+import GroupTheory.PolycyclicRecognition.Analysis.ChainWords
+import GroupTheory.PolycyclicRecognition.Analysis.MeasurePacking
 
 namespace OAI
 

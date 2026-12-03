@@ -1,9 +1,9 @@
-import representation_theory.theta.adelic.GeneralSplitContinuous
-import representation_theory.theta.adelic.ContinuousLevi
-import representation_theory.theta.adelic.IntrinsicCoverTopology
-import representation_theory.theta.adelic.CircleSmoothness
-import representation_theory.theta.adelic.FrameChange
-import representation_theory.weil.local.LocalGenerators
+import RepresentationTheory.Theta.Adelic.GeneralSplitContinuous
+import RepresentationTheory.Theta.Adelic.ContinuousLevi
+import RepresentationTheory.Theta.Adelic.IntrinsicCoverTopology
+import RepresentationTheory.Theta.Adelic.CircleSmoothness
+import RepresentationTheory.Theta.Adelic.FrameChange
+import RepresentationTheory.Weil.Local.LocalGenerators
 
 /-! # General Split Lift -/
 

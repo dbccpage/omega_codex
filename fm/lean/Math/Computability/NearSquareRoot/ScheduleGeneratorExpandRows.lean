@@ -1,7 +1,7 @@
-import computability.near_square_root.CommonAlphabetPublicNumbering
-import computability.near_square_root.CommonAlphabetPublic
-import computability.near_square_root.ScheduleGeneratorExpandFormula
-import computability.near_square_root.ScheduleGeneratorOneHot
+import Computability.NearSquareRoot.CommonAlphabetPublicNumbering
+import Computability.NearSquareRoot.CommonAlphabetPublic
+import Computability.NearSquareRoot.ScheduleGeneratorExpandFormula
+import Computability.NearSquareRoot.ScheduleGeneratorOneHot
 
 /-! # Correctness of the computed input-expansion rows -/
 

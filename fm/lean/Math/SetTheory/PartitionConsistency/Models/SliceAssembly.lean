@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.models.SliceGeometry
-import set_theory.partition_consistency.models.ConcreteQuotients
+import SetTheory.PartitionConsistency.Models.SliceGeometry
+import SetTheory.PartitionConsistency.Models.ConcreteQuotients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianHeatInput
+import Geometry.RCD.Heat.GaussianHeatInput
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

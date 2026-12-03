@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.ComputedLargeForest
+import Combinatorics.ContingencyTables.Rooted.ComputedLargeForest
 
 namespace OAI
 

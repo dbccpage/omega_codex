@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.AdaptedCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.Boundary.AdaptedCenterExtension
 
 /-! # Adapted Center Existence -/
 

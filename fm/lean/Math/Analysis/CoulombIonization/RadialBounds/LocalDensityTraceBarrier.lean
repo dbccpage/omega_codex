@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.ParticleDensity
-import analysis.coulomb_ionization.radial_bounds.SharpFreshPatchBarrier
+import Analysis.CoulombIonization.Fermionic.ParticleDensity
+import Analysis.CoulombIonization.RadialBounds.SharpFreshPatchBarrier
 
 namespace OAI
 

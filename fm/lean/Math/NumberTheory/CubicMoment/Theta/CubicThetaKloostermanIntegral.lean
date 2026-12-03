@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaKloostermanPeriodization
-import number_theory.cubic_moment.theta.CubicThetaHorizontalUnfold
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanPeriodization
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalUnfold
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteGroupModuleAverages
+import Analysis.BoundedHochschild.FiniteGroupModuleAverages
 
 namespace OAI
 

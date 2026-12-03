@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.HyperplaneCechExactness
-import algebraic_geometry.hilbert_scheme.presentations.HyperplaneSaturationBound
-import algebraic_geometry.hilbert_scheme.presentations.saturation.CechExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.HyperplaneCechExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.HyperplaneSaturationBound
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.CechExactness
 
 /-! # Hyperplane Regularity Descent -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ModelSmoothBarrier
-import analysis.circle_domains.sobolev.ComplexPhysicalGradient
-import analysis.circle_domains.transfer.ModelWorkingCoordinates
+import Analysis.CircleDomains.Sobolev.ModelSmoothBarrier
+import Analysis.CircleDomains.Sobolev.ComplexPhysicalGradient
+import Analysis.CircleDomains.Transfer.ModelWorkingCoordinates
 
 namespace OAI
 

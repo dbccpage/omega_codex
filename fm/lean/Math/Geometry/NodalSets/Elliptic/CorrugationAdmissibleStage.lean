@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.AdmissibilityNeighborhood
-import geometry.nodal_sets.elliptic.CorrugationGridAdmissibility
+import Geometry.NodalSets.Elliptic.AdmissibilityNeighborhood
+import Geometry.NodalSets.Elliptic.CorrugationGridAdmissibility
 
 namespace OAI
 

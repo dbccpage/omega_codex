@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityTiltedCap
-import probability.invariant_ising.cavity.CavityLogCapIntegrable
+import Probability.InvariantIsing.Cavity.CavityTiltedCap
+import Probability.InvariantIsing.Cavity.CavityLogCapIntegrable
 
 namespace OAI
 

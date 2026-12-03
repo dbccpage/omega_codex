@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 
 /-! # Line Class Comparison -/
 

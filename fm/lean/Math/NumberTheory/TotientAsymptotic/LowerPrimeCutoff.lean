@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ShiftedPrimeCount
+import NumberTheory.TotientAsymptotic.ShiftedPrimeCount
 
 namespace OAI
 

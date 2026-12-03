@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochNeighbors
-import computability.border_vnp.ShortenEpochSewnConcentration
-import computability.border_vnp.ShortenAddressQuotient
+import Computability.BorderVNP.ShortenEpochNeighbors
+import Computability.BorderVNP.ShortenEpochSewnConcentration
+import Computability.BorderVNP.ShortenAddressQuotient
 
 /-!
 # Midpoint locality for the quotient profile

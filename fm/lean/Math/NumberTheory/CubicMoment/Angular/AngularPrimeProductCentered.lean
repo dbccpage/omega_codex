@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularPrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductPolynomialBounds
 
 namespace OAI
 noncomputable section

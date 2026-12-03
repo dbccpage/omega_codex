@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.EmpiricalL2
+import Analysis.FiniteFactor.OrbitSampling.EmpiricalL2
 
 namespace OAI
 

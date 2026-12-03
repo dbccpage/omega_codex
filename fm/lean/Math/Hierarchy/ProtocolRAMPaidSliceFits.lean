@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMPaidWidthCore
 
 namespace OAI
 /-! # Native bounds for paired paid-width slices -/

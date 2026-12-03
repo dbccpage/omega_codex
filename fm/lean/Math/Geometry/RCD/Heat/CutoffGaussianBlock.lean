@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.GaussianTimeBlock
-import geometry.rcd.heat.GaussianHeatInput
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.GaussianTimeBlock
+import Geometry.RCD.Heat.GaussianHeatInput
 
 namespace OAI
 

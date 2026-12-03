@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalVisits
-import computability.vpvnp.PairSimulationTerminalSplice
+import Computability.VPVNP.PairSimulationTerminalVisits
+import Computability.VPVNP.PairSimulationTerminalSplice
 
 /-!
 # Recovering each terminal stage from an accepted native traversal

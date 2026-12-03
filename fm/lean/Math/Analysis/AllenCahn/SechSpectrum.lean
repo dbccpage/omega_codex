@@ -1,4 +1,4 @@
-import analysis.allen_cahn.PositiveCone
+import Analysis.AllenCahn.PositiveCone
 
 namespace OAI
 

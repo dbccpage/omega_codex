@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.weak_mtw.support.ActiveSupports
-import geometry.weak_mtw.coordinates.TangentScaling
-import geometry.weak_mtw.support.ActiveGraphLimits
-import geometry.weak_mtw.support.TangentHullCompact
-import geometry.weak_mtw.coordinates.CostFirstTaylor
+import Geometry.WeakMTW.Support.ActiveSupports
+import Geometry.WeakMTW.Coordinates.TangentScaling
+import Geometry.WeakMTW.Support.ActiveGraphLimits
+import Geometry.WeakMTW.Support.TangentHullCompact
+import Geometry.WeakMTW.Coordinates.CostFirstTaylor
 
 namespace OAI
 

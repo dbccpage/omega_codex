@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.ConnectingRepresentatives
+import AlgebraicTopology.Duality.Poincare.ConnectingRepresentatives
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 
 /-! # Additive Connecting Lifts -/

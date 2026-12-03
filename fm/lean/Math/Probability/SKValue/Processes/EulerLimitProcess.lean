@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.processes.Volterra
+import Probability.SKValue.Processes.Volterra
 
 namespace OAI
 

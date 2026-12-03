@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.NegativeTwistChartAction
-import number_theory.padic_hodge.integral_comparison.projective.IntersectionPolynomial
-import number_theory.padic_hodge.integral_comparison.intrinsic.TwistFrameAction
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTwistChartAction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.IntersectionPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TwistFrameAction
 
 /-! # Negative Twist Laurent Action -/
 

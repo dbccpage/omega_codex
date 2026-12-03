@@ -1,4 +1,4 @@
-import tensor.TensorMeasurements
+import Tensor.TensorMeasurements
 
 /-! Partial transpose on the first tensor factor. These are finite-dimensional
 coordinate identities, not assumptions selecting a physical composite cone. -/

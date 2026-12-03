@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWindowFields
-import hierarchy.DescentNextSignedRAM
+import Hierarchy.DescentResetWindowFields
+import Hierarchy.DescentNextSignedRAM
 
 namespace OAI
 /-! # Size of the eight words on a physical candidate reset window -/

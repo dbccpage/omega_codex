@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FamilyTheta
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Representatives
-import representation_theory.hecke.radial_dilation.Realized
-import representation_theory.hecke.RadialComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AuxiliaryFiniteFamily
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FamilyTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Representatives
+import RepresentationTheory.Hecke.RadialDilation.Realized
+import RepresentationTheory.Hecke.RadialComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AuxiliaryFiniteFamily
 
 /-! # Intrinsic Auxiliary Dilation -/
 

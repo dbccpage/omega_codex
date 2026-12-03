@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
-import geometry.surface_immersion.geometry.TensorDecodedBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Geometry.TensorDecodedBounds
 
 namespace OAI
 

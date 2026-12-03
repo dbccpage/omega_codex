@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.RuleOfSigns
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesY2Group3
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesY2Group3
 
 namespace OAI
 

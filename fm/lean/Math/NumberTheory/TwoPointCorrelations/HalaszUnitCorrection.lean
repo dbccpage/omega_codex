@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTMultiplicativeReduction
-import number_theory.two_point_correlations.HalaszHyperbolaRows
+import NumberTheory.TwoPointCorrelations.MRTMultiplicativeReduction
+import NumberTheory.TwoPointCorrelations.HalaszHyperbolaRows
 
 namespace OAI
 

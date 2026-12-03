@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateControlTests
-import computability.border_vnp.PackedReportCableTransport
+import Computability.BorderVNP.DiagonalCandidateControlTests
+import Computability.BorderVNP.PackedReportCableTransport
 
 /-! # The signed control test with the original demand and claim indices -/
 

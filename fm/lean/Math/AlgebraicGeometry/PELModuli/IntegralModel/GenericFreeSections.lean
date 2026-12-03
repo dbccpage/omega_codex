@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalizedModuleFreeTransfer
-import arithmetic_geometry.ordinary_locus.openness.GenericFlatness
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalizedModuleFreeTransfer
+import ArithmeticGeometry.OrdinaryLocus.Openness.GenericFlatness
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Generic Free Sections -/

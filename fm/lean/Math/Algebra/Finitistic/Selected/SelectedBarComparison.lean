@@ -1,7 +1,7 @@
-import algebra.finitistic.selected.SelectedBarBimodule
-import algebra.finitistic.bar.BarBimoduleCongruence
-import algebra.finitistic.bimodule.BimoduleResolutionBarAPI
-import algebra.finitistic.selected.SelectedBarStart
+import Algebra.Finitistic.Selected.SelectedBarBimodule
+import Algebra.Finitistic.Bar.BarBimoduleCongruence
+import Algebra.Finitistic.Bimodule.BimoduleResolutionBarAPI
+import Algebra.Finitistic.Selected.SelectedBarStart
 
 namespace OAI
 noncomputable section

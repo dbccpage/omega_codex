@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalSelectedLookupSites
 
 /-! # Reading the lookup selected by a candidate writer -/
 

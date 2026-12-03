@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.SharedBinSupportCollision
+import MeasureTheory.FalconerCompletion.Graphs.SharedBinSupportCollision
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarFunctor
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyMorphismComparison
-import algebraic_geometry.pel_moduli.integral_model.NaturalGroupComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyMorphismComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.NaturalGroupComparison
 
 /-! # Scalar Intrinsic Comparison -/
 

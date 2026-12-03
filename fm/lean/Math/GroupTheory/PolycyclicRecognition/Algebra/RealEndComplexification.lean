@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SpectralConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.SpectralConjugation
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

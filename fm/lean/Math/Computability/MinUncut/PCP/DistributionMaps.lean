@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.SelectedMarginal
-import computability.min_uncut.games.KernelSampling
+import Computability.MinUncut.PCP.SelectedMarginal
+import Computability.MinUncut.Games.KernelSampling
 
 namespace OAI
 

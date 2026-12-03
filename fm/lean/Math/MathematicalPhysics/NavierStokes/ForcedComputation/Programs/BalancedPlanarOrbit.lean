@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedPlanarProgram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedPlanarProgram
 
 namespace OAI
 

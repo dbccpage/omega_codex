@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinHammingBall
+import Probability.InvariantIsing.Fields.SpinHammingBall
 
 namespace OAI
 

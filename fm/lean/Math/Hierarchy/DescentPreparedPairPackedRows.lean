@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPublicPacketRows
-import hierarchy.DescentDatedPacketSnapshot
+import Hierarchy.DescentDatedPublicPacketRows
+import Hierarchy.DescentDatedPacketSnapshot
 
 namespace OAI
 /-! # Looking up the component actually emitted from each of the two original packed root operands -/

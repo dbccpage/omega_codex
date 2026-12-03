@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.ostmann.tree.CellGroupPigeonhole
+import NumberTheory.Ostmann.Tree.CellGroupPigeonhole
 
 namespace OAI
 

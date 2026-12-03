@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.sphere.proof.Initial
-import linear_algebra.matrix_exponent.sphere.geometry.Origin
-import linear_algebra.matrix_exponent.sphere.waves.Price
-import linear_algebra.matrix_exponent.sphere.general.Ballot
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.layout.Encode
-import linear_algebra.matrix_exponent.sphere.control.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Proof.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Origin
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+import LinearAlgebra.MatrixExponent.Sphere.General.Ballot
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
+import LinearAlgebra.MatrixExponent.Sphere.Control.Initial
 
 /-! # Passing from checked integer quotas to physical diagram bounds -/
 

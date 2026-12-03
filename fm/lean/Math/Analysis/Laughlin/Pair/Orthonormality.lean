@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.Normalization
+import Analysis.Laughlin.Pair.Normalization
 
 namespace OAI
 

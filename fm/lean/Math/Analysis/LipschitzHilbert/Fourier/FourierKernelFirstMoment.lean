@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SignedAnnularSymbol
+import Analysis.LipschitzHilbert.Fourier.SignedAnnularSymbol
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

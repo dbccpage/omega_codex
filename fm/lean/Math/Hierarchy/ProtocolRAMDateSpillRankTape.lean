@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMDateSpillPage
-import hierarchy.ProtocolRAMDateSpillRank
-import hierarchy.ProtocolRAMRankGatherCost
-import hierarchy.ProtocolRAMTurnRankTextSize
+import Hierarchy.ProtocolRAMDateSpillPage
+import Hierarchy.ProtocolRAMDateSpillRank
+import Hierarchy.ProtocolRAMRankGatherCost
+import Hierarchy.ProtocolRAMTurnRankTextSize
 
 namespace OAI
 /-! # Sequential placement of the actual dated spill counters -/

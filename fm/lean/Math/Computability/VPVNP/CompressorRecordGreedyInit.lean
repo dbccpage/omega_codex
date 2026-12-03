@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordGreedySlots
+import Computability.VPVNP.CompressorRecordGreedySlots
 
 /-!
 # Emitting greedy operand rows from the level's slot tables

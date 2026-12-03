@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.DerivativeInjective
+import Analysis.PDE.Dirichlet.Periodic.DerivativeInjective
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise ComplexOrder

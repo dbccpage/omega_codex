@@ -1,6 +1,6 @@
-import analysis.pde.variational.PeriodicRepresentative
-import analysis.pde.variational.ShiftedGeometry
-import analysis.pde.dirichlet.L2Coefficient
+import Analysis.PDE.Variational.PeriodicRepresentative
+import Analysis.PDE.Variational.ShiftedGeometry
+import Analysis.PDE.Dirichlet.L2Coefficient
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ENNReal

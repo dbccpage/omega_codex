@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompatibleMetricComparison
+import GroupTheory.PolycyclicRecognition.Analysis.CompatibleMetricComparison
 
 namespace OAI
 

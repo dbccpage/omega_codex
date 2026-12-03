@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.FormalEtale
-import algebraic_geometry.seshadri.projective.QuarticSubsystem
+import AlgebraicGeometry.Seshadri.Jets.FormalEtale
+import AlgebraicGeometry.Seshadri.Projective.QuarticSubsystem
 
 namespace OAI
 

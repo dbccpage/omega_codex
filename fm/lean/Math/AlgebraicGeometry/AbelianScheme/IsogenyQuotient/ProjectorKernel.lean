@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.Annihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TuplePoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.Annihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TuplePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
 
 /-! # Projector Kernel -/
 

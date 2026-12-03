@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.MessageFunction
-import probability.free_ising.posterior.Fields
-import probability.free_ising.posterior.Smooth
+import Probability.FreeIsing.Estimates.MessageFunction
+import Probability.FreeIsing.Posterior.Fields
+import Probability.FreeIsing.Posterior.Smooth
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import geometry.nodal_sets.charts.SphereInteriorLocalizedEnergy
-import geometry.nodal_sets.elliptic.RealCompactL2MapLemmas
-import geometry.nodal_sets.elliptic.RealFinitePositiveBounds
-import geometry.nodal_sets.elliptic.RealHessianDifferenceCutoffsLemmas
-import geometry.nodal_sets.elliptic.RealLocalizedDerivativeQuadratic
-import geometry.nodal_sets.elliptic.RealWeightedLocalDifferenceBound
+import Geometry.NodalSets.Charts.SphereInteriorLocalizedEnergy
+import Geometry.NodalSets.Elliptic.RealCompactL2MapLemmas
+import Geometry.NodalSets.Elliptic.RealFinitePositiveBounds
+import Geometry.NodalSets.Elliptic.RealHessianDifferenceCutoffsLemmas
+import Geometry.NodalSets.Elliptic.RealLocalizedDerivativeQuadratic
+import Geometry.NodalSets.Elliptic.RealWeightedLocalDifferenceBound
 
 namespace OAI
 

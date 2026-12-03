@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleMovingAction
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleMovingAction
 import Mathlib.RingTheory.Nilpotent.Lemmas
 
 namespace OAI

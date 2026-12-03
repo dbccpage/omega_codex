@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SheafComplexGlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.SupportedComplexRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SheafComplexGlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SupportedComplexRestriction
 
 /-! # Acyclic Sheaf Sections -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.tensor_spectrum.additive_cone.Interval
+import LinearAlgebra.TensorSpectrum.AdditiveCone.Interval
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.Sum

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.operators.Stationary
-import analysis.hard_sphere.thermodynamics.LowCountAbove
+import Analysis.HardSphere.Operators.Stationary
+import Analysis.HardSphere.Thermodynamics.LowCountAbove
 
 namespace OAI
 

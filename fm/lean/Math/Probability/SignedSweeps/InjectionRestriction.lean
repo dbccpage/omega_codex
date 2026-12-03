@@ -1,4 +1,4 @@
-import probability.signed_sweeps.TensorMultiplicity
+import Probability.SignedSweeps.TensorMultiplicity
 
 namespace OAI
 

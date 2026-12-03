@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.FrameComparison
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FrameComparison
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 import Mathlib.AlgebraicGeometry.OrderOfVanishing
 
 /-! # Rational Section -/

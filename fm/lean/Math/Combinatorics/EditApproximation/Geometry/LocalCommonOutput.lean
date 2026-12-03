@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalCommonTrace
-import combinatorics.edit_approximation.geometry.LocalTraceMemoOutput
+import Combinatorics.EditApproximation.Geometry.LocalCommonTrace
+import Combinatorics.EditApproximation.Geometry.LocalTraceMemoOutput
 
 namespace OAI
 

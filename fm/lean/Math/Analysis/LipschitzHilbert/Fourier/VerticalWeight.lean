@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PolynomialPacket
-import analysis.lipschitz_hilbert.packets.LinePacketReplacement
+import Analysis.LipschitzHilbert.Packets.PolynomialPacket
+import Analysis.LipschitzHilbert.Packets.LinePacketReplacement
 
 namespace OAI
 

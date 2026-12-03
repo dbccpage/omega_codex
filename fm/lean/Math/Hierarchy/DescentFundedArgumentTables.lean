@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryBirthWordTariff
-import hierarchy.DescentOrdinaryRefPagesCharge
-import hierarchy.DescentOrdinaryArgumentWidths
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentOrdinaryBirthWordTariff
+import Hierarchy.DescentOrdinaryRefPagesCharge
+import Hierarchy.DescentOrdinaryArgumentWidths
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # The original four dictionary and row producers between prior retile and vector gather -/

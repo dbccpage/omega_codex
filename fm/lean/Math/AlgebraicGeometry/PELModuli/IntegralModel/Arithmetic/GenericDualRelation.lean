@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericDualDiagram
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.ScalarReference
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericDualDiagram
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.ScalarReference
 
 /-! # Generic Dual Relation -/
 

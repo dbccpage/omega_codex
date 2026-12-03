@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageVolumeBounds
-import computability.near_square_root.InterchangeROMStageComplete
+import Computability.NearSquareRoot.InterchangeROMStageVolumeBounds
+import Computability.NearSquareRoot.InterchangeROMStageComplete
 
 /-! # End-to-end stage resource bounds on the native payload trajectory -/
 

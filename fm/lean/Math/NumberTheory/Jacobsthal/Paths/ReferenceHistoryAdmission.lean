@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.ReferenceLocalResidual
-import number_theory.jacobsthal.primes.PrimeCompactWeights
+import NumberTheory.Jacobsthal.Estimates.ReferenceLocalResidual
+import NumberTheory.Jacobsthal.Primes.PrimeCompactWeights
 
 namespace OAI
 

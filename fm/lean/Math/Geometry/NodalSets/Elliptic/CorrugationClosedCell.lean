@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationPeriodicBounds
-import geometry.nodal_sets.elliptic.CorrugationPeriodicFlatJets
+import Geometry.NodalSets.Elliptic.CorrugationPeriodicBounds
+import Geometry.NodalSets.Elliptic.CorrugationPeriodicFlatJets
 
 namespace OAI
 

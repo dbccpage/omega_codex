@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeDivisorTransferRight
-import number_theory.two_point.bounds.FourierPrimeCutoff
+import NumberTheory.TwoPoint.Bounds.QualitativeDivisorTransferRight
+import NumberTheory.TwoPoint.Bounds.FourierPrimeCutoff
 
 namespace OAI
 

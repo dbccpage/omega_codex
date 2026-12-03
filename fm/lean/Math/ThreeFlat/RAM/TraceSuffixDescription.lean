@@ -1,5 +1,5 @@
-import three_flat.ram.TraceSuffixPrepared
-import three_flat.ram.PreparedMatrixTrace
+import ThreeFlat.RAM.TraceSuffixPrepared
+import ThreeFlat.RAM.PreparedMatrixTrace
 
 namespace OAI
 /-! # A native read from the self-description returns one genuine H trace pin -/

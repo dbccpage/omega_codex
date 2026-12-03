@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SmoothedBilinear
+import NumberTheory.JointDickman.Arithmetic.SmoothedBilinear
 
 namespace OAI
 

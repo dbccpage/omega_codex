@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.CoefficientAdapter
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.CoefficientAdapter
 import Mathlib.RingTheory.WittVector.Frobenius
 
 /-! # Witt Frobenius -/

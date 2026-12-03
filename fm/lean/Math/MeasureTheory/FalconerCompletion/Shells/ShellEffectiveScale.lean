@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.MaskScale
+import MeasureTheory.FalconerCompletion.Recursion.MaskScale
 
 namespace OAI
 

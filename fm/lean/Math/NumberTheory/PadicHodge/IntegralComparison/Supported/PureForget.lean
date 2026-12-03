@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.ConcentrationForget
+import NumberTheory.PadicHodge.IntegralComparison.Supported.ConcentrationForget
 
 /-! # Pure Forget -/
 

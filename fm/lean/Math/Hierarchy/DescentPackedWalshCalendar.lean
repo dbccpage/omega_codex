@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshDepth
+import Hierarchy.DescentPackedWalshDepth
 
 namespace OAI
 /-! # Chronological publication of every measured depth from one immutable local spectrum -/

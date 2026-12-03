@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideOriginalHeader
-import hierarchy.TaggedWideFundedGateRoom
-import hierarchy.ProbeFixedWideCountedParents
-import hierarchy.TaggedWideCountedAdmission
+import Hierarchy.TaggedWideOriginalHeader
+import Hierarchy.TaggedWideFundedGateRoom
+import Hierarchy.ProbeFixedWideCountedParents
+import Hierarchy.TaggedWideCountedAdmission
 
 namespace OAI
 /-! # Running the funded signed calendar from the external parent permutation -/

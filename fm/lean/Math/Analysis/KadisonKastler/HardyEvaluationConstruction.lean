@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HardyKernelRow
-import analysis.kadison_kastler.PublishedHardyEvaluation
+import Analysis.KadisonKastler.HardyKernelRow
+import Analysis.KadisonKastler.PublishedHardyEvaluation
 
 namespace OAI
 

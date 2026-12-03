@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.finite.TensorInverseLimit
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialOperators
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TensorInverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialOperators
 
 /-! # Polynomial Forms -/
 

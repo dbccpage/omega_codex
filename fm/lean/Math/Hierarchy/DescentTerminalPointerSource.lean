@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPointerWord
+import Hierarchy.DescentTerminalPointerWord
 
 namespace OAI
 /-! # Live fields from the physical prior archive, allowing arbitrary unused slots -/

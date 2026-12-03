@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AmbientTentMass
+import Combinatorics.Progressions.Probability.AmbientTentMass
 
 namespace OAI
 

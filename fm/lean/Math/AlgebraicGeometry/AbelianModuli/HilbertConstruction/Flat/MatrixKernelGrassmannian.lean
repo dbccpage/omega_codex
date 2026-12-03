@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.CokernelKernelBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.QuotientStalkRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.CokernelLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.CokernelKernelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.QuotientStalkRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.CokernelLocalization
 
 /-! # Matrix Kernel Grassmannian -/
 

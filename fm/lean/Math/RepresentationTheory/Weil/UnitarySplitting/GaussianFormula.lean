@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.GaussianDiscriminant
-import representation_theory.weil.unitary_splitting.ProductGaussianPhase
-import representation_theory.weil.unitary_splitting.HermitianGaussianDistribution
+import RepresentationTheory.Weil.UnitarySplitting.GaussianDiscriminant
+import RepresentationTheory.Weil.UnitarySplitting.ProductGaussianPhase
+import RepresentationTheory.Weil.UnitarySplitting.HermitianGaussianDistribution
 
 /-! # Gaussian Formula -/
 

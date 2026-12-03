@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxySeriesCost
-import optimization.linear_programming.compression.ProxyRegisterBits
+import Optimization.LinearProgramming.Compression.ProxySeriesCost
+import Optimization.LinearProgramming.Compression.ProxyRegisterBits
 
 /-! Uniform rational register bounds throughout dyadic digit construction. -/
 

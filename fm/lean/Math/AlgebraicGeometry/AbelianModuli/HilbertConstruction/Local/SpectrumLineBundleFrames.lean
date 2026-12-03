@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionAdjunction
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionAdjunction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Spectrum Line Bundle Frames -/

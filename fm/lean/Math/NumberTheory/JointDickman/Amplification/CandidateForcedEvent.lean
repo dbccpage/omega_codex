@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateRepeatProbability
-import number_theory.joint_dickman.amplification.IndependentForcedHits
+import NumberTheory.JointDickman.Amplification.CandidateRepeatProbability
+import NumberTheory.JointDickman.Amplification.IndependentForcedHits
 
 namespace OAI
 

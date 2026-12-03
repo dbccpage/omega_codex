@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.topology.ContinuousScalarCircleModel
-import analysis.circle_domains.selection.SignedTestFamily
-import analysis.circle_domains.transfer.ScalarModelLinearRecovery
-import analysis.circle_domains.transfer.EmptyDustScalarModel
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Topology.ContinuousScalarCircleModel
+import Analysis.CircleDomains.Selection.SignedTestFamily
+import Analysis.CircleDomains.Transfer.ScalarModelLinearRecovery
+import Analysis.CircleDomains.Transfer.EmptyDustScalarModel
 
 namespace OAI
 

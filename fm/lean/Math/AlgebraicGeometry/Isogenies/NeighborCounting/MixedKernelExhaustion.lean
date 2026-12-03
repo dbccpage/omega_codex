@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
 
 /-! # Mixed Kernel Exhaustion -/
 

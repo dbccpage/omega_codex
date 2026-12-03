@@ -1,4 +1,4 @@
-import combinatorics.gotsman_linial.Statement
+import Combinatorics.GotsmanLinial.Statement
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Analysis.InnerProductSpace.PiL2

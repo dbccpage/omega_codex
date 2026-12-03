@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.AdelicLatticeCovolume
-import number_theory.arithmetic_groups.lattices.MahlerFrameNormed
+import NumberTheory.Quaternion.Arithmetic.AdelicLatticeCovolume
+import NumberTheory.ArithmeticGroups.Lattices.MahlerFrameNormed
 
 /-! # Standard Minkowski Frames -/
 

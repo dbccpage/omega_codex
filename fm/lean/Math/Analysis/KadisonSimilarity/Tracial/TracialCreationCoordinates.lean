@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.BaseSymmetry
-import analysis.kadison_similarity.free_product.WordPrefixRealization
+import Analysis.KadisonSimilarity.FreeProduct.BaseSymmetry
+import Analysis.KadisonSimilarity.FreeProduct.WordPrefixRealization
 
 namespace OAI
 

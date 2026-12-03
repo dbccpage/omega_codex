@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparseEncoding
+import Combinatorics.ParityLifts.SparseEncoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.RecursiveSets
+import Combinatorics.Sensitivity.RecursiveSets
 
 namespace OAI
 

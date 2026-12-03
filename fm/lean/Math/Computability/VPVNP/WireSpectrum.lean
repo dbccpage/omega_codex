@@ -1,4 +1,4 @@
-import computability.vpvnp.WireTensor
+import Computability.VPVNP.WireTensor
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Topology.MetricSpace.Pseudo.Defs

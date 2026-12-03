@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.BarrierSound
+import MathematicalPhysics.Transonic.Exterior.BarrierSound
 
 namespace OAI
 

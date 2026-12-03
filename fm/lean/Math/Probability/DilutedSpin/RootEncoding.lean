@@ -1,5 +1,5 @@
-import probability.diluted_spin.MeasurableEncoding
-import probability.diluted_spin.PhysicalEncodingInterior
+import Probability.DilutedSpin.MeasurableEncoding
+import Probability.DilutedSpin.PhysicalEncodingInterior
 
 namespace OAI
 

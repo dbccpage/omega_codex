@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchRootCost
-import linear_algebra.spectral_books.port_graph.PortWiringClass
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchRootCost
+import LinearAlgebra.SpectralBooks.PortGraph.PortWiringClass
 
 /-! # Closing the named stubs of a patch
 

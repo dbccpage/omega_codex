@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.PrincipalCycleClassZero
-import algebraic_geometry.divisors.line_bundles.affine_bundle.GradedCycleClass
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowExtension
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PrincipalCycleClassZero
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.GradedCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowExtension
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Chow Class -/
 

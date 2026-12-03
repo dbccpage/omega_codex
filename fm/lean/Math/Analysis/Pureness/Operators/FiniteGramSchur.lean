@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialVectorSlice
+import Analysis.Pureness.Tensor.SpatialVectorSlice
 import Mathlib.Analysis.InnerProductSpace.Orthonormal
 
 namespace OAI

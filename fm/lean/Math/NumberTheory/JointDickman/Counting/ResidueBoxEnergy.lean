@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ProjectedHistogramError
-import number_theory.joint_dickman.counting.HistogramBoxEnergy
+import NumberTheory.JointDickman.Probability.ProjectedHistogramError
+import NumberTheory.JointDickman.Counting.HistogramBoxEnergy
 
 namespace OAI
 

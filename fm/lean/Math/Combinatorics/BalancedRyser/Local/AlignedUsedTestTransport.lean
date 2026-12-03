@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedUsedObservable
-import combinatorics.balanced_ryser.local.LocalUsedEventUnion
+import Combinatorics.BalancedRyser.Local.AlignedUsedObservable
+import Combinatorics.BalancedRyser.Local.LocalUsedEventUnion
 
 namespace OAI
 

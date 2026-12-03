@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTrustedClock
+import Computability.BorderVNP.TeamSiteTrustedClock
 
 /-! # Processor initialization before any private call
 

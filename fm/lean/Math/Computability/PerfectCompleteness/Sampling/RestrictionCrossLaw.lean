@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.LowerCrossRank
-import computability.perfect_completeness.foundations.DualQuotientRowsLemmas
-import computability.perfect_completeness.sampling.RestrictionRowsLaw
+import Computability.PerfectCompleteness.Algebra.LowerCrossRank
+import Computability.PerfectCompleteness.Foundations.DualQuotientRowsLemmas
+import Computability.PerfectCompleteness.Sampling.RestrictionRowsLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMissingResidue
-import number_theory.cubic_moment.theta.CubicThetaObservationScaling
-import number_theory.cubic_moment.theta.CubicThetaEven
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMissingResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaObservationScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaEven
 
 namespace OAI
 

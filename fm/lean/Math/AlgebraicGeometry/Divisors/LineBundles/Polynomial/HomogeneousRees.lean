@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.ReesCoefficients
+import AlgebraicGeometry.Divisors.LineBundles.ReesCoefficients
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.MvPolynomial.Ideal
 

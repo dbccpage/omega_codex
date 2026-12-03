@@ -1,8 +1,8 @@
-import hierarchy.GridChosenReceiverWirePayload
-import hierarchy.TraceReceiverWordSources
-import hierarchy.TraceReceiverTerminalMap
-import hierarchy.TraceReceiverWireBits
-import hierarchy.TraceReceiverInstalled
+import Hierarchy.GridChosenReceiverWirePayload
+import Hierarchy.TraceReceiverWordSources
+import Hierarchy.TraceReceiverTerminalMap
+import Hierarchy.TraceReceiverWireBits
+import Hierarchy.TraceReceiverInstalled
 
 namespace OAI
 /-! # The selected physical forest reads the actual compact receiver tape -/

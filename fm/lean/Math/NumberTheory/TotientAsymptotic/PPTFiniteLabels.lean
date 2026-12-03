@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTFactorLabels
+import NumberTheory.TotientAsymptotic.PPTFactorLabels
 
 namespace OAI
 

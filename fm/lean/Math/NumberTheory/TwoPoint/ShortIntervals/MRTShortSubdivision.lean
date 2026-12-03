@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcTrivial
+import NumberTheory.TwoPoint.Fourier.MinorArcTrivial
 
 namespace OAI
 

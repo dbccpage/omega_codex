@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.RestrictionMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.RestrictionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Nonvanishing
 
 /-! # Nonvanishing -/
 

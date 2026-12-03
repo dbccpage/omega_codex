@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateBasics
-import combinatorics.balanced_ryser.incidence.AffinePlaneInstance
-import combinatorics.balanced_ryser.selection.Selection
+import Combinatorics.BalancedRyser.Candidates.CandidateBasics
+import Combinatorics.BalancedRyser.Incidence.AffinePlaneInstance
+import Combinatorics.BalancedRyser.Selection.Selection
 
 namespace OAI
 

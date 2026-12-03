@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkIntegerLayout
-import three_flat.diagonal.RefreshWidthWriter
-import three_flat.ram.MotifRows
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.Diagonal.ShrinkIntegerLayout
+import ThreeFlat.Diagonal.RefreshWidthWriter
+import ThreeFlat.RAM.MotifRows
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Native row choice, admitted widths and common survivor layout of a shrink stage -/

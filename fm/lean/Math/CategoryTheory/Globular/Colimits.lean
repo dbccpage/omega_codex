@@ -1,4 +1,4 @@
-import category_theory.globular.Reflection
+import CategoryTheory.Globular.Reflection
 
 namespace OAI
 

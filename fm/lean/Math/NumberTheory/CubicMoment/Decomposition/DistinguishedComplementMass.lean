@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ComplementAbsoluteCollection
-import number_theory.cubic_moment.decomposition.DistinguishedPrimeVariation
+import NumberTheory.CubicMoment.Estimates.ComplementAbsoluteCollection
+import NumberTheory.CubicMoment.Decomposition.DistinguishedPrimeVariation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.FirstDiscrepancy
+import Analysis.FiniteFactor.Sampling.FirstDiscrepancy
 
 namespace OAI
 

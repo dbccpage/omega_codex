@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedRootObservation
-import hierarchy.DescentResetPeerRecordedOrigins
+import Hierarchy.DescentFundedRootObservation
+import Hierarchy.DescentResetPeerRecordedOrigins
 
 namespace OAI
 /-! # Structural private roots from the reached signed and rank snapshot -/

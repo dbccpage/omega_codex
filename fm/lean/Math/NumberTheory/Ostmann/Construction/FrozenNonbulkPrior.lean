@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FiniteCoordinatePrior
-import number_theory.ostmann.arithmetic.BulkCoordinateInsertion
+import NumberTheory.Ostmann.Construction.FiniteCoordinatePrior
+import NumberTheory.Ostmann.Arithmetic.BulkCoordinateInsertion
 
 namespace OAI
 

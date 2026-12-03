@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedOrdinaryModules
-import algebra.finitistic.iteration.AdditiveIterateAmplitude
+import Algebra.Finitistic.Selected.SelectedOrdinaryModules
+import Algebra.Finitistic.Iteration.AdditiveIterateAmplitude
 
 namespace OAI
 noncomputable section

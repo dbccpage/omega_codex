@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealInteriorWeakAddLemmas
+import Geometry.NodalSets.Elliptic.RealInteriorWeakAddLemmas
 
 namespace OAI
 

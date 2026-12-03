@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.ostmann.characters.TemplateOneSidedCancellationResidues
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSampled
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationResidues
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSampled
 
 namespace OAI
 

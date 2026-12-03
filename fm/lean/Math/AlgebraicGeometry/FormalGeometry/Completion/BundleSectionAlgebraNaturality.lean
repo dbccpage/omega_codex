@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.LineBundleSectionAlgebra
-import algebraic_geometry.formal_geometry.completion.ModelSectionComposition
-import algebraic_geometry.formal_geometry.completion.ScalarKernelAlgebraNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.LineBundleSectionAlgebra
+import AlgebraicGeometry.FormalGeometry.Completion.ModelSectionComposition
+import AlgebraicGeometry.FormalGeometry.Completion.ScalarKernelAlgebraNaturality
 
 /-! # Bundle Section Algebra Naturality -/
 

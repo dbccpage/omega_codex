@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.SpinRecovery
-import probability.free_ising.conditioning.Copies
-import probability.free_ising.ising.ObservationInnovation
+import Probability.FreeIsing.Brownian.SpinRecovery
+import Probability.FreeIsing.Conditioning.Copies
+import Probability.FreeIsing.Ising.ObservationInnovation
 
 namespace OAI
 

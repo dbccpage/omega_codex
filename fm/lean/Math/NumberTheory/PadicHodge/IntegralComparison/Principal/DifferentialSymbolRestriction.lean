@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.ResidueRestriction
-import number_theory.padic_hodge.integral_comparison.principal.DifferentialSymbol
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.ResidueRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DifferentialSymbol
 
 /-! # Differential Symbol Restriction -/
 

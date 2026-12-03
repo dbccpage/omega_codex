@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.OneParameterDifferentiableZero
+import Analysis.SymmetricDomains.OneParameterDifferentiableZero
 
 namespace OAI
 

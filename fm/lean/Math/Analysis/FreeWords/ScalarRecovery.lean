@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.CornerState
-import analysis.free_words.FreeCompressionMoments
-import analysis.free_words.RecoveryArithmetic
-import analysis.free_words.RegularizedOrder
+import Analysis.FreeWords.CornerState
+import Analysis.FreeWords.FreeCompressionMoments
+import Analysis.FreeWords.RecoveryArithmetic
+import Analysis.FreeWords.RegularizedOrder
 
 namespace OAI
 

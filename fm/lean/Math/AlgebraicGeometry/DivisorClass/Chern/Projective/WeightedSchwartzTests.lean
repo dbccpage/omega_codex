@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.compact.Adjoint
-import algebraic_geometry.divisor_class.chern.projective.CurvatureCoefficient
-import algebraic_geometry.divisor_class.chern.OneCovectorAntiProjection
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
+import AlgebraicGeometry.DivisorClass.Chern.Compact.Adjoint
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CurvatureCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorAntiProjection
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
 
 /-! # Weighted Schwartz Tests -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionPrimes
-import number_theory.ostmann.arithmetic.PrimeCellReplacementUniform
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionPrimes
+import NumberTheory.Ostmann.Arithmetic.PrimeCellReplacementUniform
 
 namespace OAI
 

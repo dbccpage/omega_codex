@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.CollisionCounting
+import NumberTheory.EgyptianFractions.CollisionCounting
 
 namespace OAI
 noncomputable section

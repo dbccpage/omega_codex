@@ -1,4 +1,4 @@
-import probability.switch_chain.ProposalLaplacian
+import Probability.SwitchChain.ProposalLaplacian
 
 namespace OAI
 

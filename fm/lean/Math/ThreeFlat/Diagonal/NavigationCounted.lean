@@ -1,7 +1,7 @@
-import three_flat.diagonal.ProgramDirectory
-import three_flat.diagonal.NavigationBody
-import three_flat.ram.AdmissionPost
-import three_flat.ram.CountedAdmission
+import ThreeFlat.Diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.NavigationBody
+import ThreeFlat.RAM.AdmissionPost
+import ThreeFlat.RAM.CountedAdmission
 
 namespace OAI
 /-! # The counted navigation program visits the same rows as the chronological run -/

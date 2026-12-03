@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.DenseLayers
+import Combinatorics.Ramsey.CycleClique.Construction.DenseLayers
 
 namespace OAI
 

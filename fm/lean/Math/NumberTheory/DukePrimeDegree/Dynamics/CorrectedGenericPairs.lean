@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.GoodSetFiberCorrection
-import number_theory.duke_prime_degree.dynamics.BlockMatrixProjection
+import NumberTheory.DukePrimeDegree.Geometry.GoodSetFiberCorrection
+import NumberTheory.DukePrimeDegree.Dynamics.BlockMatrixProjection
 
 namespace OAI
 

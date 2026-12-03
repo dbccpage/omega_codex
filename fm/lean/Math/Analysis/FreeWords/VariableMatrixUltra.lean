@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.free_words.FactorDiffuseCriterion
-import analysis.free_words.MatrixDyadicArithmetic
-import analysis.free_words.MatrixRangeProjections
-import analysis.free_words.MatrixRangeWitness
-import analysis.free_words.VariableUltraFactor
-import analysis.free_words.VariableUltraProjection
+import Analysis.FreeWords.FactorDiffuseCriterion
+import Analysis.FreeWords.MatrixDyadicArithmetic
+import Analysis.FreeWords.MatrixRangeProjections
+import Analysis.FreeWords.MatrixRangeWitness
+import Analysis.FreeWords.VariableUltraFactor
+import Analysis.FreeWords.VariableUltraProjection
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineReductionRing
-import number_theory.padic_hodge.geometric_comparison.WittAlgebra
-import number_theory.padic_hodge.geometric_comparison.smooth.IntegralFirstThreeSections
-import number_theory.padic_hodge.integral_comparison.smooth_witt.WittFrame
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineReductionRing
+import NumberTheory.PadicHodge.GeometricComparison.WittAlgebra
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.IntegralFirstThreeSections
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.WittFrame
 
 /-! # Affine Frame -/
 

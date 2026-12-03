@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedZeroLayerDetectorReturn
+import Combinatorics.Progressions.Estimates.AllocatedZeroLayerDetectorReturn
 
 namespace OAI
 

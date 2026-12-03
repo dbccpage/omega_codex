@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.UniformOuterRadial
-import measure_theory.falconer.radial.RadialCollisionWidths
+import MeasureTheory.Falconer.Radial.UniformOuterRadial
+import MeasureTheory.Falconer.Radial.RadialCollisionWidths
 
 namespace OAI
 

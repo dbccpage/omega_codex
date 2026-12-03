@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.AllFrequencyOuterSieve
-import number_theory.cubic_moment.estimates.PrimeDivisorMassBound
+import NumberTheory.CubicMoment.Estimates.AllFrequencyOuterSieve
+import NumberTheory.CubicMoment.Estimates.PrimeDivisorMassBound
 
 namespace OAI
 

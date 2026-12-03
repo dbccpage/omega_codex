@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.PublishedProgressionInputs
-import number_theory.ostmann.zero_density.RealZeroSum
-import number_theory.ostmann.zero_density.RealPrimeSeries
+import NumberTheory.Ostmann.ZeroDensity.PublishedProgressionInputs
+import NumberTheory.Ostmann.ZeroDensity.RealZeroSum
+import NumberTheory.Ostmann.ZeroDensity.RealPrimeSeries
 
 namespace OAI
 

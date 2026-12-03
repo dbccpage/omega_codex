@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantFrequencyCountBasic
-import number_theory.ostmann.arithmetic.HistorySmoothWeightScaleNumerics
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantFrequencyCountBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightScaleNumerics
 
 namespace OAI
 

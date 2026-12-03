@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageProgram
-import hierarchy.ProbeStagePrefixMemory
+import Hierarchy.ProbeStageProgram
+import Hierarchy.ProbeStagePrefixMemory
 
 namespace OAI
 /-! # Passing the actual inner rows to the next native subdivider -/

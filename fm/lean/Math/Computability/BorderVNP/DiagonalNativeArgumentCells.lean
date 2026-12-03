@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeArgumentRoster
-import computability.border_vnp.DiagonalNativeOwnedCellInputs
-import computability.border_vnp.DiagonalNativeSparseContinuation
-import computability.border_vnp.DiagonalNativeTypedContinuation
+import Computability.BorderVNP.DiagonalNativeArgumentRoster
+import Computability.BorderVNP.DiagonalNativeOwnedCellInputs
+import Computability.BorderVNP.DiagonalNativeSparseContinuation
+import Computability.BorderVNP.DiagonalNativeTypedContinuation
 
 /-! # Logical cells and compressed payloads on every true signed argument return -/
 

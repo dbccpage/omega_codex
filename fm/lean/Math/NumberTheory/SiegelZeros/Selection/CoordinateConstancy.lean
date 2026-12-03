@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.differentials.SelectedCotangent
-import number_theory.siegel_zeros.structure.CanonicalDivisorScalars
+import NumberTheory.SiegelZeros.Differentials.SelectedCotangent
+import NumberTheory.SiegelZeros.Structure.CanonicalDivisorScalars
 
 namespace OAI
 

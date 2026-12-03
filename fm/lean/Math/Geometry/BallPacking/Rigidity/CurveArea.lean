@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.rigidity.PlanarResidueCutoff
+import Geometry.BallPacking.Rigidity.PlanarResidueCutoff
 
 namespace OAI
 

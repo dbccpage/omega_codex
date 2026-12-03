@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.ProtocolRAMPruneFlag
 
 namespace OAI
 /-! # Comparing a shared transpose proposal with actual generated RAM words -/

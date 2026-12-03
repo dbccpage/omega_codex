@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CartierExtraction
+import AlgebraicGeometry.Seshadri.Cohomology.CartierExtraction
 
 namespace OAI
 

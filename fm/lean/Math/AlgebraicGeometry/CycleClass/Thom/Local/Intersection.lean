@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor.RegularSequence
-import algebraic_geometry.cycle_class.thom.SupportStalkModule
+import AlgebraicGeometry.CycleClass.Thom.Tor.RegularSequence
+import AlgebraicGeometry.CycleClass.Thom.SupportStalkModule
 
 /-! # Intersection -/
 

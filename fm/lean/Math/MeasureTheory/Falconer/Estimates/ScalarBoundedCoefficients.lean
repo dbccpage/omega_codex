@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarBoundedProjection
-import measure_theory.falconer.estimates.ScalarDivideBudget
+import MeasureTheory.Falconer.Geometry.ScalarBoundedProjection
+import MeasureTheory.Falconer.Estimates.ScalarDivideBudget
 
 namespace OAI
 

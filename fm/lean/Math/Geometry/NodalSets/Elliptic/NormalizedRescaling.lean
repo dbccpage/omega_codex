@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RescaledCoordinates
-import geometry.nodal_sets.elliptic.RescaledSeedBounds
+import Geometry.NodalSets.Elliptic.RescaledCoordinates
+import Geometry.NodalSets.Elliptic.RescaledSeedBounds
 
 namespace OAI
 

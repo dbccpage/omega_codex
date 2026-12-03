@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HeaderProgram
-import computability.multitape_weak_eth.InitialBoundary
-import computability.multitape_weak_eth.NativeScale
+import Computability.MultitapeWeakETH.HeaderProgram
+import Computability.MultitapeWeakETH.InitialBoundary
+import Computability.MultitapeWeakETH.NativeScale
 
 /-! # Physical initialization of the formula scheduler on a binary address -/
 

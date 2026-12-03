@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedUniformComparison
+import Analysis.Pureness.Completion.CompletedUniformComparison
 
 namespace OAI
 noncomputable section

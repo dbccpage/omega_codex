@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.LefschetzBracketRotation
-import analysis.hodge_theory.decomposition.ExteriorConstantBracket
+import Analysis.HodgeTheory.Decomposition.LefschetzBracketRotation
+import Analysis.HodgeTheory.Decomposition.ExteriorConstantBracket
 
 /-! # Rotation Bracket Composition -/
 

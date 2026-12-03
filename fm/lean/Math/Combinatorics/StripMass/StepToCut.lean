@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.CutStateSound
+import Combinatorics.StripMass.CutStateSound
 
 namespace OAI
 

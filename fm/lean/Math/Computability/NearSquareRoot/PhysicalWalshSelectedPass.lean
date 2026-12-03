@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshPositionPass
-import computability.near_square_root.PhysicalWalshGatherFinite
-import computability.near_square_root.PhysicalWalshGatherAccuracy
-import computability.near_square_root.PhysicalWalshGatherMask
+import Computability.NearSquareRoot.PhysicalWalshPositionPass
+import Computability.NearSquareRoot.PhysicalWalshGatherFinite
+import Computability.NearSquareRoot.PhysicalWalshGatherAccuracy
+import Computability.NearSquareRoot.PhysicalWalshGatherMask
 
 /-! # The selected Walsh pass on original ordered records
 

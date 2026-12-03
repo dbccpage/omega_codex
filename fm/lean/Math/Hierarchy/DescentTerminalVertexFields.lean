@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalFieldCoordinates
-import hierarchy.DescentTerminalSiteShelves
-import hierarchy.DescentTerminalVertexWord
-import hierarchy.ProtocolRAMPortRanks
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.DescentTerminalFieldCoordinates
+import Hierarchy.DescentTerminalSiteShelves
+import Hierarchy.DescentTerminalVertexWord
+import Hierarchy.ProtocolRAMPortRanks
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # The terminal shared table accepts the separately emitted little-endian fields -/

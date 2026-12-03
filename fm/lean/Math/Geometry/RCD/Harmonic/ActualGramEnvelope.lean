@@ -1,10 +1,10 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.harmonic.GramSourceEstimate
-import geometry.rcd.harmonic.HarmonicEndpointBound
-import geometry.rcd.harmonic.HarmonicCurvatureBounds
-import geometry.rcd.sobolev.HarmonicCutoffErrorIntegral
-import geometry.rcd.metric.LongTimeMassSum
-import geometry.rcd.sobolev.DyadicScalarBackground
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Harmonic.GramSourceEstimate
+import Geometry.RCD.Harmonic.HarmonicEndpointBound
+import Geometry.RCD.Harmonic.HarmonicCurvatureBounds
+import Geometry.RCD.Sobolev.HarmonicCutoffErrorIntegral
+import Geometry.RCD.Metric.LongTimeMassSum
+import Geometry.RCD.Sobolev.DyadicScalarBackground
 
 namespace OAI
 

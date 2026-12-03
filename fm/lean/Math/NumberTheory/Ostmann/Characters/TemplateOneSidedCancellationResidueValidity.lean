@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyBudgetBasic
-import number_theory.ostmann.characters.TemplateOneSidedCancellationFrequencySupport
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationFrequencySupport
 
 namespace OAI
 

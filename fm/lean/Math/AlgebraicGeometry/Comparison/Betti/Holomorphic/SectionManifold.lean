@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.CoefficientMem
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoefficientMem
 import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-! # Section Manifold -/

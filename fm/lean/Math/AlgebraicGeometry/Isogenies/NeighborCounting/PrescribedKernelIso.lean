@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FrobeniusKernelBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusKernelBaseChange
 
 /-! # Prescribed Kernel Iso -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.FieldFinite
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicGaussianCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FieldFinite
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicGaussianCoordinates
 
 /-! # Intrinsic Reference -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.PointData
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.LevelParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.PointData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.LevelParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Families
 
 /-! # Level Parameters -/
 

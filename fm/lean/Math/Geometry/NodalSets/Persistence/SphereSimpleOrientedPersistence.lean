@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SpherePositiveNormalization
-import geometry.nodal_sets.persistence.SphereSimpleUniformPersistence
-import geometry.nodal_sets.spectral.SphereOrthogonalEigenfunction
+import Geometry.NodalSets.Charts.SpherePositiveNormalization
+import Geometry.NodalSets.Persistence.SphereSimpleUniformPersistence
+import Geometry.NodalSets.Spectral.SphereOrthogonalEigenfunction
 
 namespace OAI
 

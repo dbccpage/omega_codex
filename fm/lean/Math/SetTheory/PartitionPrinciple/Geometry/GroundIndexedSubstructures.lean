@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.IndexedSubstructureCodes
+import SetTheory.PartitionPrinciple.Definability.IndexedSubstructureCodes
 
 namespace OAI
 

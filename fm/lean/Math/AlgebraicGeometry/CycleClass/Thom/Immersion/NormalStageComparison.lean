@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.LocalSupportEquality
-import algebraic_geometry.cycle_class.thom.immersion.CompactStageRestriction
-import algebraic_geometry.cycle_class.thom.immersion.RegularNormalComparison
-import algebraic_geometry.hodge_conjecture.degree_two.OpenExtensionComposition
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.LocalSupportEquality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.CompactStageRestriction
+import AlgebraicGeometry.CycleClass.Thom.Immersion.RegularNormalComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenExtensionComposition
 
 /-! # Normal Stage Comparison -/
 

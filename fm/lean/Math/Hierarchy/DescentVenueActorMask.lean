@@ -1,6 +1,6 @@
-import hierarchy.DescentStageVenueBookLayout
-import hierarchy.DescentPackedColumnSum
-import hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentStageVenueBookLayout
+import Hierarchy.DescentPackedColumnSum
+import Hierarchy.DescentPackedMatchPrepareIssued
 
 namespace OAI
 /-! # Publishing the next matcher actor word from the actual bit on each block -/

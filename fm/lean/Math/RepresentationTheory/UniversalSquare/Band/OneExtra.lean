@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.PairSwap
-import representation_theory.universal_square.specht.ShortColumns
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.PairSwap
+import RepresentationTheory.UniversalSquare.Specht.ShortColumns
 
 namespace OAI
 

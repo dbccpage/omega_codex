@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTriangleFar
+import NumberTheory.TwoPoint.Halasz.HalaszTriangleFar
 
 namespace OAI
 

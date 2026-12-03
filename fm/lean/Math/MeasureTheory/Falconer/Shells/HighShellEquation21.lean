@@ -1,8 +1,8 @@
-import measure_theory.falconer.shells.HighShellParentEnergy
-import measure_theory.falconer.shells.HighShellProfileMass
-import measure_theory.falconer.shells.HighShellMeasurable
-import measure_theory.falconer.shells.HighShellErrorPower
-import measure_theory.falconer.shells.ShellApproximationError
+import MeasureTheory.Falconer.Shells.HighShellParentEnergy
+import MeasureTheory.Falconer.Shells.HighShellProfileMass
+import MeasureTheory.Falconer.Shells.HighShellMeasurable
+import MeasureTheory.Falconer.Shells.HighShellErrorPower
+import MeasureTheory.Falconer.Shells.ShellApproximationError
 
 namespace OAI
 

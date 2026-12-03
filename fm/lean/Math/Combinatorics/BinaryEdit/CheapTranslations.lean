@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.Model
+import Combinatorics.BinaryEdit.Model
 import Mathlib.Data.List.Range
 import Mathlib.Data.List.Count
 import Lean.Elab.Tactic.Omega

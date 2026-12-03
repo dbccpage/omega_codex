@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ChartLift
-import algebraic_geometry.resolution.blowups.PolynomialControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.ChartLift
+import AlgebraicGeometry.Resolution.Blowups.PolynomialControlledTransform
 
 /-! # Polynomial Blowup Chart -/
 

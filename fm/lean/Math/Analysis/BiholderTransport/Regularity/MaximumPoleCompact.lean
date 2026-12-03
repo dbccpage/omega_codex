@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearCompact
-import analysis.biholder_transport.convexity.MaximumJensenFamily
+import Analysis.BiholderTransport.LinearAlgebra.BilinearCompact
+import Analysis.BiholderTransport.Convexity.MaximumJensenFamily
 
 namespace OAI
 

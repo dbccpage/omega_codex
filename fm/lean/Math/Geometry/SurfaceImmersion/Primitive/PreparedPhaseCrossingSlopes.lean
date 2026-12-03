@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.GenericPhaseCrossing
-import geometry.surface_immersion.primitive.FiniteBoundaryCrossingSets
-import geometry.surface_immersion.atlas.PhaseCurvePairGeometry
+import Geometry.SurfaceImmersion.Primitive.GenericPhaseCrossing
+import Geometry.SurfaceImmersion.Primitive.FiniteBoundaryCrossingSets
+import Geometry.SurfaceImmersion.Atlas.PhaseCurvePairGeometry
 
 namespace OAI
 

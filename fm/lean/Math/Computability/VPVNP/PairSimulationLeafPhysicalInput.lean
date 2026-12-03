@@ -1,8 +1,8 @@
-import computability.vpvnp.PairSimulationLeafHandler
-import computability.vpvnp.PairSimulationLeafAddress
-import computability.vpvnp.PairSimulationLeafArguments
-import computability.vpvnp.PairSimulationLeafIncidentLoad
-import computability.vpvnp.PairPendingArguments
+import Computability.VPVNP.PairSimulationLeafHandler
+import Computability.VPVNP.PairSimulationLeafAddress
+import Computability.VPVNP.PairSimulationLeafArguments
+import Computability.VPVNP.PairSimulationLeafIncidentLoad
+import Computability.VPVNP.PairPendingArguments
 
 /-!
 # Reading a cursor leaf from the physical DFS arguments

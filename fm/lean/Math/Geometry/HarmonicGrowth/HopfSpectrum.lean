@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.StreamData
-import geometry.harmonic_growth.Counting
+import Geometry.HarmonicGrowth.StreamData
+import Geometry.HarmonicGrowth.Counting
 
 namespace OAI
 

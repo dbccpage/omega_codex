@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryRepresentativeKernel
-import combinatorics.edit_approximation.geometry.PrefixBitEnvelope
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeKernel
+import Combinatorics.EditApproximation.Geometry.PrefixBitEnvelope
 
 namespace OAI
 

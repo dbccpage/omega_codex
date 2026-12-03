@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.BinarySmallUnion
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallUnion
 import Mathlib.Algebra.Homology.ShortComplex.SnakeLemma
 
 /-! # Homology With Supports -/

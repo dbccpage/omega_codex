@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementPlainPrimeReference
-import number_theory.ostmann.arithmetic.HistorySelectedGiantDensityMass
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementPlainPrimeReference
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedGiantDensityMass
 
 namespace OAI
 

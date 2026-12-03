@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.finite_factor.crossed_product.VacuumFunctional
+import Analysis.FiniteFactor.CrossedProduct.VacuumFunctional
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.NonnegativeDifference
+import NumberTheory.Ostmann.Tree.NonnegativeDifference
 
 namespace OAI
 

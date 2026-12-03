@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.GaussianCoefficient
-import probability.log_concave.numerics.Remainder
+import Probability.LogConcave.Analysis.GaussianCoefficient
+import Probability.LogConcave.Numerics.Remainder
 
 namespace OAI
 

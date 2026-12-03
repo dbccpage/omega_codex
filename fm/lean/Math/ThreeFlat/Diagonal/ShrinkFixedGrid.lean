@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkPortKernel
-import three_flat.diagonal.FixedMotifTile
+import ThreeFlat.Diagonal.ShrinkPortKernel
+import ThreeFlat.Diagonal.FixedMotifTile
 
 namespace OAI
 /-! # The fixed finite selection table for the six-party shrinking step -/

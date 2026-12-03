@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.GeneratingKernel
+import Analysis.BiholderTransport.Regularity.GeneratingKernel
 
 namespace OAI
 

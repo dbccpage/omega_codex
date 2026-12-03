@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.CirclePositiveArcs
-import algebraic_topology.cohomology.singular.ChainDual
-import algebraic_topology.duality.poincare.ConnectingRepresentatives
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.CirclePositiveArcs
+import AlgebraicTopology.Cohomology.Singular.ChainDual
+import AlgebraicTopology.Duality.Poincare.ConnectingRepresentatives
 
 /-! # Circle Arc Winding -/
 

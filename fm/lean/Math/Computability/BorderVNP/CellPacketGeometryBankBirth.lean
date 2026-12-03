@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryBankPlaced
-import computability.border_vnp.PackedInheritedPaidEmit
-import computability.border_vnp.PackedBankRoundSites
+import Computability.BorderVNP.CellPacketGeometryBankPlaced
+import Computability.BorderVNP.PackedInheritedPaidEmit
+import Computability.BorderVNP.PackedBankRoundSites
 
 /-! # The common geometry templates of the installed crossing sites -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderBarrierMass
-import geometry.rcd.harmonic.FirstOrderGramDefectLimit
+import Geometry.RCD.Harmonic.FirstOrderBarrierMass
+import Geometry.RCD.Harmonic.FirstOrderGramDefectLimit
 
 namespace OAI
 

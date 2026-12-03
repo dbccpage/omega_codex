@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FiniteAnalyticRounding
-import analysis.circle_domains.reflection.CompactDiffeomorphismBeltrami
+import Analysis.CircleDomains.Selection.FiniteAnalyticRounding
+import Analysis.CircleDomains.Reflection.CompactDiffeomorphismBeltrami
 
 namespace OAI
 

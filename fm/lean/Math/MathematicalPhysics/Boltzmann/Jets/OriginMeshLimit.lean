@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.BoundedMeshStep
-import mathematical_physics.boltzmann.branching.RestrictedCone
-import mathematical_physics.boltzmann.collision.TransverseStripeWeak
-import mathematical_physics.boltzmann.compactness.FiniteThermalLimit
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.BoundedMeshStep
+import MathematicalPhysics.Boltzmann.Branching.RestrictedCone
+import MathematicalPhysics.Boltzmann.Collision.TransverseStripeWeak
+import MathematicalPhysics.Boltzmann.Compactness.FiniteThermalLimit
 
 namespace OAI
 

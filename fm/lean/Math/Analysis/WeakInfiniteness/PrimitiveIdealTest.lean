@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CyclicOrbit
-import analysis.weak_infiniteness.IdealSeparation
-import analysis.weak_infiniteness.TensorFoundations
+import Analysis.WeakInfiniteness.CyclicOrbit
+import Analysis.WeakInfiniteness.IdealSeparation
+import Analysis.WeakInfiniteness.TensorFoundations
 
 namespace OAI
 

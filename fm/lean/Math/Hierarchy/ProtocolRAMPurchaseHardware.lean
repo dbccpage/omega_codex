@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPurchaseNative
-import hierarchy.ProbeStageProgramSize
-import hierarchy.ProbeStageCheap
-import hierarchy.ProtocolRAMMarkCost
+import Hierarchy.ProtocolRAMPurchaseNative
+import Hierarchy.ProbeStageProgramSize
+import Hierarchy.ProbeStageCheap
+import Hierarchy.ProtocolRAMMarkCost
 
 namespace OAI
 /-! # Instruction, register, and public-slot bounds for the complete purchase processor -/

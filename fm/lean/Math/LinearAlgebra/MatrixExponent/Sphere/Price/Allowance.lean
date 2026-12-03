@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.sphere.general.Weight
-import linear_algebra.matrix_exponent.sphere.proof.Accept
-import linear_algebra.matrix_exponent.sphere.geometry.Decoding
-import linear_algebra.matrix_exponent.sphere.general.Scales
-import linear_algebra.matrix_exponent.sphere.waves.Scenario
-import linear_algebra.matrix_exponent.assembly.prepare.Status
+import LinearAlgebra.MatrixExponent.Sphere.General.Weight
+import LinearAlgebra.MatrixExponent.Sphere.Proof.Accept
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
+import LinearAlgebra.MatrixExponent.Sphere.General.Scales
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
 
 /-! # Per-cell credit certificates for every term of the expansion -/
 

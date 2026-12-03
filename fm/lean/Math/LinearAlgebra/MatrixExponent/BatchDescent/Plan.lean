@@ -1,9 +1,9 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Nat.Log
-import linear_algebra.matrix_exponent.batch_descent.Pieces
+import LinearAlgebra.MatrixExponent.BatchDescent.Pieces
 import Mathlib.Algebra.BigOperators.Fin
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
 
 section
 /-!

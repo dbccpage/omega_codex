@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodePacketInputs
-import algorithms.subexponential_sat.SubexpMainLayoutSemantics
-import algorithms.subexponential_sat.SubexpMainMomentReadback
-import algorithms.subexponential_sat.SubexpMainPhysicalLayoutRows
-import algorithms.subexponential_sat.SubexpMainPhysicalTables
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodePacketInputs
+import Algorithms.SubexponentialSAT.SubexpMainLayoutSemantics
+import Algorithms.SubexponentialSAT.SubexpMainMomentReadback
+import Algorithms.SubexponentialSAT.SubexpMainPhysicalLayoutRows
+import Algorithms.SubexponentialSAT.SubexpMainPhysicalTables
 
 namespace OAI.Algorithms
 

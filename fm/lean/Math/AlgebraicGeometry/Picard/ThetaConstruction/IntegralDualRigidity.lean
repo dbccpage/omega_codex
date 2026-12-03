@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualTranslation
-import representation_theory.theta.geometric.HermitianTranslationCharacter
-import representation_theory.theta.geometric.intrinsic.IsoGauge
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualTranslation
+import RepresentationTheory.Theta.Geometric.HermitianTranslationCharacter
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoGauge
 
 /-! # Integral Dual Rigidity -/
 

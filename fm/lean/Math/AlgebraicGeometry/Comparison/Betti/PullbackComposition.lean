@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.analytification.ConstantSquare
+import AlgebraicGeometry.Comparison.Betti.Analytification.ConstantSquare
 
 /-! # Pullback Composition -/
 

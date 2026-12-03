@@ -1,8 +1,8 @@
-import hierarchy.DescentTrunkNodeOrder
-import hierarchy.DescentBundleReentry
-import hierarchy.DescentDenseHostTape
-import hierarchy.DescentBatchedNodeOrder
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentTrunkNodeOrder
+import Hierarchy.DescentBundleReentry
+import Hierarchy.DescentDenseHostTape
+import Hierarchy.DescentBatchedNodeOrder
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Dense public birth rows on the actual ordered and lane-batched reset -/

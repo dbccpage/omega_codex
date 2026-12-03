@@ -1,4 +1,4 @@
-import analysis.o_infinity.ZeroUnitBuffer
+import Analysis.OInfinity.ZeroUnitBuffer
 
 namespace OAI
 

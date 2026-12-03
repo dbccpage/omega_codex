@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PresheafEdgeHomologyCoordinates
-import number_theory.padic_hodge.geometric_comparison.RefinedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PresheafEdgeHomologyCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.RefinedGlobal
 
 /-! # Morphism Presheaf Coordinates -/
 

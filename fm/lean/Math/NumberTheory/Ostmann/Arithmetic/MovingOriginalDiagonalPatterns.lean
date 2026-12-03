@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingOriginalDiagonalMean
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalDiagonalMean
 
 namespace OAI
 

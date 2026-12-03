@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ExternalTileSlotSupportRealization
-import set_theory.partition_principle.definability.GroundDepthSlotCodes
+import SetTheory.PartitionPrinciple.Definability.ExternalTileSlotSupportRealization
+import SetTheory.PartitionPrinciple.Definability.GroundDepthSlotCodes
 
 namespace OAI
 

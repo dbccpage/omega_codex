@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorNumericHeads
-import hierarchy.DescentPackedActorHeads
-import hierarchy.DescentHaloPackedRebase
-import hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentDonorNumericHeads
+import Hierarchy.DescentPackedActorHeads
+import Hierarchy.DescentHaloPackedRebase
+import Hierarchy.DescentHaloPackedGather
 
 namespace OAI
 /-! # Rebase the two relative words printed by the actual previous-stage actor lookup -/

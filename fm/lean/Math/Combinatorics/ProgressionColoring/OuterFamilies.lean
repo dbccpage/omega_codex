@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.FairOuterColoring
-import combinatorics.progression_coloring.OuterIncidence
+import Combinatorics.ProgressionColoring.FairOuterColoring
+import Combinatorics.ProgressionColoring.OuterIncidence
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

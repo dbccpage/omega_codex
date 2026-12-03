@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.BoundedFormCross
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedStateCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.BoundedFormCross
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedStateCoordinates
 
 namespace OAI
 

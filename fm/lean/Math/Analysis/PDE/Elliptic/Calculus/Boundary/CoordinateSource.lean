@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.calculus.boundary.UniformSource
-import analysis.pde.schauder.calculus.interior.MooreEquation
+import Analysis.PDE.Elliptic.Calculus.Boundary.UniformSource
+import Analysis.PDE.Schauder.Calculus.Interior.MooreEquation
 
 /-! Simultaneously controlled forcing in all flat coordinate directions,
 including the normal direction required by the normal-jet recovery. -/

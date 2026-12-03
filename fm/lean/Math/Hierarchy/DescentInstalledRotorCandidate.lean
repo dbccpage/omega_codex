@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorOperandTicket
-import hierarchy.DescentInstalledRotorHeader
+import Hierarchy.DescentRotorOperandTicket
+import Hierarchy.DescentInstalledRotorHeader
 
 namespace OAI
 /-! # A local rotor operand selects the actual installed receiver row -/

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowLaplaceRepresentation
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaplaceRepresentation
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

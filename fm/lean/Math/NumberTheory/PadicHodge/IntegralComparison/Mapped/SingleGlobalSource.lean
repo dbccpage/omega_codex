@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered.SingleGlobalSource
-import number_theory.padic_hodge.integral_comparison.functor.MappedSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.SingleGlobalSource
+import NumberTheory.PadicHodge.IntegralComparison.Functor.MappedSingleCoordinates
 
 /-! # Single Global Source -/
 

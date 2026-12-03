@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSpanDispatch
+import Hierarchy.DescentResetSpanDispatch
 
 namespace OAI
 /-! # The three recorded range columns on the original physical node classes -/

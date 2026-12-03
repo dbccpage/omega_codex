@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.WeilCharacterDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationKernelSheafComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.RelativePairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.WeilCharacterDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationKernelSheafComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.RelativePairing
 
 /-! # Weil Character -/
 

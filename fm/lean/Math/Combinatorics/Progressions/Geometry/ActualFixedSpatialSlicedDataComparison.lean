@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ActualFixedSpatialSlicedCRTIdentification
-import combinatorics.progressions.probability.ActualFixedSpatialSlicedDensityIdentification
+import Combinatorics.Progressions.Lattices.ActualFixedSpatialSlicedCRTIdentification
+import Combinatorics.Progressions.Probability.ActualFixedSpatialSlicedDensityIdentification
 
 namespace OAI
 

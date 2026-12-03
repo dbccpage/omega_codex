@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ZeroHomologyScalarExtension
+import RingTheory.Multiplicity.ZeroHomologyScalarExtension
 
 namespace OAI
 

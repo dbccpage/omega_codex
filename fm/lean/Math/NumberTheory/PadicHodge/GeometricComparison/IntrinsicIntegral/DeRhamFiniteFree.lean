@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.IntrinsicFormCohomology
-import number_theory.padic_hodge.geometric_comparison.LowDegree
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.Saturation
+import NumberTheory.PadicHodge.GeometricComparison.Integral.IntrinsicFormCohomology
+import NumberTheory.PadicHodge.GeometricComparison.LowDegree
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.Saturation
 import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-! # De Rham Finite Free -/

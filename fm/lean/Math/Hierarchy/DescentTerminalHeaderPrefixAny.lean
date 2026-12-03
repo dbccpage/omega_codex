@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHeaderPrefixRAM
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentTerminalHeaderPrefixRAM
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # Defined memory and exact costs for the prefix scan on an arbitrary proposed header -/

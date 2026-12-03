@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.CycleLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.CycleLifting
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.Algebra.Module.Projective
 

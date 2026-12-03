@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.BlendedReparamTurns
-import geometry.surface_immersion.correction.SmoothPeriodicCalculus
+import Geometry.SurfaceImmersion.Primitive.BlendedReparamTurns
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCalculus
 
 namespace OAI
 

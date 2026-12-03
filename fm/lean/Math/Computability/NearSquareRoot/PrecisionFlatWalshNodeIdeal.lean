@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionFlatWalshKernel
-import computability.near_square_root.PhysicalWalshNode
-import computability.near_square_root.KernelPassFrequency
-import computability.near_square_root.ProductReindex
+import Computability.NearSquareRoot.PrecisionFlatWalshKernel
+import Computability.NearSquareRoot.PhysicalWalshNode
+import Computability.NearSquareRoot.KernelPassFrequency
+import Computability.NearSquareRoot.ProductReindex
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 /-! # Ideal action and Euclidean gain of a complete physical Walsh node

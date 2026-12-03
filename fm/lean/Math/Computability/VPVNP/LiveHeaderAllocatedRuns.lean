@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveHeaderAllocated
-import computability.vpvnp.LiveHeaderCutInput
-import computability.vpvnp.LiveHeaderBoundedRun
-import computability.vpvnp.LiveStageSegments
+import Computability.VPVNP.LiveHeaderAllocated
+import Computability.VPVNP.LiveHeaderCutInput
+import Computability.VPVNP.LiveHeaderBoundedRun
+import Computability.VPVNP.LiveStageSegments
 
 /-!
 # Fixed-capacity native live-cut scans

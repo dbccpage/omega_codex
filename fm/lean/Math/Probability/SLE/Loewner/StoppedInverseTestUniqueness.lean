@@ -1,5 +1,5 @@
-import probability.sle.loewner.StoppedInverseMeans
-import probability.sle.mass.RadonProcessAEUniqueness
+import Probability.SLE.Loewner.StoppedInverseMeans
+import Probability.SLE.Mass.RadonProcessAEUniqueness
 
 namespace OAI
 

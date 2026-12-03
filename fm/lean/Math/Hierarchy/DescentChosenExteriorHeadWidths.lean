@@ -1,6 +1,6 @@
-import hierarchy.DescentEarlyMatrixBudget
-import hierarchy.DescentExteriorTableBits
-import hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentEarlyMatrixBudget
+import Hierarchy.DescentExteriorTableBits
+import Hierarchy.DescentSeedTokenNumbers
 
 namespace OAI
 /-! # The exterior table and seed word at the selected first grain -/

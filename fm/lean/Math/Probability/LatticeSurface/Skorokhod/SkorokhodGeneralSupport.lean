@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.skorokhod.SkorokhodGlobalVariation
+import Probability.LatticeSurface.Skorokhod.SkorokhodGlobalVariation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorBlockCapacity
-import computability.vpvnp.CompressorRecordsShrinkBuild
-import computability.vpvnp.CompressorShrinkFieldCapacity
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorShrinkHeaderReads
+import Computability.VPVNP.CompressorBlockCapacity
+import Computability.VPVNP.CompressorRecordsShrinkBuild
+import Computability.VPVNP.CompressorShrinkFieldCapacity
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorShrinkHeaderReads
 
 /-! # Allocated tables for the AB, surviving-width and ordered-slot passes
 

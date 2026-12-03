@@ -1,4 +1,4 @@
-import analysis.factor_generation.MatrixSequence
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

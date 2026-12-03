@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.OrderSamplerMass
-import computability.quantum_factoring.LabelRecoveryCircuit
+import Computability.QuantumFactoring.OrderSamplerMass
+import Computability.QuantumFactoring.LabelRecoveryCircuit
 
 namespace OAI
 

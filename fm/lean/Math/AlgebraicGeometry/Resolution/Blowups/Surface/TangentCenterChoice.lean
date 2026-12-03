@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.surface.TangentCenterOverlap
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentCenterOverlap
 
 /-! # Tangent Center Choice -/
 

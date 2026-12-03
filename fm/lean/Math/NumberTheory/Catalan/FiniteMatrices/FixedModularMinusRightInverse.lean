@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import number_theory.catalan.finite_matrices.FixedModularMinusProductRows40To41
+import NumberTheory.Catalan.FiniteMatrices.FixedModularMinusProductRows40To41
 
 namespace OAI
 

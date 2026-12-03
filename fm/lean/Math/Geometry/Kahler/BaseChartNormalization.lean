@@ -1,4 +1,4 @@
-import geometry.kahler.BaseChartUniform
+import Geometry.Kahler.BaseChartUniform
 
 namespace OAI
 

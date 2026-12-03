@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.ThreeComplex
-import number_theory.padic_hodge.geometric_comparison.module.TotalOneQuasiIso
-import algebraic_geometry.comparison.betti.TotalExists
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.ThreeComplex
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalOneQuasiIso
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-! # Mapped Total One -/

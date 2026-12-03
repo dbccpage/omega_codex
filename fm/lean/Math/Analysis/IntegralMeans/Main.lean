@@ -1,4 +1,4 @@
-import analysis.integral_means.DomainArea
+import Analysis.IntegralMeans.DomainArea
 
 namespace OAI
 

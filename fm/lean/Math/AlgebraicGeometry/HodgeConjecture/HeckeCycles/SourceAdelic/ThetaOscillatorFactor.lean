@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaBallAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaHalf
-import algebraic_geometry.hodge_conjecture.hecke_cycles.HalfFrameScalarComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaBallAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaHalf
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.HalfFrameScalarComparison
 
 /-! # Theta Oscillator Factor -/
 

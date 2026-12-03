@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.disjoint.BoundaryRefinement
-import algebraic_geometry.resolution.blowups.global_boundary.Labels
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.BoundaryRefinement
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Labels
 
 /-! # Refinement Neighborhood -/
 

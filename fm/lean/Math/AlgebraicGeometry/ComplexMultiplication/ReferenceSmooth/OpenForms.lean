@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.RealFormDifferential
-import algebraic_geometry.complex_multiplication.reference.CotangentRestriction
-import analysis.differential_forms.manifold.OpenDerivative
+import AlgebraicGeometry.ComplexMultiplication.Reference.RealFormDifferential
+import AlgebraicGeometry.ComplexMultiplication.Reference.CotangentRestriction
+import Analysis.DifferentialForms.Manifold.OpenDerivative
 
 /-! # Open Forms -/
 

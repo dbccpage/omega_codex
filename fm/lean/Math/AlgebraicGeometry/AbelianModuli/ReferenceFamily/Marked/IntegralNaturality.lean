@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.DivisionNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MarkedLatticeIso
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.DivisionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MarkedLatticeIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
 
 /-! # Integral Naturality -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.PolynomialFiber
-import algebraic_geometry.resolution.blowups.UnramifiedQuotientSection
-import algebraic_geometry.resolution.blowups.etale.ComparisonFiberProduct
+import AlgebraicGeometry.Resolution.Blowups.Etale.PolynomialFiber
+import AlgebraicGeometry.Resolution.Blowups.UnramifiedQuotientSection
+import AlgebraicGeometry.Resolution.Blowups.Etale.ComparisonFiberProduct
 
 /-! # Hypersurface Retraction -/
 

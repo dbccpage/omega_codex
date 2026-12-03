@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.InvariantAffineCoverIso
+import AlgebraicGeometry.PELModuli.IntegralModel.InvariantAffineCoverIso
 
 /-! # Relation Affine Cover Iso -/
 

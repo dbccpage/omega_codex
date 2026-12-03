@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.SmoothHypersurfaceBlowupIso
-import algebraic_geometry.resolution.blowups.global_coefficient.CoefficientTransform
-import algebraic_geometry.resolution.blowups.global_coefficient.ZeroCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothHypersurfaceBlowupIso
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.CoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ZeroCenter
 
 /-! # Nonzero Persistence -/
 

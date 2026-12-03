@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalArithmetic
-import combinatorics.ramsey.cycle_clique.construction.OptimalPathSystem
-import combinatorics.ramsey.cycle_clique.construction.PathSystemCounts
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalArithmetic
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.PathSystemCounts
 
 namespace OAI
 

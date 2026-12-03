@@ -1,4 +1,4 @@
-import analysis.free_entropy.HeatAnalysis
+import Analysis.FreeEntropy.HeatAnalysis
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ReesPresentation
-import algebraic_geometry.resolution.blowups.blowup.Cover
+import AlgebraicGeometry.Resolution.Blowups.ReesPresentation
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Cover
 
 /-! # Generated Blowup Cover -/
 

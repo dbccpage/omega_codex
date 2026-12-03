@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.AnnularHeatLipschitz
-import geometry.rcd.sobolev.LocalLipschitzAverages
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.AnnularHeatLipschitz
+import Geometry.RCD.Sobolev.LocalLipschitzAverages
 
 namespace OAI
 

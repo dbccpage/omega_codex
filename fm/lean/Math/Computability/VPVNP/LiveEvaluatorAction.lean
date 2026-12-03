@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorRAMCell
-import computability.vpvnp.LiveEvaluatorRAMDispatch
+import Computability.VPVNP.LiveEvaluatorRAMCell
+import Computability.VPVNP.LiveEvaluatorRAMDispatch
 
 /-!
 # Successful live evaluator instructions

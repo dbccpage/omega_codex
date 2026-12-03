@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.realization.FaceChoiceRealization
-import analysis.matrix_signing.complexity.PolynomialStencil
-import analysis.matrix_signing.complexity.PolynomialMemberFamily
-import analysis.matrix_signing.complexity.PolynomialCurvature
+import Analysis.MatrixSigning.Realization.FaceChoiceRealization
+import Analysis.MatrixSigning.Complexity.PolynomialStencil
+import Analysis.MatrixSigning.Complexity.PolynomialMemberFamily
+import Analysis.MatrixSigning.Complexity.PolynomialCurvature
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib.Data.Nat.Prime.Infinite
 import Mathlib.Order.Filter.AtTopBot.Basic
-import number_theory.catalan.arithmetic.OddPrimeCentralZetaContraction
-import number_theory.catalan.determinants.PalindromicExtractedMatrix
-import number_theory.catalan.determinants.PalindromicResidueDeterminant
-import number_theory.catalan.finite_matrices.FixedDeterminantsNonzero
-import number_theory.catalan.polynomial.Rationality
+import NumberTheory.Catalan.Arithmetic.OddPrimeCentralZetaContraction
+import NumberTheory.Catalan.Determinants.PalindromicExtractedMatrix
+import NumberTheory.Catalan.Determinants.PalindromicResidueDeterminant
+import NumberTheory.Catalan.FiniteMatrices.FixedDeterminantsNonzero
+import NumberTheory.Catalan.Polynomial.Rationality
 
 namespace OAI
 

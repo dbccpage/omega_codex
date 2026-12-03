@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.Walsh
+import Computability.MinUncut.PCP.Walsh
 
 namespace OAI
 

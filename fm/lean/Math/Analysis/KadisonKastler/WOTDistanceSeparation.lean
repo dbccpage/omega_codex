@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RealPartDualBound
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.RealPartDualBound
+import Analysis.FactorGeneration.OperatorLimits
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Topology.Algebra.Group.Pointwise
 

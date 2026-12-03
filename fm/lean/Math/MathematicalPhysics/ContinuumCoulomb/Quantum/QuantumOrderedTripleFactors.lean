@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedTriple
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedTriple
 
 namespace OAI
 

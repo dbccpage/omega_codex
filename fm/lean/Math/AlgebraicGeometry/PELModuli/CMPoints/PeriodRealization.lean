@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PeriodOnBall
-import algebraic_geometry.pel_moduli.cm_points.TypeTransport
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodOnBall
+import AlgebraicGeometry.PELModuli.CMPoints.TypeTransport
 
 /-! # Period Realization -/
 

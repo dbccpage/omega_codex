@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondActualWidth
+import NumberTheory.DirichletL.Moments.SecondActualWidth
 
 namespace OAI
 

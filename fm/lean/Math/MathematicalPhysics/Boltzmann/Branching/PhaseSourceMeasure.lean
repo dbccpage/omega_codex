@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
 
 namespace OAI
 

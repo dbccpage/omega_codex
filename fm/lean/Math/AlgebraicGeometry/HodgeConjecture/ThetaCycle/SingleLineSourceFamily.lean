@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineDescent
-import algebraic_geometry.hodge_conjecture.theta_cycle.SetupSurfaceFamily
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineDescent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SetupSurfaceFamily
 
 /-! # Single Line Source Family -/
 

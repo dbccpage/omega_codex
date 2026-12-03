@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBankReindex
-import computability.near_square_root.InterchangeROMBankCarve
+import Computability.NearSquareRoot.InterchangeROMBankReindex
+import Computability.NearSquareRoot.InterchangeROMBankCarve
 
 /-! # Composing bounded bank transformations on actual tree buffers -/
 

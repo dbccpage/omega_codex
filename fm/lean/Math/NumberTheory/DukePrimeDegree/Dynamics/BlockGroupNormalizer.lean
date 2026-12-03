@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BlockNormalizer
+import NumberTheory.DukePrimeDegree.Dynamics.BlockNormalizer
 
 namespace OAI
 

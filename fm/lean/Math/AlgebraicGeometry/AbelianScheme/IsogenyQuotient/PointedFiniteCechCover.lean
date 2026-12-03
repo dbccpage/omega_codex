@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CechEvaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CechEvaluation
 import Mathlib.Order.ULift
 
 /-! # Pointed Finite Cech Cover -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryLabels
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryLabels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryModel
 
 /-! # Ordinary Characters -/
 

@@ -1,5 +1,5 @@
-import analysis.jiang_su.central_sequences.NormUltrapowerEpsilonTest
-import analysis.jiang_su.central_sequences.NormUltrapowerPositive
+import Analysis.JiangSu.CentralSequences.NormUltrapowerEpsilonTest
+import Analysis.JiangSu.CentralSequences.NormUltrapowerPositive
 
 namespace OAI
 

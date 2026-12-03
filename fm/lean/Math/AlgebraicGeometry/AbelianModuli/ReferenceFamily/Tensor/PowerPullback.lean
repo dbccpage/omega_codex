@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.PowerSheafSplitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.TensorRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.PowerSheafSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.TensorRestriction
 
 /-! # Power Pullback -/
 

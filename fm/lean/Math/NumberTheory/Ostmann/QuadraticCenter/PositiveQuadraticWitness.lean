@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticInverseRanges
+import NumberTheory.Ostmann.Quadratic.QuadraticInverseRanges
 
 namespace OAI
 

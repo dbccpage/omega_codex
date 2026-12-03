@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.mixing.ShapeDimension
+import Probability.BinarySweep.Mixing.ShapeDimension
 
 namespace OAI
 

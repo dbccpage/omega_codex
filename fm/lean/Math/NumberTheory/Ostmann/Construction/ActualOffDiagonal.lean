@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OffDiagonalSumExchange
+import NumberTheory.Ostmann.Construction.OffDiagonalSumExchange
 
 namespace OAI
 

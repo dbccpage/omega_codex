@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.hardness.Constants
-import combinatorics.k_median.hardness.Coverage
-import combinatorics.k_median.hardness.Projection
-import combinatorics.k_median.hardness.Sampling
+import Combinatorics.KMedian.Hardness.Constants
+import Combinatorics.KMedian.Hardness.Coverage
+import Combinatorics.KMedian.Hardness.Projection
+import Combinatorics.KMedian.Hardness.Sampling
 
 namespace OAI
 

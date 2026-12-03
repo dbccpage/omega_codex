@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Thickening
 import Mathlib.RingTheory.Spectrum.Prime.Homeomorph
 
 /-! # Thickening Topology -/

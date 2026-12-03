@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.proper.TorLength
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
-import algebraic_geometry.cycle_class.thom.local.EulerIdeal
+import AlgebraicGeometry.CycleClass.Thom.Proper.TorLength
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Thom.Local.EulerIdeal
 
 /-! # Equation Isolation -/
 

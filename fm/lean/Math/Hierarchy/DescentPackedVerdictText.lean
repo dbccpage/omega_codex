@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedEpochFold
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedEpochFold
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! Names used by the score scans and final decision in the native epoch fold. -/

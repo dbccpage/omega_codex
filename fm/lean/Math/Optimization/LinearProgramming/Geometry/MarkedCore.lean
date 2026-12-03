@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.MarkedSegments
-import optimization.linear_programming.geometry.OracleUnique
+import Optimization.LinearProgramming.Geometry.MarkedSegments
+import Optimization.LinearProgramming.Geometry.OracleUnique
 
 /-! A previously proved ordinary-numeric segment may be marked without replaying its
 arithmetic proof. In an ambient program, temporarily replace every outside query by a halt;

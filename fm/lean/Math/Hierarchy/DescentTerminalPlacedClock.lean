@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedProgram
-import hierarchy.DescentTerminalMaskReady
+import Hierarchy.DescentTerminalPlacedProgram
+import Hierarchy.DescentTerminalMaskReady
 
 namespace OAI
 /-! # Complete fixed-clock terminal processor on every proposed input image -/

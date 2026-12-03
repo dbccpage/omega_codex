@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSettlementPage
-import hierarchy.ProbeFixedTerminalStock
-import hierarchy.ProbeFixedPaidDirectoryShapes
-import hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProbeFixedWideSettlementPage
+import Hierarchy.ProbeFixedTerminalStock
+import Hierarchy.ProbeFixedPaidDirectoryShapes
+import Hierarchy.ProtocolRAMCalendarPaidSlices
 
 namespace OAI
 /-! # Chronological paid-width transaction lists for the original signed chart -/

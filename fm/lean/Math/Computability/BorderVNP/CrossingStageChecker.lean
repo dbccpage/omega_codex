@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFactorChecker
-import computability.border_vnp.CrossingFactorBudget
-import computability.border_vnp.CrossingKernelFrame
+import Computability.BorderVNP.CrossingFactorChecker
+import Computability.BorderVNP.CrossingFactorBudget
+import Computability.BorderVNP.CrossingKernelFrame
 
 /-!
 # Actual signed verifiers for every iterated crossing stage

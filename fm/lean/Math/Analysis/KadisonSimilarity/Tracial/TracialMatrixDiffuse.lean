@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialFactorComparison
-import analysis.kadison_similarity.tracial.SmallTraceFrames
+import Analysis.KadisonSimilarity.Tracial.TracialFactorComparison
+import Analysis.KadisonSimilarity.Tracial.SmallTraceFrames
 
 namespace OAI
 

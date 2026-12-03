@@ -1,4 +1,4 @@
-import geometry.nikodym.MetricMaximal
+import Geometry.Nikodym.MetricMaximal
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

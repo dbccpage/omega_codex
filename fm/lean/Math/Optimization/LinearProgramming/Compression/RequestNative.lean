@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestRows
-import optimization.linear_programming.compression.CommitProgram
-import optimization.linear_programming.lattice.ShortSelector
+import Optimization.LinearProgramming.Compression.RequestRows
+import Optimization.LinearProgramming.Compression.CommitProgram
+import Optimization.LinearProgramming.Lattice.ShortSelector
 
 /-! Two applications of the verified rational LLL implementation: one for the bounded
 rounding of the requested proxies and one for the basis of their rational graph. -/

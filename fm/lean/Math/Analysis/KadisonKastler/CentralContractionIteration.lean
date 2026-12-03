@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixCentralResidual
+import Analysis.KadisonKastler.MatrixCentralResidual
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

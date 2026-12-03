@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.PaddingDivisorEncoding
-import number_theory.two_point.bounds.PositiveWordProbability
-import number_theory.two_point.bounds.CommonResidueLift
-import number_theory.two_point.bounds.SieveModel
+import NumberTheory.TwoPoint.Bounds.PaddingDivisorEncoding
+import NumberTheory.TwoPoint.Bounds.PositiveWordProbability
+import NumberTheory.TwoPoint.Bounds.CommonResidueLift
+import NumberTheory.TwoPoint.Bounds.SieveModel
 
 namespace OAI
 

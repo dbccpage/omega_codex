@@ -1,6 +1,6 @@
-import algebraic_topology.kunneth.SimplexFormExtension
-import algebraic_topology.kunneth.SimplexFormMaps
-import algebraic_topology.de_rham.comparison.CubePullbackLocality
+import AlgebraicTopology.Kunneth.SimplexFormExtension
+import AlgebraicTopology.Kunneth.SimplexFormMaps
+import AlgebraicTopology.DeRham.Comparison.CubePullbackLocality
 
 /-! # Simplex Form Pullback -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DiffuseHalving
-import analysis.commutator.MatrixUnits
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.DiffuseHalving
+import Analysis.Commutator.MatrixUnits
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

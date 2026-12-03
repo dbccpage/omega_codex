@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedCellGroupWork
-import combinatorics.edit_approximation.binary.BinarySampledGroupPolynomial
-import combinatorics.edit_approximation.geometry.PreparedBandPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryPreparedCellGroupWork
+import Combinatorics.EditApproximation.Binary.BinarySampledGroupPolynomial
+import Combinatorics.EditApproximation.Geometry.PreparedBandPolynomial
 
 namespace OAI
 

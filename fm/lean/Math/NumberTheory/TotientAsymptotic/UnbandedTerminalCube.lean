@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.UnbandedCube
-import number_theory.totient_asymptotic.PrefixTerminalVolume
-import number_theory.totient_asymptotic.SimplexTerminalCap
+import NumberTheory.TotientAsymptotic.UnbandedCube
+import NumberTheory.TotientAsymptotic.PrefixTerminalVolume
+import NumberTheory.TotientAsymptotic.SimplexTerminalCap
 
 namespace OAI
 

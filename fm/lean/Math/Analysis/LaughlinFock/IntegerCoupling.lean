@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.RationalCoupling
+import Analysis.LaughlinFock.RationalCoupling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredReceiverWidth
-import hierarchy.DescentPaidPitchCalendar
+import Hierarchy.DescentRegisteredReceiverWidth
+import Hierarchy.DescentPaidPitchCalendar
 
 namespace OAI
 /-! The pitch calendar pays for every reset receiver on the registered chronology. -/

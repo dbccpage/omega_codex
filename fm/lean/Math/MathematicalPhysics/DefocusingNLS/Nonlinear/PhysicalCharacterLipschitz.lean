@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalCharacter
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalCharacter
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

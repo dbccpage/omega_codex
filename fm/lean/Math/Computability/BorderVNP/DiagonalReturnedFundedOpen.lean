@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReturnedFundedGeometry
+import Computability.BorderVNP.DiagonalReturnedFundedGeometry
 
 /-! # Actual opening addresses and bounds of the funded report dispatch -/
 

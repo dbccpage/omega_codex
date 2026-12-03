@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellLocalization
-import mathematical_physics.continuum_coulomb.one_particle.PlanarTranslatedGap
-import mathematical_physics.continuum_coulomb.one_particle.PlanarCutoffTail
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellLocalization
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarTranslatedGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarCutoffTail
 
 namespace OAI
 

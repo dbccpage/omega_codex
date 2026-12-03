@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.quotient.RingFlatness
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameForms
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.RingFlatness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameForms
 
 /-! # Frame Flatness -/
 

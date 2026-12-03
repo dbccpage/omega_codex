@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingFiberTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
-import representation_theory.theta.geometric.TateComparison
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingFiberTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
+import RepresentationTheory.Theta.Geometric.TateComparison
 
 /-! # Concrete Shift Fiber -/
 

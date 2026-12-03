@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.Divergence
-import geometry.nodal_sets.elliptic.IntrinsicSeedPatch
+import Geometry.NodalSets.Elliptic.Divergence
+import Geometry.NodalSets.Elliptic.IntrinsicSeedPatch
 
 namespace OAI
 

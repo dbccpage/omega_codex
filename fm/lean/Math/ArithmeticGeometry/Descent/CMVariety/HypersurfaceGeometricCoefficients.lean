@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.GeometricAffineCoefficients
-import arithmetic_geometry.models.spreading_out.HypersurfaceChartBaseChange
-import arithmetic_geometry.descent.cm_variety.HypersurfaceSpread
-import arithmetic_geometry.models.spreading_out.HypersurfaceCoefficients
+import ArithmeticGeometry.Descent.CMVariety.GeometricAffineCoefficients
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceChartBaseChange
+import ArithmeticGeometry.Descent.CMVariety.HypersurfaceSpread
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceCoefficients
 
 /-! # Hypersurface Geometric Coefficients -/
 

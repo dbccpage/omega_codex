@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.BoundaryCollarLift
-import analysis.circle_domains.topology.MeanIndexCircle
-import analysis.circle_domains.topology.CircleFormBoundary
-import analysis.circle_domains.topology.ReparametrizedBoundaryLowerBound
+import Analysis.CircleDomains.Topology.BoundaryCollarLift
+import Analysis.CircleDomains.Topology.MeanIndexCircle
+import Analysis.CircleDomains.Topology.CircleFormBoundary
+import Analysis.CircleDomains.Topology.ReparametrizedBoundaryLowerBound
 
 namespace OAI
 

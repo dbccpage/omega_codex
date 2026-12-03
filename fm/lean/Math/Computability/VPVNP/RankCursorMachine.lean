@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorCheck
-import computability.vpvnp.RankQueryStackInterpretation
+import Computability.VPVNP.RankCursorCheck
+import Computability.VPVNP.RankQueryStackInterpretation
 
 /-! # Executing the outer rank scan
 

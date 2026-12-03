@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.compression.ComputedAffineKernel
-import combinatorics.k_median.geometry.SortedListEncoding
-import combinatorics.k_median.compression.IntegerKernelProgram
+import Combinatorics.KMedian.Compression.ComputedAffineKernel
+import Combinatorics.KMedian.Geometry.SortedListEncoding
+import Combinatorics.KMedian.Compression.IntegerKernelProgram
 
 namespace OAI
 

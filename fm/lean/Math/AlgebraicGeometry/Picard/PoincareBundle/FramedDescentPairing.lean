@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.FrameUnits
-import algebraic_geometry.picard.homomorphisms.FramedDescentScalars
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FrameUnits
+import AlgebraicGeometry.Picard.Homomorphisms.FramedDescentScalars
 
 /-! # Framed Descent Pairing -/
 

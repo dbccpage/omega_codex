@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NaturalIterationFormula
+import Computability.DegreeRigidity.OrdinalCodes.NaturalIterationFormula
 
 namespace OAI
 

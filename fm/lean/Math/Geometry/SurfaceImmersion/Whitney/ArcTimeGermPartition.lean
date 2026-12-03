@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.ArcTimeChartPartition
+import Geometry.SurfaceImmersion.Whitney.ArcTimeChartPartition
 
 namespace OAI
 

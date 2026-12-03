@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.InvolutionSpectralDecomposition
-import number_theory.arithmetic_groups.lattices.OrthogonalBracketAlgebra
+import NumberTheory.ArithmeticGroups.Lattices.InvolutionSpectralDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBracketAlgebra
 
 /-! # Derivation Spectral Decomposition -/
 

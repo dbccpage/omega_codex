@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.GaussianTwiceTerminal
+import Probability.JammingConcavity.GaussianTwiceTerminal
 
 namespace OAI
 

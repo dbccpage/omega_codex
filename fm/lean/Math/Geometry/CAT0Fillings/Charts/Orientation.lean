@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.charts.ChangeVariables
+import Geometry.CAT0Fillings.Charts.ChangeVariables
 
 namespace OAI
 

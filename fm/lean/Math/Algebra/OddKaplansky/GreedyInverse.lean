@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.GreedyRing
+import Algebra.OddKaplansky.GreedyRing
 
 namespace OAI
 

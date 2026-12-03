@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedStep
-import computability.border_vnp.ShortenAdaptiveFlatten
+import Computability.BorderVNP.DiagonalTaggedStep
+import Computability.BorderVNP.ShortenAdaptiveFlatten
 
 /-! # Tagged initial wire subdivision and the flat batch numbering between epochs -/
 

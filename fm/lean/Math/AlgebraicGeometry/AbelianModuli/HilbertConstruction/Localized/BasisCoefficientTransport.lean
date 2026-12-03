@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuotientCoefficientMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuotientCoefficientMap
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 import Mathlib.RingTheory.Localization.Module

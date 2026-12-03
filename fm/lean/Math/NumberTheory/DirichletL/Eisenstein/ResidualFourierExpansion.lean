@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.ScatteringResidues
-import number_theory.dirichlet_l.eisenstein.OppositeCusp
+import NumberTheory.DirichletL.Eisenstein.ScatteringResidues
+import NumberTheory.DirichletL.Eisenstein.OppositeCusp
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialProductCoefficients
-import group_theory.polycyclic_recognition.algebra.FiniteLogCoefficientBound
-import group_theory.polycyclic_recognition.algebra.UniversalLogarithmWordCoefficients
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProductCoefficients
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteLogCoefficientBound
+import GroupTheory.PolycyclicRecognition.Algebra.UniversalLogarithmWordCoefficients
 
 namespace OAI
 

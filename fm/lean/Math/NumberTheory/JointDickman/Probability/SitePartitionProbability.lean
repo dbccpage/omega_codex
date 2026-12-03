@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SitePartition
-import number_theory.joint_dickman.probability.CandidateThirdSiteProbability
+import NumberTheory.JointDickman.Probability.SitePartition
+import NumberTheory.JointDickman.Probability.CandidateThirdSiteProbability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.PriorityCellBudget
+import NumberTheory.DirichletL.Descent.PriorityCellBudget
 
 namespace OAI
 

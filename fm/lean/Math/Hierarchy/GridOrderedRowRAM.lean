@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.TraceTemplateProgram
-import three_flat.ram.PhysicalTraceRows
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.TraceTemplateProgram
+import ThreeFlat.RAM.PhysicalTraceRows
 
 namespace OAI
 /-! # A fixed native generator for copied X records and equality records

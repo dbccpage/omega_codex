@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.routing.uniform.Blueprint
-import linear_algebra.matrix_exponent.routing.uniform.Colours
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Blueprint
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Colours
 
 /-!
 # A sorting protocol from one fixed description

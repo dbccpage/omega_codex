@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteProbability
+import Analysis.MarkovType.FiniteProbability
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Analysis.Normed.Group.Basic

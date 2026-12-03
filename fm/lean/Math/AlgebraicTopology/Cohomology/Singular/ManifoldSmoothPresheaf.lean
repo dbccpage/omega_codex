@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothFunctor
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothFunctor
 import Mathlib.Topology.Sheaves.Presheaf
 import Mathlib.Algebra.Homology.Functor
 

@@ -2,9 +2,9 @@ import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Tactic.FunProp
-import number_theory.catalan.determinants.RealColumnDeterminant
-import number_theory.catalan.estimates.MixedMajorant
-import number_theory.catalan.estimates.ScalarMomentDecay
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Estimates.MixedMajorant
+import NumberTheory.Catalan.Estimates.ScalarMomentDecay
 
 namespace OAI
 

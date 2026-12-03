@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.SpectralCharacters
-import analysis.pure_infiniteness.JointSpectralEstimates
+import Analysis.PureInfiniteness.SpectralCharacters
+import Analysis.PureInfiniteness.JointSpectralEstimates
 
 namespace OAI
 

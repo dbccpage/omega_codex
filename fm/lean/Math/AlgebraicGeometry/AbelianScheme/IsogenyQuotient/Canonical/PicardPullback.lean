@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DualData
 
 /-! # Picard Pullback -/
 

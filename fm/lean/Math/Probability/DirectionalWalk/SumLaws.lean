@@ -1,4 +1,4 @@
-import probability.directional_walk.ThreeLists
+import Probability.DirectionalWalk.ThreeLists
 
 namespace OAI
 

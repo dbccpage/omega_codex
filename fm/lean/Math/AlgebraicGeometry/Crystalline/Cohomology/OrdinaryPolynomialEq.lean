@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.ZeroIdeal
-import algebraic_geometry.crystalline.cohomology.polynomial.FrameDifferential
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamTensor
+import AlgebraicGeometry.Crystalline.Cohomology.ZeroIdeal
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.FrameDifferential
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamTensor
 import Mathlib.RingTheory.Kaehler.Polynomial
 
 /-! # Ordinary Polynomial Eq -/

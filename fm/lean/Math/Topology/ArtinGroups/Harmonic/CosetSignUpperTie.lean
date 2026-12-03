@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.TieCode
-import topology.artin_groups.harmonic.SecondaryAsSum
-import topology.artin_groups.harmonic.IncidentNonnegRowPositive
+import Topology.ArtinGroups.Harmonic.TieCode
+import Topology.ArtinGroups.Harmonic.SecondaryAsSum
+import Topology.ArtinGroups.Harmonic.IncidentNonnegRowPositive
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.CompoundCoupling
-import probability.diluted_spin.NormalizedCutoff
+import Probability.DilutedSpin.CompoundCoupling
+import Probability.DilutedSpin.NormalizedCutoff
 
 namespace OAI
 

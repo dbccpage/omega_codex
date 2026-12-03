@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.BoxPolynomialWeight
-import analysis.lipschitz_hilbert.estimates.PolynomialEnvelope
+import Analysis.LipschitzHilbert.Estimates.BoxPolynomialWeight
+import Analysis.LipschitzHilbert.Estimates.PolynomialEnvelope
 
 namespace OAI
 

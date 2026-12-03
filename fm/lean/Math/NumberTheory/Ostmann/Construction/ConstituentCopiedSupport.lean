@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ConstituentCopiedWeight
-import number_theory.ostmann.construction.ConstituentAtomSupport
-import number_theory.ostmann.construction.ScheduledCopiedSupport
-import number_theory.ostmann.construction.ConstituentCopiedAmplitude
+import NumberTheory.Ostmann.Construction.ConstituentCopiedWeight
+import NumberTheory.Ostmann.Construction.ConstituentAtomSupport
+import NumberTheory.Ostmann.Construction.ScheduledCopiedSupport
+import NumberTheory.Ostmann.Construction.ConstituentCopiedAmplitude
 
 namespace OAI
 

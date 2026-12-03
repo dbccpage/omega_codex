@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.Rank
-import analysis.pureness.stabilization.Pullback
+import Analysis.Pureness.Stabilization.Rank
+import Analysis.Pureness.Stabilization.Pullback
 
 namespace OAI
 noncomputable section

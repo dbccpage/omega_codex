@@ -1,5 +1,5 @@
-import probability.fk_maps.PlanarActivity
-import probability.fk_maps.WordMaps
+import Probability.FKMaps.PlanarActivity
+import Probability.FKMaps.WordMaps
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.PotentialDeformation
+import Geometry.PolarProducts.PotentialDeformation
 
 namespace OAI
 

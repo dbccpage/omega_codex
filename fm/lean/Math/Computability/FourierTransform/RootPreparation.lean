@@ -1,5 +1,5 @@
-import computability.fourier_transform.LocalPreparation
-import computability.fourier_transform.LengthSelection
+import Computability.FourierTransform.LocalPreparation
+import Computability.FourierTransform.LengthSelection
 
 namespace OAI
 

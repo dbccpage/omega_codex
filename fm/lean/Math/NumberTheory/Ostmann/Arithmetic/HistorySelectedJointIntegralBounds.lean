@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedJointIntegralBoundsSource
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedJointIntegralBoundsSource
 
 namespace OAI
 

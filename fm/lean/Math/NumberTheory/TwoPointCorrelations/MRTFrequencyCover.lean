@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTFrequencyPartition
+import NumberTheory.TwoPointCorrelations.MRTFrequencyPartition
 
 namespace OAI
 

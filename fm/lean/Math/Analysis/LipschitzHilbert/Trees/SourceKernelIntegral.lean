@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceKernelShells
+import Analysis.LipschitzHilbert.Trees.SourceKernelShells
 
 namespace OAI
 

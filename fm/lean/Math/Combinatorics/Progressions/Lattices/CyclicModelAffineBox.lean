@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.CyclicProgressionHom
-import combinatorics.progressions.estimates.DenseTranslate
-import combinatorics.progressions.estimates.FreimanFivefoldCardinality
-import combinatorics.progressions.estimates.LocalizedSiftingAlmostPeriods
+import Combinatorics.Progressions.Estimates.CyclicProgressionHom
+import Combinatorics.Progressions.Estimates.DenseTranslate
+import Combinatorics.Progressions.Estimates.FreimanFivefoldCardinality
+import Combinatorics.Progressions.Estimates.LocalizedSiftingAlmostPeriods
 
 namespace OAI
 

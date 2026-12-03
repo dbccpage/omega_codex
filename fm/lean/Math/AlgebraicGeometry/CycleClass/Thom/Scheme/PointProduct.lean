@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 

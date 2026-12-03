@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.AffineNeighborhoods
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.IsoRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.AffineNeighborhoods
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.IsoRepresentation
 
 /-! # Local Iso Representation -/
 

@@ -1,9 +1,9 @@
-import three_flat.diagonal.CompressorHalfPorts
-import three_flat.diagonal.RefreshPartyBounds
-import three_flat.diagonal.PhysicalRefreshCharge
-import three_flat.diagonal.PhysicalRefreshCall
-import three_flat.diagonal.RefreshCursorAddresses
-import three_flat.ram.NavigationNodeRows
+import ThreeFlat.Diagonal.CompressorHalfPorts
+import ThreeFlat.Diagonal.RefreshPartyBounds
+import ThreeFlat.Diagonal.PhysicalRefreshCharge
+import ThreeFlat.Diagonal.PhysicalRefreshCall
+import ThreeFlat.Diagonal.RefreshCursorAddresses
+import ThreeFlat.RAM.NavigationNodeRows
 
 namespace OAI
 /-! # The physical state and all retained refresh arrays at the native continuation -/

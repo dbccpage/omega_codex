@@ -1,6 +1,6 @@
-import computability.quantum_factoring.BooleanFold
-import computability.quantum_factoring.BooleanVector
-import computability.vpvnp.RAMProgram
+import Computability.QuantumFactoring.BooleanFold
+import Computability.QuantumFactoring.BooleanVector
+import Computability.VPVNP.RAMProgram
 
 namespace OAI
 /-! # Boolean networks for the bitwise RAM opcodes

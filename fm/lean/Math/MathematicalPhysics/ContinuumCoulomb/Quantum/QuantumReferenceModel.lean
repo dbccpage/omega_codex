@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceTerms
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceTerms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalModel
 
 namespace OAI
 

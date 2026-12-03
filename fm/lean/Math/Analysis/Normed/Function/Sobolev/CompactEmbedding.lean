@@ -1,4 +1,4 @@
-import analysis.normed.function.sobolev.CoordinateDecay
+import Analysis.Normed.Function.Sobolev.CoordinateDecay
 
 open OAI.Analysis.Fourier.Wave
 

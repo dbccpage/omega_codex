@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SmoothFromDifferentialCoordinates
-import algebraic_geometry.pel_moduli.integral_model.DifferentialBasisNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothFromDifferentialCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.DifferentialBasisNeighborhood
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

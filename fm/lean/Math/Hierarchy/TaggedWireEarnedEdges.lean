@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireStripPacketReads
-import hierarchy.ProbePaidBirthRow
+import Hierarchy.TaggedWireStripPacketReads
+import Hierarchy.ProbePaidBirthRow
 
 namespace OAI
 /-! The original row numbers used by the earned strip's physical installation. -/

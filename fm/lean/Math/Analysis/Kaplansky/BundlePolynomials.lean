@@ -1,6 +1,6 @@
-import analysis.kaplansky.BundleWords
-import analysis.kaplansky.Polynomials
-import geometry.complex_bundle.StageMaps
+import Analysis.Kaplansky.BundleWords
+import Analysis.Kaplansky.Polynomials
+import Geometry.ComplexBundle.StageMaps
 
 namespace OAI
 

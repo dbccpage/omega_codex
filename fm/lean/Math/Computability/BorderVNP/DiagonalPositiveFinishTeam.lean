@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveFinishClaim
-import computability.border_vnp.DiagonalJointReaderValue
+import Computability.BorderVNP.DiagonalPositiveFinishClaim
+import Computability.BorderVNP.DiagonalJointReaderValue
 
 /-! # The unique transmitted subtotal bank on a genuine joint private candidate -/
 

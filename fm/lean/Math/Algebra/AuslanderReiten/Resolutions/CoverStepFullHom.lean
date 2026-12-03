@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.CoverStepCoordinates
+import Algebra.AuslanderReiten.Resolutions.CoverStepCoordinates
 
 namespace OAI
 

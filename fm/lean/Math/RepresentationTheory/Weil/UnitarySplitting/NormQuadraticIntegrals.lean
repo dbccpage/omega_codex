@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.NormAdditiveMeasure
+import RepresentationTheory.Weil.UnitarySplitting.NormAdditiveMeasure
 
 /-! # Norm Quadratic Integrals -/
 

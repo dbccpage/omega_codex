@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.BinCutGapMovement
+import NumberTheory.Jacobsthal.Partitions.BinCutGapMovement
 
 namespace OAI
 

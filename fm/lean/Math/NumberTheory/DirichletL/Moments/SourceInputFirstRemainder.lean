@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceInputZeroUniform
-import number_theory.dirichlet_l.moments.SourceInputFirstSectorTailNatural
+import NumberTheory.DirichletL.Moments.SourceInputZeroUniform
+import NumberTheory.DirichletL.Moments.SourceInputFirstSectorTailNatural
 
 namespace OAI
 

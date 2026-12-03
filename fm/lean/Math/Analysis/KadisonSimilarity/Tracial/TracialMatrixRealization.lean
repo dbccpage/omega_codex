@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.InvariantIntertwiners
+import Analysis.KadisonSimilarity.Tensor.InvariantIntertwiners
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

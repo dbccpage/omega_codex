@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralClipping
+import Probability.InvariantIsing.Spectral.SpectralClipping
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.PlanarGridCosts
+import MeasureTheory.Falconer.Geometry.PlanarGridCosts
 
 namespace OAI
 

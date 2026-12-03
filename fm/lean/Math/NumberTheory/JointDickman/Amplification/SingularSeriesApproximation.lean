@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SingularSeriesPeriodic
+import NumberTheory.JointDickman.Counting.SingularSeriesPeriodic
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

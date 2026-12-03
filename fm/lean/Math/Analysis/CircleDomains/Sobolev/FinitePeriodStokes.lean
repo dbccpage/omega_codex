@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ZeroOffsetStokes
+import Analysis.CircleDomains.Sobolev.ZeroOffsetStokes
 
 namespace OAI
 

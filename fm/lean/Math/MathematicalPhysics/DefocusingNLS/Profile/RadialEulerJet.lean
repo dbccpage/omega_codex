@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialTimeCalculus
-import mathematical_physics.defocusing_nls.profile.RadialDerivativeBounded
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTimeCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDerivativeBounded
 
 namespace OAI
 

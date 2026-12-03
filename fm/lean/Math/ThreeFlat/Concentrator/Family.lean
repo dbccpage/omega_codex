@@ -1,7 +1,7 @@
-import three_flat.concentrator.GreedyFamily
-import three_flat.concentrator.ReserveFamily
-import three_flat.concentrator.TwoPass
-import three_flat.concentrator.PublicGraph
+import ThreeFlat.Concentrator.GreedyFamily
+import ThreeFlat.Concentrator.ReserveFamily
+import ThreeFlat.Concentrator.TwoPass
+import ThreeFlat.Concentrator.PublicGraph
 
 namespace OAI
 /-! # Fixed bounded-degree concentrators

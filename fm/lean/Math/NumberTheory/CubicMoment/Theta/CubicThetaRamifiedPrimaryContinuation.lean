@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedTrace
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedTrace
 
 namespace OAI
 

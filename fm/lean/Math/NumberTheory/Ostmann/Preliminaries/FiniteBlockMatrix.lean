@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.FiniteKernelLinearMaps
-import number_theory.ostmann.supply.LocalSparsePolydisc
+import NumberTheory.Ostmann.Characters.FiniteKernelLinearMaps
+import NumberTheory.Ostmann.Supply.LocalSparsePolydisc
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SemifiniteIsomorphism
-import analysis.factor_generation.NormalDimension
+import Analysis.KadisonKastler.SemifiniteIsomorphism
+import Analysis.FactorGeneration.NormalDimension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentOverlapTables
+import Hierarchy.DescentOverlapTables
 
 namespace OAI
 /-! # The common input pitch pays for every table entry used to repack a profile -/

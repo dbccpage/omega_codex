@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic_frame.ChernHomotopy
-import representation_theory.theta.geometric.intrinsic_frame.TorusMap
-import representation_theory.theta.geometric.SchemeChernHomotopy
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.ChernHomotopy
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusMap
+import RepresentationTheory.Theta.Geometric.SchemeChernHomotopy
 
 /-! # Chern -/
 

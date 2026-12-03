@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.StationaryFiberConditioning
-import number_theory.duke_prime_degree.entropy.CountableFutureMap
-import number_theory.duke_prime_degree.entropy.FutureBlockConditionalInformation
-import number_theory.duke_prime_degree.entropy.ConditionalInformationLowerBound
+import NumberTheory.DukePrimeDegree.Entropy.StationaryFiberConditioning
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureMap
+import NumberTheory.DukePrimeDegree.Entropy.FutureBlockConditionalInformation
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalInformationLowerBound
 
 namespace OAI
 

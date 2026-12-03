@@ -1,6 +1,6 @@
-import probability.sle.mass.RadonProcessAEUniqueness
-import probability.sle.LoewnerCharts
-import probability.sle.mass.RadonTestFamily
+import Probability.SLE.Mass.RadonProcessAEUniqueness
+import Probability.SLE.LoewnerCharts
+import Probability.SLE.Mass.RadonTestFamily
 
 namespace OAI
 

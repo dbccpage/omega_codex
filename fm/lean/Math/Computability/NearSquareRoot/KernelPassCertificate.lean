@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelAutomatonCompose
-import computability.near_square_root.KernelAutomatonPhase
-import computability.near_square_root.KernelPass
+import Computability.NearSquareRoot.KernelAutomatonCompose
+import Computability.NearSquareRoot.KernelAutomatonPhase
+import Computability.NearSquareRoot.KernelPass
 
 /-! # Deciding template correctness simultaneously at every even child width
 

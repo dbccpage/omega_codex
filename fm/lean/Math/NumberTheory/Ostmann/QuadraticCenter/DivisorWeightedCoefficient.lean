@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.DivisorReciprocalMass
-import number_theory.ostmann.preliminaries.WeightedNormTriangle
+import NumberTheory.Ostmann.Preliminaries.DivisorReciprocalMass
+import NumberTheory.Ostmann.Preliminaries.WeightedNormTriangle
 
 namespace OAI
 

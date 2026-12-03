@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SupportedTensorChart
+import Geometry.SurfaceImmersion.Atlas.SupportedTensorChart
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.mahler.PlanarDensity
-import analysis.mahler.GlobalFiberParametrization
+import Analysis.Mahler.PlanarDensity
+import Analysis.Mahler.GlobalFiberParametrization
 
 namespace OAI
 

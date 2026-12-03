@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionToOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.OpenPullbackValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionToOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.OpenPullbackValues
 
 /-! # Section To Iso -/
 

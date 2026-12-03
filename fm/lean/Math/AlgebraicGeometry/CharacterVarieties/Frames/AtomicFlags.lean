@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.Graded
-import algebraic_geometry.character_varieties.cutting.AtomicGallery
+import AlgebraicGeometry.CharacterVarieties.Frames.Graded
+import AlgebraicGeometry.CharacterVarieties.Cutting.AtomicGallery
 
 namespace OAI
 

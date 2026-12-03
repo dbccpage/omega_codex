@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceLiveColumn
-import number_theory.dirichlet_l.moments.SourceCommonMask
+import NumberTheory.DirichletL.Moments.SourceLiveColumn
+import NumberTheory.DirichletL.Moments.SourceCommonMask
 
 namespace OAI
 

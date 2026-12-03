@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.NestedCutoffSchauder
-import analysis.normed.function.holder.banach.Operator
+import Analysis.PDE.Schauder.Dirichlet.NestedCutoffSchauder
+import Analysis.Normed.Function.Holder.Banach.Operator
 
 open Set Metric
 open scoped Topology Matrix.Norms.Elementwise

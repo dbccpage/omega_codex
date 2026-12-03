@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite.CoproductVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CoproductVanishing
 import Mathlib.CategoryTheory.Preadditive.Opposite
 
 /-! # Coproduct Vanishing -/

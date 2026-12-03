@@ -1,4 +1,4 @@
-import computability.finite_compiler.Quotients
+import Computability.FiniteCompiler.Quotients
 
 namespace OAI
 

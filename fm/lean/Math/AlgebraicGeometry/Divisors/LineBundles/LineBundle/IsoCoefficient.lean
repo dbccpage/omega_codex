@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.IsoFrames
-import algebraic_geometry.divisors.line_bundles.line_bundle.CoordinateRestriction
-import algebraic_geometry.divisors.line_bundles.FunctionFieldUnitGerm
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.IsoFrames
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.CoordinateRestriction
+import AlgebraicGeometry.Divisors.LineBundles.FunctionFieldUnitGerm
 
 /-! # Iso Coefficient -/
 

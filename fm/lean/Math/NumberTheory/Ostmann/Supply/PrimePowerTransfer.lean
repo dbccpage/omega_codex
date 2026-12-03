@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Group.Bounded
-import number_theory.ostmann.supply.PrimePowerTransferBasic
+import NumberTheory.Ostmann.Supply.PrimePowerTransferBasic
 
 namespace OAI
 

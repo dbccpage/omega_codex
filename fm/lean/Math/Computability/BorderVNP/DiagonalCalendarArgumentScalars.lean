@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCalendarWriterDestinations
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarWriterDestinations
 
 /-! # Native scalar dimensions of the selected calendar argument -/
 

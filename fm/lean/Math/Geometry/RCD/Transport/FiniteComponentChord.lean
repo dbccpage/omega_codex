@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ComponentScalarChord
-import geometry.rcd.transport.LengthComponentIntegral
+import Geometry.RCD.Transport.ComponentScalarChord
+import Geometry.RCD.Transport.LengthComponentIntegral
 
 namespace OAI
 

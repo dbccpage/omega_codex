@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReceivedReportExtent
-import computability.border_vnp.DiagonalSignedReportEntry
-import computability.border_vnp.DiagonalSameReportVisits
+import Computability.BorderVNP.DiagonalReceivedReportExtent
+import Computability.BorderVNP.DiagonalSignedReportEntry
+import Computability.BorderVNP.DiagonalSameReportVisits
 
 /-! # True source-supplied and report widths at every final physical cell -/
 

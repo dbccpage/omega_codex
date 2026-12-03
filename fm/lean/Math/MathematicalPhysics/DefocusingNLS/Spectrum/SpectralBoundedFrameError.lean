@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralBoundedFrameTerminal
-import mathematical_physics.defocusing_nls.spectrum.SpectralTerminalResidualBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBoundedFrameTerminal
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTerminalResidualBound
 
 namespace OAI
 

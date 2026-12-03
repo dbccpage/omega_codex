@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RootSelection
+import NumberTheory.JointDickman.Amplification.RootSelection
 
 namespace OAI
 

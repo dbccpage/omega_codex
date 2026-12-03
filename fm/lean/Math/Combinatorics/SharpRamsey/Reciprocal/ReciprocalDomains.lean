@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.ReciprocalEntropy
-import combinatorics.sharp_ramsey.execution.ExecutedDecodedSize
+import Combinatorics.SharpRamsey.Entropy.ReciprocalEntropy
+import Combinatorics.SharpRamsey.Execution.ExecutedDecodedSize
 
 namespace OAI
 

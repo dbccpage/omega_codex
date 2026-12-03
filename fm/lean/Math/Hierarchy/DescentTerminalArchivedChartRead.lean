@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalArchivedSlices
+import Hierarchy.DescentTerminalArchivedSlices
 
 namespace OAI
 /-! # Reading the retained primitive, arity and affine operands after the archive prefix -/

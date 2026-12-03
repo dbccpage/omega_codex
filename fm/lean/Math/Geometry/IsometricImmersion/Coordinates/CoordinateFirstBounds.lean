@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.CoordinateJetBounds
+import Geometry.IsometricImmersion.Calculus.CoordinateJetBounds
 
 namespace OAI
 

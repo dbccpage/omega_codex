@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorStageDimensions
+import ThreeFlat.Diagonal.CompressorStageDimensions
 
 namespace OAI
 /-! # Stable offsets and lengths for local shrinking-site records -/

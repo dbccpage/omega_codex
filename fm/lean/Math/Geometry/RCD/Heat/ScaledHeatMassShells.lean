@@ -1,5 +1,5 @@
-import geometry.rcd.heat.FiniteHeatMassShells
-import geometry.rcd.heat.GaussianMassEnvelope
+import Geometry.RCD.Heat.FiniteHeatMassShells
+import Geometry.RCD.Heat.GaussianMassEnvelope
 
 namespace OAI
 

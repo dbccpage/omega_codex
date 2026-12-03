@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAM
-import computability.vpvnp.PrimedInputRAMAddresses
+import Computability.VPVNP.PrimedInputRAM
+import Computability.VPVNP.PrimedInputRAMAddresses
 
 /-!
 # Arithmetic dispatch for each position in the pair counter

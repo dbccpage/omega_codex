@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.EmbeddingIntrinsic
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalTensorBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.EmbeddingIntrinsic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalTensorBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Graph Twisting -/
 

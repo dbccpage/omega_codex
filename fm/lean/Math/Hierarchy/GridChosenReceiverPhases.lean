@@ -1,7 +1,7 @@
-import hierarchy.GridChosenReceiverExecution
-import hierarchy.GridChosenReceiverWires
-import hierarchy.TraceReceiverRootFrame
-import hierarchy.GridChosenReceiverFlat
+import Hierarchy.GridChosenReceiverExecution
+import Hierarchy.GridChosenReceiverWires
+import Hierarchy.TraceReceiverRootFrame
+import Hierarchy.GridChosenReceiverFlat
 
 namespace OAI
 /-! # Passing actual compiled descendant rows and terminal maps to the grid diagonal -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.TagLevelSingleton
-import analysis.circle_domains.probability.SlotPairNull
+import Analysis.CircleDomains.Selection.TagLevelSingleton
+import Analysis.CircleDomains.Probability.SlotPairNull
 
 namespace OAI
 

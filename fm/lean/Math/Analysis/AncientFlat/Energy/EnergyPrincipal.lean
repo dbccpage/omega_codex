@@ -1,4 +1,4 @@
-import analysis.ancient_flat.energy.EnergyGradient
+import Analysis.AncientFlat.Energy.EnergyGradient
 
 namespace OAI
 noncomputable section

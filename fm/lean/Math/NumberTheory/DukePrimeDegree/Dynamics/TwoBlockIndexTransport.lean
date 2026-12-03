@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.TwoBlockLocalNeutralMeasure
-import number_theory.duke_prime_degree.dynamics.SingularCentralizer
+import NumberTheory.DukePrimeDegree.Dynamics.TwoBlockLocalNeutralMeasure
+import NumberTheory.DukePrimeDegree.Dynamics.SingularCentralizer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACellControlRows
+import Computability.BorderVNP.RoutingISACellControlRows
 
 /-! # Exact row fields for the pre-sidecar native scan -/
 

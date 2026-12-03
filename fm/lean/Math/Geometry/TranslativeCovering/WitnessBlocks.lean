@@ -1,4 +1,4 @@
-import geometry.translative_covering.DiagramActivity
+import Geometry.TranslativeCovering.DiagramActivity
 
 namespace OAI
 

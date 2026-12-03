@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesMass
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ConstraintDensityDefinitions
+import Geometry.Relativity.CKS.ConstraintDensityDefinitions
 
 namespace OAI
 

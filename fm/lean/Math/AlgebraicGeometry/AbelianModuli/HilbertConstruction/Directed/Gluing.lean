@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.OpenDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.IsoOperations
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.SchemeTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OverIsoNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.OpenDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.IsoOperations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.SchemeTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OverIsoNaturality
 import Mathlib.AlgebraicGeometry.RelativeGluing
 
 /-! # Gluing -/

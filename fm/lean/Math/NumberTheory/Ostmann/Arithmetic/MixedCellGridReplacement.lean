@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MixedCellGridReplacementAssigned
-import number_theory.ostmann.arithmetic.MixedCellGridReplacementSmooth
+import NumberTheory.Ostmann.Arithmetic.MixedCellGridReplacementAssigned
+import NumberTheory.Ostmann.Arithmetic.MixedCellGridReplacementSmooth
 
 namespace OAI
 

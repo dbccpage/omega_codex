@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SpacetimeObservationIntegral
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileObservation
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileUniformBound
+import MathematicalPhysics.DefocusingNLS.Linear.SpacetimeObservationIntegral
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileUniformBound
 
 namespace OAI
 

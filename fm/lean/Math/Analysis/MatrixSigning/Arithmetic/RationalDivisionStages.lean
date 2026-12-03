@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalMultiplicationMachine
-import analysis.matrix_signing.arithmetic.RationalReciprocalMachine
-import analysis.matrix_signing.encoding.WireProgramPrimitives
+import Analysis.MatrixSigning.Arithmetic.RationalMultiplicationMachine
+import Analysis.MatrixSigning.Arithmetic.RationalReciprocalMachine
+import Analysis.MatrixSigning.Encoding.WireProgramPrimitives
 
 namespace OAI
 

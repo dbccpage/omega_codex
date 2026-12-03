@@ -1,6 +1,6 @@
-import hierarchy.DescentRecipeTokenCorrespondence
-import hierarchy.DescentRecipeGroupStage
-import hierarchy.DescentResetExteriorTokens
+import Hierarchy.DescentRecipeTokenCorrespondence
+import Hierarchy.DescentRecipeGroupStage
+import Hierarchy.DescentResetExteriorTokens
 
 namespace OAI
 /-! # The terminal local recipe has only polynomially many actual nodes, including external equalities -/

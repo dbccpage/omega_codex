@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDilation
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDilation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

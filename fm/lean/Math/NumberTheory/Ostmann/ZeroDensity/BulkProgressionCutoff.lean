@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkResidueCRT
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Arithmetic.BulkResidueCRT
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

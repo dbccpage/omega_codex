@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConnectedLevels
+import Geometry.HyperbolicGroups.ConnectedLevels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.AtOne
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AtOne
 
 /-! # Pushforward Section -/
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.MetricInverseJetBounds
-import geometry.isometric_immersion.calculus.HessianQuotientLowBounds
+import Geometry.IsometricImmersion.Calculus.MetricInverseJetBounds
+import Geometry.IsometricImmersion.Calculus.HessianQuotientLowBounds
 
 namespace OAI
 

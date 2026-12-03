@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeSymmetry4
-import analysis.commutator.FreeSymmetry5
+import Analysis.Commutator.FreeSymmetry4
+import Analysis.Commutator.FreeSymmetry5
 
 namespace OAI
 

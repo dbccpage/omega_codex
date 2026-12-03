@@ -1,4 +1,4 @@
-import probability.signed_sweeps.NetworkSampling
+import Probability.SignedSweeps.NetworkSampling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.metric.SquaredDistanceInequality
-import geometry.rcd.metric.SquaredDistanceLocality
-import geometry.rcd.sobolev.CompactLipschitzTests
+import Geometry.RCD.Metric.SquaredDistanceInequality
+import Geometry.RCD.Metric.SquaredDistanceLocality
+import Geometry.RCD.Sobolev.CompactLipschitzTests
 
 namespace OAI
 

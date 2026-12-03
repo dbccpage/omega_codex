@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputStats
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsSemantics
-import algorithms.subexponential_sat.sqrt_log.BucketProgramLabelBounds
-import algorithms.subexponential_sat.sqrt_log.BucketProgramSignedCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputStats
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramLabelBounds
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramSignedCost
 
 namespace OAI.Algorithms
 

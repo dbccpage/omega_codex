@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.CrosscapPathInterior
-import geometry.surface_immersion.correction.SmoothPathRegularInterior
-import geometry.surface_immersion.geometry.SurfaceRegularLocus
+import Geometry.SurfaceImmersion.Whitney.CrosscapPathInterior
+import Geometry.SurfaceImmersion.Correction.SmoothPathRegularInterior
+import Geometry.SurfaceImmersion.Geometry.SurfaceRegularLocus
 
 namespace OAI
 

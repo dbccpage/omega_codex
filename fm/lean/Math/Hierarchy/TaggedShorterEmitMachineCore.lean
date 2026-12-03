@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMSchedule
-import three_flat.ram.EffectSeedProcedure
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMSchedule
+import ThreeFlat.RAM.EffectSeedProcedure
 
 namespace OAI
 /-! # Computing all sparse board writes from the native rank and report columns -/

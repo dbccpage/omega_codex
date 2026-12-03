@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.InteriorAmplificationMass
-import number_theory.joint_dickman.amplification.RegularAmplificationMass
+import NumberTheory.JointDickman.Amplification.InteriorAmplificationMass
+import NumberTheory.JointDickman.Amplification.RegularAmplificationMass
 
 namespace OAI
 

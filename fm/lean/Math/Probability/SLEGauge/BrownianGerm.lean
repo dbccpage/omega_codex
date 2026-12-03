@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.FutureSupport
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.FutureSupport
 
 namespace OAI
 

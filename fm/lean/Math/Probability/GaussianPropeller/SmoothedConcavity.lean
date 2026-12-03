@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.HeatMaximum
+import Probability.GaussianPropeller.HeatMaximum
 
 namespace OAI
 

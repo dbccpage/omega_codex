@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.RationalCoordinateMonomials
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalCoordinateMonomials
 
 /-! # Rational Transition Normalization -/
 

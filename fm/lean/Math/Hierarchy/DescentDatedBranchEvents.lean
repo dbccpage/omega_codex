@@ -1,5 +1,5 @@
-import hierarchy.DescentCommonDateFamily
-import hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentCommonDateFamily
+import Hierarchy.DescentChronologicalGrains
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

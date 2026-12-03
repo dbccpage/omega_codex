@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.exterior.OpenSheaf
-import algebraic_geometry.comparison.betti.open.ModuleFrames
-import algebraic_geometry.comparison.betti.affine.ExteriorQuasicoherent
-import algebraic_geometry.comparison.betti.StandardSmoothBasis
+import AlgebraicGeometry.Comparison.Betti.Exterior.OpenSheaf
+import AlgebraicGeometry.Comparison.Betti.Open.ModuleFrames
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorQuasicoherent
+import AlgebraicGeometry.Comparison.Betti.StandardSmoothBasis
 
 /-! # Exterior Frames -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.GlobalOuter
-import combinatorics.k_median_recovery.algorithms.GlobalRoundMetric
+import Combinatorics.KMedianRecovery.Algorithms.GlobalOuter
+import Combinatorics.KMedianRecovery.Algorithms.GlobalRoundMetric
 
 namespace OAI
 

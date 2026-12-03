@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.SchemeHolomorphicKernel
-import algebraic_geometry.comparison.betti.affine.OpenIntrinsicRegularChart
+import AlgebraicGeometry.Comparison.Betti.Affine.SchemeHolomorphicKernel
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenIntrinsicRegularChart
 
 /-! # Holomorphic Stalk -/
 

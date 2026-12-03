@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotDeletion
+import Combinatorics.UniformKServer.PilotDeletion
 
 namespace OAI
 

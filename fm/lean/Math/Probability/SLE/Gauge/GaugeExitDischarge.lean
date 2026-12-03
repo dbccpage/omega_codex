@@ -1,5 +1,5 @@
-import probability.sle.gauge.GaugeBoundaryDischarge
-import probability.sle.geometry.ActualConformalExitLaw
+import Probability.SLE.Gauge.GaugeBoundaryDischarge
+import Probability.SLE.Geometry.ActualConformalExitLaw
 
 namespace OAI
 

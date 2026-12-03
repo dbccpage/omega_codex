@@ -1,5 +1,5 @@
-import computability.integer_multiplication.adic.Grow
-import computability.integer_multiplication.strip.Across
+import Computability.IntegerMultiplication.Adic.Grow
+import Computability.IntegerMultiplication.Strip.Across
 
 namespace OAI
 namespace Computability

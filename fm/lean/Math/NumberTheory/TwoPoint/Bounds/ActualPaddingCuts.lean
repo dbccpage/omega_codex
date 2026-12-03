@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualPaddingMarginal
+import NumberTheory.TwoPoint.Bounds.ActualPaddingMarginal
 
 namespace OAI
 

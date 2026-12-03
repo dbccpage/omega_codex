@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentPortTree
-import linear_algebra.spectral_books.port_graph.ReplacementEncoder
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentPortTree
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
 import Mathlib.Data.List.Basic
 
 /-! # The actual three incident ports at every vertex of a pruned tensor tree

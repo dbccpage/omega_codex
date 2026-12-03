@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.BoundedPotentialOperator
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.BoundedPotentialOperator
 
 namespace OAI
 

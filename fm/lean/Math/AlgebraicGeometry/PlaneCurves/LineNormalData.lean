@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.MovingLines
-import algebraic_geometry.plane_curves.SquareNormal
+import AlgebraicGeometry.PlaneCurves.MovingLines
+import AlgebraicGeometry.PlaneCurves.SquareNormal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.CP2WeightedBessel
+import Geometry.EinsteinFour.CP2WeightedBessel
 
 namespace OAI
 

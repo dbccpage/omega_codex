@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.SymplecticGeneration
+import RepresentationTheory.Weil.AdelicSplitting.SymplecticGeneration
 
 /-! # Big Cell One -/
 

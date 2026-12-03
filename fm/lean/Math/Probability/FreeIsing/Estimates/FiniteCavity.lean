@@ -1,4 +1,4 @@
-import probability.free_ising.cavity.LogOdds
+import Probability.FreeIsing.Cavity.LogOdds
 
 namespace OAI
 

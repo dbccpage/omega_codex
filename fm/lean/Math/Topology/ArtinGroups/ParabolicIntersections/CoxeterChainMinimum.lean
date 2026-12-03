@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.CoxeterChainRoots
-import topology.artin_groups.parabolic_intersections.ParabolicMinimumStep
+import Topology.ArtinGroups.ParabolicIntersections.CoxeterChainRoots
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicMinimumStep
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.ryser.selection.Definitions
-import combinatorics.ryser.geometry.ProjectionMoments
-import combinatorics.ryser.probability.Variance
+import Combinatorics.Ryser.Selection.Definitions
+import Combinatorics.Ryser.Geometry.ProjectionMoments
+import Combinatorics.Ryser.Probability.Variance
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring

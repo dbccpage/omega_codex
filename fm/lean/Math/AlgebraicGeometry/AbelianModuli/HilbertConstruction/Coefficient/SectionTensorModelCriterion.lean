@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorSectionsSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionTensorNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.DifferentialTensorKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorSectionsSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionTensorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.DifferentialTensorKernel
 
 /-! # Section Tensor Model Criterion -/
 

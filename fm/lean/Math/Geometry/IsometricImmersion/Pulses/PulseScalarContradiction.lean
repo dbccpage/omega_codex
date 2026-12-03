@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseOperatorMoment
+import Geometry.IsometricImmersion.Pulses.PulseOperatorMoment
 
 namespace OAI
 

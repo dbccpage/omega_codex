@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.EigenvalueOfOperator
+import NumberTheory.PadicHodge.GeometricComparison.Integral.EigenvalueOfOperator
 import Mathlib.LinearAlgebra.Charpoly.BaseChange
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import Mathlib.RingTheory.Polynomial.IsIntegral

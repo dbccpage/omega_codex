@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.AmbientCylinderDefinitions
-import geometry.cylinder_covering.convexity.CylinderBridge
+import Geometry.CylinderCovering.Convexity.AmbientCylinderDefinitions
+import Geometry.CylinderCovering.Convexity.CylinderBridge
 
 namespace OAI
 

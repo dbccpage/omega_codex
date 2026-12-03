@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
+import MathematicalPhysics.PEPSFilters.LocalOperators
 
 namespace OAI
 

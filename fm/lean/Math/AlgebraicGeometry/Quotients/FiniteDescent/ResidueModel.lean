@@ -1,8 +1,8 @@
-import algebraic_geometry.quotients.finite_descent.FiberScalar
-import algebraic_geometry.quotients.finite_descent.FieldPoint
-import algebraic_geometry.quotients.finite_descent.FieldTensor
-import algebraic_geometry.quotients.finite_descent.ScalarFunctor
-import algebraic_geometry.quotients.finite_descent.ShortComplexFirstCycles
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldPoint
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.ScalarFunctor
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexFirstCycles
 
 /-! # Residue Model -/
 

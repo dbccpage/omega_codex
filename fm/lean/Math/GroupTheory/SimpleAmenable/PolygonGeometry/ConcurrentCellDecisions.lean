@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.VaryingCellClassification
-import group_theory.simple_amenable.polygon_geometry.SupportedCellPatching
+import GroupTheory.SimpleAmenable.PolygonGeometry.VaryingCellClassification
+import GroupTheory.SimpleAmenable.PolygonGeometry.SupportedCellPatching
 
 namespace OAI
 

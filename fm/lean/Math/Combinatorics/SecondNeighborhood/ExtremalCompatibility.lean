@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.ExtremalImages
+import Combinatorics.SecondNeighborhood.ExtremalImages
 
 namespace OAI
 

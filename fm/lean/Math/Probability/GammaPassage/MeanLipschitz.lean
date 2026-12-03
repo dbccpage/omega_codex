@@ -1,5 +1,5 @@
-import probability.gamma_passage.MeanAlgebra
-import probability.first_passage.CoordinateTails
+import Probability.GammaPassage.MeanAlgebra
+import Probability.FirstPassage.CoordinateTails
 import Lean.Elab.Tactic.Omega
 import Mathlib.Tactic.Linarith
 

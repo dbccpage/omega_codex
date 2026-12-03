@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.WeightPrimitiveParameter
-import geometry.isometric_immersion.energy.HyperbolicEnergyDensity
+import Geometry.IsometricImmersion.Energy.WeightPrimitiveParameter
+import Geometry.IsometricImmersion.Energy.HyperbolicEnergyDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AveragedConditionedRoots
+import NumberTheory.JointDickman.Amplification.AveragedConditionedRoots
 
 namespace OAI
 

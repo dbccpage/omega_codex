@@ -1,4 +1,4 @@
-import algebra.drinfeld.Grading
+import Algebra.Drinfeld.Grading
 
 namespace OAI
 

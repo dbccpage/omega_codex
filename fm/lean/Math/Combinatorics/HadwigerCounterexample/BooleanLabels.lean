@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.MomentCoordinates
-import combinatorics.hadwiger_counterexample.MatrixFactorization
+import Combinatorics.HadwigerCounterexample.MomentCoordinates
+import Combinatorics.HadwigerCounterexample.MatrixFactorization
 
 namespace OAI
 

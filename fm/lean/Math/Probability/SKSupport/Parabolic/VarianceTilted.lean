@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.parabolic.UniformTiltedMeanBounds
-import probability.sk_support.foundations.ExponentialBoundLipschitz
+import Probability.SKSupport.Parabolic.UniformTiltedMeanBounds
+import Probability.SKSupport.Foundations.ExponentialBoundLipschitz
 
 namespace OAI
 

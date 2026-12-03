@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.level.BaseChange
-import algebraic_geometry.abelian_moduli.reference_family.SpanningBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.frame.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SpanningBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.FrameRestriction
 
 /-! # Universal Level -/
 

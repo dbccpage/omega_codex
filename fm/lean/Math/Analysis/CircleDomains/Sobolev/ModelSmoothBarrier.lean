@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ModelCompactTransport
-import analysis.circle_domains.sobolev.SmoothWeakGradient
-import analysis.circle_domains.sobolev.CutoffEnergyAlgebra
+import Analysis.CircleDomains.Topology.ModelCompactTransport
+import Analysis.CircleDomains.Sobolev.SmoothWeakGradient
+import Analysis.CircleDomains.Sobolev.CutoffEnergyAlgebra
 
 namespace OAI
 

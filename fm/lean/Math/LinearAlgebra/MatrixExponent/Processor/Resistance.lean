@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.processor.Handle
-import linear_algebra.matrix_exponent.processor.WindowSize
-import linear_algebra.matrix_exponent.diagonal.Broadcast
+import LinearAlgebra.MatrixExponent.Processor.Handle
+import LinearAlgebra.MatrixExponent.Processor.WindowSize
+import LinearAlgebra.MatrixExponent.Diagonal.Broadcast
 
 /-!
 # Diagonal resistance over a finite field

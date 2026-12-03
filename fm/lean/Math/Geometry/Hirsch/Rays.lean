@@ -1,4 +1,4 @@
-import geometry.hirsch.Redirect
+import Geometry.Hirsch.Redirect
 
 noncomputable section
 

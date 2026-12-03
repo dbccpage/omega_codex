@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
 
 /-! # Fine Data Reduction -/
 

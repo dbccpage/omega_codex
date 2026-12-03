@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SmoothHolomorphicScalar
-import algebraic_geometry.divisor_class.chern.holomorphic.LogNorm
+import AlgebraicGeometry.DivisorClass.Chern.SmoothHolomorphicScalar
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogNorm
 
 /-! # Scalar Open Connection -/
 

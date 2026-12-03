@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.DedekindApproximation
-import algebraic_geometry.intersection_theory.projection_formula.affine.Order
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DedekindApproximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.Order
 
 /-! # Approximation -/
 

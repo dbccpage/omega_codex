@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.FramedSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveTargetIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveTargetIso
 
 /-! # Section Projective Coordinates -/
 

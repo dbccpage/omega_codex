@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ScaledLineIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.FiberIsomorphismRatios
+import AlgebraicGeometry.Picard.PoincareBundle.ScaledLineIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.FiberIsomorphismRatios
 
 /-! # Scaled Fiber Isomorphisms -/
 

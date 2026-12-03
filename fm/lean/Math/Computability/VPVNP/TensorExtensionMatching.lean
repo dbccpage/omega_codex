@@ -1,6 +1,6 @@
-import computability.vpvnp.ContractionClass
-import computability.vpvnp.GeneratorProducts
-import computability.vpvnp.SpectralMatching
+import Computability.VPVNP.ContractionClass
+import Computability.VPVNP.GeneratorProducts
+import Computability.VPVNP.SpectralMatching
 
 /-!
 # Prescribing added tensor values while extending the entire old spectrum

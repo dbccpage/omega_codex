@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshPerron
+import Topology.ArtinGroups.ParabolicIntersections.MeshPerron
 
 namespace OAI
 

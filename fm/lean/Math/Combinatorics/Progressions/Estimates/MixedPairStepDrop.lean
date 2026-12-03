@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.QuadraticPairStepDrop
-import combinatorics.progressions.nilpotent.NativeMixedPairNiltest
+import Combinatorics.Progressions.Estimates.QuadraticPairStepDrop
+import Combinatorics.Progressions.Nilpotent.NativeMixedPairNiltest
 
 namespace OAI
 

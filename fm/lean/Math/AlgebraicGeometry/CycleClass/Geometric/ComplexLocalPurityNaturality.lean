@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.FiniteComplexLocalPurity
-import algebraic_geometry.cycle_class.geometric.ComplexLinearLocalCohomology
+import AlgebraicGeometry.CycleClass.Geometric.FiniteComplexLocalPurity
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLinearLocalCohomology
 
 /-! # Complex Local Purity Naturality -/
 

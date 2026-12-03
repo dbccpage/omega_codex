@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.FieldFamily
-import algebraic_geometry.hilbert_scheme.presentations.ValuationParameterFamily
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.Immersion
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.FieldFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationParameterFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.Immersion
 import Mathlib.AlgebraicGeometry.ValuativeCriterion
 
 /-! # Valuative Criterion -/

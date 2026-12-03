@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Product
+import Computability.IntegerMultiplication.Code.Product
 
 /-!
 # Bounds on live stacks in a structured program

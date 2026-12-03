@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Chart
-import algebraic_geometry.resolution.blowups.DifferentialUnitGluing
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Chart
+import AlgebraicGeometry.Resolution.Blowups.DifferentialUnitGluing
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Differential Bound -/
 

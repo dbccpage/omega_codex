@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.BlockChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TateChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.BlockChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TateChoices
 
 /-! # Tate Choices -/
 

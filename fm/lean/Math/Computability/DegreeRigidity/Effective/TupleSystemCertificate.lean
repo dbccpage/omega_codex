@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.VariableTruthSyntax
+import Computability.DegreeRigidity.Syntax.VariableTruthSyntax
 
 namespace OAI
 

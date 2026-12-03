@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.MaskedSquareMass
-import analysis.finite_factor.CountableMaskedError
+import Analysis.FiniteFactor.CrossedProduct.MaskedSquareMass
+import Analysis.FiniteFactor.CountableMaskedError
 
 namespace OAI
 

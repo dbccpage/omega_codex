@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.MonomialVerification
-import algebraic_geometry.resolution.blowups.etale.MonomialStep
-import algebraic_geometry.resolution.blowups.DifferentialLocalBound
+import AlgebraicGeometry.Resolution.Blowups.MonomialVerification
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialStep
+import AlgebraicGeometry.Resolution.Blowups.DifferentialLocalBound
 
 /-! # Monomial Leaves -/
 

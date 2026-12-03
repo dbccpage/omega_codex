@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.GeometricLieSimplicity
-import number_theory.quaternion.arithmetic.SimpleLie
-import number_theory.arithmetic_groups.lattices.infinitesimal.ScalarEquiv
+import NumberTheory.Quaternion.Arithmetic.GeometricLieSimplicity
+import NumberTheory.Quaternion.Arithmetic.SimpleLie
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.ScalarEquiv
 
 /-! # Local Algebraic Lie Simplicity -/
 

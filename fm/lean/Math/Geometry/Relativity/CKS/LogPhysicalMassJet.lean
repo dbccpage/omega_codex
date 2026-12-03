@@ -1,6 +1,6 @@
-import geometry.relativity.cks.CKSMetricPositivity
-import geometry.relativity.cks.CKSMassMixed
-import geometry.relativity.cks.LogPhysicalMass
+import Geometry.Relativity.CKS.CKSMetricPositivity
+import Geometry.Relativity.CKS.CKSMassMixed
+import Geometry.Relativity.CKS.LogPhysicalMass
 
 namespace OAI
 

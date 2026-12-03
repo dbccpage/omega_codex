@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.SheafMorphism
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalFunctoriality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.SheafMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalFunctoriality
 
 /-! # Family Tangent Cover Independence -/
 

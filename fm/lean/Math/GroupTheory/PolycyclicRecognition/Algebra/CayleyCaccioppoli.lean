@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CayleyHarmonic
+import GroupTheory.PolycyclicRecognition.Analysis.CayleyHarmonic
 
 namespace OAI
 

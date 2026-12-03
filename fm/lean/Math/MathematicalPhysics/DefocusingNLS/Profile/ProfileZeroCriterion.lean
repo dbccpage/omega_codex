@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.ProfileLinearMap
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileLinearMap
 
 namespace OAI
 

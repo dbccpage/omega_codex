@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.CycleMaps
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DivisorCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.CycleMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DivisorCycle
 
 /-! # Smooth Pullback -/
 

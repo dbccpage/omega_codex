@@ -1,9 +1,9 @@
-import hierarchy.TraceReceiverCofinalVisits
-import hierarchy.TraceReceiverCofinalTariff
-import hierarchy.TraceReceiverDescendantExecution
-import hierarchy.TraceReceiverDescendantFrames
-import hierarchy.TraceReceiverElectedIntervals
-import hierarchy.TraceReceiverElectedJournal
+import Hierarchy.TraceReceiverCofinalVisits
+import Hierarchy.TraceReceiverCofinalTariff
+import Hierarchy.TraceReceiverDescendantExecution
+import Hierarchy.TraceReceiverDescendantFrames
+import Hierarchy.TraceReceiverElectedIntervals
+import Hierarchy.TraceReceiverElectedJournal
 
 namespace OAI
 /-! # Visiting elected compact descendants after the native table, pin and owner mounts -/

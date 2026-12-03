@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Words
+import GroupTheory.Hyperbolic.Words
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.gauge.PrescribedCellNormalization
-import probability.sle.mass.CompactEntryLevels
-import probability.sle.gauge.CanonicalLateGridLower
+import Probability.SLE.Gauge.PrescribedCellNormalization
+import Probability.SLE.Mass.CompactEntryLevels
+import Probability.SLE.Gauge.CanonicalLateGridLower
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.SheafResolution
-import algebraic_topology.cohomology.singular.SmallCochainComparison
-import algebraic_topology.cohomology.singular.NaturalSmallChains
-import algebraic_topology.cohomology.singular.SurjectiveQuasiIso
+import AlgebraicTopology.Cohomology.Singular.SheafResolution
+import AlgebraicTopology.Cohomology.Singular.SmallCochainComparison
+import AlgebraicTopology.Cohomology.Singular.NaturalSmallChains
+import AlgebraicTopology.Cohomology.Singular.SurjectiveQuasiIso
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Locally Zero Cochains -/

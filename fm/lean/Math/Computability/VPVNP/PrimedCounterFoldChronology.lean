@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterFoldAcceptance
-import computability.vpvnp.PrimedCounterChronology
+import Computability.VPVNP.PrimedCounterFoldAcceptance
+import Computability.VPVNP.PrimedCounterChronology
 
 /-!
 # The cursor fold recognizes the coefficient counter's accepting tapes

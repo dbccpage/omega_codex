@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceIssue
-import three_flat.diagonal.TraceAdjacent
+import ThreeFlat.Diagonal.TraceIssue
+import ThreeFlat.Diagonal.TraceAdjacent
 
 namespace OAI
 /-! # Reading the fetched-instruction checks as adjacent row conditions -/

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.BlockEstimates
+import Analysis.SeparableQuotients.BlockEstimates
 
 namespace OAI
 

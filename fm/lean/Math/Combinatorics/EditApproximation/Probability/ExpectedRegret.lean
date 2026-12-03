@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.NodeRegret
-import combinatorics.edit_approximation.probability.SampledRegret
+import Combinatorics.EditApproximation.Geometry.NodeRegret
+import Combinatorics.EditApproximation.Probability.SampledRegret
 
 namespace OAI
 

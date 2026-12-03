@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.HaarScaling
-import representation_theory.weil.unitary_splitting.QuadraticNorm
+import RepresentationTheory.Weil.UnitarySplitting.HaarScaling
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticNorm
 
 /-! # Field Modulus -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.ProjectiveMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Naturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.ProjectiveMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Naturality
 
 /-! # Chart Overlaps -/
 

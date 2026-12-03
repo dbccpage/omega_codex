@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.SamePairFiber
+import NumberTheory.Ostmann.Tree.SamePairFiber
 
 namespace OAI
 

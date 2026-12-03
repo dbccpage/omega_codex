@@ -1,4 +1,4 @@
-import hierarchy.DescentCoarseCoordinates
+import Hierarchy.DescentCoarseCoordinates
 
 namespace OAI
 /-! # Summing exactly the donor coordinates of a single measured block -/

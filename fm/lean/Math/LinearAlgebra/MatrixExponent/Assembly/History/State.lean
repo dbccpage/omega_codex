@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.assembly.history.Reads
-import linear_algebra.matrix_exponent.assembly.history.Radius
-import linear_algebra.matrix_exponent.assembly.history.Checks
+import LinearAlgebra.MatrixExponent.Assembly.History.Reads
+import LinearAlgebra.MatrixExponent.Assembly.History.Radius
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
 
 /-! # Recognizing exterior spans by their local pattern -/
 

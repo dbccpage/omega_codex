@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Rational
+import Computability.IntegerMultiplication.Net.Rational
 
 namespace OAI
 namespace Computability

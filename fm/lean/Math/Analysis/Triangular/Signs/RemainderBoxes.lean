@@ -1,5 +1,5 @@
-import analysis.triangular.construction.CurvatureBoxes
-import analysis.triangular.taylor.TaylorRowsBase
+import Analysis.Triangular.Construction.CurvatureBoxes
+import Analysis.Triangular.Taylor.TaylorRowsBase
 
 namespace OAI
 

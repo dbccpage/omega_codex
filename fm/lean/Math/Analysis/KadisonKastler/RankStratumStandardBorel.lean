@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CommonRankCoordinates
+import Analysis.KadisonKastler.CommonRankCoordinates
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

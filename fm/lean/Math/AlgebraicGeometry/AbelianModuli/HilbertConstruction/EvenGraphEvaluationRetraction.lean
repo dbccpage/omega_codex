@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.EmbeddedTorsionDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisEvaluationRetraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.EmbeddedTorsionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisEvaluationRetraction
 
 /-! # Even Graph Evaluation Retraction -/
 

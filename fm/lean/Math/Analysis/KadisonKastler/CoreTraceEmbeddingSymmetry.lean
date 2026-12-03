@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularReflectedGauge
-import analysis.kadison_kastler.CoreTraceOriginalGauge
-import analysis.kadison_kastler.ConstructedCoreConjugation
+import Analysis.KadisonKastler.RegularReflectedGauge
+import Analysis.KadisonKastler.CoreTraceOriginalGauge
+import Analysis.KadisonKastler.ConstructedCoreConjugation
 
 namespace OAI
 

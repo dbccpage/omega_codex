@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConeIdealBasisExchange
-import group_theory.polycyclic_recognition.algebra.BasisQuotientLifts
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealBasisExchange
+import GroupTheory.PolycyclicRecognition.Algebra.BasisQuotientLifts
 
 namespace OAI
 

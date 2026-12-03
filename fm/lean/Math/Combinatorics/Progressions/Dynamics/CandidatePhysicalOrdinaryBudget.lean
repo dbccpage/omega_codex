@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeOptionTargetObservableRegularity
-import combinatorics.progressions.lattices.AllocatedAffineCanonicalBackendBudget
+import Combinatorics.Progressions.Estimates.NativeOptionTargetObservableRegularity
+import Combinatorics.Progressions.Lattices.AllocatedAffineCanonicalBackendBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.OrdinarySplitting
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryCoordinateLinear
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.OrdinarySplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryCoordinateLinear
 
 /-! # Ordinary Coordinate Model -/
 

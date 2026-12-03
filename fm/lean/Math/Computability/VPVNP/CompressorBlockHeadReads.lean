@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockHeadStability
-import computability.vpvnp.CompressorWindowPrepared
-import computability.vpvnp.CompressorHeaderOperands
+import Computability.VPVNP.CompressorBlockHeadStability
+import Computability.VPVNP.CompressorWindowPrepared
+import Computability.VPVNP.CompressorHeaderOperands
 
 /-!
 # Read footprints of the shrinking and refresh head formulas

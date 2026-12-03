@@ -1,6 +1,6 @@
-import hierarchy.DescentClosedReset
-import hierarchy.DescentSharedCableSiblings
-import hierarchy.DescentParallelBase
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentSharedCableSiblings
+import Hierarchy.DescentParallelBase
 
 namespace OAI
 /-! # The physical grain partition of the named post-reset graph -/

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.PairedBlockContraction
+import NumberTheory.Jacobsthal.Estimates.PairedBlockContraction
 
 namespace OAI
 

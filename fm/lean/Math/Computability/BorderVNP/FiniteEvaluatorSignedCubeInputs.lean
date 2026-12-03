@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSignedCubeAllocation
-import computability.border_vnp.FiniteEvaluatorCubeArenaDictionary
+import Computability.BorderVNP.FiniteEvaluatorSignedCubeAllocation
+import Computability.BorderVNP.FiniteEvaluatorCubeArenaDictionary
 
 /-! # True signed-arena finite field lookup after the reconstructed physical team return -/
 

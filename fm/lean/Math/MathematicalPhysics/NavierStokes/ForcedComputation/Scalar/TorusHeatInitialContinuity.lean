@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatConcentration
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatEvolutionSmooth
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatPeriodicity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatConcentration
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatEvolutionSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatPeriodicity
 import Mathlib.Topology.UniformSpace.UniformApproximation
 import Mathlib.Topology.Order.LeftRight
 

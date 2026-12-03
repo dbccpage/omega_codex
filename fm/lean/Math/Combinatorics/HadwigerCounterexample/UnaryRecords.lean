@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.PrimalChannelTests
-import combinatorics.hadwiger_counterexample.CellPruning
+import Combinatorics.HadwigerCounterexample.PrimalChannelTests
+import Combinatorics.HadwigerCounterexample.CellPruning
 
 namespace OAI
 

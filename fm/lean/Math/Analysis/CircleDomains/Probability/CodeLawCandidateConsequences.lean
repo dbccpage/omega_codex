@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CodeLawCandidateBounds
-import analysis.circle_domains.probability.SlotLawMeasures
+import Analysis.CircleDomains.Probability.CodeLawCandidateBounds
+import Analysis.CircleDomains.Probability.SlotLawMeasures
 
 namespace OAI
 

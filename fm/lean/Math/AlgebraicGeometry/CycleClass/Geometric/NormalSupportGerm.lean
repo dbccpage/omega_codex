@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.NormalChartPurity
-import algebraic_topology.cohomology.singular.SupportedStalk
+import AlgebraicGeometry.CycleClass.Geometric.NormalChartPurity
+import AlgebraicTopology.Cohomology.Singular.SupportedStalk
 
 /-! # Normal Support Germ -/
 

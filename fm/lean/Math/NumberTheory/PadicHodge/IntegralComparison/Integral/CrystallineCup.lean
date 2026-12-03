@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechCupNaturality
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineInverseLimit
-import number_theory.padic_hodge.integral_comparison.crystalline.InverseLimitCoordinates
-import number_theory.padic_hodge.integral_comparison.crystalline.InverseTransitionCoordinates
-import number_theory.padic_hodge.integral_comparison.CompatibleBilinearProduct
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineInverseLimit
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.InverseLimitCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.InverseTransitionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.CompatibleBilinearProduct
 
 /-! # Crystalline Cup -/
 

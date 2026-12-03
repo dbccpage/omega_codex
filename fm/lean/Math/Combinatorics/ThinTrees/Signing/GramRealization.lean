@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.thin_trees.arithmetic.ScalarRealization
-import combinatorics.thin_trees.pencil.PointPrograms
-import combinatorics.thin_trees.rational_matrix.InverseRealization
-import combinatorics.thin_trees.signing.GramWhitening
+import Combinatorics.ThinTrees.Arithmetic.ScalarRealization
+import Combinatorics.ThinTrees.Pencil.PointPrograms
+import Combinatorics.ThinTrees.RationalMatrix.InverseRealization
+import Combinatorics.ThinTrees.Signing.GramWhitening
 
 namespace OAI
 

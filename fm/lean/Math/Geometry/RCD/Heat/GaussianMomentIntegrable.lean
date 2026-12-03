@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianMomentEnvelope
-import analysis.rcd_heat.WeightedHilbert
+import Geometry.RCD.Heat.GaussianMomentEnvelope
+import Analysis.RCDHeat.WeightedHilbert
 
 namespace OAI
 

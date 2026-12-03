@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorGroup
-import computability.vpvnp.LiveEvaluatorRAMSegment
-import computability.vpvnp.LiveGroupContraction
+import Computability.VPVNP.LiveEvaluatorGroup
+import Computability.VPVNP.LiveEvaluatorRAMSegment
+import Computability.VPVNP.LiveGroupContraction
 
 /-!
 # Path counts of the literal scheduled tail-group program

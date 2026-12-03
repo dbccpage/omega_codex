@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FpqcDualData
-import algebraic_geometry.abelian_moduli.reference_family.CartesianPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FpqcDualData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianPoints
 
 /-! # Fpqc Picard Origin -/
 

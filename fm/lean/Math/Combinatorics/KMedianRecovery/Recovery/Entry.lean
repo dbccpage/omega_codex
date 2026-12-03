@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.Clipped
+import Combinatorics.KMedianRecovery.Strictness.Clipped
 
 namespace OAI
 

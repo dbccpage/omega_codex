@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.StoppedOwnInputGeometry
-import computability.perfect_completeness.repetition.CleanPhysicalProjectedMeeting
+import Computability.PerfectCompleteness.Machines.StoppedOwnInputGeometry
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalProjectedMeeting
 
 namespace OAI
 

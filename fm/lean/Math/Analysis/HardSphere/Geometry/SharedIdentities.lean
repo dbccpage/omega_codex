@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.CoarsePhysical
-import analysis.hard_sphere.conditioning.SharedTransport
+import Analysis.HardSphere.Allocation.CoarsePhysical
+import Analysis.HardSphere.Conditioning.SharedTransport
 
 namespace OAI
 

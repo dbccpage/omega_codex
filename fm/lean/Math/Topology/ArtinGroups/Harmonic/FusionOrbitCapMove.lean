@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionProfilePositiveEvery
-import topology.artin_groups.complexes.UpperBound
+import Topology.ArtinGroups.Harmonic.FusionProfilePositiveEvery
+import Topology.ArtinGroups.Complexes.UpperBound
 
 namespace OAI
 

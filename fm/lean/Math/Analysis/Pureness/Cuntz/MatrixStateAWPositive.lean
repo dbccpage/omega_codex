@@ -1,8 +1,8 @@
-import analysis.pureness.states.NormalizedMatrixStateDiagonal
-import analysis.pureness.states.OriginalScalarNuclearQuasitrace
-import analysis.pureness.quasitrace.QuasitraceQuotientIteration
-import analysis.pureness.cuntz.FinOneMatrixTransport
-import analysis.pureness.states.RegularizedStateFreeGroupExactness
+import Analysis.Pureness.States.NormalizedMatrixStateDiagonal
+import Analysis.Pureness.States.OriginalScalarNuclearQuasitrace
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientIteration
+import Analysis.Pureness.Cuntz.FinOneMatrixTransport
+import Analysis.Pureness.States.RegularizedStateFreeGroupExactness
 
 namespace OAI
 noncomputable section

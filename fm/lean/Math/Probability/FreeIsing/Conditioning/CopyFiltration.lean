@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.CopyArrayBrownian
+import Probability.FreeIsing.Conditioning.CopyArrayBrownian
 
 namespace OAI
 

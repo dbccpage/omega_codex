@@ -1,5 +1,5 @@
-import computability.vpvnp.PolynomialBounds
-import computability.vpvnp.ProjectionDegree
+import Computability.VPVNP.PolynomialBounds
+import Computability.VPVNP.ProjectionDegree
 
 /-!
 # Closure of VP and VNP under p-projections

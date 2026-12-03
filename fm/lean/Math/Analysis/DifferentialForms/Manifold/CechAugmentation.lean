@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.CechContraction
-import analysis.differential_forms.manifold.PartitionPatch
+import Analysis.DifferentialForms.Manifold.CechContraction
+import Analysis.DifferentialForms.Manifold.PartitionPatch
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.QuasiIso
 

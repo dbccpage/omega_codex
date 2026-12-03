@@ -1,5 +1,5 @@
-import analysis.mahler.ContinuousWedge
-import analysis.mahler.SourceLevelFlux
+import Analysis.Mahler.ContinuousWedge
+import Analysis.Mahler.SourceLevelFlux
 
 namespace OAI
 

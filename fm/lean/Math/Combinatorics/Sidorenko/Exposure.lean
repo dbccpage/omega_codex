@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.PairBounds
+import Combinatorics.Sidorenko.PairBounds
 
 namespace OAI
 

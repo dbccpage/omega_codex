@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.IntrinsicEtale
+import AlgebraicGeometry.Cycles.Functoriality.IntrinsicEtale
 import Mathlib.Topology.Covering.Basic
 import Mathlib.Topology.Maps.Proper.Basic
 

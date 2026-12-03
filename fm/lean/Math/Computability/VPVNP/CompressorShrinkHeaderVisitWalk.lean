@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkHeaderGreedyWindow
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.CompressorShrinkHeaderGreedyWindow
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
 
 /-! # Three chronological header packets for an actual shrinking level -/
 

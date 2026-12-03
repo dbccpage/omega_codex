@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedCompensationCells
-import number_theory.ostmann.arithmetic.MovingIndexedCellLower
+import NumberTheory.Ostmann.Construction.SelectedCompensationCells
+import NumberTheory.Ostmann.Arithmetic.MovingIndexedCellLower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.NormalizedProjectionResidual
-import geometry.rcd.coordinates.NormalizedPairing
-import geometry.rcd.harmonic.LocalRadialDerivative
+import Geometry.RCD.Coordinates.NormalizedProjectionResidual
+import Geometry.RCD.Coordinates.NormalizedPairing
+import Geometry.RCD.Harmonic.LocalRadialDerivative
 
 namespace OAI
 

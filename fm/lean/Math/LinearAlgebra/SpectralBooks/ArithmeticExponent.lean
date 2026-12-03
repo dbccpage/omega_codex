@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.Asymptotic
-import linear_algebra.spectral_books.Circuit
-import linear_algebra.spectral_books.Flattening
+import LinearAlgebra.SpectralBooks.Asymptotic
+import LinearAlgebra.SpectralBooks.Circuit
+import LinearAlgebra.SpectralBooks.Flattening
 
 /-! # Rectangular arithmetic exponents over a field
 

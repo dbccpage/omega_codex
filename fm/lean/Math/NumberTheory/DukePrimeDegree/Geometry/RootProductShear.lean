@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.CommutatorInvariance
-import number_theory.duke_prime_degree.dynamics.RootInvariantLeaves
+import NumberTheory.DukePrimeDegree.Geometry.CommutatorInvariance
+import NumberTheory.DukePrimeDegree.Dynamics.RootInvariantLeaves
 
 namespace OAI
 

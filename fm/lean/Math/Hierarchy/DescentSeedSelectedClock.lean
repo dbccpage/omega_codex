@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedChosenLayoutCore
-import hierarchy.DescentSeedNativeGeometryPrice
-import hierarchy.DescentSeedResetFill
-import hierarchy.DescentSeedFirstDonorRate
-import hierarchy.DescentSeedStageCharge
+import Hierarchy.DescentSeedChosenLayoutCore
+import Hierarchy.DescentSeedNativeGeometryPrice
+import Hierarchy.DescentSeedResetFill
+import Hierarchy.DescentSeedFirstDonorRate
+import Hierarchy.DescentSeedStageCharge
 
 namespace OAI
 /-! # Choosing the two initialization pitches from the actual first two readers -/

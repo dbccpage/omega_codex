@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.MapOutput
-import combinatorics.triangle_removal.queries.MarkedChild
+import Combinatorics.TriangleRemoval.Process.MapOutput
+import Combinatorics.TriangleRemoval.Queries.MarkedChild
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicSchwartz
+import RepresentationTheory.Theta.Kernel.IntrinsicSchwartz
 
 /-! # Intrinsic Phase Cosets -/
 

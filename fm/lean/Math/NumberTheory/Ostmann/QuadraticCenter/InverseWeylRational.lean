@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.InverseWeylPhase
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylPhase
 
 namespace OAI
 

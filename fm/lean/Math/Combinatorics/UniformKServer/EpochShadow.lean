@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.BoundedFilter
-import combinatorics.uniform_k_server.Fallback
-import combinatorics.uniform_k_server.Epochs
+import Combinatorics.UniformKServer.BoundedFilter
+import Combinatorics.UniformKServer.Fallback
+import Combinatorics.UniformKServer.Epochs
 
 namespace OAI
 

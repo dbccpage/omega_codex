@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.obstructions.BoundedClassNowhereDense
-import geometry.isometric_immersion.obstructions.PatchObstructionSet
-import geometry.isometric_immersion.metrics.MetricPatchOpen
+import Geometry.IsometricImmersion.Obstructions.BoundedClassNowhereDense
+import Geometry.IsometricImmersion.Obstructions.PatchObstructionSet
+import Geometry.IsometricImmersion.Metrics.MetricPatchOpen
 
 namespace OAI
 

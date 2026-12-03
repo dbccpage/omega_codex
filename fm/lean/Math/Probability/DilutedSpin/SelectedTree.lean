@@ -1,5 +1,5 @@
-import probability.diluted_spin.GlobalSelectedError
-import probability.diluted_spin.TreeMeasurable
+import Probability.DilutedSpin.GlobalSelectedError
+import Probability.DilutedSpin.TreeMeasurable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.TameRoughInverse
+import Geometry.PrescribedRicci.TameRoughInverse
 
 namespace OAI
 

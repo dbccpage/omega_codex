@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.jacobsthal.analysis.PairDensityExpansion
+import NumberTheory.Jacobsthal.Analysis.PairDensityExpansion
 
 namespace OAI
 

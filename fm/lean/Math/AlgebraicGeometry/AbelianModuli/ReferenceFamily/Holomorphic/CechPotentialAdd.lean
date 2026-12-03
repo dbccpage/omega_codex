@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.CechPotentialMem
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CechDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.CechPotentialMem
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CechDifferential
 
 /-! # Cech Potential Add -/
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallFinite
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallLevelFiniteCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CoefficientReduction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallFinite
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallLevelFiniteCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CoefficientReduction
 
 /-! # Finite Reduction -/
 

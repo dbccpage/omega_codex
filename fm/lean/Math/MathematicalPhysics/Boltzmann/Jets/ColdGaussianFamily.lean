@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralFixedPoint
-import mathematical_physics.boltzmann.collision.GaussianEstimates
-import mathematical_physics.boltzmann.collision.GaussianLocalExistence
-import mathematical_physics.boltzmann.jets.JetBarriers
-import mathematical_physics.boltzmann.jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralFixedPoint
+import MathematicalPhysics.Boltzmann.Collision.GaussianEstimates
+import MathematicalPhysics.Boltzmann.Collision.GaussianLocalExistence
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.Tactic.FunProp

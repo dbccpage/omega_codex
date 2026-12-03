@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularSectionFixedPair
-import algebraic_geometry.hodge_conjecture.degree_two.FinOneNormalResidue
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorWinding
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularSectionFixedPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FinOneNormalResidue
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorWinding
 
 /-! # Divisor Regular -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
-import algebraic_geometry.resolution.blowups.boundary_model.EquationCongruence
-import algebraic_geometry.resolution.blowups.boundary.ChartEtaleBaseChange
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.EquationCongruence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ChartEtaleBaseChange
 
 /-! # Center Etale Base Change -/
 

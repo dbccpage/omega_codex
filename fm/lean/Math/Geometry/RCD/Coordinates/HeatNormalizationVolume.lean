@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatGaussianRadius
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Heat.HeatGaussianRadius
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

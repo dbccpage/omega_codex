@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularVolumeConvergence
-import geometry.rcd.coordinates.TwoGeometricInputs
+import Geometry.RCD.Coordinates.RegularVolumeConvergence
+import Geometry.RCD.Coordinates.TwoGeometricInputs
 
 namespace OAI
 

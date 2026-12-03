@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.IsoPullback
-import algebraic_geometry.picard.poincare_bundle.geometric.PullHom
-import algebraic_geometry.picard.poincare_bundle.DescentReindexing
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.IsoPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.DescentReindexing
 
 /-! # Over Line Pullback -/
 

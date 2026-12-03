@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.relative.SlantExteriorAssociativity
-import algebraic_geometry.cycle_class.thom.relative.SlantNaturality
-import algebraic_geometry.cycle_class.thom.intersection.TwoSupportCup
+import AlgebraicGeometry.CycleClass.Thom.Relative.SlantExteriorAssociativity
+import AlgebraicGeometry.CycleClass.Thom.Relative.SlantNaturality
+import AlgebraicGeometry.CycleClass.Thom.Intersection.TwoSupportCup
 
 /-! # Slant Projection -/
 

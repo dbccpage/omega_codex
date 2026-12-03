@@ -1,6 +1,6 @@
 import Mathlib.Data.Fin.Tuple.Finset
-import combinatorics.progressions.fixed_density.ConfigurationWeightedDefect
-import combinatorics.progressions.fixed_density.HypergraphBundleRelativeCounting
+import Combinatorics.Progressions.FixedDensity.ConfigurationWeightedDefect
+import Combinatorics.Progressions.FixedDensity.HypergraphBundleRelativeCounting
 
 namespace OAI
 

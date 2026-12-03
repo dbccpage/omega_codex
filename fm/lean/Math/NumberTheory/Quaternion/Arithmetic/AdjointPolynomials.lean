@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.RationalZariski
-import number_theory.quaternion.arithmetic.FiniteConnectedAction
+import NumberTheory.ArithmeticGroups.Lattices.RationalZariski
+import NumberTheory.Quaternion.Arithmetic.FiniteConnectedAction
 import Mathlib.Data.Matrix.Basis
 
 /-! # Adjoint Polynomials -/

@@ -1,4 +1,4 @@
-import analysis.free_group_factor.GlobalODE
+import Analysis.FreeGroupFactor.GlobalODE
 
 namespace OAI
 

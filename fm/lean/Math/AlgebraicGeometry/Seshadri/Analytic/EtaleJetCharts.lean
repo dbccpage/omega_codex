@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.GeneratedEtaleCoordinates
-import algebraic_geometry.seshadri.analytic.CoordinateJets
-import algebraic_geometry.seshadri.analytic.PointCharts
+import AlgebraicGeometry.Seshadri.Geometry.GeneratedEtaleCoordinates
+import AlgebraicGeometry.Seshadri.Analytic.CoordinateJets
+import AlgebraicGeometry.Seshadri.Analytic.PointCharts
 
 namespace OAI
 

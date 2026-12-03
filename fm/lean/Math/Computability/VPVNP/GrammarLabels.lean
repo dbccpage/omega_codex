@@ -1,5 +1,5 @@
-import computability.vpvnp.ParseGrammar
-import computability.vpvnp.PairedFamily
+import Computability.VPVNP.ParseGrammar
+import Computability.VPVNP.PairedFamily
 
 /-!
 # Integer polynomials in the grammar labels

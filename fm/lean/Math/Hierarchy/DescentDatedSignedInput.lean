@@ -1,9 +1,9 @@
-import hierarchy.DescentSignedProgram
-import hierarchy.DescentDatedMaterialForward
-import hierarchy.DescentDatedPriorHeaderPorts
-import hierarchy.DescentDatedOrdinarySignedInvoice
-import hierarchy.DescentOrdinaryMarkPhase
-import hierarchy.DescentOrdinaryPeerRows
+import Hierarchy.DescentSignedProgram
+import Hierarchy.DescentDatedMaterialForward
+import Hierarchy.DescentDatedPriorHeaderPorts
+import Hierarchy.DescentDatedOrdinarySignedInvoice
+import Hierarchy.DescentOrdinaryMarkPhase
+import Hierarchy.DescentOrdinaryPeerRows
 
 namespace OAI
 /-! Address every original input to the signed ordinary date in genuine preceding phases. -/

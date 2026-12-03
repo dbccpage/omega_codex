@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.SourceLocalPrediction
-import analysis.lipschitz_hilbert.trees.SourceMassStopping
-import analysis.lipschitz_hilbert.trees.SourceStoppedError
+import Analysis.LipschitzHilbert.Phase.SourceLocalPrediction
+import Analysis.LipschitzHilbert.Trees.SourceMassStopping
+import Analysis.LipschitzHilbert.Trees.SourceStoppedError
 
 namespace OAI
 

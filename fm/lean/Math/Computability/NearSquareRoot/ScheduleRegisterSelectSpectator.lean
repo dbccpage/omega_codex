@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterSelectMix
-import computability.near_square_root.KernelScaleSpectator
-import computability.integer_multiplication.Match
+import Computability.NearSquareRoot.ScheduleRegisterSelectMix
+import Computability.NearSquareRoot.KernelScaleSpectator
+import Computability.IntegerMultiplication.Match
 
 /-! # Tag-independent transport commands for the scale bank
 

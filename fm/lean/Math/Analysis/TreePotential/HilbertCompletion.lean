@@ -1,4 +1,4 @@
-import analysis.tree_potential.SegmentEndpoints
+import Analysis.TreePotential.SegmentEndpoints
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.WeightedDistanceSourceMapping
-import measure_theory.falconer.estimates.ActualTwoPointDerivatives
+import MeasureTheory.Falconer.Estimates.WeightedDistanceSourceMapping
+import MeasureTheory.Falconer.Estimates.ActualTwoPointDerivatives
 
 namespace OAI
 

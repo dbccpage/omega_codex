@@ -1,4 +1,4 @@
-import probability.radial_transition.ScaleSequence
+import Probability.RadialTransition.ScaleSequence
 
 namespace OAI
 

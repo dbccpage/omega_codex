@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoreKinetic
+import Analysis.CoulombIonization.FormDomain.CoreKinetic
 
 namespace OAI
 

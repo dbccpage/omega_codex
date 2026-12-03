@@ -1,4 +1,4 @@
-import analysis.fourier.radial.BRConjecture
+import Analysis.Fourier.Radial.BRConjecture
 import Mathlib.Analysis.Normed.Operator.Extend
 
 open OAI.Analysis.Fourier.Wave

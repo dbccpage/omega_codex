@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.BinaryFusionJointLaw
-import probability.free_ising.gaussian.LinearSignalTilt
+import Probability.FreeIsing.Gaussian.BinaryFusionJointLaw
+import Probability.FreeIsing.Gaussian.LinearSignalTilt
 
 namespace OAI
 

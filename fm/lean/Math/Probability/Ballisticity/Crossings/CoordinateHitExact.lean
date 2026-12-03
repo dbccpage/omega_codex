@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.TubeEndpoint
-import probability.ballisticity.estimates.DirectBridge
+import Probability.Ballisticity.Geometry.TubeEndpoint
+import Probability.Ballisticity.Estimates.DirectBridge
 
 namespace OAI
 

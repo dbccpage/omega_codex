@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalDenominator
-import combinatorics.edit_approximation.numerics.NumericalWork
+import Combinatorics.EditApproximation.Refinement.PhysicalDenominator
+import Combinatorics.EditApproximation.Numerics.NumericalWork
 
 namespace OAI
 

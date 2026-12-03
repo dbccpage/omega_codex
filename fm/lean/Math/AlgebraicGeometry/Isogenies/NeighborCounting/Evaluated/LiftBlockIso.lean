@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationActionIso
-import algebraic_geometry.isogenies.neighbor_counting.lifted.GeometricBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationActionIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.GeometricBlockIso
 
 /-! # Lift Block Iso -/
 

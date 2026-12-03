@@ -1,4 +1,4 @@
-import computability.integer_multiplication.lea.Assembly
+import Computability.IntegerMultiplication.Lea.Assembly
 
 namespace OAI
 namespace Computability

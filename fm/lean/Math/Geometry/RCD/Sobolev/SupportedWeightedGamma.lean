@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SupportedGammaIntegral
+import Geometry.RCD.Sobolev.SupportedGammaIntegral
 
 namespace OAI
 

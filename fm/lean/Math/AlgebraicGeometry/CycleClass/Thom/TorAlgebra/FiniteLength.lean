@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.Finite
-import algebraic_geometry.cycle_class.thom.tor_algebra.Support
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Finite
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Support
 import Mathlib.RingTheory.KrullDimension.Module
 import Mathlib.RingTheory.HopkinsLevitzki
 import Mathlib.Algebra.Module.Torsion.Basic

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartFrameCutoff
-import algebraic_geometry.divisor_class.chern.holomorphic.ProjectionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartFrameCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ProjectionCoordinates
 
 /-! # Anti Schwartz Tests -/
 

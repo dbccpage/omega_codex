@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.SecondAllIntegral
-import number_theory.dirichlet_l.descent.SecondBalancedPhysical
-import number_theory.dirichlet_l.descent.SecondBalancedSource
+import NumberTheory.DirichletL.Descent.SecondAllIntegral
+import NumberTheory.DirichletL.Descent.SecondBalancedPhysical
+import NumberTheory.DirichletL.Descent.SecondBalancedSource
 
 namespace OAI
 

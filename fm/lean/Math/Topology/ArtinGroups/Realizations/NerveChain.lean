@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.realizations.RealizeSimplex
-import topology.artin_groups.realizations.WeightDim
-import topology.artin_groups.harmonic.SimplexSupport
+import Topology.ArtinGroups.Realizations.RealizeSimplex
+import Topology.ArtinGroups.Realizations.WeightDim
+import Topology.ArtinGroups.Harmonic.SimplexSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.BinaryExposureTree
-import number_theory.ostmann.characters.PairedFrequencyProbability
+import NumberTheory.Ostmann.Characters.BinaryExposureTree
+import NumberTheory.Ostmann.Characters.PairedFrequencyProbability
 
 namespace OAI
 

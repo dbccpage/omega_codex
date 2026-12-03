@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingCopy
-import computability.near_square_root.ScheduleStagingPorts
+import Computability.NearSquareRoot.ScheduleStagingCopy
+import Computability.NearSquareRoot.ScheduleStagingPorts
 
 /-!
 # Giving a staged request to the public multiplier

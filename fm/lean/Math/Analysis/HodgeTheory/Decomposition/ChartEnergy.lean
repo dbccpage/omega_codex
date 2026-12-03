@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ChartTestDifferentials
-import analysis.hodge_theory.decomposition.SchwartzEnergy
+import Analysis.HodgeTheory.Decomposition.ChartTestDifferentials
+import Analysis.HodgeTheory.Decomposition.SchwartzEnergy
 
 /-! # Chart Energy -/
 

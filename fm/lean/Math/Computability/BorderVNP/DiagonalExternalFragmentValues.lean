@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFragmentEndData
+import Computability.BorderVNP.DiagonalExternalFragmentEndData
 
 /-! # Full restored evaluator bank and report tail -/
 

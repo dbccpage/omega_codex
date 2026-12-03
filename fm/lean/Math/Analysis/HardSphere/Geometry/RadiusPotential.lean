@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.PairHistory
+import Analysis.HardSphere.Geometry.PairHistory
 
 namespace OAI
 

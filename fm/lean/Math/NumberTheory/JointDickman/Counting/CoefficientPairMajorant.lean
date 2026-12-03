@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.CoefficientSieveMajorant
-import number_theory.joint_dickman.arithmetic.GoodPrimeDensity
-import number_theory.joint_dickman.amplification.TwoFormLocalBound
+import NumberTheory.JointDickman.Arithmetic.CoefficientSieveMajorant
+import NumberTheory.JointDickman.Arithmetic.GoodPrimeDensity
+import NumberTheory.JointDickman.Amplification.TwoFormLocalBound
 
 namespace OAI
 

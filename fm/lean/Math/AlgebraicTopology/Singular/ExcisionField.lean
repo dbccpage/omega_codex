@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.ExcisionCoverSmall
+import AlgebraicTopology.Singular.ExcisionCoverSmall
 import Mathlib.Algebra.Category.ModuleCat.Colimits
-import algebraic_topology.singular.ExcisionOpenCover
+import AlgebraicTopology.Singular.ExcisionOpenCover
 
 /-! # Excision Field -/
 

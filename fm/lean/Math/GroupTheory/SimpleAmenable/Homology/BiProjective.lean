@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.TotalSingle
+import GroupTheory.SimpleAmenable.Homology.TotalSingle
 
 namespace OAI
 

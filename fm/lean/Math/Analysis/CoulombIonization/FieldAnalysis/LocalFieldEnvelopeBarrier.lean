@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BallAverageKernelBarrier
+import Analysis.CoulombIonization.RadialBounds.BallAverageKernelBarrier
 
 namespace OAI
 

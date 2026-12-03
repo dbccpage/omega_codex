@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatGaussianBound
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatGaussianBound
 import Mathlib.Analysis.Calculus.SmoothSeries
 import Mathlib.Analysis.Complex.Basic
 

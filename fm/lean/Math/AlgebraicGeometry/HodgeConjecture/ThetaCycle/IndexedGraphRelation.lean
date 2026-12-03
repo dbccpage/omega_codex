@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicTensorComplexCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.ReindexTheta
-import algebraic_geometry.hodge_conjecture.theta_cycle.MovingTotalPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicTensorComplexCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ReindexTheta
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MovingTotalPeriod
 
 /-! # Indexed Graph Relation -/
 

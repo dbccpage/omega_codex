@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentReachedOrdinaryVenueSpace
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentReachedOrdinaryVenueSpace
 
 namespace OAI
 /-! # The original numbered ordinary date has room for every returned venue bank -/

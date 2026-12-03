@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitiveVolumeTariff
-import hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentPrimitiveVolumeTariff
+import Hierarchy.DescentResetReceivedVolume
 
 namespace OAI
 /-! # Primitive-role traffic in the original reset actor calendar -/

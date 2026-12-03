@@ -1,9 +1,9 @@
-import computability.border_vnp.RoutingISAScheduleClock
-import computability.border_vnp.CubeTeamOwnedRun
-import computability.border_vnp.CubeTeamRowClockStages
-import computability.border_vnp.CubeHostScatterTeamClock
-import computability.border_vnp.CubeScatterPaddingCost
-import computability.border_vnp.DiagonalTallyAlign
+import Computability.BorderVNP.RoutingISAScheduleClock
+import Computability.BorderVNP.CubeTeamOwnedRun
+import Computability.BorderVNP.CubeTeamRowClockStages
+import Computability.BorderVNP.CubeHostScatterTeamClock
+import Computability.BorderVNP.CubeScatterPaddingCost
+import Computability.BorderVNP.DiagonalTallyAlign
 
 /-! # Charging the local cube passes and the packet ID loop
 

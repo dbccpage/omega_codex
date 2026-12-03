@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.StalkExactFunctor
+import AlgebraicGeometry.Comparison.Betti.Module.StalkExactFunctor
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

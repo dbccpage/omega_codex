@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionGridPassSpace
-import computability.near_square_root.BoundedProduct
-import computability.integer_multiplication.code.List
-import computability.integer_multiplication.code.Carry
+import Computability.NearSquareRoot.PrecisionGridPassSpace
+import Computability.NearSquareRoot.BoundedProduct
+import Computability.IntegerMultiplication.Code.List
+import Computability.IntegerMultiplication.Code.Carry
 
 /-! # Reusing workspace between independent controlled rows
 

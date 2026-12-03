@@ -1,5 +1,5 @@
-import analysis.pureness.states.NormalizedMatrixStateUltraproduct
-import analysis.pureness.quasitrace.QuasitraceMatrixDiagonal
+import Analysis.Pureness.States.NormalizedMatrixStateUltraproduct
+import Analysis.Pureness.Quasitrace.QuasitraceMatrixDiagonal
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import three_flat.routing.CallTagSort
-import three_flat.routing.CallTagWord
-import three_flat.FlipPins
+import ThreeFlat.Routing.CallTagSort
+import ThreeFlat.Routing.CallTagWord
+import ThreeFlat.FlipPins
 
 namespace OAI
 /-! # A tag verifier on flags and unit identifiers

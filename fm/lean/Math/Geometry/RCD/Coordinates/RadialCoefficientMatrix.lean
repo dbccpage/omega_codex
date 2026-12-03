@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.MatrixNormConversion
+import Geometry.RCD.Coordinates.MatrixNormConversion
 
 namespace OAI
 

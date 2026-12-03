@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.RestrictedSymbolGradeIteration
+import Combinatorics.Progressions.Dynamics.RestrictedSymbolGradeIteration
 
 namespace OAI
 

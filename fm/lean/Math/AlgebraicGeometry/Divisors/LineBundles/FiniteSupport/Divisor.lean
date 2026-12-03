@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.DivisorNorm
-import algebraic_geometry.divisors.line_bundles.finite.PointSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.DivisorNorm
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PointSupport
 
 /-! # Divisor -/
 

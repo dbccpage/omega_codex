@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.GeneratorShift
-import optimization.linear_programming.compression.ServiceTableOrder
+import Optimization.LinearProgramming.Compression.GeneratorShift
+import Optimization.LinearProgramming.Compression.ServiceTableOrder
 
 /-! ## Reconstruction of the sorted generator set after native insertion -/
 

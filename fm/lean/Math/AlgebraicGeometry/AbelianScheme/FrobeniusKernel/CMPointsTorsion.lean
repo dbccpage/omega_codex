@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Cartier
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Cartier
 
 /-! # CM Points Torsion -/
 

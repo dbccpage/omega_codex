@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.fibers.ConcreteFiberHomCoordinates
-import algebra.auslander_reiten.hom_complex.FullHomShiftedMaps
-import algebra.auslander_reiten.hom_complex.TensorFullHomZero
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberHomCoordinates
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedMaps
+import Algebra.AuslanderReiten.HomComplex.TensorFullHomZero
 
 namespace OAI
 

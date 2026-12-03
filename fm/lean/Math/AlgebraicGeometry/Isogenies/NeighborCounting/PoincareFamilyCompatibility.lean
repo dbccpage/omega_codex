@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareCocycle
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareCocycle
 
 /-! # Poincare Family Compatibility -/
 

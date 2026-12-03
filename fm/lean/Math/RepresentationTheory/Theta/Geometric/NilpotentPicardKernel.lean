@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.square_zero.RelativeKernel
-import representation_theory.theta.geometric.NestedReductionMaps
+import RepresentationTheory.Theta.Geometric.SquareZero.RelativeKernel
+import RepresentationTheory.Theta.Geometric.NestedReductionMaps
 
 /-! # Nilpotent Picard Kernel -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.IntervalDensity
+import Probability.SLE.IntervalDensity
 
 namespace OAI
 

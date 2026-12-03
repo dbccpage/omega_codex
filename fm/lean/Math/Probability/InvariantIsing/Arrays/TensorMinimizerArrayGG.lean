@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorArrayResidual
-import probability.invariant_ising.arrays.TensorPerturbationObjective
-import probability.invariant_ising.arrays.TensorGGRate
+import Probability.InvariantIsing.Arrays.TensorArrayResidual
+import Probability.InvariantIsing.Arrays.TensorPerturbationObjective
+import Probability.InvariantIsing.Arrays.TensorGGRate
 
 namespace OAI
 

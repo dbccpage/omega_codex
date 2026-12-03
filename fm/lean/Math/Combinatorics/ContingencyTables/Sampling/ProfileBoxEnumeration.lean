@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileBoxIndex
-import combinatorics.contingency_tables.machines.CompletionEnumerationProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileBoxIndex
+import Combinatorics.ContingencyTables.Machines.CompletionEnumerationProgram
 
 namespace OAI
 

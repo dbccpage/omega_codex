@@ -1,4 +1,4 @@
-import combinatorics.crossing.AssembledEdge
+import Combinatorics.Crossing.AssembledEdge
 
 namespace OAI
 

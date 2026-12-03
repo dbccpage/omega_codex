@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SingularSubdivision
+import GroupTheory.FiniteType.SingularSubdivision
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CornerCyclicImplementation
+import Analysis.Commutator.CornerCyclicImplementation
 
 namespace OAI
 

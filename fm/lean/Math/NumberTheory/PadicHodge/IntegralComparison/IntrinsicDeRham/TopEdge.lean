@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.smooth.FormDegreeBound
-import number_theory.padic_hodge.integral_comparison.smooth.FormCoherence
-import number_theory.padic_hodge.integral_comparison.module_cech.DimensionBound
-import number_theory.padic_hodge.integral_comparison.TopRowEdgeSurjective
-import number_theory.padic_hodge.integral_comparison.TopRowEdgeNaturality
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechComplex
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.FormDegreeBound
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.FormCoherence
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.DimensionBound
+import NumberTheory.PadicHodge.IntegralComparison.TopRowEdgeSurjective
+import NumberTheory.PadicHodge.IntegralComparison.TopRowEdgeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechComplex
 import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-! # Top Edge -/

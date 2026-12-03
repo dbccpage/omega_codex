@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SmallWeightedPhysicalReplacement
-import combinatorics.progressions.lattices.PrimeFamilyCutoff
+import Combinatorics.Progressions.Estimates.SmallWeightedPhysicalReplacement
+import Combinatorics.Progressions.Lattices.PrimeFamilyCutoff
 
 namespace OAI
 

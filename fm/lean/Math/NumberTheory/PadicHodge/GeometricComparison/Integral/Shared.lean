@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.Geometry
-import number_theory.padic_hodge.geometric_comparison.SemilinearCharpolyTo
-import number_theory.padic_hodge.geometric_comparison.integral.FrobeniusAdapter
-import number_theory.padic_hodge.integral_comparison.Interfaces
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearCharpolyTo
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FrobeniusAdapter
+import NumberTheory.PadicHodge.IntegralComparison.Interfaces
 
 /-! # Shared -/
 

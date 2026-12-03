@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.clusters.ClusterObject
-import probability.critical_percolation.modular.ObjectAvoidMass
+import Probability.CriticalPercolation.Clusters.ClusterObject
+import Probability.CriticalPercolation.Modular.ObjectAvoidMass
 
 namespace OAI
 

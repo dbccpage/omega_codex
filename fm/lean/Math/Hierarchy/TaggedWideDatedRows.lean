@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideChronologicalOrder
-import hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWideChronologicalOrder
+import Hierarchy.TaggedWireRoleIndices
 
 namespace OAI
 /-! # Physical original RAM rows underlying each dated graph -/

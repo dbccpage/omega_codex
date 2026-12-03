@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.FiniteSeedPacking
+import Analysis.RieszRectifiability.Packing.FiniteSeedPacking
 
 namespace OAI
 

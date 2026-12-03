@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.EquationEulerLength
+import AlgebraicGeometry.Divisors.LineBundles.EquationEulerLength
 import Mathlib.Algebra.Module.Torsion.Basic
 
 /-! # Equation Finite Length -/

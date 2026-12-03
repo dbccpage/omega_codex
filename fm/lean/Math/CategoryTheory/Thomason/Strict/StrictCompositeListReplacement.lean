@@ -1,4 +1,4 @@
-import category_theory.thomason.simplicial.CanonicalExtensionCartesian
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionCartesian
 import Mathlib.CategoryTheory.Category.Basic
 import Mathlib.CategoryTheory.Functor.Basic
 import Mathlib.CategoryTheory.Limits.Cones

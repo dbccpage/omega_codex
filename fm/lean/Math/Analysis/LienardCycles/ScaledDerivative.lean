@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.FiberQuotient
+import Analysis.LienardCycles.FiberQuotient
 
 namespace OAI
 

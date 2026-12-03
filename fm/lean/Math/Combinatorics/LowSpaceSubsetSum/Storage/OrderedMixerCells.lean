@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.StoredOrderedMixers
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredOrderedMixers
 
 namespace OAI
 

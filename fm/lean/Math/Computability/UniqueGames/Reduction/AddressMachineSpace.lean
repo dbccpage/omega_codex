@@ -1,8 +1,8 @@
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
-import computability.unique_games.reduction.MachineAddressEdgeLemmas
-import computability.unique_games.reduction.MachineAddressHeaders
-import computability.unique_games.reduction.SourceEquationLookupLemmas
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Reduction.MachineAddressEdgeLemmas
+import Computability.UniqueGames.Reduction.MachineAddressHeaders
+import Computability.UniqueGames.Reduction.SourceEquationLookupLemmas
 
 namespace OAI
 

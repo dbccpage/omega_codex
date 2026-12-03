@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.PackedFrozenPacketDirectories
-import computability.border_vnp.PackedTerminalSignedHeaderDepth
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.PackedFrozenPacketDirectories
+import Computability.BorderVNP.PackedTerminalSignedHeaderDepth
 
 /-! # The whole receiving-cell scanner fits the selected signed task -/
 

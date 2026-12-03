@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.gaussian.GaussianSquareVariance
+import Probability.SKValue.Gaussian.GaussianSquareVariance
 
 namespace OAI
 

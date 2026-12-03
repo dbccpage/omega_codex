@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.ConvolutionJet
-import linear_algebra.finite_fourier.ConvolutionJetCircuitDescent
-import linear_algebra.finite_fourier.ConvolutionJetParallel
-import linear_algebra.finite_fourier.CircuitLinearity
+import LinearAlgebra.FiniteFourier.ConvolutionJet
+import LinearAlgebra.FiniteFourier.ConvolutionJetCircuitDescent
+import LinearAlgebra.FiniteFourier.ConvolutionJetParallel
+import LinearAlgebra.FiniteFourier.CircuitLinearity
 
 /-! # Running scalar circuits on quadratic coordinates of jet-valued rows -/
 

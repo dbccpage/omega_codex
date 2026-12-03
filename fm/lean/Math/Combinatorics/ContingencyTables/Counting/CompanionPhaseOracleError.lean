@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseWords
-import combinatorics.contingency_tables.transport.FiniteIndependentFailures
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseWords
+import Combinatorics.ContingencyTables.Transport.FiniteIndependentFailures
 
 namespace OAI
 

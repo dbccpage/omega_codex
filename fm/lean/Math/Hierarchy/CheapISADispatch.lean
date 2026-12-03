@@ -1,4 +1,4 @@
-import hierarchy.CheapISAMachine
+import Hierarchy.CheapISAMachine
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 

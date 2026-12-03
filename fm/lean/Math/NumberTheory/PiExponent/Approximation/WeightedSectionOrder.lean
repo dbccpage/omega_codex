@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.WeightedLocalSheaf
-import number_theory.pi_exponent.local_algebra.LocalSectionOrder
-import number_theory.pi_exponent.polynomials.WeightedMonomialPole
+import NumberTheory.PiExponent.Geometry.WeightedLocalSheaf
+import NumberTheory.PiExponent.LocalAlgebra.LocalSectionOrder
+import NumberTheory.PiExponent.Polynomials.WeightedMonomialPole
 
 namespace OAI
 

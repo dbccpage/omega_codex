@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.Finite
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Finite
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
 
 /-! # Local Finite -/
 

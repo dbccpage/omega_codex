@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.Interior
-import analysis.pde.dirichlet.periodic.Data
-import analysis.pde.dirichlet.DataGradient
+import Analysis.PDE.Dirichlet.Periodic.Interior
+import Analysis.PDE.Dirichlet.Periodic.Data
+import Analysis.PDE.Dirichlet.DataGradient
 
 open Set Filter Module
 open scoped Topology Matrix ComplexOrder

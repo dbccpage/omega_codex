@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.Fg
+import ArithmeticGeometry.Models.SpreadingOut.Fg
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.Geometrically.Connected

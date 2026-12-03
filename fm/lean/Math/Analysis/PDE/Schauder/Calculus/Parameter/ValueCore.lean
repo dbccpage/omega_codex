@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.TransformedBackground
+import Analysis.PDE.Schauder.Calculus.TransformedBackground
 
 /-! Pointwise physical Hessian evaluation, independent of parameter and lattice types. -/
 noncomputable section

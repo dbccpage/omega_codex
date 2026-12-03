@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.BandRemoval
+import NumberTheory.TotientAsymptotic.BandRemoval
 
 namespace OAI
 

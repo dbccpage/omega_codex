@@ -1,5 +1,5 @@
-import combinatorics.crossing.AffineSubdivisionRefinement
-import combinatorics.crossing.PolygonalNormalization
+import Combinatorics.Crossing.AffineSubdivisionRefinement
+import Combinatorics.Crossing.PolygonalNormalization
 
 namespace OAI
 

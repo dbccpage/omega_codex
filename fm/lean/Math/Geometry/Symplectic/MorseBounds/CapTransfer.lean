@@ -1,5 +1,5 @@
-import geometry.symplectic.morse_bounds.Periodization
-import geometry.symplectic.morse_bounds.CapEnd
+import Geometry.Symplectic.MorseBounds.Periodization
+import Geometry.Symplectic.MorseBounds.CapEnd
 
 namespace OAI
 

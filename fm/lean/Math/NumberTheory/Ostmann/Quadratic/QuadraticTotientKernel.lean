@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Totient
-import number_theory.ostmann.quadratic.QuadraticGcdReduction
-import number_theory.ostmann.quadratic.QuadraticSmallKernelCharacter
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdReduction
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelCharacter
 
 namespace OAI
 

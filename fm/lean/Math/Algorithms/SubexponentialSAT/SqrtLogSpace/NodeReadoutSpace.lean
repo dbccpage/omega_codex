@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
-import algorithms.subexponential_sat.ListRegisterProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.ListRegisterProgram
 
 /-! Actual node-array readout after all finite-difference pairs. The fixed
 cleanup pays for transient lower words and clears the old output. Preserved

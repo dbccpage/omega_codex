@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.Pinching
+import InformationTheory.AmplitudeDamping.Pinching
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.NormalPairRestriction
-import algebraic_geometry.cycle_class.thom.open.NormalPairAnalytic
-import algebraic_geometry.cycle_class.thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalPairRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalPairAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Degree
 import Mathlib.Topology.Metrizable.Basic
 
 /-! # Open Naturality -/

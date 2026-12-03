@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.InitialContinuation
-import analysis.ancient_flat.regularity.LowerOrderHolder
+import Analysis.AncientFlat.Evolution.InitialContinuation
+import Analysis.AncientFlat.Regularity.LowerOrderHolder
 
 namespace OAI
 noncomputable section

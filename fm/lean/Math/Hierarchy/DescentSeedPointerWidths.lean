@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandWidth
-import hierarchy.DescentSeedChosenLayoutCore
-import hierarchy.DescentSeedInitialArgumentCapacity
+import Hierarchy.DescentOperandWidth
+import Hierarchy.DescentSeedChosenLayoutCore
+import Hierarchy.DescentSeedInitialArgumentCapacity
 
 namespace OAI
 /-! # All four original pointer components fit in the calibrated seed operand header -/

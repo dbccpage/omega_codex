@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanChartSlackRealization
-import group_theory.polycyclic_recognition.analysis.SupportedCellOccupation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanChartSlackRealization
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedCellOccupation
 
 namespace OAI
 

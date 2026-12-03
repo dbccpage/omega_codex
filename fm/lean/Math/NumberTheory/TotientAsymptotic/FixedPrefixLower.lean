@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FixedTerminalLower
+import NumberTheory.TotientAsymptotic.FixedTerminalLower
 
 namespace OAI
 

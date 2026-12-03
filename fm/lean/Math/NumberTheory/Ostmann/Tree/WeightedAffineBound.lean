@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.WeightedAffine
+import NumberTheory.Ostmann.Tree.WeightedAffine
 
 namespace OAI
 

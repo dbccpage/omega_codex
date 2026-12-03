@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.LoopSphere
-import algebra.group_ring.CellModule
+import Algebra.GroupRing.LoopSphere
+import Algebra.GroupRing.CellModule
 
 namespace OAI
 

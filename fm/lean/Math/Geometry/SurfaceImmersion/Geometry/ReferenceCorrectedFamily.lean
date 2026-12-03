@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ReferencePerturbationStability
-import geometry.surface_immersion.correction.SmoothPrimitiveFamily
+import Geometry.SurfaceImmersion.Geometry.ReferencePerturbationStability
+import Geometry.SurfaceImmersion.Correction.SmoothPrimitiveFamily
 
 namespace OAI
 

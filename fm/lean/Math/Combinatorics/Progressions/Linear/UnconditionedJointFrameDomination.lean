@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.UnconditionedSmoothSlopeCap
-import combinatorics.progressions.lattices.IntegerBoxUniformWeightVolume
-import combinatorics.progressions.lattices.RoundedAffineLifts
-import combinatorics.progressions.probability.PositiveDensityNormalization
+import Combinatorics.Progressions.Estimates.UnconditionedSmoothSlopeCap
+import Combinatorics.Progressions.Lattices.IntegerBoxUniformWeightVolume
+import Combinatorics.Progressions.Lattices.RoundedAffineLifts
+import Combinatorics.Progressions.Probability.PositiveDensityNormalization
 
 namespace OAI
 

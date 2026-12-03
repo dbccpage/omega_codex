@@ -1,5 +1,5 @@
-import geometry.nikodym.StripMeasurability
-import geometry.nikodym.DirectionChartLp
+import Geometry.Nikodym.StripMeasurability
+import Geometry.Nikodym.DirectionChartLp
 
 open OAI.Analysis.Fourier.Wave
 

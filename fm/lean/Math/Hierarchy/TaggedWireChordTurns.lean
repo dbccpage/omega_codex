@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireChordRouter
-import hierarchy.TaggedWireSiteTurns
+import Hierarchy.TaggedWireChordRouter
+import Hierarchy.TaggedWireSiteTurns
 
 namespace OAI
 /-! # The routed terminal equality array in the native weighted prefix order -/

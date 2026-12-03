@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanLaws
-import number_theory.ostmann.arithmetic.HistoryGiantWeightedPriorReplacementBasic
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantWeightedPriorReplacementBasic
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

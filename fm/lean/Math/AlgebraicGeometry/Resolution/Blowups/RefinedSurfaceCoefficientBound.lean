@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_surface.ReferenceTransformBound
-import algebraic_geometry.resolution.blowups.global_coefficient.BoundTransport
-import algebraic_geometry.resolution.blowups.global_component.Clearance
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.ReferenceTransformBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.BoundTransport
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Clearance
 
 /-! # Refined Surface Coefficient Bound -/
 

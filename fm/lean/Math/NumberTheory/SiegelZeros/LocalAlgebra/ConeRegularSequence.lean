@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.RingTheory.Regular.Flat
-import number_theory.siegel_zeros.hilbert.ConeHomogeneousEquations
+import NumberTheory.SiegelZeros.Hilbert.ConeHomogeneousEquations
 
 namespace OAI
 

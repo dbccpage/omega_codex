@@ -1,7 +1,7 @@
-import hierarchy.DescentPublicObservedWordRoom
-import hierarchy.DescentPrivateClockScale
-import hierarchy.DescentTerminalEpochBits
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPublicObservedWordRoom
+import Hierarchy.DescentPrivateClockScale
+import Hierarchy.DescentTerminalEpochBits
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Word width for the ordinary ballot, the selected layout score, and both observed counts -/

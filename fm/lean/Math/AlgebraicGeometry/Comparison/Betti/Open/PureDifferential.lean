@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ChartEvaluation
-import algebraic_geometry.divisor_class.chern.open.ManifoldDolbeault
+import AlgebraicGeometry.Comparison.Betti.Open.ChartEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldDolbeault
 
 /-! # Pure Differential -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.UniformMetricMeasureTests
-import geometry.rcd.coordinates.MeasuredCoordinateInput
-import geometry.rcd.metric.LowerCurvatureVolume
+import Geometry.RCD.Sobolev.UniformMetricMeasureTests
+import Geometry.RCD.Coordinates.MeasuredCoordinateInput
+import Geometry.RCD.Metric.LowerCurvatureVolume
 
 namespace OAI
 

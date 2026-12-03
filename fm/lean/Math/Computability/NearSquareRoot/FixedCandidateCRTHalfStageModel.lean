@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateCRTDispatchCases
+import Computability.NearSquareRoot.FixedCandidateCRTDispatchCases
 
 /-! # Tape boundaries of the batches within one physical CRT half-stage -/
 

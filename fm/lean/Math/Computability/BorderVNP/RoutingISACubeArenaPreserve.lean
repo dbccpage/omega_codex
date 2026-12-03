@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACubeArena
-import computability.border_vnp.TransmissionRouteFactory
+import Computability.BorderVNP.RoutingISACubeArena
+import Computability.BorderVNP.TransmissionRouteFactory
 
 /-! # Reading the original cube tables after emitting and routing physical rows -/
 

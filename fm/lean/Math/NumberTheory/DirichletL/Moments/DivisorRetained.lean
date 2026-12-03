@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RetainedEnergy
-import number_theory.dirichlet_l.moments.DivisorRowEnergy
+import NumberTheory.DirichletL.Moments.RetainedEnergy
+import NumberTheory.DirichletL.Moments.DivisorRowEnergy
 
 namespace OAI
 

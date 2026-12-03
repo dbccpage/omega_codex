@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.TotalBoundaries
-import number_theory.padic_hodge.integral_comparison.module.CochainClasses
-import number_theory.padic_hodge.integral_comparison.BilinearQuotient
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.TotalBoundaries
+import NumberTheory.PadicHodge.IntegralComparison.Module.CochainClasses
+import NumberTheory.PadicHodge.IntegralComparison.BilinearQuotient
 
 /-! # Cohomology Cup -/
 

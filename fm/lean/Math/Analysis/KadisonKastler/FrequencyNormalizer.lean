@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SmoothingHeightSequence
-import analysis.kadison_kastler.TypeIIISmoothing
-import analysis.kadison_kastler.ModulatedAlgebraGap
+import Analysis.KadisonKastler.SmoothingHeightSequence
+import Analysis.KadisonKastler.TypeIIISmoothing
+import Analysis.KadisonKastler.ModulatedAlgebraGap
 
 namespace OAI
 

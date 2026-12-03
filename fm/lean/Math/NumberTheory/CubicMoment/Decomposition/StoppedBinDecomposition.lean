@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedLargestRoles
+import NumberTheory.CubicMoment.Decomposition.StoppedLargestRoles
 
 namespace OAI
 

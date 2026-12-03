@@ -1,6 +1,6 @@
-import algebra.finitistic.localization.FixedDiagram
-import algebra.finitistic.localization.SourceShiftLinear
-import algebra.finitistic.encoding.RelationBasisAction
+import Algebra.Finitistic.Localization.FixedDiagram
+import Algebra.Finitistic.Localization.SourceShiftLinear
+import Algebra.Finitistic.Encoding.RelationBasisAction
 
 namespace OAI
 noncomputable section

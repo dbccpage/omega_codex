@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.CountRetracts
-import algebra.finitistic.bar.DirectSumExactness
+import Algebra.Finitistic.Bar.CountRetracts
+import Algebra.Finitistic.Bar.DirectSumExactness
 import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 
 namespace OAI

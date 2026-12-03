@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.TableKeys
-import computability.max_cut.games.NoiseEnumeration
+import Computability.MaxCut.Encoding.TableKeys
+import Computability.MaxCut.Games.NoiseEnumeration
 
 namespace OAI
 

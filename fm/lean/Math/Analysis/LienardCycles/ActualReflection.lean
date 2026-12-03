@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CurvaturePositive
+import Analysis.LienardCycles.CurvaturePositive
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.AssociatedLattices
+import RepresentationTheory.RestrictedTilting.AssociatedLattices
 
 namespace OAI
 

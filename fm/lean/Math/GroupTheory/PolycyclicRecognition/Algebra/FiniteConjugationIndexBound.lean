@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteKernelSolvable
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteKernelSolvable
 import Mathlib.Data.Fintype.Card
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.UniformTransformation
-import geometry.rcd.metric.ModelScaleControl
+import Geometry.RCD.Coordinates.UniformTransformation
+import Geometry.RCD.Metric.ModelScaleControl
 
 namespace OAI
 

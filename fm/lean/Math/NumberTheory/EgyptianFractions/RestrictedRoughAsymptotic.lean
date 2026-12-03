@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RoughPart
-import number_theory.egyptian_fractions.RoughDivisorAsymptotic
+import NumberTheory.EgyptianFractions.RoughPart
+import NumberTheory.EgyptianFractions.RoughDivisorAsymptotic
 
 namespace OAI
 noncomputable section

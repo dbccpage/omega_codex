@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.BasepointProfileIdentity
-import group_theory.polycyclic_recognition.geometry.CartanCanonicalProfiles
-import group_theory.polycyclic_recognition.analysis.WordChartLeftShift
+import GroupTheory.PolycyclicRecognition.Analysis.BasepointProfileIdentity
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCanonicalProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartLeftShift
 
 namespace OAI
 

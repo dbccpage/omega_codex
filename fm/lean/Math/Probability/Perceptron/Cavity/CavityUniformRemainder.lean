@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityTaylorFinite
+import Probability.Perceptron.Cavity.CavityTaylorFinite
 
 namespace OAI
 

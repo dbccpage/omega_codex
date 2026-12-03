@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Insertion
-import algebraic_geometry.divisor_class.chern.GlobalRealScalarForm
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Data
-import algebraic_geometry.divisor_class.chern.holomorphic_line.Dolbeault
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Insertion
+import AlgebraicGeometry.DivisorClass.Chern.GlobalRealScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Data
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.Dolbeault
 
 /-! # Cutoff Unit Section -/
 

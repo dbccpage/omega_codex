@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CanonicalWidth
-import number_theory.dirichlet_l.reflection.PoolArithmetic
+import NumberTheory.DirichletL.Reflection.CanonicalWidth
+import NumberTheory.DirichletL.Reflection.PoolArithmetic
 
 namespace OAI
 

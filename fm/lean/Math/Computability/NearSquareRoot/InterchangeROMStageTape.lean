@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageJoin
+import Computability.NearSquareRoot.InterchangeROMStageJoin
 
 /-! # Native packed tapes at movement boundaries -/
 

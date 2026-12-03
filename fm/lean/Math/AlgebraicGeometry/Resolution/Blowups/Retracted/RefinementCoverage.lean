@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.retracted.CoefficientRefinementTransport
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CoefficientRefinementTransport
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Refinement Coverage -/
 

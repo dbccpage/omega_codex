@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentFamilyEnergy
-import number_theory.ostmann.construction.ConstituentSupportedMatchingAverage
-import number_theory.ostmann.construction.DiagonalEndpointCancellation
+import NumberTheory.Ostmann.Construction.ConstituentFamilyEnergy
+import NumberTheory.Ostmann.Construction.ConstituentSupportedMatchingAverage
+import NumberTheory.Ostmann.Construction.DiagonalEndpointCancellation
 
 namespace OAI
 

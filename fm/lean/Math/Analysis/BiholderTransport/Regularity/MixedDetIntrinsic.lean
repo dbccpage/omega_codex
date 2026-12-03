@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.volume.ChartJacobianBounds
-import analysis.biholder_transport.regularity.MixedIntrinsic
-import analysis.biholder_transport.linear_algebra.NormDetAdjoint
+import Analysis.BiholderTransport.Volume.ChartJacobianBounds
+import Analysis.BiholderTransport.Regularity.MixedIntrinsic
+import Analysis.BiholderTransport.LinearAlgebra.NormDetAdjoint
 
 namespace OAI
 

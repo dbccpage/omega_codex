@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ScaledLatticeCovolume
+import Combinatorics.Progressions.Lattices.ScaledLatticeCovolume
 
 namespace OAI
 

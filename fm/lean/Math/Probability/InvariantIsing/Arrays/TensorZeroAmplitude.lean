@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.NSpinTensorCascade
-import probability.invariant_ising.arrays.NSpinFactorization
-import probability.invariant_ising.arrays.TensorProfiles
+import Probability.InvariantIsing.Arrays.NSpinTensorCascade
+import Probability.InvariantIsing.Arrays.NSpinFactorization
+import Probability.InvariantIsing.Arrays.TensorProfiles
 
 namespace OAI
 

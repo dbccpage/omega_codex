@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Normalization
+import Combinatorics.ThinTrees.Normalization
 
 namespace OAI
 

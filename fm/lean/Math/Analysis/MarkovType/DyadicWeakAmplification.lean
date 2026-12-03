@@ -1,6 +1,6 @@
-import analysis.markov_type.DyadicIndependentBlocks
-import analysis.markov_type.DyadicWeakMaxDefinition
-import analysis.markov_type.FiniteTailAmplification
+import Analysis.MarkovType.DyadicIndependentBlocks
+import Analysis.MarkovType.DyadicWeakMaxDefinition
+import Analysis.MarkovType.FiniteTailAmplification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.ControlNorm
+import Geometry.WeakHessian.Calculus.ControlNorm
 
 namespace OAI
 

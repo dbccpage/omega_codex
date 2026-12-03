@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.moore.Schauder
-import analysis.calculus.coefficients.PeriodicMooreBarrierAdmissible
+import Analysis.PDE.Dirichlet.Rough.Moore.Schauder
+import Analysis.Calculus.Coefficients.PeriodicMooreBarrierAdmissible
 
 open Set Module Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

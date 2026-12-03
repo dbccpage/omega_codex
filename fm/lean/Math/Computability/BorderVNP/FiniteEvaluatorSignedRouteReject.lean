@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteEvaluatorOwnedProduct
-import computability.border_vnp.FiniteEvaluatorSparseProgram
-import computability.border_vnp.FiniteDiagonalReceivedTerms
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
-import computability.border_vnp.FiniteEvaluatorCubeBanksNative
+import Computability.BorderVNP.FiniteEvaluatorOwnedProduct
+import Computability.BorderVNP.FiniteEvaluatorSparseProgram
+import Computability.BorderVNP.FiniteDiagonalReceivedTerms
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksNative
 
 /-! # Zero field contribution when the shared routing words cannot be decoded
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.FineKernelData
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.UniversalParameterKernels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.FineKernelData
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.UniversalParameterKernels
 
 /-! # Fine Classification -/
 

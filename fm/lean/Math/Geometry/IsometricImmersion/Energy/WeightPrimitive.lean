@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.volterra.VolterraJointSmooth
-import geometry.isometric_immersion.energy.WeightedMultiplier
+import Geometry.IsometricImmersion.Volterra.VolterraJointSmooth
+import Geometry.IsometricImmersion.Energy.WeightedMultiplier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramJointSource
-import number_theory.dirichlet_l.detector.GramMeanLift
+import NumberTheory.DirichletL.Detector.GramJointSource
+import NumberTheory.DirichletL.Detector.GramMeanLift
 
 namespace OAI
 

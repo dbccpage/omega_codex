@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.CommonCenterBiasBasic
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterBiasBasic
 
 namespace OAI
 

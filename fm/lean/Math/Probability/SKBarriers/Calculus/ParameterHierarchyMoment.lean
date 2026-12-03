@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyMomentLevels
-import probability.sk_barriers.calculus.ParameterAlgebra
-import probability.sk_barriers.calculus.ParameterAverage
-import probability.sk_barriers.calculus.ParameterFieldMap
-import probability.sk_barriers.calculus.ParameterRecursion
+import Probability.SKBarriers.Hierarchy.HierarchyMomentLevels
+import Probability.SKBarriers.Calculus.ParameterAlgebra
+import Probability.SKBarriers.Calculus.ParameterAverage
+import Probability.SKBarriers.Calculus.ParameterFieldMap
+import Probability.SKBarriers.Calculus.ParameterRecursion
 
 namespace OAI
 

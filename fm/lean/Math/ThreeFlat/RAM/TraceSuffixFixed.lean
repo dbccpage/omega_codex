@@ -1,4 +1,4 @@
-import three_flat.ram.TraceSuffixFit
+import ThreeFlat.RAM.TraceSuffixFit
 
 namespace OAI
 /-! # Uniform eleven-parameter ROM with one physical external read -/

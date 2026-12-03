@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_component.ChoiceAtlas
-import algebraic_geometry.resolution.blowups.component.Choice
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.global_blowup.MapGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.ChoiceAtlas
+import AlgebraicGeometry.Resolution.Blowups.Component.Choice
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapGluing
 
 /-! # Center -/
 

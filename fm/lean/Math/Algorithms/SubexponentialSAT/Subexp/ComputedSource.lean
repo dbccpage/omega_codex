@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ComputedRowSource
-import algorithms.subexponential_sat.subexp.ComputedLayoutEnumeration
-import algorithms.subexponential_sat.SubexpSelectedSource
-import algorithms.subexponential_sat.SubexpLeafTables
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ComputedRowSource
+import Algorithms.SubexponentialSAT.Subexp.ComputedLayoutEnumeration
+import Algorithms.SubexponentialSAT.SubexpSelectedSource
+import Algorithms.SubexponentialSAT.SubexpLeafTables
 
 namespace OAI.Algorithms
 

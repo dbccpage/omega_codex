@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.DeformedCharge
+import MathematicalPhysics.BFSS.DeformedCharge
 
 namespace OAI
 

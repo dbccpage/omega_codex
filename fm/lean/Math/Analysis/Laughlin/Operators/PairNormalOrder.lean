@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.NormalOrder
-import analysis.laughlin.three_body.PhysicalKernel
+import Analysis.Laughlin.Pair.NormalOrder
+import Analysis.Laughlin.ThreeBody.PhysicalKernel
 
 namespace OAI
 

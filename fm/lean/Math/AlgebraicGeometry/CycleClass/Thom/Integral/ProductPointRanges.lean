@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
-import algebraic_geometry.cycle_class.thom.regular.ProductProjections
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Thom.Regular.ProductProjections
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
 
 /-! # Product Point Ranges -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTNoSmallCard
-import number_theory.two_point.short_intervals.MRTExtraBandGeometry
+import NumberTheory.TwoPoint.ShortIntervals.MRTNoSmallCard
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraBandGeometry
 
 namespace OAI
 

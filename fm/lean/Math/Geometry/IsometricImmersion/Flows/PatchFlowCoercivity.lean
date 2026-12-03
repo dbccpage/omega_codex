@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.immersions.HeightCoefficientRegularity
-import geometry.isometric_immersion.coordinates.PatchGeometry
+import Geometry.IsometricImmersion.Immersions.HeightCoefficientRegularity
+import Geometry.IsometricImmersion.Coordinates.PatchGeometry
 
 namespace OAI
 

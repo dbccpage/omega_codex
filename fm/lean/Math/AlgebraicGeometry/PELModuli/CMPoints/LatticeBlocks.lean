@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.LatticeQuotients
-import algebraic_geometry.pel_moduli.cm_points.CoordinateBlocks
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
+import AlgebraicGeometry.PELModuli.CMPoints.LatticeQuotients
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateBlocks
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
 
 /-! # Lattice Blocks -/
 

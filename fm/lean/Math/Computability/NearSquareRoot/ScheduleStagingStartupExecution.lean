@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingStartupRun
-import computability.near_square_root.ScheduleStagingStartupReject
+import Computability.NearSquareRoot.ScheduleStagingStartupRun
+import Computability.NearSquareRoot.ScheduleStagingStartupReject
 
 /-! # Physical execution from unmarked public input
 

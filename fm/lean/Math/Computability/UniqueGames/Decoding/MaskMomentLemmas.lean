@@ -3,8 +3,8 @@ import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

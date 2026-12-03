@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalSeedTables
-import combinatorics.edit_approximation.coarse.CoarseGlobalSeed
-import combinatorics.edit_approximation.geometry.StateDomain
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedTables
+import Combinatorics.EditApproximation.Coarse.CoarseGlobalSeed
+import Combinatorics.EditApproximation.Geometry.StateDomain
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

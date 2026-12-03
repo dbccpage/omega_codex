@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentPrimeGuardedAmplitude
-import number_theory.ostmann.construction.ConstituentCopiedAmplitude
-import number_theory.ostmann.construction.ConstituentCopiedWeight
+import NumberTheory.Ostmann.Construction.ConstituentPrimeGuardedAmplitude
+import NumberTheory.Ostmann.Construction.ConstituentCopiedAmplitude
+import NumberTheory.Ostmann.Construction.ConstituentCopiedWeight
 
 namespace OAI
 

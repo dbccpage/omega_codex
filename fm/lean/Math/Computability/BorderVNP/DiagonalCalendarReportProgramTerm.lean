@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarAdmittedRegisteredExecution
-import computability.border_vnp.DiagonalCalendarClockFromOriginalRequests
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarAdmittedRegisteredExecution
+import Computability.BorderVNP.DiagonalCalendarClockFromOriginalRequests
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
 
 /-! # Assembling the native pin at its authenticated original report inputs -/
 

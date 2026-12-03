@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CompactPhysicalFiberCoarea
-import analysis.circle_domains.topology.CircleAlmostEverywhere
+import Analysis.CircleDomains.Sobolev.CompactPhysicalFiberCoarea
+import Analysis.CircleDomains.Topology.CircleAlmostEverywhere
 
 namespace OAI
 

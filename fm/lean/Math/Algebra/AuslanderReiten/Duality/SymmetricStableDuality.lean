@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.CoinducedEmbedding
-import algebra.auslander_reiten.stable.StableHom
+import Algebra.AuslanderReiten.Modules.CoinducedEmbedding
+import Algebra.AuslanderReiten.Stable.StableHom
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Pi
 

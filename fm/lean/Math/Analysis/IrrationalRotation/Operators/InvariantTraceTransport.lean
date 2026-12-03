@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.NormalTraceProjectionRigidity
+import Analysis.IrrationalRotation.Operators.NormalTraceProjectionRigidity
 
 namespace OAI
 

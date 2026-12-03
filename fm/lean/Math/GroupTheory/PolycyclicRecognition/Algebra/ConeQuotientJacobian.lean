@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanConeInvariance
-import group_theory.polycyclic_recognition.geometry.CartanJacobian
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeInvariance
+import GroupTheory.PolycyclicRecognition.Geometry.CartanJacobian
 
 namespace OAI
 

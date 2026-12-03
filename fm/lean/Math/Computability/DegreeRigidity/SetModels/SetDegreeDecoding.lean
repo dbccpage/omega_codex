@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelReals
-import computability.degree_rigidity.constructibility.PersistentPresentation
+import Computability.DegreeRigidity.SetModels.SetModelReals
+import Computability.DegreeRigidity.Constructibility.PersistentPresentation
 
 namespace OAI
 

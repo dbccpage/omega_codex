@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SpectralBookOutward
-import linear_algebra.spectral_books.PlanarBookConstruction
+import LinearAlgebra.SpectralBooks.SpectralBookOutward
+import LinearAlgebra.SpectralBooks.PlanarBookConstruction
 
 /-!
 # Opening the third page from doubled spectral cubes

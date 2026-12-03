@@ -1,5 +1,5 @@
-import hierarchy.DescentLocalDonorAgreement
-import hierarchy.DescentLocalNodeOwners
+import Hierarchy.DescentLocalDonorAgreement
+import Hierarchy.DescentLocalNodeOwners
 
 namespace OAI
 /-! # Encoded origin fibre of the ordinary vertex's scalar store -/

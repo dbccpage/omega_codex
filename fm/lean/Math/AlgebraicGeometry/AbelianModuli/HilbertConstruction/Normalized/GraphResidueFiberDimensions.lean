@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.NormalizedGraphPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberEulerGroundField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.NormalizedGraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberEulerGroundField
 
 /-! # Graph Residue Fiber Dimensions -/
 

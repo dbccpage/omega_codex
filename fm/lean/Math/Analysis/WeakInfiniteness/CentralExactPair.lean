@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CentralizationEstimates
-import analysis.weak_infiniteness.CuntzPairCorrection
+import Analysis.WeakInfiniteness.CentralizationEstimates
+import Analysis.WeakInfiniteness.CuntzPairCorrection
 
 namespace OAI
 

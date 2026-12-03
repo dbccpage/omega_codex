@@ -1,4 +1,4 @@
-import analysis.brenier.Interfaces
+import Analysis.Brenier.Interfaces
 
 namespace OAI
 

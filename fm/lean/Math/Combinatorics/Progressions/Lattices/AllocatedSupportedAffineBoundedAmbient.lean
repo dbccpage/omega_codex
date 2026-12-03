@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.AllocatedChartIdealAmbientLift
-import combinatorics.progressions.lattices.AllocatedSupportedAffineAccurateSource
-import combinatorics.progressions.sampling.AllocatedSupportedSlicedAmbientGrid
+import Combinatorics.Progressions.Geometry.AllocatedChartIdealAmbientLift
+import Combinatorics.Progressions.Lattices.AllocatedSupportedAffineAccurateSource
+import Combinatorics.Progressions.Sampling.AllocatedSupportedSlicedAmbientGrid
 
 namespace OAI
 

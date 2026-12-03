@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DiskRaySides
+import Analysis.CircleDomains.Topology.DiskRaySides
 import Mathlib.Analysis.Convex.Topology
 
 namespace OAI

@@ -7,18 +7,18 @@ import Mathlib.Analysis.MellinInversion
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Tactic
 import Mathlib.Tactic.FinCases
-import number_theory.jacobsthal.sieve.LargeModulusSiegelWalfisz
-import number_theory.ostmann.dirichlet.EntireJensen
-import number_theory.ostmann.dirichlet.GrowthIntegral
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.ostmann.dirichlet.PrimeCountAbel
-import number_theory.ostmann.dirichlet.PrimeCountAbelDefinitions
-import number_theory.ostmann.dirichlet.PrincipalHeightBound
-import number_theory.ostmann.dirichlet.RectangleIntegration
-import number_theory.ostmann.dirichlet.ZetaCompactStrip
-import number_theory.ostmann.dirichlet.ZetaStrip
-import number_theory.ostmann.prime_progression.CountToHarmonicUnits
-import number_theory.ostmann.reuse.SiegelGap
+import NumberTheory.Jacobsthal.Sieve.LargeModulusSiegelWalfisz
+import NumberTheory.Ostmann.Dirichlet.EntireJensen
+import NumberTheory.Ostmann.Dirichlet.GrowthIntegral
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.Dirichlet.PrimeCountAbel
+import NumberTheory.Ostmann.Dirichlet.PrimeCountAbelDefinitions
+import NumberTheory.Ostmann.Dirichlet.PrincipalHeightBound
+import NumberTheory.Ostmann.Dirichlet.RectangleIntegration
+import NumberTheory.Ostmann.Dirichlet.ZetaCompactStrip
+import NumberTheory.Ostmann.Dirichlet.ZetaStrip
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicUnits
+import NumberTheory.Ostmann.Reuse.SiegelGap
 
 namespace OAI
 

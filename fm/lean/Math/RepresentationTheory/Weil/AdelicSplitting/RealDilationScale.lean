@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CorrectedGeneratorKernels
-import representation_theory.weil.adelic_splitting.DeterminantMeasure
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedGeneratorKernels
+import RepresentationTheory.Weil.AdelicSplitting.DeterminantMeasure
 
 /-! # Real Dilation Scale -/
 

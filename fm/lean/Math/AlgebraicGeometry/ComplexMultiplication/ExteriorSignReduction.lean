@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OddSignSwitch
-import algebraic_geometry.complex_multiplication.ExteriorHodgeType
+import AlgebraicGeometry.ComplexMultiplication.OddSignSwitch
+import AlgebraicGeometry.ComplexMultiplication.ExteriorHodgeType
 
 /-! # Exterior Sign Reduction -/
 

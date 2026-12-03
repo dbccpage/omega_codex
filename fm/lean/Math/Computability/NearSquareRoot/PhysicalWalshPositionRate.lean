@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshPositionInverse
+import Computability.NearSquareRoot.PhysicalWalshPositionInverse
 
 /-! # Accounting for arbitrary position routing before and after a selected Walsh pass
 

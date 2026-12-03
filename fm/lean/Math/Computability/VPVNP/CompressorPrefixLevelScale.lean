@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorExecutionCalendar
-import computability.vpvnp.CompressorLevelCounts
-import computability.vpvnp.CursorBranchBudget
+import Computability.VPVNP.CompressorExecutionCalendar
+import Computability.VPVNP.CompressorLevelCounts
+import Computability.VPVNP.CursorBranchBudget
 
 /-!
 # Uniform size bounds along partial descriptor runs

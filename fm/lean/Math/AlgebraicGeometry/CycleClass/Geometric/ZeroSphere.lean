@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.Point
+import AlgebraicGeometry.CycleClass.Geometric.Point
 import Mathlib.Topology.Instances.Discrete
 import Mathlib.LinearAlgebra.DFinsupp
 

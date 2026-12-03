@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.PoweringLabelsLemmas
-import computability.unique_games.pcp.PoweringOpinionsLemmas
+import Computability.UniqueGames.PCP.PoweringLabelsLemmas
+import Computability.UniqueGames.PCP.PoweringOpinionsLemmas
 
 namespace OAI
 

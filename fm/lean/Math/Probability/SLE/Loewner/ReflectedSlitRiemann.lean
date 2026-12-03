@@ -1,5 +1,5 @@
-import probability.sle.geometry.InvertedArcComponents
-import probability.sle.geometry.SimpleSlitRiemann
+import Probability.SLE.Geometry.InvertedArcComponents
+import Probability.SLE.Geometry.SimpleSlitRiemann
 
 namespace OAI
 

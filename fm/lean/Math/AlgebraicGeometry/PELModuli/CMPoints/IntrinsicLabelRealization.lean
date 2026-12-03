@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.MarkedCoefficientLabel
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicPeriodHodge
-import algebraic_geometry.pel_moduli.cm_points.TypeTransport
-import algebraic_geometry.pel_moduli.cm_points.ClosedCoefficientPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.MarkedCoefficientLabel
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicPeriodHodge
+import AlgebraicGeometry.PELModuli.CMPoints.TypeTransport
+import AlgebraicGeometry.PELModuli.CMPoints.ClosedCoefficientPeriods
 
 /-! # Intrinsic Label Realization -/
 

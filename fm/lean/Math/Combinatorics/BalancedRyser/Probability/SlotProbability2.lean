@@ -1,5 +1,5 @@
 import Mathlib.Probability.Independence.Basic
-import combinatorics.balanced_ryser.probability.SlotProbability
+import Combinatorics.BalancedRyser.Probability.SlotProbability
 
 namespace OAI
 

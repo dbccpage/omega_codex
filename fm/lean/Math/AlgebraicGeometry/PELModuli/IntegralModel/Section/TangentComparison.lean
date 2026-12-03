@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.TangentAction
-import algebraic_geometry.pel_moduli.integral_model.section.AffineLieNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.TangentAction
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.AffineLieNaturality
 
 /-! # Tangent Comparison -/
 

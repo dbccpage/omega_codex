@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.LaurentHomogenize
-import combinatorics.chromatic.walls.CompletedInverse
+import Combinatorics.Chromatic.GradedAlgebra.LaurentHomogenize
+import Combinatorics.Chromatic.Walls.CompletedInverse
 
 namespace OAI
 

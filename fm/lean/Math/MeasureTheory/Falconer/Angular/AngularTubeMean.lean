@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.AngularTubeCount
+import MeasureTheory.Falconer.Incidence.AngularTubeCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSamplePrior
-import number_theory.ostmann.construction.InitialSelectedPrior
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePrior
+import NumberTheory.Ostmann.Construction.InitialSelectedPrior
 
 namespace OAI
 

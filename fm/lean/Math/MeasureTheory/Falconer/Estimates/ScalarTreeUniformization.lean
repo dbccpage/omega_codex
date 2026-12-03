@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.BlockLeafCounts
+import MeasureTheory.Falconer.Incidence.BlockLeafCounts
 import Mathlib.Combinatorics.Pigeonhole
 
 namespace OAI

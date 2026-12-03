@@ -1,6 +1,6 @@
-import three_flat.ram.HistorySelectedOwnerData
-import three_flat.ram.HistorySelectedOwners
-import three_flat.ram.HistoryNodeValue
+import ThreeFlat.RAM.HistorySelectedOwnerData
+import ThreeFlat.RAM.HistorySelectedOwners
+import ThreeFlat.RAM.HistoryNodeValue
 
 namespace OAI
 /-! # The selected node directory and the data published at each visited node -/

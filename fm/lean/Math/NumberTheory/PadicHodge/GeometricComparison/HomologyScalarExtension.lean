@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RationalSingularChains
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.RationalSingularChains
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 import Mathlib.Algebra.Category.ModuleCat.Descent
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 

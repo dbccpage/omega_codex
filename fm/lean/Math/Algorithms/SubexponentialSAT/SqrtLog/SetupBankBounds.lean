@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SetupBanks
-import algorithms.subexponential_sat.sqrt_log.SetupEnvelope
-import algorithms.subexponential_sat.SubexpSetupArithmeticBounds
-import algorithms.subexponential_sat.SubexpSetupPhaseTableCost
-import algorithms.subexponential_sat.SubexpSetupControlBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SetupBanks
+import Algorithms.SubexponentialSAT.SqrtLog.SetupEnvelope
+import Algorithms.SubexponentialSAT.SubexpSetupArithmeticBounds
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseTableCost
+import Algorithms.SubexponentialSAT.SubexpSetupControlBounds
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AmplificationFirstForm
+import NumberTheory.JointDickman.Amplification.AmplificationFirstForm
 
 namespace OAI
 

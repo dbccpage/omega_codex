@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
-import algebraic_geometry.complex_multiplication.hodge_comparison.CochainConjugation
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CochainConjugation
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Betti Conjugation -/
 

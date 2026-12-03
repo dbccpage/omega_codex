@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionClock
+import Computability.NearSquareRoot.CRTPositionClock
 
 /-! # Charging the physical sweep against a larger width
 

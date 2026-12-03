@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.NestedDegreeBounds
-import number_theory.jacobsthal.estimates.NestedPartials
+import NumberTheory.Jacobsthal.Estimates.NestedDegreeBounds
+import NumberTheory.Jacobsthal.Estimates.NestedPartials
 
 namespace OAI
 

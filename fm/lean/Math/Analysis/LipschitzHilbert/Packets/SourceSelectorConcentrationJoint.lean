@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationSplit
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationSplit
 
 namespace OAI
 

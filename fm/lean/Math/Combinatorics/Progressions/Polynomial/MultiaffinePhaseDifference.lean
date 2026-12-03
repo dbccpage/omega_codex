@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MultiaffineExpansion
-import combinatorics.progressions.fourier.BoxDifferenceCharacter
+import Combinatorics.Progressions.Estimates.MultiaffineExpansion
+import Combinatorics.Progressions.Fourier.BoxDifferenceCharacter
 
 namespace OAI
 

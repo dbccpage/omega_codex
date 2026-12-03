@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.RationalSumProgram
-import mathematical_physics.continuum_coulomb.nuclei.MoserVelocityNumerics
-import computability.quantum_factoring.BitStackRationalFloor
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalSumProgram
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserVelocityNumerics
+import Computability.QuantumFactoring.BitStackRationalFloor
 
 namespace OAI
 

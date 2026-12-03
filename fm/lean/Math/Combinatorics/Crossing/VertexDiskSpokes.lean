@@ -1,5 +1,5 @@
-import combinatorics.crossing.RoundCircleChords
-import combinatorics.crossing.FiniteLineAvoidance
+import Combinatorics.Crossing.RoundCircleChords
+import Combinatorics.Crossing.FiniteLineAvoidance
 
 namespace OAI
 

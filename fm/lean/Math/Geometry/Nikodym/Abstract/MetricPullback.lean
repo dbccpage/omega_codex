@@ -1,4 +1,4 @@
-import geometry.nikodym.SmoothMetric
+import Geometry.Nikodym.SmoothMetric
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.Analysis.InnerProductSpace.Dual

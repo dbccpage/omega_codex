@@ -1,6 +1,6 @@
-import computability.vpvnp.DegreeRefreshActualStep
-import computability.vpvnp.PackingLanes
-import computability.vpvnp.Compression
+import Computability.VPVNP.DegreeRefreshActualStep
+import Computability.VPVNP.PackingLanes
+import Computability.VPVNP.Compression
 
 /-!
 # Degree and lane states of the compressor

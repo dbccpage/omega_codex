@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryLocalBand
+import Combinatorics.EditApproximation.Queries.QueryLocalBand
 
 namespace OAI
 

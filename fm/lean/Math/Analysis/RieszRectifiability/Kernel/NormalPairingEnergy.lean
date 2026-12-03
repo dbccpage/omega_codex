@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.RenormalizedFarPairing
-import analysis.riesz_rectifiability.kernel.BallLocalization
-import analysis.riesz_rectifiability.kernel.CutoffTestMoments
-import analysis.riesz_rectifiability.kernel.LocalLipschitzEnergy
+import Analysis.RieszRectifiability.Kernel.RenormalizedFarPairing
+import Analysis.RieszRectifiability.Kernel.BallLocalization
+import Analysis.RieszRectifiability.Kernel.CutoffTestMoments
+import Analysis.RieszRectifiability.Kernel.LocalLipschitzEnergy
 
 namespace OAI
 

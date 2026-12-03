@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MeshRoom
+import MathematicalPhysics.Heisenberg.MeshRoom
 
 namespace OAI
 

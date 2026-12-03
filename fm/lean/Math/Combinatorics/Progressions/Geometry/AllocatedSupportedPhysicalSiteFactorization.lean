@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedBufferedPhysicalFactorization
-import combinatorics.progressions.estimates.AllocatedCoveredSiteBuffer
+import Combinatorics.Progressions.Estimates.AllocatedBufferedPhysicalFactorization
+import Combinatorics.Progressions.Estimates.AllocatedCoveredSiteBuffer
 
 namespace OAI
 
