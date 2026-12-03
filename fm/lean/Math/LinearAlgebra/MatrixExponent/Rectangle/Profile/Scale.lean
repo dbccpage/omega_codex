@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Analysis.Convex.Slope
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import linear_algebra.matrix_exponent.rectangle.minimum.FaceZero
+import LinearAlgebra.MatrixExponent.Rectangle.Minimum.FaceZero
 
 section
 /-!

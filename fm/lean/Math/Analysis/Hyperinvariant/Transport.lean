@@ -1,4 +1,4 @@
-import analysis.hyperinvariant.Specification
+import Analysis.Hyperinvariant.Specification
 
 namespace OAI
 

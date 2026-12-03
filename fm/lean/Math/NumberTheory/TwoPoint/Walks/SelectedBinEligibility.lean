@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.SelectedPairBins
-import number_theory.two_point.bounds.BinCutoffGeometry
+import NumberTheory.TwoPoint.Walks.SelectedPairBins
+import NumberTheory.TwoPoint.Bounds.BinCutoffGeometry
 
 namespace OAI
 

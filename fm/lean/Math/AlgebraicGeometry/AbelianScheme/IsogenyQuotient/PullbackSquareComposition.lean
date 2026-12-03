@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ModulePullbackCoherence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PullbackSectionSquares
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ModulePullbackCoherence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PullbackSectionSquares
 
 /-! # Pullback Square Composition -/
 

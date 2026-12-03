@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.BooleanPolynomialLogBudget
+import Combinatorics.Progressions.Polynomial.BooleanPolynomialLogBudget
 
 namespace OAI
 

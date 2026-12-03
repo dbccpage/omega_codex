@@ -1,5 +1,5 @@
-import analysis.pde.concentration.Harmonic
-import analysis.pde.dirichlet.Hessian
+import Analysis.PDE.Concentration.Harmonic
+import Analysis.PDE.Dirichlet.Hessian
 
 namespace OAI.Analysis.PDE.Concentration
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseFinishProgram
-import combinatorics.contingency_tables.rooted.RootedPhaseWords
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseFinishProgram
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseWords
 
 namespace OAI
 

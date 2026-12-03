@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.RootPredecessorInformation
-import number_theory.duke_prime_degree.entropy.PredecessorWordEquivalence
+import NumberTheory.DukePrimeDegree.Entropy.RootPredecessorInformation
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorWordEquivalence
 
 namespace OAI
 

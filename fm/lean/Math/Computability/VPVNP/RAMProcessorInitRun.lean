@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorPrelude
+import Computability.VPVNP.RAMProcessorPrelude
 
 /-!
 # The initialization record of the linked site

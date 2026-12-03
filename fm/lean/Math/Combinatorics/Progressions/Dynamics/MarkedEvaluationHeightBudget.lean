@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MarkedEvaluationJointBounds
+import Combinatorics.Progressions.Estimates.MarkedEvaluationJointBounds
 
 namespace OAI
 

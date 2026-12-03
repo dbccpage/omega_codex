@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGaussCRT
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussCRT
 
 namespace OAI
 

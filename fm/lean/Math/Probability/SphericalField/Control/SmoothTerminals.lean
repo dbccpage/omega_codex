@@ -1,8 +1,8 @@
 import Mathlib
-import probability.spherical_field.control.FiniteValue
-import probability.spherical_field.control.Payoff
-import probability.spherical_field.heat.Logarithm
-import probability.spherical_field.entropy.Trials
+import Probability.SphericalField.Control.FiniteValue
+import Probability.SphericalField.Control.Payoff
+import Probability.SphericalField.Heat.Logarithm
+import Probability.SphericalField.Entropy.Trials
 
 namespace OAI
 

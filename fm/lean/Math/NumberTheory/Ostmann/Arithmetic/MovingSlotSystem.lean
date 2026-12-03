@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOccurrenceIntegrality
-import number_theory.ostmann.construction.RecursiveTransferWeight
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceIntegrality
+import NumberTheory.Ostmann.Construction.RecursiveTransferWeight
 
 namespace OAI
 

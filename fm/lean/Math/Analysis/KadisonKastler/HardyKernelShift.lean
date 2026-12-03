@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.HardyUnitKernel
-import analysis.kadison_kastler.FourierModulation
-import analysis.kadison_kastler.L2FourierNaturality
-import analysis.kadison_kastler.CoreFrequencyVectors
+import Analysis.KadisonKastler.HardyUnitKernel
+import Analysis.KadisonKastler.FourierModulation
+import Analysis.KadisonKastler.L2FourierNaturality
+import Analysis.KadisonKastler.CoreFrequencyVectors
 
 namespace OAI
 

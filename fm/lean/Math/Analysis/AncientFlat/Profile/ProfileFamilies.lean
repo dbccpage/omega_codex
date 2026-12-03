@@ -1,6 +1,6 @@
-import analysis.ancient_flat.kernel.ParameterDecay
-import analysis.ancient_flat.profile.CompactificationIdentity
-import analysis.ancient_flat.kernel.SymbolCore
+import Analysis.AncientFlat.Kernel.ParameterDecay
+import Analysis.AncientFlat.Profile.CompactificationIdentity
+import Analysis.AncientFlat.Kernel.SymbolCore
 
 namespace OAI
 noncomputable section

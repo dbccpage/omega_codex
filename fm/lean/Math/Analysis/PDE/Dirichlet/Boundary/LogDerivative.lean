@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.boundary.LogCoefficient
-import analysis.pde.elliptic.boundary.LocalExtension
+import Analysis.Normed.Function.Holder.Boundary.LogCoefficient
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
 
 /-! The derivative of the logarithmic coefficient has a uniform Hölder
 bound on bounded uniformly positive families. A genuine smooth extension

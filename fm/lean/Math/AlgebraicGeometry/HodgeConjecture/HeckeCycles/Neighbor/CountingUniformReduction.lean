@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingFrobeniusReduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CompactKernelPrescription
-import algebraic_geometry.hodge_conjecture.hecke_cycles.UniformCompactType
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingFrobeniusReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CompactKernelPrescription
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.UniformCompactType
 
 /-! # Counting Uniform Reduction -/
 

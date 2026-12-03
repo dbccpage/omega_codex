@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BranchBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.BranchBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceDescent
 import Mathlib.AlgebraicGeometry.Sites.Etale
 
 /-! # Trace All Tests -/

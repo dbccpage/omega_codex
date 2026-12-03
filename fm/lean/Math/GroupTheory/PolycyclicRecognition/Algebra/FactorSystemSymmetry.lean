@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FactorExtensionMap
-import group_theory.polycyclic_recognition.algebra.EquivariantCentralizerSplitting
-import group_theory.polycyclic_recognition.algebra.FactorExtensionConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionMap
+import GroupTheory.PolycyclicRecognition.Algebra.EquivariantCentralizerSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionConjugation
 
 namespace OAI
 

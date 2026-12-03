@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Haar
+import Analysis.FourierLLogL.Fourier.Haar
 /-! # Changing the size and origin of the top interval -/
 
 open MeasureTheory Filter Set Function

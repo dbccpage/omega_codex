@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.PolynomialEnergy
+import Analysis.DirectCrouzeix.PolynomialEnergy
 
 namespace OAI
 

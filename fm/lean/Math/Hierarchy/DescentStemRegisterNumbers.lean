@@ -1,6 +1,6 @@
-import hierarchy.DescentStemCoordinateObserved
-import hierarchy.DescentStemNumberOperands
-import hierarchy.DescentResetStemNumberRead
+import Hierarchy.DescentStemCoordinateObserved
+import Hierarchy.DescentStemNumberOperands
+import Hierarchy.DescentResetStemNumberRead
 
 namespace OAI
 /-! # The physical six-register book authenticated against the original installed stem numbers -/

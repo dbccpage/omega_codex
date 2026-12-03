@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.CountedRepresentationEmit
-import combinatorics.low_space_subset_sum.streams.ParentPrefixSearch
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedRepresentationEmit
+import Combinatorics.LowSpaceSubsetSum.Streams.ParentPrefixSearch
 
 namespace OAI
 

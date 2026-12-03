@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.NormalizedDivisorFiber
-import algebraic_geometry.divisors.line_bundles.NormalizationHeight
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
+import AlgebraicGeometry.Divisors.LineBundles.NormalizedDivisorFiber
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationHeight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
 
 /-! # Normalization Divisor Pushforward -/
 

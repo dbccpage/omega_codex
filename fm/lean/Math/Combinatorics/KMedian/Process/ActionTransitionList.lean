@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalCopyTransition
-import combinatorics.k_median.process.BatchOrdinalArrays
+import Combinatorics.KMedian.Rounding.RationalCopyTransition
+import Combinatorics.KMedian.Process.BatchOrdinalArrays
 
 namespace OAI
 

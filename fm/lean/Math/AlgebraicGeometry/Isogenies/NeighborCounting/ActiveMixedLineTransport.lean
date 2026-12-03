@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActiveMultiplicativeTransport
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductFactorMaps
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveMultiplicativeTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductFactorMaps
 
 /-! # Active Mixed Line Transport -/
 

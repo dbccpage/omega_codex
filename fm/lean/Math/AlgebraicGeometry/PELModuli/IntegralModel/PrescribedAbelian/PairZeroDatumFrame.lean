@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairZeroRecovery
-import algebraic_geometry.pel_moduli.integral_model.prescribed.PoincareGluingIso
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.ZeroGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairZeroRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.PoincareGluingIso
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.ZeroGluing
 
 /-! # Pair Zero Datum Frame -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.AlphabetReduction
+import Combinatorics.KMedian.PCP.AlphabetReduction
 
 namespace OAI
 

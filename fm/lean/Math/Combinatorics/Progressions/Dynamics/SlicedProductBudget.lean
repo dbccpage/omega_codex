@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FourSlicedProductSmoothing
+import Combinatorics.Progressions.Estimates.FourSlicedProductSmoothing
 
 namespace OAI
 

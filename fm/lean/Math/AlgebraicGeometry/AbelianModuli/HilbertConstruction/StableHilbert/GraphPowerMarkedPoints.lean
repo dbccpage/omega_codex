@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationMarkedPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationMarkedPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerParameter
 
 /-! # Graph Power Marked Points -/
 

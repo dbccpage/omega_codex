@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Topology
-import algebraic_geometry.crystalline.cohomology.ContinuousSheaf
-import algebraic_geometry.crystalline.cohomology.SheafInjectives
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.ContinuousSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjectives
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-! # Sheaf Exactness -/

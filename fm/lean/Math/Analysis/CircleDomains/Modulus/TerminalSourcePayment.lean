@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.TerminalLinePayment
-import analysis.circle_domains.sobolev.TransportedRealEnergy
+import Analysis.CircleDomains.Modulus.TerminalLinePayment
+import Analysis.CircleDomains.Sobolev.TransportedRealEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularSmoothShortContinuity
-import number_theory.cubic_moment.estimates.TruncatedProductMoment
-import number_theory.cubic_moment.angular.AngularBalancedSmoothNeighborhood
+import NumberTheory.CubicMoment.Angular.AngularSmoothShortContinuity
+import NumberTheory.CubicMoment.Estimates.TruncatedProductMoment
+import NumberTheory.CubicMoment.Angular.AngularBalancedSmoothNeighborhood
 
 namespace OAI
 

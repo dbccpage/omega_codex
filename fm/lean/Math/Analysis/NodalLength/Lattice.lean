@@ -1,4 +1,4 @@
-import analysis.nodal_length.GridPaths
+import Analysis.NodalLength.GridPaths
 
 namespace OAI
 

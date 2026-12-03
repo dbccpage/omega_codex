@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.FinitePaths
-import analysis.bounded_hochschild.TraceExpectations
+import Analysis.BoundedHochschild.FinitePaths
+import Analysis.BoundedHochschild.TraceExpectations
 
 namespace OAI
 

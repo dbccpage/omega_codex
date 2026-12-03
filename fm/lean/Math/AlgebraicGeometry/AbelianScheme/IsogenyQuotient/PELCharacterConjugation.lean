@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELCharacterSupportIndices
-import algebraic_geometry.abelian_moduli.reference_family.BalancedBilinearEigenvectors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELCharacterSupportIndices
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BalancedBilinearEigenvectors
 
 /-! # PEL Character Conjugation -/
 

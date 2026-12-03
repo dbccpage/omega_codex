@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.WeakSmoothCutoffNeighborhood
-import analysis.hodge_theory.decomposition.SmoothGlobal
+import Analysis.HodgeTheory.Decomposition.WeakSmoothCutoffNeighborhood
+import Analysis.HodgeTheory.Decomposition.SmoothGlobal
 
 /-! # Weak Global Smooth -/
 

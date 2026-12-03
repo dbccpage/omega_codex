@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.InternalOmegaPower
+import Computability.DegreeRigidity.Constructibility.InternalOmegaPower
 
 namespace OAI
 

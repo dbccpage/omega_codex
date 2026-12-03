@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondFluxRegularity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondFluxRegularity
 
 namespace OAI
 

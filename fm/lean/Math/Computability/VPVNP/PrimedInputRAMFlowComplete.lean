@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Recovering structured traces from successful native execution

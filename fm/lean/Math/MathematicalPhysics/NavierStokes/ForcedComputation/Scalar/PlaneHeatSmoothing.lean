@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatKernelBounds
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedKernelConvolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatKernelBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedKernelConvolution
 import Mathlib.Analysis.Convolution
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.FieldSourceEmbedding
-import algebraic_geometry.pel_moduli.integral_model.projective.CoefficientFrames
-import algebraic_geometry.pel_moduli.integral_model.SegreSectionPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FieldSourceEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.CoefficientFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.SegreSectionPowers
 
 /-! # Field Source Twists -/
 

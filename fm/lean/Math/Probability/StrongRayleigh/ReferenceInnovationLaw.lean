@@ -1,7 +1,7 @@
-import probability.strong_rayleigh.WeightedLocalInnovation
-import probability.strong_rayleigh.ObservationNoiseReal
-import probability.strong_rayleigh.LocalCharacteristicBrownian
-import probability.strong_rayleigh.InnovationContinuity
+import Probability.StrongRayleigh.WeightedLocalInnovation
+import Probability.StrongRayleigh.ObservationNoiseReal
+import Probability.StrongRayleigh.LocalCharacteristicBrownian
+import Probability.StrongRayleigh.InnovationContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
 import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.MeasureTheory.Measure.Hausdorff
 

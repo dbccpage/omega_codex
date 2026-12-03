@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowLocalModel
-import mathematical_physics.continuum_coulomb.nuclei.FlowVariational
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowLocalModel
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowVariational
 
 namespace OAI
 

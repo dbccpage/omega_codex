@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.PrincipalMixedTransfer
-import analysis.circle_domains.rigidity.MaskBranchCollars
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.PrincipalMixedTransfer
+import Analysis.CircleDomains.Rigidity.MaskBranchCollars
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PrefixExchangeRegions
-import number_theory.duke_prime_degree.geometry.RootPrefixWindows
+import NumberTheory.DukePrimeDegree.Geometry.PrefixExchangeRegions
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixWindows
 
 namespace OAI
 

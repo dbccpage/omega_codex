@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedRead
-import computability.border_vnp.PackedCellAddressRead
+import Computability.BorderVNP.PackedBankInheritedRead
+import Computability.BorderVNP.PackedCellAddressRead
 
 /-! # Stable order of the incidence words staged at a retained site
 

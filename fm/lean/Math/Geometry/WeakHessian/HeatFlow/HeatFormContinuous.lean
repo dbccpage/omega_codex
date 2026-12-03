@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.GlobalCheegerEnergyReal
-import geometry.weak_hessian.heat_flow.HeatEnergyContinuity
+import Geometry.WeakHessian.Sobolev.GlobalCheegerEnergyReal
+import Geometry.WeakHessian.HeatFlow.HeatEnergyContinuity
 
 namespace OAI
 

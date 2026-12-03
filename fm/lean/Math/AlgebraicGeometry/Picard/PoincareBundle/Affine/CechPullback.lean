@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.CechCanonicalCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechCanonicalCoordinates
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Cech Pullback -/

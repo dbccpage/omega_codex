@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ScalarJetCalculus
+import Geometry.Relativity.CKS.ScalarJetCalculus
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.RealGradientTransport
-import analysis.circle_domains.sobolev.MeasurableCircleGradient
-import analysis.circle_domains.topology.CircleChainRule
+import Analysis.CircleDomains.Sobolev.RealGradientTransport
+import Analysis.CircleDomains.Sobolev.MeasurableCircleGradient
+import Analysis.CircleDomains.Topology.CircleChainRule
 
 namespace OAI
 

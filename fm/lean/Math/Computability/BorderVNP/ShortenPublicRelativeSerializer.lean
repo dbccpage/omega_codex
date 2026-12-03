@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicRelativePlacement
-import computability.border_vnp.ShortenPublicEndpointSuccessor
-import computability.border_vnp.ShortenPublicSegmentJoin
+import Computability.BorderVNP.ShortenPublicRelativePlacement
+import Computability.BorderVNP.ShortenPublicEndpointSuccessor
+import Computability.BorderVNP.ShortenPublicSegmentJoin
 
 /-!
 # Wiring the physical site batch into the next endpoint table

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientLimit
-import algebraic_geometry.abelian_moduli.reference_family.DoubleIsoDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientLimit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DoubleIsoDescent
 
 /-! # Double Family Iso Descent -/
 

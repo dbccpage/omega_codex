@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.EffectiveFamilies
+import Computability.DegreeRigidity.Effective.EffectiveFamilies
 
 namespace OAI
 

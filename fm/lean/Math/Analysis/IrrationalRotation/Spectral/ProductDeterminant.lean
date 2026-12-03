@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductMultiplierFunctionalCalculus
-import analysis.irrational_rotation.product.ProductLogIntegral
+import Analysis.IrrationalRotation.Product.ProductMultiplierFunctionalCalculus
+import Analysis.IrrationalRotation.Product.ProductLogIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingInternalBaseAverage
-import number_theory.ostmann.arithmetic.ArithmeticLineIntegration
+import NumberTheory.Ostmann.Arithmetic.MovingInternalBaseAverage
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineIntegration
 
 namespace OAI
 

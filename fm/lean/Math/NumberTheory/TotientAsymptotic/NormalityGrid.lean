@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalityIntervals
+import NumberTheory.TotientAsymptotic.NormalityIntervals
 
 namespace OAI
 

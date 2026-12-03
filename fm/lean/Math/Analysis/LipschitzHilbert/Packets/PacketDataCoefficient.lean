@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensity
-import analysis.lipschitz_hilbert.packets.PacketReferenceSpectrum
-import analysis.lipschitz_hilbert.trees.SourceLabeledCoefficientSplit
+import Analysis.LipschitzHilbert.Packets.PacketDataDensity
+import Analysis.LipschitzHilbert.Packets.PacketReferenceSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCoefficientSplit
 
 namespace OAI
 

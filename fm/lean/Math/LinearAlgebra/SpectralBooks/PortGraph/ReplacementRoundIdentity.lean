@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRoundRespects
-import linear_algebra.spectral_books.port_graph.RecordReplacementLeft
-import linear_algebra.spectral_books.port_graph.RecordReplacementRight
-import linear_algebra.spectral_books.port_graph.RecordReplacementWeight
-import linear_algebra.spectral_books.port_graph.ReplacementChoiceWeights
-import linear_algebra.spectral_books.uniform_decorations.GridUniversalPolynomial
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundRespects
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementLeft
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementRight
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementWeight
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceWeights
+import LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
 
 /-! # The replacement identity for the universal spherical-map polynomial
 

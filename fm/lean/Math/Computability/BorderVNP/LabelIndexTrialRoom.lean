@@ -1,5 +1,5 @@
-import computability.border_vnp.LabelIndexAllocation
-import computability.border_vnp.CubeLabelISABins
+import Computability.BorderVNP.LabelIndexAllocation
+import Computability.BorderVNP.CubeLabelISABins
 
 /-! # Space and width bounds for all linked scans of the sparse directory -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.DifferentialMulExtendLayer
-import topology.artin_groups.complexes.Capped
-import topology.artin_groups.complexes.MatrixOneMulExtend
-import topology.artin_groups.quivers.VertexLinear
+import Topology.ArtinGroups.Complexes.DifferentialMulExtendLayer
+import Topology.ArtinGroups.Complexes.Capped
+import Topology.ArtinGroups.Complexes.MatrixOneMulExtend
+import Topology.ArtinGroups.Quivers.VertexLinear
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTGeneralTypical
-import number_theory.two_point_correlations.MRTWitnessedEnergy
+import NumberTheory.TwoPointCorrelations.MRTGeneralTypical
+import NumberTheory.TwoPointCorrelations.MRTWitnessedEnergy
 
 namespace OAI
 

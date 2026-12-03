@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelBinaryQueryChart
+import Computability.NearSquareRoot.KernelBinaryQueryChart
 
 /-! # Binary linear coordinates of the active kernel and its spectators
 

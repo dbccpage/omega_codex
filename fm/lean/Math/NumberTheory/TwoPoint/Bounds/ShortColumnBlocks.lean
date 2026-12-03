@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PerfectIntervalFamily
-import number_theory.two_point.walks.ColumnPieceMembership
-import number_theory.two_point.walks.CanonicalColumnNames
+import NumberTheory.TwoPoint.Bounds.PerfectIntervalFamily
+import NumberTheory.TwoPoint.Walks.ColumnPieceMembership
+import NumberTheory.TwoPoint.Walks.CanonicalColumnNames
 
 namespace OAI
 

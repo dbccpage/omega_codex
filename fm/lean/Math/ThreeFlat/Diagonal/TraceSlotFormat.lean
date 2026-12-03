@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceSlotOrder
-import three_flat.diagonal.TraceWordTests
-import computability.vpvnp.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceSlotOrder
+import ThreeFlat.Diagonal.TraceWordTests
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Canonical bit serialization for sorting-network slots -/

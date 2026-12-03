@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeNumberedCodec
+import Combinatorics.MatchingCount.Tapes.TreeNumberedCodec
 
 namespace OAI
 

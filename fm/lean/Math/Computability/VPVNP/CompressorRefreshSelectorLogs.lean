@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshCoreBuild
-import computability.vpvnp.CompressorRefreshPrepareGroup
-import computability.vpvnp.CompressorCanonicalNativeTapes
-import computability.vpvnp.CompressorSourceObservableFrame
+import Computability.VPVNP.CompressorRefreshCoreBuild
+import Computability.VPVNP.CompressorRefreshPrepareGroup
+import Computability.VPVNP.CompressorCanonicalNativeTapes
+import Computability.VPVNP.CompressorSourceObservableFrame
 
 /-!
 # Exact preparation, selector and suffix reports of the refresh calendar

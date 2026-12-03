@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticPersistence
+import Computability.DegreeRigidity.Computability.ArithmeticPersistence
 
 namespace OAI
 

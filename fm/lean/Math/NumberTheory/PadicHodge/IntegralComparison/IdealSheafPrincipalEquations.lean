@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ConormalKoszulPurity
+import NumberTheory.PadicHodge.IntegralComparison.ConormalKoszulPurity
 import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 import Mathlib.RingTheory.Regular.Flat
 import Mathlib.RingTheory.Flat.Localization

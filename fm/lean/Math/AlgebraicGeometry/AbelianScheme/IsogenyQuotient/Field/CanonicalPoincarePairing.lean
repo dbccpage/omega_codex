@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.CanonicalPoincareBundleValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.PairingCanonicalValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingUniversalValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareInterchange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.CanonicalPoincareBundleValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.PairingCanonicalValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingUniversalValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareInterchange
 
 /-! # Canonical Poincare Pairing -/
 

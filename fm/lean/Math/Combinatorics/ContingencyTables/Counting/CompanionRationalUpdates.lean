@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseComposition
-import combinatorics.contingency_tables.counting.CompanionWeightOracle
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseComposition
+import Combinatorics.ContingencyTables.Counting.CompanionWeightOracle
 
 namespace OAI
 

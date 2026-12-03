@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ExistentialWitnesses
-import number_theory.two_point.bounds.LabeledWordSegments
-import number_theory.two_point.bounds.PrimeSlotClasses
+import NumberTheory.TwoPoint.Bounds.ExistentialWitnesses
+import NumberTheory.TwoPoint.Bounds.LabeledWordSegments
+import NumberTheory.TwoPoint.Bounds.PrimeSlotClasses
 
 namespace OAI
 

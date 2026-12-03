@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.RateAssembly
-import geometry.cylinder_covering.nilpotent.SmoothProducer
+import Geometry.CylinderCovering.Nilpotent.RateAssembly
+import Geometry.CylinderCovering.Nilpotent.SmoothProducer
 
 namespace OAI
 

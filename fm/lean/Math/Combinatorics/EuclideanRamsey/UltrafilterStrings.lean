@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.PathWords
+import Combinatorics.EuclideanRamsey.PathWords
 
 namespace OAI
 

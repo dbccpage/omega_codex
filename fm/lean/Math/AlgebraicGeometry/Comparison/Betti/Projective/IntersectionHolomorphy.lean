@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.IntersectionDomains
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntrinsicProjectiveCharts
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionDomains
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntrinsicProjectiveCharts
 
 /-! # Intersection Holomorphy -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.planar.HeavyPlaneInput
-import combinatorics.sharp_ramsey.planar.PlanarComplete
+import Combinatorics.SharpRamsey.Planar.HeavyPlaneInput
+import Combinatorics.SharpRamsey.Planar.PlanarComplete
 
 namespace OAI
 

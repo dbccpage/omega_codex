@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsInverse
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsInverse
 
 /-! # Public input of the finite field report program
 

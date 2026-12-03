@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.FiberSmooth
-import geometry.weak_mtw.geodesics.GlobalFirstVariation
+import Geometry.WeakMTW.Geodesics.FiberSmooth
+import Geometry.WeakMTW.Geodesics.GlobalFirstVariation
 
 namespace OAI
 

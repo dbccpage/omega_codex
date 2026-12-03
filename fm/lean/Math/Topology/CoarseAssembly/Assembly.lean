@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsRealization
-import topology.coarse_assembly.NonUnitalK1
-import topology.coarse_assembly.RoeTransfer
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsRealization
+import Topology.CoarseAssembly.NonUnitalK1
+import Topology.CoarseAssembly.RoeTransfer
 
 namespace OAI
 

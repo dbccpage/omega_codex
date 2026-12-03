@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianAverage
-import probability.sk_barriers.calculus.ParameterAlgebra
-import probability.sk_barriers.calculus.ParameterSmooth
-import probability.sk_barriers.scalar.LocalStepDerivative
+import Probability.SKBarriers.Gaussian.GaussianAverage
+import Probability.SKBarriers.Calculus.ParameterAlgebra
+import Probability.SKBarriers.Calculus.ParameterSmooth
+import Probability.SKBarriers.Scalar.LocalStepDerivative
 
 namespace OAI
 

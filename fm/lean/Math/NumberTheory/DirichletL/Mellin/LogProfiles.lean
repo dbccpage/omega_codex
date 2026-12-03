@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mellin.ExponentialSmoothing
+import NumberTheory.DirichletL.Mellin.ExponentialSmoothing
 
 namespace OAI
 

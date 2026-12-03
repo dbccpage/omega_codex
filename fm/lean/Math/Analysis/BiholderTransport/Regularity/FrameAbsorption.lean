@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.MovingHessianLimit
-import analysis.biholder_transport.regularity.FrameMetric
-import analysis.biholder_transport.linear_algebra.BilinearAbsorption
+import Analysis.BiholderTransport.LinearAlgebra.MovingHessianLimit
+import Analysis.BiholderTransport.Regularity.FrameMetric
+import Analysis.BiholderTransport.LinearAlgebra.BilinearAbsorption
 
 namespace OAI
 

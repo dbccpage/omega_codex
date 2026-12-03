@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DualEvaluationIs
-import algebraic_geometry.quotients.finite_descent.BinaryTensorConstructionAssociativity
+import AlgebraicGeometry.Quotients.FiniteDescent.DualEvaluationIs
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorConstructionAssociativity
 
 /-! # Line Bundle Dual -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedHilbertImageWeak
+import Geometry.RCD.Sobolev.BoundedHilbertImageWeak
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 

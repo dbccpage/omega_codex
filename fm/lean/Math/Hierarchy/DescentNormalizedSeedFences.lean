@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedSeedEntryGeometry
-import hierarchy.DescentSeedTokenStartup
+import Hierarchy.DescentNamedSeedEntryGeometry
+import Hierarchy.DescentSeedTokenStartup
 
 namespace OAI
 /-! The dated profile ends before the chosen header and the original seed banks. -/

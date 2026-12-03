@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.jets.ColdMildRepresentative
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
-import mathematical_physics.boltzmann.jets.JetFamilyBounds
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.ColdMildRepresentative
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Jets.JetFamilyBounds
 
 namespace OAI
 

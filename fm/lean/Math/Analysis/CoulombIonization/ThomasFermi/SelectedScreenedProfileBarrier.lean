@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ScreenedLimitDynamicsBarrier
-import analysis.coulomb_ionization.thomas_fermi.AnnularApproximationLimitBarrier
-import analysis.coulomb_ionization.radial_bounds.SelectedBarrierLimitBarrier
-import analysis.coulomb_ionization.radial_bounds.WeakSingularProfileBarrier
+import Analysis.CoulombIonization.RadialBounds.ScreenedLimitDynamicsBarrier
+import Analysis.CoulombIonization.ThomasFermi.AnnularApproximationLimitBarrier
+import Analysis.CoulombIonization.RadialBounds.SelectedBarrierLimitBarrier
+import Analysis.CoulombIonization.RadialBounds.WeakSingularProfileBarrier
 
 namespace OAI
 

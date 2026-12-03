@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.PatternFiniteExposure
-import combinatorics.balanced_ryser.probability.PatternMomentTails
+import Combinatorics.BalancedRyser.Probability.PatternFiniteExposure
+import Combinatorics.BalancedRyser.Probability.PatternMomentTails
 
 namespace OAI
 

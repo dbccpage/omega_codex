@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshResidentDiagonal
-import computability.vpvnp.PairRefreshResidentMap
+import Computability.VPVNP.PairRefreshResidentDiagonal
+import Computability.VPVNP.PairRefreshResidentMap
 
 /-!
 # The complete resident refresh kernel on the host RAM

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineRegularTableRuntime
-import computability.max_cut.machines.MachineOverlayRows
+import Computability.MaxCut.Machines.MachineRegularTableRuntime
+import Computability.MaxCut.Machines.MachineOverlayRows
 
 namespace OAI
 

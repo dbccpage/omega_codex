@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ObservedUnitTruncation
-import combinatorics.progressions.geometry.ProductMarginalSupport
-import combinatorics.progressions.probability.ProductDensityRepresentative
+import Combinatorics.Progressions.Estimates.ObservedUnitTruncation
+import Combinatorics.Progressions.Geometry.ProductMarginalSupport
+import Combinatorics.Progressions.Probability.ProductDensityRepresentative
 
 namespace OAI
 

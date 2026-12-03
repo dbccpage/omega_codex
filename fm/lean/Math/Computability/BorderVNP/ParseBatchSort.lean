@@ -1,7 +1,7 @@
-import computability.border_vnp.ParseBatchSortCompare
-import computability.vpvnp.RAMSortLayers
-import computability.vpvnp.RAMSortCorrect
-import computability.vpvnp.RAMSortPerm
+import Computability.BorderVNP.ParseBatchSortCompare
+import Computability.VPVNP.RAMSortLayers
+import Computability.VPVNP.RAMSortCorrect
+import Computability.VPVNP.RAMSortPerm
 
 /-!
 # Batched Boolean sorting of binary parse records

@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.FreeGroupMatrixApproximation
+import Analysis.Pureness.GroupAlgebra.FreeGroupMatrixApproximation
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

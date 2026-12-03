@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FactorCorner
-import analysis.commutator.MinimalProjection
-import analysis.commutator.OrthogonalLinkSums
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.MinimalProjection
+import Analysis.Commutator.OrthogonalLinkSums
 
 namespace OAI
 

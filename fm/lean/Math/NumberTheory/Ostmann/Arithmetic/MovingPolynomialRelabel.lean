@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSlotRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingSlotRelabel
 
 namespace OAI
 

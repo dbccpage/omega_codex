@@ -1,4 +1,4 @@
-import measure_theory.compact_factors.Functions
+import MeasureTheory.CompactFactors.Functions
 
 namespace OAI
 

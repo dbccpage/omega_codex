@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnRankProgram
-import hierarchy.ProtocolRAMTurnShelfProgram
-import hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMTurnRankProgram
+import Hierarchy.ProtocolRAMTurnShelfProgram
+import Hierarchy.ProtocolRAMRowText
 
 namespace OAI
 /-! # Fixed native text of the counted occurrence-rank and chronological shelf programs -/

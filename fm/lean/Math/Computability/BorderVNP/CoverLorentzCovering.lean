@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzMotion
+import Computability.BorderVNP.CoverLorentzMotion
 import Mathlib.Topology.Covering.Basic
 
 /-!

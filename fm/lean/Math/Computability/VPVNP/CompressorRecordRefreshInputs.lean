@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordIncidenceLayout
-import computability.vpvnp.CompressorRecordRefreshPhases
+import Computability.VPVNP.CompressorRecordIncidenceLayout
+import Computability.VPVNP.CompressorRecordRefreshPhases
 
 /-!
 # Reading the common incidence directory at a degree refresh

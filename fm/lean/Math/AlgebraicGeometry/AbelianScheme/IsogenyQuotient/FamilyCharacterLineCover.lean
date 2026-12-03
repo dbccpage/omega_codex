@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FamilyCartierRecoveryOpen
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.FlatKernelCartierRepresentation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FamilyCartierRecoveryOpen
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.FlatKernelCartierRepresentation
 
 /-! # Family Character Line Cover -/
 

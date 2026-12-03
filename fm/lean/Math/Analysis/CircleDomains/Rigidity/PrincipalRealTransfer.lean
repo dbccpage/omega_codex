@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.RealGridTransfer
-import analysis.circle_domains.uniformization.RealFiniteModel
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.RealGridTransfer
+import Analysis.CircleDomains.Uniformization.RealFiniteModel
 
 namespace OAI
 

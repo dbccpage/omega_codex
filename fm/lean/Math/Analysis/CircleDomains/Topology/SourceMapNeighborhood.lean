@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.JordanControlNeighborhood
-import analysis.circle_domains.topology.MapDiskExclusion
-import analysis.circle_domains.topology.JordanDiskImages
+import Analysis.CircleDomains.Topology.JordanControlNeighborhood
+import Analysis.CircleDomains.Topology.MapDiskExclusion
+import Analysis.CircleDomains.Topology.JordanDiskImages
 
 namespace OAI
 

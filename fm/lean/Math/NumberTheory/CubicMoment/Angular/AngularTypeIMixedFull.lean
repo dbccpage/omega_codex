@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.angular.AngularTypeIMixedPrime
-import number_theory.cubic_moment.angular.AngularHeightCoefficient
-import number_theory.cubic_moment.angular.AngularDispersionModelEnergy
-import number_theory.cubic_moment.angular.AngularDispersionAbsoluteModel
-import number_theory.cubic_moment.estimates.TypeIMixedDyads
-import number_theory.cubic_moment.estimates.FullPrimeNormRange
+import NumberTheory.CubicMoment.Angular.AngularTypeIMixedPrime
+import NumberTheory.CubicMoment.Angular.AngularHeightCoefficient
+import NumberTheory.CubicMoment.Angular.AngularDispersionModelEnergy
+import NumberTheory.CubicMoment.Angular.AngularDispersionAbsoluteModel
+import NumberTheory.CubicMoment.Estimates.TypeIMixedDyads
+import NumberTheory.CubicMoment.Estimates.FullPrimeNormRange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Complexity.Computability.Circuit.Arithmetic.VNP
-import computability.vpvnp.Classes
+import Computability.VPVNP.Classes
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Boolean witnesses in the two VNP models

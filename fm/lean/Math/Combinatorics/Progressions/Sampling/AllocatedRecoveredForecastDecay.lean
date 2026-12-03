@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedAnchoredRecoveredSource
-import combinatorics.progressions.estimates.AllocatedOriginalSampleCongruenceOutput
-import combinatorics.progressions.sampling.FixedSpatialKernelNativeForecastSource
+import Combinatorics.Progressions.Estimates.AllocatedAnchoredRecoveredSource
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleCongruenceOutput
+import Combinatorics.Progressions.Sampling.FixedSpatialKernelNativeForecastSource
 
 namespace OAI
 

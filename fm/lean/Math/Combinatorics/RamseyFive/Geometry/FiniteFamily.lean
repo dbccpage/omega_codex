@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ThreeFiniteOriented
+import Combinatorics.RamseyFive.Geometry.ThreeFiniteOriented
 
 namespace OAI
 

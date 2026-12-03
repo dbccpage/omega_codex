@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedStripCurvature
-import hierarchy.ProbeCommittedMenuRead
+import Hierarchy.ProbeFixedStripCurvature
+import Hierarchy.ProbeCommittedMenuRead
 
 namespace OAI
 /-! # Native row receipts for the common signed tape, retaining its actual occurrence data -/

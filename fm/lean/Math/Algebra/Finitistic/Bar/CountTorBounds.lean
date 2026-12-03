@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.CountHomologyDetection
+import Algebra.Finitistic.Bar.CountHomologyDetection
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TrivSqZeroExt

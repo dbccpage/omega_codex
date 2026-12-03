@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianActionIntegral
+import Geometry.RCD.Sobolev.HessianActionIntegral
 
 namespace OAI
 

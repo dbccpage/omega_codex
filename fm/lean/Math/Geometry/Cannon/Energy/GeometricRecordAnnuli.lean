@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.GeometricAnnularCompactTails
+import Geometry.Cannon.Modulus.GeometricAnnularCompactTails
 
 namespace OAI
 

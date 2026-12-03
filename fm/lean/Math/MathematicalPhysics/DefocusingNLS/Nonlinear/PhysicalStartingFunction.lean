@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalStartingData
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalStartingData
 
 namespace OAI
 

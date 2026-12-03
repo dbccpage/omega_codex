@@ -1,5 +1,5 @@
-import combinatorics.crossing.MovingSegmentStability
-import combinatorics.crossing.FiniteSeparation
+import Combinatorics.Crossing.MovingSegmentStability
+import Combinatorics.Crossing.FiniteSeparation
 
 namespace OAI
 

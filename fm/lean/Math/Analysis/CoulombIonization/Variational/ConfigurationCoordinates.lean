@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ArraySymmetry
-import analysis.coulomb_ionization.thomas_fermi.FlatFermionAverage
+import Analysis.CoulombIonization.Localization.ArraySymmetry
+import Analysis.CoulombIonization.ThomasFermi.FlatFermionAverage
 
 namespace OAI
 

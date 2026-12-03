@@ -1,7 +1,7 @@
-import set_theory.partition_principle.forcing.GroundNiceRefinementClassSupports
-import set_theory.partition_principle.forcing.GroundStageOneRawNames
-import set_theory.partition_principle.geometry.GroundMainFinalSeparatedActors
-import set_theory.partition_principle.geometry.GroundPreparedMixedCollisions
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceRefinementClassSupports
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneRawNames
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalSeparatedActors
+import SetTheory.PartitionPrinciple.Geometry.GroundPreparedMixedCollisions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryOuterPrivateSites
-import computability.border_vnp.PackedInheritedWorkReplay
-import computability.border_vnp.PackedHistoryNormalizedBits
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedInheritedWorkReplay
+import Computability.BorderVNP.PackedHistoryNormalizedBits
 
 /-! # Physical readback along the complete selected outer history
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectivePointInjective
-import algebraic_geometry.foundations.scheme.ProjectivePointSurjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointInjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointSurjective
 
 /-! # Projective Complex Points -/
 

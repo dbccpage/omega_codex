@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.DirichletRealZeroBound
+import NumberTheory.SiegelZeros.Characters.DirichletRealZeroBound
 
 namespace OAI
 

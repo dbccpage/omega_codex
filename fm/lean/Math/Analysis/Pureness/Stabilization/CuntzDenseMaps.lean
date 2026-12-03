@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.CuntzFunctor
-import analysis.pureness.stabilization.Perturbation
+import Analysis.Pureness.Stabilization.CuntzFunctor
+import Analysis.Pureness.Stabilization.Perturbation
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unique
 
 namespace OAI

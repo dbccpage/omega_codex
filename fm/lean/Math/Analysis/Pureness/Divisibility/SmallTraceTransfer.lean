@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.SmallHereditaryRank
+import Analysis.Pureness.Divisibility.SmallHereditaryRank
 
 namespace OAI
 namespace CuntzPureness

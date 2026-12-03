@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTExtraSieveBounds
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraSieveBounds
 
 namespace OAI
 

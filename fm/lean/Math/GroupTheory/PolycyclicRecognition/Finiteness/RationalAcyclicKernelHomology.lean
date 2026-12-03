@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.RationalBicomplexComparison
-import group_theory.polycyclic_recognition.algebra.NormalCoinvariantsInflationIso
-import group_theory.polycyclic_recognition.finiteness.NormalExtensionHomologyFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalBicomplexComparison
+import GroupTheory.PolycyclicRecognition.Algebra.NormalCoinvariantsInflationIso
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalExtensionHomologyFiniteness
 
 namespace OAI
 

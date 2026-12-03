@@ -1,4 +1,4 @@
-import analysis.mahler.MassTarget
+import Analysis.Mahler.MassTarget
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 
 namespace OAI

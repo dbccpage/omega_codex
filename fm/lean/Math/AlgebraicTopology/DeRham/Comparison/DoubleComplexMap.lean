@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexMapNormalization
-import algebraic_topology.de_rham.comparison.DoubleComplexQuasiIso
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMapNormalization
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexQuasiIso
 
 /-! # Double Complex Map -/
 

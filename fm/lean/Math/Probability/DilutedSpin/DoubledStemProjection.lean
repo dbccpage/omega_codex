@@ -1,4 +1,4 @@
-import probability.diluted_spin.StemCoupling
+import Probability.DilutedSpin.StemCoupling
 
 namespace OAI
 

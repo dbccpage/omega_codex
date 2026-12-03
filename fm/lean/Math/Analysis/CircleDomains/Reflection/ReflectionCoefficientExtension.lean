@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.ReflectionCoefficientWords
+import Analysis.CircleDomains.Reflection.ReflectionCoefficientWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorRawFiber
-import number_theory.dirichlet_l.hecke.DetectorDynamicSelection
+import NumberTheory.DirichletL.Hecke.DetectorRawFiber
+import NumberTheory.DirichletL.Hecke.DetectorDynamicSelection
 
 namespace OAI
 

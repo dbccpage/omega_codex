@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceExponentialIntegral
+import Analysis.LipschitzHilbert.Trees.SourceExponentialIntegral
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace

@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Sum
-import computability.perfect_completeness.construction.DescendantSpacesLemmas
-import computability.perfect_completeness.decoding.DependentDecoderSampling
-import computability.perfect_completeness.sampling.RecursiveSamplerLaws
+import Computability.PerfectCompleteness.Construction.DescendantSpacesLemmas
+import Computability.PerfectCompleteness.Decoding.DependentDecoderSampling
+import Computability.PerfectCompleteness.Sampling.RecursiveSamplerLaws
 
 namespace OAI
 

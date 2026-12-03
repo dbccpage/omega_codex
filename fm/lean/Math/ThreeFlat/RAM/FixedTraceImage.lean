@@ -1,6 +1,6 @@
-import three_flat.ram.TraceAddressReader
-import three_flat.ram.TraceTemplateReaders
-import three_flat.ram.WordSegment
+import ThreeFlat.RAM.TraceAddressReader
+import ThreeFlat.RAM.TraceTemplateReaders
+import ThreeFlat.RAM.WordSegment
 
 namespace OAI
 /-! # Packed public data for the fixed trace enumerator -/

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPaidDirectoryShapes
-import hierarchy.ProbeFixedPaidAmountFields
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMPaidSliceFits
+import Hierarchy.ProbeFixedPaidDirectoryShapes
+import Hierarchy.ProbeFixedPaidAmountFields
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMPaidSliceFits
 
 namespace OAI
 /-! # Mount every original width transaction in the native calendar's returned memory -/

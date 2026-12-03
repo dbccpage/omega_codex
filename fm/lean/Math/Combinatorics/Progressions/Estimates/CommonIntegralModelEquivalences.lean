@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.LinearMapIntegralCover
-import combinatorics.progressions.geometry.CommonRationalModelCoordinates
-import combinatorics.progressions.linear.BoundedSpanningPadding
-import combinatorics.progressions.linear.ReducedSquareFastKernel
-import combinatorics.progressions.linear.SquareFastKernel
-import combinatorics.progressions.linear.SynchronizeSplittingProjection
+import Combinatorics.Progressions.Estimates.LinearMapIntegralCover
+import Combinatorics.Progressions.Geometry.CommonRationalModelCoordinates
+import Combinatorics.Progressions.Linear.BoundedSpanningPadding
+import Combinatorics.Progressions.Linear.ReducedSquareFastKernel
+import Combinatorics.Progressions.Linear.SquareFastKernel
+import Combinatorics.Progressions.Linear.SynchronizeSplittingProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.FirstCupInterpolation
-import combinatorics.polynomial_vacuum.algebra.CupSurfaceInterpolation
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupInterpolation
+import Combinatorics.PolynomialVacuum.Algebra.CupSurfaceInterpolation
 
 namespace OAI
 

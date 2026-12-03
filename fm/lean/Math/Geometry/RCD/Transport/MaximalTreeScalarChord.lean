@@ -1,5 +1,5 @@
-import geometry.rcd.transport.CompressedPlanChildren
-import geometry.rcd.transport.ReducedChord
+import Geometry.RCD.Transport.CompressedPlanChildren
+import Geometry.RCD.Transport.ReducedChord
 
 namespace OAI
 

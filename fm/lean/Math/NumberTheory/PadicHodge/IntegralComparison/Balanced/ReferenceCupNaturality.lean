@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.RationalCupNaturality
-import number_theory.padic_hodge.integral_comparison.reference.CrystallineCupNaturality
-import number_theory.padic_hodge.integral_comparison.FrobeniusPullback
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.RationalCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Reference.CrystallineCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.FrobeniusPullback
 
 /-! # Reference Cup Naturality -/
 

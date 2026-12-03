@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CentralTransgressionHomologyExact
+import GroupTheory.PolycyclicRecognition.Finiteness.CentralTransgressionHomologyExact
 import Mathlib.RingTheory.Flat.TorsionFree
 
 namespace OAI

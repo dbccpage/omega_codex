@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.ArithmeticTables
-import computability.degree_rigidity.computability.OracleJump
-import computability.degree_rigidity.cohen_forcing.EncodedForcing
+import Computability.DegreeRigidity.Computability.ArithmeticTables
+import Computability.DegreeRigidity.Computability.OracleJump
+import Computability.DegreeRigidity.CohenForcing.EncodedForcing
 
 namespace OAI
 

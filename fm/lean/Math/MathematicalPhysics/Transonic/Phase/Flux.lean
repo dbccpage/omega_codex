@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
-import mathematical_physics.transonic.phase.Radial
+import MathematicalPhysics.Transonic.Phase.Radial
 
 namespace OAI
 

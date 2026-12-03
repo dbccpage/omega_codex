@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Emitter
-import combinatorics.independent_sets.machines.MachinePreservingLookupClean
-import combinatorics.independent_sets.expansion.ExpanderRowControl
-import combinatorics.independent_sets.machines.MachineFixedDivMod
+import Combinatorics.IndependentSets.PCP.Emitter
+import Combinatorics.IndependentSets.Machines.MachinePreservingLookupClean
+import Combinatorics.IndependentSets.Expansion.ExpanderRowControl
+import Combinatorics.IndependentSets.Machines.MachineFixedDivMod
 
 namespace OAI
 

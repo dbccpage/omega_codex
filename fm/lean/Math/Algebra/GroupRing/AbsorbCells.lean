@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.AbsorbTracks
+import Algebra.GroupRing.AbsorbTracks
 
 namespace OAI
 

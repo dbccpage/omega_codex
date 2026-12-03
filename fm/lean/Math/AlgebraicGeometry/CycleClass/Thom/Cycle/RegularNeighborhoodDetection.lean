@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.cycle.RegularImmersion
-import algebraic_geometry.cycle_class.thom.immersion.SheafPurity
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SheafPurity
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Regular Neighborhood Detection -/
 

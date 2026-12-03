@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.FiniteRank
-import geometry.complex_torus.riemann_projectivity.FiniteSubmersion
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteRank
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteSubmersion
 import Mathlib.Data.Set.Finite.Lemmas
 
 /-! # Maximal Rank Of -/

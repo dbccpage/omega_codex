@@ -1,6 +1,6 @@
-import hierarchy.TraceResourceTails
-import three_flat.ram.PhysicalPinsNat
-import three_flat.ram.TerminalWireArchive
+import Hierarchy.TraceResourceTails
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 /-! # Native publication of work, input-bit lengths, and external-pair direction counts

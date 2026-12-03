@@ -1,6 +1,6 @@
-import hierarchy.DescentMetadataInputCore
-import hierarchy.DescentSliceFields
-import hierarchy.DescentTerminalSliceRuns
+import Hierarchy.DescentMetadataInputCore
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentTerminalSliceRuns
 
 namespace OAI
 /-! # Flattened arity of the retained operand slices -/

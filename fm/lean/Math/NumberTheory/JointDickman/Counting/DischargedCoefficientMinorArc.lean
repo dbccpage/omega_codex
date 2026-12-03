@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeMinorArc
-import number_theory.joint_dickman.arithmetic.LogarithmicScaleBounds
-import number_theory.joint_dickman.counting.CoefficientScalePower
+import NumberTheory.JointDickman.Arithmetic.SquarefreeMinorArc
+import NumberTheory.JointDickman.Arithmetic.LogarithmicScaleBounds
+import NumberTheory.JointDickman.Counting.CoefficientScalePower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.LogPhysicalFoliation
-import geometry.relativity.cks.CollarLogSlices
+import Geometry.Relativity.CKS.LogPhysicalFoliation
+import Geometry.Relativity.CKS.CollarLogSlices
 
 namespace OAI
 

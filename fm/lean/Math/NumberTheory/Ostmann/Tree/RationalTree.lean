@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RationalNodeDensity
-import number_theory.ostmann.zero_density.TreeDensity
+import NumberTheory.Ostmann.ZeroDensity.RationalNodeDensity
+import NumberTheory.Ostmann.ZeroDensity.TreeDensity
 
 namespace OAI
 

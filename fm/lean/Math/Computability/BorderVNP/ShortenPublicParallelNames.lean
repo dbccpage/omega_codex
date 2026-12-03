@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicParallelFrame
-import computability.border_vnp.PackedDenseNames
+import Computability.BorderVNP.ShortenPublicParallelFrame
+import Computability.BorderVNP.PackedDenseNames
 
 /-!
 # Stable geometry and cable names across the disjoint union of packs

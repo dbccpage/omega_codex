@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Final
-import computability.integer_multiplication.code.Padding
+import Computability.IntegerMultiplication.Loom.Final
+import Computability.IntegerMultiplication.Code.Padding
 
 namespace OAI
 namespace Computability

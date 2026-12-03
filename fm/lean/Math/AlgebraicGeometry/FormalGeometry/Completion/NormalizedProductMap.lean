@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.product.TorsorFiniteEtaleNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Product.TorsorFiniteEtaleNormalization
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Pasting
 
 /-! # Normalized Product Map -/

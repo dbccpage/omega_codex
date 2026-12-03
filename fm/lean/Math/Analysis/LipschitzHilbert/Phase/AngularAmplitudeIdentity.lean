@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularSourceAmplitude
+import Analysis.LipschitzHilbert.Phase.AngularSourceAmplitude
 
 namespace OAI
 

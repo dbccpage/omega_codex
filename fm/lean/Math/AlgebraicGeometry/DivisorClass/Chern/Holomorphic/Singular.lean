@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.Bundle
-import algebraic_geometry.divisor_class.chern.BundleLogarithms
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.Bundle
+import AlgebraicGeometry.DivisorClass.Chern.BundleLogarithms
 
 /-! # Singular -/
 

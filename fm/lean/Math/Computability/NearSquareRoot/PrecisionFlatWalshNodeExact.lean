@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionFlatWalshNodePlan
-import computability.near_square_root.PrecisionFlatWalshNodeChild
-import computability.near_square_root.PrecisionFlatWalshUnlane
+import Computability.NearSquareRoot.PrecisionFlatWalshNodePlan
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeChild
+import Computability.NearSquareRoot.PrecisionFlatWalshUnlane
 
 /-! # Exact semantics of an internal node of the recursive Walsh tape program -/
 

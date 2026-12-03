@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.TraceBalloonSystem
-import analysis.circle_domains.rigidity.TraceMaskRectangle
+import Analysis.CircleDomains.Rigidity.TraceBalloonSystem
+import Analysis.CircleDomains.Rigidity.TraceMaskRectangle
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 namespace OAI

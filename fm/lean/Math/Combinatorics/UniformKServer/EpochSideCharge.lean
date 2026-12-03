@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochAlphaCharge
-import combinatorics.uniform_k_server.EpochSide
+import Combinatorics.UniformKServer.EpochAlphaCharge
+import Combinatorics.UniformKServer.EpochSide
 
 namespace OAI
 

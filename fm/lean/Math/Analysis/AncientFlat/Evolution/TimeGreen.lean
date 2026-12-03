@@ -1,4 +1,4 @@
-import analysis.ancient_flat.spectral.RecursionUnique
+import Analysis.AncientFlat.Spectral.RecursionUnique
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionJointInstall
-import computability.border_vnp.TransmissionJointPrivate
-import computability.border_vnp.FiniteLiteral
+import Computability.BorderVNP.TransmissionJointInstall
+import Computability.BorderVNP.TransmissionJointPrivate
+import Computability.BorderVNP.FiniteLiteral
 
 /-! # Joint advice for the actual selected field or signed processor -/
 

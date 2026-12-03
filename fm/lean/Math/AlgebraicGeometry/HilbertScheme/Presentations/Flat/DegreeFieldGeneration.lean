@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.RelationFiberEquality
-import algebraic_geometry.hilbert_scheme.presentations.FieldFunctionGeneration
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.RelationFiberEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.FieldFunctionGeneration
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedBaseChange
 
 /-! # Degree Field Generation -/
 

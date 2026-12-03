@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailRange
-import number_theory.cubic_moment.estimates.ScaleFirstTailHeightPrefix
-import number_theory.cubic_moment.estimates.PrimeTailHeckeTail
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailRange
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailHeightPrefix
+import NumberTheory.CubicMoment.Estimates.PrimeTailHeckeTail
 
 namespace OAI
 

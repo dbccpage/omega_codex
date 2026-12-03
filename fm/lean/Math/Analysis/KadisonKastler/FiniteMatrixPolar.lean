@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixFactor
-import analysis.kadison_kastler.MatrixEmbedding
-import analysis.kadison_kastler.UnitaryLifts
+import Analysis.KadisonKastler.MatrixFactor
+import Analysis.KadisonKastler.MatrixEmbedding
+import Analysis.KadisonKastler.UnitaryLifts
 
 namespace OAI
 

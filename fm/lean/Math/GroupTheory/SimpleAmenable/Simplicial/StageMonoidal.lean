@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.StageFiberSum
+import GroupTheory.SimpleAmenable.Configurations.StageFiberSum
 
 namespace OAI
 

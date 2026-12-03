@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.Fubini
+import Probability.FreeIsing.Conditioning.Fubini
 
 namespace OAI
 

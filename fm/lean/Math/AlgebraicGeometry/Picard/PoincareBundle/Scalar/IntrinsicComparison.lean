@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.IntrinsicLineDescent
-import algebraic_geometry.picard.poincare_bundle.IsomorphicVerticalCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.IntrinsicLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.IsomorphicVerticalCharacter
 
 /-! # Intrinsic Comparison -/
 

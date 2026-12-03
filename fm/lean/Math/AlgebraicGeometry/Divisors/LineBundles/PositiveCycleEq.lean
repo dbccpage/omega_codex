@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
-import algebraic_geometry.divisors.line_bundles.principal.DivisorInverse
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
+import AlgebraicGeometry.Divisors.LineBundles.Principal.DivisorInverse
 
 /-! # Positive Cycle Eq -/
 

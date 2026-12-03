@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PrimeGlobal
-import number_theory.dirichlet_l.hecke.PrimeScale
+import NumberTheory.DirichletL.Moments.PrimeGlobal
+import NumberTheory.DirichletL.Hecke.PrimeScale
 
 namespace OAI
 

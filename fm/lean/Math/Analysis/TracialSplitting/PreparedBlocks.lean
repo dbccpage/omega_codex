@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.BlockSampling
+import Analysis.TracialSplitting.BlockSampling
 
 namespace OAI
 

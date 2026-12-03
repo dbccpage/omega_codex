@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.KernelVelocityRecurrence
-import number_theory.duke_prime_degree.geometry.ComponentRootConstancy
+import NumberTheory.DukePrimeDegree.Dynamics.KernelVelocityRecurrence
+import NumberTheory.DukePrimeDegree.Geometry.ComponentRootConstancy
 
 namespace OAI
 

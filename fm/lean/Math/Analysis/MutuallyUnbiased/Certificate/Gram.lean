@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.Algebra.Order.Star.Real
-import analysis.mutually_unbiased.certificate.Algebra
+import Analysis.MutuallyUnbiased.Certificate.Algebra
 
 namespace OAI
 

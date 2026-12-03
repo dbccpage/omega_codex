@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
-import algebraic_geometry.pel_moduli.integral_model.IsogenyFactorizationIs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyFactorizationIs
 
 /-! # Quotient Action Base -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticRow
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.SliceArithmeticRow
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-! # Arithmetic registers and stream ports for the finite Horner control -/
 

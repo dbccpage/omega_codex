@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Overlaps
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Overlaps
 
 /-! # Triple Overlaps -/
 

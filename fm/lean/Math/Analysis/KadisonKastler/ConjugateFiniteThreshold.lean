@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteThresholdEstimate
-import analysis.kadison_kastler.ConjugateVectorSupport
+import Analysis.KadisonKastler.FiniteThresholdEstimate
+import Analysis.KadisonKastler.ConjugateVectorSupport
 
 namespace OAI
 

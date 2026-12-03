@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.CompactSmoothGrowth
-import analysis.biholder_transport.convexity.EnvelopeData
-import analysis.biholder_transport.linear_algebra.ScaledSlack
+import Analysis.BiholderTransport.Calculus.CompactSmoothGrowth
+import Analysis.BiholderTransport.Convexity.EnvelopeData
+import Analysis.BiholderTransport.LinearAlgebra.ScaledSlack
 
 namespace OAI
 

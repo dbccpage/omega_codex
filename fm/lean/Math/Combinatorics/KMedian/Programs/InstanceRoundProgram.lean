@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.optimization.IndexedInstanceLP
-import combinatorics.k_median.programs.InstanceComputedPseudo
-import combinatorics.k_median.binary.BinaryGuardTotal
-import combinatorics.k_median.programs.InstanceZeroProgram
-import combinatorics.k_median.optimization.FractionalScanProgram
+import Combinatorics.KMedian.Optimization.IndexedInstanceLP
+import Combinatorics.KMedian.Programs.InstanceComputedPseudo
+import Combinatorics.KMedian.Binary.BinaryGuardTotal
+import Combinatorics.KMedian.Programs.InstanceZeroProgram
+import Combinatorics.KMedian.Optimization.FractionalScanProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ResidueRieszFinite
-import number_theory.ostmann.zero_density.SmoothPrimePowerRemoval
+import NumberTheory.Ostmann.ZeroDensity.ResidueRieszFinite
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrimePowerRemoval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuotientCoefficientMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.SpecGlobalSectionIdentities
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuotientCoefficientMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SpecGlobalSectionIdentities
 
 /-! # Parameter Coordinate Comparison -/
 

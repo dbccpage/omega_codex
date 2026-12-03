@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.CountingUpperSmoothing
-import number_theory.joint_dickman.amplification.CoarseCenteredWeight
-import number_theory.joint_dickman.arithmetic.FiniteSmoothedMean
+import NumberTheory.JointDickman.Arithmetic.CountingUpperSmoothing
+import NumberTheory.JointDickman.Amplification.CoarseCenteredWeight
+import NumberTheory.JointDickman.Arithmetic.FiniteSmoothedMean
 
 namespace OAI
 

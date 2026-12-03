@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideControlGateEval
-import hierarchy.TaggedWideControlBoard
-import hierarchy.TaggedWideDualWorkspace
+import Hierarchy.TaggedWideControlGateEval
+import Hierarchy.TaggedWideControlBoard
+import Hierarchy.TaggedWideDualWorkspace
 
 namespace OAI
 /-! # Closing the 57 control occurrences of the wide physical host -/

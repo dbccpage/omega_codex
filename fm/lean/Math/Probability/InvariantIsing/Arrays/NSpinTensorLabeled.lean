@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorFluctuation
-import probability.ising_perceptron.TiltedLabelLaw
+import Probability.InvariantIsing.Arrays.NSpinTensorFluctuation
+import Probability.IsingPerceptron.TiltedLabelLaw
 
 namespace OAI
 

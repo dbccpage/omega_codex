@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TensorSemiring
-import linear_algebra.spectral_books.Spectrum
+import LinearAlgebra.SpectralBooks.TensorSemiring
+import LinearAlgebra.SpectralBooks.Spectrum
 
 /-! # Prices of tensors placed in a metric space
 

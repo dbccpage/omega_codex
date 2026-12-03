@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.PrincipalTime
-import optimization.linear_programming.recovery.InitialOrientationSize
-import optimization.linear_programming.primal_dual.Layout
+import Optimization.LinearProgramming.Recovery.PrincipalTime
+import Optimization.LinearProgramming.Recovery.InitialOrientationSize
+import Optimization.LinearProgramming.PrimalDual.Layout
 
 /-! Use one rational width for each of the three global stages. Every iteration of
 the support scan uses the same bound, since each of its independent numerical calls

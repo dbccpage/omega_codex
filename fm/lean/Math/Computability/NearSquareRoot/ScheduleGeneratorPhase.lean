@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorFunction
+import Computability.NearSquareRoot.ScheduleGeneratorFunction
 import Batteries.Tactic.OpenPrivate
 
 /-! # Computable ranks for every state of the fixed-width alphabet simulator -/

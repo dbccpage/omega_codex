@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechRefinedReindex
-import number_theory.padic_hodge.geometric_comparison.functor.IsoMiddleCancellation
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechRefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.Functor.IsoMiddleCancellation
 
 /-! # Diagonal Cech Reference Refinement -/
 

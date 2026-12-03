@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.MellinPencil
+import MathematicalPhysics.Transonic.Phase.MellinPencil
 
 namespace OAI
 

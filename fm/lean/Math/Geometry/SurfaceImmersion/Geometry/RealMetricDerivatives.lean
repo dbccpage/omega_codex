@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.SecondForms
-import geometry.immersion.closed_surface.ForcedModes
+import Geometry.Immersion.ClosedSurface.SecondForms
+import Geometry.Immersion.ClosedSurface.ForcedModes
 
 namespace OAI
 

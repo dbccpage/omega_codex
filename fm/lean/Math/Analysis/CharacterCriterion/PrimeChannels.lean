@@ -1,4 +1,4 @@
-import analysis.character_criterion.PrimePresentation
+import Analysis.CharacterCriterion.PrimePresentation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineLookupDiscard
-import computability.unique_games.pcp.OverlayLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineLookupDiscard
+import Computability.UniqueGames.PCP.OverlayLemmas
 
 namespace OAI
 

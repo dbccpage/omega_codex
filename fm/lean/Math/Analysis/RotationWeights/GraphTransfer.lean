@@ -1,4 +1,4 @@
-import analysis.rotation_weights.RationalGraphs
+import Analysis.RotationWeights.RationalGraphs
 
 namespace OAI
 

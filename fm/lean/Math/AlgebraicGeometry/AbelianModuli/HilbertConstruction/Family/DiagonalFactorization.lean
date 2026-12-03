@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ProductProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ProductProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Diagonal Factorization -/
 

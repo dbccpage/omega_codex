@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSingletStarBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSingletStarBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingSpectrum
 
 namespace OAI
 

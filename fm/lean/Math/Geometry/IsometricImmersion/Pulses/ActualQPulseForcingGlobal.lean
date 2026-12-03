@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.ActualQPulseForcing
-import geometry.isometric_immersion.pulses.PulseDensityGlobal
+import Geometry.IsometricImmersion.Pulses.ActualQPulseForcing
+import Geometry.IsometricImmersion.Pulses.PulseDensityGlobal
 
 namespace OAI
 

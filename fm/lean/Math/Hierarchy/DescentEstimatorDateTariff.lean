@@ -1,6 +1,6 @@
-import hierarchy.DescentEstimatorCommonBill
-import hierarchy.DescentResetWalshScale
-import hierarchy.DescentStageLedger
+import Hierarchy.DescentEstimatorCommonBill
+import Hierarchy.DescentResetWalshScale
+import Hierarchy.DescentStageLedger
 
 namespace OAI
 /-! # The original paid reset clock on its padded date of the physical calendar -/

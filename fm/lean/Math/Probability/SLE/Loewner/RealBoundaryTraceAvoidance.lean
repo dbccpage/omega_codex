@@ -1,4 +1,4 @@
-import probability.sle.loewner.RealBoundaryDriverNeighborhood
+import Probability.SLE.Loewner.RealBoundaryDriverNeighborhood
 
 namespace OAI
 

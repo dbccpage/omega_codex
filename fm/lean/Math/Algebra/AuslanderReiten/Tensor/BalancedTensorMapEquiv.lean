@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedTensorCategory
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCategory
 
 namespace OAI
 

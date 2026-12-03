@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CanonicalCompactLogLimit
+import Geometry.RCD.Heat.CanonicalCompactLogLimit
 
 namespace OAI
 

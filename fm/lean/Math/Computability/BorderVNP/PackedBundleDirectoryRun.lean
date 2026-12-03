@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleDirectoryStep
-import computability.border_vnp.PackedBundleSortPhysical
+import Computability.BorderVNP.PackedBundleDirectoryStep
+import Computability.BorderVNP.PackedBundleSortPhysical
 
 /-! # Complete stable six-word bundle publication from the live marker ranks -/
 

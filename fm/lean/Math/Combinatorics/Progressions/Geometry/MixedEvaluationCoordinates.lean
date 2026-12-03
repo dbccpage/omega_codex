@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeBinaryAssignments
+import Combinatorics.Progressions.Estimates.NativeBinaryAssignments
 
 namespace OAI
 

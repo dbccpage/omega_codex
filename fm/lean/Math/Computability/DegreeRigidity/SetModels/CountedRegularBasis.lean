@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalBooleanDense
-import computability.degree_rigidity.set_models.InternalCountableMap
+import Computability.DegreeRigidity.SetModels.InternalBooleanDense
+import Computability.DegreeRigidity.SetModels.InternalCountableMap
 
 namespace OAI
 

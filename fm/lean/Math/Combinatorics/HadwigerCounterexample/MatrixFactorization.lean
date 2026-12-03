@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.MatrixRanks
+import Combinatorics.HadwigerCounterexample.MatrixRanks
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ConditionalLawTests
+import Probability.Ballisticity.Estimates.ConditionalLawTests
 
 namespace OAI
 

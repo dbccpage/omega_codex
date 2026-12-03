@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatKernel
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatKernel
 
 namespace OAI
 

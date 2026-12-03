@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ExteriorPowerBaseChange
-import number_theory.padic_hodge.geometric_comparison.ExteriorPowerCongr
-import number_theory.padic_hodge.geometric_comparison.integral.TwoForms
-import number_theory.padic_hodge.geometric_comparison.integral.LowDegreeBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ExteriorPowerBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.ExteriorPowerCongr
+import NumberTheory.PadicHodge.GeometricComparison.Integral.TwoForms
+import NumberTheory.PadicHodge.GeometricComparison.Integral.LowDegreeBaseChange
 import Mathlib.RingTheory.Flat.Stability
 
 /-! # Two Forms Base Change -/

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.MeanSigmaCompactPhysicalCount
-import analysis.circle_domains.modulus.SphericalChartCost
-import analysis.circle_domains.topology.SphereSliceChart
+import Analysis.CircleDomains.Topology.MeanSigmaCompactPhysicalCount
+import Analysis.CircleDomains.Modulus.SphericalChartCost
+import Analysis.CircleDomains.Topology.SphereSliceChart
 
 namespace OAI
 

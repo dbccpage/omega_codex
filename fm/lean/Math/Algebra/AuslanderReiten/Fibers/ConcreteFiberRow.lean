@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.fibers.ConcreteFiberComponentMaps
-import algebra.auslander_reiten.coordinates.MappedBiproductRow
-import algebra.auslander_reiten.algebras.SimpleHomScalars
-import algebra.auslander_reiten.homology.TriangleConnectingProduct
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberComponentMaps
+import Algebra.AuslanderReiten.Coordinates.MappedBiproductRow
+import Algebra.AuslanderReiten.Algebras.SimpleHomScalars
+import Algebra.AuslanderReiten.Homology.TriangleConnectingProduct
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DyadicReconstruction
-import number_theory.cubic_moment.estimates.DyadicScaleBounds
+import NumberTheory.CubicMoment.Estimates.DyadicReconstruction
+import NumberTheory.CubicMoment.Estimates.DyadicScaleBounds
 
 namespace OAI
 

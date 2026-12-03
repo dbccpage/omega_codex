@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.PointParameterNeighborhood
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionCompositeEvaluation
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateRank
-import number_theory.padic_hodge.integral_comparison.intrinsic.SmoothRelativeRank
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.PointParameterNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionCompositeEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateRank
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SmoothRelativeRank
 
 /-! # Point Parameter Geometry -/
 

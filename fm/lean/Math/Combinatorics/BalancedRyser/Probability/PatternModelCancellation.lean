@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.PatternCancellation
-import combinatorics.balanced_ryser.probability.PatternMomentsLemmas
+import Combinatorics.BalancedRyser.Probability.PatternCancellation
+import Combinatorics.BalancedRyser.Probability.PatternMomentsLemmas
 
 namespace OAI
 

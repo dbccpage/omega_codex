@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.AdaptiveRequests
-import optimization.linear_programming.compression.ComputedEpoch
-import optimization.linear_programming.games.StochasticPreprocessArithmetic
-import optimization.linear_programming.price_game.ControlWeightFolds
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.ComputedEpoch
+import Optimization.LinearProgramming.Games.StochasticPreprocessArithmetic
+import Optimization.LinearProgramming.PriceGame.ControlWeightFolds
 
 /-! ## Finite bit-stack programs constructing both exact sign budgets
 

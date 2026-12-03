@@ -1,4 +1,4 @@
-import probability.directional_walk.LatePrefixes
+import Probability.DirectionalWalk.LatePrefixes
 
 namespace OAI
 

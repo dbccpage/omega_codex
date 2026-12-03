@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticHalfReflection
+import NumberTheory.Ostmann.Quadratic.QuadraticHalfReflection
 
 namespace OAI
 

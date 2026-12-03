@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.AffinePhysicalOccupation
-import analysis.circle_domains.modulus.InterleavedCollarCost
+import Analysis.CircleDomains.Probability.AffinePhysicalOccupation
+import Analysis.CircleDomains.Modulus.InterleavedCollarCost
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.Tactic.Ring
-import analysis.laughlin.EnergyNonnegative
+import Analysis.Laughlin.EnergyNonnegative
 
 namespace OAI
 

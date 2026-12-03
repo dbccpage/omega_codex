@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseProjectivity
-import representation_theory.theta.geometric.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseProjectivity
+import RepresentationTheory.Theta.Geometric.Data
 
 /-! # Albanese -/
 

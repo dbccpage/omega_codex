@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowVelocityBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowVelocityBounds
 
 namespace OAI
 

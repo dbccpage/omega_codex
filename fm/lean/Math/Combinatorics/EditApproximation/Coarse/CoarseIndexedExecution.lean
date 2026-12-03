@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.coarse.CoarseReadAccess
-import combinatorics.edit_approximation.coarse.CoarseReadEvaluation
-import combinatorics.edit_approximation.coarse.CoarseReadLeafWork
-import combinatorics.edit_approximation.coarse.CoarseIndexedCompare
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseReadAccess
+import Combinatorics.EditApproximation.Coarse.CoarseReadEvaluation
+import Combinatorics.EditApproximation.Coarse.CoarseReadLeafWork
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedCompare
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.PatternIntegrability
-import combinatorics.balanced_ryser.probability.PatternModelExpansion
-import combinatorics.balanced_ryser.probability.PatternOrderingAdapter
+import Combinatorics.BalancedRyser.Probability.PatternIntegrability
+import Combinatorics.BalancedRyser.Probability.PatternModelExpansion
+import Combinatorics.BalancedRyser.Probability.PatternOrderingAdapter
 
 namespace OAI
 

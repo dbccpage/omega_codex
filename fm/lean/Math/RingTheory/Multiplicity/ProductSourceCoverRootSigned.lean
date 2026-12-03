@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechQuotientScalar
+import RingTheory.Multiplicity.LechQuotientScalar
 
 namespace OAI
 

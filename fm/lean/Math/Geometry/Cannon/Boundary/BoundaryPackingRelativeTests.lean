@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.conformal.BoundaryFiniteSphereRealizations
-import geometry.cannon.plane_topology.RealizationVertex
-import geometry.cannon.plane_topology.SelectedFaceChargingCounts
+import Geometry.Cannon.Conformal.BoundaryFiniteSphereRealizations
+import Geometry.Cannon.PlaneTopology.RealizationVertex
+import Geometry.Cannon.PlaneTopology.SelectedFaceChargingCounts
 
 namespace OAI
 

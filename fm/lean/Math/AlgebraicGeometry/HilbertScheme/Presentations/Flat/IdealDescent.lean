@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.TensorUnitKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.TensorUnitKernel
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Ideal Descent -/

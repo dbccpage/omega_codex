@@ -1,6 +1,6 @@
-import geometry.symplectic.morse_bounds.CapForm
-import geometry.symplectic.morse_bounds.SphereHamiltonian
-import geometry.symplectic.morse_bounds.Cotangent
+import Geometry.Symplectic.MorseBounds.CapForm
+import Geometry.Symplectic.MorseBounds.SphereHamiltonian
+import Geometry.Symplectic.MorseBounds.Cotangent
 
 namespace OAI
 

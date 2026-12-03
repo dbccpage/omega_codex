@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.HeatGrid
+import Probability.Perceptron.Variational.HeatGrid
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.NormalizedCoordinateTuple
-import number_theory.cubic_moment.estimates.FirstUniformCoordinateNeighborhood
-import number_theory.cubic_moment.estimates.BalancedUniformCoordinateNeighborhood
+import NumberTheory.CubicMoment.Estimates.NormalizedCoordinateTuple
+import NumberTheory.CubicMoment.Estimates.FirstUniformCoordinateNeighborhood
+import NumberTheory.CubicMoment.Estimates.BalancedUniformCoordinateNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedBoundaryData
-import hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.TaggedWireFundedBoundaryData
+import Hierarchy.ProbeFixedCatalystBirth
 
 namespace OAI
 /-! # Every geometric sampler read avoids the private selector words at all dates -/

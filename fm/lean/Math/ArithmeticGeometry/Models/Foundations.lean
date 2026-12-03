@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.CoefficientSystem
-import arithmetic_geometry.models.Scheme
+import ArithmeticGeometry.Models.CoefficientSystem
+import ArithmeticGeometry.Models.Scheme
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Foundations -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplatePivotUnits
+import NumberTheory.Ostmann.Characters.TemplatePivotUnits
 
 namespace OAI
 

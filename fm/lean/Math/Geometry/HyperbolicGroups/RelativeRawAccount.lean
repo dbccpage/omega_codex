@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualRawAccount
-import geometry.hyperbolic_groups.RelativeFaceCounts
-import geometry.hyperbolic_groups.RelativeRawCount
+import Geometry.HyperbolicGroups.ActualRawAccount
+import Geometry.HyperbolicGroups.RelativeFaceCounts
+import Geometry.HyperbolicGroups.RelativeRawCount
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.OpenPairs
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ResolutionDiagram
-import number_theory.padic_hodge.geometric_comparison.bounded.LargeOpenMap
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctorChange
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.OpenPairs
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LargeOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctorChange
 
 /-! # Section Map -/
 

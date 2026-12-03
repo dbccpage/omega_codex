@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.AffinePatch
-import linear_algebra.spectral_books.AngularWidth
-import linear_algebra.spectral_books.PatchPullback
-import linear_algebra.spectral_books.CenteredFlatLaw
+import LinearAlgebra.SpectralBooks.AffinePatch
+import LinearAlgebra.SpectralBooks.AngularWidth
+import LinearAlgebra.SpectralBooks.PatchPullback
+import LinearAlgebra.SpectralBooks.CenteredFlatLaw
 import Mathlib.Data.Finset.Preimage
 
 /-! # The flat diagonal law on an arbitrary convex Euclidean patch -/

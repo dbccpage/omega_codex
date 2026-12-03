@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.TruncatedWordExponential
-import group_theory.polycyclic_recognition.algebra.PairedWordCoproduct
+import GroupTheory.PolycyclicRecognition.Geometry.TruncatedWordExponential
+import GroupTheory.PolycyclicRecognition.Algebra.PairedWordCoproduct
 
 namespace OAI
 

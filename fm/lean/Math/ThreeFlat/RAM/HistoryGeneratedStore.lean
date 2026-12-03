@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryCompiledRows
-import three_flat.diagonal.HistoryPostorder
+import ThreeFlat.RAM.HistoryCompiledRows
+import ThreeFlat.Diagonal.HistoryPostorder
 
 namespace OAI
 /-! # Output memory of a postorder descriptor copy -/

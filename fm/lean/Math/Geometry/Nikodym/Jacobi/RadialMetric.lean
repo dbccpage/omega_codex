@@ -1,5 +1,5 @@
-import geometry.nikodym.jacobi.Projective
-import geometry.nikodym.beltrami.Metric
+import Geometry.Nikodym.Jacobi.Projective
+import Geometry.Nikodym.Beltrami.Metric
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RemainderNormalization
+import NumberTheory.JointDickman.Amplification.RemainderNormalization
 
 namespace OAI
 

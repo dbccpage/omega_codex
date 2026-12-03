@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeScatterTransmissionRealization
-import computability.border_vnp.CubeScatterTransmissionReverse
-import computability.border_vnp.CubeScatterTransmissionLocalTape
-import computability.border_vnp.CubeScatterTransmissionHeader
-import computability.border_vnp.CubeScatterHopRecord
+import Computability.BorderVNP.CubeScatterTransmissionRealization
+import Computability.BorderVNP.CubeScatterTransmissionReverse
+import Computability.BorderVNP.CubeScatterTransmissionLocalTape
+import Computability.BorderVNP.CubeScatterTransmissionHeader
+import Computability.BorderVNP.CubeScatterHopRecord
 
 /-! # Recovering the whole exterior and every local route tape
 

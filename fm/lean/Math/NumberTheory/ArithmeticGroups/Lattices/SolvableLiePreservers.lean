@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.LieInvariantSubspaces
+import NumberTheory.ArithmeticGroups.Lattices.LieInvariantSubspaces
 
 /-! # Solvable Lie Preservers -/
 

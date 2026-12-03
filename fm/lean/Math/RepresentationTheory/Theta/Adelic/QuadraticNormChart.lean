@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.QuadraticNormSquareQuotient
-import representation_theory.weil.unitary_splitting.ProperQuadratic
-import representation_theory.weil.local.FunctionsMetaplectic
+import RepresentationTheory.Theta.Adelic.QuadraticNormSquareQuotient
+import RepresentationTheory.Weil.UnitarySplitting.ProperQuadratic
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
 
 /-! # Quadratic Norm Chart -/
 

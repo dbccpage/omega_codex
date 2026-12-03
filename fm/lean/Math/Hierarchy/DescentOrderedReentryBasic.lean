@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedMixedRouter
-import hierarchy.DescentOrderedResetTrunks
-import hierarchy.DescentTrunkReadout
+import Hierarchy.DescentOrderedMixedRouter
+import Hierarchy.DescentOrderedResetTrunks
+import Hierarchy.DescentTrunkReadout
 
 namespace OAI
 /-! # Reenter the realized reset with ordered signed scalar tables -/

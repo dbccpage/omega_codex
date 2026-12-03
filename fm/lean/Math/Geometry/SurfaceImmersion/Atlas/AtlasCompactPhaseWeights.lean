@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.CompactPhaseWeights
-import geometry.surface_immersion.atlas.GoodPhaseNeighborhood
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseWeights
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseNeighborhood
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

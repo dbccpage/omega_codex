@@ -1,4 +1,4 @@
-import probability.continuum_transition.MeanFieldAttainment
+import Probability.ContinuumTransition.MeanFieldAttainment
 
 namespace OAI
 

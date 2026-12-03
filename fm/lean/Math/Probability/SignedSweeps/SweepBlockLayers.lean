@@ -1,5 +1,5 @@
-import probability.signed_sweeps.ProvedRanges4
-import probability.signed_sweeps.CoefficientUniform
+import Probability.SignedSweeps.ProvedRanges4
+import Probability.SignedSweeps.CoefficientUniform
 
 namespace OAI
 

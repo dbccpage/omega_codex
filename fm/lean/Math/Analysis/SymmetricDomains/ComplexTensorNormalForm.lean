@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.CommutingGeneratorsValueZero
-import analysis.symmetric_domains.IsotropyCompleteGeneratorsTotally
+import Analysis.SymmetricDomains.CommutingGeneratorsValueZero
+import Analysis.SymmetricDomains.IsotropyCompleteGeneratorsTotally
 
 namespace OAI
 

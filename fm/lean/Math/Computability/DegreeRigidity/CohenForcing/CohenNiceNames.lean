@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenChainCondition
+import Computability.DegreeRigidity.CohenForcing.CohenChainCondition
 import Mathlib.Order.Zorn
 
 namespace OAI

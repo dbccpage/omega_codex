@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.IsolatedSectionNonzero
-import algebraic_geometry.cycle_class.thom.cycle.VectorOneStep
-import algebraic_geometry.cycle_class.thom.PointConcentration
+import AlgebraicGeometry.CycleClass.Thom.IsolatedSectionNonzero
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorOneStep
+import AlgebraicGeometry.CycleClass.Thom.PointConcentration
 
 /-! # Isolated One Section -/
 

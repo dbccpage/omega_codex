@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.CompensatedRows
+import NumberTheory.DirichletL.Detector.CompensatedRows
 
 namespace OAI
 

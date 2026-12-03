@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.CrystallineFrobenius
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineFrobenius
 
 /-! # Frobenius Factorization -/
 

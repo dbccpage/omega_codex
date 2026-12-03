@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeTemplateReindex
+import LinearAlgebra.FiniteFourier.PrimeTemplateReindex
 
 /-! # Endpoint factorization in the original work-row coordinates
 

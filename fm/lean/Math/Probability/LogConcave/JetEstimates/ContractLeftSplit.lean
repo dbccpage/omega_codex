@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.jet_estimates.WireStep
-import probability.log_concave.jet_estimates.ProperSplit
-import probability.log_concave.jet_estimates.Reindex
+import Probability.LogConcave.JetEstimates.WireStep
+import Probability.LogConcave.JetEstimates.ProperSplit
+import Probability.LogConcave.JetEstimates.Reindex
 
 namespace OAI
 

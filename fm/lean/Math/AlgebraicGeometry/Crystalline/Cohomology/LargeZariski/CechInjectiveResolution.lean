@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechTerms
-import algebraic_geometry.crystalline.cohomology.InjectiveAugmentationQuasi
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechTerms
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveAugmentationQuasi
 
 /-! # Cech Injective Resolution -/
 

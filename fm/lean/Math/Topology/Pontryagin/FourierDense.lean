@@ -1,6 +1,6 @@
-import topology.pontryagin.Spectrum
-import topology.pontryagin.StoneWeierstrass
-import topology.pontryagin.FiniteMeasureFubini
+import Topology.Pontryagin.Spectrum
+import Topology.Pontryagin.StoneWeierstrass
+import Topology.Pontryagin.FiniteMeasureFubini
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 
 /-! # Fourier Dense -/

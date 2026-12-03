@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CompactArcLastIntersection
-import geometry.surface_immersion.geometry.InjectivePathConcatenation
+import Geometry.SurfaceImmersion.Whitney.CompactArcLastIntersection
+import Geometry.SurfaceImmersion.Geometry.InjectivePathConcatenation
 import Mathlib.Topology.Subpath
 
 namespace OAI

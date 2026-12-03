@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ComplexWeightFactorModel
-import group_theory.polycyclic_recognition.geometry.DiscreteNilpotentLieGroup
-import group_theory.polycyclic_recognition.geometry.IntrinsicExponentialSmooth
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexWeightFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.DiscreteNilpotentLieGroup
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicExponentialSmooth
 
 namespace OAI
 

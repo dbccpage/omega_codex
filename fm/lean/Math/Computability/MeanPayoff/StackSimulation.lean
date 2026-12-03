@@ -1,4 +1,4 @@
-import computability.mean_payoff.StackMacros
+import Computability.MeanPayoff.StackMacros
 
 namespace OAI
 

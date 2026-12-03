@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationResidueRows
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationResidueRows
 
 namespace OAI
 

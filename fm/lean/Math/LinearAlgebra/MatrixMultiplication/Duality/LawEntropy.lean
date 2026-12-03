@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.completion.ColorLaws
-import linear_algebra.matrix_multiplication.completion.Entropy
-import linear_algebra.matrix_multiplication.completion.ColorEntropy
-import linear_algebra.matrix_multiplication.completion.EntropyAlgebra
+import LinearAlgebra.MatrixMultiplication.Completion.ColorLaws
+import LinearAlgebra.MatrixMultiplication.Completion.Entropy
+import LinearAlgebra.MatrixMultiplication.Completion.ColorEntropy
+import LinearAlgebra.MatrixMultiplication.Completion.EntropyAlgebra
 
 namespace OAI
 

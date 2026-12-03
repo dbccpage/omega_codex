@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformRun
-import computability.degree_rigidity.effective.CodingSplitting
+import Computability.DegreeRigidity.Effective.UniformRun
+import Computability.DegreeRigidity.Effective.CodingSplitting
 
 namespace OAI
 

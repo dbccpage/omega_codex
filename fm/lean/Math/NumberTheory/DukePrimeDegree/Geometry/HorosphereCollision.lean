@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.HorosphereFreeness
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereFreeness
 
 namespace OAI
 

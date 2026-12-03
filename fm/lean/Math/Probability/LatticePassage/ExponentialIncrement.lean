@@ -1,5 +1,5 @@
-import probability.lattice_passage.PositiveMoment
-import probability.lattice_passage.LocalizationMean
+import Probability.LatticePassage.PositiveMoment
+import Probability.LatticePassage.LocalizationMean
 
 namespace OAI
 

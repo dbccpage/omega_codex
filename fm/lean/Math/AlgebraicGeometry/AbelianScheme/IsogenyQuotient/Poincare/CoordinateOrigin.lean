@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.SymmetryFrameFormula
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormalizedProductOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberPointEquality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsoFrameComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.SymmetryFrameFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormalizedProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberPointEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsoFrameComparison
 
 /-! # Coordinate Origin -/
 

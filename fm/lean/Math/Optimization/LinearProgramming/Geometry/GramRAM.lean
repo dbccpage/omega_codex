@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.GramAlgorithm
-import optimization.linear_programming.compression.DetRam
-import optimization.linear_programming.compression.CircuitLayersSafe
+import Optimization.LinearProgramming.Geometry.GramAlgorithm
+import Optimization.LinearProgramming.Compression.DetRam
+import Optimization.LinearProgramming.Compression.CircuitLayersSafe
 
 /-! # Matrix products and cofactor computations on the scalar RAM -/
 

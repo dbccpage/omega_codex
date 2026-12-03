@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverLocal
-import algebraic_geometry.cycles.functoriality.FiniteFundamental
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverLocal
+import AlgebraicGeometry.Cycles.Functoriality.FiniteFundamental
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Cover Degree -/
 

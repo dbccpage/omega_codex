@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.KernelApprox
+import Combinatorics.SparsestCut.KernelApprox
 
 namespace OAI
 

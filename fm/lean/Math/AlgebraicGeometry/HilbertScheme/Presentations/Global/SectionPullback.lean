@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.SectionLinearCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.SectionPullbackEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.SectionLinearCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.SectionPullbackEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarBaseChange
 
 /-! # Section Pullback -/
 

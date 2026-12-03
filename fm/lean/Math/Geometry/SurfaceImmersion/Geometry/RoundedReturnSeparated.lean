@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RoundedReturnArc
+import Geometry.SurfaceImmersion.Whitney.RoundedReturnArc
 
 namespace OAI
 

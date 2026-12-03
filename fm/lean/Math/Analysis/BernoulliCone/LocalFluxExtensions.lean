@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.SmoothLocalizedExtension
+import Analysis.BernoulliCone.SmoothLocalizedExtension
 
 namespace OAI
 

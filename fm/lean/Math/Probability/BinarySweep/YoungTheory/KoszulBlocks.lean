@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungResolution
+import Probability.BinarySweep.YoungTheory.YoungResolution
 
 namespace OAI
 

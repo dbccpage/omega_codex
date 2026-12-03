@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TensorPermutations
+import Analysis.Commutator.TensorPermutations
 
 namespace OAI
 

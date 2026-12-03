@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.FlatMatrixPivotCover
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Transitions
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FlatMatrixPivotCover
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Transitions
 
 /-! # Fixed Rank Cokernel -/
 

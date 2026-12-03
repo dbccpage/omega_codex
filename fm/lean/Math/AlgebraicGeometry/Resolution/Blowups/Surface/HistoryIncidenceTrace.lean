@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.surface.AuxiliaryIncidenceTrace
-import algebraic_geometry.resolution.blowups.IncidenceTraceOpenDescent
-import algebraic_geometry.resolution.blowups.SameTraceComposition
-import algebraic_geometry.resolution.blowups.surface.HistoryProgram
+import AlgebraicGeometry.Resolution.Blowups.Surface.AuxiliaryIncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceOpenDescent
+import AlgebraicGeometry.Resolution.Blowups.SameTraceComposition
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryProgram
 
 /-! # History Incidence Trace -/
 

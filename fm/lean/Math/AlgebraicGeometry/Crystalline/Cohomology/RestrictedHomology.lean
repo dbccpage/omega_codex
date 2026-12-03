@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomology
-import algebraic_geometry.crystalline.cohomology.module.AdditiveEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Module.AdditiveEvaluation
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Restricted Homology -/

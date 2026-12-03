@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.OutputOrder
-import computability.perfect_completeness.machines.TermMachine
+import Computability.PerfectCompleteness.Machines.OutputOrder
+import Computability.PerfectCompleteness.Machines.TermMachine
 
 namespace OAI
 

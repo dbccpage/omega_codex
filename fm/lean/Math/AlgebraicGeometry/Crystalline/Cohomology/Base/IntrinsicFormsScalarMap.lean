@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base.OpenSectionScalarAlgebras
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarNaturality
-import algebraic_geometry.crystalline.cohomology.EtalePolynomialTower
-import algebraic_geometry.crystalline.cohomology.base_affine.OpenFormRegularity
+import AlgebraicGeometry.Crystalline.Cohomology.Base.OpenSectionScalarAlgebras
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.EtalePolynomialTower
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OpenFormRegularity
 
 /-! # Intrinsic Forms Scalar Map -/
 

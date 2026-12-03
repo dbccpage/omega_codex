@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.WeightedDivisorWord
-import number_theory.two_point.bounds.ObservedDesignationWeights
+import NumberTheory.TwoPoint.Bounds.WeightedDivisorWord
+import NumberTheory.TwoPoint.Bounds.ObservedDesignationWeights
 
 namespace OAI
 

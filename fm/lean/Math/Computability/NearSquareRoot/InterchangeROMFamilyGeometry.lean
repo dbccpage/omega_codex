@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMFamily
-import computability.near_square_root.InterchangeROMStageSelect
+import Computability.NearSquareRoot.InterchangeROMFamily
+import Computability.NearSquareRoot.InterchangeROMStageSelect
 
 /-! # Sizes of the center bank selected by the effective atlas search -/
 

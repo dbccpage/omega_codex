@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CenteredGrid
-import mathematical_physics.continuum_coulomb.nuclei.MoserIntegrability
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CenteredGrid
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserIntegrability
 
 namespace OAI
 

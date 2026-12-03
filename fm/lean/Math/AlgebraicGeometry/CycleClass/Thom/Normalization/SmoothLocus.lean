@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.DVRStalkSmooth
-import algebraic_geometry.cycle_class.thom.normalization.Height
-import algebraic_geometry.cycle_class.geometric.SingularLocus
-import algebraic_geometry.cycle_class.geometric.SmoothStratum
+import AlgebraicGeometry.CycleClass.Thom.DVRStalkSmooth
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Height
+import AlgebraicGeometry.CycleClass.Geometric.SingularLocus
+import AlgebraicGeometry.CycleClass.Geometric.SmoothStratum
 
 /-! # Smooth Locus -/
 

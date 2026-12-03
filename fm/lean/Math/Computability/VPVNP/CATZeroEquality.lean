@@ -1,4 +1,4 @@
-import computability.vpvnp.CATZeroPoint
+import Computability.VPVNP.CATZeroPoint
 
 /-!
 # Equality in CAT(0) comparison along a segment

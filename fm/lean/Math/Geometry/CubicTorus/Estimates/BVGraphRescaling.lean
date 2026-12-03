@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVAnnulusSelection
+import Geometry.CubicTorus.Estimates.BVAnnulusSelection
 
 namespace OAI
 

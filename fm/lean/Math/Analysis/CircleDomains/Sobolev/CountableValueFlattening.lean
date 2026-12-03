@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarFlatteningEnergy
-import analysis.circle_domains.sobolev.LocalScalarEnergy
+import Analysis.CircleDomains.Sobolev.ScalarFlatteningEnergy
+import Analysis.CircleDomains.Sobolev.LocalScalarEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ParameterSquarePointFormula
+import AlgebraicGeometry.Picard.PoincareBundle.ParameterSquarePointFormula
 
 /-! # Parameter Square Intrinsic -/
 

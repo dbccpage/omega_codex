@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.SourceQuestionPhysicalHigh
-import computability.perfect_completeness.decoding.LowerCutFiberDisintegrationLemmas
-import computability.perfect_completeness.decoding.WholeCutGroupedProjection
+import Computability.PerfectCompleteness.Construction.SourceQuestionPhysicalHigh
+import Computability.PerfectCompleteness.Decoding.LowerCutFiberDisintegrationLemmas
+import Computability.PerfectCompleteness.Decoding.WholeCutGroupedProjection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.DerivedScalarExtension
-import algebraic_geometry.intersection_theory.projection_formula.SurfacePrimeEuler
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DerivedScalarExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurfacePrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
 import Mathlib.RingTheory.Unramified.LocalRing
 
 /-! # Support Tor -/

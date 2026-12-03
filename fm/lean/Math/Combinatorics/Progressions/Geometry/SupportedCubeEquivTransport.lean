@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.GowersWeightedDerivative
+import Combinatorics.Progressions.Estimates.GowersWeightedDerivative
 
 namespace OAI
 

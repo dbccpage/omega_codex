@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.PhysicalScaleData
-import analysis.hard_sphere.allocation.PhysicalTaggedObservation
+import Analysis.HardSphere.Thermodynamics.PhysicalScaleData
+import Analysis.HardSphere.Allocation.PhysicalTaggedObservation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.Functor
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Functor
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 
 /-! # Complex Naturality -/
 

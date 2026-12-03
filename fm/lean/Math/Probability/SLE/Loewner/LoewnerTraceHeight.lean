@@ -1,4 +1,4 @@
-import probability.sle.loewner.LoewnerDriverBounds
+import Probability.SLE.Loewner.LoewnerDriverBounds
 
 namespace OAI
 

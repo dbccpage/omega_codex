@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SurfaceProjectivePairing
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SurfaceProjectivePairing
 
 /-! # Surface Topology Transport -/
 

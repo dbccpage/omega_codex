@@ -1,6 +1,6 @@
-import analysis.factor_generation.Pinching
-import analysis.factor_generation.Supports
-import analysis.factor_generation.UnitaryMetric
+import Analysis.FactorGeneration.Pinching
+import Analysis.FactorGeneration.Supports
+import Analysis.FactorGeneration.UnitaryMetric
 
 namespace OAI
 

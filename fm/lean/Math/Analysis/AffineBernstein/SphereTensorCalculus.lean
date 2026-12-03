@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.AngularCalculus
+import Analysis.AffineBernstein.AngularCalculus
 
 namespace OAI
 

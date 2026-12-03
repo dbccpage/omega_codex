@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.JetMatrix
+import Analysis.Triangular.Certificate.JetMatrix
 
 namespace OAI
 

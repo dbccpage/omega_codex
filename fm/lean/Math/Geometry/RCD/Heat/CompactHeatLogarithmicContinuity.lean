@@ -1,6 +1,6 @@
-import geometry.rcd.heat.KernelHeatLogarithmicContinuity
-import geometry.rcd.heat.CompactHeatVelocityPotential
-import geometry.rcd.heat.CompactHeatInterpolationMean
+import Geometry.RCD.Heat.KernelHeatLogarithmicContinuity
+import Geometry.RCD.Heat.CompactHeatVelocityPotential
+import Geometry.RCD.Heat.CompactHeatInterpolationMean
 
 namespace OAI
 

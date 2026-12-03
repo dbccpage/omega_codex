@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.CompensatedTriple
+import NumberTheory.DirichletL.Detector.CompensatedTriple
 
 namespace OAI
 

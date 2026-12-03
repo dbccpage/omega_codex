@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationRouteBank
-import computability.vpvnp.PrivateRAMRegisterOperands
+import Computability.VPVNP.PairSimulationRouteBank
+import Computability.VPVNP.PrivateRAMRegisterOperands
 
 /-! # Register destinations in the complete cursor routing scan -/
 

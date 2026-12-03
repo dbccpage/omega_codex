@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphFixedCutoffs
-import measure_theory.falconer.graphs.GraphBinDerivatives
+import MeasureTheory.Falconer.Graphs.GraphFixedCutoffs
+import MeasureTheory.Falconer.Graphs.GraphBinDerivatives
 
 namespace OAI
 

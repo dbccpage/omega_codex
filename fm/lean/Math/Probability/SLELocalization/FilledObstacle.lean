@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle_localization.CommonClocks
-import probability.sle_localization.PastObstacle
+import Probability.SLELocalization.CommonClocks
+import Probability.SLELocalization.PastObstacle
 
 namespace OAI
 

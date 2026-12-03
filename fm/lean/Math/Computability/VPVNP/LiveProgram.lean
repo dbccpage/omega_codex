@@ -1,16 +1,16 @@
-import computability.vpvnp.LiveProgramLayout
-import computability.vpvnp.LiveProgramPieces
-import computability.vpvnp.LiveRoute
-import computability.vpvnp.LiveAuxiliaryStages
-import computability.vpvnp.LiveExponentRows
-import computability.vpvnp.LiveEvaluatorAdviceFrames
-import computability.vpvnp.LiveEvaluatorAdvicePackStep
-import computability.vpvnp.LiveEvaluatorInitializeStages
-import computability.vpvnp.LiveEvaluatorReindexSkeleton
-import computability.vpvnp.LiveEvaluatorReindexNative
-import computability.vpvnp.LiveEvaluatorRAMSchedule
-import computability.vpvnp.LiveConfigGather
-import computability.vpvnp.CompressorRecordFrame
+import Computability.VPVNP.LiveProgramLayout
+import Computability.VPVNP.LiveProgramPieces
+import Computability.VPVNP.LiveRoute
+import Computability.VPVNP.LiveAuxiliaryStages
+import Computability.VPVNP.LiveExponentRows
+import Computability.VPVNP.LiveEvaluatorAdviceFrames
+import Computability.VPVNP.LiveEvaluatorAdvicePackStep
+import Computability.VPVNP.LiveEvaluatorInitializeStages
+import Computability.VPVNP.LiveEvaluatorReindexSkeleton
+import Computability.VPVNP.LiveEvaluatorReindexNative
+import Computability.VPVNP.LiveEvaluatorRAMSchedule
+import Computability.VPVNP.LiveConfigGather
+import Computability.VPVNP.CompressorRecordFrame
 
 /-!
 # The native control flow of the live group computation

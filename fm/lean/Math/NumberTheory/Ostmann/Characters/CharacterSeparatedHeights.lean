@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.CharacterHeightZeroCount
-import number_theory.ostmann.zero_density.CharacterContourDiskZeros
-import number_theory.ostmann.arithmetic.FiniteSeparatedHeight
+import NumberTheory.Ostmann.ZeroDensity.CharacterHeightZeroCount
+import NumberTheory.Ostmann.ZeroDensity.CharacterContourDiskZeros
+import NumberTheory.Ostmann.Arithmetic.FiniteSeparatedHeight
 
 namespace OAI
 

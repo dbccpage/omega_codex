@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTPrimeProducts
+import NumberTheory.TwoPointCorrelations.MRTPrimeProducts
 
 namespace OAI
 

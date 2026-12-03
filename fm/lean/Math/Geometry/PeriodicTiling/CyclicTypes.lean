@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.EncodingParameters
+import Geometry.PeriodicTiling.EncodingParameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidStripRoleFaces
-import hierarchy.TaggedWireStripPaths
+import Hierarchy.ProbePaidStripRoleFaces
+import Hierarchy.TaggedWireStripPaths
 
 namespace OAI
 /-! # The actual geometric faces of every selected stock, paid, and selector row -/

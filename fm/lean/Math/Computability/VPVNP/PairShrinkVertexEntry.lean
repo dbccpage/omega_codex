@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkVertexImage
-import computability.vpvnp.PairVertexLocatedBodyLinks
-import computability.vpvnp.PairVertexStageRun
+import Computability.VPVNP.PairShrinkVertexImage
+import Computability.VPVNP.PairVertexLocatedBodyLinks
+import Computability.VPVNP.PairVertexStageRun
 
 /-!
 # Entering the actual shrinking stage of a selected traversal

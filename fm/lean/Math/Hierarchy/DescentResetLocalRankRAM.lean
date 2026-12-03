@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWindowRankInput
-import hierarchy.DescentResetWindowRanksRAM
+import Hierarchy.DescentResetWindowRankInput
+import Hierarchy.DescentResetWindowRanksRAM
 
 namespace OAI
 /-! # Native all-receiver rank program and arbitrary-input execution -/

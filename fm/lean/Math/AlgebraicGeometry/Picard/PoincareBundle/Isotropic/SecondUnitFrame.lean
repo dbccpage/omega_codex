@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SecondNeutralUnitDescent
-import algebraic_geometry.picard.poincare_bundle.isotropic.BiextensionLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.SecondNeutralUnitDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.BiextensionLineDescent
 
 /-! # Second Unit Frame -/
 

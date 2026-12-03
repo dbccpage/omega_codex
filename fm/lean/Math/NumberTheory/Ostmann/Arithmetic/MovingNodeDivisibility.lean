@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBulkPreorder
+import NumberTheory.Ostmann.Arithmetic.MovingBulkPreorder
 
 namespace OAI
 

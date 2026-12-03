@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.RenamePolynomialExtension
-import algebraic_geometry.foundations.scheme.ProjectiveChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RenamePolynomialExtension
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
 
 /-! # Dehomogenization -/
 

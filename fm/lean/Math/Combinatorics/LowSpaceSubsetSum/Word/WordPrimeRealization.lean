@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.word.WordRangeRealization
-import combinatorics.low_space_subset_sum.counting.PrimeSamplerCoupling
-import combinatorics.low_space_subset_sum.compression.CompressionSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Word.WordRangeRealization
+import Combinatorics.LowSpaceSubsetSum.Counting.PrimeSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionSamplerCoupling
 
 namespace OAI
 

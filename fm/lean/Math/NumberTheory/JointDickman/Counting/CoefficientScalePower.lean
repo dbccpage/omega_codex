@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientPartialSum
+import NumberTheory.JointDickman.Counting.CoefficientPartialSum
 
 namespace OAI
 

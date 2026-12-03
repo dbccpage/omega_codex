@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.BiasBandSelection
-import number_theory.ostmann.quadratic_center.NoBiasedPrimeBlock
-import number_theory.ostmann.quadratic_center.QuadraticBiasLittleOWeights
+import NumberTheory.Ostmann.QuadraticCenter.BiasBandSelection
+import NumberTheory.Ostmann.QuadraticCenter.NoBiasedPrimeBlock
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticBiasLittleOWeights
 
 namespace OAI
 

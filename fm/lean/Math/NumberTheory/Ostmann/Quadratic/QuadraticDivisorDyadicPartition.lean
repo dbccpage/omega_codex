@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDyadicDivisors
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicDivisors
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.MeasureExceptionalModeledPatchTransfer
+import Combinatorics.Progressions.Probability.MeasureExceptionalModeledPatchTransfer
 
 namespace OAI
 

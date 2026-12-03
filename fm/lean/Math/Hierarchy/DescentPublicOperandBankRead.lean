@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicOperandDateRead
+import Hierarchy.DescentPublicOperandDateRead
 
 namespace OAI
 /-! # The joint public-operand lookup pages in the final installed date -/

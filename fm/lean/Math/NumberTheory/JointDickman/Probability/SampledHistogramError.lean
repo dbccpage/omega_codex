@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.HistogramOppositeErrors
+import NumberTheory.JointDickman.Probability.HistogramOppositeErrors
 
 namespace OAI
 

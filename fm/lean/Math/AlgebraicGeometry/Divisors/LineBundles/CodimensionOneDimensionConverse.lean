@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.PrimeDimensionBound
-import algebraic_geometry.divisors.line_bundles.point.SupportDimension
+import AlgebraicGeometry.Divisors.LineBundles.PrimeDimensionBound
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportDimension
 
 /-! # Codimension One Dimension Converse -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CanonicalL2Rows
+import Geometry.RCD.Heat.CanonicalL2Rows
 
 namespace OAI
 

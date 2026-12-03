@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.AmplifierIteration
-import combinatorics.k_median.machines.IterationPolynomial
+import Combinatorics.KMedian.Amplification.AmplifierIteration
+import Combinatorics.KMedian.Machines.IterationPolynomial
 
 namespace OAI
 

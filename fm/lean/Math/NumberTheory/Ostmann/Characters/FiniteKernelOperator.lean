@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import number_theory.ostmann.supply.FiniteTensorKernel
+import NumberTheory.Ostmann.Supply.FiniteTensorKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.SobolevProjection
+import Analysis.LiebThirring.SobolevProjection
 
 namespace OAI
 

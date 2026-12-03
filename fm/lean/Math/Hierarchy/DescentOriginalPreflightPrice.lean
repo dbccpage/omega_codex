@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedCalibratedPreflightPrice
-import hierarchy.DescentNamedOriginalPreflight
-import hierarchy.DescentLateReelPrice
+import Hierarchy.DescentNamedCalibratedPreflightPrice
+import Hierarchy.DescentNamedOriginalPreflight
+import Hierarchy.DescentLateReelPrice
 
 namespace OAI
 /-! # Cost of the actual original preprocessing bracketed by its paid count scan and its final reel -/

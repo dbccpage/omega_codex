@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteSourceFamilies
-import algebraic_geometry.hodge_conjecture.theta_cycle.RefinementForms
-import algebraic_geometry.hodge_conjecture.theta_cycle.WedgeFormClasses
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteSourceFamilies
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RefinementForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.WedgeFormClasses
 
 /-! # Common Principal Wedges -/
 

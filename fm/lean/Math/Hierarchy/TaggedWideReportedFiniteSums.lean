@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideReportedBonds
-import hierarchy.TaggedWideLeafFiniteSums
+import Hierarchy.TaggedWideReportedBonds
+import Hierarchy.TaggedWideLeafFiniteSums
 
 namespace OAI
 /-! # Reported bonds under the caller's label, private-port and word enumerations -/

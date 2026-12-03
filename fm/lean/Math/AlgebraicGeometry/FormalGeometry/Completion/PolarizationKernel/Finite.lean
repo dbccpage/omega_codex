@@ -1,8 +1,8 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Proper
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.SymmetricRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.AmpleLineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
-import algebraic_geometry.quotients.finite_descent.Ample
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Proper
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.SymmetricRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.AmpleLineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
+import AlgebraicGeometry.Quotients.FiniteDescent.Ample
 
 /-! # Finite -/
 

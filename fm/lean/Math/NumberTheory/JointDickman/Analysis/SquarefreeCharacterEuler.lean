@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeEulerAnalytic
-import number_theory.joint_dickman.analysis.CharacterInputs
+import NumberTheory.JointDickman.Analysis.SquarefreeEulerAnalytic
+import NumberTheory.JointDickman.Analysis.CharacterInputs
 import Mathlib.NumberTheory.EulerProduct.DirichletLSeries
 
 namespace OAI

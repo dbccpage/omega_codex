@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.FiniteGroupBarOperators
-import analysis.bounded_hochschild.FiniteGroupPrefixAverages
-import analysis.bounded_hochschild.NormalCochainTransport
+import Analysis.BoundedHochschild.FiniteGroupBarOperators
+import Analysis.BoundedHochschild.FiniteGroupPrefixAverages
+import Analysis.BoundedHochschild.NormalCochainTransport
 
 namespace OAI
 

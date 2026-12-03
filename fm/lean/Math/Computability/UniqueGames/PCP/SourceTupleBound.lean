@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.SourceAddressArithmeticLemmas
-import computability.unique_games.pcp.SourceTupleBody
+import Computability.UniqueGames.PCP.SourceAddressArithmeticLemmas
+import Computability.UniqueGames.PCP.SourceTupleBody
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakLayerCost
-import probability.benjamini_schramm.PeakSprinklingCost
+import Probability.BenjaminiSchramm.PeakLayerCost
+import Probability.BenjaminiSchramm.PeakSprinklingCost
 
 namespace OAI
 

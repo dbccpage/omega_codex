@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.PolynomialSpaces
+import Combinatorics.MatchingPSD.PolynomialSpaces
 
 namespace OAI
 

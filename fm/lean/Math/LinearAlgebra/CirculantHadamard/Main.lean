@@ -1,6 +1,6 @@
-import linear_algebra.circulant_hadamard.Witnesses
-import linear_algebra.circulant_hadamard.OrderReduction
-import linear_algebra.circulant_hadamard.BinaryContradiction
+import LinearAlgebra.CirculantHadamard.Witnesses
+import LinearAlgebra.CirculantHadamard.OrderReduction
+import LinearAlgebra.CirculantHadamard.BinaryContradiction
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

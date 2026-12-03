@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RegularCurveNormalStrip
-import analysis.circle_domains.sobolev.ComplexTangentFrame
+import Analysis.CircleDomains.Modulus.RegularCurveNormalStrip
+import Analysis.CircleDomains.Sobolev.ComplexTangentFrame
 
 namespace OAI
 

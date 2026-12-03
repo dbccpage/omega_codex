@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstRetainedSector
-import number_theory.dirichlet_l.moments.FirstPhysicalDyadicAssembly
-import number_theory.dirichlet_l.moments.FirstPhysicalSourcePool
+import NumberTheory.DirichletL.Moments.FirstRetainedSector
+import NumberTheory.DirichletL.Moments.FirstPhysicalDyadicAssembly
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourcePool
 
 namespace OAI
 

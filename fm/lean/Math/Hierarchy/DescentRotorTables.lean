@@ -1,5 +1,5 @@
-import three_flat.CloudRestriction
-import three_flat.PortTileRepeat
+import ThreeFlat.CloudRestriction
+import ThreeFlat.PortTileRepeat
 
 namespace OAI
 /-! # Fixed-table configurable rotors and their bundle powers -/

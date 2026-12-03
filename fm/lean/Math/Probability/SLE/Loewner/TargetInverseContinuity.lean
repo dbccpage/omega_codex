@@ -1,4 +1,4 @@
-import probability.sle.loewner.TargetInverseProperties
+import Probability.SLE.Loewner.TargetInverseProperties
 
 namespace OAI
 

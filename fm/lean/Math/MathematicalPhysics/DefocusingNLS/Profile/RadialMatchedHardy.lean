@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialHardyInequality
-import mathematical_physics.defocusing_nls.profile.RadialWeightComparison
+import MathematicalPhysics.DefocusingNLS.Profile.RadialHardyInequality
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightComparison
 
 namespace OAI
 

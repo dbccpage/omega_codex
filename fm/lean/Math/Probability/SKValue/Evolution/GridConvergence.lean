@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sk_value.control.ControlPayoffConvex
-import probability.sk_value.evolution.LogCoshTerminal
-import probability.sk_value.gaussian.EvenEvolution
-import probability.sk_value.control.FiniteStepControl
-import probability.sk_value.evolution.GridProfile
-import probability.sk_value.control.SupStability
+import Probability.SKValue.Control.ControlPayoffConvex
+import Probability.SKValue.Evolution.LogCoshTerminal
+import Probability.SKValue.Gaussian.EvenEvolution
+import Probability.SKValue.Control.FiniteStepControl
+import Probability.SKValue.Evolution.GridProfile
+import Probability.SKValue.Control.SupStability
 
 namespace OAI
 

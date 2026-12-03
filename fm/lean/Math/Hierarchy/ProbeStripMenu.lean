@@ -1,5 +1,5 @@
-import hierarchy.ProbeStrip
-import hierarchy.ProbeCatalogue
+import Hierarchy.ProbeStrip
+import Hierarchy.ProbeCatalogue
 
 namespace OAI
 /-! # Actual finite packet catalogues for the two physical strip test geometries -/

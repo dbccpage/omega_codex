@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainFunctorNaturality
 
 /-! # Chain Functor Coordinates -/
 

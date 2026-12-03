@@ -1,5 +1,5 @@
-import probability.sle.loewner.UnivalentLocalBound
-import probability.sle.geometry.HolomorphicFamilyCompactness
+import Probability.SLE.Loewner.UnivalentLocalBound
+import Probability.SLE.Geometry.HolomorphicFamilyCompactness
 
 namespace OAI
 

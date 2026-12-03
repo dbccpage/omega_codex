@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.ConditionalRank
-import combinatorics.uniform_k_server.RankData
-import combinatorics.uniform_k_server.RankSuperadditivity
+import Combinatorics.UniformKServer.ConditionalRank
+import Combinatorics.UniformKServer.RankData
+import Combinatorics.UniformKServer.RankSuperadditivity
 
 namespace OAI
 

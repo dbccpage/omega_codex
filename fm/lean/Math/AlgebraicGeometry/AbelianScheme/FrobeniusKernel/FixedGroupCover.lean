@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteFlatCoverRetract
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteFlatCoverRetract
 import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 
 /-! # Fixed Group Cover -/

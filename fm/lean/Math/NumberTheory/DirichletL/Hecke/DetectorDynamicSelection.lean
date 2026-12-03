@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorWitnessRows
+import NumberTheory.DirichletL.Hecke.DetectorWitnessRows
 
 namespace OAI
 

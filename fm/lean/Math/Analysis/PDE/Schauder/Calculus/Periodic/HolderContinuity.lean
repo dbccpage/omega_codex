@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.periodic.HolderBound
+import Analysis.PDE.Schauder.Calculus.Periodic.HolderBound
 import Mathlib.Topology.ContinuousMap.Compact
 
 open Set Filter Metric Module

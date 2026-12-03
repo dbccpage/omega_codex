@@ -1,6 +1,6 @@
-import analysis.planar_packing.InterpolationError
-import analysis.planar_packing.FullMomentBridge
-import analysis.planar_packing.DirectBounds
+import Analysis.PlanarPacking.InterpolationError
+import Analysis.PlanarPacking.FullMomentBridge
+import Analysis.PlanarPacking.DirectBounds
 
 namespace OAI
 

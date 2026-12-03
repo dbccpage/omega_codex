@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingBasic
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportAssigned
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportAssigned
 
 namespace OAI
 

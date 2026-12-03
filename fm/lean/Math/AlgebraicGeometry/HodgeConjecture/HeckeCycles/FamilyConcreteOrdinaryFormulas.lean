@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.StagedOrdinaryPolynomial
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IndexedOperatorEquality
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CanonicalOrdinaryPolynomial
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.FormulaOperators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.DetectedPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.StagedOrdinaryPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IndexedOperatorEquality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CanonicalOrdinaryPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.FormulaOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.DetectedPolynomial
 
 /-! # Family Concrete Ordinary Formulas -/
 

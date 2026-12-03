@@ -1,7 +1,7 @@
-import algebraic_geometry.character_varieties.seams.FirstShortSeam
-import algebraic_geometry.character_varieties.seams.MarkedSeams
-import algebraic_geometry.character_varieties.frames.InheritedSeams
-import algebraic_geometry.character_varieties.frames.ShortSeams
+import AlgebraicGeometry.CharacterVarieties.Seams.FirstShortSeam
+import AlgebraicGeometry.CharacterVarieties.Seams.MarkedSeams
+import AlgebraicGeometry.CharacterVarieties.Frames.InheritedSeams
+import AlgebraicGeometry.CharacterVarieties.Frames.ShortSeams
 
 namespace OAI
 

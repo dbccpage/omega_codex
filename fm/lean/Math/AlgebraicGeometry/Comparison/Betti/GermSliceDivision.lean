@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.GermPolynomialNe
-import algebraic_geometry.comparison.betti.coordinate.Division
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialNe
+import AlgebraicGeometry.Comparison.Betti.Coordinate.Division
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Germ Slice Division -/

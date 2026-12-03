@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SubgroupStability
-import algebraic_geometry.abelian_moduli.reference_family.ProperMapImmersionLocus
-import algebraic_geometry.abelian_scheme.torsion_quotient.EtaleSubgroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SubgroupStability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProperMapImmersionLocus
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EtaleSubgroup
 
 /-! # Etale Subgroup Stability -/
 

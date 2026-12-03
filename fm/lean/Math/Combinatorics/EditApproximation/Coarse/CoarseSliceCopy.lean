@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseRangeCopy
-import combinatorics.edit_approximation.refinement.PhysicalLeaves
+import Combinatorics.EditApproximation.Coarse.CoarseRangeCopy
+import Combinatorics.EditApproximation.Refinement.PhysicalLeaves
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedParentCentralInputs
-import analysis.lipschitz_hilbert.trees.SourceTypeUniformCentral
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedParentCentralInputs
+import Analysis.LipschitzHilbert.Trees.SourceTypeUniformCentral
 
 namespace OAI
 

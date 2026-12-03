@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowMetadata
-import computability.border_vnp.CubeISALocalRowPrime
+import Computability.BorderVNP.CubeISALocalRowMetadata
+import Computability.BorderVNP.CubeISALocalRowPrime
 
 /-! # Addressing the declared coordinate row and bounding the actual workspaces -/
 

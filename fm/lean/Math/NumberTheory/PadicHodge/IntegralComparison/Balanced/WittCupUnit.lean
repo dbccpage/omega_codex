@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CupUnit
-import number_theory.padic_hodge.integral_comparison.balanced.WittCupLevel
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ExteriorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CupUnit
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittCupLevel
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ExteriorNaturality
 
 /-! # Witt Cup Unit -/
 

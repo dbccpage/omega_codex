@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.TripleWeightDensity
-import number_theory.jacobsthal.sieve.ActualCofactorArithmetic
+import NumberTheory.Jacobsthal.Analysis.TripleWeightDensity
+import NumberTheory.Jacobsthal.Sieve.ActualCofactorArithmetic
 
 namespace OAI
 

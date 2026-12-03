@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.convexity.BoundedBase
+import Probability.LatticeSurface.Convexity.BoundedBase
 
 namespace OAI
 

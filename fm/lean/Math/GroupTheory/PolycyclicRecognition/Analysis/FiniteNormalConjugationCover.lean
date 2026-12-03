@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.LocallyNilpotentTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.LocallyNilpotentTorsion
 import Mathlib.GroupTheory.GroupAction.ConjAct
 
 namespace OAI

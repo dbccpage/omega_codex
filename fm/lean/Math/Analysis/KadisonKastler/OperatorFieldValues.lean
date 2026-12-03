@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedFieldTomiyama
-import analysis.kadison_kastler.StrongCommutantTests
+import Analysis.KadisonKastler.PublishedFieldTomiyama
+import Analysis.KadisonKastler.StrongCommutantTests
 
 namespace OAI
 

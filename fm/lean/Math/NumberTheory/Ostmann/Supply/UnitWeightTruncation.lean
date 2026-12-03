@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.UnitProductSize
-import number_theory.ostmann.supply.UnitWeightPolynomial
+import NumberTheory.Ostmann.Supply.UnitProductSize
+import NumberTheory.Ostmann.Supply.UnitWeightPolynomial
 
 namespace OAI
 

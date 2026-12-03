@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicGroupHomEquations
-import algebraic_geometry.pel_moduli.integral_model.EndomorphismHom
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicGroupHomEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.EndomorphismHom
 
 /-! # Endomorphism Equation Bridge -/
 

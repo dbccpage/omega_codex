@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ResponseSolvability
+import Combinatorics.HadwigerCounterexample.ResponseSolvability
 
 namespace OAI
 

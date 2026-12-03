@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryHeckeModel
-import algebraic_geometry.hodge_conjecture.cm_extraction.FixedOrdinaryReduction
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AbsorbedPolynomial
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OrdinaryPolynomial
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PELSource
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryHeckeModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FixedOrdinaryReduction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AbsorbedPolynomial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OrdinaryPolynomial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PELSource
 
 /-! # Polynomial -/
 

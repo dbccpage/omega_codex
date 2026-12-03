@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.VarietyMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.VarietyMetric
 import Mathlib.Analysis.Normed.Module.Alternating.Curry
 
 /-! # Kahler Differential -/

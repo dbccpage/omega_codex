@@ -1,5 +1,5 @@
-import probability.free_ising.trees.AutDistance
-import probability.free_ising.trees.GibbsAutomorphism
+import Probability.FreeIsing.Trees.AutDistance
+import Probability.FreeIsing.Trees.GibbsAutomorphism
 
 namespace OAI
 

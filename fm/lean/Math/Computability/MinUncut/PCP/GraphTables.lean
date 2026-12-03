@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.Generator
-import computability.min_uncut.encoding.GameEncoding
+import Computability.MinUncut.PCP.Generator
+import Computability.MinUncut.Encoding.GameEncoding
 
 namespace OAI
 

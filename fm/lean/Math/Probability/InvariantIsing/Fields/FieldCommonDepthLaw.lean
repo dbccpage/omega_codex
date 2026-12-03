@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldMagnetization
-import probability.ising_perceptron.CascadePair
+import Probability.InvariantIsing.Fields.FieldMagnetization
+import Probability.IsingPerceptron.CascadePair
 
 namespace OAI
 

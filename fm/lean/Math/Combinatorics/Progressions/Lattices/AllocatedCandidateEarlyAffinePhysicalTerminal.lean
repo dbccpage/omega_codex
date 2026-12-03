@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedAffinePhysicalTerminalReset
+import Combinatorics.Progressions.Lattices.AllocatedAffinePhysicalTerminalReset
 
 namespace OAI
 

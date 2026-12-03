@@ -1,11 +1,11 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeutralSubgroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeutralCharacterEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalizableCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupTensorIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleGroupFunctor
-import algebraic_geometry.pel_moduli.cm_points.RelativeBlockFlatness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeutralSubgroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeutralCharacterEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalizableCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupTensorIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleGroupFunctor
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeBlockFlatness
 
 /-! # Block Splitting -/
 

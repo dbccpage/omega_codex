@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceStepArithmetic
+import Analysis.LipschitzHilbert.Trees.SourceStepArithmetic
 
 namespace OAI
 

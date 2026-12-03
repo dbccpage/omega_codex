@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPhysicalSampling
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPhysicalSampling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearity
 
 namespace OAI
 

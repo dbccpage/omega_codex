@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.PlanarAETubeGain
-import measure_theory.falconer.angular.CappedActiveCover
-import measure_theory.falconer.slicing.SliceIncidence
+import MeasureTheory.Falconer.Radial.PlanarAETubeGain
+import MeasureTheory.Falconer.Angular.CappedActiveCover
+import MeasureTheory.Falconer.Slicing.SliceIncidence
 
 namespace OAI
 

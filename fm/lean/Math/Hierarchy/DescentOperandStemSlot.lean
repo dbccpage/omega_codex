@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandStemSource
-import hierarchy.DescentStageSignedGL
-import hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentOperandStemSource
+import Hierarchy.DescentStageSignedGL
+import Hierarchy.DescentClosedRosterCoverage
 
 namespace OAI
 /-! # The true remixed low coordinate and signed old port in the stem candidate query -/

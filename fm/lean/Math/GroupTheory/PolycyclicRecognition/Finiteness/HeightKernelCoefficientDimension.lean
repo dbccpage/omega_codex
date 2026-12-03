@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.NormalQuotientCompleteVanishing
-import group_theory.polycyclic_recognition.finiteness.LocalVirtualPolycyclicVanishing
-import group_theory.polycyclic_recognition.finiteness.SmallCoefficientCompletedUnit
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalQuotientCompleteVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.LocalVirtualPolycyclicVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.SmallCoefficientCompletedUnit
 
 namespace OAI
 

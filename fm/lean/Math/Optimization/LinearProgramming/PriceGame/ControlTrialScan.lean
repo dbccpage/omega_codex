@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlTrialCore
-import optimization.linear_programming.price_game.ControlFeedback
-import optimization.linear_programming.price_game.ControlTrialFinish
-import optimization.linear_programming.price_game.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.ControlTrialCore
+import Optimization.LinearProgramming.PriceGame.ControlFeedback
+import Optimization.LinearProgramming.PriceGame.ControlTrialFinish
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
 
 /-! Simulation of a whole pending feedback frame on each finite Oracle transcript. -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyMemo
-import combinatorics.edit_approximation.geometry.LocalFinalAccuracy
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyMemo
+import Combinatorics.EditApproximation.Geometry.LocalFinalAccuracy
 
 namespace OAI
 

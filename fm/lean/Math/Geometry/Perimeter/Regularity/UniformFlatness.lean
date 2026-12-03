@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.IsometricMinimizer
-import geometry.perimeter.regularity.FlatnessImprovement
+import Geometry.Perimeter.Regularity.IsometricMinimizer
+import Geometry.Perimeter.Regularity.FlatnessImprovement
 
 namespace OAI
 

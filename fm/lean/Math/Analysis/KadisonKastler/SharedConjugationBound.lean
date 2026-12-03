@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonPositionConjugationBound
-import analysis.kadison_kastler.SharedStandardTracialPosition
+import Analysis.KadisonKastler.CommonPositionConjugationBound
+import Analysis.KadisonKastler.SharedStandardTracialPosition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.PoincareAugmentationFormula
+import NumberTheory.PadicHodge.IntegralComparison.PoincareAugmentationFormula
 
 /-! # Poincare -/
 

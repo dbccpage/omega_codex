@@ -1,7 +1,7 @@
-import computability.depth_three.RestrictionPathProducts
-import computability.depth_three.RestrictionPathMixture
-import computability.depth_three.RestrictionEasyBase
-import computability.depth_three.RestrictionCorrelation
+import Computability.DepthThree.RestrictionPathProducts
+import Computability.DepthThree.RestrictionPathMixture
+import Computability.DepthThree.RestrictionEasyBase
+import Computability.DepthThree.RestrictionCorrelation
 
 namespace OAI
 

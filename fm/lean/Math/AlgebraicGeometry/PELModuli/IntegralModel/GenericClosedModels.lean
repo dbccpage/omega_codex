@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.ProperAmbient
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
+import ArithmeticGeometry.Models.SpreadingOut.ProperAmbient
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
 
 /-! # Generic Closed Models -/
 

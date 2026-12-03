@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCataloguePartition
-import hierarchy.ProbePrivateSwitch
-import hierarchy.TaggedWideFreeEdges
-import hierarchy.TaggedWideHost
+import Hierarchy.ProtocolRAMCataloguePartition
+import Hierarchy.ProbePrivateSwitch
+import Hierarchy.TaggedWideFreeEdges
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # The fixed private switches of the original native report catalogue -/

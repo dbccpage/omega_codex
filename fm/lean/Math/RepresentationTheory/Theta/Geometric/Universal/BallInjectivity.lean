@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.universal.HodgeComparison
-import representation_theory.theta.geometric.relative.LevelIso
-import representation_theory.theta.geometric.DistinctFiberPELComparison
-import representation_theory.theta.geometric.universal.ModuliFaithfulness
+import RepresentationTheory.Theta.Geometric.Universal.HodgeComparison
+import RepresentationTheory.Theta.Geometric.Relative.LevelIso
+import RepresentationTheory.Theta.Geometric.DistinctFiberPELComparison
+import RepresentationTheory.Theta.Geometric.Universal.ModuliFaithfulness
 
 /-! # Ball Injectivity -/
 

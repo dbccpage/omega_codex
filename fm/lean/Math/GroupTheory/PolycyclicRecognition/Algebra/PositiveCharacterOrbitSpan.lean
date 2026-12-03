@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PositiveAnnihilatorPropagation
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveAnnihilatorPropagation
 import Mathlib.Algebra.MonoidAlgebra.Module
 
 namespace OAI

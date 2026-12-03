@@ -1,5 +1,5 @@
-import three_flat.ram.ContractionMemory
-import three_flat.ram.LiteralTable
+import ThreeFlat.RAM.ContractionMemory
+import ThreeFlat.RAM.LiteralTable
 
 namespace OAI
 /-! # Native scalar library for a finite row template -/

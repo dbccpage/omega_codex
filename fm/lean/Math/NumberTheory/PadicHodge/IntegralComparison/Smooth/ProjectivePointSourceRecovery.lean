@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveResidueRecovery
-import number_theory.padic_hodge.integral_comparison.principal_point.CanonicalSource
-import number_theory.padic_hodge.integral_comparison.principal.SameSupportIntrinsic
-import number_theory.padic_hodge.integral_comparison.principal_point.SupportConditions
-import number_theory.padic_hodge.integral_comparison.projective.FormSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveResidueRecovery
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.CanonicalSource
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SameSupportIntrinsic
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.SupportConditions
+import NumberTheory.PadicHodge.IntegralComparison.Projective.FormSourceCoordinates
 
 /-! # Projective Point Source Recovery -/
 

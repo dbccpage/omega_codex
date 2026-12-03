@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedCatalystPurchasedLocal
-import hierarchy.ProbeFixedBirthFees
-import hierarchy.ProbeFixedQuietAttemptStock
+import Hierarchy.ProbeFixedCatalystPurchasedLocal
+import Hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProbeFixedQuietAttemptStock
 
 namespace OAI
 /-! # A committed reserve row certifies the actual outer purchase and its public marks -/

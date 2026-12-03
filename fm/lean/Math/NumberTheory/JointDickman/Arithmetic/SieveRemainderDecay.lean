@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RectangleRemainder
+import NumberTheory.JointDickman.Amplification.RectangleRemainder
 
 namespace OAI
 

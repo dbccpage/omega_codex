@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.ActualRetainedKernel
+import Probability.SLE.ActualRetainedKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HarmonicGoodScaleFactors
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicGoodScaleFactors
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

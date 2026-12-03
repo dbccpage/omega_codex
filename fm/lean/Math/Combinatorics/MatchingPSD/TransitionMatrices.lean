@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.ColoringCounts
+import Combinatorics.MatchingPSD.ColoringCounts
 
 namespace OAI
 

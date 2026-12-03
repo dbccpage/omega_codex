@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinaryAffineTotal
-import number_theory.padic_hodge.geometric_comparison.integral_cech.QuotientLevel
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryAffineTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.QuotientLevel
 
 /-! # Affine Quotient Complex Level -/
 

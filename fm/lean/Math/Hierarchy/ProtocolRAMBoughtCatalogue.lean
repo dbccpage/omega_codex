@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStripColumnInputs
-import hierarchy.ProtocolRAMBoughtEndpointWords
-import hierarchy.ProtocolRAMCatalogueRowFields
-import hierarchy.ProtocolRAMCalendarLiveCount
+import Hierarchy.ProtocolRAMStripColumnInputs
+import Hierarchy.ProtocolRAMBoughtEndpointWords
+import Hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProtocolRAMCalendarLiveCount
 
 namespace OAI
 /-! # Relative chronological candidate rows in the terminal geometry serializer -/

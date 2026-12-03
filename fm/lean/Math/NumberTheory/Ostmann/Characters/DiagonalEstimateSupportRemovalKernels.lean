@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalDefs
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalPriorProperties
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalDefs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalPriorProperties
 
 namespace OAI
 

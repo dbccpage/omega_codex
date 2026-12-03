@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorRows
-import number_theory.cubic_moment.estimates.SmallBCoreHybrid
-import number_theory.cubic_moment.estimates.NoncubeCutoffMass
-import number_theory.cubic_moment.estimates.AllFrequencyOuterSieve
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorRows
+import NumberTheory.CubicMoment.Estimates.SmallBCoreHybrid
+import NumberTheory.CubicMoment.Estimates.NoncubeCutoffMass
+import NumberTheory.CubicMoment.Estimates.AllFrequencyOuterSieve
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteCompressionExtension
+import Analysis.BoundedHochschild.FiniteCompressionExtension
 
 namespace OAI
 

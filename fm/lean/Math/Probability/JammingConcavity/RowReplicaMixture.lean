@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.CascadePathCoordinates
+import Probability.JammingConcavity.CascadePathCoordinates
 
 namespace OAI
 

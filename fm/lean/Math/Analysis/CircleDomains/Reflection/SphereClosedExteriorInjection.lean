@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SphereClosedExteriorCoordinates
+import Analysis.CircleDomains.Reflection.SphereClosedExteriorCoordinates
 
 namespace OAI
 

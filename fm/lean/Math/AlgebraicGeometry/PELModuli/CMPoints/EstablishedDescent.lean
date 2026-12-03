@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.Descent
-import arithmetic_geometry.descent.cm_variety.Abelian
-import arithmetic_geometry.descent.cm_variety.Moduli
+import AlgebraicGeometry.PELModuli.CMPoints.Descent
+import ArithmeticGeometry.Descent.CMVariety.Abelian
+import ArithmeticGeometry.Descent.CMVariety.Moduli
 
 /-! # Established Descent -/
 

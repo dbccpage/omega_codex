@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.CoverTensorVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistedRelationCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CechHomologyBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.VanishingHomologyExactSequences
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.CoverTensorVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistedRelationCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CechHomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.VanishingHomologyExactSequences
 
 /-! # Serre Cech Vanishing -/
 

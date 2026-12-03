@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.FiniteMass
+import NumberTheory.Ostmann.Preliminaries.FiniteMass
 
 namespace OAI
 

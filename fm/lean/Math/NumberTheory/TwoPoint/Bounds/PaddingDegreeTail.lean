@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.BernoulliTail
-import number_theory.two_point.bounds.PaddingResidueTilt
+import NumberTheory.TwoPoint.Bounds.BernoulliTail
+import NumberTheory.TwoPoint.Bounds.PaddingResidueTilt
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.NormalizedCaps
-import analysis.affine_bernstein.PositiveFaceLimit
-import analysis.affine_bernstein.ProductAmbientCoordinates
+import Analysis.AffineBernstein.NormalizedCaps
+import Analysis.AffineBernstein.PositiveFaceLimit
+import Analysis.AffineBernstein.ProductAmbientCoordinates
 
 namespace OAI
 

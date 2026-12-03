@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.free.DividedAlgebraMap
-import number_theory.padic_hodge.integral_comparison.etale.DividedLift
+import NumberTheory.PadicHodge.IntegralComparison.Free.DividedAlgebraMap
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DividedLift
 
 /-! # Divided Universal -/
 

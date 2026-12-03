@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ResidueCentering
-import number_theory.two_point.bounds.GoodColumnSum
+import NumberTheory.TwoPoint.Bounds.ResidueCentering
+import NumberTheory.TwoPoint.Bounds.GoodColumnSum
 
 namespace OAI
 

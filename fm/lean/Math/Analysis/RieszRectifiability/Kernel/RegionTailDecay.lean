@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SupportedExteriorPairing
-import analysis.riesz_rectifiability.kernel.NormalizedExteriorPairing
+import Analysis.RieszRectifiability.Kernel.SupportedExteriorPairing
+import Analysis.RieszRectifiability.Kernel.NormalizedExteriorPairing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogWeightBounds
+import NumberTheory.TwoPoint.Halasz.HalaszLogWeightBounds
 
 namespace OAI
 

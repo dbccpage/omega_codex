@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.SequenceSectionTileVolume
-import group_theory.polycyclic_recognition.analysis.AnchoredTilePacking
-import group_theory.polycyclic_recognition.analysis.ConeOffsetExponent
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceSectionTileVolume
+import GroupTheory.PolycyclicRecognition.Analysis.AnchoredTilePacking
+import GroupTheory.PolycyclicRecognition.Analysis.ConeOffsetExponent
 
 namespace OAI
 

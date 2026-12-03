@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_ricci.PositivePathOpenness
-import geometry.prescribed_potential.VolumeNormalization
-import geometry.prescribed_ricci.NormalizeVolumePath
-import geometry.prescribed_ricci.PositivePathLimit
-import geometry.prescribed_ricci.SmoothPathLimit
+import Geometry.PrescribedRicci.PositivePathOpenness
+import Geometry.PrescribedPotential.VolumeNormalization
+import Geometry.PrescribedRicci.NormalizeVolumePath
+import Geometry.PrescribedRicci.PositivePathLimit
+import Geometry.PrescribedRicci.SmoothPathLimit
 
 namespace OAI
 

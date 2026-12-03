@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalRefinementSteps
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalRefinementSteps
 
 /-! # Morphism Global Typed Edges -/
 

@@ -1,4 +1,4 @@
-import probability.critical_z3.HyperedgeComparison
+import Probability.CriticalZ3.HyperedgeComparison
 
 namespace OAI
 

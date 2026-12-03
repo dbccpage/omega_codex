@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionComplexRestriction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionLevelMap
-import number_theory.padic_hodge.geometric_comparison.bounded.FlasqueCechLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionComplexRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.FlasqueCechLevel
 
 /-! # Injective Section Level Coordinates -/
 

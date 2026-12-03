@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.DimensionDecay
+import Probability.SKGap.Localization.DimensionDecay
 
 namespace OAI
 

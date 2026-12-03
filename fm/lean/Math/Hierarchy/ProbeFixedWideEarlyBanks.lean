@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideEarlyBanks
-import hierarchy.ProbeFixedWideDated
-import hierarchy.ProbeFixedSourceGeometry
+import Hierarchy.TaggedWideEarlyBanks
+import Hierarchy.ProbeFixedWideDated
+import Hierarchy.ProbeFixedSourceGeometry
 
 namespace OAI
 /-! # The actual calibrated calendar supplies the slack for every speculative role and ballot read -/

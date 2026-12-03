@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.CircleTests
-import measure_theory.falconer.frostman.AtomlessRadialContinuity
-import measure_theory.falconer.geometry.CompactSublevel
+import MeasureTheory.Falconer.Angular.CircleTests
+import MeasureTheory.Falconer.Frostman.AtomlessRadialContinuity
+import MeasureTheory.Falconer.Geometry.CompactSublevel
 
 namespace OAI
 

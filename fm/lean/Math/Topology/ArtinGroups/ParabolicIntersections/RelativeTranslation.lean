@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.RelativePoset
-import topology.artin_groups.parabolic_intersections.RelativeTies
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.RelativePoset
+import Topology.ArtinGroups.ParabolicIntersections.RelativeTies
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.logspace.AffineSampling
-import computability.logspace.ProbabilityHierarchy
+import Computability.Logspace.AffineSampling
+import Computability.Logspace.ProbabilityHierarchy
 
 namespace OAI
 

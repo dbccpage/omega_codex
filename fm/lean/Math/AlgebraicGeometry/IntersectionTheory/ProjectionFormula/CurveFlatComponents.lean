@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveFlatDescent
-import algebraic_geometry.intersection_theory.projection_formula.component.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveFlatDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Bilinear
 
 /-! # Curve Flat Components -/
 

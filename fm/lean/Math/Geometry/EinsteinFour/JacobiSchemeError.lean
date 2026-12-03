@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiScheme
-import geometry.einstein_four.JacobiNearZero
+import Geometry.EinsteinFour.JacobiScheme
+import Geometry.EinsteinFour.JacobiNearZero
 
 namespace OAI
 

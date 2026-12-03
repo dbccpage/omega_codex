@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticTargets
-import geometry.surface_immersion.geometry.CombinedQuadraticExpansion
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticTargets
+import Geometry.SurfaceImmersion.Geometry.CombinedQuadraticExpansion
 
 namespace OAI
 

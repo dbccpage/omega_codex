@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.PriceGame
+import Optimization.LinearProgramming.OracleSpec.PriceGame
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Nat.Size
 import Lean.Elab.Tactic.Omega

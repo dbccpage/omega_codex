@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PaulsenMatrixBlocks
+import Analysis.BoundedHochschild.PaulsenMatrixBlocks
 
 namespace OAI
 

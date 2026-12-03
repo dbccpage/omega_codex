@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderDirichlet
-import analysis.normed.function.holder.banach.Operator
+import Analysis.Normed.Function.Holder.C2HolderDirichlet
+import Analysis.Normed.Function.Holder.Banach.Operator
 
 open Set
 open scoped BoundedContinuousFunction

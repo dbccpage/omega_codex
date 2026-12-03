@@ -1,7 +1,7 @@
-import hierarchy.FormulaPartitionPaths
-import hierarchy.FormulaPartitionCount
-import hierarchy.FormulaPartitionMask
-import hierarchy.FormulaBalance
+import Hierarchy.FormulaPartitionPaths
+import Hierarchy.FormulaPartitionCount
+import Hierarchy.FormulaPartitionMask
+import Hierarchy.FormulaBalance
 import Mathlib.Data.List.OfFn
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.crossing.FiniteSeparation
+import Combinatorics.Crossing.FiniteSeparation
 import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 namespace OAI

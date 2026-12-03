@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyScatterLoop
-import computability.border_vnp.DiagonalCellLeaves
+import Computability.BorderVNP.DiagonalTallyScatterLoop
+import Computability.BorderVNP.DiagonalCellLeaves
 
 /-!
 # Sparse subtotal records emitted for a private cell

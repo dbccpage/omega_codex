@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.TerminalMean
-import probability.log_concave.sampling.SpatialJacobianTimeDeriv
+import Probability.LogConcave.Sampling.TerminalMean
+import Probability.LogConcave.Sampling.SpatialJacobianTimeDeriv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMeterSuffix
-import hierarchy.DescentTerminalHomeAllocation
+import Hierarchy.DescentTerminalMeterSuffix
+import Hierarchy.DescentTerminalHomeAllocation
 
 namespace OAI
 /-! # Terminal acceptance using the reached native private counter and directory -/

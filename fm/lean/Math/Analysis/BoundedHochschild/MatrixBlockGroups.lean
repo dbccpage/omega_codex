@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.HomogeneousTypeI
+import Analysis.BoundedHochschild.HomogeneousTypeI
 
 namespace OAI
 

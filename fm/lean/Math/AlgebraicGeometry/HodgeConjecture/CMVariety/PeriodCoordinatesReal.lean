@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.PeriodSpace
+import AlgebraicGeometry.HodgeConjecture.CMVariety.PeriodSpace
 import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-! # Period Coordinates Real -/

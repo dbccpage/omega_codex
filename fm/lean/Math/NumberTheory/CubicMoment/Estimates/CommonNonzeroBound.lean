@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.CommonOuterBound
-import number_theory.cubic_moment.estimates.NonzeroOuterBound
-import number_theory.cubic_moment.estimates.CommonZeroMode
+import NumberTheory.CubicMoment.Estimates.CommonOuterBound
+import NumberTheory.CubicMoment.Estimates.NonzeroOuterBound
+import NumberTheory.CubicMoment.Estimates.CommonZeroMode
 
 namespace OAI
 

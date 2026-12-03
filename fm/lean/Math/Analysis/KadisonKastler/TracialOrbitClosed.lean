@@ -1,5 +1,5 @@
-import analysis.factor_generation.Expectations
-import analysis.factor_generation.HilbertLimits
+import Analysis.FactorGeneration.Expectations
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

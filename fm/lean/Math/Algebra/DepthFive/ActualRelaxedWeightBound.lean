@@ -1,5 +1,5 @@
-import algebra.depth_five.RelaxedWordBridge
-import algebra.depth_five.ActualBalancedWordSum
+import Algebra.DepthFive.RelaxedWordBridge
+import Algebra.DepthFive.ActualBalancedWordSum
 
 namespace OAI
 

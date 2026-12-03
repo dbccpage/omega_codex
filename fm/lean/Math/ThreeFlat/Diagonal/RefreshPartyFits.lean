@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshPartyAddress
-import three_flat.diagonal.RefreshDemandFits
+import ThreeFlat.Diagonal.RefreshPartyAddress
+import ThreeFlat.Diagonal.RefreshDemandFits
 
 namespace OAI
 /-! # Word-address bounds for old and bundled refresh-party pin fields -/

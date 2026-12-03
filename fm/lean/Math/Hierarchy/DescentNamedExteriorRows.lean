@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedBranchPins
-import hierarchy.DescentNativeExteriorRows
+import Hierarchy.DescentNamedBranchPins
+import Hierarchy.DescentNativeExteriorRows
 
 namespace OAI
 /-! # Public row numbers and source homes of an exterior slab on the named seed epochs -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.BurgersMild
-import probability.sk_value.equations.DuhamelJets
-import probability.sk_value.equations.PolynomialObservable
+import Probability.SKValue.Equations.BurgersMild
+import Probability.SKValue.Equations.DuhamelJets
+import Probability.SKValue.Equations.PolynomialObservable
 
 namespace OAI
 

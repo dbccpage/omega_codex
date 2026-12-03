@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.SpinPriorReplicaAverage
-import probability.invariant_ising.fields.SpinPriorCascadePressure
-import probability.invariant_ising.arrays.TensorFieldDerivative
-import probability.ising_perceptron.VarianceDerivative
+import Probability.InvariantIsing.Fields.SpinPriorReplicaAverage
+import Probability.InvariantIsing.Fields.SpinPriorCascadePressure
+import Probability.InvariantIsing.Arrays.TensorFieldDerivative
+import Probability.IsingPerceptron.VarianceDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineFieldProfile
+import Combinatorics.IndependentSets.Machines.MachineFieldProfile
 
 namespace OAI
 

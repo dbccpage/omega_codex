@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.gaussian.GaussianEmpirical
-import probability.sk_ratio.matrices.RandomMatrixNet
+import Probability.SKRatio.Gaussian.GaussianEmpirical
+import Probability.SKRatio.Matrices.RandomMatrixNet
 
 namespace OAI
 

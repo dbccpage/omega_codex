@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalBilinearConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalBilinearConjugation
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-! # Polarization From Positive Form -/

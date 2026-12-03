@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.InfimumFunctorLimits
+import AlgebraicGeometry.Comparison.Betti.InfimumFunctorLimits
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 import Mathlib.CategoryTheory.Sites.CoverPreserving
 import Mathlib.CategoryTheory.Sites.Over

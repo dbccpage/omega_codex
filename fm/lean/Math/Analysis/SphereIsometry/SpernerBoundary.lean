@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.SpernerFacet
+import Analysis.SphereIsometry.SpernerFacet
 import Mathlib.Data.Fin.Basic
 import Mathlib.Data.Finset.Union
 

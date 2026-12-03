@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SourceLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActionProductScalar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SourceLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActionProductScalar
 
 /-! # Rational Scalar -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WitnessProbabilityWeight
+import NumberTheory.TwoPoint.Walks.WitnessProbabilityWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedAmounts
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedAmounts
 
 namespace OAI
 

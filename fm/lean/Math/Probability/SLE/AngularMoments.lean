@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.KernelConsistency
+import Probability.SLE.KernelConsistency
 
 namespace OAI
 

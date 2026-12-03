@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechRegularity
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechFiniteness
-import number_theory.padic_hodge.geometric_comparison.CochainQuotientCohomology
-import number_theory.padic_hodge.geometric_comparison.integral.GlobalOneBaseChange
-import algebraic_geometry.crystalline.cohomology.finite.ModuleAdicCompleteness
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechRegularity
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechFiniteness
+import NumberTheory.PadicHodge.GeometricComparison.CochainQuotientCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Integral.GlobalOneBaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.ModuleAdicCompleteness
 
 /-! # Three Cech Completion -/
 

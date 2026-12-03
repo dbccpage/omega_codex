@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.StageHomologyCoordinates
-import group_theory.simple_amenable.configurations.FiberAddition
+import GroupTheory.SimpleAmenable.Homology.StageHomologyCoordinates
+import GroupTheory.SimpleAmenable.Configurations.FiberAddition
 
 namespace OAI
 

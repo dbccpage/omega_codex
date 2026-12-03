@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleBankConfig
-import computability.border_vnp.CubeRouteDataLayouts
+import Computability.BorderVNP.PackedBundleBankConfig
+import Computability.BorderVNP.CubeRouteDataLayouts
 
 /-! # Independence of the published bundle addresses from the declared axis -/
 

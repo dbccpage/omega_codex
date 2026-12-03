@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.PoweringFinalConstants
+import Computability.DirectedFeedback.Games.PoweringFinalConstants
 
 namespace OAI
 

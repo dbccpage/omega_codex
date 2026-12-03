@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.CentralCylinderGreen
+import Analysis.Conductivity.Flux.CentralCylinderGreen
 
 namespace OAI
 

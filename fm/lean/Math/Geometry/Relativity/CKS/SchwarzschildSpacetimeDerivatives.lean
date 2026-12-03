@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SchwarzschildSpacetimeAlgebra
+import Geometry.Relativity.CKS.SchwarzschildSpacetimeAlgebra
 
 namespace OAI
 

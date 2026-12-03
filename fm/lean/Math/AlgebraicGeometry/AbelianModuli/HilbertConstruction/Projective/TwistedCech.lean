@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Bundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Bundle
 
 /-! # Twisted Cech -/
 

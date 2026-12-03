@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictableDecay
-import analysis.lipschitz_hilbert.trees.SourceSnapshotSize
+import Analysis.LipschitzHilbert.Phase.SourcePredictableDecay
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotSize
 
 namespace OAI
 

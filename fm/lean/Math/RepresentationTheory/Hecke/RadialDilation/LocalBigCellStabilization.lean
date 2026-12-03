@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.LocalLeviStabilization
-import representation_theory.weil.local.GenerationSymplectic
+import RepresentationTheory.Hecke.RadialDilation.LocalLeviStabilization
+import RepresentationTheory.Weil.Local.GenerationSymplectic
 
 /-! # Local Big Cell Stabilization -/
 

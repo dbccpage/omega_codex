@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.ExteriorAnnulusCoefficients
-import analysis.circle_domains.sobolev.ExteriorAreaBoundProof
-import analysis.circle_domains.uniformization.ExteriorCoefficientBounds
+import Analysis.CircleDomains.Uniformization.ExteriorAnnulusCoefficients
+import Analysis.CircleDomains.Sobolev.ExteriorAreaBoundProof
+import Analysis.CircleDomains.Uniformization.ExteriorCoefficientBounds
 
 namespace OAI
 

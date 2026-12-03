@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.SupportAvoidance
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentCycleSeparation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.SupportAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentCycleSeparation
 
 /-! # Positive Cycle Moving -/
 

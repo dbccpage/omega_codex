@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileDifference
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileDifference
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle.FundamentalClass
-import algebraic_geometry.hodge.FiltrationId
+import AlgebraicGeometry.Cycle.FundamentalClass
+import AlgebraicGeometry.Hodge.FiltrationId
 
 /-! # Core -/
 

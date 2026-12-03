@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleTailAttenuation
-import analysis.irrational_rotation.analysis.ConvolutionRatios
+import Analysis.IrrationalRotation.Rotation.CircleTailAttenuation
+import Analysis.IrrationalRotation.Analysis.ConvolutionRatios
 
 namespace OAI
 

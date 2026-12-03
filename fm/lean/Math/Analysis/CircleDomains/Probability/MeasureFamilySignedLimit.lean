@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeasureFamilyDominatedLimit
-import analysis.circle_domains.probability.CompactMeasureDensity
+import Analysis.CircleDomains.Probability.MeasureFamilyDominatedLimit
+import Analysis.CircleDomains.Probability.CompactMeasureDensity
 
 namespace OAI
 

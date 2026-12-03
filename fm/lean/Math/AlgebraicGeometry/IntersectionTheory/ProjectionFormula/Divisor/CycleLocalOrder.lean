@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.LocalEquations
-import algebraic_geometry.intersection_theory.projection_formula.support.EquationRestriction
-import algebraic_geometry.intersection_theory.projection_formula.local.PrincipalLeft
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentSupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.LocalEquations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.EquationRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.PrincipalLeft
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentSupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalOrder
 
 /-! # Cycle Local Order -/
 

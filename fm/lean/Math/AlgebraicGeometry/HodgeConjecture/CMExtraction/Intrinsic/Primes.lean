@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ParameterChoices
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ParameterChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
 
 /-! # Primes -/
 

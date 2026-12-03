@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.TruncationCoordinates
+import Analysis.TriangularHilbert.TruncationCoordinates
 
 namespace OAI
 

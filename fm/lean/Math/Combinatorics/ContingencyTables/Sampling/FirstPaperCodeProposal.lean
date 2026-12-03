@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperCodeNeighbors
-import combinatorics.contingency_tables.sampling.FirstPaperLocalProposal
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCodeNeighbors
+import Combinatorics.ContingencyTables.Sampling.FirstPaperLocalProposal
 
 namespace OAI
 

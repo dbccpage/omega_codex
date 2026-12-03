@@ -1,5 +1,5 @@
-import geometry.rcd.metric.RadonProductL2Bound
-import geometry.rcd.sobolev.ShiftedBochnerMeasure
+import Geometry.RCD.Metric.RadonProductL2Bound
+import Geometry.RCD.Sobolev.ShiftedBochnerMeasure
 
 namespace OAI
 

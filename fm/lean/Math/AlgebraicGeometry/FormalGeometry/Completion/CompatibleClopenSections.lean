@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ClopenIdempotents
+import AlgebraicGeometry.FormalGeometry.Completion.ClopenIdempotents
 
 /-! # Compatible Clopen Sections -/
 

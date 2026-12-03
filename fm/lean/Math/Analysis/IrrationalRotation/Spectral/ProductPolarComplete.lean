@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.spectral.ProductPolarAssembly
-import analysis.irrational_rotation.spectral.ProductPolarDiffuse
-import analysis.irrational_rotation.product.ProductWeightNonconstant
+import Analysis.IrrationalRotation.Spectral.ProductPolarAssembly
+import Analysis.IrrationalRotation.Spectral.ProductPolarDiffuse
+import Analysis.IrrationalRotation.Product.ProductWeightNonconstant
 
 namespace OAI
 

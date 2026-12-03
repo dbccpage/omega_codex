@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.BirationalValuationOf
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Scheme
+import AlgebraicGeometry.Divisors.LineBundles.BirationalValuationOf
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Scheme
 
 /-! # Birational Valuation Comp -/
 

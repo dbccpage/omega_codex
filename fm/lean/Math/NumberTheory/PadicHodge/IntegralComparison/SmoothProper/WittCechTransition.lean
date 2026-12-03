@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechTransitionData
-import number_theory.padic_hodge.integral_comparison.frame_cech.Transformation
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechTransitionData
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Transformation
 
 /-! # Witt Cech Transition -/
 

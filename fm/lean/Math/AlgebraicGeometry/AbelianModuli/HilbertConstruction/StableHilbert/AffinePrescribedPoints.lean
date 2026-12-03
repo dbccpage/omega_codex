@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PrescribedPointCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ScalarCoordinateCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PrescribedPointCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ScalarCoordinateCoverage
 
 /-! # Affine Prescribed Points -/
 

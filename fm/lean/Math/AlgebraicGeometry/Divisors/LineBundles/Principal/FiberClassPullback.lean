@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.FiberSupportedGysin
-import algebraic_geometry.divisors.line_bundles.principal.IntersectionCup
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberSupportedGysin
+import AlgebraicGeometry.Divisors.LineBundles.Principal.IntersectionCup
 
 /-! # Fiber Class Pullback -/
 

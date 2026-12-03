@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMAttemptGate
-import hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.ProtocolRAMAttemptGate
+import Hierarchy.ProtocolRAMSumScoresCheap
 
 namespace OAI
 /-! # Computing the three phase tests together from live row scores -/

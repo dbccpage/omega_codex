@@ -1,4 +1,4 @@
-import analysis.mahler.ActualVerticalPrimitive
+import Analysis.Mahler.ActualVerticalPrimitive
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 
 namespace OAI

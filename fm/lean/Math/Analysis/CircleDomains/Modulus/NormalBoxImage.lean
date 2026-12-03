@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RegularJordanNormalBox
-import analysis.circle_domains.modulus.NormalChartJordanSides
+import Analysis.CircleDomains.Modulus.RegularJordanNormalBox
+import Analysis.CircleDomains.Modulus.NormalChartJordanSides
 
 namespace OAI
 

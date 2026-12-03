@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakClusterCorrelation
-import probability.benjamini_schramm.FreshSlabConcatenation
+import Probability.BenjaminiSchramm.PeakClusterCorrelation
+import Probability.BenjaminiSchramm.FreshSlabConcatenation
 
 namespace OAI
 

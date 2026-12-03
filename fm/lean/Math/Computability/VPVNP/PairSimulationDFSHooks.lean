@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationDFS
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PairSimulationDFS
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Linking final-vertex work to the native traversal

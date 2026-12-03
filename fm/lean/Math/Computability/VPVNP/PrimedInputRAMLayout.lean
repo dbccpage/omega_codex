@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMSharedFields
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.RAMSharedFields
+import Computability.VPVNP.RAMSerialization
 
 /-!
 # The rectangle of primed input positions

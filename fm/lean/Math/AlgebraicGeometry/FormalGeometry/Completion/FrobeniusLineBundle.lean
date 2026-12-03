@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.FrobeniusDiagonal
-import algebraic_geometry.formal_geometry.completion.OpenAdjunction
+import AlgebraicGeometry.FormalGeometry.Completion.FrobeniusDiagonal
+import AlgebraicGeometry.FormalGeometry.Completion.OpenAdjunction
 
 /-! # Frobenius Line Bundle -/
 

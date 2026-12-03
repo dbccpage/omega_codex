@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.PointParameterData
-import number_theory.padic_hodge.integral_comparison.koszul.ConcatenatedRegularityQuotient
-import number_theory.padic_hodge.integral_comparison.CompositeSectionKernelImage
-import number_theory.padic_hodge.integral_comparison.AlgebraEquivRegularSequence
-import number_theory.padic_hodge.integral_comparison.AlgebraEquivDifferentialBasis
-import number_theory.padic_hodge.integral_comparison.koszul_point.Ideal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PointParameterData
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ConcatenatedRegularityQuotient
+import NumberTheory.PadicHodge.IntegralComparison.CompositeSectionKernelImage
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraEquivRegularSequence
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraEquivDifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.Ideal
 
 /-! # Parameter Source -/
 

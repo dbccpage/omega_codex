@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarBunchedPrefix
-import measure_theory.falconer.geometry.ScalarBunchNetGain
+import MeasureTheory.Falconer.Estimates.ScalarBunchedPrefix
+import MeasureTheory.Falconer.Geometry.ScalarBunchNetGain
 
 namespace OAI
 

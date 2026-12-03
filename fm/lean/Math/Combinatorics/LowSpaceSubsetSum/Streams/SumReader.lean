@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.PaddedRows
-import combinatorics.low_space_subset_sum.streams.DistinctStreamCount
-import combinatorics.low_space_subset_sum.compression.CompressionDictionary
+import Combinatorics.LowSpaceSubsetSum.Streams.PaddedRows
+import Combinatorics.LowSpaceSubsetSum.Streams.DistinctStreamCount
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionDictionary
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryVenueClipNumbers
-import hierarchy.DescentScalarVenueHeaders
-import hierarchy.DescentScalarVenueFields
-import hierarchy.DescentZipBook
+import Hierarchy.DescentOrdinaryVenueClipNumbers
+import Hierarchy.DescentScalarVenueHeaders
+import Hierarchy.DescentScalarVenueFields
+import Hierarchy.DescentZipBook
 
 namespace OAI
 /-! # Physical scalar-venue receiver from the prior actor route banks -/

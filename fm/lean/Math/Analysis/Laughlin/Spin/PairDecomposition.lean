@@ -1,6 +1,6 @@
-import analysis.laughlin.pair.SpinorCube
-import analysis.laughlin.spin.OrbitalExpansion
-import analysis.laughlin.spin.PolynomialDegree
+import Analysis.Laughlin.Pair.SpinorCube
+import Analysis.Laughlin.Spin.OrbitalExpansion
+import Analysis.Laughlin.Spin.PolynomialDegree
 
 namespace OAI
 

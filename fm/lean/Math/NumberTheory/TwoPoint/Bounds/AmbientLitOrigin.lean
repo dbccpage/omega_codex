@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.LitCommonOrigin
-import number_theory.two_point.walks.TuplePerfectRows
+import NumberTheory.TwoPoint.Bounds.LitCommonOrigin
+import NumberTheory.TwoPoint.Walks.TuplePerfectRows
 
 namespace OAI
 

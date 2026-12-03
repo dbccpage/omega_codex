@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.UniformLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformLimit
 
 /-! Classical C² Newtonian solutions for genuinely Hölder, not necessarily differentiable, data. -/
 

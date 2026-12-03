@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.BoundaryValueBoundarySplit
+import GroupTheory.FiniteType.BoundaryValueBoundarySplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Density
+import Geometry.Convex.GeneralMahler.Density
 
 namespace OAI
 /-! One-dimensional Gaussian layers, preliminary identities and bounds (§§01--02). -/

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryEraseList
-import geometry.hyperbolic_groups.BoundaryIndex
-import geometry.hyperbolic_groups.IndexedWordPicture
-import geometry.hyperbolic_groups.PolygonBoundaryList
-import geometry.hyperbolic_groups.WordPictureCell
+import Geometry.HyperbolicGroups.BoundaryEraseList
+import Geometry.HyperbolicGroups.BoundaryIndex
+import Geometry.HyperbolicGroups.IndexedWordPicture
+import Geometry.HyperbolicGroups.PolygonBoundaryList
+import Geometry.HyperbolicGroups.WordPictureCell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.positive.Killing
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.Positive.Killing
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 
 /-! # Transport Group Equiv -/
 

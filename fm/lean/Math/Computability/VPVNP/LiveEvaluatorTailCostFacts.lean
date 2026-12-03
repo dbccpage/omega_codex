@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorTailCost
-import computability.vpvnp.LiveConfigGatherRun
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.LiveEvaluatorTailCost
+import Computability.VPVNP.LiveConfigGatherRun
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # Resource bounds for native tail-group calls

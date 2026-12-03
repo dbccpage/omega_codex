@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.routing.Round
-import linear_algebra.matrix_exponent.routing.GeometrySector
-import linear_algebra.matrix_exponent.prices.motion.ScaleSlope
-import linear_algebra.matrix_exponent.sphere.crossing.Form
-import linear_algebra.matrix_exponent.routing.GeometryJets
-import linear_algebra.matrix_exponent.sphere.FusedTerms
+import LinearAlgebra.MatrixExponent.Routing.Round
+import LinearAlgebra.MatrixExponent.Routing.GeometrySector
+import LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+import LinearAlgebra.MatrixExponent.Sphere.Crossing.Form
+import LinearAlgebra.MatrixExponent.Routing.GeometryJets
+import LinearAlgebra.MatrixExponent.Sphere.FusedTerms
 
 /-!
 # A fixed schedule of local interventions

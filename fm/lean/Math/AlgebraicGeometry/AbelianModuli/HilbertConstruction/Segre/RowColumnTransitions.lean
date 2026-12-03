@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.OverlapCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.OverlapCoordinates
 
 /-! # Row Column Transitions -/
 

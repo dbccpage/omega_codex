@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.LocalMaxSecondDerivNonpos
-import probability.perceptron.brownian.CavityGaussianFields
+import Probability.Perceptron.Variational.LocalMaxSecondDerivNonpos
+import Probability.Perceptron.Brownian.CavityGaussianFields
 
 namespace OAI
 

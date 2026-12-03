@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionDescriptorEval
-import computability.near_square_root.PhysicalWalshPositionPass
+import Computability.NearSquareRoot.CRTPositionDescriptorEval
+import Computability.NearSquareRoot.PhysicalWalshPositionPass
 
 /-! # Reversing the position table supplied to a physical record router
 

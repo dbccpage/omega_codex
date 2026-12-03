@@ -1,4 +1,4 @@
-import analysis.operator_algebra.GaussianSchurFactor
+import Analysis.OperatorAlgebra.GaussianSchurFactor
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

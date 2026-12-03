@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.GOEScalarTail
+import Probability.SKGap.Gaussian.GOEScalarTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.KernelDimensionOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.KernelDimensionOpen
 
 /-! # Matrix Rank Scalar Extension -/
 

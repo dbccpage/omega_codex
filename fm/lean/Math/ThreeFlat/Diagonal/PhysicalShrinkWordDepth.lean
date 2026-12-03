@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistorySiteDepth
-import three_flat.diagonal.PhysicalShrinkAssembly
+import ThreeFlat.Diagonal.HistorySiteDepth
+import ThreeFlat.Diagonal.PhysicalShrinkAssembly
 
 namespace OAI
 /-! # Depth of each elected root of the numbered shrink move -/

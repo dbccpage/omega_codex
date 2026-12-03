@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.GroundGeometricallyAmple
-import algebraic_geometry.formal_geometry.completion.endomorphism.HilbertDifference
+import AlgebraicGeometry.FormalGeometry.Completion.GroundGeometricallyAmple
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.HilbertDifference
 
 /-! # Ground Numerical Presentation -/
 

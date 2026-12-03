@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafBootSources
-import computability.vpvnp.PairSimulationLeafArena
+import Computability.VPVNP.PairSimulationLeafBootSources
+import Computability.VPVNP.PairSimulationLeafArena
 
 /-!
 # Initializing a cursor-zero leaf from its four half buffers and operand cache

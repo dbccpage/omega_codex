@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafificationScalars
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamGlobal
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafificationScalars
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamGlobal
 
 /-! # De Rham Sheaf Iso -/
 

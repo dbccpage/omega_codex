@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.RelativeGraphPolynomials
-import algebraic_geometry.pel_moduli.cm_points.BoundedEndomorphismDescent
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeGraphPolynomials
+import AlgebraicGeometry.PELModuli.CMPoints.BoundedEndomorphismDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
 
 /-! # Projective Endomorphism Descent -/
 

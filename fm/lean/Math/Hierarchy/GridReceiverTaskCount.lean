@@ -1,4 +1,4 @@
-import hierarchy.GridReceiverLayoutScale
+import Hierarchy.GridReceiverLayoutScale
 import Mathlib.Data.Fintype.Card
 
 namespace OAI

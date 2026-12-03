@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableLevel
-import computability.near_square_root.ShortWordCall
+import Computability.NearSquareRoot.CRTTableLevel
+import Computability.NearSquareRoot.ShortWordCall
 
 /-! # Physical cost of the level-wide CRT table subroutine -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedScheduleSemantics
-import computability.near_square_root.SynchronizedAssembly
+import Computability.NearSquareRoot.SynchronizedScheduleSemantics
+import Computability.NearSquareRoot.SynchronizedAssembly
 
 /-! # Global stages of the generated schedule
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ComplexBinGeometry
-import number_theory.two_point.walks.CanonicalRetainedMass
-import number_theory.two_point.walks.RetainedBinSummation
+import NumberTheory.TwoPoint.Bounds.ComplexBinGeometry
+import NumberTheory.TwoPoint.Walks.CanonicalRetainedMass
+import NumberTheory.TwoPoint.Walks.RetainedBinSummation
 
 namespace OAI
 

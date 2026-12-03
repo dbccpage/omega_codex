@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.EndpointAngularGain
-import measure_theory.falconer.radial.PreparedTubeRelation
+import MeasureTheory.Falconer.Angular.EndpointAngularGain
+import MeasureTheory.Falconer.Radial.PreparedTubeRelation
 
 namespace OAI
 

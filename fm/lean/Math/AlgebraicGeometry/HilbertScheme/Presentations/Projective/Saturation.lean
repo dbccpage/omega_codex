@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealEquivalence
-import algebraic_geometry.hilbert_scheme.presentations.EventualIrrelevantTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualIrrelevantTorsion
 
 /-! # Saturation -/
 

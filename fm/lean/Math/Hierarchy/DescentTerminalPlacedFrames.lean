@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPlacedClock
-import hierarchy.DescentTerminalRowArenaHigh
-import hierarchy.DescentTerminalRowArenaSortHigh
+import Hierarchy.DescentTerminalPlacedClock
+import Hierarchy.DescentTerminalRowArenaHigh
+import Hierarchy.DescentTerminalRowArenaSortHigh
 
 namespace OAI
 /-! # The mounted exterior transcript survives every bounded row and site scan -/

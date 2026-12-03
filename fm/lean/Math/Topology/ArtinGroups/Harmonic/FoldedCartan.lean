@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.IsolatedHarmonicLayer
-import topology.artin_groups.harmonic.FrameFamily
+import Topology.ArtinGroups.Harmonic.IsolatedHarmonicLayer
+import Topology.ArtinGroups.Harmonic.FrameFamily
 
 namespace OAI
 

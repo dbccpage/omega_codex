@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.DistinguishedCoefficients
-import number_theory.cubic_moment.decomposition.DistinguishedProductPairs
+import NumberTheory.CubicMoment.Decomposition.DistinguishedCoefficients
+import NumberTheory.CubicMoment.Decomposition.DistinguishedProductPairs
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.OriginalReflectionEnergy
-import number_theory.dirichlet_l.moments.AbsoluteEnergy
-import number_theory.dirichlet_l.moments.Counting
-import number_theory.dirichlet_l.hecke.PrimeRay
-import number_theory.dirichlet_l.moments.ComparisonReflection
+import NumberTheory.DirichletL.Moments.OriginalReflectionEnergy
+import NumberTheory.DirichletL.Moments.AbsoluteEnergy
+import NumberTheory.DirichletL.Moments.Counting
+import NumberTheory.DirichletL.Hecke.PrimeRay
+import NumberTheory.DirichletL.Moments.ComparisonReflection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenPacketInputs
-import computability.border_vnp.DiagonalSignedCountWordRoom
-import computability.border_vnp.DiagonalSignedBundleBankRoom
+import Computability.BorderVNP.DiagonalFrozenPacketInputs
+import Computability.BorderVNP.DiagonalSignedCountWordRoom
+import Computability.BorderVNP.DiagonalSignedBundleBankRoom
 
 /-! # Numerical operands of the selected signed cell-packet emitter -/
 

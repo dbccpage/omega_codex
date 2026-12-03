@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVBallCalibration
+import Geometry.CubicTorus.Estimates.BVBallCalibration
 
 namespace OAI
 

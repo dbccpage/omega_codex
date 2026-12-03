@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.LineShiftIteratedDeriv
+import Analysis.MatrixSigning.Potential.LineShiftIteratedDeriv
 
 namespace OAI
 

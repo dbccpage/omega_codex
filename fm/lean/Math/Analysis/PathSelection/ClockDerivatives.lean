@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.RecursiveClocks
+import Analysis.PathSelection.RecursiveClocks
 
 namespace OAI
 

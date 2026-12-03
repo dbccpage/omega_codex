@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.StableChartFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.ProjectiveTransportNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableChartFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.ProjectiveTransportNaturality
 
 /-! # Stable Projective Transport -/
 

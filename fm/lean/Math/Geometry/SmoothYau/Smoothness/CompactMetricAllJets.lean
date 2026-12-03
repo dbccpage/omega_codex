@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ConductivityMetricRealizationComplete
-import geometry.smooth_yau.smoothness.CompactMetricInverseJets
+import Geometry.SmoothYau.Geometry.ConductivityMetricRealizationComplete
+import Geometry.SmoothYau.Smoothness.CompactMetricInverseJets
 
 namespace OAI
 

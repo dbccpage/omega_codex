@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWriteCheap
-import hierarchy.ProtocolRAMWeightedScatter
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.ProtocolRAMWeightedScatter
 
 namespace OAI
 /-! # Native cumulative counts from two original measurement expressions -/

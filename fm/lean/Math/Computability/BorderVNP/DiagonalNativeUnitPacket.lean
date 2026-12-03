@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionJointPacket
+import Computability.BorderVNP.TransmissionJointPacket
 
 /-! # The charged unit contribution on the fully initialized, advised processor table
 

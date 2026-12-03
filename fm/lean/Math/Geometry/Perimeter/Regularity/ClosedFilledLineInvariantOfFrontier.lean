@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ExistsMinimizingDensityLimit
+import Geometry.Perimeter.Regularity.ExistsMinimizingDensityLimit
 
 namespace OAI
 

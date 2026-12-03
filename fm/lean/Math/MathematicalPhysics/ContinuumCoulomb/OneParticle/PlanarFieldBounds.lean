@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedWellField
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedWellField
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

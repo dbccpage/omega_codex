@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.KernelIdentity
-import analysis.fourier.local_smoothing.Definitions
+import Analysis.Fourier.WavePackets.KernelIdentity
+import Analysis.Fourier.LocalSmoothing.Definitions
 
 namespace OAI.Analysis.Fourier.WavePackets
 

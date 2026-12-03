@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilySeedTrace
-import combinatorics.edit_approximation.geometry.LocalCommonOutput
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilySeedTrace
+import Combinatorics.EditApproximation.Geometry.LocalCommonOutput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinPriorContactMinimum
+import Probability.InvariantIsing.Fields.SpinPriorContactMinimum
 
 namespace OAI
 

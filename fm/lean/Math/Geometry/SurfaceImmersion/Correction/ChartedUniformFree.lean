@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ChartedFreeResidual
-import geometry.surface_immersion.correction.ChartedMeanProfile
-import geometry.surface_immersion.atlas.ChartedUniformAmplitude
+import Geometry.SurfaceImmersion.Correction.ChartedFreeResidual
+import Geometry.SurfaceImmersion.Correction.ChartedMeanProfile
+import Geometry.SurfaceImmersion.Atlas.ChartedUniformAmplitude
 
 namespace OAI
 

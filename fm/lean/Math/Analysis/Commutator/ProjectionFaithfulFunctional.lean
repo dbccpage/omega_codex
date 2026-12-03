@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DyadicSpectral
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.DyadicSpectral
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

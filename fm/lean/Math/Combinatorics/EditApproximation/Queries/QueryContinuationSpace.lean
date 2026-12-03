@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QueryLocalRepresentativeSpace
-import combinatorics.edit_approximation.binary.BinaryContinuationSpace
-import combinatorics.edit_approximation.queries.QueryRefinementFinish
-import combinatorics.edit_approximation.binary.BinaryWarmupReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryLocalRepresentativeSpace
+import Combinatorics.EditApproximation.Binary.BinaryContinuationSpace
+import Combinatorics.EditApproximation.Queries.QueryRefinementFinish
+import Combinatorics.EditApproximation.Binary.BinaryWarmupReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

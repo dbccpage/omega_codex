@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointAcceptedTerms
-import computability.border_vnp.DiagonalPositiveFiber
+import Computability.BorderVNP.DiagonalJointAcceptedTerms
+import Computability.BorderVNP.DiagonalPositiveFiber
 
 /-! # The actual matrix entry left on a globally accepted physical assignment -/
 

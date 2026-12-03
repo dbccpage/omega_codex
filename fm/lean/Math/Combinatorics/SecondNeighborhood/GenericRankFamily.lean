@@ -1,7 +1,7 @@
-import combinatorics.second_neighborhood.GenericRank
-import combinatorics.second_neighborhood.GenericRankMatching
-import combinatorics.second_neighborhood.GenericRankSupport
-import combinatorics.second_neighborhood.MatchingCover
+import Combinatorics.SecondNeighborhood.GenericRank
+import Combinatorics.SecondNeighborhood.GenericRankMatching
+import Combinatorics.SecondNeighborhood.GenericRankSupport
+import Combinatorics.SecondNeighborhood.MatchingCover
 
 namespace OAI
 

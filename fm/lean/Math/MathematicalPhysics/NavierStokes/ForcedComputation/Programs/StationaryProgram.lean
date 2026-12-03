@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedPlanarProgram
-import mathematical_physics.navier_stokes.forced_computation.flow.HamiltonianStartup
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedPlanarProgram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.HamiltonianStartup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CycleAction
-import number_theory.ostmann.tree.IncidenceCycle
+import NumberTheory.Ostmann.Characters.CycleAction
+import NumberTheory.Ostmann.Tree.IncidenceCycle
 
 namespace OAI
 

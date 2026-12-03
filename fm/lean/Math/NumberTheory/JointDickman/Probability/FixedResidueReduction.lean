@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.FixedDivisorWeights
-import number_theory.joint_dickman.amplification.UnitProgressionBinAverage
+import NumberTheory.JointDickman.Arithmetic.FixedDivisorWeights
+import NumberTheory.JointDickman.Amplification.UnitProgressionBinAverage
 
 namespace OAI
 

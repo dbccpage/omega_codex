@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CompactIndexPairing
+import Topology.CoarseAssembly.CompactIndexPairing
 
 namespace OAI
 

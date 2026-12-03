@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogBands
+import NumberTheory.TwoPoint.Halasz.HalaszLogBands
 import Mathlib.Data.Nat.Log
 
 namespace OAI

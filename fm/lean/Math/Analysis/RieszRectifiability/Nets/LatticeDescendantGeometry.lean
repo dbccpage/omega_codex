@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.FiniteSupportRefinements
+import Analysis.RieszRectifiability.Foundations.FiniteSupportRefinements
 
 namespace OAI
 

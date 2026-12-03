@@ -1,4 +1,4 @@
-import geometry.projection_bodies.ScalarCalculus
+import Geometry.ProjectionBodies.ScalarCalculus
 
 namespace OAI
 

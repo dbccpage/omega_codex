@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.LaurentDerivation
+import Algebra.AffineCancellation.LaurentDerivation
 
 namespace OAI
 

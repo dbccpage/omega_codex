@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.HeavyOmegaMoment
-import number_theory.totient_asymptotic.FullOmegaTail
-import number_theory.totient_asymptotic.NormalitySmallParameter
+import NumberTheory.TotientAsymptotic.HeavyOmegaMoment
+import NumberTheory.TotientAsymptotic.FullOmegaTail
+import NumberTheory.TotientAsymptotic.NormalitySmallParameter
 
 namespace OAI
 

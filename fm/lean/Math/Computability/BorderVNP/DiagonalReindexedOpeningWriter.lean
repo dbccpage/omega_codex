@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOpeningNativePlacement
-import computability.border_vnp.PackedNativeDemandCableCast
+import Computability.BorderVNP.DiagonalOpeningNativePlacement
+import Computability.BorderVNP.PackedNativeDemandCableCast
 
 /-! # The original slotted writer at the physical cable width -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FiniteLineCells
+import Analysis.LipschitzHilbert.Fourier.FiniteLineCells
 import Mathlib.Probability.Martingale.Basic
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real

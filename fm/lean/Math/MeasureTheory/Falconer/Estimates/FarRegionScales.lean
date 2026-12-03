@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FarRegionSplit
+import MeasureTheory.Falconer.Estimates.FarRegionSplit
 
 namespace OAI
 

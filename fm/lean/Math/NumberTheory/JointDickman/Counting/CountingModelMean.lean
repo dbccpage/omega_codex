@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.EnergyMeanComparison
-import number_theory.joint_dickman.counting.CountingKernelBound
+import NumberTheory.JointDickman.Counting.EnergyMeanComparison
+import NumberTheory.JointDickman.Counting.CountingKernelBound
 
 namespace OAI
 

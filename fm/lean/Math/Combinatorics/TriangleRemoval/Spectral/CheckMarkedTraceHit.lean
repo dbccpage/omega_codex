@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.CheckMarkedTrace
+import Combinatorics.TriangleRemoval.Spectral.CheckMarkedTrace
 
 namespace OAI
 

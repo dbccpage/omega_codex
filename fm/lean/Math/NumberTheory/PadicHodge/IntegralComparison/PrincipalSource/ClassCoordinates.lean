@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.SupportedCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.IntrinsicCoordinates
-import number_theory.padic_hodge.integral_comparison.supported.SingleScalarCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented.TopClassLift
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.SupportedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.IntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SingleScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.TopClassLift
 
 /-! # Class Coordinates -/
 

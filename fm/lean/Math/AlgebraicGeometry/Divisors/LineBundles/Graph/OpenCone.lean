@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph.OpenSquare
-import algebraic_geometry.divisors.line_bundles.open.SpecialFiberIdentifiedIdeal
-import algebraic_geometry.divisors.line_bundles.graph.Chow
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.Open.SpecialFiberIdentifiedIdeal
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
 
 /-! # Open Cone -/
 

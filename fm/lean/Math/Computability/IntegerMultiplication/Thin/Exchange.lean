@@ -1,4 +1,4 @@
-import computability.integer_multiplication.thin.Rank
+import Computability.IntegerMultiplication.Thin.Rank
 
 namespace OAI
 namespace Computability

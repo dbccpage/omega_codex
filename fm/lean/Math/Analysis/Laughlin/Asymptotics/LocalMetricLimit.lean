@@ -1,4 +1,4 @@
-import analysis.laughlin.exterior.OccupationMetric
+import Analysis.Laughlin.Exterior.OccupationMetric
 
 namespace OAI
 

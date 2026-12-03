@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cusp.ResiduesModThree
+import NumberTheory.DirichletL.Cusp.ResiduesModThree
 
 namespace OAI
 

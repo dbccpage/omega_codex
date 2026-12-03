@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FirstFormMass
-import number_theory.joint_dickman.amplification.AmplificationMultiplier
+import NumberTheory.JointDickman.Amplification.FirstFormMass
+import NumberTheory.JointDickman.Amplification.AmplificationMultiplier
 
 namespace OAI
 

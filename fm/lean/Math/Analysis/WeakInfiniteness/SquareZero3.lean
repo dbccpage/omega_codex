@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.NonunitalSpectralTools
-import analysis.weak_infiniteness.NonunitalSpectralTools2
-import analysis.weak_infiniteness.SquareZero2
+import Analysis.WeakInfiniteness.NonunitalSpectralTools
+import Analysis.WeakInfiniteness.NonunitalSpectralTools2
+import Analysis.WeakInfiniteness.SquareZero2
 
 namespace OAI
 

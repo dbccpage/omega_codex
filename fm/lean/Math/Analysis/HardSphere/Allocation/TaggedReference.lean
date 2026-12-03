@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SiteGroups
+import Analysis.HardSphere.Geometry.SiteGroups
 
 namespace OAI
 

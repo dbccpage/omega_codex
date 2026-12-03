@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.KillingDeterminant
-import number_theory.arithmetic_groups.lattices.KillingBracketLocalRigidity
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.KillingDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.KillingBracketLocalRigidity
 
 /-! # Orbit Minimum -/
 

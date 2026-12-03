@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.DegreeReplacement
+import Computability.MinUncut.PCP.DegreeReplacement
 
 namespace OAI
 

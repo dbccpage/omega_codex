@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.RelationBaseChangeCriterion
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.MultiplicationRange
-import algebraic_geometry.hilbert_scheme.presentations.quotient.TensorUnitMap
+import AlgebraicGeometry.HilbertScheme.Presentations.RelationBaseChangeCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.MultiplicationRange
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.TensorUnitMap
 
 /-! # Ideal Obstruction Base Change -/
 

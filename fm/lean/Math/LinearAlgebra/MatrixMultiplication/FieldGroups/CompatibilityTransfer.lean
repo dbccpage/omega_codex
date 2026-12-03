@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.joint_extraction.PopulationCWNonzero
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWShapePhysicalPermutation
-import linear_algebra.matrix_multiplication.field_groups.StatisticComplement
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PopulationCWNonzero
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWShapePhysicalPermutation
+import LinearAlgebra.MatrixMultiplication.FieldGroups.StatisticComplement
 
 namespace OAI
 

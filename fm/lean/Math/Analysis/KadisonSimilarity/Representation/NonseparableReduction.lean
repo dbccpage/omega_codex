@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.SeparableReducingTest
-import analysis.kadison_similarity.representation.ScalarKaplansky
-import analysis.kadison_similarity.representation.ReducingRepresentationTransfer
+import Analysis.KadisonSimilarity.Representation.SeparableReducingTest
+import Analysis.KadisonSimilarity.Representation.ScalarKaplansky
+import Analysis.KadisonSimilarity.Representation.ReducingRepresentationTransfer
 import Mathlib.Topology.Algebra.StarSubalgebra
 
 namespace OAI

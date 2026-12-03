@@ -1,4 +1,4 @@
-import computability.wl_identification.MachineCells
+import Computability.WLIdentification.MachineCells
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.FiniteBlockHeisenberg
+import RepresentationTheory.Hecke.RadialDilation.FiniteBlockHeisenberg
 
 /-! # Finite Block Intertwiner -/
 

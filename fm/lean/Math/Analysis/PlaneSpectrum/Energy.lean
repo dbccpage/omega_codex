@@ -1,4 +1,4 @@
-import analysis.plane_spectrum.Representations
+import Analysis.PlaneSpectrum.Representations
 
 namespace OAI
 

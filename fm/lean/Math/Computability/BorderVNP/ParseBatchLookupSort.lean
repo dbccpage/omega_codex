@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchLookup
-import computability.border_vnp.ParseBatchSortBounds
+import Computability.BorderVNP.ParseBatchLookup
+import Computability.BorderVNP.ParseBatchSortBounds
 
 /-!
 # Joining the Boolean sort to the simultaneous table-read checks

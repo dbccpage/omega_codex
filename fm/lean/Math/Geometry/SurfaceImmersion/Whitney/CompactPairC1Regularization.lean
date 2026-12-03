@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.FinitePairC1Regularization
+import Geometry.SurfaceImmersion.Whitney.FinitePairC1Regularization
 
 namespace OAI
 

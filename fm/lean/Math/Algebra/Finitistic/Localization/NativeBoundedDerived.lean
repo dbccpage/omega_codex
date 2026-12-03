@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BoundedBimoduleDerived
-import algebra.finitistic.bimodule.BimoduleScalarEvaluation
+import Algebra.Finitistic.Bimodule.BoundedBimoduleDerived
+import Algebra.Finitistic.Bimodule.BimoduleScalarEvaluation
 
 namespace OAI
 noncomputable section

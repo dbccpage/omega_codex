@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tensor.ProductQuotientRing
-import algebraic_geometry.cycle_class.thom.tensor.ProductDomain
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductQuotientRing
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductDomain
 
 /-! # Product Quotient Prime -/
 

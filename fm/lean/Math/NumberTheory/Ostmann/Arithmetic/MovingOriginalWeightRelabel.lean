@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSlotStateRelabel
-import number_theory.ostmann.arithmetic.MovingSupportedWeight
-import number_theory.ostmann.arithmetic.MovingRecursiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSlotStateRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedWeight
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleBankHistogramStep
-import computability.vpvnp.PairSimulationMapScanAcceptance
+import Computability.VPVNP.PairShrinkRoleBankHistogramStep
+import Computability.VPVNP.PairSimulationMapScanAcceptance
 
 /-!
 # Histogram of the physical shrinking bank

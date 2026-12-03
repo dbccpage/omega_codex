@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedPrimeIntervals
-import number_theory.cubic_moment.estimates.LargestPrimeSelection
-import number_theory.cubic_moment.estimates.ShortFactorMoments
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeIntervals
+import NumberTheory.CubicMoment.Estimates.LargestPrimeSelection
+import NumberTheory.CubicMoment.Estimates.ShortFactorMoments
 
 namespace OAI
 

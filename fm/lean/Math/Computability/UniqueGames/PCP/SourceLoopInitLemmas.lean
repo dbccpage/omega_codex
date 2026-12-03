@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.pcp.SourceContextLoad
-import computability.unique_games.reduction.MachineTransfer
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.PCP.SourceContextLoad
+import Computability.UniqueGames.Reduction.MachineTransfer
 
 namespace OAI
 

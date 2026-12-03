@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projective.CodimensionPointClass
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CodimensionPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
 
 /-! # Chow To Projective Chow -/
 

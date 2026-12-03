@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.zero_density.PublishedProgressionInputs
+import NumberTheory.Ostmann.ZeroDensity.PublishedProgressionInputs
 
 namespace OAI
 

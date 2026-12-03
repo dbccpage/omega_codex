@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotOtherEnd
-import computability.vpvnp.SlotSeparation
+import Computability.VPVNP.SlotOtherEnd
+import Computability.VPVNP.SlotSeparation
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-!

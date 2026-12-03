@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleDerivedFunctor
-import algebra.finitistic.rectification.InducedRectification
+import Algebra.Finitistic.Bimodule.BimoduleDerivedFunctor
+import Algebra.Finitistic.Rectification.InducedRectification
 
 namespace OAI
 noncomputable section

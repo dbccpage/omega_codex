@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.BlockDiagonalAlgebra
-import number_theory.prime_packets.ZetaResidues
+import NumberTheory.DukePrimeDegree.Dynamics.BlockDiagonalAlgebra
+import NumberTheory.PrimePackets.ZetaResidues
 import Mathlib.RingTheory.Localization.Module
 import Mathlib.LinearAlgebra.Dimension.Free
 

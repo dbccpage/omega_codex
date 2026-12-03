@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveModelLocalOrder
-import number_theory.pi_exponent.geometry.CurveSectionDegree
-import number_theory.pi_exponent.local_algebra.LocalSectionOrder
-import number_theory.pi_exponent.polynomials.PullbackFrameCoefficient
+import NumberTheory.PiExponent.Geometry.CurveModelLocalOrder
+import NumberTheory.PiExponent.Geometry.CurveSectionDegree
+import NumberTheory.PiExponent.LocalAlgebra.LocalSectionOrder
+import NumberTheory.PiExponent.Polynomials.PullbackFrameCoefficient
 
 namespace OAI
 

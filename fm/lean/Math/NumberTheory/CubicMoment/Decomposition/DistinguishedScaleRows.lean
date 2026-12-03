@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.DistinguishedScalePartition
+import NumberTheory.CubicMoment.Decomposition.DistinguishedScalePartition
 
 namespace OAI
 

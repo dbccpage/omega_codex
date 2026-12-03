@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenHeaders
-import computability.border_vnp.DiagonalCalendarPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarFrozenHeaders
+import Computability.BorderVNP.DiagonalCalendarPreparedPacket
 
 /-! # The signed packet in each actual returning geometry execution -/
 

@@ -1,7 +1,7 @@
-import computability.integer_multiplication.strip.Header
-import computability.integer_multiplication.code.Pace
-import computability.near_square_root.BoundedProduct
-import computability.near_square_root.PhysicalWalshXorSweep
+import Computability.IntegerMultiplication.Strip.Header
+import Computability.IntegerMultiplication.Code.Pace
+import Computability.NearSquareRoot.BoundedProduct
+import Computability.NearSquareRoot.PhysicalWalshXorSweep
 
 /-! # Preparing the annotated opcode forest from a single header -/
 

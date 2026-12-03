@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.RetainedLiouvilleEdges
+import NumberTheory.TwoPoint.Walks.RetainedLiouvilleEdges
 
 namespace OAI
 

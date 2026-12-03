@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.DetIdAddRank
-import analysis.conductivity.geometry.SplitJacobian
+import Analysis.Conductivity.Variational.DetIdAddRank
+import Analysis.Conductivity.Geometry.SplitJacobian
 
 namespace OAI
 

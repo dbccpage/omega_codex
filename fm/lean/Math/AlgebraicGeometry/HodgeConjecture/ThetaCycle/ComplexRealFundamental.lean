@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RechartLocalClass
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntegralEvaluation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RechartLocalClass
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntegralEvaluation
 
 /-! # Complex Real Fundamental -/
 

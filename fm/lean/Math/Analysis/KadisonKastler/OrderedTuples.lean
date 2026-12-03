@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.IncidenceMatrices
+import Analysis.KadisonKastler.IncidenceMatrices
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Data.List.FinRange
 

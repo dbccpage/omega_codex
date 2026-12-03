@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.KaplanskyStrongSequence
+import Analysis.KadisonSimilarity.Representation.KaplanskyStrongSequence
 
 namespace OAI
 

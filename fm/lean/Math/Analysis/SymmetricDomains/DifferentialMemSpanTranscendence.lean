@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialRelationDependentPartials
+import Analysis.SymmetricDomains.PolynomialRelationDependentPartials
 
 namespace OAI
 

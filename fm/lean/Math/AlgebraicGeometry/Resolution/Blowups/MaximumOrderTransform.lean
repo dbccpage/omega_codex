@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
-import algebraic_geometry.resolution.blowups.DifferentialLocalBound
-import algebraic_geometry.resolution.blowups.etale.ClosedOrder
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.DifferentialLocalBound
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedOrder
 
 /-! # Maximum Order Transform -/
 

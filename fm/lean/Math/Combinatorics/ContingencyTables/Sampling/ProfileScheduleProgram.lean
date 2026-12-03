@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.OriginalProfileProgram
-import combinatorics.contingency_tables.sampling.ProfileRetryProgram
-import combinatorics.contingency_tables.dense.DenseTrialProgram
-import combinatorics.contingency_tables.sampling.FirstPaperBinaryParameters
+import Combinatorics.ContingencyTables.Sampling.OriginalProfileProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileRetryProgram
+import Combinatorics.ContingencyTables.Dense.DenseTrialProgram
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBinaryParameters
 
 namespace OAI
 

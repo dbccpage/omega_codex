@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.DependentShellBudget
-import combinatorics.progressions.estimates.ObservedUnitTruncation
-import combinatorics.progressions.linear.KernelCoreComparison
-import combinatorics.progressions.linear.ProductEmbeddingANOVA
+import Combinatorics.Progressions.Dynamics.DependentShellBudget
+import Combinatorics.Progressions.Estimates.ObservedUnitTruncation
+import Combinatorics.Progressions.Linear.KernelCoreComparison
+import Combinatorics.Progressions.Linear.ProductEmbeddingANOVA
 
 namespace OAI
 

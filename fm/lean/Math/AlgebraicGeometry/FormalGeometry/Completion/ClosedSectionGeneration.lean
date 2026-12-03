@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.GlobalSectionGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionGeneration
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Closed Section Generation -/

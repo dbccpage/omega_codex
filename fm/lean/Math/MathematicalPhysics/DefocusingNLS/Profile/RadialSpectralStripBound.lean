@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedEscapeExclusion
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedEscapeExclusion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CoordinateQueries
-import computability.vpvnp.MacaulayRelations
-import computability.vpvnp.FiniteSlice
+import Computability.VPVNP.CoordinateQueries
+import Computability.VPVNP.MacaulayRelations
+import Computability.VPVNP.FiniteSlice
 
 /-!
 # Coordinates from the augmented Macaulay matrix

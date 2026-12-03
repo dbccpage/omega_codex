@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayPELAtPrime
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayPELOtherPrime
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.PadicExt
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayPELAtPrime
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayPELOtherPrime
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.PadicExt
 
 /-! # Away PEL Matrix -/
 

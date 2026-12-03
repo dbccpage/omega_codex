@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionJointHeader
-import computability.border_vnp.DiagonalNativeSequence
+import Computability.BorderVNP.TransmissionJointHeader
+import Computability.BorderVNP.DiagonalNativeSequence
 
 /-! # Recovering the unique common header from the native startup copies -/
 

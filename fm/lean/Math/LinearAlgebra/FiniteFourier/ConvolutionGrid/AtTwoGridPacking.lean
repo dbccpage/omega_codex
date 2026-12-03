@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
-import linear_algebra.finite_fourier.ConvolutionGather
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.ConvolutionGather
 import Mathlib.Algebra.MonoidAlgebra.Module
 import Mathlib.Data.ZMod.QuotientRing
 

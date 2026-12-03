@@ -1,7 +1,7 @@
-import hierarchy.DescentResetWireTags
-import hierarchy.DescentOrderedResetRows
-import hierarchy.DescentReentryGroupStage
-import hierarchy.DescentOrdinaryEdgeTape
+import Hierarchy.DescentResetWireTags
+import Hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentReentryGroupStage
+import Hierarchy.DescentOrdinaryEdgeTape
 
 namespace OAI
 /-! # Reset tape orders of the real reentered world and its ordinary cable units -/

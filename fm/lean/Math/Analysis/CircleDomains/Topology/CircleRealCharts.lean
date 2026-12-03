@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.OneDimensionalOpenImage
+import Analysis.CircleDomains.Topology.OneDimensionalOpenImage
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Topology.OpenPartialHomeomorph.Composition
 

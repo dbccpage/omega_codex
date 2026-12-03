@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.GNSRepresentations
+import Analysis.TracialSplitting.GNSRepresentations
 
 namespace OAI
 

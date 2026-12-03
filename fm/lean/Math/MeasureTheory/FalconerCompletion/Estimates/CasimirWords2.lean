@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.SmoothFinsetProduct2
+import MeasureTheory.FalconerCompletion.Graphs.SmoothFinsetProduct2
 
 namespace OAI
 

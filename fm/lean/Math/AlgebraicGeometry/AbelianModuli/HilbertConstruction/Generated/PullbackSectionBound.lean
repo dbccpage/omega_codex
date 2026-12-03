@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
 import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-! # Pullback Section Bound -/

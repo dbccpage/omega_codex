@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.RandomEvaluation
+import Probability.FreeIsing.Martingales.RandomEvaluation
 
 namespace OAI
 

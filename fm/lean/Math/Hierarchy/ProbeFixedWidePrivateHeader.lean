@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSignedBoot
-import hierarchy.ProtocolRAMChargedMasterLocal
-import hierarchy.TaggedWireHeaderLocal
-import hierarchy.TaggedWireFixedAdmission
+import Hierarchy.ProbeFixedWideSignedBoot
+import Hierarchy.ProtocolRAMChargedMasterLocal
+import Hierarchy.TaggedWireHeaderLocal
+import Hierarchy.TaggedWireFixedAdmission
 
 namespace OAI
 /-! # The actual charged wide input carries exactly the independent chronological selector tape -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProductFiber
-import algebraic_geometry.quotients.finite_descent.ProductCech
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductFiber
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductCech
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
 
 /-! # Geometric Product -/
 

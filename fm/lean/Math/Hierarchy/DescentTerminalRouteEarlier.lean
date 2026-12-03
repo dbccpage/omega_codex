@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteSources
-import hierarchy.DescentTerminalScalarLiterals
+import Hierarchy.DescentTerminalRouteSources
+import Hierarchy.DescentTerminalScalarLiterals
 
 namespace OAI
 /-! # Every attained route input precedes the shared source shelf -/

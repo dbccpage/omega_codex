@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.Model
-import algebraic_geometry.seshadri.geometry.SmoothAffineRefinement
-import algebraic_geometry.seshadri.configurations.SmoothRationalPoints
-import algebraic_geometry.seshadri.geometry.EtalePointChart
+import AlgebraicGeometry.Seshadri.Model
+import AlgebraicGeometry.Seshadri.Geometry.SmoothAffineRefinement
+import AlgebraicGeometry.Seshadri.Configurations.SmoothRationalPoints
+import AlgebraicGeometry.Seshadri.Geometry.EtalePointChart
 
 namespace OAI
 

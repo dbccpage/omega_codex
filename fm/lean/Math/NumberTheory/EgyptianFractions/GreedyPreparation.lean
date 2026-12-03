@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.GreedyStep
+import NumberTheory.EgyptianFractions.GreedyStep
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import analysis.fourier.radial.ODE
-import analysis.fourier.radial.Tail
+import Analysis.Fourier.Radial.ODE
+import Analysis.Fourier.Radial.Tail
 
 /-! Nonzero outgoing and incoming oscillations for the inverse-square
 perturbed oscillator, including a quantitative remainder for both the

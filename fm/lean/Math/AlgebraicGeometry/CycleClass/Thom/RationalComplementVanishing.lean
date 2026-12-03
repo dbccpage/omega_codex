@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.RationalRegularNormal
-import algebraic_geometry.divisor_class.chern.SupportedDivisorSum
+import AlgebraicGeometry.CycleClass.Thom.RationalRegularNormal
+import AlgebraicGeometry.DivisorClass.Chern.SupportedDivisorSum
 
 /-! # Rational Complement Vanishing -/
 

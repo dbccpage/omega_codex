@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveCoprimePoissonLatticeBounds
-import number_theory.ostmann.QuadraticSieveDualReindex
+import NumberTheory.Ostmann.QuadraticSieveCoprimePoissonLatticeBounds
+import NumberTheory.Ostmann.QuadraticSieveDualReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.FourierPairing
+import MeasureTheory.Falconer.Fourier.FourierPairing
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.packing.Projection
+import LinearAlgebra.MatrixExponent.Packing.Projection
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Algebra.Order.Floor.Semiring
-import linear_algebra.matrix_exponent.packing.Occupancy
-import linear_algebra.matrix_exponent.packing.Reservations
-import linear_algebra.matrix_exponent.packing.Suffix
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Reservations
+import LinearAlgebra.MatrixExponent.Packing.Suffix
 
 /-!
 # Terminal loads at a good base

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SmoothAnnularWeights
-import analysis.riesz_rectifiability.kernel.CappedRieszKernel
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularWeights
+import Analysis.RieszRectifiability.Kernel.CappedRieszKernel
 
 namespace OAI
 

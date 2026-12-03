@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticStreamWord
-import computability.vpvnp.SliceArithmeticLoop
+import Computability.VPVNP.SliceArithmeticStreamWord
+import Computability.VPVNP.SliceArithmeticLoop
 
 /-!
 # Preparing the digit and accumulator streams for Horner multiplication

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerBoxCoordinateEquiv
+import Combinatorics.Progressions.Lattices.IntegerBoxCoordinateEquiv
 
 namespace OAI
 

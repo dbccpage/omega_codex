@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SeparatedSymbolPairing
-import analysis.lipschitz_hilbert.packets.UnitPacketSelector
+import Analysis.LipschitzHilbert.Fourier.SeparatedSymbolPairing
+import Analysis.LipschitzHilbert.Packets.UnitPacketSelector
 
 namespace OAI
 

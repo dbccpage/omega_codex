@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.hom_complex.FullCochainProducts
-import algebra.auslander_reiten.ext.NatComparisonExt
-import algebra.auslander_reiten.stable.SourceStableCoordinates
+import Algebra.AuslanderReiten.HomComplex.FullCochainProducts
+import Algebra.AuslanderReiten.Ext.NatComparisonExt
+import Algebra.AuslanderReiten.Stable.SourceStableCoordinates
 
 namespace OAI
 

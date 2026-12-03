@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.RawRotation
+import Combinatorics.KMedian.Machines.RawRotation
 
 namespace OAI
 

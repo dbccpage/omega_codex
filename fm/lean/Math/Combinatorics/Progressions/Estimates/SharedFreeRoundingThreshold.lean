@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SharedRefinementBudget
-import combinatorics.progressions.linear.RealFourBalancedDual
+import Combinatorics.Progressions.Dynamics.SharedRefinementBudget
+import Combinatorics.Progressions.Linear.RealFourBalancedDual
 
 namespace OAI
 

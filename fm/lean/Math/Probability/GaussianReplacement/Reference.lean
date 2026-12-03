@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Tilt
+import Probability.GaussianReplacement.Tilt
 
 namespace OAI
 

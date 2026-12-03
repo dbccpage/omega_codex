@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedNamedPortSave
-import computability.border_vnp.PackedInheritedWorkReceipt
-import computability.border_vnp.DiagonalExternalSewFields
+import Computability.BorderVNP.PackedNamedPortSave
+import Computability.BorderVNP.PackedInheritedWorkReceipt
+import Computability.BorderVNP.DiagonalExternalSewFields
 
 /-! # Occupied cable selectors of the actual named successor
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.OperationsMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.OperationsMap
 
 /-! # Associativity Map -/
 

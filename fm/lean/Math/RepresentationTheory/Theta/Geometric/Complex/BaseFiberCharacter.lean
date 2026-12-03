@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.LieSignature
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingLieIndices
+import RepresentationTheory.Theta.Geometric.Reference.LieSignature
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingLieIndices
 
 /-! # Base Fiber Character -/
 

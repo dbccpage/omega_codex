@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.WordExtras
+import Combinatorics.KMedianRecovery.Encoding.WordExtras
 
 namespace OAI
 

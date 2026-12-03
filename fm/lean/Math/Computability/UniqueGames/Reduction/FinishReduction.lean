@@ -1,8 +1,8 @@
-import computability.unique_games.games.ProductSoundness
-import computability.unique_games.machines.MachineProductRuntime
-import computability.unique_games.machines.MachineSubdivisionBodySpecLemmas
-import computability.unique_games.machines.MachineUniformRun
-import computability.unique_games.reduction.ParameterSelection
+import Computability.UniqueGames.Games.ProductSoundness
+import Computability.UniqueGames.Machines.MachineProductRuntime
+import Computability.UniqueGames.Machines.MachineSubdivisionBodySpecLemmas
+import Computability.UniqueGames.Machines.MachineUniformRun
+import Computability.UniqueGames.Reduction.ParameterSelection
 
 namespace OAI
 

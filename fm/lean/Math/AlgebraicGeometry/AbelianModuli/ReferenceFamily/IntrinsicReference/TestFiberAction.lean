@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestFiberIso
-import representation_theory.theta.geometric.family.FieldActions
-import representation_theory.theta.geometric.ConjugatedIntertwining
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestFiberIso
+import RepresentationTheory.Theta.Geometric.Family.FieldActions
+import RepresentationTheory.Theta.Geometric.ConjugatedIntertwining
 
 /-! # Test Fiber Action -/
 

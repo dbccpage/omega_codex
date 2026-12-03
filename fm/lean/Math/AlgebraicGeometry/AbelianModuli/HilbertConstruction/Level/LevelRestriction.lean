@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Scheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionFunctoriality
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Scheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
 
 /-! # Level Restriction -/
 

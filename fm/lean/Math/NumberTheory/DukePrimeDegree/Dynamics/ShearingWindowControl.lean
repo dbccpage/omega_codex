@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ShearingLogTime
-import number_theory.duke_prime_degree.dynamics.ShearingCoefficientBounds
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingLogTime
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCoefficientBounds
 
 namespace OAI
 

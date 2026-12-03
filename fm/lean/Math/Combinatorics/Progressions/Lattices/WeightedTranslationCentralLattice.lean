@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.WeightedTranslationBufferedCentralFrequency
-import combinatorics.progressions.lattices.CentralLatticeQuotientAction
+import Combinatorics.Progressions.Fourier.WeightedTranslationBufferedCentralFrequency
+import Combinatorics.Progressions.Lattices.CentralLatticeQuotientAction
 
 namespace OAI
 

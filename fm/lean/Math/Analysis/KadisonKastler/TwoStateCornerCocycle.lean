@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoStateModularAction
-import analysis.kadison_kastler.MatrixActionCocycle
+import Analysis.KadisonKastler.TwoStateModularAction
+import Analysis.KadisonKastler.MatrixActionCocycle
 
 namespace OAI
 

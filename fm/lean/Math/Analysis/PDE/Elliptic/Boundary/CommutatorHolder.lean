@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.VectorField
-import analysis.normed.function.holder.banach.Operator
-import analysis.normed.function.holder.banach.Linear
+import Analysis.PDE.Elliptic.Boundary.VectorField
+import Analysis.Normed.Function.Holder.Banach.Operator
+import Analysis.Normed.Function.Holder.Banach.Linear
 
 /-! Uniform Hölder bounds for the lower-order commutator. The coefficient
 and solution enter only through their existing C^α first and second jets. -/

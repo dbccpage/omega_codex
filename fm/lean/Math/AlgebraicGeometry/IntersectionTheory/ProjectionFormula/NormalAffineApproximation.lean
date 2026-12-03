@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.PrimeLocalization
-import algebraic_geometry.intersection_theory.projection_formula.affine.Approximation
-import algebraic_geometry.intersection_theory.projection_formula.LocalizationDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PrimeLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.Approximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizationDivisor
 
 /-! # Normal Affine Approximation -/
 

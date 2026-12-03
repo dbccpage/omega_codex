@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.AtlasPhaseCatalog
-import geometry.surface_immersion.geometry.CompactSectionBounds
-import geometry.surface_immersion.geometry.VectorReadPrefixBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseCatalog
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Geometry.VectorReadPrefixBounds
 
 namespace OAI
 

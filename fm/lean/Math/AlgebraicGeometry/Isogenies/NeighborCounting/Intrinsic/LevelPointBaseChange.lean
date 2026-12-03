@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.PointBaseChangeIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointBaseChangeIso
 
 /-! # Level Point Base Change -/
 

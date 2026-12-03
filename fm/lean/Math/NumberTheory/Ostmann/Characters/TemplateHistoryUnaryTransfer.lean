@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateHistoryUnaryNorm
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryNorm
 
 namespace OAI
 

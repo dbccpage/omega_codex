@@ -1,5 +1,5 @@
-import probability.free_ising.energy.EnergyLimit
-import probability.free_ising.martingales.PredictableL2Completion
+import Probability.FreeIsing.Energy.EnergyLimit
+import Probability.FreeIsing.Martingales.PredictableL2Completion
 
 namespace OAI
 

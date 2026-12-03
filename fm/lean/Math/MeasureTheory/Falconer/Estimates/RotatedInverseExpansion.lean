@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.RotatedInverseSymbols
+import MeasureTheory.Falconer.Fourier.RotatedInverseSymbols
 
 namespace OAI
 

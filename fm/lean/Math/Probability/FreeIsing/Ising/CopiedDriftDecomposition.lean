@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CanonicalArtanhIdentification
-import probability.free_ising.ising.CommonStopBounds
+import Probability.FreeIsing.Ising.CanonicalArtanhIdentification
+import Probability.FreeIsing.Ising.CommonStopBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.Model
-import combinatorics.matrix_removal.SamplingAvoidance
+import Combinatorics.MatrixRemoval.Model
+import Combinatorics.MatrixRemoval.SamplingAvoidance
 
 namespace OAI
 

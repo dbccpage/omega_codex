@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.StarEnergyBudget
-import computability.vertex_cover.reduction.AverageCommute
+import Computability.VertexCover.Analysis.StarEnergyBudget
+import Computability.VertexCover.Reduction.AverageCommute
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.WallUnits
+import Combinatorics.Chromatic.Walls.WallUnits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.EtaleRealization
-import algebraic_geometry.seshadri.jets.AnalyticNode
-import algebraic_geometry.seshadri.nodal.QuadraticDiscriminant
+import AlgebraicGeometry.Seshadri.Geometry.EtaleRealization
+import AlgebraicGeometry.Seshadri.Jets.AnalyticNode
+import AlgebraicGeometry.Seshadri.Nodal.QuadraticDiscriminant
 
 namespace OAI
 

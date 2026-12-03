@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientLiftNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.EtaleDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientLiftNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.EtaleDerivation
 
 /-! # Etale Coefficient Lift Equivalence -/
 

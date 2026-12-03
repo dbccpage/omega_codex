@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.lyapunov.Subadditive
-import dynamics.standard_map.lyapunov.Definitions
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Lyapunov.Subadditive
+import Dynamics.StandardMap.Lyapunov.Definitions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactSupportApproximants
-import analysis.riesz_rectifiability.limits.SmoothAnnularCenterLimits
+import Analysis.RieszRectifiability.Limits.CompactSupportApproximants
+import Analysis.RieszRectifiability.Limits.SmoothAnnularCenterLimits
 
 namespace OAI
 

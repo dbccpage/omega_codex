@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PositivePacketSquare
-import analysis.lipschitz_hilbert.estimates.EnvelopeDerivative
+import Analysis.LipschitzHilbert.Packets.PositivePacketSquare
+import Analysis.LipschitzHilbert.Estimates.EnvelopeDerivative
 
 namespace OAI
 

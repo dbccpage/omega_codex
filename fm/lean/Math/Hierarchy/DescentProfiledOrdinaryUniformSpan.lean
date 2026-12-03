@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledUniformCeilingSum
-import hierarchy.DescentProfiledUniformSurvivor
-import hierarchy.DescentProfiledOrdinaryUniformVenue
-import hierarchy.DescentProfiledOrdinaryUniformPrimitive
+import Hierarchy.DescentProfiledUniformCeilingSum
+import Hierarchy.DescentProfiledUniformSurvivor
+import Hierarchy.DescentProfiledOrdinaryUniformVenue
+import Hierarchy.DescentProfiledOrdinaryUniformPrimitive
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed.ProfiledOrdinaryOffer

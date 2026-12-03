@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHolomorphicSingularLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalRobinLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHolomorphicSingularLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalRobinLimit
 
 namespace OAI
 

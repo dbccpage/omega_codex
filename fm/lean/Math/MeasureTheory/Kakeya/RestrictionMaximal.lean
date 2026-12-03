@@ -1,5 +1,5 @@
-import measure_theory.kakeya.DirectionIntegral
-import measure_theory.kakeya.Jensen
+import MeasureTheory.Kakeya.DirectionIntegral
+import MeasureTheory.Kakeya.Jensen
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.ReturningCornerParameters
-import geometry.surface_immersion.geometry.RoundedReturnSeparated
-import geometry.surface_immersion.whitney.SmoothArcChartTransport
+import Geometry.SurfaceImmersion.Whitney.ReturningCornerParameters
+import Geometry.SurfaceImmersion.Geometry.RoundedReturnSeparated
+import Geometry.SurfaceImmersion.Whitney.SmoothArcChartTransport
 
 namespace OAI
 

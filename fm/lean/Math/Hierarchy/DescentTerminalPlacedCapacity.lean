@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalExteriorPacketBill
-import hierarchy.DescentTerminalCalibratedRowArithmetic
-import hierarchy.DescentTerminalPlacedNames
-import hierarchy.DescentTerminalIntegralFrontier
+import Hierarchy.DescentTerminalExteriorPacketBill
+import Hierarchy.DescentTerminalCalibratedRowArithmetic
+import Hierarchy.DescentTerminalPlacedNames
+import Hierarchy.DescentTerminalIntegralFrontier
 
 namespace OAI
 /-! # Public terminal capacities for the actual packed graph budget -/

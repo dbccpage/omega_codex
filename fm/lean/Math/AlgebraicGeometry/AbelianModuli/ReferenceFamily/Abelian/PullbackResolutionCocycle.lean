@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.CoefficientPullback
-import algebraic_geometry.abelian_moduli.reference_family.ExactFunctorExtCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.CoefficientPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ExactFunctorExtCocycle
 
 /-! # Pullback Resolution Cocycle -/
 

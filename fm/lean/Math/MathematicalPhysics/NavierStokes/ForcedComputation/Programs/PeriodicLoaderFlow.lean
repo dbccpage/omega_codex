@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicLoaderGeometry
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderSubprogramFlow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicLoaderGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderSubprogramFlow
 
 namespace OAI
 

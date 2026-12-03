@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.DetectorPlainMomentParameters
-import number_theory.dirichlet_l.moments.DetectorPlainProfileControl
-import number_theory.dirichlet_l.hecke.DetectorDyadicGeometry
+import NumberTheory.DirichletL.Moments.DetectorPlainMomentParameters
+import NumberTheory.DirichletL.Moments.DetectorPlainProfileControl
+import NumberTheory.DirichletL.Hecke.DetectorDyadicGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CommutingNilpotentPolynomials
+import NumberTheory.ArithmeticGroups.Lattices.CommutingNilpotentPolynomials
 
 /-! # Nilpotent Exponential Unipotent -/
 

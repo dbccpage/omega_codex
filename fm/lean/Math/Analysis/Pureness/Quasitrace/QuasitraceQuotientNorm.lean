@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientRealImag
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientRealImag
 import Mathlib.Analysis.Normed.Group.Quotient
 
 namespace OAI

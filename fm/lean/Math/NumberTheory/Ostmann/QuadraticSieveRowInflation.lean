@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveRowInflationAverage
-import number_theory.ostmann.QuadraticSieveRowInflationTarget
+import NumberTheory.Ostmann.QuadraticSieveRowInflationAverage
+import NumberTheory.Ostmann.QuadraticSieveRowInflationTarget
 
 namespace OAI
 

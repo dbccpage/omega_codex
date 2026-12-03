@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CutoffBochnerConvergence
-import geometry.rcd.sobolev.CompactLaplacian
+import Geometry.RCD.Sobolev.CutoffBochnerConvergence
+import Geometry.RCD.Sobolev.CompactLaplacian
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.Asymptotic
-import computability.near_square_root.InterchangeLogSlack
-import computability.near_square_root.PrecisionDigitBounds
-import computability.near_square_root.PrecisionWalshWidth
+import Computability.NearSquareRoot.Asymptotic
+import Computability.NearSquareRoot.InterchangeLogSlack
+import Computability.NearSquareRoot.PrecisionDigitBounds
+import Computability.NearSquareRoot.PrecisionWalshWidth
 
 /-!
 # From the padded-array budget to the input-length exponents

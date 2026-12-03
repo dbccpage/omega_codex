@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.bit_ram.IndexScript
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.BitRAM.IndexScript
 
 /-! Read matrix output from the native even bank into protected logical caller scalars.
 The native memory is preserved exactly. A logical address register supplies the native

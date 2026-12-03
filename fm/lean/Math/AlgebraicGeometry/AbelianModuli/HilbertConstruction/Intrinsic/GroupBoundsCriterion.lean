@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidalPullbackGraphBounds
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentedGroupGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidalPullbackGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentedGroupGraphBounds
 
 /-! # Group Bounds Criterion -/
 

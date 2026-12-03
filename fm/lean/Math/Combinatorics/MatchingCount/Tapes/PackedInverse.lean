@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeEncodingInjective
-import combinatorics.matching_count.tapes.BlockMap
-import combinatorics.matching_count.tapes.Packed
+import Combinatorics.MatchingCount.Tapes.TreeEncodingInjective
+import Combinatorics.MatchingCount.Tapes.BlockMap
+import Combinatorics.MatchingCount.Tapes.Packed
 
 namespace OAI
 

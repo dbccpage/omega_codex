@@ -1,4 +1,4 @@
-import analysis.free_entropy.TensorLaw
+import Analysis.FreeEntropy.TensorLaw
 
 namespace OAI
 

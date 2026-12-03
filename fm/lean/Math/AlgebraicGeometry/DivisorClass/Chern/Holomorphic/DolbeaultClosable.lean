@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.DolbeaultGraph
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DolbeaultGraph
 
 /-! # Dolbeault Closable -/
 

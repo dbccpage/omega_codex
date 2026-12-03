@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.SingleHomologyShift
-import algebraic_geometry.intersection_theory.projection_formula.tensor.TensorSingle
-import algebraic_geometry.intersection_theory.projection_formula.CocycleHomology
-import algebraic_geometry.intersection_theory.projection_formula.tensor.CochainShift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SingleHomologyShift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.TensorSingle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CocycleHomology
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.CochainShift
 
 /-! # Column Homology -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DifferentialStep
-import geometry.rcd.coordinates.DifferentialBounds
+import Geometry.RCD.Coordinates.DifferentialStep
+import Geometry.RCD.Coordinates.DifferentialBounds
 
 namespace OAI
 

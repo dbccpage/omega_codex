@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalIncidentWidth
-import three_flat.diagonal.PhysicalReadHistory
+import ThreeFlat.Diagonal.PhysicalIncidentWidth
+import ThreeFlat.Diagonal.PhysicalReadHistory
 
 namespace OAI
 /-! # Accumulated charge arrays on a selected physical history -/

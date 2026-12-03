@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.quotient.TensorUnitMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.TensorUnitMap
 import Mathlib.RingTheory.Nilpotent.Basic
 
 /-! # Nilpotent Module Detection -/

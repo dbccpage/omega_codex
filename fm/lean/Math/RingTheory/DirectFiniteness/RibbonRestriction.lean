@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.EulerBound
+import RingTheory.DirectFiniteness.EulerBound
 
 namespace OAI
 

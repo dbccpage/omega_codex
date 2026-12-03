@@ -1,4 +1,4 @@
-import computability.type_system.Bounds
+import Computability.TypeSystem.Bounds
 
 namespace OAI
 

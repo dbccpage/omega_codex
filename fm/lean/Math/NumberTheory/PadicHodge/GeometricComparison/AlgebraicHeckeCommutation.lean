@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.AlgebraicHeckeComparisons
-import number_theory.padic_hodge.geometric_comparison.AbelianComparisonNaturality
-import number_theory.padic_hodge.geometric_comparison.HeckeCommutationTransport
-import number_theory.padic_hodge.geometric_comparison.rational.HeckeAction
-import number_theory.padic_hodge.geometric_comparison.rational.ComplexBetti
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicHeckeComparisons
+import NumberTheory.PadicHodge.GeometricComparison.AbelianComparisonNaturality
+import NumberTheory.PadicHodge.GeometricComparison.HeckeCommutationTransport
+import NumberTheory.PadicHodge.GeometricComparison.Rational.HeckeAction
+import NumberTheory.PadicHodge.GeometricComparison.Rational.ComplexBetti
 
 /-! # Algebraic Hecke Commutation -/
 

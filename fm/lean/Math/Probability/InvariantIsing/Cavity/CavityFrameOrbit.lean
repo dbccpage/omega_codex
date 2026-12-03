@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFrameTransitive
-import probability.invariant_ising.haar.MatrixRotation
+import Probability.InvariantIsing.Cavity.CavityFrameTransitive
+import Probability.InvariantIsing.Haar.MatrixRotation
 
 namespace OAI
 

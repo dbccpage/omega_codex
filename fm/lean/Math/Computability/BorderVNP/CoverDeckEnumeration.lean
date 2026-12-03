@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckAddress
-import computability.border_vnp.CoverDeckRouting
+import Computability.BorderVNP.CoverDeckAddress
+import Computability.BorderVNP.CoverDeckRouting
 
 /-!
 # Listing all tile addresses using congruence digits

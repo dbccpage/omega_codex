@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarCurveBound
+import Probability.InvariantIsing.Haar.HaarCurveBound
 
 namespace OAI
 

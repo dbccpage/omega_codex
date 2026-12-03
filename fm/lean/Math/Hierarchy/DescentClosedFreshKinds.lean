@@ -1,5 +1,5 @@
-import hierarchy.DescentMountedGoodNode
-import hierarchy.DescentNumberedFallbackNode
+import Hierarchy.DescentMountedGoodNode
+import Hierarchy.DescentNumberedFallbackNode
 
 namespace OAI
 /-! # Every installed reset gate has its actual rotor or tree ordinal -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FullPrimeMellinEnvelope
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellinEnvelope
 
 namespace OAI
 

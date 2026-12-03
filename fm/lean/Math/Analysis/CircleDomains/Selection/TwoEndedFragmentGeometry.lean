@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FirstExitFragmentGeometry
-import analysis.circle_domains.selection.LastEntryCuts
+import Analysis.CircleDomains.Selection.FirstExitFragmentGeometry
+import Analysis.CircleDomains.Selection.LastEntryCuts
 
 namespace OAI
 

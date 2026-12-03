@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.AffineDiagram
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackOpenCover
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackCartesianMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.AffineDiagram
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackOpenCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackCartesianMap
 
 /-! # Coordinate Projection -/
 

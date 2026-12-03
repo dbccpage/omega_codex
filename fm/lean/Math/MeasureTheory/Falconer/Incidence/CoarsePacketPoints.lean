@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.CoarsePencilWeights
+import MeasureTheory.Falconer.Incidence.CoarsePencilWeights
 
 namespace OAI
 

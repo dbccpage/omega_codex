@@ -1,4 +1,4 @@
-import measure_theory.self_similar.FiniteVariance
+import MeasureTheory.SelfSimilar.FiniteVariance
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StructureBaseChangeValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.AffineCartesianFunctionTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModuleGlobalSectionsIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StructureBaseChangeValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.AffineCartesianFunctionTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModuleGlobalSectionsIsomorphism
 
 /-! # Structure Sheaf Base Change -/
 

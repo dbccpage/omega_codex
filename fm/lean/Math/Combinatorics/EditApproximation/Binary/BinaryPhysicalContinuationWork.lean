@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedActionStorage
-import combinatorics.edit_approximation.binary.BinaryLocalWarmupKernel
+import Combinatorics.EditApproximation.Binary.BinaryPreparedActionStorage
+import Combinatorics.EditApproximation.Binary.BinaryLocalWarmupKernel
 
 namespace OAI
 

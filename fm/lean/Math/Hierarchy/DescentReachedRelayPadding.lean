@@ -1,4 +1,4 @@
-import hierarchy.DescentRelaySocketObserved
+import Hierarchy.DescentRelaySocketObserved
 
 namespace OAI
 /-! No entry in the public relay table after the last original incoming grain. -/

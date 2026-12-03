@@ -1,4 +1,4 @@
-import hierarchy.DescentColonies
+import Hierarchy.DescentColonies
 
 namespace OAI
 /-! # Paying finitely many good physical sites by their distinct base names -/

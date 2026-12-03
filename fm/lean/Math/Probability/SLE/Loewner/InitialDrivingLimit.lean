@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialSlitFuture
-import probability.sle.loewner.SlitForwardEndpoint
+import Probability.SLE.Loewner.InitialSlitFuture
+import Probability.SLE.Loewner.SlitForwardEndpoint
 
 namespace OAI
 

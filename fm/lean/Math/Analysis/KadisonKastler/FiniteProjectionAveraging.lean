@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteTraceMatrix
-import analysis.kadison_kastler.TracialMatrixBracketAverage
-import analysis.kadison_kastler.FiniteInnerTransport
+import Analysis.KadisonKastler.FiniteTraceMatrix
+import Analysis.KadisonKastler.TracialMatrixBracketAverage
+import Analysis.KadisonKastler.FiniteInnerTransport
 
 namespace OAI
 

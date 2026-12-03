@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingListMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingListMatrix
 
 namespace OAI
 

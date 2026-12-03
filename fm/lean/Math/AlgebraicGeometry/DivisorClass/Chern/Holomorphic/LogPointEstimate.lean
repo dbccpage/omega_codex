@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.WeightedBallBound
-import algebraic_geometry.divisor_class.chern.CoordinateBallVolume
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.WeightedBallBound
+import AlgebraicGeometry.DivisorClass.Chern.CoordinateBallVolume
 
 /-! # Log Point Estimate -/
 

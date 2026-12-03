@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PathConvergence
+import Analysis.SeparableQuotients.PathConvergence
 
 namespace OAI
 

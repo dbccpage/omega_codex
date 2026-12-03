@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideDatedRange
+import Hierarchy.TaggedWideDatedRange
 
 namespace OAI
 /-! # Occupancy of a chronological width page after the remaining native phases -/

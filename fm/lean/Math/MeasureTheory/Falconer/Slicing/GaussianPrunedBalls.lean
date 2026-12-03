@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianMapBalls
-import measure_theory.falconer.slicing.SliceCoordinates
+import MeasureTheory.Falconer.Slicing.GaussianMapBalls
+import MeasureTheory.Falconer.Slicing.SliceCoordinates
 
 namespace OAI
 

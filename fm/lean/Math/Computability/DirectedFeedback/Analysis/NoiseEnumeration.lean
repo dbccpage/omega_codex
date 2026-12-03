@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.Explicit
-import computability.directed_feedback.games.FinalParameters
+import Computability.DirectedFeedback.Games.Explicit
+import Computability.DirectedFeedback.Games.FinalParameters
 
 namespace OAI
 

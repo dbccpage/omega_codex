@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.MacroCycle
-import geometry.hyperbolic_groups.CycleDecomposition
+import Geometry.HyperbolicGroups.MacroCycle
+import Geometry.HyperbolicGroups.CycleDecomposition
 
 namespace OAI
 

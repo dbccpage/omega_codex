@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.LinkStarMatrix
-import combinatorics.triangle_removal.process.CompleteEdge
+import Combinatorics.TriangleRemoval.Spectral.LinkStarMatrix
+import Combinatorics.TriangleRemoval.Process.CompleteEdge
 
 namespace OAI
 

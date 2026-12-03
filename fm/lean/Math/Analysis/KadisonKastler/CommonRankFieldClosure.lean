@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonRankSourceModel
-import analysis.kadison_kastler.HilbertSumConjugateClosure
+import Analysis.KadisonKastler.CommonRankSourceModel
+import Analysis.KadisonKastler.HilbertSumConjugateClosure
 
 namespace OAI
 

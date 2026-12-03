@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarWeakLimits
-import analysis.circle_domains.sobolev.WeakPairEnergy
+import Analysis.CircleDomains.Sobolev.ScalarWeakLimits
+import Analysis.CircleDomains.Sobolev.WeakPairEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.C1WeakDivergence
-import analysis.conductivity.sobolev.AxialPairRank
+import Analysis.Conductivity.Flux.C1WeakDivergence
+import Analysis.Conductivity.Sobolev.AxialPairRank
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.FactorizationGeometry
-import analysis.bounded_hochschild.CompletelyBoundedFactorization
+import Analysis.KadisonSimilarity.Derivation.FactorizationGeometry
+import Analysis.BoundedHochschild.CompletelyBoundedFactorization
 
 namespace OAI
 

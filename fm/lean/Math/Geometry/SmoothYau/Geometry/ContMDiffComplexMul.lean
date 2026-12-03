@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.LocalDiffeomorphismDetNeZero
-import geometry.smooth_yau.estimates.CutoffPullbackSobolevBound
-import geometry.smooth_yau.smoothness.ConstantComplexProductJetBound
+import Geometry.SmoothYau.DifferentialEq.LocalDiffeomorphismDetNeZero
+import Geometry.SmoothYau.Estimates.CutoffPullbackSobolevBound
+import Geometry.SmoothYau.Smoothness.ConstantComplexProductJetBound
 
 namespace OAI
 

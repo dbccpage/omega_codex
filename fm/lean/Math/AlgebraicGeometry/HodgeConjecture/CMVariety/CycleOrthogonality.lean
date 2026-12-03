@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.ProjectivePairing
-import algebraic_geometry.hodge_conjecture.cm_variety.Decomposition
-import algebraic_geometry.hodge_conjecture.cm_variety.CupPurity
+import AlgebraicGeometry.HodgeConjecture.CMVariety.ProjectivePairing
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Decomposition
+import AlgebraicGeometry.HodgeConjecture.CMVariety.CupPurity
 
 /-! # Cycle Orthogonality -/
 

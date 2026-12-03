@@ -1,6 +1,6 @@
-import probability.matroid_prophet.CommonBudget
-import probability.matroid_prophet.reverse.Paths
-import probability.matroid_prophet.LayerRank
+import Probability.MatroidProphet.CommonBudget
+import Probability.MatroidProphet.Reverse.Paths
+import Probability.MatroidProphet.LayerRank
 
 namespace OAI
 

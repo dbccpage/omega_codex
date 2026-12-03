@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.WeakOperatorIntegral
+import Analysis.KadisonSimilarity.Representation.WeakOperatorIntegral
 
 namespace OAI
 

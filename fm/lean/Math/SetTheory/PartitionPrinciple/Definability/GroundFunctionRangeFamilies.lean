@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundTemplateHeightRanges
-import set_theory.partition_principle.geometry.TaggedGrowthLayerRanks
-import set_theory.partition_principle.transfinite.NonzeroLimitOrdinalCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundTemplateHeightRanges
+import SetTheory.PartitionPrinciple.Geometry.TaggedGrowthLayerRanks
+import SetTheory.PartitionPrinciple.Transfinite.NonzeroLimitOrdinalCodes
 
 namespace OAI
 

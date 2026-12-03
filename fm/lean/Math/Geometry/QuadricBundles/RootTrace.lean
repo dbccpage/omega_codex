@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Removability
+import Geometry.QuadricBundles.Removability
 
 namespace OAI
 

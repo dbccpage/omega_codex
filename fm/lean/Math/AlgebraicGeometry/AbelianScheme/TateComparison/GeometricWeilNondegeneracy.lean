@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteResidueNondegeneracy
-import algebraic_geometry.abelian_scheme.tate_comparison.PELWeilResidues
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
-import algebraic_geometry.abelian_scheme.tate_comparison.Etale
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Unit
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteResidueNondegeneracy
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELWeilResidues
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.Etale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Unit
 
 /-! # Geometric Weil Nondegeneracy -/
 

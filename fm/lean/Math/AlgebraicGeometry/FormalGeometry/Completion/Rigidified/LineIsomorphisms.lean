@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.frame.AxisRigidity
-import algebraic_geometry.quotients.finite_descent.LineRigidificationAt
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.AxisRigidity
+import AlgebraicGeometry.Quotients.FiniteDescent.LineRigidificationAt
 
 /-! # Line Isomorphisms -/
 

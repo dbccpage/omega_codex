@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.FiniteTraceCover
-import analysis.bounded_hochschild.FiniteCentralDecomposition
+import Analysis.BoundedHochschild.FiniteTraceCover
+import Analysis.BoundedHochschild.FiniteCentralDecomposition
 
 namespace OAI
 

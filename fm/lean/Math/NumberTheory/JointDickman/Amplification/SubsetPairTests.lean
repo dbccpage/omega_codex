@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SubsetPrimeModel
-import number_theory.joint_dickman.amplification.LatentRowSquareMass
+import NumberTheory.JointDickman.Arithmetic.SubsetPrimeModel
+import NumberTheory.JointDickman.Amplification.LatentRowSquareMass
 
 namespace OAI
 

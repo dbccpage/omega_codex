@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.assembly.AssemblyProfiles
-import geometry.isometric_immersion.metrics.AffineTensorNeighborhood
-import geometry.isometric_immersion.assembly.DisjointTensorAssembly
+import Geometry.IsometricImmersion.Assembly.AssemblyProfiles
+import Geometry.IsometricImmersion.Metrics.AffineTensorNeighborhood
+import Geometry.IsometricImmersion.Assembly.DisjointTensorAssembly
 
 namespace OAI
 

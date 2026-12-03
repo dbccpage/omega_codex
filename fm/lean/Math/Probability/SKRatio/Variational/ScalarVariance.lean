@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarCoherent
-import probability.sk_ratio.variational.ScalarTemperature
+import Probability.SKRatio.Variational.ScalarCoherent
+import Probability.SKRatio.Variational.ScalarTemperature
 
 namespace OAI
 

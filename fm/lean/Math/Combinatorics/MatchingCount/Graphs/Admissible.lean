@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.EnlargementRun
-import combinatorics.matching_count.sampling.PairStep
+import Combinatorics.MatchingCount.Graphs.EnlargementRun
+import Combinatorics.MatchingCount.Sampling.PairStep
 
 namespace OAI
 

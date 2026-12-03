@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.RegularSelfAdjointCombination
+import NumberTheory.ArithmeticGroups.Lattices.RegularSelfAdjointCombination
 
 /-! # Simultaneous Orthonormal Eigenbasis -/
 

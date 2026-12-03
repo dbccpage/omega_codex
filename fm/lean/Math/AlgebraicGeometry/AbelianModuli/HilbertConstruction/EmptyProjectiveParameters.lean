@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.Representation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.Representation
 
 /-! # Empty Projective Parameters -/
 

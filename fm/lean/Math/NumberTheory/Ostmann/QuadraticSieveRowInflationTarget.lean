@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveRowInflationDilation
-import number_theory.ostmann.QuadraticSieveRowInflationPrimes
+import NumberTheory.Ostmann.QuadraticSieveRowInflationDilation
+import NumberTheory.Ostmann.QuadraticSieveRowInflationPrimes
 
 namespace OAI
 

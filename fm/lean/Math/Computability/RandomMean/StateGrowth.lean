@@ -1,4 +1,4 @@
-import computability.random_mean.Growth
+import Computability.RandomMean.Growth
 
 namespace OAI
 

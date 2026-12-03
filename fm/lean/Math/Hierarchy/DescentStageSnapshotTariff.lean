@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorSnapshotPrice
-import hierarchy.DescentTerminalStageCohort
+import Hierarchy.DescentExteriorSnapshotPrice
+import Hierarchy.DescentTerminalStageCohort
 
 namespace OAI
 namespace Hierarchy.DescentSixParty

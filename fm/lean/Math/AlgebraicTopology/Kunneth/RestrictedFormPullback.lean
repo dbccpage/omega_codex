@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.RestrictedForms
-import analysis.differential_forms.manifold.Vectors
+import AlgebraicTopology.Kunneth.RestrictedForms
+import Analysis.DifferentialForms.Manifold.Vectors
 
 /-! # Restricted Form Pullback -/
 

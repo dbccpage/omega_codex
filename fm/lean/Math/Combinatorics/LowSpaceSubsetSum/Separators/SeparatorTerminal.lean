@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorTraversal
-import combinatorics.low_space_subset_sum.streams.SortedFind
-import combinatorics.low_space_subset_sum.streams.CountedSort
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorTraversal
+import Combinatorics.LowSpaceSubsetSum.Streams.SortedFind
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedSort
 
 namespace OAI
 

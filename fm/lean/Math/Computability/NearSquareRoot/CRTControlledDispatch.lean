@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBatches
-import computability.integer_multiplication.code.FoldLeft
+import Computability.NearSquareRoot.CRTControlledBatches
+import Computability.IntegerMultiplication.Code.FoldLeft
 
 /-! # Executing a variable list of physical passes
 

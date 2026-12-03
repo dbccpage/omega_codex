@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.profile.Equations
-import mathematical_physics.transonic.shooting.SourceFamilyJets
+import MathematicalPhysics.Transonic.Profile.Equations
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyJets
 
 namespace OAI
 

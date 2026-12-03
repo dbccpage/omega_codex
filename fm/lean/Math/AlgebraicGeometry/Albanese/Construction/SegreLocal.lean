@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.ProjectiveCover
-import algebraic_geometry.albanese.construction.SegreCompatibility
+import AlgebraicGeometry.Albanese.Construction.ProjectiveCover
+import AlgebraicGeometry.Albanese.Construction.SegreCompatibility
 
 /-! # Segre Local -/
 

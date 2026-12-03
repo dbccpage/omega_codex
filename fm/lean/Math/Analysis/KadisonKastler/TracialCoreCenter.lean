@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TrivialCoreCenter
-import analysis.kadison_kastler.TracialModularResolution
-import analysis.kadison_kastler.KMSUniqueness
-import analysis.kadison_kastler.HilbertConjugation
+import Analysis.KadisonKastler.TrivialCoreCenter
+import Analysis.KadisonKastler.TracialModularResolution
+import Analysis.KadisonKastler.KMSUniqueness
+import Analysis.KadisonKastler.HilbertConjugation
 
 namespace OAI
 

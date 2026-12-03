@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WeightedWordComparison
-import number_theory.two_point.bounds.PrimeDegreeTail
+import NumberTheory.TwoPoint.Walks.WeightedWordComparison
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeTail
 
 namespace OAI
 

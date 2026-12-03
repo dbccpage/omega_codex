@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.Round
-import combinatorics.progressions.estimates.QuantitativeNoninjectivity
-import combinatorics.progressions.polynomial.AffinePolynomialLiftData
-import combinatorics.progressions.polynomial.AllocatedPolynomialQuarter
+import Combinatorics.Progressions.Estimates.QuantitativeNoninjectivity
+import Combinatorics.Progressions.Polynomial.AffinePolynomialLiftData
+import Combinatorics.Progressions.Polynomial.AllocatedPolynomialQuarter
 
 namespace OAI
 

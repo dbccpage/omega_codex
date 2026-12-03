@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.LabelBuffers
-import optimization.linear_programming.geometry.PivotPrefixMemory
-import optimization.linear_programming.geometry.PostPivotLayout
+import Optimization.LinearProgramming.Geometry.LabelBuffers
+import Optimization.LinearProgramming.Geometry.PivotPrefixMemory
+import Optimization.LinearProgramming.Geometry.PostPivotLayout
 
 /-! Relocatable labels feed both stages of the executable geometric oracle. -/
 namespace OAI

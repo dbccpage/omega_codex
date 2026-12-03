@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshSwapPrefix
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefix
 
 /-! # Applying a padded three-slot command inside a real Walsh lane
 

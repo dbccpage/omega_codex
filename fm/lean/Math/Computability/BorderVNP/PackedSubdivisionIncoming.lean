@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionOriginal
-import computability.border_vnp.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.PackedSubdivisionOriginal
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
 
 /-! # Physical incidence bounds at retained sites after subdivision
 

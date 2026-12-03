@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.ScreenBox
-import analysis.coulomb_radii.thomas_fermi.PatchGeometry
-import analysis.coulomb_radii.field_analysis.ScaledOscillation
+import Analysis.CoulombRadii.Packets.ScreenBox
+import Analysis.CoulombRadii.ThomasFermi.PatchGeometry
+import Analysis.CoulombRadii.FieldAnalysis.ScaledOscillation
 
 namespace OAI
 

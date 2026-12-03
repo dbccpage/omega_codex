@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.SectionRayTransition
-import combinatorics.chromatic.walls.FiniteWallCrossing
+import Combinatorics.Chromatic.Walls.SectionRayTransition
+import Combinatorics.Chromatic.Walls.FiniteWallCrossing
 
 namespace OAI
 

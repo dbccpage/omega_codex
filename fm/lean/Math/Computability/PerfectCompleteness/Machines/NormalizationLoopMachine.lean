@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.NormalizationLemmas
-import computability.perfect_completeness.machines.NormalizationEmitMachine
-import computability.perfect_completeness.machines.NormalizationReadMachine
-import computability.unique_games.machines.MachineDrain
+import Computability.PerfectCompleteness.Foundations.NormalizationLemmas
+import Computability.PerfectCompleteness.Machines.NormalizationEmitMachine
+import Computability.PerfectCompleteness.Machines.NormalizationReadMachine
+import Computability.UniqueGames.Machines.MachineDrain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.expanders.SpectralCut
+import Computability.BinPacking.Expanders.SpectralCut
 
 namespace OAI
 

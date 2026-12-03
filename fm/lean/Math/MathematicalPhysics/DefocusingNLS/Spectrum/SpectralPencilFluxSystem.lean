@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxSmoothness
 
 namespace OAI
 

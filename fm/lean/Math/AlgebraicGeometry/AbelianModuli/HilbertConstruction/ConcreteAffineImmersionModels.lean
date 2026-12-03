@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DescendedTensorMapComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.AffineImmersionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatTensorHomDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DescendedTensorMapComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.AffineImmersionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatTensorHomDescent
 
 /-! # Concrete Affine Immersion Models -/
 

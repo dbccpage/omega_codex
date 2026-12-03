@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorFrozen
-import probability.invariant_ising.pressure.RandomCoefficientIBP
+import Probability.InvariantIsing.Arrays.NSpinTensorFrozen
+import Probability.InvariantIsing.Pressure.RandomCoefficientIBP
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QContainingRectangle
-import geometry.isometric_immersion.coordinates.BoundedPatchSlabGeometry
+import Geometry.IsometricImmersion.Darboux.QContainingRectangle
+import Geometry.IsometricImmersion.Coordinates.BoundedPatchSlabGeometry
 
 namespace OAI
 

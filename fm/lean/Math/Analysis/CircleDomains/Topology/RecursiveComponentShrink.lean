@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.NextComponentShrink
+import Analysis.CircleDomains.Topology.NextComponentShrink
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.RelativeDualAbsoluteExtension
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
-import algebraic_topology.local_homology.NormalProjectionCoclass
+import AlgebraicGeometry.ComplexMultiplication.RelativeDualAbsoluteExtension
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
+import AlgebraicTopology.LocalHomology.NormalProjectionCoclass
 
 /-! # Normal Coclass Comparison -/
 

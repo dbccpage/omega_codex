@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Cup
-import number_theory.padic_hodge.integral_comparison.cech.PairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Cup
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PairingNaturality
 
 /-! # Morphism Cup -/
 

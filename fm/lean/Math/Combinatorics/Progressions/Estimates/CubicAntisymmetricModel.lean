@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeRetainedTargetCubeIntervals
-import combinatorics.progressions.lattices.IntegerIntervalCyclicAverage
-import combinatorics.progressions.polynomial.DenseRowPhaseAlignment
+import Combinatorics.Progressions.Estimates.NativeRetainedTargetCubeIntervals
+import Combinatorics.Progressions.Lattices.IntegerIntervalCyclicAverage
+import Combinatorics.Progressions.Polynomial.DenseRowPhaseAlignment
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import measure_theory.falconer.recursion.ParentConeSource
-import measure_theory.falconer.recursion.ParentBinFamily
-import measure_theory.falconer.graphs.GraphParentDiameter
-import measure_theory.falconer.estimates.ParallelCandidateCount
+import MeasureTheory.Falconer.Recursion.ParentConeSource
+import MeasureTheory.Falconer.Recursion.ParentBinFamily
+import MeasureTheory.Falconer.Graphs.GraphParentDiameter
+import MeasureTheory.Falconer.Estimates.ParallelCandidateCount
 
 namespace OAI
 

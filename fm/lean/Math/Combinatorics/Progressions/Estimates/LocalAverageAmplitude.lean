@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ComplexFiniteMeans
-import combinatorics.progressions.geometry.FiniteSupportTranslation
+import Combinatorics.Progressions.Estimates.ComplexFiniteMeans
+import Combinatorics.Progressions.Geometry.FiniteSupportTranslation
 
 namespace OAI
 

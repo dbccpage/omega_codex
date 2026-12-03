@@ -1,6 +1,6 @@
-import computability.unique_games.foundations.PinskerLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.Model
+import Computability.UniqueGames.Foundations.PinskerLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Model
 
 namespace OAI
 

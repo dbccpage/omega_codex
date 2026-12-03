@@ -1,4 +1,4 @@
-import geometry.arnold.MidpointGeometry
+import Geometry.Arnold.MidpointGeometry
 
 namespace OAI
 

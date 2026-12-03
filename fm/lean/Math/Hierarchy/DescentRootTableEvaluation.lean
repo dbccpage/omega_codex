@@ -1,5 +1,5 @@
-import hierarchy.DescentInstalledRootMenu
-import hierarchy.DescentGatheredLookupWords
+import Hierarchy.DescentInstalledRootMenu
+import Hierarchy.DescentGatheredLookupWords
 
 namespace OAI
 /-! # A physical root menu reads its packed data from the preceding shared memory -/

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.InnerPhases
+import Optimization.LinearProgramming.Compression.InnerPhases
 
 /-! One finite bit program implements generator commitment, the hit fast path, request
 rounding and the graph/grid branch. The only asks are signed rows for the shared cache. -/

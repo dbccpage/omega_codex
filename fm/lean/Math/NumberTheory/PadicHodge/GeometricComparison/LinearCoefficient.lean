@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AcyclicCoefficient
-import algebraic_geometry.comparison.betti.acyclic.LinearHomDerived
+import NumberTheory.PadicHodge.GeometricComparison.AcyclicCoefficient
+import AlgebraicGeometry.Comparison.Betti.Acyclic.LinearHomDerived
 
 /-! # Linear Coefficient -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.interpolation.FiniteStatePressureCurve
-import probability.sk_barriers.hierarchy.WeightedHierarchyProbability
-import probability.sk_barriers.hierarchy.WeightedTerminalMean
+import Probability.SKBarriers.Interpolation.FiniteStatePressureCurve
+import Probability.SKBarriers.Hierarchy.WeightedHierarchyProbability
+import Probability.SKBarriers.Hierarchy.WeightedTerminalMean
 
 namespace OAI
 

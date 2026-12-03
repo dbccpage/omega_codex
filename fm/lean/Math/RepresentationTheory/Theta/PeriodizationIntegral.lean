@@ -1,4 +1,4 @@
-import representation_theory.theta.RealFourier
+import RepresentationTheory.Theta.RealFourier
 
 /-! # Periodization Integral -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.ItoIsometry
+import Probability.SLE.ItoIsometry
 
 namespace OAI
 

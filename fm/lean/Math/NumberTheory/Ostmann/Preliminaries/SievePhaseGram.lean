@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SieveGeometricKernel
-import number_theory.ostmann.preliminaries.CosecantHilbertBound
+import NumberTheory.Ostmann.Preliminaries.SieveGeometricKernel
+import NumberTheory.Ostmann.Preliminaries.CosecantHilbertBound
 
 namespace OAI
 

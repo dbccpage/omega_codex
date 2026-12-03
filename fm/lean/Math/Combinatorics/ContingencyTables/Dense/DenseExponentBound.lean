@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.DyadicAcceptance
+import Combinatorics.ContingencyTables.Transport.DyadicAcceptance
 
 namespace OAI
 

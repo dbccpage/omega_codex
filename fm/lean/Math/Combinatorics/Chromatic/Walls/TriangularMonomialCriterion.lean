@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.LaurentPositiveDomination
+import Combinatorics.Chromatic.Walls.LaurentPositiveDomination
 
 namespace OAI
 

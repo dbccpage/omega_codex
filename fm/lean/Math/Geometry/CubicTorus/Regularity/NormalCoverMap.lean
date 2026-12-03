@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.compactness.GraphMollifier
+import Geometry.CubicTorus.Compactness.GraphMollifier
 
 namespace OAI
 

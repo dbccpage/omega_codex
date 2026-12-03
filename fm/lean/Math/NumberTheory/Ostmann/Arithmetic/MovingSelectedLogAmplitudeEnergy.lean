@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSelectedTemplateLogFullEnergy
-import number_theory.ostmann.arithmetic.MovingAmplitudeSymmetrizedNorm
-import number_theory.ostmann.arithmetic.MovingRestoredTierSeparation
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedTemplateLogFullEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeSymmetrizedNorm
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredTierSeparation
 
 namespace OAI
 

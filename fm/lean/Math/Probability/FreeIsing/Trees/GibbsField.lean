@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.FiniteGibbsField
-import probability.free_ising.estimates.FiniteMarginals
-import probability.free_ising.trees.IncidentEdges
+import Probability.FreeIsing.Estimates.FiniteGibbsField
+import Probability.FreeIsing.Estimates.FiniteMarginals
+import Probability.FreeIsing.Trees.IncidentEdges
 
 namespace OAI
 

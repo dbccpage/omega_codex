@@ -1,4 +1,4 @@
-import hierarchy.TaggedPruning
+import Hierarchy.TaggedPruning
 
 namespace OAI
 /-! # Physical terminal routings at a fixed tagged parent format -/

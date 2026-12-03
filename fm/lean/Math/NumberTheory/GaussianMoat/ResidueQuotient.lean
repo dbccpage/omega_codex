@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.FiniteEntropy
+import NumberTheory.GaussianMoat.FiniteEntropy
 
 namespace OAI
 

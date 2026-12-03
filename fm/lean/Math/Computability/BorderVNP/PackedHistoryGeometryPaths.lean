@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryPinGeometry
-import computability.border_vnp.DiagonalNativeValue
+import Computability.BorderVNP.PackedHistoryPinGeometry
+import Computability.BorderVNP.DiagonalNativeValue
 
 /-! # Chronological returns of the real pin and profile prefix
 

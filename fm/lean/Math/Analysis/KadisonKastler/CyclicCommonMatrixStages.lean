@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonCyclicSubalgebra
-import analysis.kadison_kastler.NormalMatrixImage
+import Analysis.KadisonKastler.CommonCyclicSubalgebra
+import Analysis.KadisonKastler.NormalMatrixImage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayPairEntries
-import computability.vpvnp.RankQueryGramReadSpace
+import Computability.VPVNP.MacaulayPairEntries
+import Computability.VPVNP.RankQueryGramReadSpace
 
 /-! # Dynamic inputs to the powered target row
 

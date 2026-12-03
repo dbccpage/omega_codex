@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeAssembly
-import analysis.lipschitz_hilbert.trees.SourceMaskMotion
-import analysis.lipschitz_hilbert.trees.HierarchyNormalization
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeAssembly
+import Analysis.LipschitzHilbert.Trees.SourceMaskMotion
+import Analysis.LipschitzHilbert.Trees.HierarchyNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerCutoffIdentity
+import Geometry.RCD.Sobolev.BochnerCutoffIdentity
 
 namespace OAI
 

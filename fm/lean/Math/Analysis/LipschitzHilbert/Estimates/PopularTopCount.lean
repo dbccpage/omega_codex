@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.TopDilationPacking
-import analysis.lipschitz_hilbert.estimates.RestrictedTopWeakTwo
+import Analysis.LipschitzHilbert.Geometry.TopDilationPacking
+import Analysis.LipschitzHilbert.Estimates.RestrictedTopWeakTwo
 
 namespace OAI
 

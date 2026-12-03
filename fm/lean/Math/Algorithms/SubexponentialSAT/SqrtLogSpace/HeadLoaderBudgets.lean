@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoader
-import algorithms.subexponential_sat.sqrt_log.NodeTimeColumns
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoader
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimeColumns
 
 /-! Fixed polynomial bounds for the actual head loader from its retained
 source words. Column time is derived from the native integer-entry program;

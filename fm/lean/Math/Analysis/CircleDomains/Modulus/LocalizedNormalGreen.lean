@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.LocalizedJordanIntegral
-import analysis.circle_domains.modulus.NormalBoxImage
-import analysis.circle_domains.modulus.NormalStripImageGreen
+import Analysis.CircleDomains.Sobolev.LocalizedJordanIntegral
+import Analysis.CircleDomains.Modulus.NormalBoxImage
+import Analysis.CircleDomains.Modulus.NormalStripImageGreen
 
 namespace OAI
 

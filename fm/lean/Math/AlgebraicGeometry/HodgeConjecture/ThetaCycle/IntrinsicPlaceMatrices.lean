@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.MomentumCoordinates
+import RepresentationTheory.Theta.Adelic.MomentumCoordinates
 
 /-! # Intrinsic Place Matrices -/
 

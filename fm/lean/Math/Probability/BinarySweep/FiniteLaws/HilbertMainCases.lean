@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.analytic.OneAxisBase
-import probability.binary_sweep.conditional.ConditionalAverage
-import probability.binary_sweep.grid_bounds.GroupedLogBounds
+import Probability.BinarySweep.Analytic.OneAxisBase
+import Probability.BinarySweep.Conditional.ConditionalAverage
+import Probability.BinarySweep.GridBounds.GroupedLogBounds
 
 namespace OAI
 

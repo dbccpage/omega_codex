@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMEndpointSort
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentTerminalOrder
+import Hierarchy.ProtocolRAMEndpointSort
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentTerminalOrder
 import Mathlib.Data.Nat.Log
 
 namespace OAI

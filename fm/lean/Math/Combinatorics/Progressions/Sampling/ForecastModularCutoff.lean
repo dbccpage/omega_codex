@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RationalForecastResidueMass
+import Combinatorics.Progressions.Lattices.RationalForecastResidueMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.TupleBarProduct
-import group_theory.polycyclic_recognition.algebra.ListTupleUpdate
-import group_theory.polycyclic_recognition.finiteness.HomologyBoundary
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarProduct
+import GroupTheory.PolycyclicRecognition.Algebra.ListTupleUpdate
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyBoundary
 
 namespace OAI
 

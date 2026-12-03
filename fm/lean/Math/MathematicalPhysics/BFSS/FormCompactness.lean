@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.FormClosure
+import MathematicalPhysics.BFSS.FormClosure
 
 namespace OAI
 

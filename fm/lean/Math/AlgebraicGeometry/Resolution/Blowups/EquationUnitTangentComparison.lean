@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.TangentComparison
-import algebraic_geometry.resolution.blowups.etale.CoordinateCopy
-import algebraic_geometry.resolution.blowups.etale.TransverseDirection
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TangentComparison
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateCopy
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseDirection
 
 /-! # Equation Unit Tangent Comparison -/
 

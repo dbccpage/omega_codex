@@ -1,5 +1,5 @@
-import analysis.mass_action.LayerSequence
-import analysis.mass_action.FixedMinimumEstimates
+import Analysis.MassAction.LayerSequence
+import Analysis.MassAction.FixedMinimumEstimates
 
 namespace OAI
 

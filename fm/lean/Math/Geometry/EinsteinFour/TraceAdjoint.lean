@@ -1,4 +1,4 @@
-import geometry.einstein_four.TraceHessian
+import Geometry.EinsteinFour.TraceHessian
 
 namespace OAI
 

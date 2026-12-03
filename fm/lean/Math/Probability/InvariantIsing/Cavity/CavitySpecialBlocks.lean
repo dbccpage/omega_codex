@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySpectralStack
+import Probability.InvariantIsing.Cavity.CavitySpectralStack
 
 namespace OAI
 

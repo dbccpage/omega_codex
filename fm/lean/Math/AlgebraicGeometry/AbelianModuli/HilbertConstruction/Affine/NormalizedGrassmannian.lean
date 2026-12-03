@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ParameterScheme
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Quotients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ParameterScheme
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Quotients
 
 /-! # Normalized Grassmannian -/
 

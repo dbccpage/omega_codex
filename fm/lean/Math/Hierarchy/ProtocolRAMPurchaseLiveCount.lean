@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStoredPurchaseCount
-import hierarchy.ProbeLiveSlots
-import hierarchy.ProtocolRAMPurchaseMarketDensity
-import hierarchy.ProbePurchasedOccurrence
+import Hierarchy.ProtocolRAMStoredPurchaseCount
+import Hierarchy.ProbeLiveSlots
+import Hierarchy.ProtocolRAMPurchaseMarketDensity
+import Hierarchy.ProbePurchasedOccurrence
 
 namespace OAI
 /-! # Counting retained typed chains in the native purchase decision table -/

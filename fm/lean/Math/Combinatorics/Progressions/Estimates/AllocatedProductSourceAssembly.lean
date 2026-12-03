@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedProductBoxAffine
+import Combinatorics.Progressions.Lattices.AllocatedProductBoxAffine
 
 namespace OAI
 

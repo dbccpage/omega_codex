@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.InjectiveOpenSectionsCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.TwoOpenSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CochainProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InjectiveOpenSectionsCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.TwoOpenSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CochainProducts
 
 /-! # Injective Two Open Complex -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.harmonic.FamilySocleFiniteTermination
-import topology.artin_groups.harmonic.IsolatedIterationData
-import topology.artin_groups.harmonic.IntegerUpward
-import topology.artin_groups.harmonic.BottomWordNil
-import topology.artin_groups.realizations.WeightedCounts
+import Topology.ArtinGroups.Harmonic.FamilySocleFiniteTermination
+import Topology.ArtinGroups.Harmonic.IsolatedIterationData
+import Topology.ArtinGroups.Harmonic.IntegerUpward
+import Topology.ArtinGroups.Harmonic.BottomWordNil
+import Topology.ArtinGroups.Realizations.WeightedCounts
 
 namespace OAI
 

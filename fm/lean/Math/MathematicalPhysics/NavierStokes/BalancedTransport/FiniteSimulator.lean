@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.MachineRecursion
+import MathematicalPhysics.NavierStokes.BalancedTransport.MachineRecursion
 
 namespace OAI
 

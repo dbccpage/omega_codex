@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathPolynomialBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathPolynomialBound
 
 namespace OAI
 

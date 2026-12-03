@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NumericTruth
-import computability.degree_rigidity.syntax.VariableCertificateBounds
+import Computability.DegreeRigidity.OrdinalCodes.NumericTruth
+import Computability.DegreeRigidity.Syntax.VariableCertificateBounds
 
 namespace OAI
 

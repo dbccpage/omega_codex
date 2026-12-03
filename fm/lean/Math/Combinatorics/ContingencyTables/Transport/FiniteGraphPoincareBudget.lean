@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteRepairVariance
+import Combinatorics.ContingencyTables.Transport.FiniteRepairVariance
 
 namespace OAI
 

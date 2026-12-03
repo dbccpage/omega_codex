@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.SourceSignedAngularGeometry
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
-import analysis.lipschitz_hilbert.geometry.SourceScalePacking
-import analysis.lipschitz_hilbert.packets.SourcePacketScaleCount
+import Analysis.LipschitzHilbert.Phase.SourceSignedAngularGeometry
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Geometry.SourceScalePacking
+import Analysis.LipschitzHilbert.Packets.SourcePacketScaleCount
 
 namespace OAI
 

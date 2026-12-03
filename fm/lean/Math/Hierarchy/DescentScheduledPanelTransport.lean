@@ -1,4 +1,4 @@
-import hierarchy.DescentScheduledArchivePanels
+import Hierarchy.DescentScheduledArchivePanels
 
 namespace OAI
 /-! # Operand panels on the original board selected by the calendar -/

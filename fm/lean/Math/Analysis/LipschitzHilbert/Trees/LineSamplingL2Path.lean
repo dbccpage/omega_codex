@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingStrongDerivative
+import Analysis.LipschitzHilbert.Fourier.LineSamplingStrongDerivative
 
 namespace OAI
 

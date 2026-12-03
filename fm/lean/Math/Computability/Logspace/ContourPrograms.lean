@@ -1,4 +1,4 @@
-import computability.logspace.AllocationPrograms
+import Computability.Logspace.AllocationPrograms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplatePhaseProducts
-import number_theory.ostmann.characters.TemplatePhaseTransportCore
+import NumberTheory.Ostmann.Characters.TemplatePhaseProducts
+import NumberTheory.Ostmann.Characters.TemplatePhaseTransportCore
 
 namespace OAI
 

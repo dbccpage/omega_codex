@@ -1,6 +1,6 @@
-import computability.vpvnp.ContractionValue
-import computability.vpvnp.StarEmbedding
-import computability.vpvnp.TensorRestrictionSpectrum
+import Computability.VPVNP.ContractionValue
+import Computability.VPVNP.StarEmbedding
+import Computability.VPVNP.TensorRestrictionSpectrum
 
 /-!
 # Center contractions on restriction classes

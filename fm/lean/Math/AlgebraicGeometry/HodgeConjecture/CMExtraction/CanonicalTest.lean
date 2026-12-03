@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PreprimeCalibration
-import algebraic_geometry.hodge_conjecture.cm_extraction.GoodPrimeTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayFixed
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaTestNonzero
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PreprimeCalibration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GoodPrimeTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayFixed
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaTestNonzero
 
 /-! # Canonical Test -/
 

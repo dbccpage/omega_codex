@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.TierSchedule
-import combinatorics.uniform_k_server.ActualRoster
-import combinatorics.uniform_k_server.PiFresh
+import Combinatorics.UniformKServer.TierSchedule
+import Combinatorics.UniformKServer.ActualRoster
+import Combinatorics.UniformKServer.PiFresh
 
 namespace OAI
 

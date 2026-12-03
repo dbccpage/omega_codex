@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteCancellation
+import Analysis.Commutator.FiniteCancellation
 
 namespace OAI
 

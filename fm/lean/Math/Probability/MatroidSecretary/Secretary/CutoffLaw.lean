@@ -1,6 +1,6 @@
-import probability.matroid_secretary.secretary.Coupling
-import probability.matroid_secretary.secretary.MaskLaw
-import probability.matroid_secretary.secretary.BinomialMixture
+import Probability.MatroidSecretary.Secretary.Coupling
+import Probability.MatroidSecretary.Secretary.MaskLaw
+import Probability.MatroidSecretary.Secretary.BinomialMixture
 
 namespace OAI
 

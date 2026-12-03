@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundBinaryRowSets
-import set_theory.partition_principle.definability.SmallFunctionActionFormulas
+import SetTheory.PartitionPrinciple.Definability.GroundBinaryRowSets
+import SetTheory.PartitionPrinciple.Definability.SmallFunctionActionFormulas
 
 namespace OAI
 

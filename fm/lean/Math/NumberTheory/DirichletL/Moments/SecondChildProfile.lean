@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstChildProfile
-import number_theory.dirichlet_l.moments.SecondScaled
+import NumberTheory.DirichletL.Moments.FirstChildProfile
+import NumberTheory.DirichletL.Moments.SecondScaled
 
 namespace OAI
 

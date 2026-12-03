@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteLogAmplitudeSum
+import Analysis.LipschitzHilbert.Estimates.FiniteLogAmplitudeSum
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

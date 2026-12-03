@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomReportSources
-import computability.border_vnp.PackedGridWitnessUse
+import Computability.BorderVNP.PackedBottomReportSources
+import Computability.BorderVNP.PackedGridWitnessUse
 
 /-! # Counting the true weighted source inventory after routing and cell partition
 

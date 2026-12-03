@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
 
 /-! # Represented Group Iso Reflection -/
 

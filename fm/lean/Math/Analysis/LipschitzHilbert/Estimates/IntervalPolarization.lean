@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PlanarPacketDifferentiation
-import analysis.lipschitz_hilbert.packets.PacketPolarization
+import Analysis.LipschitzHilbert.Packets.PlanarPacketDifferentiation
+import Analysis.LipschitzHilbert.Packets.PacketPolarization
 
 namespace OAI
 

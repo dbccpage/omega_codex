@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantFrequencyCount
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantFrequencyCount
 
 namespace OAI
 

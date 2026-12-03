@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BalancedBags
+import Combinatorics.ParityLifts.BalancedBags
 
 namespace OAI
 

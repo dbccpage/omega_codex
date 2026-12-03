@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteForwardSeededIndexedProductiveSource
+import Combinatorics.Progressions.Estimates.PreparedFiniteForwardSeededIndexedProductiveSource
 
 namespace OAI
 

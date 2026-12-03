@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedExternalCandidateRetainedSliceLaw
-import combinatorics.progressions.sampling.MarkedExternalKernelProjectionScoreRestoration
+import Combinatorics.Progressions.Probability.AllocatedExternalCandidateRetainedSliceLaw
+import Combinatorics.Progressions.Sampling.MarkedExternalKernelProjectionScoreRestoration
 
 namespace OAI
 

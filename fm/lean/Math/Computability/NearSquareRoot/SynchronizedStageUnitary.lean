@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedBoxLayout
+import Computability.NearSquareRoot.SynchronizedBoxLayout
 
 /-! # Unitarity of every global layer
 

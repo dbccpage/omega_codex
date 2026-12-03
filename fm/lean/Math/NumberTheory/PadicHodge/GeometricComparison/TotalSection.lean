@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.finite.TotalExtensionTransformation
-import number_theory.padic_hodge.geometric_comparison.finite.TotalExtensionComposition
-import number_theory.padic_hodge.geometric_comparison.TotalFinite
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalExtensionTransformation
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalExtensionComposition
+import NumberTheory.PadicHodge.GeometricComparison.TotalFinite
 
 /-! # Total Section -/
 

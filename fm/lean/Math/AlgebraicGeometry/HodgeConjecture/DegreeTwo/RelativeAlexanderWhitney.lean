@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossSupport
-import algebraic_geometry.hodge_conjecture.degree_two.TensorZero
-import algebraic_topology.kunneth.TensorAlexanderWhitney
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.TensorZero
+import AlgebraicTopology.Kunneth.TensorAlexanderWhitney
 
 /-! # Relative Alexander Whitney -/
 

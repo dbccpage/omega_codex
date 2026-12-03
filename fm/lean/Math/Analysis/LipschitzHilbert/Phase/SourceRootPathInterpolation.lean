@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceFinitePhaseInterpolation
-import analysis.lipschitz_hilbert.trees.SourceTreeMomentBudget
+import Analysis.LipschitzHilbert.Phase.SourceFinitePhaseInterpolation
+import Analysis.LipschitzHilbert.Trees.SourceTreeMomentBudget
 
 namespace OAI
 

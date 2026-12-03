@@ -1,4 +1,4 @@
-import probability.sle.stochastic.WienerBridge
+import Probability.SLE.Stochastic.WienerBridge
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

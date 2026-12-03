@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorOrder
-import optimization.linear_programming.compression.MinorLoadInput
+import Optimization.LinearProgramming.Compression.MinorOrder
+import Optimization.LinearProgramming.Compression.MinorLoadInput
 import Mathlib.Data.Finset.Sort
 
 /-! Scalar-resident generator records for the online minor service. Every row preserves its

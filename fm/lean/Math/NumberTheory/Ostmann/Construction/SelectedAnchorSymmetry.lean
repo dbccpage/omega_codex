@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedAnchorMatchingCount
+import NumberTheory.Ostmann.Construction.SelectedAnchorMatchingCount
 
 namespace OAI
 

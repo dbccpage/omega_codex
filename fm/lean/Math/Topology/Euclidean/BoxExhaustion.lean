@@ -1,4 +1,4 @@
-import topology.euclidean.BoxBasis
+import Topology.Euclidean.BoxBasis
 import Mathlib.Data.Finset.Option
 import Mathlib.Data.Finset.Range
 import Mathlib.Data.Finset.Union

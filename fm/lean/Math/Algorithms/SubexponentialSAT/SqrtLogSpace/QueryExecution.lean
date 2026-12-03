@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryAssembler
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleInit
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleSum
-import algorithms.subexponential_sat.sqrt_log_space.PairNativeSetup
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairs
-import algorithms.subexponential_sat.sqrt_log.LeafWeightProgramModel
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryAssembler
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleInit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleSum
+import Algorithms.SubexponentialSAT.SqrtLogSpace.PairNativeSetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairs
+import Algorithms.SubexponentialSAT.SqrtLog.LeafWeightProgramModel
 
 /-! Composition of the concrete streamed query. The traversal resource lemma
 keeps the per-head execution time separate from its prefix storage bound;

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.LowestTerm
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.DualCokernelResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.LowestTerm
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.DualCokernelResidue
 
 /-! # Dual Augmentation -/
 

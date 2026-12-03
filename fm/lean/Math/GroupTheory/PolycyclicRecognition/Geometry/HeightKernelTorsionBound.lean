@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.HeightKernelCoefficientDimension
-import group_theory.polycyclic_recognition.algebra.SmallCoefficientRationalRetract
-import group_theory.polycyclic_recognition.algebra.RationalCompleteIdentity
+import GroupTheory.PolycyclicRecognition.Finiteness.HeightKernelCoefficientDimension
+import GroupTheory.PolycyclicRecognition.Algebra.SmallCoefficientRationalRetract
+import GroupTheory.PolycyclicRecognition.Algebra.RationalCompleteIdentity
 
 namespace OAI
 

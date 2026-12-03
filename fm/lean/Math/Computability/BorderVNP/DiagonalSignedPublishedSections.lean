@@ -1,8 +1,8 @@
-import computability.border_vnp.CellPacketGeometrySignedPublished
-import computability.border_vnp.RoutingISAScheduleClockMergeRangesGeometry
-import computability.border_vnp.PackedHistoryPinGeometry
-import computability.border_vnp.PackedTerminalRetainedReturn
-import computability.border_vnp.DiagonalFrozenSignedOperandRoom
+import Computability.BorderVNP.CellPacketGeometrySignedPublished
+import Computability.BorderVNP.RoutingISAScheduleClockMergeRangesGeometry
+import Computability.BorderVNP.PackedHistoryPinGeometry
+import Computability.BorderVNP.PackedTerminalRetainedReturn
+import Computability.BorderVNP.DiagonalFrozenSignedOperandRoom
 
 /-! # Sizes and absolute source intervals for the emitted history packet -/
 

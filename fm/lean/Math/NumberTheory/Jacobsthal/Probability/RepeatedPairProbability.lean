@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RepeatedPairRow
+import NumberTheory.Jacobsthal.Estimates.RepeatedPairRow
 
 namespace OAI
 

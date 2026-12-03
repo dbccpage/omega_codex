@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ObservableBounds
+import Combinatorics.ContingencyTables.Transport.ObservableBounds
 
 namespace OAI
 

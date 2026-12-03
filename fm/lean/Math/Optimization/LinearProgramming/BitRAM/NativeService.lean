@@ -1,8 +1,8 @@
-import optimization.linear_programming.bit_ram.ServiceRaw
-import optimization.linear_programming.bit_ram.DispatchSource
-import optimization.linear_programming.bit_ram.Ops
-import optimization.linear_programming.bit_ram.PacketWrite
-import optimization.linear_programming.bit_ram.ReceiveReply
+import Optimization.LinearProgramming.BitRAM.ServiceRaw
+import Optimization.LinearProgramming.BitRAM.DispatchSource
+import Optimization.LinearProgramming.BitRAM.Ops
+import Optimization.LinearProgramming.BitRAM.PacketWrite
+import Optimization.LinearProgramming.BitRAM.ReceiveReply
 
 /-! The bitcode can call a native comparison routine with arbitrary relocated RAM
 subprograms. The compiled instructions transfer its query and answer through real cells. -/

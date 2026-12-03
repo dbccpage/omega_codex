@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ManifoldGluing
-import analysis.differential_forms.manifold.OpenDerivative
+import Analysis.DifferentialForms.Manifold.ManifoldGluing
+import Analysis.DifferentialForms.Manifold.OpenDerivative
 import Mathlib.Algebra.Category.ModuleCat.Limits
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 

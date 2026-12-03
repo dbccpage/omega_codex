@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedIssue
-import hierarchy.DescentPriorNodePresenceShape
+import Hierarchy.DescentResetRetainedIssue
+import Hierarchy.DescentPriorNodePresenceShape
 
 namespace OAI
 /-! # Reading the true prior presence mask through the physical reset shuffle -/

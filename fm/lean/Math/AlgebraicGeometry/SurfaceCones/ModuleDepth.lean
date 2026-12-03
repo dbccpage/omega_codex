@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CompletionParameters
+import AlgebraicGeometry.SurfaceCones.CompletionParameters
 
 namespace OAI
 

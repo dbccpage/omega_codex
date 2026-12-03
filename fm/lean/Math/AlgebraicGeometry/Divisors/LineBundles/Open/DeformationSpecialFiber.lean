@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.open.DeformationTo
+import AlgebraicGeometry.Divisors.LineBundles.Open.DeformationTo
 
 /-! # Deformation Special Fiber -/
 

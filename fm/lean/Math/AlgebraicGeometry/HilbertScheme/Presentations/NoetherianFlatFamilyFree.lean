@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ReducedAlgebraFamilyFree
-import algebraic_geometry.hilbert_scheme.presentations.GenericFreenessNilpotentLift
+import AlgebraicGeometry.HilbertScheme.Presentations.ReducedAlgebraFamilyFree
+import AlgebraicGeometry.HilbertScheme.Presentations.GenericFreenessNilpotentLift
 import Mathlib.RingTheory.Noetherian.Nilpotent
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent

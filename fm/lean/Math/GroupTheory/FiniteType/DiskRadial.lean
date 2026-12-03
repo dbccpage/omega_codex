@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.RelativeChains
+import GroupTheory.FiniteType.RelativeChains
 
 namespace OAI
 

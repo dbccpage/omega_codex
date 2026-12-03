@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.stable_finiteness.SimpleAmbient
-import analysis.kaplansky.stable_finiteness.SimpleReduction
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.StableFiniteness.SimpleAmbient
+import Analysis.Kaplansky.StableFiniteness.SimpleReduction
 
 namespace OAI
 

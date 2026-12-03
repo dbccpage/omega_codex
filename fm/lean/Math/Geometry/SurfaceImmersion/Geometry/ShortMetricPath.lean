@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PositiveTensorMetric
+import Geometry.SurfaceImmersion.Geometry.PositiveTensorMetric
 
 namespace OAI
 

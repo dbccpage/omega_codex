@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenLayouts
-import computability.border_vnp.DiagonalNativeSupplementWords
-import computability.border_vnp.CellSparseExteriorNativeBatchArena
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenLayouts
+import Computability.BorderVNP.DiagonalNativeSupplementWords
+import Computability.BorderVNP.CellSparseExteriorNativeBatchArena
 
 /-! # The sparse reader after the native task and supplemental writers
 

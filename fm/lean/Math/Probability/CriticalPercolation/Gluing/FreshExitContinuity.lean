@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.OpenFrontierDivergence
-import probability.critical_percolation.gluing.FreshExitWitness
-import probability.critical_percolation.product_measure.FiniteOpenWitness
+import Probability.CriticalPercolation.Exploration.OpenFrontierDivergence
+import Probability.CriticalPercolation.Gluing.FreshExitWitness
+import Probability.CriticalPercolation.ProductMeasure.FiniteOpenWitness
 
 namespace OAI
 

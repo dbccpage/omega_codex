@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarRelayArgumentHeader
-import hierarchy.DescentRangePage
+import Hierarchy.DescentCalendarRelayArgumentHeader
+import Hierarchy.DescentRangePage
 
 namespace OAI
 /-! # The three recorded range columns for either leg of an old relay -/

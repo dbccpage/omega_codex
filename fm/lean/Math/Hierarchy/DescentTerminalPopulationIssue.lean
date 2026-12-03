@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalNodePopulation
-import hierarchy.DescentTerminalPopulationPage
-import hierarchy.DescentTerminalFrozenCountBank
+import Hierarchy.DescentTerminalNodePopulation
+import Hierarchy.DescentTerminalPopulationPage
+import Hierarchy.DescentTerminalFrozenCountBank
 
 namespace OAI
 /-! # Field three of the actual final scalar archive -/

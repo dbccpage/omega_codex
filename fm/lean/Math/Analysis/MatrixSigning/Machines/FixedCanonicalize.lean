@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryStackMoves
-import analysis.matrix_signing.machines.BinaryTrimMachine
-import analysis.matrix_signing.machines.FixedRun
-import analysis.matrix_signing.encoding.UnsignedPairSerializer
+import Analysis.MatrixSigning.Machines.BinaryStackMoves
+import Analysis.MatrixSigning.Machines.BinaryTrimMachine
+import Analysis.MatrixSigning.Machines.FixedRun
+import Analysis.MatrixSigning.Encoding.UnsignedPairSerializer
 
 namespace OAI
 

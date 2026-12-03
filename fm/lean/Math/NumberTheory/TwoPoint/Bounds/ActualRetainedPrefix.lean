@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.RetainedActiveEdges
-import number_theory.two_point.walks.BlockFormPrefixBound
-import number_theory.two_point.bounds.InitialAverage
+import NumberTheory.TwoPoint.Walks.RetainedActiveEdges
+import NumberTheory.TwoPoint.Walks.BlockFormPrefixBound
+import NumberTheory.TwoPoint.Bounds.InitialAverage
 
 namespace OAI
 

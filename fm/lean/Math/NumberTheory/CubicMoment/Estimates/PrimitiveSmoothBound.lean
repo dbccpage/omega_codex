@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimitiveSmoothMoment
-import number_theory.cubic_moment.estimates.PrimitiveLogLoss
+import NumberTheory.CubicMoment.Estimates.PrimitiveSmoothMoment
+import NumberTheory.CubicMoment.Estimates.PrimitiveLogLoss
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Complex Point Open Cover -/
 

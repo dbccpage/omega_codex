@@ -1,6 +1,6 @@
-import hierarchy.DescentIncomingChunkWork
-import hierarchy.DescentSeedPitchFill
-import hierarchy.DescentDatedSeedWordVolume
+import Hierarchy.DescentIncomingChunkWork
+import Hierarchy.DescentSeedPitchFill
+import Hierarchy.DescentDatedSeedWordVolume
 
 namespace OAI
 /-! # Bit cost at the two genuine first-stage rectangle margins -/

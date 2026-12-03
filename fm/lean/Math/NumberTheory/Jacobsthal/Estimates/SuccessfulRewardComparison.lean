@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.PrimeExponentialTail
+import NumberTheory.Jacobsthal.Sieve.PrimeExponentialTail
 
 namespace OAI
 

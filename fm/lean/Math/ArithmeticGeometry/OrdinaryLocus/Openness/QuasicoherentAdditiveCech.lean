@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AdditiveCech
+import ArithmeticGeometry.OrdinaryLocus.Openness.AdditiveCech
 
 /-! # Quasicoherent Additive Cech -/
 

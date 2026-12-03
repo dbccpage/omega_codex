@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.SquareGluing
-import algebraic_geometry.picard.poincare_bundle.intrinsic.PullbackLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.SquareGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.PullbackLineDescent
 
 /-! # Square Intrinsic Fiber Formula -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FiniteMatrixFreeApproximation
+import Analysis.FreeWords.FiniteMatrixFreeApproximation
 
 namespace OAI
 

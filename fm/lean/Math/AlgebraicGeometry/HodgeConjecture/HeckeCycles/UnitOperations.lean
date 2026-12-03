@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Pivots
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Pivots
 
 /-! # Unit Operations -/
 

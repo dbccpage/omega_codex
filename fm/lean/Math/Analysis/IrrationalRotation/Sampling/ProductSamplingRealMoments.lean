@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.sampling.ProductInfiniteSamplingMoments
-import analysis.irrational_rotation.rotation.CircleRepresentative
-import analysis.irrational_rotation.model.ProductBase
-import analysis.irrational_rotation.sampling.UniformIntervalPhase
+import Analysis.IrrationalRotation.Sampling.ProductInfiniteSamplingMoments
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Model.ProductBase
+import Analysis.IrrationalRotation.Sampling.UniformIntervalPhase
 
 namespace OAI
 

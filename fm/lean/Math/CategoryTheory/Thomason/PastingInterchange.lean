@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.CylinderInterchange
+import CategoryTheory.Thomason.CylinderInterchange
 
 namespace OAI
 

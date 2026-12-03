@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentResetPublicOperandBook
 
 namespace OAI
 /-! # Numerical bounds on rows of the original public operand ticket directory -/

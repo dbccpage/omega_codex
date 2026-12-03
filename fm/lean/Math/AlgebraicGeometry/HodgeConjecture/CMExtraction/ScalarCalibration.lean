@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.FormCovariance
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentCovariance
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NonzeroTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FormCovariance
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentCovariance
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NonzeroTest
 
 /-! # Scalar Calibration -/
 

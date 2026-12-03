@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.TerminalModels
+import AlgebraicGeometry.NumericalDimension.TerminalModels
 
 namespace OAI
 

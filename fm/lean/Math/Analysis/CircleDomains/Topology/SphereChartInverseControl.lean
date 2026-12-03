@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SphereChartLipschitz
+import Analysis.CircleDomains.Sobolev.SphereChartLipschitz
 
 namespace OAI
 

@@ -3,7 +3,7 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.AnalyticMap
+import AlgebraicGeometry.ComplexPoint.AnalyticMap
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Analytic Left Inverse -/

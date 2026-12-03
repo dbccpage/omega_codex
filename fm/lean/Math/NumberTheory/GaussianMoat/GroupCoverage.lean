@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.KernelComposition
+import NumberTheory.GaussianMoat.KernelComposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveChowModification
-import algebraic_geometry.quotients.finite_descent.ProperModification
-import algebraic_geometry.formal_geometry.completion.StructureSheafBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveChowModification
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperModification
+import AlgebraicGeometry.FormalGeometry.Completion.StructureSheafBaseChange
 
 /-! # Chow Modification Functions -/
 

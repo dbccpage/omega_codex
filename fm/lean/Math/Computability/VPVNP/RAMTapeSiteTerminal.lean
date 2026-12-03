@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeBoundary
-import computability.vpvnp.RAMTapeSuccessorDispatch
-import computability.vpvnp.StructuredStackCount
-import computability.vpvnp.StructuredStackTotal
+import Computability.VPVNP.RAMTapeBoundary
+import Computability.VPVNP.RAMTapeSuccessorDispatch
+import Computability.VPVNP.StructuredStackCount
+import Computability.VPVNP.StructuredStackTotal
 
 /-!
 # Terminal predecessor check on the actual sorted site tapes

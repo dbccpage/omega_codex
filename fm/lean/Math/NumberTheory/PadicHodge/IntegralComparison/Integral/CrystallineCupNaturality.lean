@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.integral.CrystallineCup
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittGeometricCupNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.PullbackRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Integral.CrystallineCup
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittGeometricCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.PullbackRestriction
 
 /-! # Crystalline Cup Naturality -/
 

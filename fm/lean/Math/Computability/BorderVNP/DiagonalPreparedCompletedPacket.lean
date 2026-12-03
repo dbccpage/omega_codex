@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootedLeadPacket
-import computability.border_vnp.DiagonalAcceptedGuardedCores
+import Computability.BorderVNP.DiagonalBootedLeadPacket
+import Computability.BorderVNP.DiagonalAcceptedGuardedCores
 
 /-! # The actual accepted route supplies the lead packet of its own completion -/
 

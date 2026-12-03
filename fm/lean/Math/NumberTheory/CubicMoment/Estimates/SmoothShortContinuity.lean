@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortTupleMellin
-import number_theory.cubic_moment.estimates.MellinMomentTransfer
+import NumberTheory.CubicMoment.Estimates.ShortTupleMellin
+import NumberTheory.CubicMoment.Estimates.MellinMomentTransfer
 
 namespace OAI
 

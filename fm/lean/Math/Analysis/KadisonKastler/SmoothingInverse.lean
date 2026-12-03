@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ContinuousPolarPath
+import Analysis.KadisonKastler.ContinuousPolarPath
 
 namespace OAI
 

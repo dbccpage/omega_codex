@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ActualConditionalHierarchy
+import Probability.SKFluctuations.ActualConditionalHierarchy
 
 namespace OAI
 

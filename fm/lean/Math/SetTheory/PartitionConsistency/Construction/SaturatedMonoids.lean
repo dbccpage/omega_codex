@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.construction.CompleteRounds
+import SetTheory.PartitionConsistency.Construction.CompleteRounds
 
 namespace OAI
 

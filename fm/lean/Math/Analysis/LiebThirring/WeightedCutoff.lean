@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.LocalCompactness
+import Analysis.LiebThirring.LocalCompactness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.IsotropicLineDescent
-import algebraic_geometry.picard.poincare_bundle.reference.PairingIndependence
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.IsotropicLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.PairingIndependence
 
 /-! # Isotropic Line Descent -/
 

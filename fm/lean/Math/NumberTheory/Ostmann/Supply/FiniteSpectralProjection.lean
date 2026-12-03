@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PhaseGiantMean
+import NumberTheory.Ostmann.Construction.PhaseGiantMean
 
 namespace OAI
 

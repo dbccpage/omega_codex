@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.AdelicSupport
-import representation_theory.theta.Definitions
-import algebraic_geometry.complex_multiplication.SparseLatticeSums
+import RepresentationTheory.Theta.Kernel.AdelicSupport
+import RepresentationTheory.Theta.Definitions
+import AlgebraicGeometry.ComplexMultiplication.SparseLatticeSums
 
 /-! # Analysis -/
 

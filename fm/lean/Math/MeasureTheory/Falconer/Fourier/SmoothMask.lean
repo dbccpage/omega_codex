@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.QuantitativeCaps
+import MeasureTheory.Falconer.Angular.QuantitativeCaps
 
 namespace OAI
 

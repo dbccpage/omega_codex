@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityActualCovariance
-import probability.invariant_ising.cavity.CavityActualDiagonal
+import Probability.InvariantIsing.Cavity.CavityActualCovariance
+import Probability.InvariantIsing.Cavity.CavityActualDiagonal
 
 namespace OAI
 

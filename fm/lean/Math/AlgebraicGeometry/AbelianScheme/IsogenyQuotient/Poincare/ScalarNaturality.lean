@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarLine
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalFiberIsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalFiberIsoTransport
 
 /-! # Scalar Naturality -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.proper.FlatSections
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FlatSections
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 

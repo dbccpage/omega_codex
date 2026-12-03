@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.Convolution
-import computability.min_uncut.estimates.CoupledAnswer
+import Computability.MinUncut.Estimates.Convolution
+import Computability.MinUncut.Estimates.CoupledAnswer
 
 namespace OAI
 

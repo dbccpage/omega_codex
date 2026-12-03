@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.BoundedDirectedOrders
-import set_theory.partition_principle.forcing.GroundPrincipalSupportZF
-import set_theory.partition_principle.forcing.MeetOrderPosetActions
-import set_theory.partition_principle.forcing.SmallCodedMeetActions
+import SetTheory.PartitionPrinciple.Definability.BoundedDirectedOrders
+import SetTheory.PartitionPrinciple.Forcing.GroundPrincipalSupportZF
+import SetTheory.PartitionPrinciple.Forcing.MeetOrderPosetActions
+import SetTheory.PartitionPrinciple.Forcing.SmallCodedMeetActions
 
 namespace OAI
 

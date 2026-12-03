@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QueryMeanRead
-import combinatorics.edit_approximation.binary.BitQueryKeys
-import combinatorics.edit_approximation.geometry.MemoCodeWork
-import combinatorics.edit_approximation.refinement.PhysicalRandomDataRequest
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryMeanRead
+import Combinatorics.EditApproximation.Binary.BitQueryKeys
+import Combinatorics.EditApproximation.Geometry.MemoCodeWork
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomDataRequest
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

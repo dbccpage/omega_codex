@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpinSplit
-import probability.invariant_ising.magnetic.RestrictedSpinPrior
+import Probability.InvariantIsing.Cavity.CavitySpinSplit
+import Probability.InvariantIsing.Magnetic.RestrictedSpinPrior
 
 namespace OAI
 

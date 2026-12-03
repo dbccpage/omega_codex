@@ -1,8 +1,8 @@
-import geometry.surface_immersion.geometry.SupportedLocalMetricDefect
-import geometry.surface_immersion.atlas.SupportedPhaseMetric
-import geometry.surface_immersion.atlas.NonlinearAtlasAnsatz
-import geometry.surface_immersion.geometry.LocalSingleTensorRestoreBound
-import geometry.surface_immersion.correction.AtlasPrimitivePolynomial
+import Geometry.SurfaceImmersion.Geometry.SupportedLocalMetricDefect
+import Geometry.SurfaceImmersion.Atlas.SupportedPhaseMetric
+import Geometry.SurfaceImmersion.Atlas.NonlinearAtlasAnsatz
+import Geometry.SurfaceImmersion.Geometry.LocalSingleTensorRestoreBound
+import Geometry.SurfaceImmersion.Correction.AtlasPrimitivePolynomial
 
 namespace OAI
 

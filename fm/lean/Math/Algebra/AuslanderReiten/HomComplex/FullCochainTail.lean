@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.resolutions.NatResolutionCochain
-import algebra.auslander_reiten.hom_complex.PositiveFullHomExt
-import algebra.auslander_reiten.resolutions.ResolutionProductCompatibility
+import Algebra.AuslanderReiten.Resolutions.NatResolutionCochain
+import Algebra.AuslanderReiten.HomComplex.PositiveFullHomExt
+import Algebra.AuslanderReiten.Resolutions.ResolutionProductCompatibility
 
 namespace OAI
 

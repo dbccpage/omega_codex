@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalRealCoordinate
-import analysis.circle_domains.sobolev.PlanarDifferentialEnergy
+import Analysis.CircleDomains.Selection.PhysicalRealCoordinate
+import Analysis.CircleDomains.Sobolev.PlanarDifferentialEnergy
 
 namespace OAI
 

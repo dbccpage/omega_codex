@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshRecordFits
-import three_flat.diagonal.CompressorHalfFits
-import three_flat.diagonal.SlotImageViews
+import ThreeFlat.Diagonal.RefreshRecordFits
+import ThreeFlat.Diagonal.CompressorHalfFits
+import ThreeFlat.Diagonal.SlotImageViews
 
 namespace OAI
 /-! # True machine-word reads for all four retained node record tables -/

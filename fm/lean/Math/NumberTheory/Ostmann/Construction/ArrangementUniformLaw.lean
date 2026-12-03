@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ArrangementProductImage
-import number_theory.ostmann.preliminaries.UniformHomAverage
-import number_theory.ostmann.tree.PairedRationalReduction
+import NumberTheory.Ostmann.Construction.ArrangementProductImage
+import NumberTheory.Ostmann.Preliminaries.UniformHomAverage
+import NumberTheory.Ostmann.Tree.PairedRationalReduction
 
 namespace OAI
 

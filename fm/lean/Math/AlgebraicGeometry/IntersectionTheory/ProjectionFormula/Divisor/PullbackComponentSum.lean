@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SourceGraphRestriction
-import algebraic_geometry.intersection_theory.projection_formula.clopen.ComponentMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceGraphRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.ComponentMaps
 
 /-! # Pullback Component Sum -/
 

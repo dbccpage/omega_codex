@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicEnergyCompactness
+import Geometry.RCD.Sobolev.HarmonicEnergyCompactness
 import Mathlib.Analysis.Calculus.FDeriv.Basic
 
 namespace OAI

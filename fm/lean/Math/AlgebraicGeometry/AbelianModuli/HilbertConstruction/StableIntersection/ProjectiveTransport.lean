@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.FrameRelationLeft
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.FrameRelationRight
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.FrameRelationLeft
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.FrameRelationRight
 
 /-! # Projective Transport -/
 

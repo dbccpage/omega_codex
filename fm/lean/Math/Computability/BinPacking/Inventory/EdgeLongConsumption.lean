@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import computability.bin_packing.inventory.InventoryPrefixConservation
-import computability.bin_packing.packing.PackingFeasibility
+import Computability.BinPacking.Inventory.InventoryPrefixConservation
+import Computability.BinPacking.Packing.PackingFeasibility
 
 namespace OAI
 

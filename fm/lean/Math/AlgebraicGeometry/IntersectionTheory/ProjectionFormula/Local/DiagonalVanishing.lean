@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.DiagonalSupport
-import algebraic_geometry.intersection_theory.projection_formula.PointSupportLocalization
-import algebraic_geometry.intersection_theory.projection_formula.etale.DiagonalModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DiagonalSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PointSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.DiagonalModule
 
 /-! # Diagonal Vanishing -/
 

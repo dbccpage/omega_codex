@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.Statement
-import algebra.auslander_reiten.complete.CompleteResolutionAllProjectives
-import algebra.auslander_reiten.base_change.MainScalarExtension
+import Algebra.AuslanderReiten.Statement
+import Algebra.AuslanderReiten.Complete.CompleteResolutionAllProjectives
+import Algebra.AuslanderReiten.BaseChange.MainScalarExtension
 
 namespace OAI
 

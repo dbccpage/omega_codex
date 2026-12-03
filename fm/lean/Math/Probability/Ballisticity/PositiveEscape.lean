@@ -1,4 +1,4 @@
-import probability.ballisticity.RowBridge
+import Probability.Ballisticity.RowBridge
 
 namespace OAI
 

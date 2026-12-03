@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.DyadicRadialSummability
+import Geometry.RCD.Harmonic.DyadicRadialSummability
 
 namespace OAI
 

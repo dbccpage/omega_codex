@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ConditionRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ImmersionFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ConditionRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ImmersionFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterLoci
 
 /-! # Condition Intersections -/
 

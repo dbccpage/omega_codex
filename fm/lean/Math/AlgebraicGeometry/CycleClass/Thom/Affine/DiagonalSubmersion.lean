@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.affine.DiagonalEvaluation
-import algebraic_geometry.cycle_class.thom.AnalyticProductMaps
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorph
-import algebraic_geometry.cycle_class.thom.affine.ProductIs
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalEvaluation
+import AlgebraicGeometry.CycleClass.Thom.AnalyticProductMaps
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorph
+import AlgebraicGeometry.CycleClass.Thom.Affine.ProductIs
 
 /-! # Diagonal Submersion -/
 

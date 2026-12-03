@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.EndpointFlow
+import MathematicalPhysics.NavierStokes.ShearFlows.EndpointFlow
 
 namespace OAI
 

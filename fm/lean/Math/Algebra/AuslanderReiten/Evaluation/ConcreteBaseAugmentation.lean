@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.ConcreteEvaluatedBase
-import algebra.auslander_reiten.evaluation.EvaluatedBaseShift
-import algebra.auslander_reiten.tensor.ExternalTensorAugmentation
+import Algebra.AuslanderReiten.Evaluation.ConcreteEvaluatedBase
+import Algebra.AuslanderReiten.Evaluation.EvaluatedBaseShift
+import Algebra.AuslanderReiten.Tensor.ExternalTensorAugmentation
 
 namespace OAI
 

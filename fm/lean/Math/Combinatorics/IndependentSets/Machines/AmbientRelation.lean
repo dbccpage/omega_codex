@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineLookupCore
-import combinatorics.independent_sets.pcp.Emitter
-import combinatorics.independent_sets.pcp.Ambient
-import combinatorics.independent_sets.machines.FinalCNFMachine
+import Combinatorics.IndependentSets.Machines.MachineLookupCore
+import Combinatorics.IndependentSets.PCP.Emitter
+import Combinatorics.IndependentSets.PCP.Ambient
+import Combinatorics.IndependentSets.Machines.FinalCNFMachine
 
 namespace OAI
 

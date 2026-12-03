@@ -1,10 +1,10 @@
-import combinatorics.graph_threshold.Basic
-import combinatorics.graph_threshold.FiniteProbability
-import combinatorics.graph_threshold.ProbabilityTreeFacts
-import combinatorics.graph_threshold.TreeReductionData
-import combinatorics.graph_threshold.OutsideChangeOfMeasure
-import combinatorics.graph_threshold.LocalFailure
-import combinatorics.graph_threshold.CapacityIteration
+import Combinatorics.GraphThreshold.Basic
+import Combinatorics.GraphThreshold.FiniteProbability
+import Combinatorics.GraphThreshold.ProbabilityTreeFacts
+import Combinatorics.GraphThreshold.TreeReductionData
+import Combinatorics.GraphThreshold.OutsideChangeOfMeasure
+import Combinatorics.GraphThreshold.LocalFailure
+import Combinatorics.GraphThreshold.CapacityIteration
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Tactic
 

@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.beams.FullDefinitions
-import geometry.cylinder_covering.convexity.RegularCounterexamples
-import geometry.cylinder_covering.simplex.ProjectionIdentity
+import Geometry.CylinderCovering.Beams.FullDefinitions
+import Geometry.CylinderCovering.Convexity.RegularCounterexamples
+import Geometry.CylinderCovering.Simplex.ProjectionIdentity
 
 namespace OAI
 

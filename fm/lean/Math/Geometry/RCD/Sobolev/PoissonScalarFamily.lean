@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalPoissonGradientMeasure
-import geometry.rcd.sobolev.BochnerTestForm
+import Geometry.RCD.Sobolev.LocalPoissonGradientMeasure
+import Geometry.RCD.Sobolev.BochnerTestForm
 
 namespace OAI
 

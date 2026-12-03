@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramFrequency
-import number_theory.dirichlet_l.detector.LowGramPoisson
+import NumberTheory.DirichletL.Detector.GramFrequency
+import NumberTheory.DirichletL.Detector.LowGramPoisson
 
 namespace OAI
 

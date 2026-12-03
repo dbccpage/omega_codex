@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.SobolevCheegerEnergyTop
+import Geometry.WeakHessian.Sobolev.SobolevCheegerEnergyTop
 
 namespace OAI
 

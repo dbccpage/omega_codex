@@ -1,5 +1,5 @@
-import hierarchy.DescentNetworkReindex
-import hierarchy.DescentBitDescription
+import Hierarchy.DescentNetworkReindex
+import Hierarchy.DescentBitDescription
 
 namespace OAI
 /-! # Pure old-wire and old-port readdressing, down to each operand bit -/

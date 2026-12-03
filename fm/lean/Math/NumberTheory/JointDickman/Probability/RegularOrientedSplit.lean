@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.OrientedSplitBound
-import number_theory.joint_dickman.probability.HighCoinExponent
-import number_theory.joint_dickman.amplification.DyadicChangeScales
+import NumberTheory.JointDickman.Probability.OrientedSplitBound
+import NumberTheory.JointDickman.Probability.HighCoinExponent
+import NumberTheory.JointDickman.Amplification.DyadicChangeScales
 
 namespace OAI
 

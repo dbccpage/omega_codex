@@ -1,5 +1,5 @@
-import geometry.nikodym.chart.Maximal
-import geometry.nikodym.chart.Sandwich
+import Geometry.Nikodym.Chart.Maximal
+import Geometry.Nikodym.Chart.Sandwich
 
 open OAI.Analysis.Fourier.Wave
 

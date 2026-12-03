@@ -1,4 +1,4 @@
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.WireSpectrum
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Finset.CastCard
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorCorrect
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorLoad
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumNative
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedFrames
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorLoadBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorLoad
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorLoadBounds
 
 /-! The concrete one-head visitor composes its actual loader, paid key setup,
 restricted head rescan and tuple multiplication. Exponential work is kept

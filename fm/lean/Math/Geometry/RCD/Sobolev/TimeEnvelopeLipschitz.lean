@@ -1,4 +1,4 @@
-import geometry.rcd.heat.TimeLowerEnvelope
+import Geometry.RCD.Heat.TimeLowerEnvelope
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

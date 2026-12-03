@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.principal.PrimeLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.PrimeLocalization
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Algebra.MvPolynomial.Eval
 

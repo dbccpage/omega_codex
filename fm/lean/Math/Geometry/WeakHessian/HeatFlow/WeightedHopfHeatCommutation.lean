@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.DriftLipschitzContraction
-import geometry.weak_hessian.heat_flow.WeightedHeatCostAction
-import geometry.weak_hessian.local_bounds.BoundedLawDualPointwise
+import Geometry.WeakHessian.Transport.DriftLipschitzContraction
+import Geometry.WeakHessian.HeatFlow.WeightedHeatCostAction
+import Geometry.WeakHessian.LocalBounds.BoundedLawDualPointwise
 
 namespace OAI
 

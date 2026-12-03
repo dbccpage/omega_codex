@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramCubeLowerLayers
-import number_theory.cubic_moment.theta.CubicThetaGramPrimeSplit
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeLowerLayers
+import NumberTheory.CubicMoment.Theta.CubicThetaGramPrimeSplit
 
 namespace OAI
 

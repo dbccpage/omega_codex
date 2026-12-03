@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.SingletonEncodedSupport
-import number_theory.two_point.bounds.EncodedPaddingWitness
-import number_theory.two_point.bounds.ForcedSingletonDifference
+import NumberTheory.TwoPoint.Bounds.SingletonEncodedSupport
+import NumberTheory.TwoPoint.Bounds.EncodedPaddingWitness
+import NumberTheory.TwoPoint.Bounds.ForcedSingletonDifference
 
 namespace OAI
 

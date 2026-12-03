@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridPacking
-import linear_algebra.finite_fourier.JetOpenAssemblyTransforms
-import linear_algebra.finite_fourier.JetOpenAssemblyMatrix
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridPacking
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyTransforms
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyMatrix
 
 /-! # From multiplication on CRT grid coefficients to an open convolution
 

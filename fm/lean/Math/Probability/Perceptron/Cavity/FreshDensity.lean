@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.FreshMomentLimit
-import probability.perceptron.variational.FixedCount
+import Probability.Perceptron.Cavity.FreshMomentLimit
+import Probability.Perceptron.Variational.FixedCount
 
 namespace OAI
 

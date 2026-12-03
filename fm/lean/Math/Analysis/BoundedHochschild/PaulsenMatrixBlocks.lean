@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.PaulsenSystem
-import analysis.bounded_hochschild.FlipMatrixNesting
+import Analysis.BoundedHochschild.PaulsenSystem
+import Analysis.BoundedHochschild.FlipMatrixNesting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalJointPrefixAdmission
+import Computability.BorderVNP.DiagonalJointPrefixAdmission
 
 /-! # One parsed processor authenticates the raw broadcast before route replay -/
 

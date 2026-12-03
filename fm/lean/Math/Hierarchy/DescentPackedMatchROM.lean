@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchFee
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedMatchFee
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # The shared public dictionaries for the native neighborhood matcher -/

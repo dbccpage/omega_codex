@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealPrimePowerError
-import number_theory.cubic_moment.estimates.PrimeDyadicMajorant
+import NumberTheory.CubicMoment.Estimates.IdealPrimePowerError
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicMajorant
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveHeaderPrepared
-import computability.vpvnp.LiveHeaderFieldSuffix
-import computability.vpvnp.LiveHeaderFieldFormats
-import computability.vpvnp.LiveHeaderUnique
-import computability.vpvnp.LiveHeaderResources
+import Computability.VPVNP.LiveHeaderPrepared
+import Computability.VPVNP.LiveHeaderFieldSuffix
+import Computability.VPVNP.LiveHeaderFieldFormats
+import Computability.VPVNP.LiveHeaderUnique
+import Computability.VPVNP.LiveHeaderResources
 
 /-!
 # Complete native recovery of the live group's headers

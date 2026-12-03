@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularAmplitude
-import analysis.lipschitz_hilbert.fourier.CovariantLineMotion
+import Analysis.LipschitzHilbert.Phase.SourceAngularAmplitude
+import Analysis.LipschitzHilbert.Fourier.CovariantLineMotion
 
 namespace OAI
 

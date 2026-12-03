@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ExponentialReturnRefinement
-import number_theory.duke_prime_degree.dynamics.ErgodicReturnLevels
+import NumberTheory.DukePrimeDegree.Dynamics.ExponentialReturnRefinement
+import NumberTheory.DukePrimeDegree.Dynamics.ErgodicReturnLevels
 
 namespace OAI
 

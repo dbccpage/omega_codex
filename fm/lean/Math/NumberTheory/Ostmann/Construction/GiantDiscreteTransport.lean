@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantLogMeasures
-import number_theory.ostmann.construction.TwoGiantIntegralTransport
+import NumberTheory.Ostmann.Construction.GiantLogMeasures
+import NumberTheory.Ostmann.Construction.TwoGiantIntegralTransport
 
 namespace OAI
 

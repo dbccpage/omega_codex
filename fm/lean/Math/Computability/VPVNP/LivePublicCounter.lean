@@ -1,6 +1,6 @@
-import computability.vpvnp.LivePublicAssembler
-import computability.vpvnp.LivePublicVirtualSites
-import computability.vpvnp.LiveProgramLayout
+import Computability.VPVNP.LivePublicAssembler
+import Computability.VPVNP.LivePublicVirtualSites
+import Computability.VPVNP.LiveProgramLayout
 
 /-!
 # Values of the coefficient counter's public bank

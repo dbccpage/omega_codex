@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.geometry.Determinant
+import Geometry.CAT0Fillings.Geometry.Determinant
 
 namespace OAI
 

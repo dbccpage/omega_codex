@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.InverseAsymptotics
-import analysis.path_selection.RealClocks
+import Analysis.PathSelection.InverseAsymptotics
+import Analysis.PathSelection.RealClocks
 
 namespace OAI
 

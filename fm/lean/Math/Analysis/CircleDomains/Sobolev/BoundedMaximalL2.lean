@@ -1,6 +1,6 @@
-import analysis.disk_maximal.MaximalEstimates
-import analysis.circle_domains.topology.PlanarMaximalInput
-import analysis.circle_domains.sobolev.MonotoneL2Limit
+import Analysis.DiskMaximal.MaximalEstimates
+import Analysis.CircleDomains.Topology.PlanarMaximalInput
+import Analysis.CircleDomains.Sobolev.MonotoneL2Limit
 
 namespace OAI
 

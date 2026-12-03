@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.UnitParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.GroupRightUnits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.RelationSwap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.UnitParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.GroupRightUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.RelationSwap
 
 /-! # Right Unit Laws -/
 

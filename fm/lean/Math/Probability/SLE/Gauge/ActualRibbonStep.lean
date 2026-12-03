@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonStepSuccess
-import probability.sle.gauge.ExtendedRibbonStep
+import Probability.SLE.Gauge.RibbonStepSuccess
+import Probability.SLE.Gauge.ExtendedRibbonStep
 
 namespace OAI
 

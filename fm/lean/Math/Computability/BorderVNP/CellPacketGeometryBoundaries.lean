@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryReserved
-import computability.border_vnp.CellPacketGeometryLiveTemplate
+import Computability.BorderVNP.CellPacketGeometryReserved
+import Computability.BorderVNP.CellPacketGeometryLiveTemplate
 
 /-! # The exclusive end address and static report width of each sparse cell -/
 

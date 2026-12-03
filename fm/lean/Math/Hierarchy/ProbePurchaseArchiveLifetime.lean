@@ -1,7 +1,7 @@
-import hierarchy.ProbePurchaseArchiveCellBound
-import hierarchy.ProbePurchaseArchiveOrigin
-import hierarchy.ProbePurchaseArchiveReads
-import hierarchy.ProbeInstalledReplayStock
+import Hierarchy.ProbePurchaseArchiveCellBound
+import Hierarchy.ProbePurchaseArchiveOrigin
+import Hierarchy.ProbePurchaseArchiveReads
+import Hierarchy.ProbeInstalledReplayStock
 
 namespace OAI
 /-! # One allocated arena interval preserves every selected path through each later purchase replay -/

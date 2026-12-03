@@ -1,6 +1,6 @@
-import probability.sle.mass.RadonFactorization
-import probability.sle.StoppedMeasures
-import probability.sle.mass.RationalTraceMassAdapted
+import Probability.SLE.Mass.RadonFactorization
+import Probability.SLE.StoppedMeasures
+import Probability.SLE.Mass.RationalTraceMassAdapted
 
 namespace OAI
 

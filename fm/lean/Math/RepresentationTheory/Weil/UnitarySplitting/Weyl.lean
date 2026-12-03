@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.HeisenbergStability
-import representation_theory.weil.unitary_splitting.Weak
-import representation_theory.weil.unitary_splitting.FourierCovariance
+import RepresentationTheory.Weil.UnitarySplitting.HeisenbergStability
+import RepresentationTheory.Weil.UnitarySplitting.Weak
+import RepresentationTheory.Weil.UnitarySplitting.FourierCovariance
 
 /-! # Weyl -/
 

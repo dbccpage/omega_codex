@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSelectedEpochOffset
-import computability.border_vnp.ShortenEnrichedRecordClosure
+import Computability.BorderVNP.PackedSelectedEpochOffset
+import Computability.BorderVNP.ShortenEnrichedRecordClosure
 
 /-! # Record capacities of the assigned public arrays before each selector
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_free.PortGraphs
-import analysis.lipschitz_free.Model
+import Analysis.LipschitzFree.PortGraphs
+import Analysis.LipschitzFree.Model
 
 namespace OAI
 

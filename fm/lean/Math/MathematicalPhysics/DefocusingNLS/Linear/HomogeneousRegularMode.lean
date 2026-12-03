@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularCompleteness
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
-import mathematical_physics.defocusing_nls.profile.RadialMatchedEvenProfile
-import mathematical_physics.defocusing_nls.profile.RadialPhysicalScaling
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularCompleteness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedEvenProfile
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhysicalScaling
 
 namespace OAI
 

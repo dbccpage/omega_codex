@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.HalfPatch
-import analysis.pde.schauder.calculus.boundary.LocalSchauder
+import Analysis.PDE.Elliptic.Boundary.HalfPatch
+import Analysis.PDE.Schauder.Calculus.Boundary.LocalSchauder
 
 /-! The quantitative flat estimate applied to genuine closed-chart data.
 The coefficient and source need only be Hölder on the closed half-patch;

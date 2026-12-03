@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.CoefficientMap
-import number_theory.arithmetic_groups.lattices.ConnectedBaseChange
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.CoefficientMap
+import NumberTheory.ArithmeticGroups.Lattices.ConnectedBaseChange
 
 /-! # Char Zero Tangent -/
 

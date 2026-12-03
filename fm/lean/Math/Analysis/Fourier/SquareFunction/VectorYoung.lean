@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.ConvolutionRegularity
-import analysis.fourier.wave_packets.Young
+import Analysis.Fourier.SquareFunction.ConvolutionRegularity
+import Analysis.Fourier.WavePackets.Young
 
 open OAI.Analysis.Fourier.Wave
 

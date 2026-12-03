@@ -1,5 +1,5 @@
-import hierarchy.GridChosenReceiverSlotScale
-import hierarchy.GridChosenReceiverDescendants
+import Hierarchy.GridChosenReceiverSlotScale
+import Hierarchy.GridChosenReceiverDescendants
 
 namespace OAI
 /-! # Returning the selected receiver's priced terminal maps -/

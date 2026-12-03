@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.NativeIntegerAffinePullbackHom
-import combinatorics.progressions.linear.NativeDilationPairProjections
-import combinatorics.progressions.polynomial.FinitePhaseCancellation
+import Combinatorics.Progressions.Lattices.NativeIntegerAffinePullbackHom
+import Combinatorics.Progressions.Linear.NativeDilationPairProjections
+import Combinatorics.Progressions.Polynomial.FinitePhaseCancellation
 
 namespace OAI
 

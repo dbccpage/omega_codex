@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.analysis.SmallModelMeasure
-import number_theory.jacobsthal.estimates.ActualPatternClass
-import number_theory.jacobsthal.partitions.ActualCoordinateBlocks
-import number_theory.jacobsthal.sieve.PrimeFibreBrunBound
+import NumberTheory.Jacobsthal.Analysis.SmallModelMeasure
+import NumberTheory.Jacobsthal.Estimates.ActualPatternClass
+import NumberTheory.Jacobsthal.Partitions.ActualCoordinateBlocks
+import NumberTheory.Jacobsthal.Sieve.PrimeFibreBrunBound
 
 namespace OAI
 

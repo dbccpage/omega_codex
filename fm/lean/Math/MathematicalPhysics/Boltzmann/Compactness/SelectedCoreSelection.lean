@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.DilatedCoreDensity
-import mathematical_physics.boltzmann.branching.MainCoreScaleWindow
-import mathematical_physics.boltzmann.branching.TranslatedCoreKernel
-import mathematical_physics.boltzmann.jets.FreeCoreSharpBound
+import MathematicalPhysics.Boltzmann.Branching.DilatedCoreDensity
+import MathematicalPhysics.Boltzmann.Branching.MainCoreScaleWindow
+import MathematicalPhysics.Boltzmann.Branching.TranslatedCoreKernel
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreSharpBound
 
 namespace OAI
 

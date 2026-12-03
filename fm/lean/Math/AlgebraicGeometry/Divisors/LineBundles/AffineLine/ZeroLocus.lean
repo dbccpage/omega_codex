@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.ZeroNaturality
-import algebraic_geometry.divisors.line_bundles.polynomial.ZeroSection
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ZeroNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.ZeroSection
 
 /-! # Zero Locus -/
 

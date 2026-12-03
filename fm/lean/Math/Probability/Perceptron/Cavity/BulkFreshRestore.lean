@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkModel
-import probability.perceptron.variational.GibbsRestoration
+import Probability.Perceptron.Cavity.BulkModel
+import Probability.Perceptron.Variational.GibbsRestoration
 
 namespace OAI
 

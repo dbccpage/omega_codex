@@ -1,8 +1,8 @@
-import hierarchy.DescentIssuedMountedFallSpan
-import hierarchy.DescentIssuedMountedGoodSpan
-import hierarchy.DescentPostedRetainedSpans
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentFreshArgumentRoom
+import Hierarchy.DescentIssuedMountedFallSpan
+import Hierarchy.DescentIssuedMountedGoodSpan
+import Hierarchy.DescentPostedRetainedSpans
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentFreshArgumentRoom
 
 namespace OAI
 /-! # A genuine issued bank gate's range fields in the recorded ordinal receiver -/

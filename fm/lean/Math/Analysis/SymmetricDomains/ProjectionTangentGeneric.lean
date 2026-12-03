@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.OldOffsetOldPosition
+import Analysis.SymmetricDomains.OldOffsetOldPosition
 
 namespace OAI
 

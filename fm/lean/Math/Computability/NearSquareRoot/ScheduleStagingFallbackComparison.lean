@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingFallback
-import computability.near_square_root.ScheduleGeneratorRace
+import Computability.NearSquareRoot.ScheduleStagingFallback
+import Computability.NearSquareRoot.ScheduleGeneratorRace
 
 /-! # The literal common-alphabet schoolbook comparison at index zero -/
 

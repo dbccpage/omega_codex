@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.balanced_ryser.construction.ConstructionRepresentationLemmas
-import combinatorics.balanced_ryser.probability.SizeThreshold
+import Combinatorics.BalancedRyser.Construction.ConstructionRepresentationLemmas
+import Combinatorics.BalancedRyser.Probability.SizeThreshold
 
 namespace OAI
 

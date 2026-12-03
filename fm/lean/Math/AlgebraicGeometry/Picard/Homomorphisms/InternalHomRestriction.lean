@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.InternalHomMaps
+import AlgebraicGeometry.Picard.Homomorphisms.InternalHomMaps
 
 /-! # Internal Hom Restriction -/
 

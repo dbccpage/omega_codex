@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AlgebraicHyperplaneBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import RepresentationTheory.Theta.Geometric.AlgebraicHyperplaneBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Algebraic Quotient -/
 

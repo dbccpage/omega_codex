@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionProgram
-import combinatorics.low_space_subset_sum.streams.DictionaryProvenance
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionProgram
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryProvenance
 
 namespace OAI
 

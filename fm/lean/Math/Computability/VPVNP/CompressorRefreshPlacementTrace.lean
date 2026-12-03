@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshPlacementRows
-import computability.vpvnp.CompressorLogAccess
-import computability.vpvnp.CompressorScanProgress
+import Computability.VPVNP.CompressorRefreshPlacementRows
+import Computability.VPVNP.CompressorLogAccess
+import Computability.VPVNP.CompressorScanProgress
 
 /-!
 # Packed placement arrays and the native degree - refresh trace

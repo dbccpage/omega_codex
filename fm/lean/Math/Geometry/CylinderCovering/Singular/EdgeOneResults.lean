@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.singular.EdgeOneResultsDefinitions
-import geometry.cylinder_covering.singular.EdgeOneDifferential
-import geometry.cylinder_covering.singular.CutoffDefinitions
+import Geometry.CylinderCovering.Singular.EdgeOneResultsDefinitions
+import Geometry.CylinderCovering.Singular.EdgeOneDifferential
+import Geometry.CylinderCovering.Singular.CutoffDefinitions
 
 namespace OAI
 

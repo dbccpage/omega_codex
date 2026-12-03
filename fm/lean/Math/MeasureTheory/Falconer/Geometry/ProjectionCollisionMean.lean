@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionSinc
-import measure_theory.falconer.radial.RadialIntervalEnergy
+import MeasureTheory.Falconer.Geometry.ProjectionSinc
+import MeasureTheory.Falconer.Radial.RadialIntervalEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotOwnerPass
-import computability.vpvnp.CompressorSlotOwnerDecode
-import computability.vpvnp.PrimedStackRAMCode
+import Computability.VPVNP.CompressorSlotOwnerPass
+import Computability.VPVNP.CompressorSlotOwnerDecode
+import Computability.VPVNP.PrimedStackRAMCode
 
 /-!
 # Materializing widths in canonical outgoing-port order

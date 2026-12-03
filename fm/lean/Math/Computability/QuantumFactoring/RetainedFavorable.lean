@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.TwoAdicCircuit
-import computability.quantum_factoring.RetainedCanonical
-import computability.quantum_factoring.RetainedComponentOrder
-import computability.quantum_factoring.TableFavorable
+import Computability.QuantumFactoring.TwoAdicCircuit
+import Computability.QuantumFactoring.RetainedCanonical
+import Computability.QuantumFactoring.RetainedComponentOrder
+import Computability.QuantumFactoring.TableFavorable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MetricProbabilityClosedMass
+import Geometry.RCD.Metric.MetricProbabilityClosedMass
 
 namespace OAI
 

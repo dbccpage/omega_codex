@@ -1,4 +1,4 @@
-import hierarchy.DescentBatchedReentry
+import Hierarchy.DescentBatchedReentry
 
 namespace OAI
 /-! # Physical ordinal names for every atom of an installed batched reset -/

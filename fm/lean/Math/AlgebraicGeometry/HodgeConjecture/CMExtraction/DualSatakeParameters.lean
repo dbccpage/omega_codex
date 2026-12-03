@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeParameters
 
 /-! # Dual Satake Parameters -/
 

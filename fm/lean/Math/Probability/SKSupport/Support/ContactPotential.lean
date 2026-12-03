@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sk_support.support.TerminalCurvature
-import probability.sk_support.backward.TerminalTransition
-import probability.sk_support.density.DensityHeat
-import probability.sk_support.diffusion.Diffusion
-import probability.sk_support.support.VariationIntegrals
-import probability.sk_support.support.CDFParameters
+import Probability.SKSupport.Support.TerminalCurvature
+import Probability.SKSupport.Backward.TerminalTransition
+import Probability.SKSupport.Density.DensityHeat
+import Probability.SKSupport.Diffusion.Diffusion
+import Probability.SKSupport.Support.VariationIntegrals
+import Probability.SKSupport.Support.CDFParameters
 
 namespace OAI
 

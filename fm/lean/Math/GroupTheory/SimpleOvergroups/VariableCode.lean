@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ProductGroupHomology
+import GroupTheory.FiniteType.ProductGroupHomology
 
 namespace OAI
 

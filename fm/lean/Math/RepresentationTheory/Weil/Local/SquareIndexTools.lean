@@ -1,5 +1,5 @@
-import representation_theory.weil.local.CompactGroupIndex
-import representation_theory.weil.local.QuadraticNormSubgroup
+import RepresentationTheory.Weil.Local.CompactGroupIndex
+import RepresentationTheory.Weil.Local.QuadraticNormSubgroup
 
 /-! # Square Index Tools -/
 

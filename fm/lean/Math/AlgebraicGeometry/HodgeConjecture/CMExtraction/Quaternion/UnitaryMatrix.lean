@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.Norm
+import NumberTheory.Quaternion.Arithmetic.Norm
 import Mathlib.Algebra.QuaternionBasis
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 

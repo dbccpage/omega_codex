@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.open.SupportedModules
-import algebraic_geometry.pel_moduli.integral_model.CoherentAnnihilator
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.SupportedModules
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentAnnihilator
 
 /-! # Coherent Support Split -/
 

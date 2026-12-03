@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SlabFirstVisit
+import Probability.BenjaminiSchramm.SlabFirstVisit
 
 namespace OAI
 

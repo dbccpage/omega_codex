@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryHistoryInputs
-import combinatorics.edit_approximation.binary.BinaryReadComposition
+import Combinatorics.EditApproximation.Queries.QueryHistoryInputs
+import Combinatorics.EditApproximation.Binary.BinaryReadComposition
 
 namespace OAI
 

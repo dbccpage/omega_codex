@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.NormalizeOrthogonalBasis
-import number_theory.arithmetic_groups.lattices.ReducedLatticeBasisExistence
+import NumberTheory.ArithmeticGroups.Lattices.NormalizeOrthogonalBasis
+import NumberTheory.ArithmeticGroups.Lattices.ReducedLatticeBasisExistence
 
 /-! # Standard Siegel Matrix -/
 

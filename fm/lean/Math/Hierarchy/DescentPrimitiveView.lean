@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitivePalette
-import hierarchy.DescentBundleWorld
+import Hierarchy.DescentPrimitivePalette
+import Hierarchy.DescentBundleWorld
 
 namespace OAI
 /-! # Relabeling a genuine bit recipe into a common coefficient dictionary -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeSymmetrizedCost
-import number_theory.ostmann.arithmetic.MovingRestoredEnergy
-import number_theory.ostmann.arithmetic.MovingSymmetrizedMaskedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeSymmetrizedCost
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingSymmetrizedMaskedEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.WeightedUnitDefect
+import Geometry.RCD.Harmonic.WeightedUnitDefect
 
 namespace OAI
 

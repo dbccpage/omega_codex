@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.DualProductComparison
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedDualPoincareCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FieldProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.DualProductComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedDualPoincareCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FieldProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 import Mathlib.RingTheory.DualNumber
 
 /-! # Dual Product Poincare -/

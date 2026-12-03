@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.PrimeLocalizationUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.PrimeLocalizationUnits
 import Mathlib.Algebra.GroupWithZero.Divisibility
 
 /-! # Prime Localization Unit Uniqueness -/

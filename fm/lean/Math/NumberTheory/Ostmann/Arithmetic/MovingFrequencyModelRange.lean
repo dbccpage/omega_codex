@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternGiantBounds
-import number_theory.ostmann.arithmetic.BulkResidueCoprime
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantBounds
+import NumberTheory.Ostmann.Arithmetic.BulkResidueCoprime
 
 namespace OAI
 

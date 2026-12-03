@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.packing.TetherHost
-import linear_algebra.matrix_exponent.packing.Occupancy
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.packing.Frame
+import LinearAlgebra.MatrixExponent.Packing.TetherHost
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Packing.Frame
 import Mathlib.Tactic.Linarith
 
 /-!

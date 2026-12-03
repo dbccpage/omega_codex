@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SortedChordGapAvoidance
-import analysis.circle_domains.selection.FiniteHoleSliceAssembly
-import analysis.circle_domains.rigidity.AxialSwapDisks
+import Analysis.CircleDomains.Selection.SortedChordGapAvoidance
+import Analysis.CircleDomains.Selection.FiniteHoleSliceAssembly
+import Analysis.CircleDomains.Rigidity.AxialSwapDisks
 
 namespace OAI
 

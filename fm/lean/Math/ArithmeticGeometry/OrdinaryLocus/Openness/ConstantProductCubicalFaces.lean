@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductPointFiber
-import arithmetic_geometry.ordinary_locus.openness.CubicalDefectBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductPointFiber
+import ArithmeticGeometry.OrdinaryLocus.Openness.CubicalDefectBundle
 
 /-! # Constant Product Cubical Faces -/
 

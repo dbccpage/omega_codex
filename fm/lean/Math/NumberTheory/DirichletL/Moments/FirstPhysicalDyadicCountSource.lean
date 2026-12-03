@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalDyadicCount
-import number_theory.dirichlet_l.moments.SourceInputFirstTailScale
-import number_theory.dirichlet_l.moments.ExceptionalAmplitudePair
+import NumberTheory.DirichletL.Moments.FirstPhysicalDyadicCount
+import NumberTheory.DirichletL.Moments.SourceInputFirstTailScale
+import NumberTheory.DirichletL.Moments.ExceptionalAmplitudePair
 
 namespace OAI
 

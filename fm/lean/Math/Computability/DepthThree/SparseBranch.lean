@@ -1,5 +1,5 @@
-import computability.depth_three.SparseCounting
-import computability.depth_three.Sunflower
+import Computability.DepthThree.SparseCounting
+import Computability.DepthThree.Sunflower
 
 namespace OAI
 

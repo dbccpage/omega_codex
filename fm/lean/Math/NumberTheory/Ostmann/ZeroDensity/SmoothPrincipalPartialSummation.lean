@@ -1,8 +1,8 @@
 import Mathlib.NumberTheory.AbelSummation
 import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import number_theory.ostmann.zero_density.SmoothPrincipalMean
-import number_theory.ostmann.zero_density.SmoothPrimePowerRemoval
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrincipalMean
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrimePowerRemoval
 
 namespace OAI
 

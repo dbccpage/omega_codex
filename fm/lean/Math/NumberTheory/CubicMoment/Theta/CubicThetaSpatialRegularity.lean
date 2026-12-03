@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGridDifferentiation
+import NumberTheory.CubicMoment.Theta.CubicThetaGridDifferentiation
 
 namespace OAI
 

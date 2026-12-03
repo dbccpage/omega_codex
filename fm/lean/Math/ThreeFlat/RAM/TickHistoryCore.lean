@@ -1,7 +1,7 @@
-import three_flat.ram.TickFrontROM
-import three_flat.ram.TickCheckedBank
-import three_flat.ram.TickAuxRequestROM
-import three_flat.ram.TickRequestStream
+import ThreeFlat.RAM.TickFrontROM
+import ThreeFlat.RAM.TickCheckedBank
+import ThreeFlat.RAM.TickAuxRequestROM
+import ThreeFlat.RAM.TickRequestStream
 
 namespace OAI
 /-! # Continuing history-branch control flow inside the native tick ROM -/

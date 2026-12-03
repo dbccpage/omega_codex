@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelJoin
-import computability.degree_rigidity.set_models.SetModelPersistence
+import Computability.DegreeRigidity.SetModels.SetModelJoin
+import Computability.DegreeRigidity.SetModels.SetModelPersistence
 
 namespace OAI
 

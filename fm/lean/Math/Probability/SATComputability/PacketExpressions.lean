@@ -1,6 +1,6 @@
-import probability.sat_computability.HierarchyEvaluator
-import probability.sat_computability.CavityExpressions
-import probability.diluted_spin.FiniteEncoding
+import Probability.SATComputability.HierarchyEvaluator
+import Probability.SATComputability.CavityExpressions
+import Probability.DilutedSpin.FiniteEncoding
 
 namespace OAI
 

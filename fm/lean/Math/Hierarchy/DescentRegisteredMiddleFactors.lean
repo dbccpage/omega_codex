@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredSelectorScale
-import hierarchy.DescentRegisteredEntryPaid
+import Hierarchy.DescentRegisteredSelectorScale
+import Hierarchy.DescentRegisteredEntryPaid
 
 namespace OAI
 /-! # Coefficients of the actual four argument dictionaries, vector gather and resolver -/

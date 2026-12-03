@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.Dilation
-import number_theory.two_point.bounds.AffineTransfer
-import number_theory.two_point.Statements
+import NumberTheory.TwoPoint.Bounds.Dilation
+import NumberTheory.TwoPoint.Bounds.AffineTransfer
+import NumberTheory.TwoPoint.Statements
 
 namespace OAI
 

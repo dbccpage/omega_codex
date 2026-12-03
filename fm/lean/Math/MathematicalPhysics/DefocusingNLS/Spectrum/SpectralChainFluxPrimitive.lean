@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFluxBalance
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedClassicalFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFluxBalance
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedClassicalFlux
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.FinalTableFormula
-import combinatorics.independent_sets.machines.RawInitialMachineBudget
-import combinatorics.independent_sets.machines.MachineComposition
+import Combinatorics.IndependentSets.Encoding.FinalTableFormula
+import Combinatorics.IndependentSets.Machines.RawInitialMachineBudget
+import Combinatorics.IndependentSets.Machines.MachineComposition
 
 namespace OAI
 

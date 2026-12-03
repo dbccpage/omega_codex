@@ -1,5 +1,5 @@
-import topology.coarse_assembly.IsometricExtension
-import topology.coarse_assembly.CayleyNonunitalNaturality
+import Topology.CoarseAssembly.IsometricExtension
+import Topology.CoarseAssembly.CayleyNonunitalNaturality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Singular
-import analysis.pde.schauder.calculus.schauder.RadialIntegral
+import Analysis.PDE.Schauder.Calculus.Schauder.Singular
+import Analysis.PDE.Schauder.Calculus.Schauder.RadialIntegral
 
 /-! The quantitative near-field estimate for the Newtonian Hessian singular integral. -/
 

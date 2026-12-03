@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.RestrictedChartReconstruction
-import algebraic_geometry.divisor_class.chern.holomorphic.GlobalFrameForms
-import algebraic_geometry.divisor_class.chern.projective_line.AdjointCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.RestrictedChartReconstruction
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GlobalFrameForms
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.AdjointCoefficients
 
 /-! # Local Covariant Adjoint -/
 

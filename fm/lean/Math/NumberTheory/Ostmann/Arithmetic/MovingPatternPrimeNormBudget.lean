@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternGiantErrorRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantErrorRate
 
 namespace OAI
 

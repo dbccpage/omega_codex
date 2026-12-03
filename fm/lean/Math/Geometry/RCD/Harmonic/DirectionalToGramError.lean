@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SobolevQuadraticEnergy
-import geometry.rcd.harmonic.GramDirectionalError
+import Geometry.RCD.Sobolev.SobolevQuadraticEnergy
+import Geometry.RCD.Harmonic.GramDirectionalError
 
 namespace OAI
 

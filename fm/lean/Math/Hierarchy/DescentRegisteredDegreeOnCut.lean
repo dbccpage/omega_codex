@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredVenueDegree
+import Hierarchy.DescentRegisteredVenueDegree
 
 namespace OAI
 /-! At a numbered cut the currently carried degree uses only strictly earlier placements. -/

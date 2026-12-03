@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineCompactification
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricChartMap
-import algebraic_geometry.divisors.line_bundles.projective.ChartMap
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineCompactification
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricChartMap
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ChartMap
 
 /-! # Compactification Naturality -/
 

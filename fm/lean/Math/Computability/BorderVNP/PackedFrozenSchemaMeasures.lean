@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenProgramSchemas
-import computability.border_vnp.PackedFrozenHistoryCapacity
-import computability.border_vnp.CellPacketGeometryHistoryGateCost
+import Computability.BorderVNP.PackedFrozenProgramSchemas
+import Computability.BorderVNP.PackedFrozenHistoryCapacity
+import Computability.BorderVNP.CellPacketGeometryHistoryGateCost
 
 /-! # Exact scalar and row counts of the physical frozen tape combinators
 

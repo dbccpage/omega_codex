@@ -1,4 +1,4 @@
-import probability.first_passage.Localization
+import Probability.FirstPassage.Localization
 
 namespace OAI
 

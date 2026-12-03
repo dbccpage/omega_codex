@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsSplittingPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsSplittingPoints
 
 /-! # CM Points Action -/
 

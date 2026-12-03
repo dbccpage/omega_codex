@@ -7,10 +7,10 @@ import Mathlib.LinearAlgebra.DirectSum.Finite
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import Mathlib.RingTheory.Ideal.Prime
 import Mathlib.Tactic
-import number_theory.siegel_zeros.entire_functions.FiniteNormalizationGrowth
-import number_theory.siegel_zeros.entire_functions.PolynomialGrowthRanks
-import number_theory.siegel_zeros.hilbert.ProperHypersurfaceHilbert
-import number_theory.siegel_zeros.local_algebra.PolynomialCumulative
+import NumberTheory.SiegelZeros.EntireFunctions.FiniteNormalizationGrowth
+import NumberTheory.SiegelZeros.EntireFunctions.PolynomialGrowthRanks
+import NumberTheory.SiegelZeros.Hilbert.ProperHypersurfaceHilbert
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialCumulative
 
 namespace OAI
 

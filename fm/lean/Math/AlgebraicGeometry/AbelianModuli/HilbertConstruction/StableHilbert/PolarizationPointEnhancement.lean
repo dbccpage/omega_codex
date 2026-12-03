@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.EnhancementParameterPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EnhancementParameterPullback
 
 /-! # Polarization Point Enhancement -/
 

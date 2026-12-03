@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimaryPrimeEstimateTransfer
-import number_theory.cubic_moment.estimates.KummerPrimeFromPrimitive
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimeEstimateTransfer
+import NumberTheory.CubicMoment.Estimates.KummerPrimeFromPrimitive
 
 namespace OAI
 

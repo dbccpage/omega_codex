@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveCompositeImmersion
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveCompositeImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Quasi Projective Composition -/
 

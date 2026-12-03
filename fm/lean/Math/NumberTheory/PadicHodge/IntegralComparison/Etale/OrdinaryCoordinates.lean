@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateDerivations
-import algebraic_geometry.crystalline.cohomology.ZeroIdeal
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamTensor
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateDerivations
+import AlgebraicGeometry.Crystalline.Cohomology.ZeroIdeal
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamTensor
 
 /-! # Ordinary Coordinates -/
 

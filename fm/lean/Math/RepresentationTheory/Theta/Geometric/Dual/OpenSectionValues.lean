@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.SectionTangentEvaluation
-import representation_theory.theta.geometric.ScalarFirstJet
+import RepresentationTheory.Theta.Geometric.Dual.SectionTangentEvaluation
+import RepresentationTheory.Theta.Geometric.ScalarFirstJet
 
 /-! # Open Section Values -/
 

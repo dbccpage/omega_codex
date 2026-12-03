@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.OriginalADMatchedSurfaceModels
-import analysis.riesz_rectifiability.surfaces.SurfaceBallTransferFoundations
+import Analysis.RieszRectifiability.Surfaces.OriginalADMatchedSurfaceModels
+import Analysis.RieszRectifiability.Surfaces.SurfaceBallTransferFoundations
 
 namespace OAI
 

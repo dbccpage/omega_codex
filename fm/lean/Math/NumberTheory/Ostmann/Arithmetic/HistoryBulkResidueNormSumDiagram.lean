@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorProductMixedBasic
-import number_theory.ostmann.arithmetic.HistorySignedResiduesBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorProductMixedBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesBounds
 
 namespace OAI
 

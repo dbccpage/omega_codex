@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPinnedReportCut
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalBareAssignmentReturns
+import Computability.BorderVNP.DiagonalCalendarPinnedReportCut
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalBareAssignmentReturns
 
 /-! # Chronological cell reports on the original calendar -/
 

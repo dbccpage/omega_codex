@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListIterateWeights
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathWeightBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListIterateWeights
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathWeightBounds
 
 namespace OAI
 

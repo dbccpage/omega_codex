@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchSlice
+import Computability.BorderVNP.BranchSlice
 import Mathlib.RingTheory.Ideal.Height
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 import Mathlib.RingTheory.Ideal.Quotient.Basic

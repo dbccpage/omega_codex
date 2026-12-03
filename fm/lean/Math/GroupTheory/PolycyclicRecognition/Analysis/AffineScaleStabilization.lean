@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.RescaledAffineComparison
-import group_theory.polycyclic_recognition.analysis.CompactSamplingMean
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledAffineComparison
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSamplingMean
 
 namespace OAI
 

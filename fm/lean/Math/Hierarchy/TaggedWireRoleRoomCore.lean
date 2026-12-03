@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRolePages
+import Hierarchy.TaggedWireRolePages
 
 namespace OAI
 /-! # Layout and range checks for the native signed-turn tables -/

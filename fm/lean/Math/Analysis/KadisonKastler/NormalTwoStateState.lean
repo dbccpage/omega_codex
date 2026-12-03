@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.NormalTwoStateAlgebra
-import analysis.kadison_kastler.MatrixFixedCorners
-import analysis.kadison_kastler.ProductStateCentralizer
+import Analysis.KadisonKastler.NormalTwoStateAlgebra
+import Analysis.KadisonKastler.MatrixFixedCorners
+import Analysis.KadisonKastler.ProductStateCentralizer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterMap
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterMap
 import Mathlib.AlgebraicGeometry.Sites.Small
 import Mathlib.CategoryTheory.Sites.DenseSubsite.Basic
 

@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.Topology.Algebra.Order.LiminfLimsup
-import analysis.irrational_rotation.analysis.LusinCompact
+import Analysis.IrrationalRotation.Analysis.LusinCompact
 
 namespace OAI
 

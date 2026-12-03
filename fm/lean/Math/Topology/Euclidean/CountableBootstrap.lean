@@ -1,4 +1,4 @@
-import topology.euclidean.BoxExhaustion
+import Topology.Euclidean.BoxExhaustion
 
 /-! # Countable Bootstrap -/
 

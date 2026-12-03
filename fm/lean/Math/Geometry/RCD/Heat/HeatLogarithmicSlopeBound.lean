@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatHamiltonPositive
-import geometry.rcd.heat.LocalLogarithmicGradient
+import Geometry.RCD.Heat.HeatHamiltonPositive
+import Geometry.RCD.Heat.LocalLogarithmicGradient
 
 namespace OAI
 

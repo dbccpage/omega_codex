@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PrimitiveCharacterReduction
-import number_theory.ostmann.arithmetic.CRTResidueAverage
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterReduction
+import NumberTheory.Ostmann.Arithmetic.CRTResidueAverage
 
 namespace OAI
 

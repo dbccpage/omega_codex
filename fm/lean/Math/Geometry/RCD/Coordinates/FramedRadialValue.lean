@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FramedRadialEnergy
+import Geometry.RCD.Coordinates.FramedRadialEnergy
 
 namespace OAI
 

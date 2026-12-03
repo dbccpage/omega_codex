@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialLocal
-import algebraic_geometry.hodge_conjecture.degree_two.Torus
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialLocal
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Torus
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 

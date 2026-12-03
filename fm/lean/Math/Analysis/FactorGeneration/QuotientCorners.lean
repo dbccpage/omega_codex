@@ -1,4 +1,4 @@
-import analysis.factor_generation.QuotientHilbert
+import Analysis.FactorGeneration.QuotientHilbert
 
 namespace OAI
 

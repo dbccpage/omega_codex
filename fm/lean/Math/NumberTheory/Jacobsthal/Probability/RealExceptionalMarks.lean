@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.RealAlgebraicFibers
+import NumberTheory.Jacobsthal.Harmonic.RealAlgebraicFibers
 
 namespace OAI
 

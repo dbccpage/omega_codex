@@ -1,5 +1,5 @@
-import hierarchy.TraceNodeLocationAdmission
-import three_flat.diagonal.TraceNodeReceiverLayout
+import Hierarchy.TraceNodeLocationAdmission
+import ThreeFlat.Diagonal.TraceNodeReceiverLayout
 
 namespace OAI
 /-! # Actual chronological node publication in the receiver's S41–S44 banks -/

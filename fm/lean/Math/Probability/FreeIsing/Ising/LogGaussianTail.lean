@@ -1,5 +1,5 @@
-import probability.free_ising.ising.LogWeightedOrbitCut
-import probability.free_ising.ising.RootGaussianCut
+import Probability.FreeIsing.Ising.LogWeightedOrbitCut
+import Probability.FreeIsing.Ising.RootGaussianCut
 
 namespace OAI
 

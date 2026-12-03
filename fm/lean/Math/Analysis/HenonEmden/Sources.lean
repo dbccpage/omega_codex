@@ -1,4 +1,4 @@
-import analysis.henon_emden.Scaling
+import Analysis.HenonEmden.Scaling
 
 namespace OAI
 

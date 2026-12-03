@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalClock
-import mathematical_physics.defocusing_nls.linear.ExpandingSobolevStrong
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalClock
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSobolevStrong
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.semilinear.AcyclicHomologyData
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.AcyclicHomologyData
 
 /-! # Acyclic Homology Naturality -/
 

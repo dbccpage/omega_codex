@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityHeadCutoff
+import NumberTheory.Ostmann.ZeroDensity.DensityHeadCutoff
 
 namespace OAI
 

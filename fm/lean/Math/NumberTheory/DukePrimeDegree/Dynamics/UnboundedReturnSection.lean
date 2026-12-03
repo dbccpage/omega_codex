@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BoundedReturnCompactSupport
+import NumberTheory.DukePrimeDegree.Dynamics.BoundedReturnCompactSupport
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

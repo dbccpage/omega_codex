@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.AnnularBinMultiplier
-import analysis.lipschitz_hilbert.estimates.ShortSlopeOperator
-import analysis.lipschitz_hilbert.fourier.AnnularBandL1
+import Analysis.LipschitzHilbert.Fourier.AnnularBinMultiplier
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeOperator
+import Analysis.LipschitzHilbert.Fourier.AnnularBandL1
 
 namespace OAI
 

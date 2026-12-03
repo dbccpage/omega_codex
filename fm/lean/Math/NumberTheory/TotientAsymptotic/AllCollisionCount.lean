@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RestoreCommonPrefix
-import number_theory.totient_asymptotic.CollisionHeadCount
+import NumberTheory.TotientAsymptotic.RestoreCommonPrefix
+import NumberTheory.TotientAsymptotic.CollisionHeadCount
 
 namespace OAI
 

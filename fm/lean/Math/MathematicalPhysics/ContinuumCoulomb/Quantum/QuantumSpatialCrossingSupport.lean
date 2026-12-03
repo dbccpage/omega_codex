@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialCrossingGeometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumScheduleCrossingGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialCrossingGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumScheduleCrossingGeometry
 
 namespace OAI
 

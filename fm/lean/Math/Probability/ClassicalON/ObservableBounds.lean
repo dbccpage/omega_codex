@@ -1,4 +1,4 @@
-import probability.classical_on.GradientComplex
+import Probability.ClassicalON.GradientComplex
 
 namespace OAI
 

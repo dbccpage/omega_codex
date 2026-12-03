@@ -1,4 +1,4 @@
-import probability.first_passage.BKDyadicPaths
+import Probability.FirstPassage.BKDyadicPaths
 import Mathlib.Topology.Instances.Int
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

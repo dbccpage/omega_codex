@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.HorizontalHilbertPairing
-import analysis.lipschitz_hilbert.estimates.AmplitudeDisparity
+import Analysis.LipschitzHilbert.Estimates.HorizontalHilbertPairing
+import Analysis.LipschitzHilbert.Estimates.AmplitudeDisparity
 
 namespace OAI
 

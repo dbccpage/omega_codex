@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.FiniteProductCellMean
-import combinatorics.progressions.estimates.ProductReferenceFiber
-import combinatorics.progressions.estimates.UniformRestrictedMean
-import combinatorics.progressions.lattices.CoprimeResiduePhysicalStability
-import combinatorics.progressions.polynomial.FiniteMarginalLowDegree
+import Combinatorics.Progressions.Estimates.FiniteProductCellMean
+import Combinatorics.Progressions.Estimates.ProductReferenceFiber
+import Combinatorics.Progressions.Estimates.UniformRestrictedMean
+import Combinatorics.Progressions.Lattices.CoprimeResiduePhysicalStability
+import Combinatorics.Progressions.Polynomial.FiniteMarginalLowDegree
 
 namespace OAI
 

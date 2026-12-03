@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.EmpiricalExpLog
+import Probability.ParisiFinite.EmpiricalExpLog
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ComparisonLift
-import combinatorics.edit_approximation.refinement.StageTerminal
-import combinatorics.edit_approximation.geometry.ComparisonAccounting
+import Combinatorics.EditApproximation.Geometry.ComparisonLift
+import Combinatorics.EditApproximation.Refinement.StageTerminal
+import Combinatorics.EditApproximation.Geometry.ComparisonAccounting
 
 namespace OAI
 

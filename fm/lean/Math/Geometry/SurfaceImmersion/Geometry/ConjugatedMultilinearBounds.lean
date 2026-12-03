@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ModulatedJetScaling
+import Geometry.SurfaceImmersion.Geometry.ModulatedJetScaling
 
 namespace OAI
 

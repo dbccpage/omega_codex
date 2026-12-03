@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.ClosedSupportPurity
-import algebraic_topology.duality.poincare.CompactTraceEvaluation
-import algebraic_topology.duality.poincare.CompactSupportAnd
+import AlgebraicGeometry.Cycles.Functoriality.ClosedSupportPurity
+import AlgebraicTopology.Duality.Poincare.CompactTraceEvaluation
+import AlgebraicTopology.Duality.Poincare.CompactSupportAnd
 
 /-! # Trace Detection -/
 

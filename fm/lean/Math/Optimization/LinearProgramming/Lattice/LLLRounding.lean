@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.ShortSelector
-import optimization.linear_programming.lattice.Rational
-import optimization.linear_programming.lattice.OracleQuerySize
+import Optimization.LinearProgramming.Lattice.ShortSelector
+import Optimization.LinearProgramming.Lattice.Rational
+import Optimization.LinearProgramming.Lattice.OracleQuerySize
 
 /-! Sign-preserving rounding using native rational LLL on the graph lattice. -/
 

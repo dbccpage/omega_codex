@@ -1,5 +1,5 @@
-import geometry.hirsch.Overlay
-import geometry.hirsch.Nesting
+import Geometry.Hirsch.Overlay
+import Geometry.Hirsch.Nesting
 
 noncomputable section
 

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.diagonal.Bounds
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.Diagonal.Bounds
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.batch_descent.Observed
-import linear_algebra.matrix_exponent.batch_descent.exterior.Fields
-import linear_algebra.matrix_exponent.batch_descent.Plan
-import linear_algebra.matrix_exponent.assembly.Hold
+import LinearAlgebra.MatrixExponent.BatchDescent.Observed
+import LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Fields
+import LinearAlgebra.MatrixExponent.BatchDescent.Plan
+import LinearAlgebra.MatrixExponent.Assembly.Hold
 
 section
 /-! # Specialization of a sorting-based descent to exceptional widths -/

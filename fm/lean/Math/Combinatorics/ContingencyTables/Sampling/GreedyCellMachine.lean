@@ -1,5 +1,5 @@
-import combinatorics.matching_count.machines.TreeListMore
-import combinatorics.contingency_tables.sampling.GreedyFeasibleTable
+import Combinatorics.MatchingCount.Machines.TreeListMore
+import Combinatorics.ContingencyTables.Sampling.GreedyFeasibleTable
 
 namespace OAI
 

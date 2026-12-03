@@ -1,5 +1,5 @@
-import hierarchy.DescentLinearLayouts
-import hierarchy.DescentMixingBudget
+import Hierarchy.DescentLinearLayouts
+import Hierarchy.DescentMixingBudget
 
 namespace OAI
 /-! # One invertible layout meeting the simultaneous exceptional-base budget -/

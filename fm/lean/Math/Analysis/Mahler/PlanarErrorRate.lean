@@ -1,4 +1,4 @@
-import analysis.mahler.FiberPrimitive
+import Analysis.Mahler.FiberPrimitive
 
 namespace OAI
 

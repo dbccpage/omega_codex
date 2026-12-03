@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianPotentialProduct
+import Geometry.RCD.Sobolev.HessianPotentialProduct
 
 namespace OAI
 

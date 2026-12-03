@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamDeclarationEntries
-import computability.border_vnp.CubeTeamOwnedRoleCosts
-import computability.border_vnp.CubeTeamOwnedDiagonalSound
+import Computability.BorderVNP.CubeTeamDeclarationEntries
+import Computability.BorderVNP.CubeTeamOwnedRoleCosts
+import Computability.BorderVNP.CubeTeamOwnedDiagonalSound
 
 /-! # The native clock of arbitrary local row returns
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.LogarithmicLoss
-import number_theory.dirichlet_l.cubic_sieve.PooledRows
+import NumberTheory.DirichletL.QuadraticSieve.LogarithmicLoss
+import NumberTheory.DirichletL.CubicSieve.PooledRows
 
 namespace OAI
 

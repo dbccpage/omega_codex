@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.diagonal.OpenNormal
-import algebraic_geometry.cycle_class.thom.cycle.VectorPresentationTarget
-import algebraic_geometry.cycle_class.thom.supported.CupCommutativity
-import algebraic_geometry.cycle_class.thom.intersection.GysinDegree
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenNormal
+import AlgebraicGeometry.CycleClass.Thom.Cycle.VectorPresentationTarget
+import AlgebraicGeometry.CycleClass.Thom.Supported.CupCommutativity
+import AlgebraicGeometry.CycleClass.Thom.Intersection.GysinDegree
 
 /-! # Cup -/
 

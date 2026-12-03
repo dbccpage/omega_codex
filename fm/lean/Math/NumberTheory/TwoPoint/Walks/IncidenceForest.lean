@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ForestGeometry
+import NumberTheory.TwoPoint.Walks.ForestGeometry
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.Combinatorics.SimpleGraph.Acyclic
 

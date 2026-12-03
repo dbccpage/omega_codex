@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochSignedGroup
-import computability.border_vnp.ShortenEpochBins
+import Computability.BorderVNP.ShortenEpochSignedGroup
+import Computability.BorderVNP.ShortenEpochBins
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.MeasureTheory.Group.Circle
 import Mathlib.MeasureTheory.Measure.Haar.Basic

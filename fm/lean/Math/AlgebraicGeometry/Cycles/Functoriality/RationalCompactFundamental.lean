@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.CoveringFundamental
-import algebraic_topology.duality.poincare.LocallyFiniteRestrictionCoefficients
+import AlgebraicGeometry.Cycles.Functoriality.CoveringFundamental
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteRestrictionCoefficients
 
 /-! # Rational Compact Fundamental -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactTransporters
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactTransporters
 import Mathlib.Topology.Algebra.Group.DiscontinuousSubgroup
 
 namespace OAI

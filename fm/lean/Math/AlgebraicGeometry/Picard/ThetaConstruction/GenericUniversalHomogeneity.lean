@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneityLineBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousBaseTwists
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.BundleNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneityLineBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousBaseTwists
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.BundleNormalization
 
 /-! # Generic Universal Homogeneity -/
 

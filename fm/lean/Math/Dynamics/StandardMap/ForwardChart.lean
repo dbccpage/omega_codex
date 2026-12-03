@@ -1,4 +1,4 @@
-import dynamics.standard_map.TransportGraphs
+import Dynamics.StandardMap.TransportGraphs
 
 namespace OAI
 

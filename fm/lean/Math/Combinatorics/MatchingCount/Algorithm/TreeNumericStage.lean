@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreePreparedMarked
-import combinatorics.matching_count.algorithm.TreeNumericStatisticsCorrect
+import Combinatorics.MatchingCount.Sampling.TreePreparedMarked
+import Combinatorics.MatchingCount.Algorithm.TreeNumericStatisticsCorrect
 
 namespace OAI
 

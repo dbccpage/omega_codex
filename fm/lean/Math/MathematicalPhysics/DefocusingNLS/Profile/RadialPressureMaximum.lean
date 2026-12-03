@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureRatio
-import mathematical_physics.defocusing_nls.profile.RadialMinimumPrinciple
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureRatio
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMinimumPrinciple
 
 namespace OAI
 

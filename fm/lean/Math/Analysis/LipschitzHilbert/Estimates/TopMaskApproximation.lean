@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SincMask
+import Analysis.LipschitzHilbert.Fourier.SincMask
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

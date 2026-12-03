@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ValuedEigenlineCones
-import group_theory.polycyclic_recognition.algebra.PolynomialGrowthSemigroupPingPong
-import group_theory.polycyclic_recognition.algebra.ValuedPowerDominant
+import GroupTheory.PolycyclicRecognition.Algebra.ValuedEigenlineCones
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGrowthSemigroupPingPong
+import GroupTheory.PolycyclicRecognition.Algebra.ValuedPowerDominant
 
 namespace OAI
 

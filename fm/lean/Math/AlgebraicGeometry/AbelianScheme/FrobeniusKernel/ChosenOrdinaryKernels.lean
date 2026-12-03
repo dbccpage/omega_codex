@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PairedKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TorsionEmbedding
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PairedKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TorsionEmbedding
 
 /-! # Chosen Ordinary Kernels -/
 

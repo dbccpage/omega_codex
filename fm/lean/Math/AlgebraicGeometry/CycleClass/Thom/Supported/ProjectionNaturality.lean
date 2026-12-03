@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.CompactFiberSlant
+import AlgebraicGeometry.CycleClass.Thom.CompactFiberSlant
 
 /-! # Projection Naturality -/
 

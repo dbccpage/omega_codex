@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.TailCollisionCutoff
-import number_theory.ostmann.quadratic_center.RootCollisions
+import NumberTheory.Ostmann.Preliminaries.TailCollisionCutoff
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.primal_dual.Bits
-import optimization.linear_programming.geometry.Pivot
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.PrimalDual.Bits
+import Optimization.LinearProgramming.Geometry.Pivot
 
 /-! An instruction-counted scan for the maximizing nonzero pivot. -/
 namespace OAI

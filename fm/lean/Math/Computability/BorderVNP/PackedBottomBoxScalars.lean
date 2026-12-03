@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomBoxLocality
-import computability.border_vnp.PackedBankInheritedScalarBounds
+import Computability.BorderVNP.PackedBottomBoxLocality
+import Computability.BorderVNP.PackedBankInheritedScalarBounds
 
 /-! # Frozen public scalar fields at the original repeated grid
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotEliminationActualMaskedRange
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceRows
+import NumberTheory.Ostmann.Characters.PivotEliminationActualMaskedRange
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceRows
 
 namespace OAI
 

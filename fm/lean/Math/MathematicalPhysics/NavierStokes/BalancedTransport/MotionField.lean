@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.Periodic
-import mathematical_physics.navier_stokes.balanced_transport.ElementaryMotion
+import MathematicalPhysics.NavierStokes.BalancedTransport.Periodic
+import MathematicalPhysics.NavierStokes.BalancedTransport.ElementaryMotion
 
 namespace OAI
 

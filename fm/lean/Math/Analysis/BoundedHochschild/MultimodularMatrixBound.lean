@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MultimodularColumns
-import analysis.bounded_hochschild.CompletelyBoundedPrimitives
+import Analysis.BoundedHochschild.MultimodularColumns
+import Analysis.BoundedHochschild.CompletelyBoundedPrimitives
 
 namespace OAI
 

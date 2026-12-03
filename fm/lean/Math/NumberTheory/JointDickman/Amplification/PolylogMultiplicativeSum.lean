@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PolylogPrimeHyperbola
-import number_theory.joint_dickman.arithmetic.PrimeSquareErrorEstimate
+import NumberTheory.JointDickman.Arithmetic.PolylogPrimeHyperbola
+import NumberTheory.JointDickman.Arithmetic.PrimeSquareErrorEstimate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.ActualRibbonHistory
+import Probability.SLE.Gauge.ActualRibbonHistory
 
 namespace OAI
 

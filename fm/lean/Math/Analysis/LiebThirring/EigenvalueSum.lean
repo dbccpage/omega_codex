@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.Eigenspace
+import Analysis.LiebThirring.Eigenspace
 
 namespace OAI
 

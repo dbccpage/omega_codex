@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightPoissonAnnulus
-import number_theory.cubic_moment.estimates.PoissonDyadicSum
+import NumberTheory.CubicMoment.Estimates.HeightPoissonAnnulus
+import NumberTheory.CubicMoment.Estimates.PoissonDyadicSum
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 
 namespace OAI

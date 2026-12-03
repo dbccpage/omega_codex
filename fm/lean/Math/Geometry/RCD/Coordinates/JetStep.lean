@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FactorialMajorant
+import Geometry.RCD.Coordinates.FactorialMajorant
 
 namespace OAI
 

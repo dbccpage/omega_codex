@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshResidentImage
-import computability.vpvnp.PairSimulationMapHandlerRun
-import computability.vpvnp.CompressorRefreshMapCallData
+import Computability.VPVNP.PairRefreshResidentImage
+import Computability.VPVNP.PairSimulationMapHandlerRun
+import Computability.VPVNP.CompressorRefreshMapCallData
 
 /-!
 # Executing the selected resident refresh map

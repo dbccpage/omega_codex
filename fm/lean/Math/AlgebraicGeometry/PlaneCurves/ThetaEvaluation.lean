@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.ZPow
-import algebraic_geometry.plane_curves.CubicEvaluation
-import algebraic_geometry.plane_curves.ThetaSections
+import AlgebraicGeometry.PlaneCurves.CubicEvaluation
+import AlgebraicGeometry.PlaneCurves.ThetaSections
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenScheduledRange
-import computability.border_vnp.PackedFrozenCarryCost
-import computability.border_vnp.PackedFrozenNodeCost
-import computability.border_vnp.PackedFrozenNamedCarry
+import Computability.BorderVNP.PackedFrozenScheduledRange
+import Computability.BorderVNP.PackedFrozenCarryCost
+import Computability.BorderVNP.PackedFrozenNodeCost
+import Computability.BorderVNP.PackedFrozenNamedCarry
 
 /-! # Immutable record writers on the selected physical history
 

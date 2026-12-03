@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneCursorContraction
+import ThreeFlat.Diagonal.LaneCursorContraction
 
 namespace OAI
 /-! # The cursor tensor as a function of its incident half-wires -/

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.lie.AutomorphismTransversal
+import NumberTheory.ArithmeticGroups.Lattices.Lie.AutomorphismTransversal
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 

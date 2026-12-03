@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapePublicExprLogValue
-import computability.vpvnp.RAMTapeUnaryWord
+import Computability.VPVNP.RAMTapePublicExprLogValue
+import Computability.VPVNP.RAMTapeUnaryWord
 
 /-! # Finite scan for the highest set bit of a word
 

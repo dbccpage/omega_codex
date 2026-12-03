@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafQuotients
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafQuotients
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBaseChange
 import Mathlib.CategoryTheory.Sites.Pullback
 
 /-! # Annihilator Base Change -/

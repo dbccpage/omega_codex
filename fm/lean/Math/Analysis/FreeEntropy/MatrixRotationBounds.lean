@@ -1,4 +1,4 @@
-import analysis.free_entropy.VolumetricNet
+import Analysis.FreeEntropy.VolumetricNet
 
 namespace OAI
 

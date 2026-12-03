@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocityFrame
+import Geometry.SurfaceImmersion.Primitive.VelocityFrame
 
 namespace OAI
 

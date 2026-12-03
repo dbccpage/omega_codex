@@ -1,6 +1,6 @@
-import algebra.depth_five.ImmSecondLocalBound
-import algebra.depth_five.ImmPairingReindex
-import algebra.depth_five.ImmProfileCompatibility
+import Algebra.DepthFive.ImmSecondLocalBound
+import Algebra.DepthFive.ImmPairingReindex
+import Algebra.DepthFive.ImmProfileCompatibility
 
 namespace OAI
 

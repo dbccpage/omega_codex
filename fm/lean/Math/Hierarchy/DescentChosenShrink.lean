@@ -1,6 +1,6 @@
-import hierarchy.DescentSelectedInvoice
-import hierarchy.DescentMarkedShrink
-import hierarchy.DescentMarkedLoad
+import Hierarchy.DescentSelectedInvoice
+import Hierarchy.DescentMarkedShrink
+import Hierarchy.DescentMarkedLoad
 
 namespace OAI
 /-! # Sparse whole-pack coloring shrinks each actual branch -/

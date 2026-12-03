@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import algebra.finitistic.encoding.QuadraticCoefficients
-import algebra.finitistic.localization.QuotientAction
-import algebra.finitistic.encoding.AuxiliaryQuadraticPresentation
+import Algebra.Finitistic.Encoding.QuadraticCoefficients
+import Algebra.Finitistic.Localization.QuotientAction
+import Algebra.Finitistic.Encoding.AuxiliaryQuadraticPresentation
 
 namespace OAI
 

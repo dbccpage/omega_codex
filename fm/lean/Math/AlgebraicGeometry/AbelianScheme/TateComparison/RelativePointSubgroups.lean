@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Subgroups
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupLocus
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.Subgroups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupLocus
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
 import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 
 /-! # Relative Point Subgroups -/

@@ -1,5 +1,5 @@
-import hierarchy.ProbePermutationRoute
-import hierarchy.ProbeStageScale
+import Hierarchy.ProbePermutationRoute
+import Hierarchy.ProbeStageScale
 
 namespace OAI
 /-! # Fixed source and path counts for a purchase snapshot -/

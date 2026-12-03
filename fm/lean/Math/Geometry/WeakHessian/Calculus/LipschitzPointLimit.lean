@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.Model
-import geometry.weak_hessian.local_bounds.SetDensities
+import Geometry.WeakHessian.Model
+import Geometry.WeakHessian.LocalBounds.SetDensities
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.FiniteTrial
+import Combinatorics.MatchingCount.Algorithm.FiniteTrial
 
 namespace OAI
 

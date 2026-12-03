@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.A13Reduction
+import Computability.DirectedFeedback.Probability.A13Reduction
 
 namespace OAI
 

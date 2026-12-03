@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PrimitiveCharacterEnergy
-import number_theory.ostmann.preliminaries.AdditiveSieveProof
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterEnergy
+import NumberTheory.Ostmann.Preliminaries.AdditiveSieveProof
 
 namespace OAI
 

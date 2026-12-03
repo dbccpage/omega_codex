@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.Compatibility
-import algebraic_geometry.picard.poincare_bundle.biextension.KernelRectangle
-import algebraic_geometry.picard.poincare_bundle.FrameRatioMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.Compatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.KernelRectangle
+import AlgebraicGeometry.Picard.PoincareBundle.FrameRatioMultiplication
 
 /-! # Concrete Kernel Pairing -/
 

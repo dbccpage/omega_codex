@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorDigitAddress
-import computability.vpvnp.EvaluatorDigitLookup
+import Computability.VPVNP.EvaluatorDigitAddress
+import Computability.VPVNP.EvaluatorDigitLookup
 
 /-!
 # Fetching a packed digit during the column and label loops

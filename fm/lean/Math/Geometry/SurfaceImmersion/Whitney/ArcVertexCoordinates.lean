@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SubarcTopology
-import geometry.surface_immersion.geometry.FiniteIntervalChopping
+import Geometry.SurfaceImmersion.Geometry.SubarcTopology
+import Geometry.SurfaceImmersion.Geometry.FiniteIntervalChopping
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.FormulaPartitionGuardRun
-import hierarchy.FormulaPartitionSegmentPositions
-import hierarchy.FormulaPartitionWalk
+import Hierarchy.FormulaPartitionGuardRun
+import Hierarchy.FormulaPartitionSegmentPositions
+import Hierarchy.FormulaPartitionWalk
 
 namespace OAI
 /-! # The guarded transfer at prescribed halving marks -/

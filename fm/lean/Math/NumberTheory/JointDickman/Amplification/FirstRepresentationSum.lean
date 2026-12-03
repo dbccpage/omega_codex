@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CandidateCoefficientFactor
+import NumberTheory.JointDickman.Counting.CandidateCoefficientFactor
 
 namespace OAI
 

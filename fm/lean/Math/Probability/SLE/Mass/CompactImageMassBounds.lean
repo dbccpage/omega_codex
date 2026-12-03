@@ -1,4 +1,4 @@
-import probability.sle.mass.WeightedImageRandomMass
+import Probability.SLE.Mass.WeightedImageRandomMass
 
 namespace OAI
 

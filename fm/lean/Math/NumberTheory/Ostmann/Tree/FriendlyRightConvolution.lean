@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.FriendlyConvolution
+import NumberTheory.Ostmann.Tree.FriendlyConvolution
 
 namespace OAI
 

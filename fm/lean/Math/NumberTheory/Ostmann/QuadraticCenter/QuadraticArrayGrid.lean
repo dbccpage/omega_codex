@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ParameterGrid
-import number_theory.ostmann.quadratic_center.QuadraticAtom
+import NumberTheory.Ostmann.QuadraticCenter.ParameterGrid
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticAtom
 
 namespace OAI
 

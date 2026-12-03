@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.ParameterBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.EtaleDescentLocal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.ParameterBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleDescentLocal
 
 /-! # Pullback Injection -/
 

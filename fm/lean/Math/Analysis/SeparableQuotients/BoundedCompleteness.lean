@@ -1,4 +1,4 @@
-import analysis.separable_quotients.CoordinatePredual
+import Analysis.SeparableQuotients.CoordinatePredual
 
 namespace OAI
 

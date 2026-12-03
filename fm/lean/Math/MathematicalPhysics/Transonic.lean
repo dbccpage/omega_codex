@@ -1,10 +1,10 @@
-import mathematical_physics.transonic.phase.MellinCoefficients
-import mathematical_physics.transonic.profile.FiniteExistence
-import mathematical_physics.transonic.shooting.FiniteExistence
-import mathematical_physics.transonic.phase.Existence
-import mathematical_physics.transonic.shooting.ExteriorSegment
-import mathematical_physics.transonic.shooting.RegularLowRange
-import mathematical_physics.transonic.shooting.RegularHighRange
+import MathematicalPhysics.Transonic.Phase.MellinCoefficients
+import MathematicalPhysics.Transonic.Profile.FiniteExistence
+import MathematicalPhysics.Transonic.Shooting.FiniteExistence
+import MathematicalPhysics.Transonic.Phase.Existence
+import MathematicalPhysics.Transonic.Shooting.ExteriorSegment
+import MathematicalPhysics.Transonic.Shooting.RegularLowRange
+import MathematicalPhysics.Transonic.Shooting.RegularHighRange
 
 /-!
 # Relativistic transonic profiles for the septic wave equation

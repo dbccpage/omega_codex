@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedResetOutput
+import Hierarchy.DescentDatedResetOutput
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.ResetOutput

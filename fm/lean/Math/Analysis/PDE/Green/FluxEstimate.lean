@@ -1,4 +1,4 @@
-import analysis.pde.green.BoxGreen
+import Analysis.PDE.Green.BoxGreen
 
 /-! Quantitative Green estimates on a box, prior to the lateral cutoff limit. -/
 

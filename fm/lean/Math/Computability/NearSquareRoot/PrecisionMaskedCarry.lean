@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionMaskPacket
-import computability.near_square_root.BoxMaskProgram
-import computability.near_square_root.PrecisionGridCarry
-import computability.near_square_root.PrecisionDigitBounds
-import computability.near_square_root.PrecisionGrid
+import Computability.NearSquareRoot.PrecisionMaskPacket
+import Computability.NearSquareRoot.BoxMaskProgram
+import Computability.NearSquareRoot.PrecisionGridCarry
+import Computability.NearSquareRoot.PrecisionDigitBounds
+import Computability.NearSquareRoot.PrecisionGrid
 
 /-! # Fixed-tape output from the padded inverse-CRT grid
 

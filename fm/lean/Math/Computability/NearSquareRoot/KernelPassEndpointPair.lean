@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassPartial
-import linear_algebra.finite_fourier.PrimeEndpointPairCost
+import Computability.NearSquareRoot.KernelPassPartial
+import LinearAlgebra.FiniteFourier.PrimeEndpointPairCost
 
 /-! # Normalized Fourier endpoint on the two active halves of a label -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystPurchasedBirth
-import hierarchy.ProtocolRAMPurchaseShelfUpper
-import hierarchy.ProtocolRAMPurchaseSlabFrame
+import Hierarchy.ProtocolRAMCatalystPurchasedBirth
+import Hierarchy.ProtocolRAMPurchaseShelfUpper
+import Hierarchy.ProtocolRAMPurchaseSlabFrame
 
 namespace OAI
 /-! The physical cells occupied by one retained DFS purchase and its signed flag. -/

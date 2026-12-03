@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCableSlots
-import hierarchy.DescentWordProduct
+import Hierarchy.DescentResetCableSlots
+import Hierarchy.DescentWordProduct
 
 namespace OAI
 /-! # Fixed rotor cable headers and native installed-width instructions -/

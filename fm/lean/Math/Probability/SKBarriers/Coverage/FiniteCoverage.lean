@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedMoments
+import Probability.SKBarriers.Hierarchy.WeightedMoments
 
 namespace OAI
 

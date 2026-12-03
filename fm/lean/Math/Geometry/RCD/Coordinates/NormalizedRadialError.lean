@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.QuadraticInteriorError
-import geometry.rcd.harmonic.QuadraticModelValues
+import Geometry.RCD.Harmonic.QuadraticInteriorError
+import Geometry.RCD.Harmonic.QuadraticModelValues
 
 namespace OAI
 

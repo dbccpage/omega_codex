@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedTraceWords
-import combinatorics.contingency_tables.rooted.RootedWarmStart
-import combinatorics.contingency_tables.counting.CompanionTargetTrace
+import Combinatorics.ContingencyTables.Rooted.RootedTraceWords
+import Combinatorics.ContingencyTables.Rooted.RootedWarmStart
+import Combinatorics.ContingencyTables.Counting.CompanionTargetTrace
 
 namespace OAI
 

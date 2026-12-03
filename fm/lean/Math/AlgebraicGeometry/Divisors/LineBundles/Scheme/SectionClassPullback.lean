@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.finite.GlobalSectionClassRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GlobalSectionClassRestriction
 
 /-! # Section Class Pullback -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Symplectic
-import representation_theory.hecke.radial_dilation.PairingTransport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Symplectic
+import RepresentationTheory.Hecke.RadialDilation.PairingTransport
 
 /-! # Coordinate Comparison -/
 

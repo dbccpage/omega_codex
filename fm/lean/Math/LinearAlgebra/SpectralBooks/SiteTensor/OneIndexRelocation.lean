@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.Limit
-import linear_algebra.spectral_books.Levels
-import linear_algebra.spectral_books.site_tensor.FiniteBound
-import linear_algebra.spectral_books.MarkedRelocation
+import LinearAlgebra.SpectralBooks.Limit
+import LinearAlgebra.SpectralBooks.Levels
+import LinearAlgebra.SpectralBooks.SiteTensor.FiniteBound
+import LinearAlgebra.SpectralBooks.MarkedRelocation
 
 /-! # Relocating one tensor index along a spectral interval
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.Diagonal
-import probability.sk_fluctuations.ScalarSourceJet
+import Probability.SKFluctuations.Diagonal
+import Probability.SKFluctuations.ScalarSourceJet
 
 namespace OAI
 

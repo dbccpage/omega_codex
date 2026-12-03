@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.RecordJensen
+import Analysis.CoulombRadii.RandomFields.RecordJensen
 
 namespace OAI
 

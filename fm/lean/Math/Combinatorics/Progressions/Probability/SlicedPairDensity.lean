@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SlicedPairAmplitude
-import combinatorics.progressions.lattices.RandomAffinePair
+import Combinatorics.Progressions.Estimates.SlicedPairAmplitude
+import Combinatorics.Progressions.Lattices.RandomAffinePair
 
 namespace OAI
 

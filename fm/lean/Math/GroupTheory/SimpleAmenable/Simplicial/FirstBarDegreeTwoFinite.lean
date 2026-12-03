@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.FirstBarStableH1
-import group_theory.simple_amenable.homology.MarkedLowHomology
+import GroupTheory.SimpleAmenable.Simplicial.FirstBarStableH1
+import GroupTheory.SimpleAmenable.Homology.MarkedLowHomology
 
 namespace OAI
 

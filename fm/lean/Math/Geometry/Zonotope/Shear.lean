@@ -1,5 +1,5 @@
-import geometry.zonotope.Support
-import geometry.zonotope.Determinant
+import Geometry.Zonotope.Support
+import Geometry.Zonotope.Determinant
 import Mathlib.LinearAlgebra.Determinant
 
 namespace OAI

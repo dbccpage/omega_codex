@@ -1,4 +1,4 @@
-import representation_theory.weil.local.PlanarIntegral
+import RepresentationTheory.Weil.Local.PlanarIntegral
 
 /-! # Complex Power Gaussian -/
 

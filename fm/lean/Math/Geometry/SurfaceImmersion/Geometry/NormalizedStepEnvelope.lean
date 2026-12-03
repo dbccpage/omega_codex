@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CorrectionErrorEnvelope
+import Geometry.SurfaceImmersion.Correction.CorrectionErrorEnvelope
 
 namespace OAI
 

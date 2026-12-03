@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.SignWireField
+import Optimization.LinearProgramming.Compression.SignWireField
 
 /-! The fixed row reader for the binary lattice sign-service ABI. -/
 namespace OAI

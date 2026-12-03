@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.AnalyzingProfileNormalization
+import Analysis.LipschitzHilbert.Packets.AnalyzingProfileNormalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.UnionCarrier
-import topology.artin_groups.harmonic.InsertOldIso
+import Topology.ArtinGroups.Harmonic.UnionCarrier
+import Topology.ArtinGroups.Harmonic.InsertOldIso
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.planar_l1.MainPersistence
-import combinatorics.planar_l1.ScaleHistory
-import combinatorics.planar_l1.SecondaryGain
+import Combinatorics.PlanarL1.MainPersistence
+import Combinatorics.PlanarL1.ScaleHistory
+import Combinatorics.PlanarL1.SecondaryGain
 
 namespace OAI
 

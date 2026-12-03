@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.TupleOccurrences
-import number_theory.two_point.bounds.CenteredWordExpansion
-import number_theory.two_point.bounds.MidpointCut
-import number_theory.two_point.bounds.PerfectRows
+import NumberTheory.TwoPoint.Walks.TupleOccurrences
+import NumberTheory.TwoPoint.Bounds.CenteredWordExpansion
+import NumberTheory.TwoPoint.Bounds.MidpointCut
+import NumberTheory.TwoPoint.Bounds.PerfectRows
 
 namespace OAI
 

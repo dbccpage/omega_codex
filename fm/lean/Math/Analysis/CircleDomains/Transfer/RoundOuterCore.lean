@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RealAnchoredBarriers
-import analysis.circle_domains.topology.JordanFillLimits
+import Analysis.CircleDomains.Modulus.RealAnchoredBarriers
+import Analysis.CircleDomains.Topology.JordanFillLimits
 
 namespace OAI
 

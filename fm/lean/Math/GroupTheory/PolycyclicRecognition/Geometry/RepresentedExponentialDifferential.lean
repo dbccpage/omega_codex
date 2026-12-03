@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialDuhamelDerivative
-import group_theory.polycyclic_recognition.geometry.TriangularOperatorAverage
-import group_theory.polycyclic_recognition.geometry.TriangularHeight
-import group_theory.polycyclic_recognition.algebra.GeneratorConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialDuhamelDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularOperatorAverage
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularHeight
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorConjugation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityReplicaNodeCovariance
-import probability.invariant_ising.cavity.CavityFiniteSpectralEntries
-import probability.invariant_ising.cavity.CavityCanonicalLabels
+import Probability.InvariantIsing.Cavity.CavityReplicaNodeCovariance
+import Probability.InvariantIsing.Cavity.CavityFiniteSpectralEntries
+import Probability.InvariantIsing.Cavity.CavityCanonicalLabels
 
 namespace OAI
 

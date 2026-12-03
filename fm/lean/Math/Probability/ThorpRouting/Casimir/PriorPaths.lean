@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.AssignmentSlots
+import Probability.ThorpRouting.Casimir.AssignmentSlots
 
 namespace OAI
 

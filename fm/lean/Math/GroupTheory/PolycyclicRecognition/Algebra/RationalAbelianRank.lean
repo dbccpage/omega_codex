@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AbelianSubgroupRank
-import group_theory.polycyclic_recognition.algebra.FiniteDimensionTorsionFree
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianSubgroupRank
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteDimensionTorsionFree
 import Mathlib.LinearAlgebra.Dimension.Localization
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Localization.FractionRing

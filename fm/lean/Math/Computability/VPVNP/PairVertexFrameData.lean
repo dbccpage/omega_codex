@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexActiveRoot
-import computability.vpvnp.PairTreeFrontierBudget
-import computability.vpvnp.PairSimulationLeafRoleHandler
+import Computability.VPVNP.PairVertexActiveRoot
+import Computability.VPVNP.PairTreeFrontierBudget
+import Computability.VPVNP.PairSimulationLeafRoleHandler
 
 /-! # The geometry and validator words retained throughout one vertex call -/
 

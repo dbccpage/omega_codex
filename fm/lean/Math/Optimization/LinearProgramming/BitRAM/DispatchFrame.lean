@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.DispatchCompiler
+import Optimization.LinearProgramming.BitRAM.DispatchCompiler
 
 /-! External application data in the even part of the address bank survives every
 dispatched bit instruction. Linked binary heap nodes occupy odd addresses. -/

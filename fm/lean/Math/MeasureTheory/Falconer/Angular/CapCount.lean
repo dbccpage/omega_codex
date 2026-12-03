@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.QuantitativeCaps
-import measure_theory.falconer.estimates.NonstationaryPower
+import MeasureTheory.Falconer.Angular.QuantitativeCaps
+import MeasureTheory.Falconer.Estimates.NonstationaryPower
 
 namespace OAI
 

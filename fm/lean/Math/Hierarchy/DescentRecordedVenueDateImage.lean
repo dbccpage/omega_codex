@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRecordedVenue
-import hierarchy.DescentPhysicalResetDateVenue
+import Hierarchy.DescentNamedRecordedVenue
+import Hierarchy.DescentPhysicalResetDateVenue
 
 namespace OAI
 /-! # Original issued reset fields at the actual selected final stage -/

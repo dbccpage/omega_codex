@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.ExternalMemoryProgram
+import Computability.MultitapeWeakETH.ExternalMemoryProgram
 
 /-! # External accesses, choice consumption and halts of a native descriptor call -/
 

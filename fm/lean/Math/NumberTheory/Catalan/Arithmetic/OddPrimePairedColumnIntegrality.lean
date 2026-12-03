@@ -1,4 +1,4 @@
-import number_theory.catalan.arithmetic.OddPrimeCentralZetaContraction
+import NumberTheory.Catalan.Arithmetic.OddPrimeCentralZetaContraction
 
 namespace OAI
 

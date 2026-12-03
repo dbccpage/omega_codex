@@ -1,4 +1,4 @@
-import analysis.lp_dimension.SymmetricLaws
+import Analysis.LpDimension.SymmetricLaws
 
 namespace OAI
 

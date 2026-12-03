@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPinnedGuards
+import Computability.BorderVNP.DiagonalPinnedGuards
 
 /-! # Shared physical coordinates for a signed column on a fixed public history -/
 

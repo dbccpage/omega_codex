@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.FatRectangleSum
-import analysis.lipschitz_hilbert.geometry.RectangleProjection
+import Analysis.LipschitzHilbert.Geometry.FatRectangleSum
+import Analysis.LipschitzHilbert.Geometry.RectangleProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientBot
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientBot
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChange
 
 /-! # Projective Base Change -/
 

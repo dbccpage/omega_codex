@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.DimensionSpecialization
-import algebraic_geometry.pel_moduli.integral_model.GeneratingFiberConnectedness
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.DimensionSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.GeneratingFiberConnectedness
 
 /-! # Generating Dimension Specialization -/
 

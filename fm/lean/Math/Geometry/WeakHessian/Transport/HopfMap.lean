@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.SlopeApprox
-import geometry.weak_hessian.sobolev.CheegerEnergyCongrAe
-import geometry.weak_hessian.transport.HopfObjective
+import Geometry.WeakHessian.LocalBounds.SlopeApprox
+import Geometry.WeakHessian.Sobolev.CheegerEnergyCongrAe
+import Geometry.WeakHessian.Transport.HopfObjective
 
 namespace OAI
 

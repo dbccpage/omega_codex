@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamBurstProbeStepWords
-import computability.border_vnp.TeamProbeEmit
-import computability.border_vnp.TeamWordAssignments
+import Computability.BorderVNP.TeamBurstProbeStepWords
+import Computability.BorderVNP.TeamProbeEmit
+import Computability.BorderVNP.TeamWordAssignments
 
 /-! # One physical probe in a team's consecutive burst read
 

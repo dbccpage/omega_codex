@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatMarkovKernel
-import geometry.rcd.heat.BoundedHeatSemigroup
+import Geometry.RCD.Heat.HeatMarkovKernel
+import Geometry.RCD.Heat.BoundedHeatSemigroup
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 namespace OAI

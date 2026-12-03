@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.calculus.RnDerivRestrictReference
-import geometry.weak_hessian.entropy.CenteredMulLogDeriv
-import geometry.weak_hessian.entropy.EntropyCell
-import geometry.weak_hessian.geodesics.Join
+import Geometry.WeakHessian.Calculus.RnDerivRestrictReference
+import Geometry.WeakHessian.Entropy.CenteredMulLogDeriv
+import Geometry.WeakHessian.Entropy.EntropyCell
+import Geometry.WeakHessian.Geodesics.Join
 
 namespace OAI
 

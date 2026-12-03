@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarStrictCascade
-import probability.invariant_ising.cavity.CavityFiniteModelNumerator
+import Probability.InvariantIsing.Cavity.CavityHaarStrictCascade
+import Probability.InvariantIsing.Cavity.CavityFiniteModelNumerator
 
 namespace OAI
 

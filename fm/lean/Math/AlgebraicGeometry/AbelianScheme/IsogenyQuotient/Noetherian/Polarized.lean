@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.IsotropicDual
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PositivePolarization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ScalarComplement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.IsotropicDual
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PositivePolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ScalarComplement
 
 /-! # Polarized -/
 

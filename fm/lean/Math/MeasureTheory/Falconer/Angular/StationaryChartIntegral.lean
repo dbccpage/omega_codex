@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationaryChartAmplitude
+import MeasureTheory.Falconer.Angular.StationaryChartAmplitude
 import Mathlib.Analysis.Complex.Exponential
 
 namespace OAI

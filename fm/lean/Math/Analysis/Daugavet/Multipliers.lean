@@ -1,4 +1,4 @@
-import analysis.daugavet.SliceCharacterization
+import Analysis.Daugavet.SliceCharacterization
 
 namespace OAI
 

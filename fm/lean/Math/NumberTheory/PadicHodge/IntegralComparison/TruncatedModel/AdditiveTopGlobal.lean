@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopOrdered
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelAdditiveTop
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopOrdered
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelAdditiveTop
 
 /-! # Additive Top Global -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SmoothConvergence
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallForms
-import analysis.hodge_theory.Pure
-import representation_theory.theta.kernel.IntrinsicExterior
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SmoothConvergence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallForms
+import Analysis.HodgeTheory.Pure
+import RepresentationTheory.Theta.Kernel.IntrinsicExterior
 
 /-! # Pure Top Coefficient -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSourcePhysicalReportCursor
-import computability.border_vnp.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalSourcePhysicalReportCursor
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
 
 /-! # The source report and fragment header of an attained frozen opening -/
 

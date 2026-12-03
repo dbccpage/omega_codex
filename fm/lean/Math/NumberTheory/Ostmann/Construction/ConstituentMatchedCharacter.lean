@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentCharacterCore
-import number_theory.ostmann.construction.RetainedCharacterGraph
+import NumberTheory.Ostmann.Construction.ConstituentCharacterCore
+import NumberTheory.Ostmann.Construction.RetainedCharacterGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuadraticConjugation
-import representation_theory.weil.unitary_splitting.QuadraticNorm
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuadraticConjugation
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticNorm
 
 /-! # Quadratic Trace -/
 

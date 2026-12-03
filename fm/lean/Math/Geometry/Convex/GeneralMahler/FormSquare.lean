@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.ScalarForm
-import geometry.convex.general_mahler.Eq13
+import Geometry.Convex.GeneralMahler.ScalarForm
+import Geometry.Convex.GeneralMahler.Eq13
 
 namespace OAI
 /-! §04 profile quadratic identity. -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.IntrinsicRegularSpectrum
-import algebraic_geometry.formal_geometry.completion.endomorphism.EndomorphismAction
-import algebraic_geometry.formal_geometry.completion.RegularSpectrumTransfer
+import AlgebraicGeometry.FormalGeometry.Completion.IntrinsicRegularSpectrum
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.EndomorphismAction
+import AlgebraicGeometry.FormalGeometry.Completion.RegularSpectrumTransfer
 
 /-! # Intrinsic Weil -/
 

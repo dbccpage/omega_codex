@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationWeightedReader
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationWeightedReader
 
 namespace OAI
 

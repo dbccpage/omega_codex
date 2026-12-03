@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionSurfaces
-import analysis.riesz_rectifiability.restart.ActiveCellSurfaceApproximation
+import Analysis.RieszRectifiability.Restart.ActiveRegionSurfaces
+import Analysis.RieszRectifiability.Restart.ActiveCellSurfaceApproximation
 
 namespace OAI
 

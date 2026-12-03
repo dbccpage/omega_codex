@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.OppositeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.OppositeComparison
 
 /-! # Projective Basic -/
 

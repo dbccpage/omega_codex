@@ -1,8 +1,8 @@
-import hierarchy.DescentResetCanvasIngressShape
-import hierarchy.DescentResetCanvasAmount
-import hierarchy.DescentVenueExprSlabs
-import hierarchy.DescentVenueSlabPhase
-import hierarchy.DescentResetSignedTokens
+import Hierarchy.DescentResetCanvasIngressShape
+import Hierarchy.DescentResetCanvasAmount
+import Hierarchy.DescentVenueExprSlabs
+import Hierarchy.DescentVenueSlabPhase
+import Hierarchy.DescentResetSignedTokens
 
 namespace OAI
 /-! # Old funded columns and incidences at the fixed lane width of a reset -/

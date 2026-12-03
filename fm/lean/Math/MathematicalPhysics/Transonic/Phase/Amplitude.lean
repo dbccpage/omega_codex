@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.PhysicalFlux
+import MathematicalPhysics.Transonic.Phase.PhysicalFlux
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechPresheaf
-import number_theory.padic_hodge.integral_comparison.truncated_model.PresheafSliceDiagram
-import number_theory.padic_hodge.integral_comparison.truncated_model.EtaleSliceResolution
-import algebraic_geometry.crystalline.cohomology.base.SmallEtaleCover
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalCechTotal
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalAugmentationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PresheafSliceDiagram
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.EtaleSliceResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallEtaleCover
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalCechTotal
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalAugmentationNaturality
 
 /-! # Refined Slice Resolution -/
 

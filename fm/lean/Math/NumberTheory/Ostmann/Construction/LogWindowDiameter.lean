@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.ostmann.construction.FiniteIntervalPacking
+import NumberTheory.Ostmann.Construction.FiniteIntervalPacking
 
 namespace OAI
 

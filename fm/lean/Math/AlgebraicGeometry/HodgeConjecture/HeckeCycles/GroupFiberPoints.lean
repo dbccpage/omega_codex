@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupBaseChange
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberGeneration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberGeneration
 
 /-! # Group Fiber Points -/
 

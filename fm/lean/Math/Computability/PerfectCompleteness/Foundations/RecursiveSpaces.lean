@@ -1,5 +1,5 @@
 import Mathlib.Basic.Finite.Prod
-import computability.perfect_completeness.foundations.PartitionsLemmas
+import Computability.PerfectCompleteness.Foundations.PartitionsLemmas
 
 namespace OAI
 

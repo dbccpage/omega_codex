@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.ChernEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LoopTrianglePairing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ChernEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LoopTrianglePairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPairing
 
 /-! # Chern Integral Periods -/
 

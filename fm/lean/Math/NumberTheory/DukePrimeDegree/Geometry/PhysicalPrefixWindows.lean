@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LargePhysicalRectangles
+import NumberTheory.DukePrimeDegree.Geometry.LargePhysicalRectangles
 
 namespace OAI
 

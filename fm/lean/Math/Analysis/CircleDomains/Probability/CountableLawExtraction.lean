@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.CodeModulusExtraction
+import Analysis.CircleDomains.Modulus.CodeModulusExtraction
 
 namespace OAI
 

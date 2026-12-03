@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlData
-import optimization.linear_programming.price_game.LearningPathMachine
+import Optimization.LinearProgramming.PriceGame.ControlData
+import Optimization.LinearProgramming.PriceGame.LearningPathMachine
 
 /-! Canonical bit-stack encodings of the first-order trial data. Lists use one element
 marker and one framed payload per entry. Product fields occur in declaration order. -/

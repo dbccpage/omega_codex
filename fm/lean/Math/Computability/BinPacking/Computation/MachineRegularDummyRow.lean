@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.computation.MachineCloudPadding
-import computability.bin_packing.pcp.PreprocessingLazyWords
+import Computability.BinPacking.Computation.MachineCloudPadding
+import Computability.BinPacking.PCP.PreprocessingLazyWords
 
 namespace OAI
 

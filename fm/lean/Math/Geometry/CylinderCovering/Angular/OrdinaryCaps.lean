@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.OrdinaryCapsDefinitions
-import geometry.cylinder_covering.convexity.GeneralCapArea
+import Geometry.CylinderCovering.Angular.OrdinaryCapsDefinitions
+import Geometry.CylinderCovering.Convexity.GeneralCapArea
 
 namespace OAI
 

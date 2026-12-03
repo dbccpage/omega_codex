@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.CompactChosenFamilies
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsYZQuotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactChosenFamilies
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsYZQuotients
 
 /-! # Ordinary Kernel Families -/
 

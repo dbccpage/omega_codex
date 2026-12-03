@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.collisions.Insertion
-import analysis.hard_sphere.geometry.GridAlignment
+import Analysis.HardSphere.Collisions.Insertion
+import Analysis.HardSphere.Geometry.GridAlignment
 
 namespace OAI
 

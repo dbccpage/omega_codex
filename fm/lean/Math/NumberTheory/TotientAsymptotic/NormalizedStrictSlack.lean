@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.StrictSlackShell
+import NumberTheory.TotientAsymptotic.StrictSlackShell
 
 namespace OAI
 

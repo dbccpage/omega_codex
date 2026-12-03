@@ -1,4 +1,4 @@
-import probability.free_ising.ising.CanonicalPosteriorStops
+import Probability.FreeIsing.Ising.CanonicalPosteriorStops
 
 namespace OAI
 

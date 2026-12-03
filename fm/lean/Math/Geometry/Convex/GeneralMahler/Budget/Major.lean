@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Roots
+import Geometry.Convex.GeneralMahler.Budget.Roots
 
 namespace OAI
 /-! Piecewise kernel square estimates will use these scaled integrable

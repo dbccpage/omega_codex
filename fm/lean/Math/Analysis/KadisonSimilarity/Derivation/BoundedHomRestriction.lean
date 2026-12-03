@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.similarity.SimilarityRetract
+import Analysis.KadisonSimilarity.Similarity.SimilarityRetract
 
 namespace OAI
 

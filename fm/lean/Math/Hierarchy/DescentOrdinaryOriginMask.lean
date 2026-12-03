@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarBookColumns
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentScalarBookColumns
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # The original selected actor of each occupied ordinary receiver row -/

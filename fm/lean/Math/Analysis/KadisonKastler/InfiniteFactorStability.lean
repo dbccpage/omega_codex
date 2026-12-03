@@ -1,12 +1,12 @@
-import analysis.kadison_kastler.FixedFactorPublishedInputs
-import analysis.kadison_kastler.FixedTensorAbsorption
-import analysis.kadison_kastler.ExpectedModelStability
-import analysis.kadison_kastler.FactorStability
-import analysis.kadison_kastler.TypeIMatrixPreparation
-import analysis.kadison_kastler.SpatialTensorModulus
-import analysis.kadison_kastler.SpatialCompleteGap
-import analysis.kadison_kastler.SpatialMatrixGap
-import analysis.kadison_kastler.SpatialSeparability
+import Analysis.KadisonKastler.FixedFactorPublishedInputs
+import Analysis.KadisonKastler.FixedTensorAbsorption
+import Analysis.KadisonKastler.ExpectedModelStability
+import Analysis.KadisonKastler.FactorStability
+import Analysis.KadisonKastler.TypeIMatrixPreparation
+import Analysis.KadisonKastler.SpatialTensorModulus
+import Analysis.KadisonKastler.SpatialCompleteGap
+import Analysis.KadisonKastler.SpatialMatrixGap
+import Analysis.KadisonKastler.SpatialSeparability
 
 namespace OAI
 

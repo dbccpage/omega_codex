@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalExecUnique
-import hierarchy.DescentNamedRetainedMovement
-import hierarchy.DescentNamedEarlierPlacement
-import hierarchy.DescentNamedPacketRankEntry
+import Hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentNamedRetainedMovement
+import Hierarchy.DescentNamedEarlierPlacement
+import Hierarchy.DescentNamedPacketRankEntry
 
 namespace OAI
 /-! Both original movement panels and their seven-field payloads follow from the preceding venue and its archive. -/

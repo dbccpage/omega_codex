@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceDetectorCancellation
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceDetectorCancellation
 
 namespace OAI
 

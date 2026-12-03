@@ -1,19 +1,19 @@
-import combinatorics.snaky_certificate.Equations00
-import combinatorics.snaky_certificate.Equations01
-import combinatorics.snaky_certificate.Equations02
-import combinatorics.snaky_certificate.Equations03
-import combinatorics.snaky_certificate.Equations04
-import combinatorics.snaky_certificate.Equations05
-import combinatorics.snaky_certificate.Equations06
-import combinatorics.snaky_certificate.Equations07
-import combinatorics.snaky_certificate.Equations08
-import combinatorics.snaky_certificate.Equations09
-import combinatorics.snaky_certificate.Equations10
-import combinatorics.snaky_certificate.Equations11
-import combinatorics.snaky_certificate.Equations12
-import combinatorics.snaky_certificate.Equations13
-import combinatorics.snaky_certificate.Equations14
-import combinatorics.snaky_certificate.Equations15
+import Combinatorics.SnakyCertificate.Equations00
+import Combinatorics.SnakyCertificate.Equations01
+import Combinatorics.SnakyCertificate.Equations02
+import Combinatorics.SnakyCertificate.Equations03
+import Combinatorics.SnakyCertificate.Equations04
+import Combinatorics.SnakyCertificate.Equations05
+import Combinatorics.SnakyCertificate.Equations06
+import Combinatorics.SnakyCertificate.Equations07
+import Combinatorics.SnakyCertificate.Equations08
+import Combinatorics.SnakyCertificate.Equations09
+import Combinatorics.SnakyCertificate.Equations10
+import Combinatorics.SnakyCertificate.Equations11
+import Combinatorics.SnakyCertificate.Equations12
+import Combinatorics.SnakyCertificate.Equations13
+import Combinatorics.SnakyCertificate.Equations14
+import Combinatorics.SnakyCertificate.Equations15
 
 namespace OAI
 

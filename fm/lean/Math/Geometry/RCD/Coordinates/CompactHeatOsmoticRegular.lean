@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.BoundedHeatLogRegular
-import geometry.rcd.heat.CompactHeatOsmoticGradient
+import Geometry.RCD.Coordinates.BoundedHeatLogRegular
+import Geometry.RCD.Heat.CompactHeatOsmoticGradient
 
 namespace OAI
 

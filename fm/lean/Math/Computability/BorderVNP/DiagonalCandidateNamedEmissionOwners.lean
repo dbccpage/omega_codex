@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidatePublishedOwners
+import Computability.BorderVNP.DiagonalCandidatePublishedOwners
 
 /-! # Receiving owners at the group labels of the original packet -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.GlobalScalarConjugation
+import AlgebraicGeometry.DivisorClass.Chern.GlobalScalarConjugation
 
 /-! # Curvature Potential -/
 

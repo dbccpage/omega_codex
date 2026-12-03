@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.ScaledCoefficientLaw
-import number_theory.joint_dickman.counting.CoefficientWindow
-import number_theory.joint_dickman.amplification.AdditivePhaseBridge
-import number_theory.joint_dickman.amplification.CompactOscillatorySupport
+import NumberTheory.JointDickman.Counting.ScaledCoefficientLaw
+import NumberTheory.JointDickman.Counting.CoefficientWindow
+import NumberTheory.JointDickman.Amplification.AdditivePhaseBridge
+import NumberTheory.JointDickman.Amplification.CompactOscillatorySupport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.conjugate_points.Distance
-import geometry.conjugate_points.Convexity
-import geometry.conjugate_points.FundamentalGroup
-import geometry.conjugate_points.NoConjugatePoints
+import Geometry.ConjugatePoints.Distance
+import Geometry.ConjugatePoints.Convexity
+import Geometry.ConjugatePoints.FundamentalGroup
+import Geometry.ConjugatePoints.NoConjugatePoints
 
 namespace OAI
 

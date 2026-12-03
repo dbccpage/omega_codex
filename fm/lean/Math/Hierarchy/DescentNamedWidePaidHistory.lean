@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedWidePlacedSeed
-import hierarchy.DescentWideFullPins
+import Hierarchy.DescentNamedWidePlacedSeed
+import Hierarchy.DescentWideFullPins
 
 namespace OAI
 /-! # One initial Boolean assignment for paid terminal words, exterior proposals, and every epoch choice -/

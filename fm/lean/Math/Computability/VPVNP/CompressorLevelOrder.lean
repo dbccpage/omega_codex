@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorExecutionLevels
+import Computability.VPVNP.CompressorExecutionLevels
 
 /-!
 # Order of the selected compressor levels

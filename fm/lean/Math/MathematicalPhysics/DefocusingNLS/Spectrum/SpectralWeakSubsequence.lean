@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactWeak
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactWeak
 import Mathlib.Analysis.Normed.Module.WeakDual
 import Mathlib.Analysis.InnerProductSpace.Dual
 

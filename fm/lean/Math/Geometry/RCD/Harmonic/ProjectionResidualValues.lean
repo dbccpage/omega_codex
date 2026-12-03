@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ColumnRepresentatives
-import geometry.rcd.harmonic.RescaledRadialFunction
+import Geometry.RCD.Harmonic.ColumnRepresentatives
+import Geometry.RCD.Harmonic.RescaledRadialFunction
 
 namespace OAI
 

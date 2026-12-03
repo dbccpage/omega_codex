@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Restriction
+import Analysis.InterpolatedFactors.Restriction
 
 namespace OAI
 

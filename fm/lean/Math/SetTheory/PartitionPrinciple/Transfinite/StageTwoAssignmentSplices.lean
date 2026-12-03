@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.AssignmentIndexLevels
-import set_theory.partition_principle.geometry.GroundNiceRefinementVisibility
+import SetTheory.PartitionPrinciple.Geometry.AssignmentIndexLevels
+import SetTheory.PartitionPrinciple.Geometry.GroundNiceRefinementVisibility
 
 namespace OAI
 

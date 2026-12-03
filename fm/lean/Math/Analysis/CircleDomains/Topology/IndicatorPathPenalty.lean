@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PathOccupation
+import Analysis.CircleDomains.Probability.PathOccupation
 
 namespace OAI
 

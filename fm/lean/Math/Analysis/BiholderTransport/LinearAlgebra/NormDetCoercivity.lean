@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.EigenOrder
-import analysis.biholder_transport.linear_algebra.CompactConorm
+import Analysis.BiholderTransport.LinearAlgebra.EigenOrder
+import Analysis.BiholderTransport.LinearAlgebra.CompactConorm
 
 namespace OAI
 

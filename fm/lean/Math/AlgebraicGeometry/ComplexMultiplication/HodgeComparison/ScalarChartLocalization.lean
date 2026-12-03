@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLp
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevIs
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevIs
 
 /-! # Scalar Chart Localization -/
 

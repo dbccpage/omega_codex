@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.LatticeResidues
+import Geometry.HeilbronnTriangle.LatticeResidues
 
 namespace OAI
 

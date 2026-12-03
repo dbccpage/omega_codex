@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.estimates.AssemblyInnerEnergyMem
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Estimates.AssemblyInnerEnergyMem
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.ChainRule
-import analysis.pde.elliptic.HessianTrace
-import analysis.pde.elliptic.LinearCalculus
+import Analysis.PDE.Elliptic.Boundary.ChainRule
+import Analysis.PDE.Elliptic.HessianTrace
+import Analysis.PDE.Elliptic.LinearCalculus
 
 /-! Exact second-order chain rule in the real Hessian-operator form. -/
 

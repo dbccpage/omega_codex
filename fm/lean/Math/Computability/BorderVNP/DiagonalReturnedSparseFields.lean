@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedSparseReportLaunch
-import computability.border_vnp.DiagonalSignedGlobalSparseLaunch
+import Computability.BorderVNP.DiagonalSignedSparseReportLaunch
+import Computability.BorderVNP.DiagonalSignedGlobalSparseLaunch
 
 /-! # Compact signed sparse inputs on every actual returned report row -/
 

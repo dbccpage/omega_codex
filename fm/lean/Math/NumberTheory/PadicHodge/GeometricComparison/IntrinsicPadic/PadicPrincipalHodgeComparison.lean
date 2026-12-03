@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicSmallCoefficientHodge
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalCoefficientLevel
-import number_theory.padic_hodge.geometric_comparison.cech.TotalTruncation
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicSmallCoefficientHodge
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalCoefficientLevel
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalTruncation
 
 /-! # Padic Principal Hodge Comparison -/
 

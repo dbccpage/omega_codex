@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.PushforwardCoordinates
-import algebraic_topology.de_rham.comparison.CechTotalFunctor
+import AlgebraicGeometry.Comparison.Betti.Cech.PushforwardCoordinates
+import AlgebraicTopology.DeRham.Comparison.CechTotalFunctor
 
 /-! # Pushforward Functor -/
 

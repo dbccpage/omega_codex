@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.AllocatedHomogeneous
-import number_theory.dirichlet_l.energy.ChildState
+import NumberTheory.DirichletL.Energy.AllocatedHomogeneous
+import NumberTheory.DirichletL.Energy.ChildState
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.IncomingSection
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionComplex
-import number_theory.padic_hodge.integral_comparison.bounded_level.Resolution
+import NumberTheory.PadicHodge.GeometricComparison.IncomingSection
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.Resolution
 
 /-! # Open Section Level -/
 

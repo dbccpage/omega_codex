@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.MatrixExpectationNested
-import analysis.commutator.MatrixScalarApproximation
-import analysis.commutator.MatrixTensor
-import analysis.commutator.NormalSubalgebra
-import analysis.commutator.RelativeMatrix
+import Analysis.Commutator.MatrixExpectationNested
+import Analysis.Commutator.MatrixScalarApproximation
+import Analysis.Commutator.MatrixTensor
+import Analysis.Commutator.NormalSubalgebra
+import Analysis.Commutator.RelativeMatrix
 
 namespace OAI
 

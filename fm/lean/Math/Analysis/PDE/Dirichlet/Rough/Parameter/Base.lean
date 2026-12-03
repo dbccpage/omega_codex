@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.parameter.SolutionCurves
-import analysis.pde.schauder.calculus.parameter.Zero
+import Analysis.PDE.Dirichlet.Rough.Parameter.SolutionCurves
+import Analysis.PDE.Schauder.Calculus.Parameter.Zero
 
 noncomputable section
 open Set Module

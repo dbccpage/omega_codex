@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ParentCellGeometry
-import measure_theory.falconer.angular.RotatedBinPartition
+import MeasureTheory.Falconer.Recursion.ParentCellGeometry
+import MeasureTheory.Falconer.Angular.RotatedBinPartition
 
 namespace OAI
 

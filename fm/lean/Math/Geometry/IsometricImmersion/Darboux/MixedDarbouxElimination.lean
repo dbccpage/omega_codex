@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.MixedCoordinateCalculus
-import geometry.isometric_immersion.estimates.ActualRemainderFactors
+import Geometry.IsometricImmersion.Calculus.MixedCoordinateCalculus
+import Geometry.IsometricImmersion.Estimates.ActualRemainderFactors
 
 namespace OAI
 

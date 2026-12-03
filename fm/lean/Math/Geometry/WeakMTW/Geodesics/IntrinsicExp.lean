@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.CompleteExistence
+import Geometry.WeakMTW.Geodesics.CompleteExistence
 
 namespace OAI
 

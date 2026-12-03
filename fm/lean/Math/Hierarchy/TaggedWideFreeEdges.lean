@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.LiveHeaderBits
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Logic.Equiv.Prod

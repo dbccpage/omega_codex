@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixProductStateSwap
-import analysis.kadison_kastler.ProductStateIrreducible
-import analysis.kadison_kastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.MatrixProductStateSwap
+import Analysis.KadisonKastler.ProductStateIrreducible
+import Analysis.KadisonKastler.PublishedCentralDecomposition
 
 namespace OAI
 

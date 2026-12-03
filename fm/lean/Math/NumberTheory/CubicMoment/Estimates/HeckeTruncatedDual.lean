@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeSmoothDual
+import NumberTheory.CubicMoment.Estimates.HeckeSmoothDual
 
 namespace OAI
 

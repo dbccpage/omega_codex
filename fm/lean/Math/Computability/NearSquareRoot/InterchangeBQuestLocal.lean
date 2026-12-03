@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Fat
-import computability.near_square_root.BoundedProgram
+import Computability.IntegerMultiplication.Strip.Fat
+import Computability.NearSquareRoot.BoundedProgram
 
 /-!
 # Bounded P192 local scans

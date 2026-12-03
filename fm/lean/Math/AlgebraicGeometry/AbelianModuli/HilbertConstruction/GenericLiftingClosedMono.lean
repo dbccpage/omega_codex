@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.GenericLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiFiniteQuasiProjectivity
-import algebraic_geometry.picard.theta_construction.NoetherianSpecializationClosed
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.GenericLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiFiniteQuasiProjectivity
+import AlgebraicGeometry.Picard.ThetaConstruction.NoetherianSpecializationClosed
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Generic Lifting Closed Mono -/

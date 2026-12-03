@@ -1,5 +1,5 @@
-import probability.spanning_forest.AllPairObservation
-import probability.spanning_forest.GraphTreePosterior
+import Probability.SpanningForest.AllPairObservation
+import Probability.SpanningForest.GraphTreePosterior
 
 namespace OAI
 

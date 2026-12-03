@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshXorNativeStage
+import Computability.NearSquareRoot.PhysicalWalshXorNativeStage
 
 /-! # Running an arbitrary named native matrix row in each high-prefix block -/
 

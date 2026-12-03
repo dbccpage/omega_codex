@@ -1,4 +1,4 @@
-import probability.cube_shuffle.RecursiveDensity
+import Probability.CubeShuffle.RecursiveDensity
 
 namespace OAI
 

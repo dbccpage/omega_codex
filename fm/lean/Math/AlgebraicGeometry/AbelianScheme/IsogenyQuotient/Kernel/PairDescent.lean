@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.PairCechMaps
-import algebraic_geometry.picard.poincare_bundle.PullHom
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.PairCechMaps
+import AlgebraicGeometry.Picard.PoincareBundle.PullHom
 
 /-! # Pair Descent -/
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.Diagram
-import arithmetic_geometry.models.DiagramComposition
+import ArithmeticGeometry.Models.SpreadingOut.Diagram
+import ArithmeticGeometry.Models.DiagramComposition
 
 /-! # Generic Morphisms -/
 

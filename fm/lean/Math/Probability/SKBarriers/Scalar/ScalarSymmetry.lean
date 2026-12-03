@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSpinRecursion
+import Probability.SKBarriers.Scalar.ScalarSpinRecursion
 
 namespace OAI
 

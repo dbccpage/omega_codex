@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CircuitToFeedback
+import LinearAlgebra.FiniteFourier.CircuitToFeedback
 
 /-! # Nilpotence of the delayed state matrix of an acyclic circuit -/
 

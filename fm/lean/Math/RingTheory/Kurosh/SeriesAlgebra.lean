@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.kurosh.FreeSeries
+import RingTheory.Kurosh.FreeSeries
 
 namespace OAI
 

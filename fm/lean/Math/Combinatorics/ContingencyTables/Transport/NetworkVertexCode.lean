@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BoundedTableFeasibility
-import combinatorics.contingency_tables.machines.ResidualGraphProgram
+import Combinatorics.ContingencyTables.Transport.BoundedTableFeasibility
+import Combinatorics.ContingencyTables.Machines.ResidualGraphProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFullResidues
-import number_theory.ostmann.arithmetic.MovingOriginalGiantWeight
+import NumberTheory.Ostmann.Arithmetic.MovingFullResidues
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalGiantWeight
 
 namespace OAI
 

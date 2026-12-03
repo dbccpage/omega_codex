@@ -1,4 +1,4 @@
-import category_theory.globular.Boundary
+import CategoryTheory.Globular.Boundary
 
 namespace OAI
 

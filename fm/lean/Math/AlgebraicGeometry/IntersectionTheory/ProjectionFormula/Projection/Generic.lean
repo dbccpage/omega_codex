@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.IncidenceChoice
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.IncidenceChoice
 
 /-! # Generic -/
 

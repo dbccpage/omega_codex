@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.Pushforward
-import algebraic_geometry.comparison.betti.SchemeModuleStalkPullback
+import AlgebraicGeometry.Comparison.Betti.Analytification.Pushforward
+import AlgebraicGeometry.Comparison.Betti.SchemeModuleStalkPullback
 
 /-! # Pushforward Unit Germs -/
 

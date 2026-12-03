@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.FilteringCrossLimit
+import Probability.FreeIsing.Posterior.FilteringCrossLimit
 
 namespace OAI
 

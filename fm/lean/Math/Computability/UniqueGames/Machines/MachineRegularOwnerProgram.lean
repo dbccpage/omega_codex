@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineRegularOriginalBody
-import computability.unique_games.machines.MachineRegularOwnerCleanup
-import computability.unique_games.pcp.PreprocessingRegularLoopWordsLemmas
+import Computability.UniqueGames.Machines.MachineRegularOriginalBody
+import Computability.UniqueGames.Machines.MachineRegularOwnerCleanup
+import Computability.UniqueGames.PCP.PreprocessingRegularLoopWordsLemmas
 
 namespace OAI
 

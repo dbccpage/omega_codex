@@ -1,4 +1,4 @@
-import analysis.henon_emden.PairPressure
+import Analysis.HenonEmden.PairPressure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FiniteQuadraticDyadic
+import RepresentationTheory.Weil.Local.FiniteQuadraticDyadic
 import Mathlib.GroupTheory.Perm.Cycle.Type
 
 /-! # Finite Quadratic Pieces -/

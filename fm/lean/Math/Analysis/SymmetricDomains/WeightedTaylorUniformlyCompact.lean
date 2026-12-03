@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.InteriorBallsTotallyReal
-import analysis.symmetric_domains.NormalOffsetNoncollapse
+import Analysis.SymmetricDomains.InteriorBallsTotallyReal
+import Analysis.SymmetricDomains.NormalOffsetNoncollapse
 
 namespace OAI
 

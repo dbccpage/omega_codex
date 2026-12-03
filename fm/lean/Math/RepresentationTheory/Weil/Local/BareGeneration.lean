@@ -1,4 +1,4 @@
-import representation_theory.weil.local.BruhatCosets
+import RepresentationTheory.Weil.Local.BruhatCosets
 
 /-! # Bare Generation -/
 

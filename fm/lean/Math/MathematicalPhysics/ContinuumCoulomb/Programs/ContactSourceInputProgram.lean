@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.ContactLocalInputProgram
-import mathematical_physics.continuum_coulomb.programs.ContactGeometryBlockProgram
-import mathematical_physics.continuum_coulomb.programs.MediatorListProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactLocalInputProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactGeometryBlockProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorListProgram
 
 namespace OAI
 

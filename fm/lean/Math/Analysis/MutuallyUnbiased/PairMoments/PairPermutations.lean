@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import analysis.mutually_unbiased.pair_moments.PairCharges
+import Analysis.MutuallyUnbiased.PairMoments.PairCharges
 
 namespace OAI
 

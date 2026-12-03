@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.RescaledChildChartGluing
-import analysis.riesz_rectifiability.surfaces.BoundedNormalizedBallCharts
-import analysis.riesz_rectifiability.surfaces.FiniteChartParameterPacking
+import Analysis.RieszRectifiability.Surfaces.RescaledChildChartGluing
+import Analysis.RieszRectifiability.Surfaces.BoundedNormalizedBallCharts
+import Analysis.RieszRectifiability.Surfaces.FiniteChartParameterPacking
 
 namespace OAI
 

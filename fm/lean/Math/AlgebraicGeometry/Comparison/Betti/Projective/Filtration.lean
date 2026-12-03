@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.HodgeBidegreeIndex
-import analysis.hodge_theory.decomposition.Constructions
+import AlgebraicGeometry.Comparison.Betti.HodgeBidegreeIndex
+import Analysis.HodgeTheory.Decomposition.Constructions
 
 /-! # Filtration -/
 

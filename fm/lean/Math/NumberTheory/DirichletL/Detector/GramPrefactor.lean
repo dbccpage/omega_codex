@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramWeightedFrequency
-import number_theory.dirichlet_l.detector.GramIdealSummation
+import NumberTheory.DirichletL.Detector.GramWeightedFrequency
+import NumberTheory.DirichletL.Detector.GramIdealSummation
 
 namespace OAI
 

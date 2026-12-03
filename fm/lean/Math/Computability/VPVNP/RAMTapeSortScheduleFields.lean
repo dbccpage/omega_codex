@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMSortCostLayout
-import computability.vpvnp.RAMTapeSuccessorFields
+import Computability.VPVNP.RAMSortCostLayout
+import Computability.VPVNP.RAMTapeSuccessorFields
 
 /-!
 # Streaming the physical exchange blocks in stage order

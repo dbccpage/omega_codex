@@ -1,4 +1,4 @@
-import probability.sle.geometry.FiniteStoppedScalar
+import Probability.SLE.Geometry.FiniteStoppedScalar
 
 namespace OAI
 

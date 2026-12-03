@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AutomorphySections
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import RepresentationTheory.Theta.Geometric.AutomorphySections
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Automorphic Families -/
 

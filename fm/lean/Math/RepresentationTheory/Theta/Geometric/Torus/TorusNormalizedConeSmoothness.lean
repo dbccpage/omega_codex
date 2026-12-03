@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.Affine
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.Manifold
-import geometry.complex_torus.riemann_projectivity.AffineCone
+import RepresentationTheory.Theta.Geometric.Torus.Affine
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
+import Geometry.ComplexTorus.RiemannProjectivity.AffineCone
 
 /-! # Torus Normalized Cone Smoothness -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystChargedSlab
-import hierarchy.ProbeFixedNativeBoards
+import Hierarchy.ProtocolRAMCatalystChargedSlab
+import Hierarchy.ProbeFixedNativeBoards
 
 namespace OAI
 /-! # Fixed physical start and end of the original signed archive -/

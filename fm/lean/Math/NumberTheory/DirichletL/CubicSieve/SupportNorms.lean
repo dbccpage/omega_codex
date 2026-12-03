@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.SmoothSummands
-import number_theory.dirichlet_l.poisson.LatticeEnvelopes
+import NumberTheory.DirichletL.Eisenstein.SmoothSummands
+import NumberTheory.DirichletL.Poisson.LatticeEnvelopes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.HypersurfaceRetraction
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
+import AlgebraicGeometry.Resolution.Blowups.Etale.HypersurfaceRetraction
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
 
 /-! # Hypersurface Boundary Fiber -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTWorkingLength
-import number_theory.two_point.short_intervals.MRTResolution
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingLength
+import NumberTheory.TwoPoint.ShortIntervals.MRTResolution
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingOneDimensional
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOneDimensional
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

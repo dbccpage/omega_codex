@@ -1,5 +1,5 @@
-import representation_theory.young_symmetry.UnitaryModel
-import probability.cube_shuffle.DimensionEstimates
+import RepresentationTheory.YoungSymmetry.UnitaryModel
+import Probability.CubeShuffle.DimensionEstimates
 
 namespace OAI
 

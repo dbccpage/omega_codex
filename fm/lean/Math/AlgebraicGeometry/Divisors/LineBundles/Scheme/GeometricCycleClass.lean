@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.ProjectiveCycleClass
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteCycleClass
-import algebraic_geometry.cycle_class.thom.GeometricTrace
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ProjectiveCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteCycleClass
+import AlgebraicGeometry.CycleClass.Thom.GeometricTrace
 
 /-! # Geometric Cycle Class -/
 

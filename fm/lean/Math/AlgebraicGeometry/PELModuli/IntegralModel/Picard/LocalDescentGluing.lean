@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
-import algebraic_geometry.pel_moduli.integral_model.picard.IntrinsicOpenSquare
-import algebraic_geometry.isogenies.neighbor_counting.AdjointSquareFactorization
-import algebraic_geometry.pel_moduli.integral_model.picard.FaithfulPullbackUnit
-import algebraic_geometry.pel_moduli.integral_model.picard.OpenFactorization
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.IntrinsicOpenSquare
+import AlgebraicGeometry.Isogenies.NeighborCounting.AdjointSquareFactorization
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.FaithfulPullbackUnit
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.OpenFactorization
 
 /-! # Local Descent Gluing -/
 

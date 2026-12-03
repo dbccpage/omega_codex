@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RectangularPoincare
-import analysis.circle_domains.sobolev.LocalGradientIntegrability
+import Analysis.CircleDomains.Sobolev.RectangularPoincare
+import Analysis.CircleDomains.Sobolev.LocalGradientIntegrability
 
 namespace OAI
 

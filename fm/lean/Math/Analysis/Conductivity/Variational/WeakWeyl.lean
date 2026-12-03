@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.L2TranslationAverage
+import Analysis.Conductivity.Variational.L2TranslationAverage
 
 namespace OAI
 

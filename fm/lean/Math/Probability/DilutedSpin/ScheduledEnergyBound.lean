@@ -1,5 +1,5 @@
-import probability.diluted_spin.MeasurableShapeEnergy
-import probability.diluted_spin.PhysicalScheduledStep
+import Probability.DilutedSpin.MeasurableShapeEnergy
+import Probability.DilutedSpin.PhysicalScheduledStep
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotLevelRecipe
-import computability.vpvnp.CompressorSlotOutputLayout
+import Computability.VPVNP.CompressorSlotLevelRecipe
+import Computability.VPVNP.CompressorSlotOutputLayout
 
 /-!
 # Planning the shrinking output columns

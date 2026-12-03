@@ -1,4 +1,4 @@
-import probability.sle.SausageSeedAll
+import Probability.SLE.SausageSeedAll
 
 namespace OAI
 

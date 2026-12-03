@@ -1,5 +1,5 @@
-import geometry.relativity.cks.RadialProfiles
-import geometry.relativity.cks.HeatChartTensor
+import Geometry.Relativity.CKS.RadialProfiles
+import Geometry.Relativity.CKS.HeatChartTensor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStencilWork
-import hierarchy.DescentDatedResetArea
-import hierarchy.DescentResetStencilPrice
+import Hierarchy.DescentResetStencilWork
+import Hierarchy.DescentDatedResetArea
+import Hierarchy.DescentResetStencilPrice
 
 namespace OAI
 /-! # The price of the installed lookup words and the reset stencil's actual scans -/

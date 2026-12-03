@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPrivateProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumPrivateFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPrivateProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPrivateFamily
 
 namespace OAI
 

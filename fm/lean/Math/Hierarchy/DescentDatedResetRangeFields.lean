@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPostedRange
-import hierarchy.DescentTerminalResetDatedFields
+import Hierarchy.DescentResetPostedRange
+import Hierarchy.DescentTerminalResetDatedFields
 
 namespace OAI
 /-! # The three actual retained range pages after a scheduled reset -/

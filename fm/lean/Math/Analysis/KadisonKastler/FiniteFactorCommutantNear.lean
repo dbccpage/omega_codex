@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConstructedFiniteAmplification
-import analysis.kadison_kastler.CompleteCommutantDistance
-import analysis.kadison_kastler.ProbabilityOperatorRelations
+import Analysis.KadisonKastler.ConstructedFiniteAmplification
+import Analysis.KadisonKastler.CompleteCommutantDistance
+import Analysis.KadisonKastler.ProbabilityOperatorRelations
 
 namespace OAI
 

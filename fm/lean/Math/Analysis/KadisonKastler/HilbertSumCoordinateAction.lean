@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertSumFieldAction
+import Analysis.KadisonKastler.HilbertSumFieldAction
 
 namespace OAI
 

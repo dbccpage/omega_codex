@@ -1,7 +1,7 @@
-import probability.sle.gauge.DiskIntegratedMoments
-import probability.sle.mass.DiskLevelTransport
-import probability.sle.mass.CanonicalImageMass
-import probability.sle.mass.WeightedLevelMoments
+import Probability.SLE.Gauge.DiskIntegratedMoments
+import Probability.SLE.Mass.DiskLevelTransport
+import Probability.SLE.Mass.CanonicalImageMass
+import Probability.SLE.Mass.WeightedLevelMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTableBoundGrid
-import computability.border_vnp.PackedBottomBoxScalars
-import computability.border_vnp.CellPacketFieldMonotone
+import Computability.BorderVNP.PackedTableBoundGrid
+import Computability.BorderVNP.PackedBottomBoxScalars
+import Computability.BorderVNP.CellPacketFieldMonotone
 
 /-! # Relative fields and global IDs of actual routed bottom-grid private boxes -/
 

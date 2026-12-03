@@ -1,4 +1,4 @@
-import analysis.littlewood.Curvature
+import Analysis.Littlewood.Curvature
 
 namespace OAI
 

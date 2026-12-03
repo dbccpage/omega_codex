@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelComputableDyadic
+import Computability.NearSquareRoot.KernelComputableDyadic
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Data.List.GetD
 import Mathlib.Data.List.Range

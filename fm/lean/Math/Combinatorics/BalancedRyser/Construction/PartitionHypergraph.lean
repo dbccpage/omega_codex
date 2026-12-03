@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.construction.PartitionEncoding
-import combinatorics.balanced_ryser.Hypergraph
+import Combinatorics.BalancedRyser.Construction.PartitionEncoding
+import Combinatorics.BalancedRyser.Hypergraph
 
 namespace OAI
 

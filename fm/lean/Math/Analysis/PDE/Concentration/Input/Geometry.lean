@@ -1,6 +1,6 @@
-import analysis.pde.concentration.RegularizedDensity
-import analysis.calculus.current.physical.Compact
-import analysis.calculus.current.fiber.Bounds
+import Analysis.PDE.Concentration.RegularizedDensity
+import Analysis.Calculus.Current.Physical.Compact
+import Analysis.Calculus.Current.Fiber.Bounds
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCandidateZeroRestrictedNativeCommonTerminal
-import combinatorics.progressions.lattices.AllocatedCertifiedAffinePhysicalSlowBound
+import Combinatorics.Progressions.Estimates.AllocatedCandidateZeroRestrictedNativeCommonTerminal
+import Combinatorics.Progressions.Lattices.AllocatedCertifiedAffinePhysicalSlowBound
 
 namespace OAI
 

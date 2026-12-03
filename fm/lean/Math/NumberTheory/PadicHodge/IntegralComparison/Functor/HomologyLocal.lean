@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.functor.HomologyEvaluation
-import number_theory.padic_hodge.integral_comparison.NatIsoLocalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologyEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.NatIsoLocalNaturality
 
 /-! # Homology Local -/
 

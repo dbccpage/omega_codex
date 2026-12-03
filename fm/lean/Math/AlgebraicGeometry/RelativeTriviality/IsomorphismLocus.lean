@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.ResidueIsomorphism
+import AlgebraicGeometry.RelativeTriviality.ResidueIsomorphism
 
 namespace OAI
 

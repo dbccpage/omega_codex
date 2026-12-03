@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartFinitePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartFinitePresentation
 
 /-! # Chart Equation Finiteness -/
 

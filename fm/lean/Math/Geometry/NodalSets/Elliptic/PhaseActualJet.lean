@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SmoothJet
-import geometry.nodal_sets.waves.NormalFrameWaveJet
+import Geometry.NodalSets.Elliptic.SmoothJet
+import Geometry.NodalSets.Waves.NormalFrameWaveJet
 
 namespace OAI
 

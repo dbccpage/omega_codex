@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.MassiveMoments
-import mathematical_physics.bfss.GaugeGeometry
+import MathematicalPhysics.BFSS.MassiveMoments
+import MathematicalPhysics.BFSS.GaugeGeometry
 
 namespace OAI
 

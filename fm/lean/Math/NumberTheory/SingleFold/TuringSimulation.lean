@@ -1,4 +1,4 @@
-import number_theory.single_fold.MacroMachine
+import NumberTheory.SingleFold.MacroMachine
 
 namespace OAI
 

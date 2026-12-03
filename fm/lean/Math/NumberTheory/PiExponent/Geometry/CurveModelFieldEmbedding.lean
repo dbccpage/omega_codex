@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveChartFunctionField
-import number_theory.pi_exponent.geometry.CurveNormalizationOverlap
+import NumberTheory.PiExponent.Geometry.CurveChartFunctionField
+import NumberTheory.PiExponent.Geometry.CurveNormalizationOverlap
 
 namespace OAI
 

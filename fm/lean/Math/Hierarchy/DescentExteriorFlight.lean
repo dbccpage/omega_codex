@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorMismatch
+import Hierarchy.DescentExteriorMismatch
 
 namespace OAI
 /-! # One physical program for the three grouped exterior passes and both witness checks -/

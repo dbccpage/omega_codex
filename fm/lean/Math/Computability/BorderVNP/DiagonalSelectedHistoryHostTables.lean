@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateOriginalHostTables
-import computability.border_vnp.DiagonalReplayCandidateBanks
+import Computability.BorderVNP.DiagonalCandidateOriginalHostTables
+import Computability.BorderVNP.DiagonalReplayCandidateBanks
 
 /-! # Host tables on the actual registered processor history -/
 

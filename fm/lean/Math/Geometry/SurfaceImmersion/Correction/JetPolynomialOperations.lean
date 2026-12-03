@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.JetPolynomialCovariance
+import Geometry.SurfaceImmersion.Correction.JetPolynomialCovariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.SlopeApproxAntitone
+import Geometry.WeakHessian.LocalBounds.SlopeApproxAntitone
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedDonorSpace
+import Hierarchy.DescentPackedDonorSpace
 
 namespace OAI
 /-! # The counter's actual output lies before the end of the donor reservation -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.AngularMoments
+import Analysis.Crouzeix.AngularMoments
 
 namespace OAI
 

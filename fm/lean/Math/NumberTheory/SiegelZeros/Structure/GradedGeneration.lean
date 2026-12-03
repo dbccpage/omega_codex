@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Ideal.Maps
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.local_algebra.RingLength
+import NumberTheory.SiegelZeros.LocalAlgebra.RingLength
 
 namespace OAI
 

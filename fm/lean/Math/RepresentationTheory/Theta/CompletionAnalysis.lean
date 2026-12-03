@@ -1,5 +1,5 @@
-import representation_theory.theta.Analytic
-import representation_theory.theta.Definitions
+import RepresentationTheory.Theta.Analytic
+import RepresentationTheory.Theta.Definitions
 
 /-! # Completion Analysis -/
 

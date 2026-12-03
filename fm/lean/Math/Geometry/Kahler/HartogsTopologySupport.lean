@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsCompletenessSupport
+import Geometry.Kahler.HartogsCompletenessSupport
 
 namespace OAI
 

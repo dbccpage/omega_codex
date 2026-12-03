@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.ConeReduction
+import Probability.GaussianPropeller.ConeReduction
 
 namespace OAI
 

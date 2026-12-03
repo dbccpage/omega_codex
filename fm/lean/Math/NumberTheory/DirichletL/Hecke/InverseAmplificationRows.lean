@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRowSpecialization
+import NumberTheory.DirichletL.Hecke.DetectorRowSpecialization
 
 namespace OAI
 

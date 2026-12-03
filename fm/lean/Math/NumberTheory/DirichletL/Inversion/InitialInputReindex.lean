@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialTotalFourier
+import NumberTheory.DirichletL.Inversion.InitialTotalFourier
 
 namespace OAI
 

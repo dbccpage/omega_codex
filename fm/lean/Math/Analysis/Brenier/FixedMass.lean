@@ -1,5 +1,5 @@
-import analysis.brenier.Laplacian
-import analysis.brenier.PrescribedCells
+import Analysis.Brenier.Laplacian
+import Analysis.Brenier.PrescribedCells
 
 namespace OAI
 

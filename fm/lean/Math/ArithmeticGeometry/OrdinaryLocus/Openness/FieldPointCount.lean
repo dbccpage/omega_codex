@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffinePointCard
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffinePointCard
 import Mathlib.FieldTheory.SeparableDegree
 
 /-! # Field Point Count -/

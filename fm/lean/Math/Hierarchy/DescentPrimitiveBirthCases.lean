@@ -1,6 +1,6 @@
-import hierarchy.DescentPrimitiveBirthProgram
-import hierarchy.DescentResetActorClassIssued
-import hierarchy.DescentResetTapEmission
+import Hierarchy.DescentPrimitiveBirthProgram
+import Hierarchy.DescentResetActorClassIssued
+import Hierarchy.DescentResetTapEmission
 
 namespace OAI
 /-! # The authentic primitive outputs at the five physical actor classes -/

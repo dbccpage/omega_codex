@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarArgumentWindow
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarFinishSortShape
+import Computability.BorderVNP.DiagonalCalendarArgumentWindow
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarFinishSortShape
 
 /-! # The argument window on the calendar's two actual sorted packet banks -/
 

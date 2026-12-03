@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.BumpBounds
-import analysis.fourier.restriction.UnitBallLoss
+import Analysis.Fourier.Restriction.BumpBounds
+import Analysis.Fourier.Restriction.UnitBallLoss
 
 open OAI.Analysis.Fourier.Wave
 

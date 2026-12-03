@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.Phases
-import optimization.linear_programming.price_game.PhasesOrder
-import optimization.linear_programming.price_game.LearningReset
-import optimization.linear_programming.price_game.Schedule
+import Optimization.LinearProgramming.PriceGame.Phases
+import Optimization.LinearProgramming.PriceGame.PhasesOrder
+import Optimization.LinearProgramming.PriceGame.LearningReset
+import Optimization.LinearProgramming.PriceGame.Schedule
 
 /-! The greedy exception analysis of §7 on the actual recorded probes of the trial loop.
 The selections and exceptions here depend on the hidden assignment only in the proof. -/

@@ -1,4 +1,4 @@
-import analysis.signed_disk.VectorRefinement1
+import Analysis.SignedDisk.VectorRefinement1
 
 namespace OAI
 

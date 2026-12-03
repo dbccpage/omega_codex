@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.SandShiftSpecial
-import probability.sk_ratio.matrices.RealPart
+import Probability.SKRatio.Matrices.SandShiftSpecial
+import Probability.SKRatio.Matrices.RealPart
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.CoupledBasis
-import analysis.laughlin.four_body.TensorIntertwining
-import analysis.laughlin.operators.WedgePairRepresentation
+import Analysis.Laughlin.FourBody.CoupledBasis
+import Analysis.Laughlin.FourBody.TensorIntertwining
+import Analysis.Laughlin.Operators.WedgePairRepresentation
 
 namespace OAI
 

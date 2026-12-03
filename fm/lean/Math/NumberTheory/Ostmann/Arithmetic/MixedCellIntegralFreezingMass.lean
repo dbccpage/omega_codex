@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IntegerCell
-import number_theory.ostmann.arithmetic.PrimeCellIntegralFreezing
+import NumberTheory.Ostmann.Arithmetic.IntegerCell
+import NumberTheory.Ostmann.Arithmetic.PrimeCellIntegralFreezing
 
 namespace OAI
 

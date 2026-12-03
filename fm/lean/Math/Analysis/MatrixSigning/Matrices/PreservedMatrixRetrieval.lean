@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.encoding.ReusableArrayLookup
-import analysis.matrix_signing.matrices.DenseMatrixSerialization
-import analysis.matrix_signing.complexity.StorageCost
+import Analysis.MatrixSigning.Encoding.ReusableArrayLookup
+import Analysis.MatrixSigning.Matrices.DenseMatrixSerialization
+import Analysis.MatrixSigning.Complexity.StorageCost
 
 namespace OAI
 

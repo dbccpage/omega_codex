@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.WeightedPatchKernel
+import Combinatorics.Progressions.Linear.WeightedPatchKernel
 
 namespace OAI
 

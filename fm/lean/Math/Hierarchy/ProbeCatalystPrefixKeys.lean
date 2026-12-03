@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystDatedReads
-import hierarchy.ProtocolRAMCalendarPrevious
+import Hierarchy.ProtocolRAMCatalystDatedReads
+import Hierarchy.ProtocolRAMCalendarPrevious
 
 namespace OAI
 /-! # Retired debit words and owner keys at every later calendar prefix -/

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRootControlScale
+import Hierarchy.DescentResetRootControlScale
 
 namespace OAI
 /-! The numerical controls appearing in the original root traffic all share one

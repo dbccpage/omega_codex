@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelPassMixBanks
-import computability.near_square_root.BoundedProgram
-import computability.integer_multiplication.code.Dup
-import computability.integer_multiplication.toom.Evaluate
+import Computability.NearSquareRoot.KernelPassMixBanks
+import Computability.NearSquareRoot.BoundedProgram
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.IntegerMultiplication.Toom.Evaluate
 
 /-! # Packing complete spectator blocks into recursive Walsh lanes
 

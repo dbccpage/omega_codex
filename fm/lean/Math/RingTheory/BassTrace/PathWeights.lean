@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.ClosedPaths
+import RingTheory.BassTrace.ClosedPaths
 
 namespace OAI
 

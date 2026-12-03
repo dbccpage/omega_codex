@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkGraph
+import ThreeFlat.Diagonal.ShrinkGraph
 import Mathlib.Algebra.BigOperators.Fin
-import three_flat.diagonal.CompressorRadixKey
+import ThreeFlat.Diagonal.CompressorRadixKey
 
 namespace OAI
 /-! # Mixed-radix canonical ordinals for actual retained edge occurrences

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.WordNetworks
+import Computability.QuantumFactoring.WordNetworks
 
 namespace OAI
 

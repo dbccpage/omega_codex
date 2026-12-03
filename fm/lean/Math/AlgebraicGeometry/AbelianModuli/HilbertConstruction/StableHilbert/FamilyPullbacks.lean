@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPullbackIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.IntersectionFamilyIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.IntersectionFamilyIso
 
 /-! # Family Pullbacks -/
 

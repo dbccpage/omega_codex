@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PrescribedJordanCore
-import analysis.circle_domains.topology.ConnectedCoreNeighborhood
+import Analysis.CircleDomains.Topology.PrescribedJordanCore
+import Analysis.CircleDomains.Topology.ConnectedCoreNeighborhood
 
 namespace OAI
 

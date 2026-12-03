@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCanvasIngressShape
-import hierarchy.DescentVenueShapeRate
+import Hierarchy.DescentResetCanvasIngressShape
+import Hierarchy.DescentVenueShapeRate
 
 namespace OAI
 /-! # Physical word extent of the two input retilings and the reset amount collector -/

@@ -1,5 +1,5 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.List.Permutation
 import Mathlib.Data.List.Sort

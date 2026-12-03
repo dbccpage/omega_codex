@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ReciprocalPaddingLaw
+import NumberTheory.TwoPoint.Bounds.ReciprocalPaddingLaw
 
 namespace OAI
 

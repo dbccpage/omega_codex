@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.functors.ComplexInitial
-import topology.artin_groups.functors.ComplexPureLayer
-import topology.artin_groups.harmonic.FusionPacketPerm
-import topology.artin_groups.realizations.FusionWeightSplit
+import Topology.ArtinGroups.Functors.ComplexInitial
+import Topology.ArtinGroups.Functors.ComplexPureLayer
+import Topology.ArtinGroups.Harmonic.FusionPacketPerm
+import Topology.ArtinGroups.Realizations.FusionWeightSplit
 
 namespace OAI
 

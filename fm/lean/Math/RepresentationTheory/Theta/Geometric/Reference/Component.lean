@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.projective.AnalyticConnected
-import representation_theory.theta.geometric.reference.LocusClosed
-import representation_theory.theta.geometric.reference.SurfaceComponent
+import RepresentationTheory.Theta.Geometric.Projective.AnalyticConnected
+import RepresentationTheory.Theta.Geometric.Reference.LocusClosed
+import RepresentationTheory.Theta.Geometric.Reference.SurfaceComponent
 
 /-! # Component -/
 

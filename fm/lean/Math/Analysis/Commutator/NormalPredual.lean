@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CoefficientForm2
-import analysis.commutator.FiniteStrongTest
-import analysis.commutator.FiniteTestHahnBanach
+import Analysis.Commutator.CoefficientForm2
+import Analysis.Commutator.FiniteStrongTest
+import Analysis.Commutator.FiniteTestHahnBanach
 
 namespace OAI
 

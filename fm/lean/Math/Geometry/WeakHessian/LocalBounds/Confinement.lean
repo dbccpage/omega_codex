@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.StrongEntropyConfinement
+import Geometry.WeakHessian.Entropy.StrongEntropyConfinement
 
 namespace OAI
 

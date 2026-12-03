@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedModularProductivityPrecision
-import combinatorics.progressions.lattices.PhysicalResidueOffsetShift
+import Combinatorics.Progressions.Estimates.PreparedModularProductivityPrecision
+import Combinatorics.Progressions.Lattices.PhysicalResidueOffsetShift
 
 namespace OAI
 

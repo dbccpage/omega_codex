@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralWardLimits
+import Probability.InvariantIsing.Spectral.SpectralWardLimits
 
 namespace OAI
 

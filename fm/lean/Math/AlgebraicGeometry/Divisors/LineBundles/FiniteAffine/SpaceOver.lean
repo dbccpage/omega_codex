@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.SpaceProperties
-import algebraic_geometry.divisors.line_bundles.projection.SupportDimension
-import algebraic_geometry.cycle_class.thom.SeparatedSchemeTopology
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SpaceProperties
+import AlgebraicGeometry.Divisors.LineBundles.Projection.SupportDimension
+import AlgebraicGeometry.CycleClass.Thom.SeparatedSchemeTopology
 
 /-! # Space Over -/
 

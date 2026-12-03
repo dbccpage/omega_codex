@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourWeighted
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourWeighted
 
 namespace OAI
 

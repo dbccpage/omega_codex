@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.GoeInverseLoopCentered
-import probability.sk_gap.localization.RealPart
+import Probability.SKGap.Matrix.GoeInverseLoopCentered
+import Probability.SKGap.Localization.RealPart
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.WitnessWalkResult
+import Computability.MultitapeWeakETH.WitnessWalkResult
 
 /-! # Space used on an accepted depth-first traversal -/
 

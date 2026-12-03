@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedFixedSpec
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryCostPolynomial
-import algorithms.subexponential_sat.sqrt_log.LeafProgramResidualNativeReachableNode
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopePadding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedFixedSpec
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryCostPolynomial
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramResidualNativeReachableNode
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopePadding
 
 namespace OAI.Algorithms
 

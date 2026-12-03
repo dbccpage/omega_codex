@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.CovectorMetricDifferential
-import analysis.hodge_theory.decomposition.MetricDensityDerivative
-import analysis.hodge_theory.decomposition.BilinearPairAlgebra
+import Analysis.HodgeTheory.Decomposition.CovectorMetricDifferential
+import Analysis.HodgeTheory.Decomposition.MetricDensityDerivative
+import Analysis.HodgeTheory.Decomposition.BilinearPairAlgebra
 
 /-! # Weighted Metric Derivative -/
 

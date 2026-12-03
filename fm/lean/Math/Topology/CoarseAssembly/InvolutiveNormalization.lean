@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RealNormalization
-import topology.coarse_assembly.CompactFunctionalCalculus
-import topology.coarse_assembly.UnitalCycleInvertible
+import Topology.CoarseAssembly.RealNormalization
+import Topology.CoarseAssembly.CompactFunctionalCalculus
+import Topology.CoarseAssembly.UnitalCycleInvertible
 
 namespace OAI
 

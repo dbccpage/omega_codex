@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.Levels
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.Levels
 
 /-! # Universal -/
 

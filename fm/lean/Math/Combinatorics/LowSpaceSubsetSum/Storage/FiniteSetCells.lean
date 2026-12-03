@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.MeasuredFilterCells
-import combinatorics.low_space_subset_sum.representation.RepresentationLeafWork
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredFilterCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLeafWork
 
 namespace OAI
 

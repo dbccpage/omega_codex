@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianVelocityPolarization
+import Geometry.RCD.Sobolev.HessianVelocityPolarization
 
 namespace OAI
 

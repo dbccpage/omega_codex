@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.BasisSheafificationTo
+import NumberTheory.PadicHodge.GeometricComparison.BasisSheafificationTo
 import Mathlib.CategoryTheory.Sites.Whiskering
 
 /-! # Basis Sheafification Composition -/

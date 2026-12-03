@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSeedEntryFrame
-import three_flat.ram.HistoryNodeDirectoryRow
+import ThreeFlat.Diagonal.TraceSeedEntryFrame
+import ThreeFlat.RAM.HistoryNodeDirectoryRow
 
 namespace OAI
 /-! # The selected seed cursor decoded from the receiver's own physical metadata -/

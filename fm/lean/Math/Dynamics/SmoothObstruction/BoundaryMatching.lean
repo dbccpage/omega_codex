@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.CoordinateTubes
-import dynamics.smooth_obstruction.GreenOperator
+import Dynamics.SmoothObstruction.CoordinateTubes
+import Dynamics.SmoothObstruction.GreenOperator
 
 namespace OAI
 

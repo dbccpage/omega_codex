@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkPartyNative
+import Computability.VPVNP.PairShrinkPartyNative
 
 /-!
 # Publishing the surviving-column inputs of a resident shrinking party

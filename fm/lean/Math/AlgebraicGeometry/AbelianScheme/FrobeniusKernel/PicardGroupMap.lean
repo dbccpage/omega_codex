@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardPullback
-import arithmetic_geometry.ordinary_locus.openness.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupRigidity
 
 /-! # Picard Group Map -/
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LocalTensorUnit
+import ArithmeticGeometry.OrdinaryLocus.Openness.LocalTensorUnit
 
 /-! # Tensor By Section Evaluation -/
 

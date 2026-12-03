@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkAssemblyOrder
-import three_flat.diagonal.CompressorIncidentCatalog
-import three_flat.diagonal.CompressorIncidentAddresses
+import ThreeFlat.Diagonal.ShrinkAssemblyOrder
+import ThreeFlat.Diagonal.CompressorIncidentCatalog
+import ThreeFlat.Diagonal.CompressorIncidentAddresses
 
 namespace OAI
 /-! # Uniform ordered active motif rows, including the unused zero suffix -/

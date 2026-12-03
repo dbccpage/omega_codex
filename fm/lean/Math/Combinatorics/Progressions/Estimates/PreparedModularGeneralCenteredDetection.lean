@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedModularGeneralDirectDetectionLateFloor
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralDirectDetectionLateFloor
 
 namespace OAI
 

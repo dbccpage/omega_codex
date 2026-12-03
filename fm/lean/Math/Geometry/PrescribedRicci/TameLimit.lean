@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.SobolevReconstruction
-import geometry.prescribed_ricci.TameApproximation
+import Geometry.PrescribedPotential.SobolevReconstruction
+import Geometry.PrescribedRicci.TameApproximation
 
 namespace OAI
 

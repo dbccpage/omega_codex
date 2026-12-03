@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchingTable
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedMatchingTable
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # One word-RAM lookup per packed row of bounded matching neighborhoods -/

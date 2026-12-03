@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.AnnularRelativeMargin
+import Geometry.SmoothYau.Geometry.AnnularRelativeMargin
 
 namespace OAI
 

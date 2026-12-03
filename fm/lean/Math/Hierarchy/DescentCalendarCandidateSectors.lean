@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarPrivateMeta
-import hierarchy.DescentCalendarContactField
-import hierarchy.DescentCalendarSectorRoutes
+import Hierarchy.DescentCalendarPrivateMeta
+import Hierarchy.DescentCalendarContactField
+import Hierarchy.DescentCalendarSectorRoutes
 
 namespace OAI
 /-! # The reached mixed sheets at their physical compact actor addresses -/

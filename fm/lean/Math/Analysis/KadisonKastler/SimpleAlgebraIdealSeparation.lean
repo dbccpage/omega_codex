@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedSimpleDerivation
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
-import analysis.tracial_splitting.FullProjections
+import Analysis.KadisonKastler.PublishedSimpleDerivation
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
+import Analysis.TracialSplitting.FullProjections
 
 namespace OAI
 

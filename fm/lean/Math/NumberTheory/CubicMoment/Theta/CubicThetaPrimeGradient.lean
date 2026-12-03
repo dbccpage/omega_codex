@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeC1Energy
-import number_theory.cubic_moment.theta.CubicThetaGlobalGradient
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeC1Energy
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalGradient
 
 namespace OAI
 

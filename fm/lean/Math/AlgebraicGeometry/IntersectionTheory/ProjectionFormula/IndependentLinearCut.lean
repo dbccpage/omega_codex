@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ConstrainedLinearForms
-import algebraic_geometry.intersection_theory.projection_formula.projective.LinearCut
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ConstrainedLinearForms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LinearCut
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Independent Linear Cut -/

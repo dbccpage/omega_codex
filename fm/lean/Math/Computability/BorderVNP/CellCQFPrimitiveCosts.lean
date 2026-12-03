@@ -1,10 +1,10 @@
-import computability.border_vnp.CellCQFPolynomialDegree
-import computability.quantum_factoring.BitStackListOps
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
-import computability.quantum_factoring.BitStackBoundedUnary
-import computability.quantum_factoring.BitStackOptions
-import computability.quantum_factoring.NativeAIGAddWrapper
+import Computability.BorderVNP.CellCQFPolynomialDegree
+import Computability.QuantumFactoring.BitStackListOps
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
+import Computability.QuantumFactoring.BitStackBoundedUnary
+import Computability.QuantumFactoring.BitStackOptions
+import Computability.QuantumFactoring.NativeAIGAddWrapper
 
 /-! # Certified clock degrees of scalar and list primitives for the cell printer
 

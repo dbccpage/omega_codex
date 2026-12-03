@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderExchange
-import optimization.linear_programming.geometry.BorderPackedState
-import optimization.linear_programming.geometry.BorderCandidateControl
+import Optimization.LinearProgramming.Geometry.BorderExchange
+import Optimization.LinearProgramming.Geometry.BorderPackedState
+import Optimization.LinearProgramming.Geometry.BorderCandidateControl
 
 /-! One executable iteration of the streaming online geometric-minor interface. A zero
 determinant is copied with log zero. A nonzero determinant really invokes the oracle,

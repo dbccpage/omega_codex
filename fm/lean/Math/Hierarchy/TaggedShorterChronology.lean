@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterObservedMemory
-import three_flat.diagonal.TraceInputSlots
+import Hierarchy.TaggedShorterObservedMemory
+import ThreeFlat.Diagonal.TraceInputSlots
 
 namespace OAI
 /-! # Fixed clock positions, including final observed output reads -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CubePrimeBound
-import number_theory.dirichlet_l.detector.RayPoolDisjoint
+import NumberTheory.DirichletL.PrimeRows.CubePrimeBound
+import NumberTheory.DirichletL.Detector.RayPoolDisjoint
 
 namespace OAI
 

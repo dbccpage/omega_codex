@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverInput
-import hierarchy.GridReceiverHeader
+import Hierarchy.TraceReceiverInput
+import Hierarchy.GridReceiverHeader
 
 namespace OAI
 /-! # The selector of the receiver's independent navigation archive

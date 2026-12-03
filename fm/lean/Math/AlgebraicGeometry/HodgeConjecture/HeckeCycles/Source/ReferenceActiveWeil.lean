@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ActiveWeil
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilConjugatedHom
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ActiveWeil
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilConjugatedHom
 
 /-! # Reference Active Weil -/
 

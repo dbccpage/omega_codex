@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStockBanks
-import hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMCalendarStockBanks
+import Hierarchy.ProtocolRAMPurchaseInventory
 
 namespace OAI
 /-! # The active and purchased stock address at a dated event -/

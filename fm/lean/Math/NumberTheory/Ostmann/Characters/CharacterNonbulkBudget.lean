@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterSelectedBulk
-import number_theory.ostmann.construction.SelectedAnchorBudget
+import NumberTheory.Ostmann.Characters.CharacterSelectedBulk
+import NumberTheory.Ostmann.Construction.SelectedAnchorBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.Separation
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
-import combinatorics.progressions.polynomial.FrozenPolynomialAffineRange
+import Combinatorics.Progressions.Estimates.Separation
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Polynomial.FrozenPolynomialAffineRange
 
 namespace OAI
 

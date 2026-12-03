@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.DeformationTo
-import algebraic_geometry.divisors.line_bundles.punctured.DeformationCharts
+import AlgebraicGeometry.Divisors.LineBundles.Open.DeformationTo
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DeformationCharts
 
 /-! # Deformation Punctured -/
 

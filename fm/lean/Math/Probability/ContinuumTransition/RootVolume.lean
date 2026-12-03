@@ -1,4 +1,4 @@
-import probability.continuum_transition.FreeRoots
+import Probability.ContinuumTransition.FreeRoots
 
 namespace OAI
 

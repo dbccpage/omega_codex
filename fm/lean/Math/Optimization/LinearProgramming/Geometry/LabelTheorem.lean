@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.QueryKeys
-import optimization.linear_programming.geometry.RegisteredPivot
-import optimization.linear_programming.geometry.RegisteredCircuits
-import optimization.linear_programming.geometry.Hidden
+import Optimization.LinearProgramming.Geometry.QueryKeys
+import Optimization.LinearProgramming.Geometry.RegisteredPivot
+import Optimization.LinearProgramming.Geometry.RegisteredCircuits
+import Optimization.LinearProgramming.Geometry.Hidden
 
 /-! Proposition 2.1. The only numerical assumption on a full assignment is the
 four-term clipping guarantee. Every output on an interrupted or completed run

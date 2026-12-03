@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSitePostStartup
-import computability.vpvnp.RAMTapeSitePostSpec
+import Computability.VPVNP.RAMTapeSitePostStartup
+import Computability.VPVNP.RAMTapeSitePostSpec
 
 /-!
 # Exact path count for the finite site memory pass

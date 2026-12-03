@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisBaseChangePoint
-import algebraic_geometry.divisors.line_bundles.integral.OpenCover
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisBaseChangePoint
+import AlgebraicGeometry.Divisors.LineBundles.Integral.OpenCover
 
 /-! # Integral Fibers -/
 

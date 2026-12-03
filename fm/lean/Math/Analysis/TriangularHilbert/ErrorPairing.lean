@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.ErrorEnvelope
+import Analysis.TriangularHilbert.ErrorEnvelope
 
 namespace OAI
 

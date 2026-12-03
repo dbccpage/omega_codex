@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.TestReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.FiniteOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.TestReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.FiniteOperators
 
 /-! # Test Reindex -/
 

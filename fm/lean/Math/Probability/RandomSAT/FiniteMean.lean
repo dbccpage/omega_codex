@@ -1,4 +1,4 @@
-import probability.random_sat.Replacement
+import Probability.RandomSAT.Replacement
 
 namespace OAI
 

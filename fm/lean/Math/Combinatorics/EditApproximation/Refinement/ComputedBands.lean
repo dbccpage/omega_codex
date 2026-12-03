@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.numerics.RationalPrefix
-import combinatorics.edit_approximation.geometry.Bands
-import combinatorics.edit_approximation.geometry.WideActions
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Numerics.RationalPrefix
+import Combinatorics.EditApproximation.Geometry.Bands
+import Combinatorics.EditApproximation.Geometry.WideActions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

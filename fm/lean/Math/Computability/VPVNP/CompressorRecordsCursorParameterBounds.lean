@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsCursorParameters
+import Computability.VPVNP.CompressorRecordsCursorParameters
 
 /-!
 # Integer bounds for producing the cursor parameter frame

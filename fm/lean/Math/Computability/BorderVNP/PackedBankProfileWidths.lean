@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPacketProfiles
-import computability.border_vnp.CellProfileWidths
+import Computability.BorderVNP.PackedBankPacketProfiles
+import Computability.BorderVNP.CellProfileWidths
 
 /-! # Width admissibility of the physical crossing profile templates
 

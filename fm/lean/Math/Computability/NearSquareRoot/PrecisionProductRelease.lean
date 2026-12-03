@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionProductMap
+import Computability.NearSquareRoot.PrecisionProductMap
 
 /-! # Physical release of a bounded-space record pass
 

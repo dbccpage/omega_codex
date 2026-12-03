@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalInstanceCost
-import combinatorics.k_median.reduction.CompletionGeometry
+import Combinatorics.KMedian.Geometry.RationalInstanceCost
+import Combinatorics.KMedian.Reduction.CompletionGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFrameProduct
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Symbols
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Symbols
 
 /-! # Witt Coordinates -/
 

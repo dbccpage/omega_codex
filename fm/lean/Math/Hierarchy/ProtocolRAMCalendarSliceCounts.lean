@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCalendarPaidSlices
 
 namespace OAI
 /-! # Size of the issued native paid-width table -/

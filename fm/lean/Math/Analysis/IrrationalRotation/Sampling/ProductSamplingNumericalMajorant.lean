@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.SamplingErrorSummability
-import analysis.irrational_rotation.product.ProductScaleConsequences
-import analysis.irrational_rotation.model.ProductScaleSampling
+import Analysis.IrrationalRotation.Sampling.SamplingErrorSummability
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Model.ProductScaleSampling
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

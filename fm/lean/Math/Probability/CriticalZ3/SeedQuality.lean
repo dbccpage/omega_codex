@@ -1,4 +1,4 @@
-import probability.critical_z3.ShellProbability
+import Probability.CriticalZ3.ShellProbability
 
 namespace OAI
 

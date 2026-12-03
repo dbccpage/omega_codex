@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.acyclic.OpenSectionsQuasiIso
-import algebraic_geometry.comparison.betti.godement.Cech
+import AlgebraicGeometry.Comparison.Betti.Acyclic.OpenSectionsQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Godement.Cech
 
 /-! # Cech Quasi Iso -/
 

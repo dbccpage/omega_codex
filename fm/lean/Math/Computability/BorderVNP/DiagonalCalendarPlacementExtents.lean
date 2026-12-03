@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.DiagonalFrozenSuppliedRoom
-import computability.border_vnp.DiagonalEnrichedSiteWiring
-import computability.border_vnp.PackedOriginalDescriptionRows
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.DiagonalFrozenSuppliedRoom
+import Computability.BorderVNP.DiagonalEnrichedSiteWiring
+import Computability.BorderVNP.PackedOriginalDescriptionRows
 
 /-! # The private placement extents for the installed calendar and its original rows -/
 

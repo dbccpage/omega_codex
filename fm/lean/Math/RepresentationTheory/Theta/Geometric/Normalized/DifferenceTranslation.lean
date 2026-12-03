@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.DifferenceBundleTranslation
-import representation_theory.theta.geometric.pullback.SquareFrames
-import algebraic_geometry.abelian_scheme.central_action.NormalizedLineIso
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import RepresentationTheory.Theta.Geometric.DifferenceBundleTranslation
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
+import AlgebraicGeometry.AbelianScheme.CentralAction.NormalizedLineIso
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Difference Translation -/
 

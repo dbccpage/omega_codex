@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.sheaf.TwoStepBoundary
-import algebraic_geometry.divisor_class.chern.sheaf.TransitionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TwoStepBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TransitionCocycle
 
 /-! # Two Step Local Vanishing -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeOwnPrefixOperands
-import computability.vpvnp.RAMTapeSiteEntryFrame
+import Computability.VPVNP.RAMTapeOwnPrefixOperands
+import Computability.VPVNP.RAMTapeSiteEntryFrame
 
 /-!
 # Installing parsed prefix and geometry operands in the site processor

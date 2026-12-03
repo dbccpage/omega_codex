@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Specialize
+import Computability.IntegerMultiplication.Port.Specialize
 
 namespace OAI
 namespace Computability

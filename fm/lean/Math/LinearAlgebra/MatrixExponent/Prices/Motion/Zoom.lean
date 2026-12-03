@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
-import linear_algebra.matrix_exponent.prices.motion.FourArms
-import linear_algebra.matrix_exponent.spectral.Transport
-import linear_algebra.matrix_exponent.spectral.Span
-import linear_algebra.matrix_exponent.spectral.Placements
-import linear_algebra.matrix_exponent.rectangle.Model
-import linear_algebra.matrix_exponent.prices.Space
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+import LinearAlgebra.MatrixExponent.Prices.Motion.FourArms
+import LinearAlgebra.MatrixExponent.Spectral.Transport
+import LinearAlgebra.MatrixExponent.Spectral.Span
+import LinearAlgebra.MatrixExponent.Spectral.Placements
+import LinearAlgebra.MatrixExponent.Rectangle.Model
+import LinearAlgebra.MatrixExponent.Prices.Space
 
 /-! # Realizing the leaf distances as limits of translated points -/
 

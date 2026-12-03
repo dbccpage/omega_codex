@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingBasis
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalProfile
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalRank
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingBasis
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalProfile
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalRank
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalAnalytic
 
 namespace OAI
 

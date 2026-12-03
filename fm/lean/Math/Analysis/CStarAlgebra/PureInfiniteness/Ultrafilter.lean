@@ -1,5 +1,5 @@
-import analysis.c_star_algebra.pure_infiniteness.Representation
-import analysis.c_star_algebra.pure_infiniteness.Defect
+import Analysis.CStarAlgebra.PureInfiniteness.Representation
+import Analysis.CStarAlgebra.PureInfiniteness.Defect
 
 namespace OAI
 

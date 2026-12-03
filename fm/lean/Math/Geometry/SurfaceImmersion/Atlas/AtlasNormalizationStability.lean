@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.AtlasNormalizationBounds
-import geometry.surface_immersion.geometry.SafeNormalizationStability
-import geometry.surface_immersion.atlas.AtlasUniformNorm
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Atlas.AtlasNormalizationBounds
+import Geometry.SurfaceImmersion.Geometry.SafeNormalizationStability
+import Geometry.SurfaceImmersion.Atlas.AtlasUniformNorm
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

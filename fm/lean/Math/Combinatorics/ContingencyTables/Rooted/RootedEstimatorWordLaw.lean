@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedEstimatorWordSemantics
-import combinatorics.contingency_tables.counting.CompanionEstimatorWords
-import combinatorics.contingency_tables.rooted.RootedEstimatorWords
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorWordSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionEstimatorWords
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.OpenCoordinates
-import geometry.rcd.coordinates.MetricIteration
+import Geometry.RCD.Coordinates.OpenCoordinates
+import Geometry.RCD.Coordinates.MetricIteration
 
 namespace OAI
 

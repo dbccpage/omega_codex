@@ -1,4 +1,4 @@
-import computability.type_system.Equivalence
+import Computability.TypeSystem.Equivalence
 
 namespace OAI
 

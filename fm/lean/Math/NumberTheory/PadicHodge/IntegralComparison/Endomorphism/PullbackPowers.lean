@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.endomorphism.PicardBilinear
-import algebraic_geometry.quotients.finite_descent.PicardPowersAdd
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.PicardBilinear
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPowersAdd
 
 /-! # Pullback Powers -/
 

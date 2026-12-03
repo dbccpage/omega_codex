@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYConvolution
 
 namespace OAI
 

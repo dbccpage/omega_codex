@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseBundleLaw
-import combinatorics.k_median.rounding.GridRoundingProgram
-import combinatorics.k_median.process.CountRunProgram
+import Combinatorics.KMedian.Sparse.SparseBundleLaw
+import Combinatorics.KMedian.Rounding.GridRoundingProgram
+import Combinatorics.KMedian.Process.CountRunProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import tensor.TensorCoordinates
-import tensor.TensorOperationalCone
+import Tensor.TensorCoordinates
+import Tensor.TensorOperationalCone
 
 open Matrix Module
 open scoped BigOperators Kronecker ComplexOrder

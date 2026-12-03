@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.PartitionSelection
-import combinatorics.hadwiger_counterexample.FourPhaseBits
+import Combinatorics.HadwigerCounterexample.PartitionSelection
+import Combinatorics.HadwigerCounterexample.FourPhaseBits
 
 namespace OAI
 

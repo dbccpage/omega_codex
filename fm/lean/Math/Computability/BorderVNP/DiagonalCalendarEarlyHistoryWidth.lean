@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.DiagonalCalendarHistoryWidth
-import computability.border_vnp.PackedTerminalSignedHosts
-import computability.border_vnp.DiagonalExternalSewFieldImage
-import computability.border_vnp.PackedFrozenTapedInstallation
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.DiagonalCalendarHistoryWidth
+import Computability.BorderVNP.PackedTerminalSignedHosts
+import Computability.BorderVNP.DiagonalExternalSewFieldImage
+import Computability.BorderVNP.PackedFrozenTapedInstallation
 
 /-! # The initial physical network of an issued calendar history -/
 

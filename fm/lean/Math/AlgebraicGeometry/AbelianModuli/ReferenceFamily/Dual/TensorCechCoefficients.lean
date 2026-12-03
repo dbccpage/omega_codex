@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameDualCech
-import algebraic_geometry.abelian_moduli.reference_family.pullback.TensorTransition
-import representation_theory.theta.geometric.OpenFramesFactored
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameDualCech
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.TensorTransition
+import RepresentationTheory.Theta.Geometric.OpenFramesFactored
 
 /-! # Tensor Cech Coefficients -/
 

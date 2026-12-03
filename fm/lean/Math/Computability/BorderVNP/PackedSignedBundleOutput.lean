@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryProfileReturn
-import computability.border_vnp.PackedBundleRoutingReturn
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.CellPacketGeometryProfileReturn
+import Computability.BorderVNP.PackedBundleRoutingReturn
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-! # Publishing and reading the two sorted bundle-header banks after the signed cell packet -/
 

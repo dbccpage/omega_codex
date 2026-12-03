@@ -1,4 +1,4 @@
-import probability.critical_z3.Model
+import Probability.CriticalZ3.Model
 
 namespace OAI
 

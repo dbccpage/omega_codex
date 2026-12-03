@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.GaugeOrbits
+import MathematicalPhysics.BFSS.GaugeOrbits
 
 namespace OAI
 

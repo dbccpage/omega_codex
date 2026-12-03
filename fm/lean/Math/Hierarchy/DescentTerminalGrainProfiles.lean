@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderGroups
+import Hierarchy.DescentTerminalHeaderGroups
 
 namespace OAI
 /-! # A terminal grain contributes exactly one full slot to its port row -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PositiveNeighbors
-import algebraic_geometry.isogenies.neighbor_counting.ModeledFieldIntegralPEL
-import algebraic_geometry.isogenies.neighbor_counting.lifted.IntegralPEL
-import algebraic_geometry.isogenies.neighbor_counting.IntrinsicPoincareBundlePEL
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PositiveNeighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModeledFieldIntegralPEL
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.IntegralPEL
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntrinsicPoincareBundlePEL
 
 /-! # Positive PEL -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarNativePublicationPlacement
+import Computability.BorderVNP.DiagonalCalendarNativePublicationPlacement
 
 /-! # Applying the native placement theorem with a returned site's own indices -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.CoefficientOpenChart
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoefficientOpenChart
 
 /-! # Coefficient Refinement -/
 

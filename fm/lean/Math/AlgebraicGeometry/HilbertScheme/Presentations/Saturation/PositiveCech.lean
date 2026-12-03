@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.saturation.ChartModules
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.TermMaps
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.ChartModules
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.TermMaps
 
 /-! # Positive Cech -/
 

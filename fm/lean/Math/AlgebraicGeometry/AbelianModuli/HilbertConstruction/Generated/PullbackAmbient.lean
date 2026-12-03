@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GeneratedFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GeneratedFamily
 
 /-! # Pullback Ambient -/
 

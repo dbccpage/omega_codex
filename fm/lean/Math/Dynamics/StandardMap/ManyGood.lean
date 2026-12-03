@@ -1,4 +1,4 @@
-import dynamics.standard_map.MatchingCore
+import Dynamics.StandardMap.MatchingCore
 
 namespace OAI
 

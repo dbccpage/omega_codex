@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.integral.Matrices
-import representation_theory.theta.adelic.SubringCongruence
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Matrices
+import RepresentationTheory.Theta.Adelic.SubringCongruence
 
 /-! # Integral Model Congruence -/
 

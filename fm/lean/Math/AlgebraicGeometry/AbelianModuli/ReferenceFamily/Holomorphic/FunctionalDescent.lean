@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.FunctionalNe
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.FunctionalNe
 import Mathlib.CategoryTheory.Limits.Shapes.StrongEpi
 
 /-! # Functional Descent -/

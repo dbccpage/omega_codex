@@ -1,4 +1,4 @@
-import probability.spanning_forest.WeightedInnovation
+import Probability.SpanningForest.WeightedInnovation
 
 namespace OAI
 

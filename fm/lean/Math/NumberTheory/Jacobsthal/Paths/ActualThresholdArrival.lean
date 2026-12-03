@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.CanonicalCoupledHistories
-import number_theory.jacobsthal.partitions.CanonicalCostCoordinates
-import number_theory.jacobsthal.probability.EvenThresholdEvent
+import NumberTheory.Jacobsthal.Estimates.CanonicalCoupledHistories
+import NumberTheory.Jacobsthal.Partitions.CanonicalCostCoordinates
+import NumberTheory.Jacobsthal.Probability.EvenThresholdEvent
 
 namespace OAI
 

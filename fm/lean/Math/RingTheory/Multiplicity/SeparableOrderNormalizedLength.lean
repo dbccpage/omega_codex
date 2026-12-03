@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.KoszulConeFunctor
+import RingTheory.Multiplicity.KoszulConeFunctor
 
 namespace OAI
 

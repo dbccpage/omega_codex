@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Types
-import algorithms.subexponential_sat.LocalSpectrum
-import algorithms.subexponential_sat.MatrixSupport
-import algorithms.subexponential_sat.BinomialMultiplicity
-import algorithms.subexponential_sat.LayoutParameters
-import algorithms.subexponential_sat.BinomialInterpolation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Types
+import Algorithms.SubexponentialSAT.LocalSpectrum
+import Algorithms.SubexponentialSAT.MatrixSupport
+import Algorithms.SubexponentialSAT.BinomialMultiplicity
+import Algorithms.SubexponentialSAT.LayoutParameters
+import Algorithms.SubexponentialSAT.BinomialInterpolation
 
 namespace OAI.Algorithms
 

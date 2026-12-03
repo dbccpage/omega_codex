@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.BinWeight
-import number_theory.ordinary_correlations.high_trace.EarlierTuple
-import number_theory.ordinary_correlations.high_trace.HarmonicCongruenceBound
+import NumberTheory.OrdinaryCorrelations.HighTrace.BinWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.EarlierTuple
+import NumberTheory.OrdinaryCorrelations.HighTrace.HarmonicCongruenceBound
 
 namespace OAI
 

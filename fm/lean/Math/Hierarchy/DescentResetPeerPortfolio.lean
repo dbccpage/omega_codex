@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerAxes
+import Hierarchy.DescentResetPeerAxes
 
 namespace OAI
 /-! # Combining the four measured reset cable families into the issued peer directory -/

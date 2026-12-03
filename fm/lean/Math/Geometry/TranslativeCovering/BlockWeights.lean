@@ -1,4 +1,4 @@
-import geometry.translative_covering.RowGrouping
+import Geometry.TranslativeCovering.RowGrouping
 
 namespace OAI
 

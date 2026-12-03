@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.HeavyCells
+import Probability.GaussianInformation.Dyadic.HeavyCells
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.AlgebraicForms
+import AlgebraicGeometry.Crystalline.Cohomology.AlgebraicForms
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 

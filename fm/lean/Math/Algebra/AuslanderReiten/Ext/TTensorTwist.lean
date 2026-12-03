@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.TTwistExtPolynomial
-import algebra.auslander_reiten.ext.TTensorPolynomial
+import Algebra.AuslanderReiten.Ext.TTwistExtPolynomial
+import Algebra.AuslanderReiten.Ext.TTensorPolynomial
 
 namespace OAI
 

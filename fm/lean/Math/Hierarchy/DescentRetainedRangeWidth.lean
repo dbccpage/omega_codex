@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! # The actual range digits fit the scheduled operand word -/

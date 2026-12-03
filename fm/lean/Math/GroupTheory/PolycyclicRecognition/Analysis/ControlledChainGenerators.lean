@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ControlledChainRepresentation
+import GroupTheory.PolycyclicRecognition.Analysis.ControlledChainRepresentation
 import Mathlib.Data.Fintype.Pi
 
 namespace OAI

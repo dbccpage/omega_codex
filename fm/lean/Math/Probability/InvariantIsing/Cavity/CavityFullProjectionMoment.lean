@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityDisorderMean
-import probability.invariant_ising.cavity.CavityPhysicalProjection
+import Probability.InvariantIsing.Cavity.CavityDisorderMean
+import Probability.InvariantIsing.Cavity.CavityPhysicalProjection
 
 namespace OAI
 

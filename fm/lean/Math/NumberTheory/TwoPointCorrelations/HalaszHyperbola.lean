@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszLogConvolution
+import NumberTheory.TwoPointCorrelations.HalaszLogConvolution
 
 namespace OAI
 

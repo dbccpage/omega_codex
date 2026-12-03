@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.SecondMarkedTail
-import number_theory.dirichlet_l.descent.SecondFreshTruncation
-import number_theory.dirichlet_l.descent.SecondCutoffScale
+import NumberTheory.DirichletL.Descent.SecondMarkedTail
+import NumberTheory.DirichletL.Descent.SecondFreshTruncation
+import NumberTheory.DirichletL.Descent.SecondCutoffScale
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.control.Regularity
-import probability.sk_value.gaussian.SplitShape
-import probability.sk_value.gaussian.ProfileLawStability
+import Probability.SKValue.Control.Regularity
+import Probability.SKValue.Gaussian.SplitShape
+import Probability.SKValue.Gaussian.ProfileLawStability
 
 namespace OAI
 

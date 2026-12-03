@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_support.regularity.GaussianFlowRegularity
-import probability.sk_support.moments.FamilyReparam
-import probability.sk_support.parabolic.ForwardGeometry
-import probability.sk_support.regularity.GaussianValueContinuity
+import Probability.SKSupport.Regularity.GaussianFlowRegularity
+import Probability.SKSupport.Moments.FamilyReparam
+import Probability.SKSupport.Parabolic.ForwardGeometry
+import Probability.SKSupport.Regularity.GaussianValueContinuity
 
 namespace OAI
 

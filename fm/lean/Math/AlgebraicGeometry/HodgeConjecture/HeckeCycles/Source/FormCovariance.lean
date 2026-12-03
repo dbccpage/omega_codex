@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ThetaVector
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PeriodDifferential
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ThetaVector
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PeriodDifferential
 
 /-! # Form Covariance -/
 

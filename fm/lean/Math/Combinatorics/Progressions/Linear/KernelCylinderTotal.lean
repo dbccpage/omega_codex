@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.NormalizedCoreBudget
-import combinatorics.progressions.estimates.RetainedShellComparison
-import combinatorics.progressions.estimates.ScaledConditionedComparison
+import Combinatorics.Progressions.Dynamics.NormalizedCoreBudget
+import Combinatorics.Progressions.Estimates.RetainedShellComparison
+import Combinatorics.Progressions.Estimates.ScaledConditionedComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedNestDistance
-import analysis.kadison_kastler.DecomposableNorm
+import Analysis.KadisonKastler.PublishedNestDistance
+import Analysis.KadisonKastler.DecomposableNorm
 
 namespace OAI
 

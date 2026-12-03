@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingDirectProgram
-import combinatorics.contingency_tables.rooted.RootedOracleConfigSemantics
-import combinatorics.contingency_tables.counting.ComputedCountingZero
+import Combinatorics.ContingencyTables.Counting.CountingDirectProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleConfigSemantics
+import Combinatorics.ContingencyTables.Counting.ComputedCountingZero
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassMonomial
-import linear_algebra.finite_fourier.PrimeRectangleTransfer
+import Computability.NearSquareRoot.KernelPassMonomial
+import LinearAlgebra.FiniteFourier.PrimeRectangleTransfer
 
 /-! # Binary coordinates for the paired label frames
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingCoefficientFrame
-import computability.border_vnp.CrossingDualPaths
+import Computability.BorderVNP.CrossingCoefficientFrame
+import Computability.BorderVNP.CrossingDualPaths
 
 /-!
 # Combining the scalar and exterior word witnesses

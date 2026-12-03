@@ -1,4 +1,4 @@
-import analysis.unitarizability.MaskAlgebra
+import Analysis.Unitarizability.MaskAlgebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Data.List.OfFn
 import Mathlib.Combinatorics.Pigeonhole
-import number_theory.ostmann.construction.GoodCellSelection
+import NumberTheory.Ostmann.Construction.GoodCellSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.BodyVolume
+import Geometry.TranslativeCovering.BodyVolume
 
 namespace OAI
 

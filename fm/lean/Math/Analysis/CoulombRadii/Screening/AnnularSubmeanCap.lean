@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PoissonInterior
-import analysis.coulomb_radii.field_analysis.NewtonSubmean
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
+import Analysis.CoulombRadii.FieldAnalysis.NewtonSubmean
 
 namespace OAI
 

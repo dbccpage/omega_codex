@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyPacketTable
-import computability.border_vnp.DiagonalTallyMaterializeLoop
+import Computability.BorderVNP.DiagonalTallyPacketTable
+import Computability.BorderVNP.DiagonalTallyMaterializeLoop
 
 /-! # Fixed native lookup of the selected cube gadget IDs
 

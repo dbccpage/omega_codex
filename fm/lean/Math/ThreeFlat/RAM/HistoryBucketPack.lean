@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryRowLoop
-import three_flat.diagonal.HistoryBucketRows
+import ThreeFlat.RAM.HistoryRowLoop
+import ThreeFlat.Diagonal.HistoryBucketRows
 
 namespace OAI
 /-! # The compact native bucket pass writes canonical packed group intervals -/

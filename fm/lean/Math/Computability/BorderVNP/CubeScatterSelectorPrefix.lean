@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterSharedStreams
-import computability.border_vnp.CubeISASelectorRead
+import Computability.BorderVNP.CubeScatterSharedStreams
+import Computability.BorderVNP.CubeISASelectorRead
 
 /-! # Unique recovery of the physical selectors from a complete common prefix
 

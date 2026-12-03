@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PeriodDifferential
-import representation_theory.theta.adelic.AnnihilatorFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PeriodDifferential
+import RepresentationTheory.Theta.Adelic.AnnihilatorFrame
 
 /-! # Dual Action -/
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.prices.Space
-import linear_algebra.matrix_exponent.routing.Partitions
+import LinearAlgebra.MatrixExponent.Prices.Space
+import LinearAlgebra.MatrixExponent.Routing.Partitions
 import Mathlib.Algebra.Group.Subgroup.Pointwise
-import linear_algebra.matrix_exponent.prices.Finite
+import LinearAlgebra.MatrixExponent.Prices.Finite
 
 section
 /-!

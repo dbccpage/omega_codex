@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.UniformSelectedAnnulus
+import Analysis.CircleDomains.Uniformization.UniformSelectedAnnulus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.RowLinearity
+import Analysis.AncientFlat.Evolution.RowLinearity
 
 namespace OAI
 noncomputable section

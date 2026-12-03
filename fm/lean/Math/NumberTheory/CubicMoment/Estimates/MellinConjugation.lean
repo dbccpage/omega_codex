@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ArithmeticMellinKernel
+import NumberTheory.CubicMoment.Estimates.ArithmeticMellinKernel
 
 namespace OAI
 

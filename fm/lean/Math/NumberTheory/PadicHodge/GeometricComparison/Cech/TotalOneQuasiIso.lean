@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.ColumnQuasiIso
-import number_theory.padic_hodge.geometric_comparison.module.TotalOneQuasiIso
-import number_theory.padic_hodge.geometric_comparison.TotalFlip
+import NumberTheory.PadicHodge.GeometricComparison.Cech.ColumnQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalOneQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.TotalFlip
 
 /-! # Total One Quasi Iso -/
 

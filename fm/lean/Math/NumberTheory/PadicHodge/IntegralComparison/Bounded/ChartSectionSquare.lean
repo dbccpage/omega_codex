@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded.IncomingGeometricRestriction
-import number_theory.padic_hodge.integral_comparison.bounded.ChartEvaluationRestriction
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricSectionsCongr
-import number_theory.padic_hodge.integral_comparison.IsoSectionSquare
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.IncomingGeometricRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartEvaluationRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricSectionsCongr
+import NumberTheory.PadicHodge.IntegralComparison.IsoSectionSquare
 
 /-! # Chart Section Square -/
 

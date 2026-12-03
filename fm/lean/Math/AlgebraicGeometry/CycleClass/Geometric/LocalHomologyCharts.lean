@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.LocalExcision
+import AlgebraicGeometry.CycleClass.Geometric.LocalExcision
 import Mathlib.Geometry.Manifold.ChartedSpace
 import Mathlib.Topology.Algebra.Group.Basic
 

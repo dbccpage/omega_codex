@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.RichShellSelectionTree
+import NumberTheory.Ostmann.Characters.RichShellSelectionTree
 
 namespace OAI
 

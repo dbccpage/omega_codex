@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.AtlasCompactPhaseWeights
-import geometry.surface_immersion.atlas.ActualPhaseGoodness
-import geometry.surface_immersion.atlas.WeightedAtlasPhases
+import Geometry.SurfaceImmersion.Atlas.AtlasCompactPhaseWeights
+import Geometry.SurfaceImmersion.Atlas.ActualPhaseGoodness
+import Geometry.SurfaceImmersion.Atlas.WeightedAtlasPhases
 
 namespace OAI
 

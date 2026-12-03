@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleKernel
-import combinatorics.contingency_tables.counting.CompanionOracleFiniteStep
+import Combinatorics.ContingencyTables.Rooted.RootedOracleKernel
+import Combinatorics.ContingencyTables.Counting.CompanionOracleFiniteStep
 
 namespace OAI
 

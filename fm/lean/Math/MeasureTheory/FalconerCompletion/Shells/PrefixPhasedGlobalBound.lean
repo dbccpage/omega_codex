@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.recursion.PrefixDepth
-import measure_theory.falconer_completion.recursion.TensorCapCompact
-import measure_theory.falconer_completion.shells.PrefixParallelMem
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Recursion.PrefixDepth
+import MeasureTheory.FalconerCompletion.Recursion.TensorCapCompact
+import MeasureTheory.FalconerCompletion.Shells.PrefixParallelMem
 
 namespace OAI
 

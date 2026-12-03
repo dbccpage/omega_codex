@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.SheafProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.AugmentationProduct
-import number_theory.padic_hodge.integral_comparison.bounded.SheafAugmentationNormalization
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.SheafProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.AugmentationProduct
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafAugmentationNormalization
 
 /-! # Sheaf Augmentation -/
 

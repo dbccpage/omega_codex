@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.PairedDrift
+import NumberTheory.Jacobsthal.Probability.PairedDrift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.ChowChart
-import arithmetic_geometry.models.spreading_out.GraphClosure
+import ArithmeticGeometry.Models.SpreadingOut.ChowChart
+import ArithmeticGeometry.Models.SpreadingOut.GraphClosure
 
 /-! # Chow Criterion -/
 

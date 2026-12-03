@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverMapReplay
-import hierarchy.TraceReceiverGatherRoom
+import Hierarchy.TraceReceiverMapReplay
+import Hierarchy.TraceReceiverGatherRoom
 
 namespace OAI
 /-! # Native execution of all terminal maps in the single receiving machine -/

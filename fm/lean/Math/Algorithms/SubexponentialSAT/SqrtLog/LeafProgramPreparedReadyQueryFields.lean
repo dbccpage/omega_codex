@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedPersistent
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryPreparationState
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedPersistent
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryPreparationState
 
 namespace OAI.Algorithms
 

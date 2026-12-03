@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxScaling
-import group_theory.polycyclic_recognition.geometry.WeightedBasisComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxScaling
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedBasisComparison
 
 namespace OAI
 

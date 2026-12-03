@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.CyclicModel
+import Combinatorics.ProgressionColoring.CyclicModel
 
 namespace OAI
 

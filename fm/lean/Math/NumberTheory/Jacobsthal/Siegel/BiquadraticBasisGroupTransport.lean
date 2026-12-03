@@ -1,11 +1,11 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.BiquadraticGoodPrimeUnramifiedSameWitnessEquiv
-import number_theory.jacobsthal.siegel.BiquadraticThetaMap
-import number_theory.jacobsthal.siegel.CharacterGlobalGreedyDeterminantMasterBounds
-import number_theory.jacobsthal.siegel.FrobeniusRetainedCharacterField
-import number_theory.jacobsthal.siegel.GreedyPivotsRingEquiv
-import number_theory.jacobsthal.siegel.QuadraticEigencharacterAutCongr
+import NumberTheory.Jacobsthal.Siegel.BiquadraticGoodPrimeUnramifiedSameWitnessEquiv
+import NumberTheory.Jacobsthal.Siegel.BiquadraticThetaMap
+import NumberTheory.Jacobsthal.Siegel.CharacterGlobalGreedyDeterminantMasterBounds
+import NumberTheory.Jacobsthal.Siegel.FrobeniusRetainedCharacterField
+import NumberTheory.Jacobsthal.Siegel.GreedyPivotsRingEquiv
+import NumberTheory.Jacobsthal.Siegel.QuadraticEigencharacterAutCongr
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueLaurentJet
+import Computability.BorderVNP.ResidueLaurentJet
 
 /-! # The branch derivative in the Taylor jet
 

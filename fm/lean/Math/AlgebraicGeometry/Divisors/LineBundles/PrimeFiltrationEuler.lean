@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.TwoEquationEulerFunctorial
-import algebraic_geometry.divisors.line_bundles.SubquotientImage
+import AlgebraicGeometry.Divisors.LineBundles.TwoEquationEulerFunctorial
+import AlgebraicGeometry.Divisors.LineBundles.SubquotientImage
 
 /-! # Prime Filtration Euler -/
 

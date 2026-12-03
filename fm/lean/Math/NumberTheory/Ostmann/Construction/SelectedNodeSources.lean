@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledNodeSources
-import number_theory.ostmann.construction.SelectedWordReversal
+import NumberTheory.Ostmann.Construction.ScheduledNodeSources
+import NumberTheory.Ostmann.Construction.SelectedWordReversal
 
 namespace OAI
 

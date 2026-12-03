@@ -1,4 +1,4 @@
-import probability.free_ising.stochastic.StoppedSimpleIntegral
+import Probability.FreeIsing.Stochastic.StoppedSimpleIntegral
 
 namespace OAI
 

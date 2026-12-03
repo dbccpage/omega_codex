@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialCertificates
+import Combinatorics.SharpRamsey.Spatial.SpatialCertificates
 
 namespace OAI
 

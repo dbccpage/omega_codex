@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPlacedAdmission
-import hierarchy.DescentTerminalChipBootExtent
-import hierarchy.DescentTerminalBoot
+import Hierarchy.DescentTerminalPlacedAdmission
+import Hierarchy.DescentTerminalChipBootExtent
+import Hierarchy.DescentTerminalBoot
 
 namespace OAI
 /-! # Scalar-pointer and gate read bounds for the placed terminal branch -/

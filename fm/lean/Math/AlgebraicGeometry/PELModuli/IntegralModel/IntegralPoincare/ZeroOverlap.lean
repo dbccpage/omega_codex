@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.Relation
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.ZeroRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.Relation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.ZeroRelation
 
 /-! # Zero Overlap -/
 

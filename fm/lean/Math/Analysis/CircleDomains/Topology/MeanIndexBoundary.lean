@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanGeometricIndex
-import analysis.circle_domains.topology.BoundaryIndexMean
+import Analysis.CircleDomains.Selection.MeanGeometricIndex
+import Analysis.CircleDomains.Topology.BoundaryIndexMean
 
 namespace OAI
 

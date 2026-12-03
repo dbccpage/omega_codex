@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedStableOffsets
-import computability.border_vnp.PackedLookup
-import computability.border_vnp.ParseBatchRowFrame
+import Computability.BorderVNP.PackedStableOffsets
+import Computability.BorderVNP.PackedLookup
+import Computability.BorderVNP.ParseBatchRowFrame
 
 /-! # Physical cell address circuit
 

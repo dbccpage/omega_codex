@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticContinuationIBP
-import probability.invariant_ising.fields.FieldSecondFamily
+import Probability.InvariantIsing.Magnetic.MagneticContinuationIBP
+import Probability.InvariantIsing.Fields.FieldSecondFamily
 
 namespace OAI
 

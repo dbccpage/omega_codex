@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.PrimeOrderNaturality
-import algebraic_geometry.resolution.blowups.HypersurfacePointLift
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Etale.PrimeOrderNaturality
+import AlgebraicGeometry.Resolution.Blowups.HypersurfacePointLift
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Persistent Locus Descent -/
 

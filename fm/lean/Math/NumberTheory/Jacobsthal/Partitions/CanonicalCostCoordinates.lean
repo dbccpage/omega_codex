@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.LowStateHorizon
-import number_theory.jacobsthal.paths.CanonicalUniformMissingVisit
+import NumberTheory.Jacobsthal.Estimates.LowStateHorizon
+import NumberTheory.Jacobsthal.Paths.CanonicalUniformMissingVisit
 
 namespace OAI
 

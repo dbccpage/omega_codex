@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ErgodicAverageMean
+import NumberTheory.DukePrimeDegree.Dynamics.ErgodicAverageMean
 import Mathlib.Dynamics.Ergodic.Action.Basic
 import Mathlib.Topology.Algebra.MulAction
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOrdinaryCeiling
-import hierarchy.DescentProfiledOrdinaryReference
-import hierarchy.DescentProfiledOrdinaryGuardSpan
+import Hierarchy.DescentProfiledOrdinaryCeiling
+import Hierarchy.DescentProfiledOrdinaryReference
+import Hierarchy.DescentProfiledOrdinaryGuardSpan
 
 namespace OAI
 /-! # A common address exponent for every offered ordinary and reset stage -/

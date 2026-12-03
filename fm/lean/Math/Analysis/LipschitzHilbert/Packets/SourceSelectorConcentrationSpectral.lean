@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationWeighted
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationWeighted
 
 namespace OAI
 

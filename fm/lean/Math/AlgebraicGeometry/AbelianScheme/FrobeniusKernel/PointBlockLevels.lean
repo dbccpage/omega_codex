@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointActiveData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointActiveData
 
 /-! # Point Block Levels -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapKernelCapture
+import Geometry.SurfaceImmersion.Whitney.CrosscapKernelCapture
 
 namespace OAI
 

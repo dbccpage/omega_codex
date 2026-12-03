@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LinePullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TensorSymmetrySections
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LinePullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TensorSymmetrySections
 
 /-! # Pullback Swap -/
 

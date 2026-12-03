@@ -1,5 +1,5 @@
-import computability.integer_multiplication.morse.Canon
-import computability.integer_multiplication.halo.Diagram
+import Computability.IntegerMultiplication.Morse.Canon
+import Computability.IntegerMultiplication.Halo.Diagram
 
 namespace OAI
 namespace Computability

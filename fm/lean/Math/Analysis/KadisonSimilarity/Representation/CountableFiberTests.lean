@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.WeakOperatorCompactness
+import Analysis.KadisonSimilarity.Representation.WeakOperatorCompactness
 import Mathlib.MeasureTheory.Measure.AEMeasurable
 
 namespace OAI

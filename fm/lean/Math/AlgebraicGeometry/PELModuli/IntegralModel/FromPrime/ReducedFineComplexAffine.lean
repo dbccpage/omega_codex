@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsDeepReference
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsReducedCommonFrames
-import algebraic_geometry.pel_moduli.integral_model.reduced.Generic
-import algebraic_geometry.pel_moduli.integral_model.pel.CommonFrameAffineTransfer
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsDeepReference
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsReducedCommonFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.Generic
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.CommonFrameAffineTransfer
 
 /-! # Reduced Fine Complex Affine -/
 

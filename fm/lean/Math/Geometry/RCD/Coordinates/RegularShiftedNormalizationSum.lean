@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularShiftedNormalization
+import Geometry.RCD.Coordinates.RegularShiftedNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
-import computability.perfect_completeness.sampling.BucketUniformLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Sampling.BucketUniformLemmas
 
 namespace OAI
 

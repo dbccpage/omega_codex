@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.section.CupPrincipalDetection
-import algebraic_geometry.cycle_class.thom.section.SectionRestriction
+import AlgebraicGeometry.CycleClass.Thom.Section.CupPrincipalDetection
+import AlgebraicGeometry.CycleClass.Thom.Section.SectionRestriction
 
 /-! # Cup Principal -/
 

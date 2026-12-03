@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedLayoutChoice
+import Hierarchy.DescentPackedLayoutChoice
 
 namespace OAI
 /-! # Public buffer allocation and bill for the shared layout bit -/

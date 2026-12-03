@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedRefinedJointTolerance
+import Combinatorics.Progressions.Estimates.AllocatedRefinedJointTolerance
 
 namespace OAI
 

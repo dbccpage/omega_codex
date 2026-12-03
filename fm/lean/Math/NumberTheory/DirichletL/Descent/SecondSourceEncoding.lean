@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CubeSource
+import NumberTheory.DirichletL.Descent.CubeSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.GaussianMomentTest
+import Probability.IsingPerceptron.GaussianMomentTest
 
 namespace OAI
 

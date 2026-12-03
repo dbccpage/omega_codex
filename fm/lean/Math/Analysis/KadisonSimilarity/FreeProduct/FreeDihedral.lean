@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.FreeExpectation
-import analysis.kadison_similarity.free_product.DihedralFourier
-import analysis.kadison_similarity.free_product.TracialCompression
+import Analysis.KadisonSimilarity.FreeProduct.FreeExpectation
+import Analysis.KadisonSimilarity.FreeProduct.DihedralFourier
+import Analysis.KadisonSimilarity.FreeProduct.TracialCompression
 
 namespace OAI
 

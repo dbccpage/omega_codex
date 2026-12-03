@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.Fubini
+import Probability.PosteriorReplicas.Regression.Fubini
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.OverlapFrames
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.Overlap
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ClassInvariance
-import algebraic_geometry.pel_moduli.integral_model.picard.RigidifiedUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.OverlapFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.Overlap
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ClassInvariance
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.RigidifiedUniqueness
 
 /-! # Normalized Iso -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubeAsymptotic
+import NumberTheory.CubicMoment.Estimates.CubeAsymptotic
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
 
 namespace OAI

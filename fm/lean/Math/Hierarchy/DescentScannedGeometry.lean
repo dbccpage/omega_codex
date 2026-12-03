@@ -1,12 +1,12 @@
-import hierarchy.DescentNormalizationNames
-import hierarchy.DescentOrdinaryVenueRows
-import hierarchy.DescentOrdinaryHubRows
-import hierarchy.DescentOrdinaryParticleReceipt
-import hierarchy.DescentCutAlignment
-import hierarchy.DescentGroupedSuccessor
-import hierarchy.DescentCalendarGroupedStage
-import hierarchy.DescentPickedAtomCount
-import hierarchy.DescentIssuedNodeOrder
+import Hierarchy.DescentNormalizationNames
+import Hierarchy.DescentOrdinaryVenueRows
+import Hierarchy.DescentOrdinaryHubRows
+import Hierarchy.DescentOrdinaryParticleReceipt
+import Hierarchy.DescentCutAlignment
+import Hierarchy.DescentGroupedSuccessor
+import Hierarchy.DescentCalendarGroupedStage
+import Hierarchy.DescentPickedAtomCount
+import Hierarchy.DescentIssuedNodeOrder
 
 namespace OAI
 /-! # The next grouped placement and retained scalar description on every actual profile -/

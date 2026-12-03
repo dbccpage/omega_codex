@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.Algebra
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

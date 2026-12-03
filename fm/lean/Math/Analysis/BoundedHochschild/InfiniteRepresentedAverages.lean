@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.InfiniteOperatorRows
-import analysis.bounded_hochschild.StrongRowDefect
-import analysis.bounded_hochschild.RepresentedAveragingOrbit
+import Analysis.BoundedHochschild.InfiniteOperatorRows
+import Analysis.BoundedHochschild.StrongRowDefect
+import Analysis.BoundedHochschild.RepresentedAveragingOrbit
 
 namespace OAI
 

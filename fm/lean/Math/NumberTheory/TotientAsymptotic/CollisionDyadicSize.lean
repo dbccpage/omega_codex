@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionSuffixSize
-import number_theory.totient_asymptotic.NormalPrimeBands
+import NumberTheory.TotientAsymptotic.CollisionSuffixSize
+import NumberTheory.TotientAsymptotic.NormalPrimeBands
 
 namespace OAI
 

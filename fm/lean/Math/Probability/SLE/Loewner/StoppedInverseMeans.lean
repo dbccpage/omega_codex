@@ -1,6 +1,6 @@
-import probability.sle.loewner.StoppedInverseKernel
-import probability.sle.mass.OriginalShiftedMass
-import probability.sle.geometry.PositiveKernelTests
+import Probability.SLE.Loewner.StoppedInverseKernel
+import Probability.SLE.Mass.OriginalShiftedMass
+import Probability.SLE.Geometry.PositiveKernelTests
 
 namespace OAI
 

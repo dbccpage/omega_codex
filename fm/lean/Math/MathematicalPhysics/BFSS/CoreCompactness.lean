@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.bfss.GaugeCore
-import mathematical_physics.bfss.LocalBounds
-import mathematical_physics.bfss.RellichCompactness
+import MathematicalPhysics.BFSS.GaugeCore
+import MathematicalPhysics.BFSS.LocalBounds
+import MathematicalPhysics.BFSS.RellichCompactness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalCorrectedOriginalMeanDefs
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanSelectedSupport
-import number_theory.ostmann.construction.CounterpartCutoff
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalCorrectedOriginalMeanDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanSelectedSupport
+import NumberTheory.Ostmann.Construction.CounterpartCutoff
 
 namespace OAI
 

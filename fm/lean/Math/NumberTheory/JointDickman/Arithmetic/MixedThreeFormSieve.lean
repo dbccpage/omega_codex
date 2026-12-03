@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.MixedThreeFormLocal
-import number_theory.joint_dickman.arithmetic.ThreeFormSieve
+import NumberTheory.JointDickman.Amplification.MixedThreeFormLocal
+import NumberTheory.JointDickman.Arithmetic.ThreeFormSieve
 
 namespace OAI
 

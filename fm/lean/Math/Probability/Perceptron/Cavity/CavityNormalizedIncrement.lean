@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityConditionalIncrement
+import Probability.Perceptron.Cavity.CavityConditionalIncrement
 
 namespace OAI
 

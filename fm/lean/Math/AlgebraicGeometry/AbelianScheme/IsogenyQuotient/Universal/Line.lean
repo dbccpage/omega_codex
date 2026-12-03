@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Naturality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ArbitraryGlobalLineDescent
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Naturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ArbitraryGlobalLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
 
 /-! # Line -/
 

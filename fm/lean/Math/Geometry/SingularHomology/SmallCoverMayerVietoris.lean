@@ -1,5 +1,5 @@
-import geometry.singular_homology.SingularSupportNaturality
-import geometry.singular_homology.SimplicialMayerVietoris
+import Geometry.SingularHomology.SingularSupportNaturality
+import Geometry.SingularHomology.SimplicialMayerVietoris
 
 namespace OAI
 

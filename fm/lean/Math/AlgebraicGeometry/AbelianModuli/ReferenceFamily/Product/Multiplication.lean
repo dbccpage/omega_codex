@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CupUnitNaturality
-import algebraic_geometry.abelian_variety.ProductSpanning
-import algebraic_geometry.abelian_variety.DoublingDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CupUnitNaturality
+import AlgebraicGeometry.AbelianVariety.ProductSpanning
+import AlgebraicGeometry.AbelianVariety.DoublingDifference
 
 /-! # Multiplication -/
 

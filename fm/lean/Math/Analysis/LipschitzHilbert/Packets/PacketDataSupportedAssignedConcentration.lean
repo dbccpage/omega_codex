@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedSupportedGeometry
-import analysis.lipschitz_hilbert.packets.SourceSupportedConcentration
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedSupportedGeometry
+import Analysis.LipschitzHilbert.Packets.SourceSupportedConcentration
 
 namespace OAI
 

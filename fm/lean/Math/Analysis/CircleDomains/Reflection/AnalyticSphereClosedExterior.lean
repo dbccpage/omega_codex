@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.AnalyticJordanBoundaryInjection
-import analysis.circle_domains.topology.ClosedJordanCore
+import Analysis.CircleDomains.Reflection.AnalyticJordanBoundaryInjection
+import Analysis.CircleDomains.Topology.ClosedJordanCore
 
 namespace OAI
 

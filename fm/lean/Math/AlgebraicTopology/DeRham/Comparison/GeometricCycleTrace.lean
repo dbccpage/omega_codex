@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_points.analytic.RegularCycleFundamentalClass
-import algebraic_topology.duality.poincare.ProperCompactSupportPullback
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
-import algebraic_topology.duality.poincare.CompactSupportColimit
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularCycleFundamentalClass
+import AlgebraicTopology.Duality.Poincare.ProperCompactSupportPullback
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
 
 /-! # Geometric Cycle Trace -/
 

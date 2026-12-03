@@ -1,7 +1,7 @@
-import three_flat.diagonal.DefectBudget
-import three_flat.diagonal.Scheduling
-import three_flat.diagonal.GroupCount
-import three_flat.diagonal.SlotBudget
+import ThreeFlat.Diagonal.DefectBudget
+import ThreeFlat.Diagonal.Scheduling
+import ThreeFlat.Diagonal.GroupCount
+import ThreeFlat.Diagonal.SlotBudget
 
 namespace OAI
 /-! # Cell bounds at the scales of the diagonal construction

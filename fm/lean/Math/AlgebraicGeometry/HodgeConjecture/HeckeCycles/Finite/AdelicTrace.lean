@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.AdelicTestCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.FiniteCharacter
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.AdelicCharacter
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.AdelicTestCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.FiniteCharacter
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.AdelicCharacter
 
 /-! # Adelic Trace -/
 

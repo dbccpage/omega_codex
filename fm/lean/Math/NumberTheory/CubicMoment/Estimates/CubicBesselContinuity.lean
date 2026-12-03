@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselBounds
+import NumberTheory.CubicMoment.Estimates.CubicBesselBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarBudget
-import geometry.hyperbolic_groups.StarModel
+import Geometry.HyperbolicGroups.StarBudget
+import Geometry.HyperbolicGroups.StarModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.ParameterCircleCocycle
-import analysis.irrational_rotation.rotation.CircleFlattenedCosts
+import Analysis.IrrationalRotation.Rotation.ParameterCircleCocycle
+import Analysis.IrrationalRotation.Rotation.CircleFlattenedCosts
 
 namespace OAI
 

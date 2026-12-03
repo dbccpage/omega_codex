@@ -1,4 +1,4 @@
-import geometry.rcd.metric.RescalingVolumeDensity
+import Geometry.RCD.Metric.RescalingVolumeDensity
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 import Mathlib.Topology.Order.IntermediateValue
 

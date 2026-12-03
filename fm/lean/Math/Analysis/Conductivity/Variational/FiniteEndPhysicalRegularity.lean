@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CompactDepthReductionTwo
-import analysis.conductivity.geometry.CollarLocalInverse
+import Analysis.Conductivity.Variational.CompactDepthReductionTwo
+import Analysis.Conductivity.Geometry.CollarLocalInverse
 
 namespace OAI
 

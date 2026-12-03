@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSelect
-import combinatorics.k_median.geometry.GraphListOperations
+import Combinatorics.KMedian.Sparse.SparseSelect
+import Combinatorics.KMedian.Geometry.GraphListOperations
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.MatrixVonNeumann
-import analysis.kadison_kastler.HilbertMatrix
-import analysis.kadison_kastler.PublishedKaplansky
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.MatrixVonNeumann
+import Analysis.KadisonKastler.HilbertMatrix
+import Analysis.KadisonKastler.PublishedKaplansky
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TupleSplitting
-import analysis.kadison_kastler.OrderedCutMatrices
-import analysis.kadison_kastler.HilbertColumns
+import Analysis.KadisonKastler.TupleSplitting
+import Analysis.KadisonKastler.OrderedCutMatrices
+import Analysis.KadisonKastler.HilbertColumns
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.BoundedDiffusionProperties
+import Probability.SKSupport.Diffusion.BoundedDiffusionProperties
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismSourcePolynomial
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismRestriction
-import algebraic_geometry.pel_moduli.integral_model.presentations.GraphFiberCoordinates
-import algebraic_geometry.pel_moduli.integral_model.presentations.BoundedEndomorphismTuples
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismSourcePolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.GraphFiberCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.BoundedEndomorphismTuples
 
 /-! # Automorphism Presentations Graphs -/
 

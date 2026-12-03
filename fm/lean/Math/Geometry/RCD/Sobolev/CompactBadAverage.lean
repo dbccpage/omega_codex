@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.FiniteDisjointIntegral
+import Geometry.RCD.Sobolev.FiniteDisjointIntegral
 import Mathlib.MeasureTheory.Covering.Vitali
 import Mathlib.MeasureTheory.Measure.Real
 

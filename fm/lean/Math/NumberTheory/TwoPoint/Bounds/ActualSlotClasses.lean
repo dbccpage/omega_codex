@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualPrimeSlots
-import number_theory.two_point.bounds.PrimeSlotClasses
+import NumberTheory.TwoPoint.Bounds.ActualPrimeSlots
+import NumberTheory.TwoPoint.Bounds.PrimeSlotClasses
 
 namespace OAI
 

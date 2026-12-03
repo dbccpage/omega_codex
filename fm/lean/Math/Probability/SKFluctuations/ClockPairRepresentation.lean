@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.ClockPairForkLedger
-import probability.sk_fluctuations.UniformActualLaterProjection
+import Probability.SKFluctuations.ClockPairForkLedger
+import Probability.SKFluctuations.UniformActualLaterProjection
 
 namespace OAI
 

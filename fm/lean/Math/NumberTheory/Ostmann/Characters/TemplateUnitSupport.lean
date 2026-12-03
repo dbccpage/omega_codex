@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabelsBudget
-import number_theory.ostmann.characters.TemplateIntegerSupport
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsBudget
+import NumberTheory.Ostmann.Characters.TemplateIntegerSupport
 
 namespace OAI
 

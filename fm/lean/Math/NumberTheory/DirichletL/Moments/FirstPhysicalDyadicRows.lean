@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalDyadicAssembly
-import number_theory.dirichlet_l.moments.FirstAmplificationChoice
+import NumberTheory.DirichletL.Moments.FirstPhysicalDyadicAssembly
+import NumberTheory.DirichletL.Moments.FirstAmplificationChoice
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.AlgebraAutomorphismNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.AlgebraAutomorphismNaturality
 
 /-! # Algebra Square -/
 

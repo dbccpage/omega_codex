@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.GlobalNaturality
+import AlgebraicGeometry.ComplexMultiplication.GlobalNaturality
 
 /-! # Hypercohomology Map Derived -/
 

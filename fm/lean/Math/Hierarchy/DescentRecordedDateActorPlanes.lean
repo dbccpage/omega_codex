@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedVenueDateImage
-import hierarchy.DescentStageVenueActorPlanes
+import Hierarchy.DescentRecordedVenueDateImage
+import Hierarchy.DescentStageVenueActorPlanes
 
 namespace OAI
 /-! # True individual group and block populations in the final reset RAM -/

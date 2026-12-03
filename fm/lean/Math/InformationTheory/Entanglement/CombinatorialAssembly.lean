@@ -1,5 +1,5 @@
-import information_theory.entanglement.CombinatorialLocal
-import information_theory.entanglement.MultiTensor
+import InformationTheory.Entanglement.CombinatorialLocal
+import InformationTheory.Entanglement.MultiTensor
 
 namespace OAI
 

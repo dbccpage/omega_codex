@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.ProductGroupHomology
-import group_theory.simple_overgroups.PrefixArithmetic
+import GroupTheory.FiniteType.ProductGroupHomology
+import GroupTheory.SimpleOvergroups.PrefixArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldFiniteAverageDerivative
-import probability.invariant_ising.fields.FieldFiniteCovariance
+import Probability.InvariantIsing.Fields.FieldFiniteAverageDerivative
+import Probability.InvariantIsing.Fields.FieldFiniteCovariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetMixedReadPitch
-import hierarchy.DescentNamedResetSheets
-import hierarchy.DescentNamedPacketRankEarly
+import Hierarchy.DescentResetMixedReadPitch
+import Hierarchy.DescentNamedResetSheets
+import Hierarchy.DescentNamedPacketRankEarly
 
 namespace OAI
 /-! # The rank solver reads the funded reset field and capacity at the selected lane pitch -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExteriorParsedPrefixes
+import Computability.BorderVNP.DiagonalExteriorParsedPrefixes
 
 /-! # Recovering the actual header and pin on joint pre-call support -/
 

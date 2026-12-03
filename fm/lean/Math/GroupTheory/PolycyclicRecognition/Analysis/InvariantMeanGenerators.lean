@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ApproximateInvariantMean
+import GroupTheory.PolycyclicRecognition.Analysis.ApproximateInvariantMean
 import Mathlib.Algebra.Group.Subgroup.Lattice
 
 namespace OAI

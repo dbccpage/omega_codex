@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.NilpotentRoots
-import algebra.finite_tensor.PolynomialApproximation
+import Algebra.FiniteTensor.NilpotentRoots
+import Algebra.FiniteTensor.PolynomialApproximation
 
 namespace OAI
 

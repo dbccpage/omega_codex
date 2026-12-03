@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopFamily
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceProperties
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopFamily
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceProperties
 
 namespace OAI
 

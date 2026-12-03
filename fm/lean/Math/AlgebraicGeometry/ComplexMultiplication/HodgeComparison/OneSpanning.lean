@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.TwoFormEnergy
-import algebraic_geometry.complex_multiplication.hodge_comparison.HarmonicOneForms
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TwoFormEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HarmonicOneForms
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # One Spanning -/
 

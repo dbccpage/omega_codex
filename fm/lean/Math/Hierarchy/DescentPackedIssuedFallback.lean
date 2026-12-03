@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalFallbackPanel
-import hierarchy.DescentPackedFallbackTree
-import hierarchy.DescentPrivateTreeTemplate
+import Hierarchy.DescentPhysicalFallbackPanel
+import Hierarchy.DescentPackedFallbackTree
+import Hierarchy.DescentPrivateTreeTemplate
 
 namespace OAI
 /-! # Local packed leaf counts recover the selected physical fallback graph's private widths -/

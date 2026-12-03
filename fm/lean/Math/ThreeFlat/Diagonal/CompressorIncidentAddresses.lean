@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorIncidentGeometry
-import three_flat.diagonal.CompressorDenseMotifs
+import ThreeFlat.Diagonal.CompressorIncidentGeometry
+import ThreeFlat.Diagonal.CompressorDenseMotifs
 
 namespace OAI
 /-! # Decoding the chronological site and local six-word record address -/

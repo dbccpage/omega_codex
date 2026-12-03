@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.polynomial.DegreeGeometry
-import number_theory.padic_hodge.integral_comparison.polynomial.DegreeScalars
-import number_theory.padic_hodge.integral_comparison.polynomial.DegreeBaseChange
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreeIntegrality
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.DegreeGeometry
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.DegreeScalars
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.DegreeBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreeIntegrality
 
 /-! # Degree Shift -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingBranchSemantics
-import combinatorics.contingency_tables.counting.CountingDirectBudgetBound
+import Combinatorics.ContingencyTables.Counting.CountingBranchSemantics
+import Combinatorics.ContingencyTables.Counting.CountingDirectBudgetBound
 
 namespace OAI
 

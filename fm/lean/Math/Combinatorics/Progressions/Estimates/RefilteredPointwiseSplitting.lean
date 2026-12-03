@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.SymbolFastMembership
-import combinatorics.progressions.linear.OrdinarySymbolBasisDimension
-import combinatorics.progressions.polynomial.SimultaneousPolynomialSymbolSplitting
+import Combinatorics.Progressions.Estimates.SymbolFastMembership
+import Combinatorics.Progressions.Linear.OrdinarySymbolBasisDimension
+import Combinatorics.Progressions.Polynomial.SimultaneousPolynomialSymbolSplitting
 
 namespace OAI
 

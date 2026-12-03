@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.LayerFrontierLocalization
+import Probability.BenjaminiSchramm.LayerFrontierLocalization
 
 namespace OAI
 

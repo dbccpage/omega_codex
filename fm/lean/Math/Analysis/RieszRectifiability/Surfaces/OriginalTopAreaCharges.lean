@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelOriginalMass
-import analysis.riesz_rectifiability.nets.SupportCellRoot
+import Analysis.RieszRectifiability.Restart.ActiveLevelOriginalMass
+import Analysis.RieszRectifiability.Nets.SupportCellRoot
 
 namespace OAI
 

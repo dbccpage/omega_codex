@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.NoInvariantRootGraph
-import number_theory.duke_prime_degree.entropy.ZeroEntropyAllRoots
-import number_theory.duke_prime_degree.geometry.AtomicRootPositivity
+import NumberTheory.DukePrimeDegree.Dynamics.NoInvariantRootGraph
+import NumberTheory.DukePrimeDegree.Entropy.ZeroEntropyAllRoots
+import NumberTheory.DukePrimeDegree.Geometry.AtomicRootPositivity
 
 namespace OAI
 

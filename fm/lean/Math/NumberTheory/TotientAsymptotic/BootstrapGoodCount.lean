@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.BootstrapGoodValues
-import number_theory.totient_asymptotic.BootstrapLargeHead
-import number_theory.totient_asymptotic.BootstrapResidualMass
+import NumberTheory.TotientAsymptotic.BootstrapGoodValues
+import NumberTheory.TotientAsymptotic.BootstrapLargeHead
+import NumberTheory.TotientAsymptotic.BootstrapResidualMass
 
 namespace OAI
 

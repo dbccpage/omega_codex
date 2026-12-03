@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedRankPortMounted
-import hierarchy.DescentRankSheetShapes
-import hierarchy.DescentResetRankIntake
+import Hierarchy.DescentRecordedRankPortMounted
+import Hierarchy.DescentRankSheetShapes
+import Hierarchy.DescentResetRankIntake
 
 namespace OAI
 /-! # Actual input words of the physical ranked-window compiler -/

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialExecution
-import optimization.linear_programming.price_game.TrialExecutionAssembleFacts
-import optimization.linear_programming.price_game.Complexity
+import Optimization.LinearProgramming.PriceGame.TrialExecution
+import Optimization.LinearProgramming.PriceGame.TrialExecutionAssembleFacts
+import Optimization.LinearProgramming.PriceGame.Complexity
 
 /-! Resource bounds for the actual recursive driver on arbitrary history-dependent replies. -/
 

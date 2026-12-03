@@ -1,7 +1,7 @@
-import computability.border_vnp.CellLocalFactor
-import computability.border_vnp.CellTypedRecordSize
-import computability.border_vnp.CellPacketInputSize
-import computability.border_vnp.CellVisitWidth
+import Computability.BorderVNP.CellLocalFactor
+import Computability.BorderVNP.CellTypedRecordSize
+import Computability.BorderVNP.CellPacketInputSize
+import Computability.BorderVNP.CellVisitWidth
 
 /-! # Binary input length and native clock for a single private factor
 

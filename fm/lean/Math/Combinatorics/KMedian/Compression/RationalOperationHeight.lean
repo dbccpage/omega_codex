@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.compression.CircuitBitBound
+import Combinatorics.KMedian.Compression.CircuitBitBound
 
 namespace OAI
 

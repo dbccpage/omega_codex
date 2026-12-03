@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.QuadraticTopology
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticTopology
 import Mathlib.Analysis.Complex.Basic
 
 /-! # Real Quadratic Coordinates -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticCutoffPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticCutoffPowers
 
 namespace OAI
 

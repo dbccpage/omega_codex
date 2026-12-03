@@ -1,4 +1,4 @@
-import algebra.finitistic.tensor.BalancedTensor
+import Algebra.Finitistic.Tensor.BalancedTensor
 import Mathlib.RingTheory.Jacobson.Radical
 import Mathlib.Algebra.Algebra.Opposite
 

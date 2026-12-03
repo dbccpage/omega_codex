@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PositiveBlocks
+import Analysis.BoundedHochschild.PositiveBlocks
 
 namespace OAI
 

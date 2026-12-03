@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ConstantSplit
-import group_theory.simple_amenable.simplicial.FinitePowerLow
+import GroupTheory.SimpleAmenable.Homology.ConstantSplit
+import GroupTheory.SimpleAmenable.Simplicial.FinitePowerLow
 
 namespace OAI
 

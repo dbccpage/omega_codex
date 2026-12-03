@@ -1,6 +1,6 @@
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.PastingGlobeChains
-import category_theory.thomason.gray.RightCylinderPrism
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.PastingGlobeChains
+import CategoryTheory.Thomason.Gray.RightCylinderPrism
 
 namespace OAI
 

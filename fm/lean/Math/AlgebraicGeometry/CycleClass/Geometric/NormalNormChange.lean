@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.NormalSphereHomology
+import AlgebraicGeometry.CycleClass.Geometric.NormalSphereHomology
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Normal Norm Change -/

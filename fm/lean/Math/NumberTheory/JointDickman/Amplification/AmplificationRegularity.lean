@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FourSubsetFailure
+import NumberTheory.JointDickman.Amplification.FourSubsetFailure
 
 namespace OAI
 

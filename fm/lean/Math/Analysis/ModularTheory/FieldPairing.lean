@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ScalarKernelPairing
-import analysis.modular_theory.KernelRegularization
+import Analysis.OperatorAlgebra.ScalarKernelPairing
+import Analysis.ModularTheory.KernelRegularization
 
 namespace OAI
 

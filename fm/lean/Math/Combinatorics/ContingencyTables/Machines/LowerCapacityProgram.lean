@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.ListSubtractProgram
+import Combinatorics.ContingencyTables.Machines.ListSubtractProgram
 
 namespace OAI
 

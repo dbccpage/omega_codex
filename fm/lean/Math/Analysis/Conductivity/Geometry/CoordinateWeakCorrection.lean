@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.geometry.CompactRegularBoxCorrection
-import analysis.conductivity.geometry.BoxCoordinateBridge
-import analysis.conductivity.flux.CubeWeakDivergence
-import analysis.conductivity.variational.MatrixCompact
+import Analysis.Conductivity.Geometry.CompactRegularBoxCorrection
+import Analysis.Conductivity.Geometry.BoxCoordinateBridge
+import Analysis.Conductivity.Flux.CubeWeakDivergence
+import Analysis.Conductivity.Variational.MatrixCompact
 
 namespace OAI
 

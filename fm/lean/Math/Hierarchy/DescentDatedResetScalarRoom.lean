@@ -1,11 +1,11 @@
-import hierarchy.DescentResetControlRegisterRun
-import hierarchy.DescentPrivateMaskRate
-import hierarchy.DescentContactOutputRate
-import hierarchy.DescentContactMaskRate
-import hierarchy.DescentDatedOperandSetupRate
-import hierarchy.DescentDatedCandidateFrontRate
-import hierarchy.DescentDatedCandidateSheetRate
-import hierarchy.DescentDatedPhysicalReset
+import Hierarchy.DescentResetControlRegisterRun
+import Hierarchy.DescentPrivateMaskRate
+import Hierarchy.DescentContactOutputRate
+import Hierarchy.DescentContactMaskRate
+import Hierarchy.DescentDatedOperandSetupRate
+import Hierarchy.DescentDatedCandidateFrontRate
+import Hierarchy.DescentDatedCandidateSheetRate
+import Hierarchy.DescentDatedPhysicalReset
 
 namespace OAI
 /-! # Deriving the full attained reset extent solely from its native scalar and word formats -/

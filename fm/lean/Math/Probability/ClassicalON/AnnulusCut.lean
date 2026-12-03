@@ -1,4 +1,4 @@
-import probability.classical_on.SeparatedAnnuli
+import Probability.ClassicalON.SeparatedAnnuli
 
 namespace OAI
 

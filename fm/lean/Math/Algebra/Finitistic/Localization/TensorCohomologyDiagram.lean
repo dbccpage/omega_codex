@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.FullTensorRectification
+import Algebra.Finitistic.Rectification.FullTensorRectification
 
 namespace OAI
 noncomputable section

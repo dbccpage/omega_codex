@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterTimelineCore
-import hierarchy.DescentCommonDateFamily
+import Hierarchy.DescentRegisterTimelineCore
+import Hierarchy.DescentCommonDateFamily
 
 namespace OAI
 /-! # The instruction array selected from a constant per-date program -/

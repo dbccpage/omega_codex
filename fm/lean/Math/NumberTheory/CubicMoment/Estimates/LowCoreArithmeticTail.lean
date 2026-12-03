@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.SignedMellinTail
-import number_theory.cubic_moment.estimates.ArithmeticMellinKernel
-import number_theory.cubic_moment.estimates.LowCoreHeightSaving
-import number_theory.cubic_moment.estimates.StructuredHeightContinuity
+import NumberTheory.CubicMoment.Estimates.SignedMellinTail
+import NumberTheory.CubicMoment.Estimates.ArithmeticMellinKernel
+import NumberTheory.CubicMoment.Estimates.LowCoreHeightSaving
+import NumberTheory.CubicMoment.Estimates.StructuredHeightContinuity
 
 namespace OAI
 

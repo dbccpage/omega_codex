@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.arithmetic.BrunBlockPopulation
-import number_theory.joint_dickman.arithmetic.BrunBlockMeanProduct
-import number_theory.joint_dickman.arithmetic.BrunBlockDimension
-import number_theory.joint_dickman.arithmetic.BrunProductCutoff
+import NumberTheory.JointDickman.Arithmetic.BrunBlockPopulation
+import NumberTheory.JointDickman.Arithmetic.BrunBlockMeanProduct
+import NumberTheory.JointDickman.Arithmetic.BrunBlockDimension
+import NumberTheory.JointDickman.Arithmetic.BrunProductCutoff
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.ScalarMatrixActions
+import Analysis.BoundedHochschild.ScalarMatrixActions
 
 namespace OAI
 

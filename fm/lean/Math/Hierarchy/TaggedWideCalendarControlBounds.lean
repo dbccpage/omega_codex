@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarSpillAddress
-import hierarchy.TaggedWideDatedROM
+import Hierarchy.TaggedWideCalendarSpillAddress
+import Hierarchy.TaggedWideDatedROM
 
 namespace OAI
 /-! # Address bounds for the fixed chronological control and intermediate sheets -/

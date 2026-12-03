@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularPairCircleIntegral
+import MeasureTheory.Falconer.Angular.AngularPairCircleIntegral
 
 namespace OAI
 

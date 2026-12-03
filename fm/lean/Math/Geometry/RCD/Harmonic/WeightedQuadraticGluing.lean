@@ -1,5 +1,5 @@
-import geometry.rcd.transport.BrokenGeodesicCost
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Transport.BrokenGeodesicCost
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

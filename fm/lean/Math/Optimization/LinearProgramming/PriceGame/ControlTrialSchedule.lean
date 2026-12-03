@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialCore
-import optimization.linear_programming.price_game.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.ControlTrialCore
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
 import Mathlib.Data.List.OfFn
 
 /-! Move from a chronological snoc transcript to the first-order loop which consumes

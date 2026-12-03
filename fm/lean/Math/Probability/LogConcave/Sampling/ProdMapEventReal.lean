@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.complexity.KernelAnalyticNormalizedBudget
-import probability.log_concave.dynamics.Squared
-import probability.log_concave.analysis.AffinePotential
+import Probability.LogConcave.Complexity.KernelAnalyticNormalizedBudget
+import Probability.LogConcave.Dynamics.Squared
+import Probability.LogConcave.Analysis.AffinePotential
 
 namespace OAI
 

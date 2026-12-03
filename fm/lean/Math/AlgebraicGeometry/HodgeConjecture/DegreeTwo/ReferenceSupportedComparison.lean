@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedCycleNormalRestriction
-import algebraic_geometry.divisor_class.chern.LocalEquations
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedCycleNormalRestriction
+import AlgebraicGeometry.DivisorClass.Chern.LocalEquations
 
 /-! # Reference Supported Comparison -/
 

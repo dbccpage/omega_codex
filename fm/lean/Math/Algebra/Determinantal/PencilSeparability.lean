@@ -1,4 +1,4 @@
-import algebra.determinantal.RowIdeals
+import Algebra.Determinantal.RowIdeals
 
 namespace OAI
 

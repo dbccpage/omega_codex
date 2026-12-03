@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FullSector
+import GroupTheory.SimpleAmenable.CentralCovers.FullSector
 
 namespace OAI
 

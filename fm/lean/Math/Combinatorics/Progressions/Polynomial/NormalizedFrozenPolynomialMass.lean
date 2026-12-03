@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerFrozenChart
-import combinatorics.progressions.probability.AllocatedMixedLiftNormalizedMass
+import Combinatorics.Progressions.Lattices.IntegerFrozenChart
+import Combinatorics.Progressions.Probability.AllocatedMixedLiftNormalizedMass
 
 namespace OAI
 

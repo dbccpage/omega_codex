@@ -12,7 +12,7 @@ import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.AlgebraicGeometry.Geometrically.Irreducible
-import algebraic_geometry.abelian_scheme.HomExtensionLocalRings
+import AlgebraicGeometry.AbelianScheme.HomExtensionLocalRings
 
 /-! # Hom Extension -/
 

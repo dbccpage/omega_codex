@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.GreedyTable
+import Probability.Contingency.GreedyTable
 
 namespace OAI
 

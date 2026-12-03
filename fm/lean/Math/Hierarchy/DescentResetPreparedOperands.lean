@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPreparedSplits
+import Hierarchy.DescentResetPreparedSplits
 
 namespace OAI
 /-! # Numeric address bounds of every operand used by the reset stencil -/

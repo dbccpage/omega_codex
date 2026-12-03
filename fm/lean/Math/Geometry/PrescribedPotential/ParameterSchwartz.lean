@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.ParameterRegularity
-import geometry.prescribed_potential.SmoothDistributions
+import Geometry.PrescribedPotential.ParameterRegularity
+import Geometry.PrescribedPotential.SmoothDistributions
 
 namespace OAI
 

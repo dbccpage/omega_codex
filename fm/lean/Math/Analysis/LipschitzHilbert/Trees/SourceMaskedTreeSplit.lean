@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularTreeSplit
+import Analysis.LipschitzHilbert.Phase.SourceAngularTreeSplit
 
 namespace OAI
 

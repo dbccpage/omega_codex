@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.fourier.CharacterDerivativeFactor
-import analysis.hard_sphere.geometry.KilledObservable
-import analysis.hard_sphere.bridges.Moment8
+import Analysis.HardSphere.Fourier.CharacterDerivativeFactor
+import Analysis.HardSphere.Geometry.KilledObservable
+import Analysis.HardSphere.Bridges.Moment8
 
 namespace OAI
 

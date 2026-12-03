@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.CircleWeights
-import analysis.irrational_rotation.rotation.CircleWeightSupport
-import analysis.irrational_rotation.sampling.CircleCharacterDynamics
-import analysis.irrational_rotation.rotation.FiniteSupportCocycle
+import Analysis.IrrationalRotation.Model.CircleWeights
+import Analysis.IrrationalRotation.Rotation.CircleWeightSupport
+import Analysis.IrrationalRotation.Sampling.CircleCharacterDynamics
+import Analysis.IrrationalRotation.Rotation.FiniteSupportCocycle
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyProcess
-import combinatorics.uniform_k_server.HeavySeparation
-import combinatorics.uniform_k_server.HeavyEditPayment
+import Combinatorics.UniformKServer.HeavyProcess
+import Combinatorics.UniformKServer.HeavySeparation
+import Combinatorics.UniformKServer.HeavyEditPayment
 
 namespace OAI
 

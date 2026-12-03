@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBornRolePorts
-import hierarchy.DescentGatheredVectorReshape
-import hierarchy.DescentOrdinaryOriginMask
+import Hierarchy.DescentOrdinaryBornRolePorts
+import Hierarchy.DescentGatheredVectorReshape
+import Hierarchy.DescentOrdinaryOriginMask
 
 namespace OAI
 /-! The ordinary donor walk and stable node order carry each of the three fields of a

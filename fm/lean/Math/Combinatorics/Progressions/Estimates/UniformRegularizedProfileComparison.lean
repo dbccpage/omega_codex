@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PartitionedRegularizationBudget
+import Combinatorics.Progressions.Dynamics.PartitionedRegularizationBudget
 
 namespace OAI
 

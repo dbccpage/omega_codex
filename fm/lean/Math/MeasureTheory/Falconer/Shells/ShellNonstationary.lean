@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularPair
-import measure_theory.falconer.graphs.ParentRetainedEnergy
+import MeasureTheory.Falconer.Angular.AngularPair
+import MeasureTheory.Falconer.Graphs.ParentRetainedEnergy
 
 namespace OAI
 

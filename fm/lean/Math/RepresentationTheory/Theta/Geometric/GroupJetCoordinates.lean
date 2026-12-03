@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.universal.GroupJet
-import representation_theory.theta.geometric.affine.TestMaps
+import RepresentationTheory.Theta.Geometric.Universal.GroupJet
+import RepresentationTheory.Theta.Geometric.Affine.TestMaps
 
 /-! # Group Jet Coordinates -/
 

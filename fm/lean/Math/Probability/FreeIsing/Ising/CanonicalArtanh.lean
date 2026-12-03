@@ -1,4 +1,4 @@
-import probability.free_ising.ising.CanonicalMartingales
+import Probability.FreeIsing.Ising.CanonicalMartingales
 
 namespace OAI
 

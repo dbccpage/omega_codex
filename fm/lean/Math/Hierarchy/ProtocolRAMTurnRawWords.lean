@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnOperands
-import hierarchy.ProtocolRAMTurnChart
+import Hierarchy.ProtocolRAMTurnOperands
+import Hierarchy.ProtocolRAMTurnChart
 
 namespace OAI
 /-! # Joining the directed old-site and width words to the ten positional role/endpoint words -/

@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.CachedSign
-import optimization.linear_programming.compression.SignWireInvoke
-import optimization.linear_programming.compression.SignWireProtocol
-import optimization.linear_programming.compression.SignWireAddressEnvelope
+import Optimization.LinearProgramming.Compression.CachedSign
+import Optimization.LinearProgramming.Compression.SignWireInvoke
+import Optimization.LinearProgramming.Compression.SignWireProtocol
+import Optimization.LinearProgramming.Compression.SignWireAddressEnvelope
 
 /-! Inside the BitRAM sign handler, the entire fixed arithmetic comparator
 runs as one native subroutine. The live VM heap occupies the other bank. -/

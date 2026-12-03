@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.zero_level.GlobalFunctions
-import number_theory.padic_hodge.integral_comparison.bounded_open.Covering
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.GlobalFunctions
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Covering
 
 /-! # Global Section Injectivity -/
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideOriginalRoleShelf
-import hierarchy.TaggedWideRoleScatter
-import hierarchy.TaggedWideTimeOccupancy
-import hierarchy.TaggedWireRoleROM
+import Hierarchy.TaggedWideOriginalRoleShelf
+import Hierarchy.TaggedWideRoleScatter
+import Hierarchy.TaggedWideTimeOccupancy
+import Hierarchy.TaggedWireRoleROM
 
 namespace OAI
 /-! # Reading every priced historical width from its immutable physical role -/

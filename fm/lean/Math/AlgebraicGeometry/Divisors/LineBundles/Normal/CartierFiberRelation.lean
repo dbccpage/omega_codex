@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.global.NormalReciprocity
-import algebraic_geometry.divisors.line_bundles.closed.SupportedPrincipal
-import algebraic_geometry.divisors.line_bundles.proper.ResidueBoundary
-import algebraic_geometry.divisors.line_bundles.principal.CartierSelfIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Global.NormalReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportedPrincipal
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ResidueBoundary
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierSelfIntersection
 
 /-! # Cartier Fiber Relation -/
 

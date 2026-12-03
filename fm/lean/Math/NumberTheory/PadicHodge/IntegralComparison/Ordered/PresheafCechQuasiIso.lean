@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCover
-import number_theory.padic_hodge.integral_comparison.FormalCoproductQuasiIso
-import number_theory.padic_hodge.geometric_comparison.TotalFlip
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCover
+import NumberTheory.PadicHodge.IntegralComparison.FormalCoproductQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.TotalFlip
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 
 /-! # Presheaf Cech Quasi Iso -/
 

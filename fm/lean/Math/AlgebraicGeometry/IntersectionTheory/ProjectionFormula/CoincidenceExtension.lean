@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.Coincidence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.Coincidence
 
 /-! # Coincidence Extension -/
 

@@ -1,4 +1,4 @@
-import information_theory.secret_key.Purification
+import InformationTheory.SecretKey.Purification
 
 namespace OAI
 

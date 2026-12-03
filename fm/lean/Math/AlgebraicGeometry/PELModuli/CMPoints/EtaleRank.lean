@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.RankSpecialization
-import algebraic_geometry.group_schemes.EtaleCyclic
+import AlgebraicGeometry.PELModuli.CMPoints.RankSpecialization
+import AlgebraicGeometry.GroupSchemes.EtaleCyclic
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Etale Rank -/

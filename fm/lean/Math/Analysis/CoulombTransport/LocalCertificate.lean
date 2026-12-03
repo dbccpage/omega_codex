@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.LocalImplicit
-import analysis.coulomb_transport.StrictMinimum
-import analysis.coulomb_transport.HessianCoercivity
+import Analysis.CoulombTransport.LocalImplicit
+import Analysis.CoulombTransport.StrictMinimum
+import Analysis.CoulombTransport.HessianCoercivity
 
 namespace OAI
 

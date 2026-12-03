@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleCocycleReduction
-import group_theory.polycyclic_recognition.algebra.EquivariantCocycleReduction
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleCocycleReduction
+import GroupTheory.PolycyclicRecognition.Algebra.EquivariantCocycleReduction
 
 namespace OAI
 

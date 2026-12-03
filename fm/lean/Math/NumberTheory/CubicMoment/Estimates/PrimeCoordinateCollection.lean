@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormalizedCoordinateTuple
-import number_theory.cubic_moment.estimates.PrimeLogConvolution
+import NumberTheory.CubicMoment.Estimates.NormalizedCoordinateTuple
+import NumberTheory.CubicMoment.Estimates.PrimeLogConvolution
 
 namespace OAI
 

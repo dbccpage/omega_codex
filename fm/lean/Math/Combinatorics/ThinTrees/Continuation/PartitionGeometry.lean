@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.PartitionLattice
-import combinatorics.thin_trees.rational_matrix.SchurHistory
+import Combinatorics.ThinTrees.Continuation.PartitionLattice
+import Combinatorics.ThinTrees.RationalMatrix.SchurHistory
 
 namespace OAI
 

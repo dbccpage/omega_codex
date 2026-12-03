@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ParametricPullback
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ParametricPullback
 
 /-! # Cover Chart Sections -/
 

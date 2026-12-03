@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.SpectralLogValue
-import group_theory.polycyclic_recognition.geometry.SemisimpleExponential
-import group_theory.polycyclic_recognition.algebra.SpectralConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.SpectralLogValue
+import GroupTheory.PolycyclicRecognition.Geometry.SemisimpleExponential
+import GroupTheory.PolycyclicRecognition.Algebra.SpectralConjugation
 
 namespace OAI
 

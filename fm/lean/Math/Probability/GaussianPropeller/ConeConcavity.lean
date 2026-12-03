@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.SoftMinimum
+import Probability.GaussianPropeller.SoftMinimum
 
 namespace OAI
 

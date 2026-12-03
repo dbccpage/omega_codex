@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentZipBook
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentZipBook
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # Gathering fixed many measured digits and applying either of two literal laws -/

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.RankedMemoWork
+import Combinatorics.EditApproximation.Geometry.RankedMemoWork
 
 namespace OAI
 

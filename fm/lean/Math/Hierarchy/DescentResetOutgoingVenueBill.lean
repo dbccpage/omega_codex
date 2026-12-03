@@ -1,6 +1,6 @@
-import hierarchy.DescentResetQuantityFunded
-import hierarchy.DescentResetVenueTailVolume
-import hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentResetQuantityFunded
+import Hierarchy.DescentResetVenueTailVolume
+import Hierarchy.DescentResetReceiverPitch
 
 namespace OAI
 /-! The outgoing reset venue pays for two quantity planes, the compact peer

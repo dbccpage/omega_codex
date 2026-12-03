@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatOverlapKernel
+import Geometry.RCD.Heat.HeatOverlapKernel
 
 namespace OAI
 

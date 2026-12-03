@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.scalarization.SmoothScalarAlgebra
+import Analysis.Conductivity.Scalarization.SmoothScalarAlgebra
 
 namespace OAI
 

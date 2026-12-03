@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanInverseSections
-import group_theory.polycyclic_recognition.algebra.RescaledInverseSections
-import group_theory.polycyclic_recognition.analysis.TemplateSupportDirections
+import GroupTheory.PolycyclicRecognition.Geometry.CartanInverseSections
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledInverseSections
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateSupportDirections
 
 namespace OAI
 

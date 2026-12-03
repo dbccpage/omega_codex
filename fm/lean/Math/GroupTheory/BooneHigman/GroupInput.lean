@@ -1,4 +1,4 @@
-import group_theory.boone_higman.WordProblem
+import GroupTheory.BooneHigman.WordProblem
 
 namespace OAI
 

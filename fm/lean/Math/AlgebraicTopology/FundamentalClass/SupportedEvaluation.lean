@@ -1,6 +1,6 @@
-import algebraic_topology.fundamental_class.RelativeSmooth
-import algebraic_topology.fundamental_class.LinearDescent
-import algebraic_topology.de_rham.comparison.SmoothSimplexClass
+import AlgebraicTopology.FundamentalClass.RelativeSmooth
+import AlgebraicTopology.FundamentalClass.LinearDescent
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexClass
 
 /-! # Supported Evaluation -/
 

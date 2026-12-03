@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.HighPrimeRemoval
+import NumberTheory.Jacobsthal.Primes.HighPrimeRemoval
 
 namespace OAI
 

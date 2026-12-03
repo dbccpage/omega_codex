@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.reference.WeilPairing
-import algebraic_geometry.picard.poincare_bundle.reference.Torsion
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.WeilPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.Torsion
 
 /-! # Standard Weil Value -/
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedTerminalMass
-import combinatorics.contingency_tables.rooted.RootedReferenceAccuracy
-import combinatorics.contingency_tables.counting.CompanionTerminalApplication
+import Combinatorics.ContingencyTables.Rooted.RootedTerminalMass
+import Combinatorics.ContingencyTables.Rooted.RootedReferenceAccuracy
+import Combinatorics.ContingencyTables.Counting.CompanionTerminalApplication
 
 namespace OAI
 

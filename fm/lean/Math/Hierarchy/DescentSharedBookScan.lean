@@ -1,6 +1,6 @@
-import hierarchy.DescentSharedBookFields
-import hierarchy.DescentIssuedBookRAM
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentSharedBookFields
+import Hierarchy.DescentIssuedBookRAM
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # A single physical rank directory for all groups on an old host -/

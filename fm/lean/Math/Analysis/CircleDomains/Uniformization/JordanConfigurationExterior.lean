@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.JordanCircularizationSequence
+import Analysis.CircleDomains.Uniformization.JordanCircularizationSequence
 
 namespace OAI
 

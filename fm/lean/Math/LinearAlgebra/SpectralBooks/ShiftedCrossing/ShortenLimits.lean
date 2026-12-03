@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Shorten
-import linear_algebra.spectral_books.shifted_crossing.ShortenTensor
+import LinearAlgebra.SpectralBooks.Shorten
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenTensor
 
 /-! # Passing to normalized rates in the shifted crossing
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedRestartStages
+import Combinatorics.ContingencyTables.Rooted.RootedRestartStages
 
 namespace OAI
 

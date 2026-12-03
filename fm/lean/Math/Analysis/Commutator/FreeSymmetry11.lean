@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CompletionCentered
-import analysis.commutator.FreeSymmetry10
+import Analysis.Commutator.CompletionCentered
+import Analysis.Commutator.FreeSymmetry10
 
 namespace OAI
 

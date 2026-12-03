@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.Square
-import analysis.laughlin.three_body.SourceExpansion
+import Analysis.Laughlin.FourBody.Square
+import Analysis.Laughlin.ThreeBody.SourceExpansion
 
 namespace OAI
 

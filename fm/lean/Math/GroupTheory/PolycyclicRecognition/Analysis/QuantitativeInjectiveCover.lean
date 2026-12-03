@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateMesh
-import group_theory.polycyclic_recognition.algebra.DeterminantLowerNorm
-import group_theory.polycyclic_recognition.geometry.DerivativeOscillation
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateMesh
+import GroupTheory.PolycyclicRecognition.Algebra.DeterminantLowerNorm
+import GroupTheory.PolycyclicRecognition.Geometry.DerivativeOscillation
 
 namespace OAI
 

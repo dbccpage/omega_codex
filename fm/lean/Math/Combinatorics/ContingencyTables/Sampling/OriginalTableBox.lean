@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.OriginalTableEnumeration
+import Combinatorics.ContingencyTables.Sampling.OriginalTableEnumeration
 
 namespace OAI
 

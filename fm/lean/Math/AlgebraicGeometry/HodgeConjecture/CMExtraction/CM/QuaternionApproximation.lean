@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.StrongApproximation
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.QuaternionSubgroup
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMArchimedeanCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.QuaternionRealPlace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.StrongApproximation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.QuaternionSubgroup
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMArchimedeanCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.QuaternionRealPlace
 
 /-! # Quaternion Approximation -/
 

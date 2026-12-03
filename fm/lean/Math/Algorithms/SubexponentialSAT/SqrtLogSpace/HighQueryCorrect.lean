@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySetup
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryReturnReplay
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryCount
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryReturnReplay
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryCount
 
 /-! Actual whole-query composition after the high iterator. The two joins
 below consume the fixed iterator's measured execution, preserve the same

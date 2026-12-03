@@ -1,4 +1,4 @@
-import combinatorics.automata.Corners
+import Combinatorics.Automata.Corners
 
 namespace OAI
 

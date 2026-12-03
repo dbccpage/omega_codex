@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPacket
-import computability.border_vnp.PackedBankShift
+import Computability.BorderVNP.PackedBankPacket
+import Computability.BorderVNP.PackedBankShift
 
 /-! # Physical origin and terminal packet emitters
 

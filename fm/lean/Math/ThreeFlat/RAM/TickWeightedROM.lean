@@ -1,7 +1,7 @@
-import three_flat.ram.TickSeedTail
-import three_flat.ram.TickShape
-import three_flat.ram.HistoryFieldSeed
-import three_flat.ram.HistoryInterpreter
+import ThreeFlat.RAM.TickSeedTail
+import ThreeFlat.RAM.TickShape
+import ThreeFlat.RAM.HistoryFieldSeed
+import ThreeFlat.RAM.HistoryInterpreter
 
 namespace OAI
 /-! # One native terminal bank for every padded group slot of common dimensions -/

@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Group.Prod
-import combinatorics.progressions.estimates.AllocatedTailProfileIdentity
-import combinatorics.progressions.polynomial.SlicedProfilePolynomial
-import combinatorics.progressions.probability.SiteDensityRestriction
+import Combinatorics.Progressions.Estimates.AllocatedTailProfileIdentity
+import Combinatorics.Progressions.Polynomial.SlicedProfilePolynomial
+import Combinatorics.Progressions.Probability.SiteDensityRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.TorsionHyperplaneBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.AuxiliaryLevelFrameBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.TorsionHyperplaneBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AuxiliaryLevelFrameBounds
 
 /-! # Torsion Hyperplane Sparsity -/
 

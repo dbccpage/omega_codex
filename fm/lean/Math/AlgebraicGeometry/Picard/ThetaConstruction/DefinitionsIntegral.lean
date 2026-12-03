@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
-import number_theory.arithmetic_groups.Period
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
+import NumberTheory.ArithmeticGroups.Period
 
 /-! # Definitions Integral -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticFresnelEvaluation
-import number_theory.ostmann.quadratic.QuadraticSqrtIntegral
+import NumberTheory.Ostmann.Quadratic.QuadraticFresnelEvaluation
+import NumberTheory.Ostmann.Quadratic.QuadraticSqrtIntegral
 
 namespace OAI
 

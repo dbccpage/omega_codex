@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.CanonicalGlobalNormalization
+import AlgebraicGeometry.ComplexMultiplication.Reference.CanonicalGlobalNormalization
 
 /-! # Canonical Global Normalization -/
 

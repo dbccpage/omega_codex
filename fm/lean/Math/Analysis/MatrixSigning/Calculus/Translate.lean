@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.calculus.JetBound
+import Analysis.MatrixSigning.Calculus.JetBound
 
 namespace OAI
 

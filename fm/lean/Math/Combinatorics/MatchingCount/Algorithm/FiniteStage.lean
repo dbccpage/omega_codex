@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.MarkBridge
+import Combinatorics.MatchingCount.Sampling.MarkBridge
 
 namespace OAI
 

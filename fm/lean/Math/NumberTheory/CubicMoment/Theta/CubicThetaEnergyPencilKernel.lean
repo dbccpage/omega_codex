@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEnergyRegularizer
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyRegularizer
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
 
 namespace OAI

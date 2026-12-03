@@ -1,6 +1,6 @@
-import hierarchy.GridPhysicalCompiler
-import hierarchy.TraceReceiverRuns
-import hierarchy.TraceNativeAdmittedWork
+import Hierarchy.GridPhysicalCompiler
+import Hierarchy.TraceReceiverRuns
+import Hierarchy.TraceNativeAdmittedWork
 
 namespace OAI
 /-! # Installing a single receiver for the physical compiler's chosen width -/

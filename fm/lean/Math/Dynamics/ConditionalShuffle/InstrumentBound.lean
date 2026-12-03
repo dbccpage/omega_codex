@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.Sequences
+import Dynamics.ConditionalShuffle.Sequences
 
 namespace OAI
 

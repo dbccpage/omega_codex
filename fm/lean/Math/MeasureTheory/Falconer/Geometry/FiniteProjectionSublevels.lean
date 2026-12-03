@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.ScalarAffineExceptions
-import measure_theory.falconer.estimates.ScalarRatioFamily
-import measure_theory.falconer.geometry.ProjectionRows
+import MeasureTheory.Falconer.Radial.ScalarAffineExceptions
+import MeasureTheory.Falconer.Estimates.ScalarRatioFamily
+import MeasureTheory.Falconer.Geometry.ProjectionRows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedEndpointKernel
-import probability.invariant_ising.fields.FieldPublishedPairInput
+import Probability.InvariantIsing.Magnetic.RestrictedEndpointKernel
+import Probability.InvariantIsing.Fields.FieldPublishedPairInput
 
 namespace OAI
 

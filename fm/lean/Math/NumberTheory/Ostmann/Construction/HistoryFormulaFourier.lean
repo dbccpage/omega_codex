@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstructedHistoryGuards
-import number_theory.ostmann.construction.HistoryFourierPolynomial
+import NumberTheory.Ostmann.Construction.ConstructedHistoryGuards
+import NumberTheory.Ostmann.Construction.HistoryFourierPolynomial
 
 namespace OAI
 

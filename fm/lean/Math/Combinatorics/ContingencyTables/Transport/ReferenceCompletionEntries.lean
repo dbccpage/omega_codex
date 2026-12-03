@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.CompletionFibreEquiv
+import Combinatorics.ContingencyTables.Transport.CompletionFibreEquiv
 
 namespace OAI
 

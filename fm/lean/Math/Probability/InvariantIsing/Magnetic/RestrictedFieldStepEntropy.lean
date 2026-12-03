@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.TiltedRelativeEntropy
-import probability.invariant_ising.magnetic.RestrictedFieldStepLoss
+import Probability.InvariantIsing.Core.TiltedRelativeEntropy
+import Probability.InvariantIsing.Magnetic.RestrictedFieldStepLoss
 
 namespace OAI
 

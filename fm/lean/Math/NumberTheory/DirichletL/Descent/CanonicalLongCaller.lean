@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.CanonicalLongWeight
-import number_theory.dirichlet_l.descent.CanonicalLongCount
-import number_theory.dirichlet_l.descent.CanonicalLongIntegral
+import NumberTheory.DirichletL.Descent.CanonicalLongWeight
+import NumberTheory.DirichletL.Descent.CanonicalLongCount
+import NumberTheory.DirichletL.Descent.CanonicalLongIntegral
 
 namespace OAI
 

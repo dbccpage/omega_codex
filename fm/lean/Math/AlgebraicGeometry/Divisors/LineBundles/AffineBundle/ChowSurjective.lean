@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowBelowRank
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowBelowRank
 
 /-! # Chow Surjective -/
 

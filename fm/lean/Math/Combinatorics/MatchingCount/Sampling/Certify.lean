@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.RelationDestinations
-import combinatorics.matching_count.tapes.RunBits
+import Combinatorics.MatchingCount.Sampling.RelationDestinations
+import Combinatorics.MatchingCount.Tapes.RunBits
 
 namespace OAI
 

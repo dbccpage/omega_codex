@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.PayloadProgram
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.Fragments
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.history.BoardPush
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.routing.control.Keys
+import LinearAlgebra.MatrixExponent.Assembly.PayloadProgram
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Fragments
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Routing.Control.Keys
 
 /-! The cost of packing host records is linear in the transported width. -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.AffineBaseChangeChart
-import algebraic_geometry.picard.poincare_bundle.product.Covers
+import RepresentationTheory.Theta.Geometric.Dual.AffineBaseChangeChart
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
 
 /-! # Base Change Reduction -/
 

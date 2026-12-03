@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.PhysicalCellReference
-import analysis.hard_sphere.comparison.PhysicalObservedLaw
+import Analysis.HardSphere.Comparison.PhysicalCellReference
+import Analysis.HardSphere.Comparison.PhysicalObservedLaw
 
 namespace OAI
 

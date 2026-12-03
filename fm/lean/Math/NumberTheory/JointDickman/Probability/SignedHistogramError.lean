@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SignedChannelMass
-import number_theory.joint_dickman.amplification.CellAverageOscillation
+import NumberTheory.JointDickman.Probability.SignedChannelMass
+import NumberTheory.JointDickman.Amplification.CellAverageOscillation
 
 namespace OAI
 

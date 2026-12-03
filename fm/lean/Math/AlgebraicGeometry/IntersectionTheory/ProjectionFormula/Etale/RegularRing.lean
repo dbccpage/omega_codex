@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.RegularLocal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.RegularLocal
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Regular Ring -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerBound
-import number_theory.joint_dickman.arithmetic.SquarefreeSingularFactor
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerBound
+import NumberTheory.JointDickman.Arithmetic.SquarefreeSingularFactor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.DifferentialSaturation
-import algebraic_geometry.resolution.blowups.smooth.IntegralOpenCover
-import algebraic_geometry.resolution.blowups.pointed.ComparisonGluing
+import AlgebraicGeometry.Resolution.Blowups.DifferentialSaturation
+import AlgebraicGeometry.Resolution.Blowups.Smooth.IntegralOpenCover
+import AlgebraicGeometry.Resolution.Blowups.Pointed.ComparisonGluing
 import Mathlib.RingTheory.Ideal.IdempotentFG
 
 /-! # Differential Saturation Components -/

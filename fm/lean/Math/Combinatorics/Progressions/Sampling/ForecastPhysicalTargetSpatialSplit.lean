@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastActualPhysicalSourceContinuous
+import Combinatorics.Progressions.Sampling.ForecastActualPhysicalSourceContinuous
 
 namespace OAI
 

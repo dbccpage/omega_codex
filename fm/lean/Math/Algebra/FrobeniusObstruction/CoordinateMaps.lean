@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.LinearChange
+import Algebra.FrobeniusObstruction.LinearChange
 
 namespace OAI
 

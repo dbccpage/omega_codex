@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockInitialPackets
-import computability.vpvnp.CompressorWorkspaceBranchCut
-import computability.vpvnp.CompressorSourceBankFrame
+import Computability.VPVNP.CompressorBlockInitialPackets
+import Computability.VPVNP.CompressorWorkspaceBranchCut
+import Computability.VPVNP.CompressorSourceBankFrame
 
 /-!
 # Forced physical execution of the initial cursor visits

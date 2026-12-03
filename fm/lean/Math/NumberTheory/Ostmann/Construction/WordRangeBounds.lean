@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordRangeReplay
-import number_theory.ostmann.construction.WordTransferFormulaBounds
+import NumberTheory.Ostmann.Construction.WordRangeReplay
+import NumberTheory.Ostmann.Construction.WordTransferFormulaBounds
 
 namespace OAI
 

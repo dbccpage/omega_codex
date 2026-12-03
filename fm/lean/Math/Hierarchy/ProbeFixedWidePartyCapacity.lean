@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePartyCircuit
-import hierarchy.ProbeFixedWideDated
-import hierarchy.ProbePackedPartyRead
+import Hierarchy.ProbeFixedWidePartyCircuit
+import Hierarchy.ProbeFixedWideDated
+import Hierarchy.ProbePackedPartyRead
 
 namespace OAI
 /-! # Permanent widths of the two original signed party templates -/

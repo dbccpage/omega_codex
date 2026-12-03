@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.CoreKinetic
+import Analysis.CoulombRadii.FormDomain.CoreKinetic
 
 namespace OAI
 

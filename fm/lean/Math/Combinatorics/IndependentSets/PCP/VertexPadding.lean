@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.ExpanderFamily
+import Combinatorics.IndependentSets.Expansion.ExpanderFamily
 
 namespace OAI
 

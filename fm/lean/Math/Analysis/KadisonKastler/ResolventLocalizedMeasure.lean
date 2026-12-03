@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ResolventCyclicCuts
+import Analysis.KadisonKastler.ResolventCyclicCuts
 
 namespace OAI
 

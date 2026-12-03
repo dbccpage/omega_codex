@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.DolbeaultProjection
-import algebraic_topology.de_rham.comparison.DolbeaultCharacters
-import analysis.differential_forms.manifold.DolbeaultLocal
+import AlgebraicTopology.DeRham.Comparison.DolbeaultProjection
+import AlgebraicTopology.DeRham.Comparison.DolbeaultCharacters
+import Analysis.DifferentialForms.Manifold.DolbeaultLocal
 
 /-! # Manifold Dolbeault -/
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasisMetadata
-import algorithms.subexponential_sat.subexp.GlobalBasisDataLookup
-import algorithms.subexponential_sat.SubexpHeadColorProgram
-import algorithms.subexponential_sat.subexp.TypeFiberProgram
-import algorithms.subexponential_sat.SubexpNodeIndexProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisMetadata
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisDataLookup
+import Algorithms.SubexponentialSAT.SubexpHeadColorProgram
+import Algorithms.SubexponentialSAT.Subexp.TypeFiberProgram
+import Algorithms.SubexponentialSAT.SubexpNodeIndexProgram
 
 namespace OAI.Algorithms
 

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.ExponentialMomentBudget
-import analysis.commutator.FiniteWordPatchProducer
-import analysis.commutator.PartialMomentBudget
-import analysis.commutator.PartialUnitaryChain
-import analysis.commutator.PartialWordContinuity
+import Analysis.Commutator.ExponentialMomentBudget
+import Analysis.Commutator.FiniteWordPatchProducer
+import Analysis.Commutator.PartialMomentBudget
+import Analysis.Commutator.PartialUnitaryChain
+import Analysis.Commutator.PartialWordContinuity
 
 namespace OAI
 

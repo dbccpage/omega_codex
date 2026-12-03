@@ -1,6 +1,6 @@
-import hierarchy.GridDescription
-import hierarchy.GridBandwidth
-import hierarchy.FactorThresholds
+import Hierarchy.GridDescription
+import Hierarchy.GridBandwidth
+import Hierarchy.FactorThresholds
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

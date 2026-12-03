@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ContinuousYoung
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeFourier
+import MathematicalPhysics.DefocusingNLS.Linear.ContinuousYoung
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeFourier
 
 namespace OAI
 

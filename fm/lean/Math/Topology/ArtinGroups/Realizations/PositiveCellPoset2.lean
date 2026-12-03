@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.LiftedDeck
-import topology.artin_groups.realizations.PositiveCellPoset
+import Topology.ArtinGroups.Harmonic.LiftedDeck
+import Topology.ArtinGroups.Realizations.PositiveCellPoset
 
 namespace OAI
 

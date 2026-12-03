@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.Functoriality
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.Exponent
-import algebraic_geometry.formal_geometry.completion.product.ProductAxes
-import algebraic_geometry.formal_geometry.completion.product.Axes
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.Functoriality
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.Exponent
+import AlgebraicGeometry.FormalGeometry.Completion.Product.ProductAxes
+import AlgebraicGeometry.FormalGeometry.Completion.Product.Axes
 
 /-! # Group Law -/
 

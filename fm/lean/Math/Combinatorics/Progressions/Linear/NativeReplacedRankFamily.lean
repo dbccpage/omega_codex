@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.FrozenCorrelationBudget
-import combinatorics.progressions.estimates.NativeFixedFactoredQuadruples
-import combinatorics.progressions.estimates.NativePartitionFreezing
-import combinatorics.progressions.estimates.NativePositiveCorrelation
-import combinatorics.progressions.lattices.NativeIntervalResiduePartition
+import Combinatorics.Progressions.Dynamics.FrozenCorrelationBudget
+import Combinatorics.Progressions.Estimates.NativeFixedFactoredQuadruples
+import Combinatorics.Progressions.Estimates.NativePartitionFreezing
+import Combinatorics.Progressions.Estimates.NativePositiveCorrelation
+import Combinatorics.Progressions.Lattices.NativeIntervalResiduePartition
 
 namespace OAI
 

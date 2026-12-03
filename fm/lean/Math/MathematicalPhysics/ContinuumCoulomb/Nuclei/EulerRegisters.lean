@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalBoxRound
-import mathematical_physics.continuum_coulomb.programs.CappedKernelProgram
-import computability.quantum_factoring.BitStackListMapWith
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalBoxRound
+import MathematicalPhysics.ContinuumCoulomb.Programs.CappedKernelProgram
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

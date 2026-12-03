@@ -1,15 +1,15 @@
 import Mathlib
-import combinatorics.uniform_k_server.MetricRealization
-import combinatorics.uniform_k_server.PartitionCausal
-import combinatorics.uniform_k_server.LevelErrorMass
-import combinatorics.uniform_k_server.ScaleAllowances
-import combinatorics.uniform_k_server.RoundingKernel
-import combinatorics.uniform_k_server.ClockSchedule
-import combinatorics.uniform_k_server.RawSearch
-import combinatorics.uniform_k_server.RawControllerCost
-import combinatorics.uniform_k_server.WrapperStartup
-import combinatorics.uniform_k_server.WrapperDelayed
-import combinatorics.uniform_k_server.WrapperReachable
+import Combinatorics.UniformKServer.MetricRealization
+import Combinatorics.UniformKServer.PartitionCausal
+import Combinatorics.UniformKServer.LevelErrorMass
+import Combinatorics.UniformKServer.ScaleAllowances
+import Combinatorics.UniformKServer.RoundingKernel
+import Combinatorics.UniformKServer.ClockSchedule
+import Combinatorics.UniformKServer.RawSearch
+import Combinatorics.UniformKServer.RawControllerCost
+import Combinatorics.UniformKServer.WrapperStartup
+import Combinatorics.UniformKServer.WrapperDelayed
+import Combinatorics.UniformKServer.WrapperReachable
 
 namespace OAI
 

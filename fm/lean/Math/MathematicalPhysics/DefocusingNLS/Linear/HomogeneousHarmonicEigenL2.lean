@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicSmoothness
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialSmoothL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicSmoothness
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialSmoothL2
 
 namespace OAI
 

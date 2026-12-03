@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GroundFieldComparison
-import linear_algebra.spectral_books.site_tensor.StretchSpectral
+import LinearAlgebra.SpectralBooks.GroundFieldComparison
+import LinearAlgebra.SpectralBooks.SiteTensor.StretchSpectral
 
 /-! # Doubling after identifying the collapsed sites -/
 

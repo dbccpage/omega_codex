@@ -1,4 +1,4 @@
-import information_theory.secret_key.Discussion
+import InformationTheory.SecretKey.Discussion
 
 namespace OAI
 

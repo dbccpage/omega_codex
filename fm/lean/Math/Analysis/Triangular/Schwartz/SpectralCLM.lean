@@ -1,4 +1,4 @@
-import analysis.triangular.schwartz.TailSpectral
+import Analysis.Triangular.Schwartz.TailSpectral
 
 namespace OAI
 

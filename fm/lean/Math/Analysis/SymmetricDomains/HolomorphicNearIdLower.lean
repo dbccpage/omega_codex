@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PowersTendstoOneVanishing
+import Analysis.SymmetricDomains.PowersTendstoOneVanishing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationModuli
-import number_theory.ostmann.arithmetic.HistorySignedXiTransportBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationModuli
+import NumberTheory.Ostmann.Arithmetic.HistorySignedXiTransportBasic
 
 namespace OAI
 

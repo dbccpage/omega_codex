@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PeriodicMatching
+import Analysis.LienardCycles.PeriodicMatching
 
 namespace OAI
 

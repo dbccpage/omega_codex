@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarBundleAddresses
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalFrozenOpenRoom
+import Computability.BorderVNP.DiagonalCalendarBundleAddresses
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalFrozenOpenRoom
 
 /-! # Absolute controls and the appended original-header banks on the issued task -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.InverseChartCoarea
+import Analysis.CircleDomains.Sobolev.InverseChartCoarea
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalRootBisection
-import combinatorics.matching_count.arithmetic.TreeFraction
+import Combinatorics.ContingencyTables.Transport.RationalRootBisection
+import Combinatorics.MatchingCount.Arithmetic.TreeFraction
 
 namespace OAI
 

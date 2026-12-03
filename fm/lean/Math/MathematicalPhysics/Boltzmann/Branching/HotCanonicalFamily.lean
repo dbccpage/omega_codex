@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
 
 namespace OAI
 

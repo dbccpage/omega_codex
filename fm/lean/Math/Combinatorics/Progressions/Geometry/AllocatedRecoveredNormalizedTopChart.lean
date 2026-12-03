@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.HomogeneousComponentTopSubstitution
-import combinatorics.progressions.geometry.FullTaggedChartCoefficientRange
-import combinatorics.progressions.lattices.AllocatedRecoveredIntegerFullChart
-import combinatorics.progressions.lattices.IntegerFrozenChart
+import Combinatorics.Progressions.Estimates.HomogeneousComponentTopSubstitution
+import Combinatorics.Progressions.Geometry.FullTaggedChartCoefficientRange
+import Combinatorics.Progressions.Lattices.AllocatedRecoveredIntegerFullChart
+import Combinatorics.Progressions.Lattices.IntegerFrozenChart
 
 namespace OAI
 

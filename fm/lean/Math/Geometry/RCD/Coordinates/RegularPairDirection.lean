@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPairCoordinates
-import geometry.rcd.harmonic.TwoCenterDirectionEstimate
+import Geometry.RCD.Coordinates.RegularPairCoordinates
+import Geometry.RCD.Harmonic.TwoCenterDirectionEstimate
 
 namespace OAI
 

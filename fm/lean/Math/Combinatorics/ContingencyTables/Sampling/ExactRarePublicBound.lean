@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactRareMeasureBound
-import combinatorics.contingency_tables.sampling.ExactRareCost
+import Combinatorics.ContingencyTables.Sampling.ExactRareMeasureBound
+import Combinatorics.ContingencyTables.Sampling.ExactRareCost
 
 namespace OAI
 

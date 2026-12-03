@@ -1,5 +1,5 @@
-import analysis.pde.concentration.ExtendedCurrentFacts
-import analysis.pde.concentration.physical.IntegrableEnergy
+import Analysis.PDE.Concentration.ExtendedCurrentFacts
+import Analysis.PDE.Concentration.Physical.IntegrableEnergy
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

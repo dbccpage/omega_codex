@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.IsoCoefficient
-import algebraic_geometry.divisors.line_bundles.line_bundle.DivisorChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.IsoCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DivisorChow
 
 /-! # Iso Divisor -/
 

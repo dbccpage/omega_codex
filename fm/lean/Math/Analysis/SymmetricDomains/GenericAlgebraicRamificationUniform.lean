@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.AlgebraicGraphPolynomial
-import analysis.symmetric_domains.AlgebraicBranchRamification
-import analysis.symmetric_domains.GenericFinParameterPolynomial
-import analysis.symmetric_domains.RegularSimpleSheet
+import Analysis.SymmetricDomains.AlgebraicGraphPolynomial
+import Analysis.SymmetricDomains.AlgebraicBranchRamification
+import Analysis.SymmetricDomains.GenericFinParameterPolynomial
+import Analysis.SymmetricDomains.RegularSimpleSheet
 
 namespace OAI
 

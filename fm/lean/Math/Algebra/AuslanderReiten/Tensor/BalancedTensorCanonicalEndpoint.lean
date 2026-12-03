@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.CompleteFunctorRawEndpoint
-import algebra.auslander_reiten.tensor.BalancedTensorCokernel
+import Algebra.AuslanderReiten.Complete.CompleteFunctorRawEndpoint
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCokernel
 
 namespace OAI
 

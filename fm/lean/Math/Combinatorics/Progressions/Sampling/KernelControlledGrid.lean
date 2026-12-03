@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ResidueCoefficientFamily
-import combinatorics.progressions.linear.KernelJetExtendedControl
+import Combinatorics.Progressions.Lattices.ResidueCoefficientFamily
+import Combinatorics.Progressions.Linear.KernelJetExtendedControl
 
 namespace OAI
 

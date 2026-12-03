@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.UniformCopyTable
+import Optimization.LinearProgramming.Geometry.UniformCopyTable
 
 /-! A single RAM traversal transposes a rectangular table from a read-only source
 to any later destination window. It frames all other data above the six low

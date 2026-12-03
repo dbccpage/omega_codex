@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaNinePhase
-import number_theory.cubic_moment.theta.CubicThetaUnitCharacterFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaNinePhase
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitCharacterFourier
 
 namespace OAI
 

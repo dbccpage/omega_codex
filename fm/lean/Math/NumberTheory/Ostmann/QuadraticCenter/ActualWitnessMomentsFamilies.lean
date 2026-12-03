@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsNontrivialGrid
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsScalar
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsSmallEnergy
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsNontrivialGrid
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsScalar
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsSmallEnergy
 
 namespace OAI
 

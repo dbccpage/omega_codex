@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightConvolution
-import number_theory.cubic_moment.estimates.ArithmeticMellinMoments
+import NumberTheory.CubicMoment.Estimates.HeightConvolution
+import NumberTheory.CubicMoment.Estimates.ArithmeticMellinMoments
 
 namespace OAI
 

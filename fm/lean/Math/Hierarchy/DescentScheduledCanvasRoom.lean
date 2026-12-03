@@ -1,8 +1,8 @@
-import hierarchy.DescentScheduledResetChart
-import hierarchy.DescentDatedScheduleSpace
-import hierarchy.DescentResetRootHeaderScale
-import hierarchy.DescentMeasuredLaneRoom
-import hierarchy.DescentDatedResetRate
+import Hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentDatedScheduleSpace
+import Hierarchy.DescentResetRootHeaderScale
+import Hierarchy.DescentMeasuredLaneRoom
+import Hierarchy.DescentDatedResetRate
 
 namespace OAI
 /-! Scalar and original lookup bounds for the public Canvas at the actual

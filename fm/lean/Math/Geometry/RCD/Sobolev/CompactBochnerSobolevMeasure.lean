@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CompactBochnerTest
-import geometry.rcd.sobolev.BochnerSourceFunctionals
-import geometry.rcd.sobolev.PositiveSobolevTestMeasure
+import Geometry.RCD.Sobolev.CompactBochnerTest
+import Geometry.RCD.Sobolev.BochnerSourceFunctionals
+import Geometry.RCD.Sobolev.PositiveSobolevTestMeasure
 
 namespace OAI
 

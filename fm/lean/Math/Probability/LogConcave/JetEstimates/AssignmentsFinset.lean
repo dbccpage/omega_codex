@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.NormalizedLaplace
+import Probability.LogConcave.JetEstimates.NormalizedLaplace
 
 namespace OAI
 

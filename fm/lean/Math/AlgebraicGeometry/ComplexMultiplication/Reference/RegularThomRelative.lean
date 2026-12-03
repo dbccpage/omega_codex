@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.RegularNormalCoordinates
-import algebraic_geometry.complex_multiplication.IntrinsicRelativeNeighborhoodNormalization
-import algebraic_geometry.cycle.SmoothPairGerm
+import AlgebraicGeometry.ComplexMultiplication.Reference.RegularNormalCoordinates
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicRelativeNeighborhoodNormalization
+import AlgebraicGeometry.Cycle.SmoothPairGerm
 
 /-! # Regular Thom Relative -/
 

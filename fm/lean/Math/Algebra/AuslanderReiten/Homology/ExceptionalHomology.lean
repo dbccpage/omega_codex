@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.duality.DualResolution
-import algebra.auslander_reiten.algebras.SimpleDual
-import algebra.auslander_reiten.duality.RightDualHomology
+import Algebra.AuslanderReiten.Duality.DualResolution
+import Algebra.AuslanderReiten.Algebras.SimpleDual
+import Algebra.AuslanderReiten.Duality.RightDualHomology
 
 namespace OAI
 

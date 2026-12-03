@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.TorusImageCharts
-import geometry.complex_torus.riemann_projectivity.CompactAnalyticAt
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusConeProjection
+import RepresentationTheory.Theta.Geometric.Torus.TorusImageCharts
+import Geometry.ComplexTorus.RiemannProjectivity.CompactAnalyticAt
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusConeProjection
 
 /-! # Torus Finite Cone Fibers -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ConstructedHomogenizedComparison
-import algebraic_geometry.resolution.blowups.etale.TransverseHypersurfaceCoordinates
+import AlgebraicGeometry.Resolution.Blowups.ConstructedHomogenizedComparison
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseHypersurfaceCoordinates
 
 /-! # Maximal Contact Coordinate Comparison -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryRouteRows
-import computability.border_vnp.PackedChoiceMux
+import Computability.BorderVNP.PackedHistoryRouteRows
+import Computability.BorderVNP.PackedChoiceMux
 
 /-! # Selecting a terminal rounding by its actual active cable width
 

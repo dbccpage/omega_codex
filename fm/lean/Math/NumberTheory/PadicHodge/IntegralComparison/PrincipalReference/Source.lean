@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.PushforwardCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_reference.Coefficient
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.PushforwardCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Coefficient
 
 /-! # Source -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ShiftedFactorConditionals
+import NumberTheory.DukePrimeDegree.Entropy.ShiftedFactorConditionals
 
 namespace OAI
 

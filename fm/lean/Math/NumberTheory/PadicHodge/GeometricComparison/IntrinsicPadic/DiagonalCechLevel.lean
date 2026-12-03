@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionLevelMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechResolutionLevel
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechChange
-import number_theory.padic_hodge.geometric_comparison.functor.SquareIsoTransport
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechResolutionLevel
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechChange
+import NumberTheory.PadicHodge.GeometricComparison.Functor.SquareIsoTransport
 
 /-! # Diagonal Cech Level -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellProfileWordEmit
-import computability.quantum_factoring.BitStackListFlatten
+import Computability.BorderVNP.CellProfileWordEmit
+import Computability.QuantumFactoring.BitStackListFlatten
 
 /-! # Printing Boolean lists and filtered one-copy tables
 

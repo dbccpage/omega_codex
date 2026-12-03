@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ModelAxisNormalization
-import representation_theory.theta.geometric.MinimalSectionLocalEquations
+import RepresentationTheory.Theta.Geometric.ModelAxisNormalization
+import RepresentationTheory.Theta.Geometric.MinimalSectionLocalEquations
 
 /-! # Section Equations -/
 

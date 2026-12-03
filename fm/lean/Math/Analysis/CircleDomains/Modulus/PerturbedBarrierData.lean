@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ExtendedAtomicToll
-import analysis.circle_domains.sobolev.FiniteSphericalArea
+import Analysis.CircleDomains.Selection.ExtendedAtomicToll
+import Analysis.CircleDomains.Sobolev.FiniteSphericalArea
 
 namespace OAI
 

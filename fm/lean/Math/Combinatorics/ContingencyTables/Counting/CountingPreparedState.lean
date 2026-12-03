@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingSettingsCorrect
-import combinatorics.contingency_tables.rooted.RootedOracleWalkProgram
+import Combinatorics.ContingencyTables.Counting.CountingSettingsCorrect
+import Combinatorics.ContingencyTables.Rooted.RootedOracleWalkProgram
 
 namespace OAI
 

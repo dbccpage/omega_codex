@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedModularSpectral
+import Analysis.KadisonKastler.PublishedModularSpectral
 
 namespace OAI
 

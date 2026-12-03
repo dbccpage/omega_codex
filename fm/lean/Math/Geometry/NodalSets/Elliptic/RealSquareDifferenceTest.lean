@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealH1DifferenceEquation
-import geometry.nodal_sets.elliptic.RealSquareCutoffWeakGradient
+import Geometry.NodalSets.Elliptic.RealH1DifferenceEquation
+import Geometry.NodalSets.Elliptic.RealSquareCutoffWeakGradient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Kernel
+import Computability.IntegerMultiplication.Strip.Kernel
 
 /-! Grid phases. Expose a block of one bit per column as a single child,
 without reordering spectator fields. Lemmas for telescoping lenses and rows.-/

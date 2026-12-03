@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHalfDecoder
-import computability.vpvnp.PairShrinkRoleStages
+import Computability.VPVNP.PairRefreshHalfDecoder
+import Computability.VPVNP.PairShrinkRoleStages
 
 /-!
 # A typed parser for the refresh hook

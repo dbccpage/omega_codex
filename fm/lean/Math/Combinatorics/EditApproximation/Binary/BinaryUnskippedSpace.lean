@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryRepresentativeSpace
-import combinatorics.edit_approximation.binary.BinaryRoundingSpace
-import combinatorics.edit_approximation.binary.BinaryUnskippedReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeSpace
+import Combinatorics.EditApproximation.Binary.BinaryRoundingSpace
+import Combinatorics.EditApproximation.Binary.BinaryUnskippedReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.caps.ActualOffPulseCauchy
-import geometry.isometric_immersion.pulses.ReferencePulseEdgeInitial
-import geometry.isometric_immersion.taylor.TaylorInitialStateBound
-import geometry.isometric_immersion.taylor.UniformTaylorPulse
+import Geometry.IsometricImmersion.Caps.ActualOffPulseCauchy
+import Geometry.IsometricImmersion.Pulses.ReferencePulseEdgeInitial
+import Geometry.IsometricImmersion.Taylor.TaylorInitialStateBound
+import Geometry.IsometricImmersion.Taylor.UniformTaylorPulse
 
 namespace OAI
 

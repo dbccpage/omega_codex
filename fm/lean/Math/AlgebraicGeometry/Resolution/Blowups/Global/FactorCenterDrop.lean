@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.CompanionTransform
-import algebraic_geometry.resolution.blowups.global.SmoothIntrinsicOrderDrop
-import algebraic_geometry.resolution.blowups.global.HomogenizedTransform
-import algebraic_geometry.resolution.blowups.global_controlled.Identities
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothIntrinsicOrderDrop
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizedTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Identities
 
 /-! # Factor Center Drop -/
 

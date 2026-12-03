@@ -1,4 +1,4 @@
-import analysis.o_infinity.ControlledAbsorption
+import Analysis.OInfinity.ControlledAbsorption
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.FiniteLocalLemmaMeasure
+import Combinatorics.ProgressionColoring.FiniteLocalLemmaMeasure
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Data.Finset.Card
 import Mathlib.Tactic.Linarith

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixNullAmbient
-import number_theory.duke_prime_degree.entropy.FutureFiberKernel
-import number_theory.duke_prime_degree.entropy.SelfConditionalKernelMap
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixNullAmbient
+import NumberTheory.DukePrimeDegree.Entropy.FutureFiberKernel
+import NumberTheory.DukePrimeDegree.Entropy.SelfConditionalKernelMap
 
 namespace OAI
 

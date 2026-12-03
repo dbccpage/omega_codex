@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ScalarCubeFaceSlab
+import Combinatorics.Progressions.Estimates.ScalarCubeFaceSlab
 
 namespace OAI
 

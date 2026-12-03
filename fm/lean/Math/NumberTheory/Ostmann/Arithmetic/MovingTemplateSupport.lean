@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingTemplateCoefficient
-import number_theory.ostmann.arithmetic.MovingCoefficientSupport
-import number_theory.ostmann.construction.GiantTransformProduct
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingCoefficientSupport
+import NumberTheory.Ostmann.Construction.GiantTransformProduct
 
 namespace OAI
 

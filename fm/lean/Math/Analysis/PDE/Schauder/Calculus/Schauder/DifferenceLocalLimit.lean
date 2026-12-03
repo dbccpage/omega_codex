@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceLimit
 
 /-! Only sufficiently small nonzero difference steps are needed in the bootstrap. -/
 

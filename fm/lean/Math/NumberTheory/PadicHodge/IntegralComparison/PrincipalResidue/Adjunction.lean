@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.SurvivorSection
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSectionCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.SectionTransformationAtOne
-import number_theory.padic_hodge.integral_comparison.affine.LocalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.SurvivorSection
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SectionTransformationAtOne
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalQuasiIso
 
 /-! # Adjunction -/
 

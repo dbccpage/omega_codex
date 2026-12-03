@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Pi
-import computability.perfect_completeness.decoding.CollisionAveragingLemmas
-import computability.perfect_completeness.sampling.DensityVariation
+import Computability.PerfectCompleteness.Decoding.CollisionAveragingLemmas
+import Computability.PerfectCompleteness.Sampling.DensityVariation
 
 namespace OAI
 

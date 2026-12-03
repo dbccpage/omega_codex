@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.compression.SignWireReply
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.Compression.SignWireReply
 
 /-! Export a three-way comparison through native halt tags, so a surrounding
 caller can isolate the entire numerical procedure in its even register bank. -/

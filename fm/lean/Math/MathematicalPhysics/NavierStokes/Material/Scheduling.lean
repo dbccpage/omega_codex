@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.material.Clock
+import MathematicalPhysics.NavierStokes.Material.Clock
 
 namespace OAI
 

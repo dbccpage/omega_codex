@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.Poincare
-import analysis.mumford_shah.GradientProjection
+import Analysis.MumfordShah.Poincare
+import Analysis.MumfordShah.GradientProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSuccessorEdge
+import Computability.VPVNP.RAMTapeSuccessorEdge
 
 /-!
 # Successor values returned by the physical edge check

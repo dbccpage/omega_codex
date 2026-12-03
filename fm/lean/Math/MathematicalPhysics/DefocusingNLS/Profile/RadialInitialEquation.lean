@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialInitialValueExistence
-import mathematical_physics.defocusing_nls.profile.RadialVolterraCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInitialValueExistence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVolterraCalculus
 
 namespace OAI
 

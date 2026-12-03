@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ExpressionFamily
+import LinearAlgebra.MatrixMultiplication.Polynomial.ExpressionFamily
 import Mathlib.Tactic.NormNum
 
 namespace OAI

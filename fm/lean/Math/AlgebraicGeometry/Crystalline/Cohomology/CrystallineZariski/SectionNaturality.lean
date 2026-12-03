@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.Image
-import algebraic_geometry.crystalline.cohomology.module.RightKanEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.Image
+import AlgebraicGeometry.Crystalline.Cohomology.Module.RightKanEvaluation
 
 /-! # Section Naturality -/
 

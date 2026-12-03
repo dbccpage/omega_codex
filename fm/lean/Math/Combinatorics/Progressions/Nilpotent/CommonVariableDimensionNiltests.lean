@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonIntegralModelEquivalences
-import combinatorics.progressions.estimates.NativeEqualDimension
+import Combinatorics.Progressions.Estimates.CommonIntegralModelEquivalences
+import Combinatorics.Progressions.Estimates.NativeEqualDimension
 
 namespace OAI
 

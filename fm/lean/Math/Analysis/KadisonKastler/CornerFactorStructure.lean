@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CanonicalAmplificationCorner
-import analysis.kadison_kastler.PublishedTypeIIIProjection
+import Analysis.KadisonKastler.CanonicalAmplificationCorner
+import Analysis.KadisonKastler.PublishedTypeIIIProjection
 
 namespace OAI
 

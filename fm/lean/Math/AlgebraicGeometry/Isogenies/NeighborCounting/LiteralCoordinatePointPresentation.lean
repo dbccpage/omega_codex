@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.CoordinatePointPresentation
-import algebraic_geometry.isogenies.neighbor_counting.kernel.PresentationComposition
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinatePointPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.PresentationComposition
 
 /-! # Literal Coordinate Point Presentation -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatVelocityDecomposition
-import geometry.rcd.heat.HessianForwardOsmotic
+import Geometry.RCD.Heat.CompactHeatVelocityDecomposition
+import Geometry.RCD.Heat.HessianForwardOsmotic
 
 namespace OAI
 

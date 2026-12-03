@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactBranchChoice
-import combinatorics.contingency_tables.sampling.AllSamplingAccuracy
+import Combinatorics.ContingencyTables.Sampling.ExactBranchChoice
+import Combinatorics.ContingencyTables.Sampling.AllSamplingAccuracy
 
 namespace OAI
 

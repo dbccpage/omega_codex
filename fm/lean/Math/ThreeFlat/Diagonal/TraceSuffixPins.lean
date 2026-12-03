@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Keep paired endpoint pins and specialize the public header suffix -/

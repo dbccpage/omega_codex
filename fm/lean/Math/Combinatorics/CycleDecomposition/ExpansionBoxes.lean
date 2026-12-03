@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.DepthFirstSearch
+import Combinatorics.CycleDecomposition.DepthFirstSearch
 
 namespace OAI
 

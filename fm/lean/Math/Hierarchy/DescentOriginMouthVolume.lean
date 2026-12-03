@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredEntryPaid
-import hierarchy.DescentArgumentRowVolume
+import Hierarchy.DescentRegisteredEntryPaid
+import Hierarchy.DescentArgumentRowVolume
 
 namespace OAI
 /-! # Shared row and half-word budget for the original returning occurrence and newborn mouth -/

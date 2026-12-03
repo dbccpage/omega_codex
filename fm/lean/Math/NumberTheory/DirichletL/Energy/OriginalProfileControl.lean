@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.NaturalInputMatches
-import number_theory.dirichlet_l.energy.ZeroComparison
-import number_theory.dirichlet_l.moments.FirstReferenceEnergy
-import number_theory.dirichlet_l.moments.SourceInputTailUniform
+import NumberTheory.DirichletL.Energy.NaturalInputMatches
+import NumberTheory.DirichletL.Energy.ZeroComparison
+import NumberTheory.DirichletL.Moments.FirstReferenceEnergy
+import NumberTheory.DirichletL.Moments.SourceInputTailUniform
 
 namespace OAI
 

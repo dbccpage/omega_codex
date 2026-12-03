@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.GreenCovariance
+import Probability.SLE.GreenCovariance
 
 namespace OAI
 

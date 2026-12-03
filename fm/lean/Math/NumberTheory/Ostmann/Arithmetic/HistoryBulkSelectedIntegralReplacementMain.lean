@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsCutoff
-import number_theory.ostmann.arithmetic.HistoryBulkIntegralReplacementMain
-import number_theory.ostmann.arithmetic.HistorySelectedJointIntegralBoundsDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsCutoff
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIntegralReplacementMain
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedJointIntegralBoundsDefs
 
 namespace OAI
 

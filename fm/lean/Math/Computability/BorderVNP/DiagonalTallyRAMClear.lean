@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyRAMLayout
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.DiagonalTallyRAMLayout
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Initializing the local counter array through the actual instruction table -/
 

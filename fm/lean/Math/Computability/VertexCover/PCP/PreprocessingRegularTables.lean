@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.PreprocessingCloudIndex
-import computability.vertex_cover.pcp.PreprocessingLevels
+import Computability.VertexCover.PCP.PreprocessingCloudIndex
+import Computability.VertexCover.PCP.PreprocessingLevels
 
 namespace OAI
 

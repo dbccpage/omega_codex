@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.DivSymbolTwo
-import analysis.conductivity.scalarization.SmoothScalarAlgebra
+import Analysis.Conductivity.Variational.DivSymbolTwo
+import Analysis.Conductivity.Scalarization.SmoothScalarAlgebra
 
 namespace OAI
 

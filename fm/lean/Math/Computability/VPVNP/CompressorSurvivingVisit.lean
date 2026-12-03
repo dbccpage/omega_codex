@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorSurvivingArithmetic
-import computability.vpvnp.CompressorSurvivingGeometry
-import computability.vpvnp.CompressorSurvivingEvents
-import computability.vpvnp.CompressorSurvivingPass
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.CompressorSurvivingArithmetic
+import Computability.VPVNP.CompressorSurvivingGeometry
+import Computability.VPVNP.CompressorSurvivingEvents
+import Computability.VPVNP.CompressorSurvivingPass
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-!
 # A physical surviving subdivision call

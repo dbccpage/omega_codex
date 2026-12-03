@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetBrownianNormalization
-import probability.sle.stochastic.WienerRealSupport
+import Probability.SLE.Angle.TargetBrownianNormalization
+import Probability.SLE.Stochastic.WienerRealSupport
 
 namespace OAI
 

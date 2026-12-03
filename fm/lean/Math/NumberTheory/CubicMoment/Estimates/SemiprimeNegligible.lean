@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeLowKernel
-import number_theory.cubic_moment.estimates.SemiprimeCentralWindow
+import NumberTheory.CubicMoment.Estimates.SemiprimeLowKernel
+import NumberTheory.CubicMoment.Estimates.SemiprimeCentralWindow
 
 namespace OAI
 

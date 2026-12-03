@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModeledFieldPEL
-import algebraic_geometry.isogenies.neighbor_counting.FieldIntrinsicPoincareBundle
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModeledFieldPEL
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldIntrinsicPoincareBundle
 
 /-! # Intrinsic Poincare Bundle PEL -/
 

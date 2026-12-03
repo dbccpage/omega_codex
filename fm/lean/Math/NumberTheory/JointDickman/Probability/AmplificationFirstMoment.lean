@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.AmplificationWindows
-import number_theory.joint_dickman.counting.CoefficientEventBound
+import NumberTheory.JointDickman.Counting.AmplificationWindows
+import NumberTheory.JointDickman.Counting.CoefficientEventBound
 
 namespace OAI
 

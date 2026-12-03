@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairReindex
-import computability.vpvnp.PairSimulationTerminalDataPaths
-import computability.vpvnp.PairSimulationTerminalProgram
+import Computability.VPVNP.LiveCompressedPairReindex
+import Computability.VPVNP.PairSimulationTerminalDataPaths
+import Computability.VPVNP.PairSimulationTerminalProgram
 
 /-!
 # The compressed pair with the five-stage terminal table

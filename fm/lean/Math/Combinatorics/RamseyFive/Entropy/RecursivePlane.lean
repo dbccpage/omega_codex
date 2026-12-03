@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.RestrictionScale
-import combinatorics.ramsey_five.geometry.DimensionTwoOriented
-import combinatorics.ramsey_five.geometry.FlatSection
+import Combinatorics.RamseyFive.Iteration.RestrictionScale
+import Combinatorics.RamseyFive.Geometry.DimensionTwoOriented
+import Combinatorics.RamseyFive.Geometry.FlatSection
 
 namespace OAI
 

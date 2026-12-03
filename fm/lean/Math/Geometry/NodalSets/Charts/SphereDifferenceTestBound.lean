@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereDifferenceTestWeak
-import geometry.nodal_sets.elliptic.RealSmoothDifferenceBound
+import Geometry.NodalSets.Charts.SphereDifferenceTestWeak
+import Geometry.NodalSets.Elliptic.RealSmoothDifferenceBound
 
 namespace OAI
 

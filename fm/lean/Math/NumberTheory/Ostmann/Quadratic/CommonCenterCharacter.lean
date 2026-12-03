@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OriginalTailCenter
-import number_theory.ostmann.quadratic.QuadraticKernelBias
+import NumberTheory.Ostmann.Construction.OriginalTailCenter
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelBias
 
 namespace OAI
 

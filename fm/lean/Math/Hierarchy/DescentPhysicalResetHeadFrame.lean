@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetBooks
-import hierarchy.DescentPhysicalResetPrimeFrame
+import Hierarchy.DescentPhysicalResetBooks
+import Hierarchy.DescentPhysicalResetPrimeFrame
 
 namespace OAI
 /-! # The fixed reset through the paid and installed root programs on every word tape -/

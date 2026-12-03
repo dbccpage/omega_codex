@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.SequentialCohomologySurjectivity
-import group_theory.polycyclic_recognition.finiteness.CompletedCohomologyColimitKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.SequentialCohomologySurjectivity
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedCohomologyColimitKernel
 
 namespace OAI
 

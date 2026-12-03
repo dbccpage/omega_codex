@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.SignScalePacking
-import geometry.nodal_sets.elliptic.SuccessfulTestSelection
-import geometry.nodal_sets.waves.LatticeGoodEvent
-import geometry.nodal_sets.waves.LatticePhysicalSignSubballs
+import Geometry.NodalSets.Elliptic.SignScalePacking
+import Geometry.NodalSets.Elliptic.SuccessfulTestSelection
+import Geometry.NodalSets.Waves.LatticeGoodEvent
+import Geometry.NodalSets.Waves.LatticePhysicalSignSubballs
 
 namespace OAI
 

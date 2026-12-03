@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanProductCoordinates
-import group_theory.polycyclic_recognition.geometry.CartanSupportLegs
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProductCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSupportLegs
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.FirstActualFrequencyBudget
-import number_theory.dirichlet_l.energy.FirstLiveAdmission
-import number_theory.dirichlet_l.energy.WidthRanges
-import number_theory.dirichlet_l.energy.StageMargins
+import NumberTheory.DirichletL.Energy.FirstActualFrequencyBudget
+import NumberTheory.DirichletL.Energy.FirstLiveAdmission
+import NumberTheory.DirichletL.Energy.WidthRanges
+import NumberTheory.DirichletL.Energy.StageMargins
 
 namespace OAI
 

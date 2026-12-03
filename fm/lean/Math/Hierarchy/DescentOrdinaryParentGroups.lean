@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedParentIncidence
-import hierarchy.DescentOrdinaryParentSupport
+import Hierarchy.DescentPackedParentIncidence
+import Hierarchy.DescentOrdinaryParentSupport
 
 namespace OAI
 /-! # The original SIMD group of each positive parent in a signed successor window -/

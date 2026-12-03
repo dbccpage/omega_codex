@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TwistedLocalizationPieceMap
+import RingTheory.Multiplicity.TwistedLocalizationPieceMap
 
 namespace OAI
 

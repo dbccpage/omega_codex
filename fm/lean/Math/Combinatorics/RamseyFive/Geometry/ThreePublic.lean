@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ThreeLocal
-import combinatorics.ramsey_five.entropy.ThreeHeader
+import Combinatorics.RamseyFive.Geometry.ThreeLocal
+import Combinatorics.RamseyFive.Entropy.ThreeHeader
 
 namespace OAI
 

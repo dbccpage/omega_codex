@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceBounds
-import number_theory.ostmann.construction.LevelZeroFrequencySupport
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceBounds
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencySupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.ProjectionDensity
-import measure_theory.falconer.radial.RadialContinuity
+import MeasureTheory.Falconer.Radial.ProjectionDensity
+import MeasureTheory.Falconer.Radial.RadialContinuity
 
 namespace OAI
 

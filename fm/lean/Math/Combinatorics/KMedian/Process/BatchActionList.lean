@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.BatchActionCodes
-import combinatorics.k_median.geometry.GraphListOperations
-import combinatorics.k_median.binary.BinaryAutoExtras
+import Combinatorics.KMedian.Process.BatchActionCodes
+import Combinatorics.KMedian.Geometry.GraphListOperations
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
 
 namespace OAI
 

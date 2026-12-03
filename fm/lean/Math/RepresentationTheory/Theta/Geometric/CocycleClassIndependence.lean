@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CocyclePointValues
-import algebraic_geometry.divisor_class.chern.ContinuousGauge
+import RepresentationTheory.Theta.Geometric.CocyclePointValues
+import AlgebraicGeometry.DivisorClass.Chern.ContinuousGauge
 
 /-! # Cocycle Class Independence -/
 

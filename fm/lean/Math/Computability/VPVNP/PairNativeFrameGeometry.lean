@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNativeFrameArithmetic
-import computability.vpvnp.PairNativeFrameTable
-import computability.vpvnp.PairSimulationLeafArena
+import Computability.VPVNP.PairNativeFrameArithmetic
+import Computability.VPVNP.PairNativeFrameTable
+import Computability.VPVNP.PairSimulationLeafArena
 
 /-! # Terminal header words and the private address layout of the leaf verifier -/
 

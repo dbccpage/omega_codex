@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedOperandReal
-import hierarchy.DescentDatedSignedNumbers
+import Hierarchy.DescentDatedSignedOperandReal
+import Hierarchy.DescentDatedSignedNumbers
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.SignedDrawing

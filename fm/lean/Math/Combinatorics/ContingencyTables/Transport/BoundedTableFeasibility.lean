@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.LayeredTableNetwork
+import Combinatorics.ContingencyTables.Transport.LayeredTableNetwork
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

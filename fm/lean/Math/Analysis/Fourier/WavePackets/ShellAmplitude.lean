@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.ShellDerivatives
-import analysis.fourier.wave_packets.PartialFourierSmooth
+import Analysis.Fourier.WavePackets.ShellDerivatives
+import Analysis.Fourier.WavePackets.PartialFourierSmooth
 
 namespace OAI.Analysis.Fourier.WavePackets
 

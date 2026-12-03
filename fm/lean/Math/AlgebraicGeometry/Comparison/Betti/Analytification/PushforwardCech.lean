@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.closed.AnalytificationPushforwardAdditiveSquare
-import algebraic_geometry.comparison.betti.AdditiveCechImage
-import algebraic_geometry.comparison.betti.module.AnalytificationCechMap
+import AlgebraicGeometry.Comparison.Betti.Closed.AnalytificationPushforwardAdditiveSquare
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechImage
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationCechMap
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Pushforward Cech -/

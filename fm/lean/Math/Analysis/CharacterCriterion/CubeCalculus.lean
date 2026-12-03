@@ -1,4 +1,4 @@
-import analysis.character_criterion.ConePauli
+import Analysis.CharacterCriterion.ConePauli
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterDualSource
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterDualSource
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
 
 /-! # Cartier Restriction Detection -/
 

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.Computation
+import Algorithms.SubexponentialSAT.Computation
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.Card
 

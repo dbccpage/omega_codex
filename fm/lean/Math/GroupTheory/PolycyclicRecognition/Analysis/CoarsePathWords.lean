@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ControlledChainWords
-import group_theory.polycyclic_recognition.analysis.CoarsePathConcatenation
+import GroupTheory.PolycyclicRecognition.Analysis.ControlledChainWords
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathConcatenation
 
 namespace OAI
 

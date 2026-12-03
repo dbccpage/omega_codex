@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.PrimeDyadicBoundary
-import number_theory.cubic_moment.estimates.PrimeIdealAnnulus
-import number_theory.cubic_moment.estimates.IdealEulerExclusion
-import number_theory.cubic_moment.estimates.IdealMangoldtMellin
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicBoundary
+import NumberTheory.CubicMoment.Estimates.PrimeIdealAnnulus
+import NumberTheory.CubicMoment.Estimates.IdealEulerExclusion
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtMellin
 
 namespace OAI
 

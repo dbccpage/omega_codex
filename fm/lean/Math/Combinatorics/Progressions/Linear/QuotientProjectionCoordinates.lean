@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Isomorphisms
-import combinatorics.progressions.dynamics.NativeHorizontalLiftBudget
+import Combinatorics.Progressions.Dynamics.NativeHorizontalLiftBudget
 
 namespace OAI
 

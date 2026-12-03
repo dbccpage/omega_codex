@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.affine.ProductIs
+import AlgebraicGeometry.CycleClass.Thom.Affine.ProductIs
 
 /-! # Product Reduced -/
 

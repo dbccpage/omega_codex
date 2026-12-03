@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Equalizer
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Equalizer
 
 /-! # Crystalline Equalizer -/
 

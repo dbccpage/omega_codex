@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourcePackedEnvelopeEnergy
-import analysis.lipschitz_hilbert.trees.SourceSelectedBoxSeparation
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Trees.SourcePackedEnvelopeEnergy
+import Analysis.LipschitzHilbert.Trees.SourceSelectedBoxSeparation
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 
 namespace OAI
 

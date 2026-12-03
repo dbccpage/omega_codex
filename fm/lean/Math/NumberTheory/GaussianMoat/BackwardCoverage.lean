@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.GroupCoverage
+import NumberTheory.GaussianMoat.GroupCoverage
 
 namespace OAI
 

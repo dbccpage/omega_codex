@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProductDerivativeFormula
-import mathematical_physics.defocusing_nls.linear.SchwartzPartialKernel
-import mathematical_physics.defocusing_nls.linear.ExpandingSmoothCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProductDerivativeFormula
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPartialKernel
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSmoothCutoff
 
 namespace OAI
 

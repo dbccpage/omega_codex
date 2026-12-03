@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapReflectionGeometry
+import Geometry.IsometricImmersion.Caps.CapReflectionGeometry
 
 namespace OAI
 

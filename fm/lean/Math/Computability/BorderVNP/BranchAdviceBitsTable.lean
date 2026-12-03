@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchAdviceBits
-import computability.border_vnp.BranchSlice
-import computability.border_vnp.ParseTable
+import Computability.BorderVNP.BranchAdviceBits
+import Computability.BorderVNP.BranchSlice
+import Computability.BorderVNP.ParseTable
 
 /-! # The size bounds specialized to the universal homogeneous table
 

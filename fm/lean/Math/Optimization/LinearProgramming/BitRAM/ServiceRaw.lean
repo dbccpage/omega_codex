@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.PacketLayout
-import optimization.linear_programming.ram.CallableControl
+import Optimization.LinearProgramming.BitRAM.PacketLayout
+import Optimization.LinearProgramming.RAM.CallableControl
 
 /-! Calling convention of a finite native RAM program answering a serialized binary query. -/
 namespace OAI

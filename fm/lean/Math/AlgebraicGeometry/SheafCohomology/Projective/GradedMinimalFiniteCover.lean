@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedNonnegativeSyzygy
-import algebraic_geometry.sheaf_cohomology.projective.GradedLinearEquiv
+import AlgebraicGeometry.SheafCohomology.Projective.GradedNonnegativeSyzygy
+import AlgebraicGeometry.SheafCohomology.Projective.GradedLinearEquiv
 
 /-! # Graded Minimal Finite Cover -/
 

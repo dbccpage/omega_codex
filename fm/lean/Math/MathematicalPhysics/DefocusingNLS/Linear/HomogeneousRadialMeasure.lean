@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialL2
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 
 namespace OAI

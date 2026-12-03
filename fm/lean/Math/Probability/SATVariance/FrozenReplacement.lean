@@ -1,4 +1,4 @@
-import probability.sat_variance.FirstFailure
+import Probability.SATVariance.FirstFailure
 
 namespace OAI
 

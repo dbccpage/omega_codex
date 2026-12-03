@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameGlobalSourceHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameTypedHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameGlobalSourceHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameTypedHomology
 
 /-! # Morphism Intrinsic Base -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Intersection
-import analysis.differential_forms.manifold.LocallyConstant
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Intersection
+import Analysis.DifferentialForms.Manifold.LocallyConstant
 import Mathlib.Topology.Constructions
 
 /-! # Closed Form Descent -/

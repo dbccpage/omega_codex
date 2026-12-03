@@ -1,4 +1,4 @@
-import geometry.rcd.metric.WeightedProbabilityRecovery
+import Geometry.RCD.Metric.WeightedProbabilityRecovery
 
 namespace OAI
 

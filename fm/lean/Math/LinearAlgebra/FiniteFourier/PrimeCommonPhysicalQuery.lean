@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeCommonChartAgreement
-import linear_algebra.finite_fourier.PrimeCommonQuery
+import LinearAlgebra.FiniteFourier.PrimeCommonChartAgreement
+import LinearAlgebra.FiniteFourier.PrimeCommonQuery
 
 /-! # The physical transfer of the ordinary query powers -/
 

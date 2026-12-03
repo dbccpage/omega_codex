@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalProductReindex
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalRefinement
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalProductReindex
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalRefinement
 
 /-! # Total Refined Reindex -/
 

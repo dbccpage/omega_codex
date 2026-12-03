@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.Invariant
-import algebraic_geometry.quotients.finite_descent.SchemeNorm
-import algebraic_geometry.quotients.finite_descent.AffineNeighborhoodOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.Invariant
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeNorm
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineNeighborhoodOpen
 
 /-! # Invariant Affine Eq -/
 

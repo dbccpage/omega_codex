@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevContinuation
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevContinuation
 
 namespace OAI
 

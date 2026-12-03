@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterGammaShift
-import number_theory.ostmann.characters.CharacterCompletedRightGrowth
+import NumberTheory.Ostmann.ZeroDensity.CharacterGammaShift
+import NumberTheory.Ostmann.Characters.CharacterCompletedRightGrowth
 
 namespace OAI
 

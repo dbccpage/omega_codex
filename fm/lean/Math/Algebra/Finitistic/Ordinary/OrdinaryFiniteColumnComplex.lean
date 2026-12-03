@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTriangularExactness
+import Algebra.Finitistic.Ordinary.OrdinaryTriangularExactness
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.QuasiIso
 

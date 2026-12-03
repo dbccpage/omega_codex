@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.Calculus
+import RepresentationTheory.Theta.Kernel.Calculus
 
 /-! # Double Alt Basis -/
 

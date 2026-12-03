@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessorRow
-import computability.border_vnp.TeamSiteWitness
+import Computability.BorderVNP.TeamSiteProcessorRow
+import Computability.BorderVNP.TeamSiteWitness
 
 /-! # Physical processor rows after the native RAM has accepted
 

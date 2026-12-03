@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.UniformLatticeFiniteGeneration
-import group_theory.polycyclic_recognition.analysis.WordMetricBridge
-import group_theory.polycyclic_recognition.analysis.ProperCocompactMetric
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeFiniteGeneration
+import GroupTheory.PolycyclicRecognition.Analysis.WordMetricBridge
+import GroupTheory.PolycyclicRecognition.Analysis.ProperCocompactMetric
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 
 namespace OAI

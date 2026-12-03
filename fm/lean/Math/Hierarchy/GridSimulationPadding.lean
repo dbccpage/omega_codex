@@ -1,7 +1,7 @@
-import hierarchy.GridSelectorPadding
-import hierarchy.TraceAdmissionController
-import three_flat.diagonal.NavigationTerminalWindow
-import three_flat.diagonal.TraceTerminalEdges
+import Hierarchy.GridSelectorPadding
+import Hierarchy.TraceAdmissionController
+import ThreeFlat.Diagonal.NavigationTerminalWindow
+import ThreeFlat.Diagonal.TraceTerminalEdges
 
 namespace OAI
 /-! # Closing an actual grid history visit on its entire selected tape -/

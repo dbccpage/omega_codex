@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPacketHomeRAM
-import hierarchy.DescentTerminalPrimitiveSpace
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalPacketHomeRAM
+import Hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Installing the original frozen-home lookup for every final public packet -/

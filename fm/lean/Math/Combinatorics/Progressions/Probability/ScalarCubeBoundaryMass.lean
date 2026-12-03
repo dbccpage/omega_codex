@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Group.Prod
-import combinatorics.progressions.estimates.ScalarCubeBoundaryCost
-import combinatorics.progressions.estimates.ScalarCubeBoundaryVolume
+import Combinatorics.Progressions.Estimates.ScalarCubeBoundaryCost
+import Combinatorics.Progressions.Estimates.ScalarCubeBoundaryVolume
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCompiledInputBoxRoster
-import computability.border_vnp.PackedNamedBoxReplay
+import Computability.BorderVNP.PackedCompiledInputBoxRoster
+import Computability.BorderVNP.PackedNamedBoxReplay
 
 /-! # The public box roster on every return of a compiled outer epoch
 

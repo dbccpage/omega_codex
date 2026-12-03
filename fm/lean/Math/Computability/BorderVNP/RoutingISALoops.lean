@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.RoutingISANatural
 
 /-!
 # Counted loops in the finite word evaluator

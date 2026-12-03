@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanBasepointAffineComparison
-import group_theory.polycyclic_recognition.analysis.WordBallSamplingSequence
-import group_theory.polycyclic_recognition.analysis.CompactSamplingMean
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBasepointAffineComparison
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallSamplingSequence
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSamplingMean
 
 namespace OAI
 

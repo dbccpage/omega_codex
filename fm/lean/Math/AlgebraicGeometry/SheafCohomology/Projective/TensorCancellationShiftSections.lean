@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.LocalTensorSectionCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.LocalTensorSectionCoherence
 
 /-! # Tensor Cancellation Shift Sections -/
 

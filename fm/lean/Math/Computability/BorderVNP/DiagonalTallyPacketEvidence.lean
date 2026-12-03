@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketEmitRun
+import Computability.BorderVNP.DiagonalTallyPacketEmitRun
 
 /-! # Interpreting the emitted references at an owned cube vertex -/
 

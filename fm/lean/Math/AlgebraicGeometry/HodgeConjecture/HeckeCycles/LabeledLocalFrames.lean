@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.OrdinaryPrime
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Lattice
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.OrdinaryPrime
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Lattice
 
 /-! # Labeled Local Frames -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGeometryPowers
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGeometryPowers
 
 namespace OAI
 

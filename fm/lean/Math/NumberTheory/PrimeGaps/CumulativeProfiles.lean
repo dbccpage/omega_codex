@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.LaplaceTransform
+import NumberTheory.PrimeGaps.LaplaceTransform
 
 namespace OAI
 

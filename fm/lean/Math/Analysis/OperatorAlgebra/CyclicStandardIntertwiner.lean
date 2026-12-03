@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.NormalizedSeparatingSequence
-import analysis.operator_algebra.GNSSeparableCyclic
+import Analysis.PureInfiniteness.NormalizedSeparatingSequence
+import Analysis.OperatorAlgebra.GNSSeparableCyclic
 
 namespace OAI
 

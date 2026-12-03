@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightUpperCone
-import topology.artin_groups.geometry.PermutahedronBallHomeomorph
+import Topology.ArtinGroups.Realizations.WeightUpperCone
+import Topology.ArtinGroups.Geometry.PermutahedronBallHomeomorph
 
 namespace OAI
 

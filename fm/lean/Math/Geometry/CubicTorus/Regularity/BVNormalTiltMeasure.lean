@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVLipschitzGraph
+import Geometry.CubicTorus.Regularity.BVLipschitzGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.AffineField
-import analysis.pde.elliptic.boundary.PullbackBounds
+import Analysis.PDE.Dirichlet.AffineField
+import Analysis.PDE.Elliptic.Boundary.PullbackBounds
 
 /-! Exact second-order commutator for a variable tangent vector field. -/
 

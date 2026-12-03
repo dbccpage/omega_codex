@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseBoundedTrial
-import combinatorics.contingency_tables.transport.FiniteScaledDraw
-import combinatorics.contingency_tables.transport.RationalMapProducts
+import Combinatorics.ContingencyTables.Dense.DenseBoundedTrial
+import Combinatorics.ContingencyTables.Transport.FiniteScaledDraw
+import Combinatorics.ContingencyTables.Transport.RationalMapProducts
 
 namespace OAI
 

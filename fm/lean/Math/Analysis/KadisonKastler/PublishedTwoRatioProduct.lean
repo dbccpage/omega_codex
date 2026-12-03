@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ProductMatrixStages
-import analysis.kadison_kastler.PublishedModularSpectral
-import analysis.kadison_kastler.TwoRatioParameters
-import analysis.kadison_kastler.PointedMatrixProduct
+import Analysis.KadisonKastler.ProductMatrixStages
+import Analysis.KadisonKastler.PublishedModularSpectral
+import Analysis.KadisonKastler.TwoRatioParameters
+import Analysis.KadisonKastler.PointedMatrixProduct
 
 namespace OAI
 

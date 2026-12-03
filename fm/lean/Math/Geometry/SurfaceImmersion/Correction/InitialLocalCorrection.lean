@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.InitialCorrectionStage
+import Geometry.SurfaceImmersion.Correction.InitialCorrectionStage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.numerics.NumericalWork
+import Combinatorics.EditApproximation.Numerics.NumericalWork
 
 namespace OAI
 

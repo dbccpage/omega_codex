@@ -1,4 +1,4 @@
-import analysis.separable_quotients.FiniteNormers
+import Analysis.SeparableQuotients.FiniteNormers
 
 namespace OAI
 

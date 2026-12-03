@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ReferenceSynthesis
+import Analysis.LipschitzHilbert.Estimates.ReferenceSynthesis
 
 namespace OAI
 

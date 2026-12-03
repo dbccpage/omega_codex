@@ -1,4 +1,4 @@
-import three_flat.routing.StableCompactStep
+import ThreeFlat.Routing.StableCompactStep
 
 namespace OAI
 /-! # Input, output, and step predicates at a stable-compaction site -/

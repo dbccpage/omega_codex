@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Fin
-import three_flat.ram.HistorySelectedNodes
+import ThreeFlat.RAM.HistorySelectedNodes
 
 namespace OAI
 /-! # Exact charge for chronological expansion of a selected slot

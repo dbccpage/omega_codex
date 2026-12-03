@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.QuantitativePhysicalMoments
-import analysis.conductivity.variational.SmoothNormalizedEndFamily
+import Analysis.Conductivity.Variational.QuantitativePhysicalMoments
+import Analysis.Conductivity.Variational.SmoothNormalizedEndFamily
 
 namespace OAI
 

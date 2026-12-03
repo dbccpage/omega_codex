@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorCollision
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridMixed
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridPrime
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridResidues
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorCollision
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridResidues
 
 namespace OAI
 

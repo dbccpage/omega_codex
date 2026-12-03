@@ -1,5 +1,5 @@
 import Mathlib.Basic.Complex.Basic
-import algebra.finitistic.selection.MatrixModel
+import Algebra.Finitistic.Selection.MatrixModel
 
 namespace OAI
 namespace LittleFinitistic

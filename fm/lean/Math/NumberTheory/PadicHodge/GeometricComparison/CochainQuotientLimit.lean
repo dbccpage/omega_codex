@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CochainQuotientTower
-import number_theory.padic_hodge.integral_comparison.SequentialKernelLimit
+import NumberTheory.PadicHodge.GeometricComparison.CochainQuotientTower
+import NumberTheory.PadicHodge.IntegralComparison.SequentialKernelLimit
 
 /-! # Cochain Quotient Limit -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.BadArrangementCount
-import number_theory.ostmann.construction.FactorialExponential
+import NumberTheory.Ostmann.Tree.BadArrangementCount
+import NumberTheory.Ostmann.Construction.FactorialExponential
 
 namespace OAI
 

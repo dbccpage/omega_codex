@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.FormMaps
-import algebraic_geometry.crystalline.cohomology.OrderedPD
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.FormMaps
+import AlgebraicGeometry.Crystalline.Cohomology.OrderedPD
 
 /-! # Symbols -/
 

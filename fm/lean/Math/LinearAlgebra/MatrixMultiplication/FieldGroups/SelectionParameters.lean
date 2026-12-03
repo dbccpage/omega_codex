@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_groups.TargetRate
-import linear_algebra.matrix_multiplication.field_construction.ActiveCapacity
+import LinearAlgebra.MatrixMultiplication.FieldGroups.TargetRate
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ActiveCapacity
 
 namespace OAI
 

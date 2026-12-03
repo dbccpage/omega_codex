@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.BlockProductCoupling
-import analysis.irrational_rotation.model.ProductCouplingCircle
-import analysis.irrational_rotation.model.OneCoordinateConditional
+import Analysis.IrrationalRotation.Model.BlockProductCoupling
+import Analysis.IrrationalRotation.Model.ProductCouplingCircle
+import Analysis.IrrationalRotation.Model.OneCoordinateConditional
 import Mathlib.Probability.Kernel.CondDistrib
 import Mathlib.Probability.Independence.InfinitePi
 

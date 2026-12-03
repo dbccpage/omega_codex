@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenTapeSections
-import computability.border_vnp.CellPacketGeometryBankBirth
+import Computability.BorderVNP.PackedFrozenTapeSections
+import Computability.BorderVNP.CellPacketGeometryBankBirth
 
 /-! # A shortening node's complete immutable public tape -/
 

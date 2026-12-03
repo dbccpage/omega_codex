@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointKernelExistence
-import algebraic_geometry.isogenies.neighbor_counting.reference.GenericSameKernel
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralKernelPresentation
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.IdentityQuotientSpecialKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointKernelExistence
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.GenericSameKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralKernelPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.IdentityQuotientSpecialKernel
 
 /-! # Special Point Isogeny -/
 

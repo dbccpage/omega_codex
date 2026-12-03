@@ -1,5 +1,5 @@
-import probability.sle.geometry.HolomorphicAreaAverage
-import probability.sle.geometry.AnalyticFluxEnergy
+import Probability.SLE.Geometry.HolomorphicAreaAverage
+import Probability.SLE.Geometry.AnalyticFluxEnergy
 
 namespace OAI
 

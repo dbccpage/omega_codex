@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.AveragedGramMatrix
+import NumberTheory.ArithmeticGroups.Lattices.AveragedGramMatrix
 
 /-! # Invariant Gram -/
 

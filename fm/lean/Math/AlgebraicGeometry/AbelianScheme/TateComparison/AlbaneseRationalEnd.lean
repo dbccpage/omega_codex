@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseEndExt
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalEndArithmetic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseProduct
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseEndExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalEndArithmetic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseProduct
 
 /-! # Albanese Rational End -/
 

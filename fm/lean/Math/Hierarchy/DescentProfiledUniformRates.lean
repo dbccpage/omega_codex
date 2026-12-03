@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledUniformCalendarRate
-import hierarchy.DescentProfiledUniformOrdinaryPrice
-import hierarchy.DescentProfiledUniformResetSpan
+import Hierarchy.DescentProfiledUniformCalendarRate
+import Hierarchy.DescentProfiledUniformOrdinaryPrice
+import Hierarchy.DescentProfiledUniformResetSpan
 
 namespace OAI
 /-! A single address exponent covers every genuine selected instruction before

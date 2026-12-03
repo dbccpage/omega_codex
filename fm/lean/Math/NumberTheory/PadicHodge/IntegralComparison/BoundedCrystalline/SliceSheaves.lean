@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.incoming.SubsiteSlices
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.crystalline.SliceStructure
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SubsiteSlices
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SliceStructure
 
 /-! # Slice Sheaves -/
 

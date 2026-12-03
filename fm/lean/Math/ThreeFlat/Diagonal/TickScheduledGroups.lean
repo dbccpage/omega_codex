@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickGroupEntries
-import three_flat.diagonal.ScheduledPairTracks
-import three_flat.diagonal.TickRangeChronology
+import ThreeFlat.Diagonal.TickGroupEntries
+import ThreeFlat.Diagonal.ScheduledPairTracks
+import ThreeFlat.Diagonal.TickRangeChronology
 
 namespace OAI
 /-! # Complete matrix reduction of one scheduled physical group -/

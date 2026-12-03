@@ -1,5 +1,5 @@
-import probability.sle.angle.AngleEigenNorm
-import probability.sle.angle.TargetAngleLaw
+import Probability.SLE.Angle.AngleEigenNorm
+import Probability.SLE.Angle.TargetAngleLaw
 
 namespace OAI
 

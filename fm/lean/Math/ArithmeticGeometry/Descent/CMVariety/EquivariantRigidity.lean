@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ContinuousPeriods
-import arithmetic_geometry.descent.cm_variety.IntegralMarkedMaps
+import ArithmeticGeometry.Descent.CMVariety.ContinuousPeriods
+import ArithmeticGeometry.Descent.CMVariety.IntegralMarkedMaps
 
 /-! # Equivariant Rigidity -/
 

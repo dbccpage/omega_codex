@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorExecutionLevels
-import computability.vpvnp.PairSimulationAssemblyBounds
+import Computability.VPVNP.CompressorExecutionLevels
+import Computability.VPVNP.PairSimulationAssemblyBounds
 
 /-!
 # Identifying the actual local kernel reader at every recorded pass

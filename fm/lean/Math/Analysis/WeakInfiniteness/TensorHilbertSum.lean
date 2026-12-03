@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.FreeTwistedNorm
+import Analysis.WeakInfiniteness.FreeTwistedNorm
 
 namespace OAI
 

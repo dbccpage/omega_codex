@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.SourceGradedCechHomology
+import RingTheory.Multiplicity.SourceGradedCechHomology
 
 namespace OAI
 

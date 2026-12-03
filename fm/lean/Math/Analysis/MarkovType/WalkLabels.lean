@@ -1,8 +1,8 @@
-import analysis.markov_type.WalkLandmarks
-import analysis.markov_type.PrefixIndicators
-import analysis.markov_type.NormCompression
-import analysis.markov_type.AlternatingNorm
-import analysis.markov_type.IntegerCocycle
+import Analysis.MarkovType.WalkLandmarks
+import Analysis.MarkovType.PrefixIndicators
+import Analysis.MarkovType.NormCompression
+import Analysis.MarkovType.AlternatingNorm
+import Analysis.MarkovType.IntegerCocycle
 
 namespace OAI
 

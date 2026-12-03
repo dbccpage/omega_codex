@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CoarseAssignment
-import linear_algebra.matrix_multiplication.recovery.ExactRecovery
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CoarseAssignment
+import LinearAlgebra.MatrixMultiplication.Recovery.ExactRecovery
 
 namespace OAI
 

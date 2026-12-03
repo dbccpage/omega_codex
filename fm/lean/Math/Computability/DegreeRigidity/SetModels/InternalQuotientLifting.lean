@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalQuotientConditions
+import Computability.DegreeRigidity.SetModels.InternalQuotientConditions
 
 namespace OAI
 

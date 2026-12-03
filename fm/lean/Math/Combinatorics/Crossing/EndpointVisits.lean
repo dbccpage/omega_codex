@@ -1,4 +1,4 @@
-import combinatorics.crossing.FirstLastVisits
+import Combinatorics.Crossing.FirstLastVisits
 
 namespace OAI
 

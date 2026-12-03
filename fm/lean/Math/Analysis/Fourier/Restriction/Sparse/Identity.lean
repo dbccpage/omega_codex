@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.FiniteFourier
-import analysis.fourier.restriction.sparse.PartitionNorm
+import Analysis.Fourier.Restriction.FiniteFourier
+import Analysis.Fourier.Restriction.Sparse.PartitionNorm
 
 open OAI.Analysis.Fourier.Wave
 

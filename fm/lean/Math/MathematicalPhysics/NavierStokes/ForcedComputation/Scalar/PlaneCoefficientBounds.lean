@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.SpatialParameterDerivatives
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.SpatialParameterDerivatives
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

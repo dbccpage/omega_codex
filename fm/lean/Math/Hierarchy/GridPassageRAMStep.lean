@@ -1,5 +1,5 @@
-import hierarchy.GridPassageRAMRow
-import hierarchy.GridPassageRAMState
+import Hierarchy.GridPassageRAMRow
+import Hierarchy.GridPassageRAMState
 import Mathlib.Tactic.Ring
 
 namespace OAI

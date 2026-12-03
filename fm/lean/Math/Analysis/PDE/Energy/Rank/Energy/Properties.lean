@@ -1,6 +1,6 @@
-import analysis.pde.energy.rank.energy.Moments
-import linear_algebra.moore.rank.mixed.Positive
-import linear_algebra.moore.rank.mixed.Growth
+import Analysis.PDE.Energy.Rank.Energy.Moments
+import LinearAlgebra.Moore.Rank.Mixed.Positive
+import LinearAlgebra.Moore.Rank.Mixed.Growth
 
 noncomputable section
 namespace OAI.Analysis.PDE.Energy

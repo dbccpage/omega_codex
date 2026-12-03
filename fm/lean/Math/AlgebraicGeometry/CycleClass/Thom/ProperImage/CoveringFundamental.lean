@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.proper_image.FiniteFundamental
-import algebraic_geometry.cycle_class.thom.proper_image.LocalOrientation
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteRestrictionNaturality
-import algebraic_topology.duality.poincare.LocallyFiniteCoefficients
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.FiniteFundamental
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.LocalOrientation
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteRestrictionNaturality
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteCoefficients
 
 /-! # Covering Fundamental -/
 

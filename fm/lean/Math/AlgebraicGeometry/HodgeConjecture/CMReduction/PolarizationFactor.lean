@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PolarizationFromRationalPairing
-import algebraic_geometry.hodge_conjecture.cm_reduction.Pairing
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PolarizationFromRationalPairing
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Pairing
 
 /-! # Polarization Factor -/
 

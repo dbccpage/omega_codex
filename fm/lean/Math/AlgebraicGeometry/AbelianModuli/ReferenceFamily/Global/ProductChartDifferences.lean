@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.NormalizedProductRestrictions
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.CommonTransitions
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.NormalizedProductRestrictions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.CommonTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenRestriction
 
 /-! # Product Chart Differences -/
 

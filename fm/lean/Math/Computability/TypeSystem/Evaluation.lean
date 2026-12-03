@@ -1,5 +1,5 @@
-import computability.type_system.Values
-import computability.type_system.Interface
+import Computability.TypeSystem.Values
+import Computability.TypeSystem.Interface
 
 namespace OAI
 

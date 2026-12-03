@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Quotient
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.MonicRoots
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Quotient
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.MonicRoots
 import Mathlib.Algebra.Polynomial.OfFn
 
 /-! # Coefficient Extension -/

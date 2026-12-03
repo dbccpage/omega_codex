@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.AffineCuspFourier
+import NumberTheory.DirichletL.Eisenstein.AffineCuspFourier
 
 namespace OAI
 

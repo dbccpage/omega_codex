@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.EntropyLossTest
+import Probability.PosteriorReplicas.Information.EntropyLossTest
 
 namespace OAI
 

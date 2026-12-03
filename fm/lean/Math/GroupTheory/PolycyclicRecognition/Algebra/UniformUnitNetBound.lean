@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.UnitSeparatedNet
+import GroupTheory.PolycyclicRecognition.Analysis.UnitSeparatedNet
 import Mathlib.Analysis.Normed.Group.Basic
 import Mathlib.Data.Set.Card
 

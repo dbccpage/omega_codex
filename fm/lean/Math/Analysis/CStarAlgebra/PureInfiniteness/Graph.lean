@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Avoidance
+import Analysis.CStarAlgebra.PureInfiniteness.Avoidance
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentClosedHaloChip
-import hierarchy.DescentFixedRowProgram
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentClosedHaloChip
+import Hierarchy.DescentFixedRowProgram
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Four current compact neighbors, measured in the full predecessor halo -/

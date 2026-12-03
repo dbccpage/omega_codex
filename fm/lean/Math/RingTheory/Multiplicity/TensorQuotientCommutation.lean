@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.IdealQuotientFunctor
+import RingTheory.Multiplicity.IdealQuotientFunctor
 
 namespace OAI
 

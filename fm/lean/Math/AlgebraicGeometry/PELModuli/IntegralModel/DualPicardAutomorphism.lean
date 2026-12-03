@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.DualPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.DualPoincare
 
 /-! # Dual Picard Automorphism -/
 

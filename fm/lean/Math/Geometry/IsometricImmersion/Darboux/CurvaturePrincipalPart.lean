@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.MetricCurvatureJet
-import geometry.isometric_immersion.metrics.MetricLocality
+import Geometry.IsometricImmersion.Curvature.MetricCurvatureJet
+import Geometry.IsometricImmersion.Metrics.MetricLocality
 import Mathlib.Tactic.LinearCombination
 
 namespace OAI

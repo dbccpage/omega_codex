@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticWordColumn
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Cheap instructions for the literal word-table installer -/

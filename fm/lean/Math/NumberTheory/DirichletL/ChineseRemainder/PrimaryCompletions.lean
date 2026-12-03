@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cusp.WeylRepresentatives
+import NumberTheory.DirichletL.Cusp.WeylRepresentatives
 
 namespace OAI
 

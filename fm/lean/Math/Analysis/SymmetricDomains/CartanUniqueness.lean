@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ContinuousFderivLocallyUniform
-import analysis.symmetric_domains.IterateAverageCoboundary
+import Analysis.SymmetricDomains.ContinuousFderivLocallyUniform
+import Analysis.SymmetricDomains.IterateAverageCoboundary
 
 namespace OAI
 

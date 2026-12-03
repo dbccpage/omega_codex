@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.branch.RegularFactorization
-import algebraic_geometry.divisors.line_bundles.branch.Diagonal
-import algebraic_geometry.divisors.line_bundles.LocalizedEquationExact
-import algebraic_geometry.divisors.line_bundles.LocalizedEquationLength
+import AlgebraicGeometry.Divisors.LineBundles.Branch.RegularFactorization
+import AlgebraicGeometry.Divisors.LineBundles.Branch.Diagonal
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedEquationExact
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedEquationLength
 
 /-! # Power Exact -/
 

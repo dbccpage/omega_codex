@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.ScaledPlanarPacket
-import analysis.lipschitz_hilbert.estimates.ShearedEnvelope
+import Analysis.LipschitzHilbert.Packets.ScaledPlanarPacket
+import Analysis.LipschitzHilbert.Estimates.ShearedEnvelope
 
 namespace OAI
 

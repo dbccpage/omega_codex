@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedTupleParameterBounds
+import Combinatorics.Progressions.Estimates.NormalizedTupleParameterBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialNormalBounds
-import geometry.surface_immersion.atlas.WeightedInverseSqrt
+import Geometry.SurfaceImmersion.Correction.PolynomialNormalBounds
+import Geometry.SurfaceImmersion.Atlas.WeightedInverseSqrt
 
 namespace OAI
 

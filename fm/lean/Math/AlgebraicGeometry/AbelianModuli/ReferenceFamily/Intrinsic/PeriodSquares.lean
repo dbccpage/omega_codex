@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
-import algebraic_geometry.abelian_moduli.reference_family.SingularPeriodEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularPeriodEquiv
 
 /-! # Period Squares -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.PointExt
-import algebraic_geometry.abelian_scheme.tate_comparison.End
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.PointExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.End
 
 /-! # Point Evaluation CM -/
 

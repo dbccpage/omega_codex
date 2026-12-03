@@ -1,5 +1,5 @@
-import representation_theory.weil.local.PlanarRadialCompact
-import representation_theory.weil.local.PlanarQuadraticPhase
+import RepresentationTheory.Weil.Local.PlanarRadialCompact
+import RepresentationTheory.Weil.Local.PlanarQuadraticPhase
 
 /-! # Planar Radial Transfer -/
 

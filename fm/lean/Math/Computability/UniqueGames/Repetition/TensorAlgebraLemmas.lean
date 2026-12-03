@@ -8,9 +8,9 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.repetition.AnalyticRateLemmas
-import computability.unique_games.repetition.CollisionLemmas
-import computability.unique_games.repetition.RoundingKernel
+import Computability.UniqueGames.Repetition.AnalyticRateLemmas
+import Computability.UniqueGames.Repetition.CollisionLemmas
+import Computability.UniqueGames.Repetition.RoundingKernel
 
 namespace OAI
 

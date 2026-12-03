@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.LinearFlagRecursion
-import algebraic_geometry.abelian_scheme.tate_comparison.ChosenLatticeNeighbors
+import AlgebraicGeometry.AbelianScheme.TateComparison.LinearFlagRecursion
+import AlgebraicGeometry.AbelianScheme.TateComparison.ChosenLatticeNeighbors
 
 /-! # Linear Flag Endpoints -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.CookSize
-import combinatorics.k_median.machines.OrderedLists
-import combinatorics.k_median.machines.TableBuilders
-import combinatorics.k_median.process.RoundingListOperations
+import Combinatorics.KMedian.CookLevin.CookSize
+import Combinatorics.KMedian.Machines.OrderedLists
+import Combinatorics.KMedian.Machines.TableBuilders
+import Combinatorics.KMedian.Process.RoundingListOperations
 
 namespace OAI
 

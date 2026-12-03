@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombTestCharge
-import analysis.coulomb_ionization.variational.BoundedDensityPotential
+import Analysis.CoulombIonization.Variational.CoulombTestCharge
+import Analysis.CoulombIonization.Variational.BoundedDensityPotential
 
 namespace OAI
 

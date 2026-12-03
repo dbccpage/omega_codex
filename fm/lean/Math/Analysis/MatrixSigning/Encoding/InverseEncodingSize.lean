@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ArithmeticEncodingSize
+import Analysis.MatrixSigning.Arithmetic.ArithmeticEncodingSize
 
 namespace OAI
 

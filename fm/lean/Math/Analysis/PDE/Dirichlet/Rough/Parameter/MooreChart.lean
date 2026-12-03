@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.parameter.Regularity
-import analysis.pde.dirichlet.rough.moore.SmoothLocal
+import Analysis.PDE.Dirichlet.Rough.Parameter.Regularity
+import Analysis.PDE.Dirichlet.Rough.Moore.SmoothLocal
 
 noncomputable section
 open Set Filter Metric Module

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorCRT
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramPrime
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramProductBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorCRT
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramPrime
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramProductBasic
 
 namespace OAI
 

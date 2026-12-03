@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.WeightedCubeIntegerSupport
+import Combinatorics.Progressions.Lattices.WeightedCubeIntegerSupport
 
 namespace OAI
 

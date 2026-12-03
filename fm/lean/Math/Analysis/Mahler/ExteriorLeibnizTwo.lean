@@ -1,6 +1,6 @@
-import analysis.mahler.ExteriorDirectional
-import analysis.mahler.ContinuousWedgeDerivative
-import analysis.mahler.WedgeTwoDifferentialAlgebra
+import Analysis.Mahler.ExteriorDirectional
+import Analysis.Mahler.ContinuousWedgeDerivative
+import Analysis.Mahler.WedgeTwoDifferentialAlgebra
 
 namespace OAI
 

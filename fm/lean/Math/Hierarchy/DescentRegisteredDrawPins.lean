@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedProfileOnCPU
-import hierarchy.DescentNamedObservedProfiles
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentDatedStageObserved
+import Hierarchy.DescentNamedProfileOnCPU
+import Hierarchy.DescentNamedObservedProfiles
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedStageObserved
 
 namespace OAI
 /-! # The registered matcher's profile words at an accepted ordinary cut -/

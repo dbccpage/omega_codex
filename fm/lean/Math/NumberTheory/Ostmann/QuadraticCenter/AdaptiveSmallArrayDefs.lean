@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AdaptiveSmallArrayEnvelope
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveSmallArrayEnvelope
 
 namespace OAI
 

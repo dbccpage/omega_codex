@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.LocalizationImageAnnihilator
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationImageAnnihilator
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 
 /-! # Minimal Branch Radical -/

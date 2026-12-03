@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.AlgebraTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.AlgebraTrace
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 
 /-! # Algebra Trace Base Change -/

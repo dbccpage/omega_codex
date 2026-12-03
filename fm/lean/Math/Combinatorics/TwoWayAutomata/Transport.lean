@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.Classes
+import Combinatorics.TwoWayAutomata.Classes
 
 namespace OAI
 

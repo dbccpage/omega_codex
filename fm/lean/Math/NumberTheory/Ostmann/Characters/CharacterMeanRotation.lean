@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetCellData
-import number_theory.ostmann.construction.BinnedWordNorm
+import NumberTheory.Ostmann.Characters.CharacterTargetCellData
+import NumberTheory.Ostmann.Construction.BinnedWordNorm
 
 namespace OAI
 

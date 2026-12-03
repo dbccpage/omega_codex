@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalContractionVolumeBound
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Metric.LocalContractionVolumeBound
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 
 namespace OAI
 

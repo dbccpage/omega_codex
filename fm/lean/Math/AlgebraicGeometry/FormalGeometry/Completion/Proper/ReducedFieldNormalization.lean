@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.proper.FieldGeometricConnectedness
-import algebraic_geometry.formal_geometry.completion.proper.ConnectedFunctions
-import algebraic_geometry.formal_geometry.completion.ZeroDimensionalFlat
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FieldGeometricConnectedness
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ConnectedFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.ZeroDimensionalFlat
 
 /-! # Reduced Field Normalization -/
 

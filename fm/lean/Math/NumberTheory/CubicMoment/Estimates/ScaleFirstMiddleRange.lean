@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ScaleFirstRoughScales
+import NumberTheory.CubicMoment.Estimates.ScaleFirstRoughScales
 
 namespace OAI
 

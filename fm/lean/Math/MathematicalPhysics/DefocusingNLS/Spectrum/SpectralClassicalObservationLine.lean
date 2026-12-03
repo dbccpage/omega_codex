@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalPairing
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeObservationLine
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalPairing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeObservationLine
 
 namespace OAI
 

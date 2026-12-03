@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLocalizedWeakLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLocalizedWeakLimit
 
 namespace OAI
 

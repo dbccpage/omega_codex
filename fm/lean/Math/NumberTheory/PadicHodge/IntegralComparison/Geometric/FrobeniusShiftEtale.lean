@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.ShiftUnramified
-import number_theory.padic_hodge.integral_comparison.frobenius.ShiftIsogeny
-import algebraic_geometry.abelian_scheme.torsion_quotient.Quasi
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.ShiftUnramified
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.ShiftIsogeny
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Quasi
 
 /-! # Frobenius Shift Etale -/
 

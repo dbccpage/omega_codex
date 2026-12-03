@@ -1,6 +1,6 @@
-import geometry.einstein_four.JacobiSchemeError
-import geometry.einstein_four.JacobiMeshError
-import geometry.einstein_four.JacobiPreconjugate
+import Geometry.EinsteinFour.JacobiSchemeError
+import Geometry.EinsteinFour.JacobiMeshError
+import Geometry.EinsteinFour.JacobiPreconjugate
 
 namespace OAI
 

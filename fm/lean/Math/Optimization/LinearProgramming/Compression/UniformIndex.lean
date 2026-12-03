@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith

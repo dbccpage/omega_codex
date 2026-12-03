@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.TwoSplitLaw
+import NumberTheory.JointDickman.Probability.TwoSplitLaw
 import Mathlib.Data.ZMod.Basic
 
 namespace OAI

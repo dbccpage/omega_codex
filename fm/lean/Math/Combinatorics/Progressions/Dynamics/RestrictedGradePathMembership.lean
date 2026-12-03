@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealSymbolGradeEvaluation
-import combinatorics.progressions.linear.BasisProjectionRealification
+import Combinatorics.Progressions.Estimates.RealSymbolGradeEvaluation
+import Combinatorics.Progressions.Linear.BasisProjectionRealification
 
 namespace OAI
 

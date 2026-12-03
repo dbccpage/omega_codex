@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalTensorBound
-import analysis.conductivity.flux.PhysicalChildTensor
-import analysis.conductivity.geometry.PhysicalEndRegions
+import Analysis.Conductivity.Flux.PhysicalTensorBound
+import Analysis.Conductivity.Flux.PhysicalChildTensor
+import Analysis.Conductivity.Geometry.PhysicalEndRegions
 
 namespace OAI
 

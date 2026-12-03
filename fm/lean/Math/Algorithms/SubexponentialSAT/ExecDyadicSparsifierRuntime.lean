@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.DyadicSparsifyNodeBounds
-import algorithms.subexponential_sat.ExecEncodedSparsifier
-import algorithms.subexponential_sat.SubexpRuntime
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.DyadicSparsifyNodeBounds
+import Algorithms.SubexponentialSAT.ExecEncodedSparsifier
+import Algorithms.SubexponentialSAT.SubexpRuntime
 
 namespace OAI.Algorithms
 

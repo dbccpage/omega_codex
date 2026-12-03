@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedRosterWindows
+import Hierarchy.DescentSignedRosterWindows
 
 namespace OAI
 /-! # Signed windows from a consecutive emission of normalized reset cables -/

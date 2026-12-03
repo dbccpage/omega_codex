@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.reduction.CompletionEndpoint
-import combinatorics.k_median.reduction.RationalGreedyCompletion
+import Combinatorics.KMedian.Reduction.CompletionEndpoint
+import Combinatorics.KMedian.Reduction.RationalGreedyCompletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifCountCheck
-import three_flat.diagonal.MotifOrderedCells
+import ThreeFlat.Diagonal.MotifCountCheck
+import ThreeFlat.Diagonal.MotifOrderedCells
 
 namespace OAI
 /-! # Native-indexed LUT and counter streams for checking a histogram selector

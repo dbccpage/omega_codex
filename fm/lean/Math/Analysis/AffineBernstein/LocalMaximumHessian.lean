@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.EntireAndDoubling
-import analysis.affine_bernstein.LocalMaximumSecond
+import Analysis.AffineBernstein.EntireAndDoubling
+import Analysis.AffineBernstein.LocalMaximumSecond
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateRepeatConditional
-import number_theory.joint_dickman.probability.SitePartitionProbability
+import NumberTheory.JointDickman.Amplification.CandidateRepeatConditional
+import NumberTheory.JointDickman.Probability.SitePartitionProbability
 
 namespace OAI
 

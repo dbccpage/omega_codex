@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.UnitCap
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.Cycles.Functoriality.UnitCap
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Support Map -/
 

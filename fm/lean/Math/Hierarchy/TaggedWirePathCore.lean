@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarMesh
-import hierarchy.TaggedData
+import Hierarchy.ProtocolRAMCalendarMesh
+import Hierarchy.TaggedData
 
 namespace OAI
 /-! # Original calendar choices, their encodings and reachable prefixes -/

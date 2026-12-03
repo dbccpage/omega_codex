@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.BoundaryPrimeMass
+import NumberTheory.Jacobsthal.Primes.BoundaryPrimeMass
 
 namespace OAI
 

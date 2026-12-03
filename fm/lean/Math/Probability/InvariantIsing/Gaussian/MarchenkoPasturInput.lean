@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianScaledEmpiricalWeak
+import Probability.InvariantIsing.Gaussian.GaussianScaledEmpiricalWeak
 
 namespace OAI
 

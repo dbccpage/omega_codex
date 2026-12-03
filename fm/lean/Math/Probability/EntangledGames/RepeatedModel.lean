@@ -1,4 +1,4 @@
-import probability.entangled_games.Rounding
+import Probability.EntangledGames.Rounding
 
 namespace OAI
 

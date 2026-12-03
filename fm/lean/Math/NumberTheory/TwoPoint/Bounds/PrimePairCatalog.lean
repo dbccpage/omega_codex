@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualPrimeScale
+import NumberTheory.TwoPoint.Bounds.ActualPrimeScale
 
 namespace OAI
 

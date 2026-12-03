@@ -1,5 +1,5 @@
-import number_theory.catalan.determinants.RawMinorCoefficientExpansion
-import number_theory.catalan.estimates.UnconvolvedVectorBounds
+import NumberTheory.Catalan.Determinants.RawMinorCoefficientExpansion
+import NumberTheory.Catalan.Estimates.UnconvolvedVectorBounds
 
 namespace OAI
 

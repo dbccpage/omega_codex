@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismData
-import algebraic_geometry.crystalline.cohomology.affine.MorphismPairs
-import number_theory.padic_hodge.geometric_comparison.bounded.FrameSquare
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismData
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismPairs
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.FrameSquare
 
 /-! # Morphism Diagram -/
 

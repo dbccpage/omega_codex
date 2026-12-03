@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Tactic.Positivity
-import number_theory.ostmann.construction.FiniteProductPrior
+import NumberTheory.Ostmann.Construction.FiniteProductPrior
 
 namespace OAI
 

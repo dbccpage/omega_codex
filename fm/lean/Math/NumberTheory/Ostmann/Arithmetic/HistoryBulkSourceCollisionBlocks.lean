@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionSeparation
-import number_theory.ostmann.arithmetic.HistoryCompensationAtomPatterns
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionSeparation
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationAtomPatterns
 
 namespace OAI
 

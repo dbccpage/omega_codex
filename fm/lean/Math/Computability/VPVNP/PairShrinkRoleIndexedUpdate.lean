@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleCanonicalDataUpdate
-import computability.vpvnp.PairShrinkSelectedKernelTransport
+import Computability.VPVNP.PairShrinkRoleCanonicalDataUpdate
+import Computability.VPVNP.PairShrinkSelectedKernelTransport
 
 /-!
 # Reindexing the shrinking site's actual private writes

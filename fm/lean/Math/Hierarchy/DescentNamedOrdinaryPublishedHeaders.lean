@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryPanelHeaders
-import hierarchy.DescentOrdinaryPublishedRows
+import Hierarchy.DescentNamedOrdinaryPanelHeaders
+import Hierarchy.DescentOrdinaryPublishedRows
 
 namespace OAI
 /-! # Ordinary header values from actual preceding banks and the matched donor panel -/

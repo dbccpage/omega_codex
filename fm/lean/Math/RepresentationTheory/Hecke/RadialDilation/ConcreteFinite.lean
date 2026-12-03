@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.ScalarPowerFactorization
-import representation_theory.hecke.radial_dilation.RationalFactorization
+import RepresentationTheory.Hecke.RadialDilation.ScalarPowerFactorization
+import RepresentationTheory.Hecke.RadialDilation.RationalFactorization
 
 /-! # Concrete Finite -/
 

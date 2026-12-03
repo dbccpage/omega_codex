@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.Theta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.Theta
 
 /-! # Theta Witness -/
 

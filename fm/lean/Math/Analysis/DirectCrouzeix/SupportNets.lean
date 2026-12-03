@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.ExteriorMapping
+import Analysis.DirectCrouzeix.ExteriorMapping
 
 namespace OAI
 

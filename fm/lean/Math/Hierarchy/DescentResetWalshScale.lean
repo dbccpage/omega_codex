@@ -1,7 +1,7 @@
-import hierarchy.DescentResetWalshPrecision
-import hierarchy.DescentStageRates
-import hierarchy.DescentPrivateClockScale
-import hierarchy.DescentResetWalshScaleNumbers
+import Hierarchy.DescentResetWalshPrecision
+import Hierarchy.DescentStageRates
+import Hierarchy.DescentPrivateClockScale
+import Hierarchy.DescentResetWalshScaleNumbers
 
 namespace OAI
 

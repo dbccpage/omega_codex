@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.ProductHomeomorphAnalytic
-import algebraic_geometry.cycle_class.thom.open.SubsetHomeomorph
-import algebraic_topology.kunneth.ProductModelsAs
+import AlgebraicGeometry.CycleClass.Thom.Open.ProductHomeomorphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Open.SubsetHomeomorph
+import AlgebraicTopology.Kunneth.ProductModelsAs
 
 /-! # Smaller Open Coordinates -/
 

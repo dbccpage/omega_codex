@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualLevelPilot
-import combinatorics.uniform_k_server.LevelTierLedger
-import combinatorics.uniform_k_server.LevelErrorMass
+import Combinatorics.UniformKServer.ActualLevelPilot
+import Combinatorics.UniformKServer.LevelTierLedger
+import Combinatorics.UniformKServer.LevelErrorMass
 
 namespace OAI
 

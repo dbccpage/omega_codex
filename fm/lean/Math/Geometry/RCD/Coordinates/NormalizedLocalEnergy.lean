@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalEnergyMeasure
-import geometry.rcd.coordinates.NormalizedLawCompression
+import Geometry.RCD.Sobolev.LocalEnergyMeasure
+import Geometry.RCD.Coordinates.NormalizedLawCompression
 
 namespace OAI
 

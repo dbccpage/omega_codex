@@ -1,10 +1,10 @@
 import Mathlib.Data.List.OfFn
-import computability.unique_games.machines.MachineCompare
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineCompare
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

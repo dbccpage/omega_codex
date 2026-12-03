@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.ChowLocalization
-import algebraic_geometry.divisors.line_bundles.global.ConeFiniteType
-import algebraic_geometry.divisors.line_bundles.global.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Global.ConeFiniteType
+import AlgebraicGeometry.Divisors.LineBundles.Global.Specialization
 
 /-! # Chow Localization -/
 

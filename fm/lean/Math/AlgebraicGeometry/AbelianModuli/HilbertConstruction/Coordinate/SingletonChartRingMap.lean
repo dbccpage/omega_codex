@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.StandardChartRingMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.RatioSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.StandardChartRingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.RatioSections
 
 /-! # Singleton Chart Ring Map -/
 

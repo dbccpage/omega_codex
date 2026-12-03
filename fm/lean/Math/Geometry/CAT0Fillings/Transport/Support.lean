@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.currents.WeakMass
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Currents.WeakMass
 
 namespace OAI
 

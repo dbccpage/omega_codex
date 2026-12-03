@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorBlockIndex
-import computability.vpvnp.CompressorScriptWindow
-import computability.vpvnp.CompressorSourceScanned
-import computability.vpvnp.CompressorShrinkBundleCertificates
+import Computability.VPVNP.CompressorBlockIndex
+import Computability.VPVNP.CompressorScriptWindow
+import Computability.VPVNP.CompressorSourceScanned
+import Computability.VPVNP.CompressorShrinkBundleCertificates
 
 /-!
 # Dense shrinking packets at their global block-program ordinals

@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueFourierCount
+import Computability.BorderVNP.ResidueFourierCount
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-!

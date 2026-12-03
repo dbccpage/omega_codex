@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.LocalExtension
-import analysis.pde.elliptic.boundary.CenteredHolder
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
+import Analysis.PDE.Elliptic.Boundary.CenteredHolder
 
 /-! Local form of the boundary first-order expansion. Only smoothness near
 the closed half-ball is needed, and the equation is only used inside it. -/

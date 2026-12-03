@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEndpointRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaEndpointRegularity
 
 namespace OAI
 

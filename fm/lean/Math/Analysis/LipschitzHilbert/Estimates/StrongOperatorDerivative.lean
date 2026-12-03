@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineLpDerivative
+import Analysis.LipschitzHilbert.Fourier.LineLpDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.OptionalBoundaryLabels
+import AlgebraicGeometry.Resolution.Blowups.OptionalBoundaryLabels
 
 /-! # Active Boundary Label Restriction -/
 

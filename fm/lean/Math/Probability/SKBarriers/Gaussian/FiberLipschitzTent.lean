@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.SmoothedObservable
-import probability.sk_barriers.gaussian.FiberTiltedTent
+import Probability.SKBarriers.Gaussian.SmoothedObservable
+import Probability.SKBarriers.Gaussian.FiberTiltedTent
 
 namespace OAI
 

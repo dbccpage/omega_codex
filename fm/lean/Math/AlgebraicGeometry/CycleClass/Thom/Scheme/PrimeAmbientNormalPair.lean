@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.RegularDivisorImmersion
-import algebraic_geometry.cycle_class.thom.open.NormalPairAnalytic
-import algebraic_geometry.cycle_class.thom.immersion.IntersectionCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularDivisorImmersion
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalPairAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Immersion.IntersectionCoordinates
 
 /-! # Prime Ambient Normal Pair -/
 

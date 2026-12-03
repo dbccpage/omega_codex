@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.Zariski
-import number_theory.arithmetic_groups.lattices.SeparateClosure
+import NumberTheory.ArithmeticGroups.Lattices.Zariski
+import NumberTheory.ArithmeticGroups.Lattices.SeparateClosure
 
 /-! # Zariski Commutator -/
 

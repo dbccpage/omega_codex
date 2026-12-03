@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.FieldModelFrameNeighborhood
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientUnitExactness
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldModelFrameNeighborhood
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientUnitExactness
 import Mathlib.AlgebraicGeometry.Stalk
 
 /-! # Local Coefficient Frame Neighborhood -/

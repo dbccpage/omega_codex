@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.MetricLocality
-import geometry.isometric_immersion.metrics.ModelProfile
+import Geometry.IsometricImmersion.Metrics.MetricLocality
+import Geometry.IsometricImmersion.Metrics.ModelProfile
 
 namespace OAI
 

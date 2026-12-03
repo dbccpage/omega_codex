@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.boundary.ChartJets
-import analysis.pde.dirichlet.periodic.SmoothJetBounds
+import Analysis.Normed.Function.Holder.Boundary.ChartJets
+import Analysis.PDE.Dirichlet.Periodic.SmoothJetBounds
 
 /-! Uniform first-jet Hölder control on a physical chart. Only the stored
 second-order norm is used; no global differentiable representative is assumed. -/

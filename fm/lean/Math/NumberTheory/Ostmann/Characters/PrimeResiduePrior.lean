@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HarmonicResidueDomination
-import number_theory.ostmann.characters.PriorResidueDomination
-import number_theory.ostmann.characters.ShellPrior
+import NumberTheory.Ostmann.Characters.HarmonicResidueDomination
+import NumberTheory.Ostmann.Characters.PriorResidueDomination
+import NumberTheory.Ostmann.Characters.ShellPrior
 
 namespace OAI
 

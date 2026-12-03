@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.CanonicalRootBasic
-import number_theory.duke_prime_degree.geometry.RootCoefficientReduction
+import NumberTheory.DukePrimeDegree.Geometry.CanonicalRootBasic
+import NumberTheory.DukePrimeDegree.Geometry.RootCoefficientReduction
 
 namespace OAI
 

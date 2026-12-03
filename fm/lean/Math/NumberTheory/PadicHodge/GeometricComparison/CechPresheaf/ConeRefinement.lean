@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeTotal
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeTotal
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductAugmentation
 
 /-! # Cone Refinement -/
 

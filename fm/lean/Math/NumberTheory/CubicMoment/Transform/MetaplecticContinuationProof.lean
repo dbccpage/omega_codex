@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticRegularGluing
+import NumberTheory.CubicMoment.Transform.MetaplecticRegularGluing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistorySubdivisionBatch
+import Computability.BorderVNP.PackedHistorySubdivisionBatch
 
 /-! # Sparse public cost of a whole physical epoch input boundary -/
 

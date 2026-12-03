@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.WeakCayleyTestCoefficients
-import representation_theory.weil.unitary_splitting.WeakWeylSynthesis
-import representation_theory.weil.unitary_splitting.WeylResolutionOperator
-import representation_theory.weil.unitary_splitting.WeakGaussianLinearity
+import RepresentationTheory.Weil.UnitarySplitting.WeakCayleyTestCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.WeakWeylSynthesis
+import RepresentationTheory.Weil.UnitarySplitting.WeylResolutionOperator
+import RepresentationTheory.Weil.UnitarySplitting.WeakGaussianLinearity
 
 /-! # Cayley Synthesis Pairing -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.WedgeIdentification
+import Analysis.LaughlinGap.WedgeIdentification
 
 namespace OAI
 

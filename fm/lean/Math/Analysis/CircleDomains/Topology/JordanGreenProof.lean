@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.FixedNormalOrientation
-import analysis.circle_domains.sobolev.InteriorLocalGreen
-import analysis.circle_domains.sobolev.FiniteGreenAssembly
-import analysis.circle_domains.sobolev.FiniteSmoothCover
+import Analysis.CircleDomains.Modulus.FixedNormalOrientation
+import Analysis.CircleDomains.Sobolev.InteriorLocalGreen
+import Analysis.CircleDomains.Sobolev.FiniteGreenAssembly
+import Analysis.CircleDomains.Sobolev.FiniteSmoothCover
 
 namespace OAI
 

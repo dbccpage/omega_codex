@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicTestStabilization
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryRadialHecke
-import representation_theory.hecke.radial_dilation.AuxiliaryScalarStabilization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicTestStabilization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryRadialHecke
+import RepresentationTheory.Hecke.RadialDilation.AuxiliaryScalarStabilization
 
 /-! # Auxiliary Test Stabilization -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.FinitePrimitiveResolution
-import group_theory.simple_amenable.polygon_geometry.TangentChartTemplates
-import group_theory.simple_amenable.central_covers.PrimitiveCentralLaws
+import GroupTheory.SimpleAmenable.Homology.FinitePrimitiveResolution
+import GroupTheory.SimpleAmenable.PolygonGeometry.TangentChartTemplates
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveCentralLaws
 
 namespace OAI
 

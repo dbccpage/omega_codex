@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.DecodedMeetMaps
+import SetTheory.PartitionPrinciple.Geometry.DecodedMeetMaps
 
 namespace OAI
 

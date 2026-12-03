@@ -1,4 +1,4 @@
-import analysis.structural_crouzeix.GeometryBasics
+import Analysis.StructuralCrouzeix.GeometryBasics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.CircuitBorderExtension
-import hierarchy.ModelBorderExtension
+import Hierarchy.CircuitBorderExtension
+import Hierarchy.ModelBorderExtension
 
 namespace OAI
 /-! # Field extension for independent vertex-table contractions -/

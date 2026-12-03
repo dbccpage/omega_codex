@@ -1,4 +1,4 @@
-import probability.classical_on.AnnulusCrossing
+import Probability.ClassicalON.AnnulusCrossing
 
 namespace OAI
 

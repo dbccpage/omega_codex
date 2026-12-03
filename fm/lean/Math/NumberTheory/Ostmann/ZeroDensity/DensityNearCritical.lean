@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.characters.CharacterFaithfulEnumeration
+import NumberTheory.Ostmann.Characters.CharacterFaithfulEnumeration
 
 namespace OAI
 

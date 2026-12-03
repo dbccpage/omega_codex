@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.SplitProjectiveColimit
+import GroupTheory.PolycyclicRecognition.Finiteness.SplitProjectiveColimit
 import Mathlib.Algebra.Category.ModuleCat.Projective
 
 namespace OAI

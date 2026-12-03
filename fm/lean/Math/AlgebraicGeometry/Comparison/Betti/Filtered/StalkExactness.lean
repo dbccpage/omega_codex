@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.filtered.PresheafComplex
-import algebraic_geometry.comparison.betti.filtered.LocalPoincare
-import algebraic_topology.cohomology.singular.StalkExactnessAt
+import AlgebraicGeometry.Comparison.Betti.Filtered.PresheafComplex
+import AlgebraicGeometry.Comparison.Betti.Filtered.LocalPoincare
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
 
 /-! # Stalk Exactness -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedPlacementTies
-import computability.border_vnp.PackedSubdivision
+import Computability.BorderVNP.PackedInheritedPlacementTies
+import Computability.BorderVNP.PackedSubdivision
 
 /-! # Exact incidence intervals at a retained site of a wire subdivision
 

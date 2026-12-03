@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.SecondProfileUniform
+import NumberTheory.DirichletL.Inversion.SecondProfileUniform
 
 namespace OAI
 

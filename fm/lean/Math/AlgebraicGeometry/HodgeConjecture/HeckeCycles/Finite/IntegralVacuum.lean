@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.QuadraticBare
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BareNe
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.QuadraticBare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BareNe
 
 /-! # Integral Vacuum -/
 

@@ -1,8 +1,8 @@
-import analysis.pde.elliptic.boundary.third.LocalRecovery
-import analysis.pde.elliptic.boundary.HalfPatch
-import analysis.pde.schauder.calculus.boundary.DriftJet
-import analysis.pde.schauder.calculus.schauder.HolderPullback
-import analysis.pde.schauder.calculus.schauder.CutoffOperators
+import Analysis.PDE.Elliptic.Boundary.Third.LocalRecovery
+import Analysis.PDE.Elliptic.Boundary.HalfPatch
+import Analysis.PDE.Schauder.Calculus.Boundary.DriftJet
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffOperators
 
 /-! A genuine local third-order boundary estimate. Tangential second-derivative
 Schauder estimates and the normal differentiated equation control the entire

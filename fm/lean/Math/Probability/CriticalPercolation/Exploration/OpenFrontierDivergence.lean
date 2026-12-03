@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.gluing.SelectedFresh
-import probability.critical_percolation.product_measure.LevelContactMeasurability
-import probability.critical_percolation.criticality.FewOpenBonds
-import probability.critical_percolation.exploration.FrontierDivergence
+import Probability.CriticalPercolation.Gluing.SelectedFresh
+import Probability.CriticalPercolation.ProductMeasure.LevelContactMeasurability
+import Probability.CriticalPercolation.Criticality.FewOpenBonds
+import Probability.CriticalPercolation.Exploration.FrontierDivergence
 
 namespace OAI
 

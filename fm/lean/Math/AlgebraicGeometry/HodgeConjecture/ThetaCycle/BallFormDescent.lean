@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverPure
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverPure
 
 /-! # Ball Form Descent -/
 

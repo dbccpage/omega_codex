@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ProjectiveCone
+import Analysis.AffineBernstein.ProjectiveCone
 
 namespace OAI
 

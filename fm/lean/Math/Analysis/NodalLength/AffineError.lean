@@ -1,4 +1,4 @@
-import analysis.nodal_length.Decomposition
+import Analysis.NodalLength.Decomposition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ThetaCoordinates
+import AlgebraicGeometry.ComplexMultiplication.ThetaCoordinates
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.LinearAlgebra.Matrix.Symmetric
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelPassFrequency
-import computability.near_square_root.KernelRepairCoordinates
-import computability.near_square_root.KernelPencilCoordinates
-import computability.near_square_root.KernelPencilSpectralTable
+import Computability.NearSquareRoot.KernelPassFrequency
+import Computability.NearSquareRoot.KernelRepairCoordinates
+import Computability.NearSquareRoot.KernelPencilCoordinates
+import Computability.NearSquareRoot.KernelPencilSpectralTable
 
 /-! # Spectral action of the finite Hermite pass program -/
 

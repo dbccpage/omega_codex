@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.TiltedGhostSusceptibility
+import Probability.BenjaminiSchramm.TiltedGhostSusceptibility
 
 namespace OAI
 

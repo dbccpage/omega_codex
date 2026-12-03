@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryChargedWarmupCost
-import combinatorics.edit_approximation.geometry.PreparedInitialPolynomial
-import combinatorics.edit_approximation.geometry.PreparedWarmupPolynomial
+import Combinatorics.EditApproximation.Queries.QueryChargedWarmupCost
+import Combinatorics.EditApproximation.Geometry.PreparedInitialPolynomial
+import Combinatorics.EditApproximation.Geometry.PreparedWarmupPolynomial
 
 namespace OAI
 

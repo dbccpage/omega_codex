@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.immersions.InducedMetric
+import Geometry.IsometricImmersion.Immersions.InducedMetric
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.Calculus.DerivativeTest
 import Mathlib.Algebra.QuadraticDiscriminant

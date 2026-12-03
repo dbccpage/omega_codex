@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionReferencePacket
-import computability.border_vnp.DiagonalResidueRAMSources
+import Computability.BorderVNP.TransmissionReferencePacket
+import Computability.BorderVNP.DiagonalResidueRAMSources
 
 /-! # Actual packed word banks in the native gathered reference packet -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.LabelParks
-import combinatorics.uniform_k_server.PartitionMovement
-import combinatorics.uniform_k_server.KeyCountVariation
+import Combinatorics.UniformKServer.LabelParks
+import Combinatorics.UniformKServer.PartitionMovement
+import Combinatorics.UniformKServer.KeyCountVariation
 
 namespace OAI
 

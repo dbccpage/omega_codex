@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.LogUnitClass
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
-import algebraic_geometry.divisor_class.chern.holomorphic.RegularEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.LogUnitClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RegularEvaluation
 
 /-! # Holomorphic Line Class -/
 

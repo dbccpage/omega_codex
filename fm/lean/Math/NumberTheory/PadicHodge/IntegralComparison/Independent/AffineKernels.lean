@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.independent.KernelLocalizationTransport
-import number_theory.padic_hodge.integral_comparison.independent.QuasicoherentCokernels
+import NumberTheory.PadicHodge.IntegralComparison.Independent.KernelLocalizationTransport
+import NumberTheory.PadicHodge.IntegralComparison.Independent.QuasicoherentCokernels
 
 /-! # Affine Kernels -/
 

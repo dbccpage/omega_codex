@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.QuotientRelations
+import Algebra.Finitistic.Localization.QuotientRelations
 import Mathlib.Algebra.Module.ULift
 
 namespace OAI

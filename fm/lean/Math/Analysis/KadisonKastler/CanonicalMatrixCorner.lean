@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.InfiniteCornerInflation
+import Analysis.KadisonKastler.InfiniteCornerInflation
 
 namespace OAI
 

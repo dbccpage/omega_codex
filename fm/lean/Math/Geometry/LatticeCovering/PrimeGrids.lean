@@ -1,4 +1,4 @@
-import geometry.lattice_covering.BrokenCircuits
+import Geometry.LatticeCovering.BrokenCircuits
 
 namespace OAI
 

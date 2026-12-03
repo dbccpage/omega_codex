@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
 
 namespace OAI
 

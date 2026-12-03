@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.VerticalWeakConstant
+import Analysis.CircleDomains.Sobolev.VerticalWeakConstant
 
 namespace OAI
 

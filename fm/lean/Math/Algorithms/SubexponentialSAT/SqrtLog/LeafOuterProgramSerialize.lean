@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramCode
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgram
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramCode
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramSearch
 
 namespace OAI.Algorithms
 

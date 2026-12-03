@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.FractionalListChecks
-import combinatorics.k_median.programs.ScaleListProgram
+import Combinatorics.KMedian.Optimization.FractionalListChecks
+import Combinatorics.KMedian.Programs.ScaleListProgram
 
 namespace OAI
 

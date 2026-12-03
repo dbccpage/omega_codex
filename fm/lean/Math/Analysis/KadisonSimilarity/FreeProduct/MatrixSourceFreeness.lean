@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.NormalInclusionFreeness
-import analysis.kadison_similarity.tracial.MatrixDiffuseSource
-import analysis.kadison_similarity.tracial.FiniteFactorApplication
+import Analysis.KadisonSimilarity.FreeProduct.NormalInclusionFreeness
+import Analysis.KadisonSimilarity.Tracial.MatrixDiffuseSource
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorApplication
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorGroupCost
-import computability.vpvnp.CompressorPassTimeline
-import computability.vpvnp.CompressorLevelCounts
+import Computability.VPVNP.CompressorGroupCost
+import Computability.VPVNP.CompressorPassTimeline
+import Computability.VPVNP.CompressorLevelCounts
 
 /-! # Communication rates of the installed pass program
 

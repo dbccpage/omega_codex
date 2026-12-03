@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorSobolevEnergy
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothEstimate
+import Analysis.HodgeTheory.Decomposition.VectorSobolevEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothEstimate
 
 /-! # Vector Embedding Range -/
 

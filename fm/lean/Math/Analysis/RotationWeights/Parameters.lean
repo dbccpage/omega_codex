@@ -1,4 +1,4 @@
-import analysis.rotation_weights.NestedAngles
+import Analysis.RotationWeights.NestedAngles
 
 namespace OAI
 

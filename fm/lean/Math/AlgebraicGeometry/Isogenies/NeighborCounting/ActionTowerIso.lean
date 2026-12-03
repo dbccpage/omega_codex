@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PolarizedTowerIso
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.Isogenies.NeighborCounting.PolarizedTowerIso
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Action Tower Iso -/
 

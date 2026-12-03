@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.QuarterEndpointMap
+import MeasureTheory.Falconer.Estimates.QuarterEndpointMap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathsCalibration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathsCalibration
 
 namespace OAI
 

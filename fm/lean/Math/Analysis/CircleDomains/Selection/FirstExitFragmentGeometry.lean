@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FirstExitCuts
-import analysis.circle_domains.selection.TaggedPhysicalRestriction
+import Analysis.CircleDomains.Selection.FirstExitCuts
+import Analysis.CircleDomains.Selection.TaggedPhysicalRestriction
 
 namespace OAI
 

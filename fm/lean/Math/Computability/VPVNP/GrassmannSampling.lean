@@ -1,6 +1,6 @@
-import computability.vpvnp.GrassmannIndependent
-import computability.vpvnp.GrassmannAdjacentFrame
-import computability.vpvnp.UniformLinearSampling
+import Computability.VPVNP.GrassmannIndependent
+import Computability.VPVNP.GrassmannAdjacentFrame
+import Computability.VPVNP.UniformLinearSampling
 
 /-!
 # Conditional sampling on adjacent Grassmannian planes

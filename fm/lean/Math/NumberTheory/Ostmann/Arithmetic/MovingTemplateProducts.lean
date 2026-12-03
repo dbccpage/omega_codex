@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateLeaves
-import number_theory.ostmann.arithmetic.NodeBulkProducts
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLeaves
+import NumberTheory.Ostmann.Arithmetic.NodeBulkProducts
 
 namespace OAI
 

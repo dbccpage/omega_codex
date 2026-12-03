@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.BudgetedTieGroupCompletion
-import combinatorics.low_space_subset_sum.streams.CountedStreamJoin
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedTieGroupCompletion
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedStreamJoin
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.ToGrassmannian
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.ToGrassmannian
 
 /-! # Chart Preimages -/
 

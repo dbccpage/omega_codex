@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ContinuousAEEqOnTime
+import Geometry.RCD.Sobolev.ContinuousAEEqOnTime
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import Mathlib.Analysis.Normed.Group.Bounded
 

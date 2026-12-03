@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.IntegrablePdfMul
-import probability.parisi_finite.TendstoDyadicRound
+import Probability.ParisiFinite.IntegrablePdfMul
+import Probability.ParisiFinite.TendstoDyadicRound
 
 namespace OAI
 

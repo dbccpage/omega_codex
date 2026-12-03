@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeAmplitudeBins
-import number_theory.dirichlet_l.hecke.DetectorDyadicGeometry
+import NumberTheory.DirichletL.Hecke.PrimeAmplitudeBins
+import NumberTheory.DirichletL.Hecke.DetectorDyadicGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPublishedPrime
+import NumberTheory.TwoPoint.Halasz.HalaszPublishedPrime
 import Mathlib.NumberTheory.Chebyshev
 
 namespace OAI

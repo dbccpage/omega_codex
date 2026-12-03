@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.ClosedPoints
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

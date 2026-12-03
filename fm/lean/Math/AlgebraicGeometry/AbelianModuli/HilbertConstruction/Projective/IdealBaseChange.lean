@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.EmbeddingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.EmbeddingBaseChange
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-! # Ideal Base Change -/

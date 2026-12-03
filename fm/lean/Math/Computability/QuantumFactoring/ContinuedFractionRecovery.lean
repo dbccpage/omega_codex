@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.QuantumCore
+import Computability.QuantumFactoring.QuantumCore
 
 namespace OAI
 

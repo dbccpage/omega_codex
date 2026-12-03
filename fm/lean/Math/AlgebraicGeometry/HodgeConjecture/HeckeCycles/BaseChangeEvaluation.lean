@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupFiberPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSpecializationFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupFiberPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSpecializationFormula
 
 /-! # Base Change Evaluation -/
 

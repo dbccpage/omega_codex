@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.PermutationSampling
-import combinatorics.low_space_subset_sum.counting.DeficiencyVariance
-import combinatorics.low_space_subset_sum.counting.Representatives
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationSampling
+import Combinatorics.LowSpaceSubsetSum.Counting.DeficiencyVariance
+import Combinatorics.LowSpaceSubsetSum.Counting.Representatives
 
 namespace OAI
 

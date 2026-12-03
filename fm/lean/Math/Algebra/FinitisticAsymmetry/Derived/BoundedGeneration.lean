@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finitistic_asymmetry.derived.Telescopes
-import algebra.finitistic_asymmetry.derived.Truncations
+import Algebra.FinitisticAsymmetry.Derived.Telescopes
+import Algebra.FinitisticAsymmetry.Derived.Truncations
 
 namespace OAI
 

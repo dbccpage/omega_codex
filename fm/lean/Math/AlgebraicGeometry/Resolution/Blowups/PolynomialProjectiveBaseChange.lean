@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ProjectiveIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChange
+import AlgebraicGeometry.Resolution.Blowups.ProjectiveIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChange
 
 /-! # Polynomial Projective Base Change -/
 

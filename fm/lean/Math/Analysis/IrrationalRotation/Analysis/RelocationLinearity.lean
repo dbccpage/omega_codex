@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ContinuityCoboundary
-import analysis.irrational_rotation.model.ParameterSmoothing
+import Analysis.IrrationalRotation.Analysis.ContinuityCoboundary
+import Analysis.IrrationalRotation.Model.ParameterSmoothing
 
 namespace OAI
 

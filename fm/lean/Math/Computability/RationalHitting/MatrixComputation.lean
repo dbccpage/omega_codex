@@ -1,4 +1,4 @@
-import computability.rational_hitting.LiftComputation
+import Computability.RationalHitting.LiftComputation
 
 namespace OAI
 

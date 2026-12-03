@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformHeaders
+import Combinatorics.ParityLifts.UniformHeaders
 
 namespace OAI
 

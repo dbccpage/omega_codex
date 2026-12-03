@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.LineBundlePairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundlePairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Line Bundle Evaluation -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedCanvas
-import hierarchy.DescentReservationMount
+import Hierarchy.DescentRecordedCanvas
+import Hierarchy.DescentReservationMount
 
 namespace OAI
 /-! # Column reservations read from the two attained depths and the first Walsh contact word -/

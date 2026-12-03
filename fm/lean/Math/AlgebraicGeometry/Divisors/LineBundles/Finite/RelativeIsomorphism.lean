@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.finite.BirationalCharts
+import AlgebraicGeometry.Divisors.LineBundles.Finite.BirationalCharts
 
 /-! # Relative Isomorphism -/
 

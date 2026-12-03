@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationEntryWork
-import computability.vpvnp.ShrinkHistory
-import computability.vpvnp.RefreshHistory
+import Computability.VPVNP.PairSimulationEntryWork
+import Computability.VPVNP.ShrinkHistory
+import Computability.VPVNP.RefreshHistory
 
 /-!
 # Map work at selected shrink and refresh records

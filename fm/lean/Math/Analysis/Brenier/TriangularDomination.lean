@@ -1,5 +1,5 @@
-import analysis.brenier.Midpoint
-import analysis.brenier.TriangularSampling
+import Analysis.Brenier.Midpoint
+import Analysis.Brenier.TriangularSampling
 
 namespace OAI
 

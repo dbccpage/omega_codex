@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTranspose
-import algebraic_geometry.abelian_scheme.cartier_duality.Block
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafQuotients
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTranspose
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Block
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafQuotients
 
 /-! # Sheaf Blocks -/
 

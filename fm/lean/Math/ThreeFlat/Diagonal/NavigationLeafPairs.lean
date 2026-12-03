@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationRootPublication
-import three_flat.diagonal.TraceEndpointInterval
-import three_flat.ram.HistoryInitialEndpointScan
+import ThreeFlat.Diagonal.NavigationRootPublication
+import ThreeFlat.Diagonal.TraceEndpointInterval
+import ThreeFlat.RAM.HistoryInitialEndpointScan
 
 namespace OAI
 /-! # Group-local endpoint positions for selected initial trace leaves -/

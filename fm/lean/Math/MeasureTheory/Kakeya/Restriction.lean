@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Randomization
+import MeasureTheory.Kakeya.Randomization
 
 open OAI.Analysis.Fourier.Wave
 

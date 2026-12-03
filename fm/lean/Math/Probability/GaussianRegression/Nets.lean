@@ -1,4 +1,4 @@
-import probability.gaussian_regression.Model
+import Probability.GaussianRegression.Model
 
 namespace OAI
 

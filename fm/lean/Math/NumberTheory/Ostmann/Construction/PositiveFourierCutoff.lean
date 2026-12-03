@@ -2,7 +2,7 @@ import Mathlib.Analysis.Fourier.Convolution
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
-import number_theory.ostmann.quadratic_center.SignedQuadraticFrequency
+import NumberTheory.Ostmann.QuadraticCenter.SignedQuadraticFrequency
 
 namespace OAI
 

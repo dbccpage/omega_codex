@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.Differential
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Differential
 
 /-! # Functor Coordinates -/
 

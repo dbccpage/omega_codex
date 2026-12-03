@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.finite.ExponentialDerivativeUnipotent
-import number_theory.arithmetic_groups.lattices.NilpotentExponentialUnipotent
+import NumberTheory.ArithmeticGroups.Lattices.Finite.ExponentialDerivativeUnipotent
+import NumberTheory.ArithmeticGroups.Lattices.NilpotentExponentialUnipotent
 
 /-! # Left Exponential Derivative -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfBallFunctionalConvex
-import analysis.coulomb_ionization.variational.GridIncrementError
+import Analysis.CoulombIonization.ThomasFermi.TfBallFunctionalConvex
+import Analysis.CoulombIonization.Variational.GridIncrementError
 
 namespace OAI
 

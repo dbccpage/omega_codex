@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.BorderData
-import analysis.quantum.dimension_ten.PencilModel
+import Analysis.Quantum.DimensionTen.BorderData
+import Analysis.Quantum.DimensionTen.PencilModel
 
 namespace OAI
 

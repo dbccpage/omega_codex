@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.ResidueDegree
-import algebraic_geometry.cycle_class.geometric.GenericPoint
+import AlgebraicGeometry.Cycles.Functoriality.ResidueDegree
+import AlgebraicGeometry.CycleClass.Geometric.GenericPoint
 
 /-! # Support Residue -/
 

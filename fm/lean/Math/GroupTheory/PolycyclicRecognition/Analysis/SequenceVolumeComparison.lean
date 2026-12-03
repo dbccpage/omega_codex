@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
-import group_theory.polycyclic_recognition.analysis.CoarsePackingAsymptotics
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePackingAsymptotics
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarPreviousFields
-import hierarchy.DescentHostRosterOrder
-import hierarchy.DescentNamedStemSector
-import hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentCalendarPreviousFields
+import Hierarchy.DescentHostRosterOrder
+import Hierarchy.DescentNamedStemSector
+import Hierarchy.DescentDatedVenueSources
 
 namespace OAI
 /-! # The reset's compact and sparse successor labels produce the same physical signed word -/

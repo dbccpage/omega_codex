@@ -1,4 +1,4 @@
-import probability.diluted_spin.ReservoirTrees
+import Probability.DilutedSpin.ReservoirTrees
 
 namespace OAI
 

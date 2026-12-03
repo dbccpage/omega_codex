@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.intersection.LocalLengthMulProjectiveClosureDegree
+import NumberTheory.SiegelZeros.Intersection.LocalLengthMulProjectiveClosureDegree
 
 namespace OAI
 

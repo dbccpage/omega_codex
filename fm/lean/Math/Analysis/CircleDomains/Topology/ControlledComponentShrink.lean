@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ComponentwiseJordanCover
-import analysis.circle_domains.selection.FiniteMappedShrink
+import Analysis.CircleDomains.Topology.ComponentwiseJordanCover
+import Analysis.CircleDomains.Selection.FiniteMappedShrink
 
 namespace OAI
 

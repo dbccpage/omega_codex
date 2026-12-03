@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGreenSmallness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGreenSmallness
 
 namespace OAI
 

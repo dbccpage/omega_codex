@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaledChart
+import Dynamics.StandardMap.ScaledChart
 
 namespace OAI
 

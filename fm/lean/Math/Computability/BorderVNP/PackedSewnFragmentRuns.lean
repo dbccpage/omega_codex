@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteSewnFieldRunCount
+import Computability.BorderVNP.FiniteSewnFieldRunCount
 import Mathlib.Data.List.Chain
 
 /-! # Sparse endpoint characterization of the canonical exterior sewing runs

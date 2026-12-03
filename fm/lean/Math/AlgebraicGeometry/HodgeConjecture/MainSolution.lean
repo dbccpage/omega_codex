@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.GeometricAlgebraicity
-import algebraic_geometry.complex_multiplication.reference.IntrinsicCycleSpan
-import algebraic_geometry.complex_multiplication.reference.ComponentComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.GeometricAlgebraicity
+import AlgebraicGeometry.ComplexMultiplication.Reference.IntrinsicCycleSpan
+import AlgebraicGeometry.ComplexMultiplication.Reference.ComponentComparison
 
 /-! # Main Solution -/
 

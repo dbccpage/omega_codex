@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.JetStateOperations
-import measure_theory.falconer.fourier.UniformJetBudget
-import measure_theory.falconer.angular.SphereProduct
+import MeasureTheory.Falconer.Fourier.JetStateOperations
+import MeasureTheory.Falconer.Fourier.UniformJetBudget
+import MeasureTheory.Falconer.Angular.SphereProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.matrix_scaling.Canonical
-import geometry.complex_bundle.Frames
-import geometry.complex_bundle.Sections
+import Analysis.MatrixScaling.Canonical
+import Geometry.ComplexBundle.Frames
+import Geometry.ComplexBundle.Sections
 
 namespace OAI
 

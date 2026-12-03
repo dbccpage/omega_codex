@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.OddReply
-import optimization.linear_programming.ram.CallableScopedAccess
-import optimization.linear_programming.recovery.NumericCall
+import Optimization.LinearProgramming.Recovery.OddReply
+import Optimization.LinearProgramming.RAM.CallableScopedAccess
+import Optimization.LinearProgramming.Recovery.NumericCall
 
 /-! Publish the actual geometric scalar19 or its restart tag to the bit learner.
 Under the two physical bank encodings these are scalar78 and address558. -/

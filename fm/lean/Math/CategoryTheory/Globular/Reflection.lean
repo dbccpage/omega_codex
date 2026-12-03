@@ -1,4 +1,4 @@
-import category_theory.globular.Factorization
+import CategoryTheory.Globular.Factorization
 
 namespace OAI
 

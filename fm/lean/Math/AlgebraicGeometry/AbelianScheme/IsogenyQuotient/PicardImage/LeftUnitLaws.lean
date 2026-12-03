@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.GroupUnitLaws
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.UnitParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnitLawPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.GroupUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.UnitParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnitLawPullback
 
 /-! # Left Unit Laws -/
 

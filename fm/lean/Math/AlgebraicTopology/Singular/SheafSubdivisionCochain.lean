@@ -16,13 +16,13 @@ This file has been modified.
 -/
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Topology.ShrinkingLemma
-import algebra.homology.KernelAcyclic
-import algebraic_topology.sheaf.FlasqueAcyclic
-import algebra.homology.LinearDualHomotopy
-import algebraic_topology.singular.CohomologyTo
-import algebraic_topology.singular.SheafCochainDescent
-import algebraic_topology.singular.ExcisionField
-import topology.foundations.ChartedSpaceParacompact
+import Algebra.Homology.KernelAcyclic
+import AlgebraicTopology.Sheaf.FlasqueAcyclic
+import Algebra.Homology.LinearDualHomotopy
+import AlgebraicTopology.Singular.CohomologyTo
+import AlgebraicTopology.Singular.SheafCochainDescent
+import AlgebraicTopology.Singular.ExcisionField
+import Topology.Foundations.ChartedSpaceParacompact
 
 /-! # Sheaf Subdivision Cochain -/
 

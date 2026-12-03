@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.ConditionalGramTail
-import probability.sk_gap.localization.ConditionalRankAlgebra
+import Probability.SKGap.Gaussian.ConditionalGramTail
+import Probability.SKGap.Localization.ConditionalRankAlgebra
 
 namespace OAI
 

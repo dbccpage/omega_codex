@@ -1,5 +1,5 @@
-import algebra.formula_hitting.Representation
-import algebra.formula_hitting.Series
+import Algebra.FormulaHitting.Representation
+import Algebra.FormulaHitting.Series
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.RingTheory.PowerSeries.Inverse

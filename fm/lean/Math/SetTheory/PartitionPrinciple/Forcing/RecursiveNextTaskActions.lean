@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.RecursiveNextMapInputs
+import SetTheory.PartitionPrinciple.Transfinite.RecursiveNextMapInputs
 
 namespace OAI
 

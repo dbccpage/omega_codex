@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.DefectRestriction
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.DefectRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.RegularSections
 
 /-! # Regular Defects -/
 

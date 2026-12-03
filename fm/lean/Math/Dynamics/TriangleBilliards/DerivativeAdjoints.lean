@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.KernelAdjoints
+import Dynamics.TriangleBilliards.KernelAdjoints
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HalfListTest
+import NumberTheory.Ostmann.Construction.HalfListTest
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFMassFinite
-import probability.sk_barriers.parisi.CDFVariationContinuity
-import probability.sk_barriers.parisi.CDFParisiContinuity
+import Probability.SKBarriers.Parisi.CDFMassFinite
+import Probability.SKBarriers.Parisi.CDFVariationContinuity
+import Probability.SKBarriers.Parisi.CDFParisiContinuity
 
 namespace OAI
 

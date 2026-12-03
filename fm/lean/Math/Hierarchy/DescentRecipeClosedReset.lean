@@ -1,6 +1,6 @@
-import hierarchy.DescentRecipeResetSuccessor
-import hierarchy.DescentIssuedCanonicalReset
-import hierarchy.DescentClosedReset
+import Hierarchy.DescentRecipeResetSuccessor
+import Hierarchy.DescentIssuedCanonicalReset
+import Hierarchy.DescentClosedReset
 
 namespace OAI
 /-! # The selected physical reset carries its own paid scalar occurrences -/

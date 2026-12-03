@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.Manifold
-import algebraic_topology.duality.poincare.CompactSupportDualCohomology
+import AlgebraicTopology.Duality.Poincare.Manifold
+import AlgebraicTopology.Duality.Poincare.CompactSupportDualCohomology
 
 /-! # Compact Support And -/
 

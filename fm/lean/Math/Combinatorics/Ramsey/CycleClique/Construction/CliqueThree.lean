@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.Size
-import combinatorics.ramsey.cycle_clique.construction.LargeClique
-import combinatorics.ramsey.cycle_clique.construction.LowerBound
-import combinatorics.ramsey.cycle_clique.construction.Monotonicity
+import Combinatorics.Ramsey.CycleClique.Construction.Size
+import Combinatorics.Ramsey.CycleClique.Construction.LargeClique
+import Combinatorics.Ramsey.CycleClique.Construction.LowerBound
+import Combinatorics.Ramsey.CycleClique.Construction.Monotonicity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkTurnTransport
-import geometry.hyperbolic_groups.WalkRadialBoundary
+import Geometry.HyperbolicGroups.WalkTurnTransport
+import Geometry.HyperbolicGroups.WalkRadialBoundary
 
 namespace OAI
 

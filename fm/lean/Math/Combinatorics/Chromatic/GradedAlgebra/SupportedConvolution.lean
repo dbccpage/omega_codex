@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.WeightedTorusSeries
-import combinatorics.chromatic.shuffle.SymmetricSpace
+import Combinatorics.Chromatic.GradedAlgebra.WeightedTorusSeries
+import Combinatorics.Chromatic.Shuffle.SymmetricSpace
 
 namespace OAI
 

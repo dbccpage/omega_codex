@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReducedFrame
-import representation_theory.theta.geometric.pullback.OpenFrameRestriction
-import algebraic_geometry.sheaf_cohomology.projective.RestrictionUnit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedFrame
+import RepresentationTheory.Theta.Geometric.Pullback.OpenFrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.RestrictionUnit
 
 /-! # Frame Over Comparison -/
 

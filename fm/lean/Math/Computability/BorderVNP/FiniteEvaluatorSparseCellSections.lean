@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSparseCellWindows
-import computability.border_vnp.RoutingISAScheduleClockMergeRangesGeometry
+import Computability.BorderVNP.FiniteEvaluatorSparseCellWindows
+import Computability.BorderVNP.RoutingISAScheduleClockMergeRangesGeometry
 
 /-! # Original finite cell sections in the signed sparse arena
 

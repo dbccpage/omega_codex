@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.PicardFamily
+import Geometry.IsometricImmersion.Flows.PicardFamily
 
 namespace OAI
 

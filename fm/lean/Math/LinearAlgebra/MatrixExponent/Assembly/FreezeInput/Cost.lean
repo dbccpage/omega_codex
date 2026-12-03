@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.rounds.contraction.Pass
-import linear_algebra.matrix_exponent.assembly.freeze_input.Retain
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.processor.Labels
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
+import LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Processor.Labels
 
 /-! # Withdrawing arity-zero factors from a concentrated term -/
 

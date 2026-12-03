@@ -1,6 +1,6 @@
-import analysis.modular_theory.CornerGNS
-import analysis.modular_theory.CornerVectors
-import analysis.operator_algebra.GNSCornerRange
+import Analysis.ModularTheory.CornerGNS
+import Analysis.ModularTheory.CornerVectors
+import Analysis.OperatorAlgebra.GNSCornerRange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ShrinkingCutoff
+import Geometry.TamingCompatibility.Charts.ShrinkingCutoff
 
 namespace OAI
 

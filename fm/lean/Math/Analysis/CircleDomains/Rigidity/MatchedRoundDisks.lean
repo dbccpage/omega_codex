@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.CountableMatchedComponents
-import analysis.circle_domains.sobolev.SourceArea
+import Analysis.CircleDomains.Rigidity.CountableMatchedComponents
+import Analysis.CircleDomains.Sobolev.SourceArea
 
 namespace OAI
 

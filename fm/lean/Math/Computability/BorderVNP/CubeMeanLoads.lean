@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeMeanChoice
+import Computability.BorderVNP.CubeMeanChoice
 
 /-! # Conditional mean loads, endpoint incidence, and conserved totals -/
 

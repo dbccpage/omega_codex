@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceRayPrime
-import number_theory.dirichlet_l.moments.CommonMaskEnergy
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceRayPrime
+import NumberTheory.DirichletL.Moments.CommonMaskEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.ChartMeasurability
-import probability.sle.geometry.NormalizedMarkedState
+import Probability.SLE.ChartMeasurability
+import Probability.SLE.Geometry.NormalizedMarkedState
 
 namespace OAI
 

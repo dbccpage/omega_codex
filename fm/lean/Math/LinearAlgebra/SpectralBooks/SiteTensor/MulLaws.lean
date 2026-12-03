@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.Raw
+import LinearAlgebra.SpectralBooks.SiteTensor.Raw
 
 /-! # Multiplication laws for finite tensors up to mutual restriction -/
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.localization.SourceVerdier
-import algebra.finitistic.rectification.VertexTensorEvaluation
-import algebra.finitistic.localization.TensorEvaluationFunctor
+import Algebra.Finitistic.Localization.SourceVerdier
+import Algebra.Finitistic.Rectification.VertexTensorEvaluation
+import Algebra.Finitistic.Localization.TensorEvaluationFunctor
 
 namespace OAI
 noncomputable section

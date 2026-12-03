@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenNodeProgram
-import computability.border_vnp.PackedFrozenBottomRows
-import computability.border_vnp.PackedFrozenSubdivisionImage
-import computability.border_vnp.PackedFrozenRowCapacity
+import Computability.BorderVNP.PackedFrozenNodeProgram
+import Computability.BorderVNP.PackedFrozenBottomRows
+import Computability.BorderVNP.PackedFrozenSubdivisionImage
+import Computability.BorderVNP.PackedFrozenRowCapacity
 
 /-! # Finite public row and field types of a cumulative frozen program
 

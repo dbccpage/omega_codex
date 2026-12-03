@@ -1,7 +1,7 @@
-import hierarchy.DescentApertureExpressions
-import hierarchy.DescentFallbackShapeTable
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentPairedKeyComparison
+import Hierarchy.DescentApertureExpressions
+import Hierarchy.DescentFallbackShapeTable
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentPairedKeyComparison
 
 namespace OAI
 /-! # Executable degree-aperture scan for the installed fallback book -/

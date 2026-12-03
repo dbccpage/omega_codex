@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedEstimatorWordLaw
-import combinatorics.contingency_tables.machines.MedianFractionProgram
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorWordLaw
+import Combinatorics.ContingencyTables.Machines.MedianFractionProgram
 
 namespace OAI
 

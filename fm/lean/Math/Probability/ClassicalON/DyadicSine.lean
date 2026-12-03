@@ -1,4 +1,4 @@
-import probability.classical_on.AnnulusBlocks
+import Probability.ClassicalON.AnnulusBlocks
 
 namespace OAI
 

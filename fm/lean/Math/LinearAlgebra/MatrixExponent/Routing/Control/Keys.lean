@@ -1,11 +1,11 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.EquivFin
-import linear_algebra.matrix_exponent.routing.control.Decor
-import linear_algebra.matrix_exponent.routing.Packets
-import linear_algebra.matrix_exponent.protocol.Frame
-import linear_algebra.matrix_exponent.routing.Parameters
-import linear_algebra.matrix_exponent.protocol.Alignment
+import LinearAlgebra.MatrixExponent.Routing.Control.Decor
+import LinearAlgebra.MatrixExponent.Routing.Packets
+import LinearAlgebra.MatrixExponent.Protocol.Frame
+import LinearAlgebra.MatrixExponent.Routing.Parameters
+import LinearAlgebra.MatrixExponent.Protocol.Alignment
 
 /-!
 # Ordering disjoint blocks by local keys

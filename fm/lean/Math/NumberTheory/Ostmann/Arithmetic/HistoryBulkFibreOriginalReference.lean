@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceLaws
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceSelection
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceSelection
 
 namespace OAI
 

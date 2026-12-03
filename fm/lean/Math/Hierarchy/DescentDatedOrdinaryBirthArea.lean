@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryRate
-import hierarchy.DescentPackedLayoutFinish
+import Hierarchy.DescentDatedOrdinaryRate
+import Hierarchy.DescentPackedLayoutFinish
 
 namespace OAI
 /-! # Price flag and elected rotation following the actual ordinary matcher -/

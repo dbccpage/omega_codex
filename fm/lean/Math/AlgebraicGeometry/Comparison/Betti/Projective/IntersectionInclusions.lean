@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.Intersections
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
+import AlgebraicGeometry.Comparison.Betti.Projective.Intersections
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
 
 /-! # Intersection Inclusions -/
 

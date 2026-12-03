@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildPublishedDirectory
-import computability.vpvnp.CompressorShrinkScheduledTail
-import computability.vpvnp.CompressorSelectedPayloadHistory
+import Computability.VPVNP.PairNodeChildPublishedDirectory
+import Computability.VPVNP.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorSelectedPayloadHistory
 
 /-!
 # The seven child-scan operands at a selected level

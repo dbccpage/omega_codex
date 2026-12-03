@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorMotion
-import analysis.lipschitz_hilbert.trees.SourcePhysicalNormalizedMotion
+import Analysis.LipschitzHilbert.Packets.SourceSelectorMotion
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalNormalizedMotion
 
 namespace OAI
 

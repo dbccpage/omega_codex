@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.RawCoefficient
+import NumberTheory.DirichletL.Reflection.RawCoefficient
 
 namespace OAI
 

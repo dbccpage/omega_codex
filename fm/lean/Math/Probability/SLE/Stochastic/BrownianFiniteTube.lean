@@ -1,4 +1,4 @@
-import probability.sle.stochastic.BrownianFiniteSmallBall
+import Probability.SLE.Stochastic.BrownianFiniteSmallBall
 
 namespace OAI
 

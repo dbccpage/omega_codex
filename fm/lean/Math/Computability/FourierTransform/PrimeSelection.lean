@@ -1,4 +1,4 @@
-import computability.fourier_transform.ChineseRemainder
+import Computability.FourierTransform.ChineseRemainder
 
 namespace OAI
 

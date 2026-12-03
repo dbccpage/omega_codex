@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereFiniteSmoothPartition
-import geometry.nodal_sets.charts.SphereReferenceMeasurePositive
-import geometry.nodal_sets.elliptic.RealCubeL2EmbeddingLemmas
+import Geometry.NodalSets.Charts.SphereFiniteSmoothPartition
+import Geometry.NodalSets.Charts.SphereReferenceMeasurePositive
+import Geometry.NodalSets.Elliptic.RealCubeL2EmbeddingLemmas
 
 namespace OAI
 

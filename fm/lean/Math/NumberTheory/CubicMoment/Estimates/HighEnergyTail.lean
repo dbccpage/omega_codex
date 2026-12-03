@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LocalizedLogSaving
-import number_theory.cubic_moment.estimates.HeightEndpointProfile
-import number_theory.cubic_moment.estimates.BilinearHeightTail
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnvelope
+import NumberTheory.CubicMoment.Estimates.LocalizedLogSaving
+import NumberTheory.CubicMoment.Estimates.HeightEndpointProfile
+import NumberTheory.CubicMoment.Estimates.BilinearHeightTail
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnvelope
 
 namespace OAI
 

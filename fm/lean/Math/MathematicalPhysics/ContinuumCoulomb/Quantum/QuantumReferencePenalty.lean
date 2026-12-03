@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDiagonalTensor
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDiagonalTensor
 
 namespace OAI
 

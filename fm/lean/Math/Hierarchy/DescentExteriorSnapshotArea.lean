@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorHopSnapshots
-import hierarchy.DescentExteriorHopTariff
-import hierarchy.DescentTerminalCohortArena
+import Hierarchy.DescentExteriorHopSnapshots
+import Hierarchy.DescentExteriorHopTariff
+import Hierarchy.DescentTerminalCohortArena
 
 namespace OAI
 /-! # The final ancestry tape is the original source of the cohort sorter -/

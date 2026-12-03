@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageAllocation
-import hierarchy.ProbeStageFabric
-import hierarchy.ProbeStageScale
+import Hierarchy.ProbeStageAllocation
+import Hierarchy.ProbeStageFabric
+import Hierarchy.ProbeStageScale
 
 namespace OAI
 /-! # Complete fixed-stage routing of a permutation -/

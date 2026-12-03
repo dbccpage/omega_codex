@@ -1,4 +1,4 @@
-import combinatorics.clique_free.WeightedGraph
+import Combinatorics.CliqueFree.WeightedGraph
 
 namespace OAI
 

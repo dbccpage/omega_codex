@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.AbsoluteIncrementBudgets
-import combinatorics.progressions.dynamics.RepresentativeWindowBudget
-import combinatorics.progressions.estimates.PositiveWeightContradiction
-import combinatorics.progressions.fourier.FourierWeightedCounting
-import combinatorics.progressions.probability.DensityNormalization
-import combinatorics.progressions.sampling.PositiveScoreComparison
+import Combinatorics.Progressions.Dynamics.AbsoluteIncrementBudgets
+import Combinatorics.Progressions.Dynamics.RepresentativeWindowBudget
+import Combinatorics.Progressions.Estimates.PositiveWeightContradiction
+import Combinatorics.Progressions.Fourier.FourierWeightedCounting
+import Combinatorics.Progressions.Probability.DensityNormalization
+import Combinatorics.Progressions.Sampling.PositiveScoreComparison
 
 namespace OAI
 

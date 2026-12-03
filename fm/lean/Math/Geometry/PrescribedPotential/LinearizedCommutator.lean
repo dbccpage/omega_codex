@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.BootstrapCalculus
-import geometry.prescribed_potential.ClosedRangeSmooth
-import geometry.prescribed_potential.RealMapSmooth
-import geometry.prescribed_potential.WeakNonlinearCommutator
+import Geometry.PrescribedPotential.BootstrapCalculus
+import Geometry.PrescribedPotential.ClosedRangeSmooth
+import Geometry.PrescribedPotential.RealMapSmooth
+import Geometry.PrescribedPotential.WeakNonlinearCommutator
 
 namespace OAI
 

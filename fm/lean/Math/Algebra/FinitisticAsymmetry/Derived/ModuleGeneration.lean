@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finitistic_asymmetry.derived.DerivedSums
-import algebra.finitistic_asymmetry.derived.LocalizingRetracts
+import Algebra.FinitisticAsymmetry.Derived.DerivedSums
+import Algebra.FinitisticAsymmetry.Derived.LocalizingRetracts
 
 namespace OAI
 

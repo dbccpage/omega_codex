@@ -1,4 +1,4 @@
-import probability.sle.angle.TargetBrownianNormalization
+import Probability.SLE.Angle.TargetBrownianNormalization
 
 namespace OAI
 

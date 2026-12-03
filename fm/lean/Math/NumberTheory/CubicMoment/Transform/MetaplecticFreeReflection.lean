@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticFreeBlock
-import number_theory.cubic_moment.estimates.PrimitiveDualConjugation
+import NumberTheory.CubicMoment.Transform.MetaplecticFreeBlock
+import NumberTheory.CubicMoment.Estimates.PrimitiveDualConjugation
 
 namespace OAI
 

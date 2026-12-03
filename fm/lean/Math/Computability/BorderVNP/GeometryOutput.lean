@@ -1,6 +1,6 @@
-import computability.border_vnp.GeometryOutputLoad
-import computability.border_vnp.DiagonalTallyBitsPack
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.GeometryOutputLoad
+import Computability.BorderVNP.DiagonalTallyBitsPack
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-! # Scatter a shared Boolean geometry circuit's selected outputs
 

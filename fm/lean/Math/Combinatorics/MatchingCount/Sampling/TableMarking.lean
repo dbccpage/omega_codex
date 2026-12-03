@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.tapes.ProductBits
+import Combinatorics.MatchingCount.Tapes.ProductBits
 
 namespace OAI
 

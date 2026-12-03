@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.complexes.CoefficientTopDual
-import topology.artin_groups.complexes.BasedComplexComplex
-import topology.artin_groups.complexes.Refl
-import topology.artin_groups.complexes.PureSupportedCycles
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.CoefficientTopDual
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
+import Topology.ArtinGroups.Complexes.Refl
+import Topology.ArtinGroups.Complexes.PureSupportedCycles
 
 namespace OAI
 

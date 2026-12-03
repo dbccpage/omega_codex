@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSlotPolynomials
-import number_theory.ostmann.arithmetic.JointSampledComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSlotPolynomials
+import NumberTheory.Ostmann.Arithmetic.JointSampledComparison
 
 namespace OAI
 

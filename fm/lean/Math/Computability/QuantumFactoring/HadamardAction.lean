@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.SuperpositionGates
-import computability.quantum_factoring.EncodedStates
+import Computability.QuantumFactoring.SuperpositionGates
+import Computability.QuantumFactoring.EncodedStates
 
 namespace OAI
 

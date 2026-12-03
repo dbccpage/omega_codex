@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.DenseCommonStrideCardRatio
-import combinatorics.progressions.geometry.TerminalChartSlowEvaluation
-import combinatorics.progressions.lattices.AllocatedRecoveredIntegerFullChart
-import combinatorics.progressions.lattices.IntegerFrozenChart
-import combinatorics.progressions.sampling.JointMeasureProductiveNarrowSampler
+import Combinatorics.Progressions.Estimates.DenseCommonStrideCardRatio
+import Combinatorics.Progressions.Geometry.TerminalChartSlowEvaluation
+import Combinatorics.Progressions.Lattices.AllocatedRecoveredIntegerFullChart
+import Combinatorics.Progressions.Lattices.IntegerFrozenChart
+import Combinatorics.Progressions.Sampling.JointMeasureProductiveNarrowSampler
 
 namespace OAI
 

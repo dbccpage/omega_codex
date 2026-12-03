@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.SeparationBasic
+import Optimization.LinearProgramming.Compression.SeparationBasic
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Algebra.Order.Archimedean.Real.Basic

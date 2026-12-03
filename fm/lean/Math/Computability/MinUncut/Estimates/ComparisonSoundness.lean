@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.InnerUniform
-import computability.min_uncut.search.OuterParameters
+import Computability.MinUncut.Estimates.InnerUniform
+import Computability.MinUncut.Search.OuterParameters
 
 namespace OAI
 

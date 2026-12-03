@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideOrderedFacts
+import Hierarchy.TaggedWideOrderedFacts
 
 namespace OAI
 /-! # Running and retaining heterogeneous physical pages from one charged prefix -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSheaf
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelSupportedIntegralSection
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechPrecompose
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSheaf
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelSupportedIntegralSection
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechPrecompose
 
 /-! # Sheaf Supported Fraction -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedScalarSelectors
-import hierarchy.DescentSeedBoundaryPattern
-import hierarchy.DescentPrimitivePaletteLabels
-import hierarchy.DescentEpochTagKeys
-import hierarchy.DescentSeedTokenPlan
-import hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentSeedScalarSelectors
+import Hierarchy.DescentSeedBoundaryPattern
+import Hierarchy.DescentPrimitivePaletteLabels
+import Hierarchy.DescentEpochTagKeys
+import Hierarchy.DescentSeedTokenPlan
+import Hierarchy.DescentPackedCensusRAM
 
 namespace OAI
 /-! # The physical dictionary, classes and validity mask for the seed census -/

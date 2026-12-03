@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.MatrixElimination
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticFactorization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.MatrixElimination
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticFactorization
 
 /-! # Bare By -/
 

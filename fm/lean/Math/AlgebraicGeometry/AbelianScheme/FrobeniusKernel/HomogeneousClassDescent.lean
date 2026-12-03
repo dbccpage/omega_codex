@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
-import algebraic_geometry.picard.homomorphisms.Quotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.Quotient
 
 /-! # Homogeneous Class Descent -/
 

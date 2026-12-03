@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ChartControlChain
-import group_theory.simple_amenable.configurations.SymmetricCharts
+import GroupTheory.SimpleAmenable.Homology.ChartControlChain
+import GroupTheory.SimpleAmenable.Configurations.SymmetricCharts
 
 namespace OAI
 

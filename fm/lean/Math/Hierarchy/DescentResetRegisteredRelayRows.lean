@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPrimaryRange
-import hierarchy.DescentFallbackRelayBounds
+import Hierarchy.DescentResetPrimaryRange
+import Hierarchy.DescentFallbackRelayBounds
 
 namespace OAI
 /-! # The public operand lookup executed at the original relay shape -/

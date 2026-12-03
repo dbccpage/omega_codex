@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSameReportVisits
-import computability.border_vnp.DiagonalTallyAllocatedInputsPlacement
+import Computability.BorderVNP.DiagonalSameReportVisits
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsPlacement
 
 /-! # Reindex the physical descriptor, bank and word bounds at the report installer -/
 

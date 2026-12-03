@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProjectorRangeFree
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProjectorRangeFree
 import Mathlib.NumberTheory.Padics.RingHoms
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 

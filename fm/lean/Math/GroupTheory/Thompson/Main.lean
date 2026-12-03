@@ -1,7 +1,7 @@
-import group_theory.thompson.StandardCharacterization
-import group_theory.thompson.FiniteBoundary
-import group_theory.thompson.AnalyticConstruction
-import group_theory.thompson.MeanToFolner
+import GroupTheory.Thompson.StandardCharacterization
+import GroupTheory.Thompson.FiniteBoundary
+import GroupTheory.Thompson.AnalyticConstruction
+import GroupTheory.Thompson.MeanToFolner
 
 namespace OAI
 

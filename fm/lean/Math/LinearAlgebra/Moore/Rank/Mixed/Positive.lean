@@ -1,6 +1,6 @@
-import linear_algebra.moore.rank.mixed.Outer
-import linear_algebra.mixed_discriminant.Polarization
-import linear_algebra.moore.rank.QuaternionDecomposition
+import LinearAlgebra.Moore.Rank.Mixed.Outer
+import LinearAlgebra.MixedDiscriminant.Polarization
+import LinearAlgebra.Moore.Rank.QuaternionDecomposition
 
 noncomputable section
 

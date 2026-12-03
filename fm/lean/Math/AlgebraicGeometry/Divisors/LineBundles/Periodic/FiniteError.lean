@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.EquationPeriodicSequence
-import algebraic_geometry.divisors.line_bundles.ExactLengthFiniteness
+import AlgebraicGeometry.Divisors.LineBundles.EquationPeriodicSequence
+import AlgebraicGeometry.Divisors.LineBundles.ExactLengthFiniteness
 
 /-! # Finite Error -/
 

@@ -1,5 +1,5 @@
-import combinatorics.expectation_threshold.RoundingMain
-import combinatorics.expectation_threshold.ThresholdAttainment
+import Combinatorics.ExpectationThreshold.RoundingMain
+import Combinatorics.ExpectationThreshold.ThresholdAttainment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveSectionPullback
-import number_theory.pi_exponent.jets.AffineJetCoefficientInterface
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionPullback
+import NumberTheory.PiExponent.Jets.AffineJetCoefficientInterface
 
 namespace OAI
 

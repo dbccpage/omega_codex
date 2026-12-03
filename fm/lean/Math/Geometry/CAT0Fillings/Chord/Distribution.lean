@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.chord.ProfileBound
-import geometry.cat0_fillings.chord.Moments
+import Geometry.CAT0Fillings.Chord.ProfileBound
+import Geometry.CAT0Fillings.Chord.Moments
 
 namespace OAI
 

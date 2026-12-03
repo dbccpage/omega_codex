@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import geometry.nodal_sets.charts.SphereReferenceMeasurePositive
+import Geometry.NodalSets.Charts.SphereReferenceMeasurePositive
 
 namespace OAI
 

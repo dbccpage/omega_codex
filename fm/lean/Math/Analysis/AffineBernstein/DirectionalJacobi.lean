@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.WeightedTracefreeMatrix
-import analysis.affine_bernstein.ConstantDetCalculus
+import Analysis.AffineBernstein.WeightedTracefreeMatrix
+import Analysis.AffineBernstein.ConstantDetCalculus
 
 namespace OAI
 

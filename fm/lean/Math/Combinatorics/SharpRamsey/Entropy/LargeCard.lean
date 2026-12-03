@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.SinglesUnique
+import Combinatorics.SharpRamsey.Entropy.SinglesUnique
 
 namespace OAI
 

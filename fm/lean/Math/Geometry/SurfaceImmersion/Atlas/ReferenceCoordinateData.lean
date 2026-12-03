@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PrimitiveCoordinateData
-import geometry.surface_immersion.geometry.ReferenceCoefficientLower
-import geometry.surface_immersion.geometry.ReferenceMetricStability
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCoordinateData
+import Geometry.SurfaceImmersion.Geometry.ReferenceCoefficientLower
+import Geometry.SurfaceImmersion.Geometry.ReferenceMetricStability
 
 namespace OAI
 

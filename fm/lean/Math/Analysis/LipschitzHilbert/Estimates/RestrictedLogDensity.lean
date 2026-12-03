@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RestrictedTestOpenApproximation
+import Analysis.LipschitzHilbert.Estimates.RestrictedTestOpenApproximation
 import Mathlib.Analysis.Normed.Operator.Bilinear
 
 namespace OAI

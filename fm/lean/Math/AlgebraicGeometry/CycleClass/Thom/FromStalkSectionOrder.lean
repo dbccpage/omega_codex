@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.FromStalkOrder
-import algebraic_geometry.cycle_class.thom.NormalizedLocalField
-import algebraic_geometry.cycle_class.thom.affine.PrincipalSchemeOrder
+import AlgebraicGeometry.CycleClass.Thom.FromStalkOrder
+import AlgebraicGeometry.CycleClass.Thom.NormalizedLocalField
+import AlgebraicGeometry.CycleClass.Thom.Affine.PrincipalSchemeOrder
 
 /-! # From Stalk Section Order -/
 

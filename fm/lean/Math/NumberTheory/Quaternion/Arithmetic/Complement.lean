@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.IntegralComplement
-import number_theory.quaternion.arithmetic.Closure
+import NumberTheory.Quaternion.Arithmetic.IntegralComplement
+import NumberTheory.Quaternion.Arithmetic.Closure
 
 /-! # Complement -/
 

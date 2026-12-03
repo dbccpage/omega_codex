@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorOwnedFactors
-import computability.border_vnp.FiniteEvaluatorTaskOutput
-import computability.border_vnp.FiniteEvaluatorMergedLogicalRows
-import computability.border_vnp.FiniteEvaluatorSignedPublicEntries
+import Computability.BorderVNP.FiniteEvaluatorOwnedFactors
+import Computability.BorderVNP.FiniteEvaluatorTaskOutput
+import Computability.BorderVNP.FiniteEvaluatorMergedLogicalRows
+import Computability.BorderVNP.FiniteEvaluatorSignedPublicEntries
 
 /-! # Source words for the returned owned-cell evaluator
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.State
-import number_theory.dirichlet_l.moments.SecondNonexceptionalChosenBlock
-import number_theory.dirichlet_l.moments.SecondChildRadialWidth
-import number_theory.dirichlet_l.moments.AmplifiedRetainedRadius
+import NumberTheory.DirichletL.Energy.State
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalChosenBlock
+import NumberTheory.DirichletL.Moments.SecondChildRadialWidth
+import NumberTheory.DirichletL.Moments.AmplifiedRetainedRadius
 
 namespace OAI
 

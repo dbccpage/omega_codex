@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.HeatMassTimeContinuity
-import geometry.rcd.heat.DyadicTimeIntegral
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.HeatMassTimeContinuity
+import Geometry.RCD.Heat.DyadicTimeIntegral
 
 namespace OAI
 

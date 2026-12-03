@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineGridMartingale
-import analysis.lipschitz_hilbert.estimates.IntervalPoincare
+import Analysis.LipschitzHilbert.Trees.LineGridMartingale
+import Analysis.LipschitzHilbert.Estimates.IntervalPoincare
 
 namespace OAI
 

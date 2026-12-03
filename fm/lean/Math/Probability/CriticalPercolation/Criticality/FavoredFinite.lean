@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
-import probability.critical_percolation.product_measure.MonotoneIndicatorUpper
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
+import Probability.CriticalPercolation.ProductMeasure.MonotoneIndicatorUpper
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.Support
-import algebraic_geometry.intersection_theory.projection_formula.IsolatedParameterDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.Support
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IsolatedParameterDimension
 
 /-! # Isolated Pair Dimension -/
 

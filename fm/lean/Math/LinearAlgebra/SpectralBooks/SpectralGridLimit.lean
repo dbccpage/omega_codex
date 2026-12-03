@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.SpectralMetricLimit
-import linear_algebra.spectral_books.SpectralDiagonal
-import linear_algebra.spectral_books.GridPriceLimit
+import LinearAlgebra.SpectralBooks.SpectralMetricLimit
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
+import LinearAlgebra.SpectralBooks.GridPriceLimit
 
 /-! # The spectral diagonal on the doubled-grid ultralimit
 

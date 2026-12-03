@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SingleChartComplexManifold
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
+import AlgebraicGeometry.CycleClass.Thom.SingleChartComplexManifold
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
 
 /-! # Single Chart Point -/
 

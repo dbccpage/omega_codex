@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowGaussianRemote
+import NumberTheory.DirichletL.Detector.LowGaussianRemote
 
 namespace OAI
 

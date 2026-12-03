@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.kasch.ProjectiveSplitting
+import Algebra.FinitisticAsymmetry.Kasch.ProjectiveSplitting
 
 namespace OAI
 

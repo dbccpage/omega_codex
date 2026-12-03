@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.PrecenterForecastNativePartners
-import combinatorics.progressions.sampling.PreparedCenteredForecastModelExtensionAnd
+import Combinatorics.Progressions.Sampling.PrecenterForecastNativePartners
+import Combinatorics.Progressions.Sampling.PreparedCenteredForecastModelExtensionAnd
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailSpectatorSupply
-import number_theory.ostmann.construction.WholeShellRetainedLinearMass
+import NumberTheory.Ostmann.Construction.TailSpectatorSupply
+import NumberTheory.Ostmann.Construction.WholeShellRetainedLinearMass
 
 namespace OAI
 

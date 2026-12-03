@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalLeibniz
-import number_theory.padic_hodge.integral_comparison.presheaf.CechProductNaturality
-import number_theory.padic_hodge.integral_comparison.cochain.CupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CechProductNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.CupNaturality
 
 /-! # Cohomology Product -/
 

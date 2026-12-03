@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.ReducedGroupCStarAlgebra
+import Analysis.Pureness.GroupAlgebra.ReducedGroupCStarAlgebra
 
 namespace OAI
 noncomputable section

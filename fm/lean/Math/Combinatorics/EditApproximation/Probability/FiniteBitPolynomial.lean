@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryAffineGuard
+import Combinatorics.EditApproximation.Binary.BinaryAffineGuard
 
 namespace OAI
 

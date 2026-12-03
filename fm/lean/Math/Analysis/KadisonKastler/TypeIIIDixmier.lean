@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIISpectralMatrix
-import analysis.kadison_kastler.FiniteInnerAveraging
+import Analysis.KadisonKastler.TypeIIISpectralMatrix
+import Analysis.KadisonKastler.FiniteInnerAveraging
 
 namespace OAI
 

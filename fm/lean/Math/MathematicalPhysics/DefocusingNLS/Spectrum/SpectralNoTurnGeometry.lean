@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleFrequencyJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleFrequencyJet
 
 namespace OAI
 

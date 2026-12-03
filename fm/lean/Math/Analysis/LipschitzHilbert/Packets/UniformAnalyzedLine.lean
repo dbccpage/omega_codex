@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.AnalyzedLineFamily
-import analysis.lipschitz_hilbert.estimates.TopWindowMoments
+import Analysis.LipschitzHilbert.Packets.AnalyzedLineFamily
+import Analysis.LipschitzHilbert.Estimates.TopWindowMoments
 
 namespace OAI
 

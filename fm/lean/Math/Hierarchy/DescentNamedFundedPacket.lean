@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedPackedOperandPointers
-import hierarchy.DescentIndexedFundedWords
-import hierarchy.DescentNamedCalendarRootPacket
-import hierarchy.DescentPhysicalFundedRoots
+import Hierarchy.DescentNamedPackedOperandPointers
+import Hierarchy.DescentIndexedFundedWords
+import Hierarchy.DescentNamedCalendarRootPacket
+import Hierarchy.DescentPhysicalFundedRoots
 
 namespace OAI
 /-! # The original named funded census reads the same packed words as its saved root observation -/

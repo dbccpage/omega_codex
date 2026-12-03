@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.IntermediatePrimeClass
-import number_theory.egyptian_fractions.LargePrimeDivisors
-import number_theory.egyptian_fractions.PrimePrefixSize
-import number_theory.egyptian_fractions.RankinAdmissibility
+import NumberTheory.EgyptianFractions.IntermediatePrimeClass
+import NumberTheory.EgyptianFractions.LargePrimeDivisors
+import NumberTheory.EgyptianFractions.PrimePrefixSize
+import NumberTheory.EgyptianFractions.RankinAdmissibility
 
 namespace OAI
 open scoped BigOperators Topology

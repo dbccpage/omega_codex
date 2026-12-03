@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BitonicMerge
-import linear_algebra.spectral_books.BitonicPermutation
-import linear_algebra.spectral_books.ComparatorCuts
+import LinearAlgebra.SpectralBooks.BitonicMerge
+import LinearAlgebra.SpectralBooks.BitonicPermutation
+import LinearAlgebra.SpectralBooks.ComparatorCuts
 
 namespace OAI
 /-! # Correctness and cost of Batcher sorting for batched coefficient queries

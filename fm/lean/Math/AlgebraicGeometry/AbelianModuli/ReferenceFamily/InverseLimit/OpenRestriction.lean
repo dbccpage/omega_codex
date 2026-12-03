@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.OpenUnits
-import algebraic_geometry.abelian_moduli.reference_family.RestrictedOpenUnitNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.OpenUnits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RestrictedOpenUnitNaturality
 
 /-! # Open Restriction -/
 

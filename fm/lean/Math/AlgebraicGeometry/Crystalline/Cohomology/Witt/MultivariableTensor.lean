@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt.MultivariableOperators
-import algebraic_geometry.crystalline.cohomology.koszul.ProjectionNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.MultivariableOperators
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.ProjectionNaturality
 
 /-! # Multivariable Tensor -/
 

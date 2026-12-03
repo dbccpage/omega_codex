@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.MixedEmbedding
-import algebraic_geometry.seshadri.sheaves.AmpleFramedCover
+import AlgebraicGeometry.Seshadri.Projective.MixedEmbedding
+import AlgebraicGeometry.Seshadri.Sheaves.AmpleFramedCover
 
 namespace OAI
 

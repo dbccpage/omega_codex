@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ScalarBVDiscrepancy
-import analysis.irrational_rotation.sampling.ScalarSamplingEstimates
+import Analysis.IrrationalRotation.Analysis.ScalarBVDiscrepancy
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingEstimates
 
 namespace OAI
 

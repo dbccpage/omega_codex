@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.StructuredStackTotal
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.StructuredStackTotal
 
 /-!
 # All-branch stopping bounds for framed stack routines

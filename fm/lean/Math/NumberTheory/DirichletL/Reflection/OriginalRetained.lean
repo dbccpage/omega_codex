@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.OriginalSector
-import number_theory.dirichlet_l.reflection.InactiveEnergy
+import NumberTheory.DirichletL.Reflection.OriginalSector
+import NumberTheory.DirichletL.Reflection.InactiveEnergy
 
 namespace OAI
 

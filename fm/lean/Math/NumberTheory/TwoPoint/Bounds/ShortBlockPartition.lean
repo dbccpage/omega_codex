@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ColumnChunkBudgets
+import NumberTheory.TwoPoint.Walks.ColumnChunkBudgets
 import Mathlib.Data.List.SplitLengths
 
 namespace OAI

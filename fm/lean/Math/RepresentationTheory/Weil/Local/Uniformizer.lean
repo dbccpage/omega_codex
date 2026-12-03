@@ -1,4 +1,4 @@
-import representation_theory.weil.local.PrincipalSquareClasses
+import RepresentationTheory.Weil.Local.PrincipalSquareClasses
 
 /-! # Uniformizer -/
 

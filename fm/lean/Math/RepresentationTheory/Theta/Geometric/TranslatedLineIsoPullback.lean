@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.LocallyTranslatedLineIso
-import representation_theory.theta.geometric.pullback.FrameEqualities
+import RepresentationTheory.Theta.Geometric.LocallyTranslatedLineIso
+import RepresentationTheory.Theta.Geometric.Pullback.FrameEqualities
 
 /-! # Translated Line Iso Pullback -/
 

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.BlockEliminationSchedule
-import number_theory.duke_prime_degree.geometry.DiagonalCommutatorCurve
-import number_theory.duke_prime_degree.dynamics.InvariantMeasureGroup
+import NumberTheory.DukePrimeDegree.Dynamics.BlockEliminationSchedule
+import NumberTheory.DukePrimeDegree.Geometry.DiagonalCommutatorCurve
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeasureGroup
 
 namespace OAI
 

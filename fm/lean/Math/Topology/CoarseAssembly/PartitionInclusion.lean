@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RoeInclusion
-import topology.coarse_assembly.SpatialLocalization
+import Topology.CoarseAssembly.RoeInclusion
+import Topology.CoarseAssembly.SpatialLocalization
 
 namespace OAI
 

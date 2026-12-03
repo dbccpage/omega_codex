@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBVarianceLogSaving
-import number_theory.cubic_moment.estimates.HeightBilinearScale
+import NumberTheory.CubicMoment.Estimates.SmallBVarianceLogSaving
+import NumberTheory.CubicMoment.Estimates.HeightBilinearScale
 
 namespace OAI
 

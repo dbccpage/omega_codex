@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.derived.Coproducts
+import Algebra.FinitisticAsymmetry.Derived.Coproducts
 
 namespace OAI
 

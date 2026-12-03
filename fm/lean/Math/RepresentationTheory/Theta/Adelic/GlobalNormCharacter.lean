@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.LocalNormCharacter
-import representation_theory.theta.adelic.NormCharacterReciprocity
-import representation_theory.theta.adelic.NormCharacterUnramified
-import representation_theory.theta.adelic.IdeleCharacterProduct
+import RepresentationTheory.Theta.Adelic.LocalNormCharacter
+import RepresentationTheory.Theta.Adelic.NormCharacterReciprocity
+import RepresentationTheory.Theta.Adelic.NormCharacterUnramified
+import RepresentationTheory.Theta.Adelic.IdeleCharacterProduct
 
 /-! # Global Norm Character -/
 

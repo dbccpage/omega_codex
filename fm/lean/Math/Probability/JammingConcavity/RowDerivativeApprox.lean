@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowParameterData
+import Probability.JammingConcavity.RowParameterData
 
 namespace OAI
 

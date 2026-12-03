@@ -1,4 +1,4 @@
-import probability.directional_walk.BridgeWords
+import Probability.DirectionalWalk.BridgeWords
 
 namespace OAI
 

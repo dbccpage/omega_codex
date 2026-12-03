@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConeIdealBoxCalculus
-import group_theory.polycyclic_recognition.geometry.CartanBoxMaps
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealBoxCalculus
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxMaps
 
 namespace OAI
 

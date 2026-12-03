@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeRouteChecks
-import computability.border_vnp.DiagonalNativeSequence
-import computability.border_vnp.RoutingISATableProof
+import Computability.BorderVNP.DiagonalNativeRouteChecks
+import Computability.BorderVNP.DiagonalNativeSequence
+import Computability.BorderVNP.RoutingISATableProof
 
 /-! # All four native routing stages, including every locally guessed slot
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianDyadicShells
+import Geometry.RCD.Heat.GaussianDyadicShells
 
 namespace OAI
 

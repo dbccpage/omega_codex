@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.TransportedFieldMarking
-import representation_theory.theta.geometric.reference_universal.Polarization
-import representation_theory.theta.geometric.relative.IntegralPolarization
+import RepresentationTheory.Theta.Geometric.Reference.TransportedFieldMarking
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.Polarization
+import RepresentationTheory.Theta.Geometric.Relative.IntegralPolarization
 
 /-! # Transported Polarization -/
 

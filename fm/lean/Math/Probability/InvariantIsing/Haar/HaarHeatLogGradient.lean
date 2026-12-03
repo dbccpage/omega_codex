@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.HaarHeatLogBarrier
-import probability.invariant_ising.haar.HaarHeatOrder
-import probability.invariant_ising.haar.CompactNegativeMinimum
+import Probability.InvariantIsing.Haar.HaarHeatLogBarrier
+import Probability.InvariantIsing.Haar.HaarHeatOrder
+import Probability.InvariantIsing.Haar.CompactNegativeMinimum
 
 namespace OAI
 

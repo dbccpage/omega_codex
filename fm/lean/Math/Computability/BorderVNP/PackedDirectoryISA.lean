@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectory
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.PackedDirectory
+import Computability.BorderVNP.RoutingISANatural
 
 /-! # Fixed team instruction table for the Section 7.3 delivery directory
 

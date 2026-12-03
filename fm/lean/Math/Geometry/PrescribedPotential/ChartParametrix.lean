@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.MetricLocalization
+import Geometry.PrescribedPotential.MetricLocalization
 
 namespace OAI
 

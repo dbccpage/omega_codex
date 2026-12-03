@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedCoordinateEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.OverlapMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedCoordinateEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.OverlapMaps
 
 /-! # Graded Fraction Map Naturality -/
 

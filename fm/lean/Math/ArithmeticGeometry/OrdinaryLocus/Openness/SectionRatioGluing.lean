@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionFrameGluing
-import arithmetic_geometry.ordinary_locus.openness.FrameCoordinatePullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionFrameGluing
+import ArithmeticGeometry.OrdinaryLocus.Openness.FrameCoordinatePullback
 
 /-! # Section Ratio Gluing -/
 

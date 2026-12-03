@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConjugateVectorSupport
-import analysis.kadison_kastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.ConjugateVectorSupport
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeConcreteBatch
-import linear_algebra.finite_fourier.PrimeKernelUniform
-import linear_algebra.finite_fourier.PrimeRectanglePencil
+import LinearAlgebra.FiniteFourier.PrimeConcreteBatch
+import LinearAlgebra.FiniteFourier.PrimeKernelUniform
+import LinearAlgebra.FiniteFourier.PrimeRectanglePencil
 
 /-! # Fourier circuits on tensor powers of a fixed prime radix -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.NestedPosReindex
-import group_theory.simple_amenable.simplicial.FinitePowerGeneral
-import group_theory.simple_amenable.simplicial.LowerBarComposition
+import GroupTheory.SimpleAmenable.Simplicial.NestedPosReindex
+import GroupTheory.SimpleAmenable.Simplicial.FinitePowerGeneral
+import GroupTheory.SimpleAmenable.Simplicial.LowerBarComposition
 
 namespace OAI
 

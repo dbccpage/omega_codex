@@ -1,4 +1,4 @@
-import analysis.steinitz.Coefficients
+import Analysis.Steinitz.Coefficients
 
 namespace OAI
 

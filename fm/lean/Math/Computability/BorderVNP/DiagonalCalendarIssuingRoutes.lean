@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalIssuerRouteDomain
-import computability.border_vnp.DiagonalCalendarSourceRoster
-import computability.border_vnp.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalIssuerRouteDomain
+import Computability.BorderVNP.DiagonalCalendarSourceRoster
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
 
 /-! # The original routed inputs at the calendar's issuing roster -/
 

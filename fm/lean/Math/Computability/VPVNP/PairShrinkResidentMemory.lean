@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkJobPrepared
-import computability.vpvnp.PairSimulationResidentMapLoop
+import Computability.VPVNP.PairShrinkJobPrepared
+import Computability.VPVNP.PairSimulationResidentMapLoop
 
 /-!
 # Child and hidden operands across the resident map loop

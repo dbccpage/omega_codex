@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProjectivePresentation
-import algebraic_geometry.quotients.finite_descent.ProjectiveCohomology
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectivePresentation
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCohomology
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Section Finiteness -/
 

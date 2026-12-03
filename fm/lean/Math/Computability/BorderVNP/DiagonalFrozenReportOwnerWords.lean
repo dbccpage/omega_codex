@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReportEmissionOwners
-import computability.border_vnp.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalReportEmissionOwners
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
 
 namespace OAI
 namespace Computability

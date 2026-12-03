@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.finite_tensor.ExteriorForms
-import algebra.finite_tensor.FrobeniusQuotient
-import algebra.finite_tensor.SquarefreeParameters
+import Algebra.FiniteTensor.ExteriorForms
+import Algebra.FiniteTensor.FrobeniusQuotient
+import Algebra.FiniteTensor.SquarefreeParameters
 
 namespace OAI
 

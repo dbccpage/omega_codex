@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.ChartData
-import analysis.pde.dirichlet.PointwiseSchauderAbsorption
+import Analysis.PDE.Dirichlet.Boundary.ChartData
+import Analysis.PDE.Dirichlet.PointwiseSchauderAbsorption
 
 open Set Module InnerProductSpace
 noncomputable section

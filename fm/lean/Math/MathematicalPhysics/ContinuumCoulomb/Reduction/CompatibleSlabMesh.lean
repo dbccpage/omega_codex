@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabHighAspectRatio
-import mathematical_physics.continuum_coulomb.many_body.FiniteBoxMatrix
-import mathematical_physics.continuum_coulomb.nuclei.NuclearMeshBalance
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabHighAspectRatio
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteBoxMatrix
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearMeshBalance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ApproximateFiniteConcatenation
+import Analysis.CircleDomains.Selection.ApproximateFiniteConcatenation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentDatedSeedExtent
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentDatedSeedExtent
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # The actual zero-age initialized intervals at two independent lane pitches -/

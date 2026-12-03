@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ConvolutionPowerTail
+import Analysis.LipschitzHilbert.Fourier.ConvolutionPowerTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.relative.MarkedTransport
+import RepresentationTheory.Theta.Geometric.Relative.MarkedTransport
 
 /-! # Between Maps -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModuleZeroCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Kernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.AssociatedPrimeScalarInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModuleZeroCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Kernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AssociatedPrimeScalarInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleScalars
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
 
 /-! # Module Monomorphisms -/

@@ -1,6 +1,6 @@
-import combinatorics.progressions.probability.CanonicalCoverLaw
-import combinatorics.progressions.probability.EuclideanJetDensity
-import combinatorics.progressions.probability.LowJetDensity
+import Combinatorics.Progressions.Probability.CanonicalCoverLaw
+import Combinatorics.Progressions.Probability.EuclideanJetDensity
+import Combinatorics.Progressions.Probability.LowJetDensity
 
 namespace OAI
 

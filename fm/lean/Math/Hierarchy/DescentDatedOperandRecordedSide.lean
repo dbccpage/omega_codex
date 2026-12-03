@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandDigits
-import hierarchy.DescentRegisteredOperandFields
-import hierarchy.DescentTicketFragment
+import Hierarchy.DescentDatedOperandDigits
+import Hierarchy.DescentRegisteredOperandFields
+import Hierarchy.DescentTicketFragment
 
 namespace OAI
 /-! # The independently read side fields of a registered ordinary operand -/

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.SequentialCohomologyKernel
-import group_theory.polycyclic_recognition.finiteness.NormalizedSyzygyColimit
-import group_theory.polycyclic_recognition.finiteness.CompletedCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.SequentialCohomologyKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedSyzygyColimit
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedCohomology
 
 namespace OAI
 

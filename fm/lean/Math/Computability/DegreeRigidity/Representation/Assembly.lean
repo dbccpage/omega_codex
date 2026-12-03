@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.Cuts
-import computability.degree_rigidity.computability.Joins
+import Computability.DegreeRigidity.Computability.Cuts
+import Computability.DegreeRigidity.Computability.Joins
 import Mathlib.Topology.Baire.CompleteMetrizable
 
 namespace OAI

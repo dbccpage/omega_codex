@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RoughShiftConvolution
-import number_theory.two_point.bounds.FourierRegionBound
+import NumberTheory.TwoPoint.Bounds.RoughShiftConvolution
+import NumberTheory.TwoPoint.Bounds.FourierRegionBound
 
 namespace OAI
 

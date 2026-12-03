@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedSiteSections
+import Combinatorics.Progressions.Estimates.NormalizedSiteSections
 
 namespace OAI
 

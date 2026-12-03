@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestGraphProbe
-import optimization.linear_programming.lattice.BitRoundControl
+import Optimization.LinearProgramming.Compression.RequestGraphProbe
+import Optimization.LinearProgramming.Lattice.BitRoundControl
 
 /-! A graph request as a single finite dialogue. Its carry holds the selected
 integer coefficients and the existing signed midpoint probe. The result word

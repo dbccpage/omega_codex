@@ -1,7 +1,7 @@
-import hierarchy.DescentResetOperandMovedSources
-import hierarchy.DescentPhysicalOperandSelection
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentRetainedControlWord
+import Hierarchy.DescentResetOperandMovedSources
+import Hierarchy.DescentPhysicalOperandSelection
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentRetainedControlWord
 
 namespace OAI
 /-! # A native home-filtered primary row carries the original three slice fields -/

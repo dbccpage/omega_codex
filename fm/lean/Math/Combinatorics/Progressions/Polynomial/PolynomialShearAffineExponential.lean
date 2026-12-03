@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.RingTheory.Nilpotent.Basic
-import combinatorics.progressions.polynomial.TranslationPhaseQuotient
+import Combinatorics.Progressions.Polynomial.TranslationPhaseQuotient
 
 namespace OAI
 

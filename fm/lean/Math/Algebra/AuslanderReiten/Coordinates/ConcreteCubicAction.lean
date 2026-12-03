@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.resolutions.CoverFullHomAction
-import algebra.auslander_reiten.resolutions.SimpleCoverClasses
-import algebra.auslander_reiten.evaluation.EvaluatedMiddleShift
+import Algebra.AuslanderReiten.Resolutions.CoverFullHomAction
+import Algebra.AuslanderReiten.Resolutions.SimpleCoverClasses
+import Algebra.AuslanderReiten.Evaluation.EvaluatedMiddleShift
 
 namespace OAI
 

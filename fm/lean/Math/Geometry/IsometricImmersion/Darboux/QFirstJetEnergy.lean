@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QEnergyApplication
-import geometry.isometric_immersion.energy.MovingEnergyGradient
+import Geometry.IsometricImmersion.Darboux.QEnergyApplication
+import Geometry.IsometricImmersion.Energy.MovingEnergyGradient
 
 namespace OAI
 

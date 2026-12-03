@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.TorsionCharacterPoint
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterUnitValues
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionCharacterPoint
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterUnitValues
 
 /-! # Torsion Character Naturality -/
 

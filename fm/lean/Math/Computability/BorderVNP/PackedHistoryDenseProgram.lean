@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryDenseStep
-import computability.border_vnp.PackedHistoryPhysicalCodec
+import Computability.BorderVNP.PackedHistoryDenseStep
+import Computability.BorderVNP.PackedHistoryPhysicalCodec
 
 /-! # Adaptive physical histories with sorting before every cut
 

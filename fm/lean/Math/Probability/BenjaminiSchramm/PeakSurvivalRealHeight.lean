@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakConditionalLayers
-import probability.benjamini_schramm.WeightedPeakSlabComparison
+import Probability.BenjaminiSchramm.PeakConditionalLayers
+import Probability.BenjaminiSchramm.WeightedPeakSlabComparison
 
 namespace OAI
 

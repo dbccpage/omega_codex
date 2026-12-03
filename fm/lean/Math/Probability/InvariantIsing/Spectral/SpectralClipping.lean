@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.EmpiricalSpectralLaw
-import probability.invariant_ising.cavity.CavitySpectralSqueeze
+import Probability.InvariantIsing.Spectral.EmpiricalSpectralLaw
+import Probability.InvariantIsing.Cavity.CavitySpectralSqueeze
 
 namespace OAI
 

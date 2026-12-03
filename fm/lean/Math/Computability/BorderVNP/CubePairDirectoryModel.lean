@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Numeric fields of the ordered label-pair directory
 

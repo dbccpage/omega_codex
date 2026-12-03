@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Isotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicativeIntrinsicFamily
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsPerfectKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Isotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicativeIntrinsicFamily
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsPerfectKernel
 
 /-! # Isotropic -/
 

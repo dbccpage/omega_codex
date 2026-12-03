@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.ConcreteTracialExpectation
-import analysis.kadison_similarity.representation.KaplanskyDischarge
+import Analysis.KadisonSimilarity.Tracial.ConcreteTracialExpectation
+import Analysis.KadisonSimilarity.Representation.KaplanskyDischarge
 
 namespace OAI
 

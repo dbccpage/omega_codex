@@ -1,7 +1,7 @@
 import Mathlib
-import probability.thorp_compatibility.ClumpCost
-import probability.thorp_compatibility.ListIncidence
-import probability.thorp_compatibility.UniformAverages
+import Probability.ThorpCompatibility.ClumpCost
+import Probability.ThorpCompatibility.ListIncidence
+import Probability.ThorpCompatibility.UniformAverages
 
 namespace OAI
 

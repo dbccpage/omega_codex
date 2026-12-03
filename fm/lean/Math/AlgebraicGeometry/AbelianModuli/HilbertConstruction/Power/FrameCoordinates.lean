@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.FrameRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Units
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Units
 
 /-! # Frame Coordinates -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarCurveTangent
-import probability.invariant_ising.haar.HaarPolynomialValue
+import Probability.InvariantIsing.Haar.HaarCurveTangent
+import Probability.InvariantIsing.Haar.HaarPolynomialValue
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

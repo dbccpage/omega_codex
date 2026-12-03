@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Correlation
+import NumberTheory.DirichletL.Moments.Correlation
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 namespace OAI

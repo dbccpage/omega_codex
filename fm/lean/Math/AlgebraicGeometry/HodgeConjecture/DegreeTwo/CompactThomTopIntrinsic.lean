@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomNormalOpen
-import algebraic_geometry.hodge_conjecture.degree_two.CompactTopOpenGeneration
-import algebraic_geometry.hodge_conjecture.degree_two.FixedNormalSmoothness
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomNormalOpen
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactTopOpenGeneration
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FixedNormalSmoothness
 
 /-! # Compact Thom Top Intrinsic -/
 

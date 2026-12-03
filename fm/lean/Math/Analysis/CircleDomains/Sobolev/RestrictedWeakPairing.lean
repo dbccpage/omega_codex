@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.L2WeakSubsequence
+import Analysis.CircleDomains.Sobolev.L2WeakSubsequence
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 
 namespace OAI

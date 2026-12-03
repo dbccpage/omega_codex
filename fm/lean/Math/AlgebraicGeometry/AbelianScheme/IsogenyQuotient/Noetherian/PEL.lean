@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.Polarized
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualPoincare
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.Rosati
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PELExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.Polarized
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.Rosati
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PELExistence
 
 /-! # PEL -/
 

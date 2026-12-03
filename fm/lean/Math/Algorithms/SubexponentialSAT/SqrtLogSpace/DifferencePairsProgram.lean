@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairs
-import algorithms.subexponential_sat.StructuredCalls
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairs
+import Algorithms.SubexponentialSAT.StructuredCalls
 import Mathlib.Tactic.FinCases
 
 /-! Fixed finite control for the pruned pair DFS. Four protected stacks hold

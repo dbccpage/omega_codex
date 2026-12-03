@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.HomFiberFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.HomFiberFaithfulness
 
 /-! # Composite Field Hom Faithfulness -/
 

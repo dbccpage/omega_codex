@@ -1,5 +1,5 @@
-import computability.depth_three.EntropyBits
-import computability.depth_three.EntropyThreshold
+import Computability.DepthThree.EntropyBits
+import Computability.DepthThree.EntropyThreshold
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.Linarith

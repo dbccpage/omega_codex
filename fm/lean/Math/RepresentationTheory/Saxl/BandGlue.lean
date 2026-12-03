@@ -1,4 +1,4 @@
-import representation_theory.saxl.BandOrbit
+import RepresentationTheory.Saxl.BandOrbit
 
 namespace OAI
 

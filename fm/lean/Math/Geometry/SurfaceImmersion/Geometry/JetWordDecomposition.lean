@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LowJetChainRule
+import Geometry.SurfaceImmersion.Geometry.LowJetChainRule
 
 namespace OAI
 

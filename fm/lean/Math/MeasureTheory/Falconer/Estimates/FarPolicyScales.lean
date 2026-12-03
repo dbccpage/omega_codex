@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FarData
-import measure_theory.falconer.estimates.DescriptorInverseRegime
+import MeasureTheory.Falconer.Estimates.FarData
+import MeasureTheory.Falconer.Estimates.DescriptorInverseRegime
 
 namespace OAI
 

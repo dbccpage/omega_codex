@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ComplexPrimeWeights
+import NumberTheory.Ostmann.ZeroDensity.ComplexPrimeWeights
 
 namespace OAI
 

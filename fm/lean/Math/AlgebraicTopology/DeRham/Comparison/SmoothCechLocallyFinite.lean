@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SmoothCechPartition
-import analysis.differential_forms.manifold.OpenLocallyFiniteSum
+import AlgebraicTopology.DeRham.Comparison.SmoothCechPartition
+import Analysis.DifferentialForms.Manifold.OpenLocallyFiniteSum
 
 /-! # Smooth Cech Locally Finite -/
 

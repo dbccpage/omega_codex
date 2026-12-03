@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HeadScatterProgramInit
-import algorithms.subexponential_sat.sqrt_log.HeadScatterProgramSemantics
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HeadScatterProgramInit
+import Algorithms.SubexponentialSAT.SqrtLog.HeadScatterProgramSemantics
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
 
 namespace OAI.Algorithms
 

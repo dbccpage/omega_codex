@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TargetCommonIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.module_cech.CoefficientComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TargetCommonIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoefficientComposite
 
 /-! # Target Common Reference Iso -/
 

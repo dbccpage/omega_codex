@@ -1,8 +1,8 @@
-import hierarchy.DescentFixedISASortTariff
-import hierarchy.CheapISAExecution
-import hierarchy.CheapISATerminalPins
-import hierarchy.DescentTerminalFromChip
-import hierarchy.DescentTerminalWeightedContraction
+import Hierarchy.DescentFixedISASortTariff
+import Hierarchy.CheapISAExecution
+import Hierarchy.CheapISATerminalPins
+import Hierarchy.DescentTerminalFromChip
+import Hierarchy.DescentTerminalWeightedContraction
 
 namespace OAI
 /-! # The 72-label terminal host for the original controller and its labelled output bits -/

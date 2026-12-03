@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.ClosedExtraction
+import Analysis.PDE.Dirichlet.Rough.Boundary.ClosedExtraction
 
 noncomputable section
 open Set Filter Module

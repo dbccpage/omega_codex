@@ -1,10 +1,10 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionQuiverCartan
-import topology.artin_groups.complexes.GeneratorVectorPureLayer
-import topology.artin_groups.harmonic.FinsuppMapDomainFiber
-import topology.artin_groups.complexes.PacketPermExterior
-import topology.artin_groups.harmonic.ProbePacketExterior
-import topology.artin_groups.quivers.ProbeCartanCore
+import Topology.ArtinGroups.Harmonic.FusionQuiverCartan
+import Topology.ArtinGroups.Complexes.GeneratorVectorPureLayer
+import Topology.ArtinGroups.Harmonic.FinsuppMapDomainFiber
+import Topology.ArtinGroups.Complexes.PacketPermExterior
+import Topology.ArtinGroups.Harmonic.ProbePacketExterior
+import Topology.ArtinGroups.Quivers.ProbeCartanCore
 
 namespace OAI
 

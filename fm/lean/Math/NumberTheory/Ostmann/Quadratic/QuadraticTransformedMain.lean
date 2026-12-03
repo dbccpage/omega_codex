@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSecondMain
-import number_theory.ostmann.quadratic.QuadraticOriginalMainTerms
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondMain
+import NumberTheory.Ostmann.Quadratic.QuadraticOriginalMainTerms
 
 namespace OAI
 

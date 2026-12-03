@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.FarNormalization
+import MeasureTheory.Falconer.Geometry.FarNormalization
 
 namespace OAI
 

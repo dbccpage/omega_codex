@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.LocalLipschitz
+import Analysis.LipschitzEquivalence.LocalLipschitz
 
 namespace OAI
 

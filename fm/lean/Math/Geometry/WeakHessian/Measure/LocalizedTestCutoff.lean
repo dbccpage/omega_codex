@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.TestChain
-import geometry.weak_hessian.local_bounds.GlobalTestAverage
+import Geometry.WeakHessian.LocalBounds.TestChain
+import Geometry.WeakHessian.LocalBounds.GlobalTestAverage
 
 namespace OAI
 

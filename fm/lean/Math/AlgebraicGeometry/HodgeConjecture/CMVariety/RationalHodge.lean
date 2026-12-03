@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.SwitchOf
-import algebraic_geometry.hodge_conjecture.cm_variety.Background
+import AlgebraicGeometry.HodgeConjecture.CMVariety.SwitchOf
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Background
 
 /-! # Rational Hodge -/
 

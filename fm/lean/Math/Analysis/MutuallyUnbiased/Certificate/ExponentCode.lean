@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.certificate.Algebra
-import analysis.mutually_unbiased.moments.Moments
+import Analysis.MutuallyUnbiased.Certificate.Algebra
+import Analysis.MutuallyUnbiased.Moments.Moments
 
 namespace OAI
 

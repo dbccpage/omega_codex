@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPreflightRun
-import hierarchy.DescentTerminalPreflightROM
+import Hierarchy.DescentTerminalPreflightRun
+import Hierarchy.DescentTerminalPreflightROM
 
 namespace OAI
 /-! # Paying for and running the three public scan tables and the full terminal preflight -/

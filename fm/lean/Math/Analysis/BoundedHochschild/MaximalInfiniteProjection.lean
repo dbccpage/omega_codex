@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.InfinitePairChains
+import Analysis.BoundedHochschild.InfinitePairChains
 
 namespace OAI
 

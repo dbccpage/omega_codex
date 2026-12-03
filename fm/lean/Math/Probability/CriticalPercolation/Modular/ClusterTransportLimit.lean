@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.ClusterMassRestriction
-import probability.critical_percolation.modular.ClusterTransportFinite
+import Probability.CriticalPercolation.Modular.ClusterMassRestriction
+import Probability.CriticalPercolation.Modular.ClusterTransportFinite
 
 namespace OAI
 

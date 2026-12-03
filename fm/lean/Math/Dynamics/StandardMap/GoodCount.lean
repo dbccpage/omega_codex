@@ -1,4 +1,4 @@
-import dynamics.standard_map.SmoothControl
+import Dynamics.StandardMap.SmoothControl
 
 namespace OAI
 

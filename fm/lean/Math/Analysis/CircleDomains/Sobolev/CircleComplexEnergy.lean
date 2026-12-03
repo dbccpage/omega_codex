@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PlaneCovectorEnergy
-import analysis.circle_domains.topology.CircleChainRule
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.PlaneCovectorEnergy
+import Analysis.CircleDomains.Topology.CircleChainRule
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 namespace OAI

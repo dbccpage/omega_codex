@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPrimaryEmptyDigits
-import hierarchy.DescentPaidEmptySpan
+import Hierarchy.DescentNamedPrimaryEmptyDigits
+import Hierarchy.DescentPaidEmptySpan
 
 namespace OAI
 /-! # Physical paid operand words at every absent scalar on an active primary -/

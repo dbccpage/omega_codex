@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ParameterQuasiProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmptyProjectiveParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmptyProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ParameterQuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmptyProjectiveParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmptyProjectiveFamilies
 
 /-! # Parameter Scheme -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorDyadicCutoff
+import NumberTheory.DirichletL.Hecke.DetectorDyadicCutoff
 
 namespace OAI
 

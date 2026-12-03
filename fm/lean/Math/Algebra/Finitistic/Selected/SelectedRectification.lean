@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedChainDiagram
-import algebra.finitistic.rectification.RectificationLemma
-import algebra.finitistic.localization.UnderlyingRepresentatives
+import Algebra.Finitistic.Selected.SelectedChainDiagram
+import Algebra.Finitistic.Rectification.RectificationLemma
+import Algebra.Finitistic.Localization.UnderlyingRepresentatives
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedScore
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedScore
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native reduction of the packed local private-word counts -/

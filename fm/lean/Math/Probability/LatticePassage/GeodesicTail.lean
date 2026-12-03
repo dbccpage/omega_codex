@@ -1,6 +1,6 @@
-import probability.lattice_passage.PositiveMoment
-import probability.lattice_passage.CoordinatePath
-import probability.lattice_passage.GeodesicSimple
+import Probability.LatticePassage.PositiveMoment
+import Probability.LatticePassage.CoordinatePath
+import Probability.LatticePassage.GeodesicSimple
 
 namespace OAI
 

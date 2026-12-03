@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.SpectralIBP
+import Geometry.Convex.GeneralMahler.Linear.SpectralIBP
 
 namespace OAI
 /-! §06. Commuting normalization controls weighted norm. -/

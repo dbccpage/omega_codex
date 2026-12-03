@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRegisteredOperandRows
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentRegisterArchiveClaim
+import Hierarchy.DescentResetRegisteredOperandRows
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentRegisterArchiveClaim
 
 namespace OAI
 /-! # The physical retained selector and all seven returned reset pages -/

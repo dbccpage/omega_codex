@@ -1,4 +1,4 @@
-import computability.logspace.AffineSampling
+import Computability.Logspace.AffineSampling
 
 namespace OAI
 

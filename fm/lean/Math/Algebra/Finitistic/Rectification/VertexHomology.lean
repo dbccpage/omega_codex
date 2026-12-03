@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-import algebra.finitistic.rectification.VertexFunctor
+import Algebra.Finitistic.Rectification.VertexFunctor
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 
 namespace OAI

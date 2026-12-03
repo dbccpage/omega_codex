@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.MatrixEntries
-import analysis.jiang_su.trace_cone.MatrixRestriction
-import analysis.jiang_su.cuntz_semigroup.CuntzCornerReflection
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.MatrixEntries
+import Analysis.JiangSu.TraceCone.MatrixRestriction
+import Analysis.JiangSu.CuntzSemigroup.CuntzCornerReflection
 
 namespace OAI
 

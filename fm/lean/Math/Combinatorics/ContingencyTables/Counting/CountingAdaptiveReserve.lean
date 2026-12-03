@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CountingAdaptiveInputProgram
+import Combinatorics.ContingencyTables.Counting.CountingAdaptiveInputProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.SourceActual
-import analysis.pde.dirichlet.fourth.CoefficientActual
+import Analysis.PDE.Dirichlet.Fourth.SourceActual
+import Analysis.PDE.Dirichlet.Fourth.CoefficientActual
 
 /-! Uniform control of the genuine second tangent source by lower jets only. -/
 noncomputable section

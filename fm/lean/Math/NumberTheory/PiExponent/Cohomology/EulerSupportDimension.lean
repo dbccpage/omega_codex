@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.InvertibleIdealLocal
-import number_theory.pi_exponent.local_algebra.SectionZeroIdeal
+import NumberTheory.PiExponent.LocalAlgebra.InvertibleIdealLocal
+import NumberTheory.PiExponent.LocalAlgebra.SectionZeroIdeal
 
 namespace OAI
 

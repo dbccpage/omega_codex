@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AmplifiedStrongLimit
-import analysis.commutator.BiprodLinkEmpty
-import analysis.commutator.FiniteStandardCompression
-import analysis.commutator.NormalRepresentationColumns
+import Analysis.Commutator.AmplifiedStrongLimit
+import Analysis.Commutator.BiprodLinkEmpty
+import Analysis.Commutator.FiniteStandardCompression
+import Analysis.Commutator.NormalRepresentationColumns
 
 namespace OAI
 

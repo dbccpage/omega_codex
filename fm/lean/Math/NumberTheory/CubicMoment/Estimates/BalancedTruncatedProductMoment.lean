@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TruncatedProductMoment
-import number_theory.cubic_moment.estimates.BalancedSmoothProduct
+import NumberTheory.CubicMoment.Estimates.TruncatedProductMoment
+import NumberTheory.CubicMoment.Estimates.BalancedSmoothProduct
 
 namespace OAI
 

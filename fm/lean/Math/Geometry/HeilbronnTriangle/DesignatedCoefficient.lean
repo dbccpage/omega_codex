@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.DigitEncoding
+import Geometry.HeilbronnTriangle.DigitEncoding
 
 namespace OAI
 

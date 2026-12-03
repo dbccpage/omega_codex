@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.bilinear.SpectralFunctions
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.SpectralFunctions
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.InnerProductSpace.PiL2
 

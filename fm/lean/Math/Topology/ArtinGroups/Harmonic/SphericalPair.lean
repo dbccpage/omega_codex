@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.Model
-import topology.artin_groups.coxeter.AltListReduced
+import Topology.ArtinGroups.Model
+import Topology.ArtinGroups.Coxeter.AltListReduced
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAdaptedCoordinates
+import NumberTheory.Ostmann.Characters.TemplateAdaptedCoordinates
 
 namespace OAI
 

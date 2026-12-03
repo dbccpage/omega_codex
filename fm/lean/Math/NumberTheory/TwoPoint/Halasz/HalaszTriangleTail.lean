@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPhaseConjugation
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseConjugation
 
 namespace OAI
 

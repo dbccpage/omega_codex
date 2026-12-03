@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.finite.CoalgebraGroupLike
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.CoalgebraGroupLike
 import Mathlib.RingTheory.HopfAlgebra.GroupLike
 
 /-! # Weight Character -/

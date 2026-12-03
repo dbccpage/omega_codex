@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPlacedAdmission
+import Hierarchy.DescentTerminalPlacedAdmission
 
 namespace OAI
 /-! # Terminal event directories stay below the first native scalar write -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPadding
-import computability.border_vnp.PackedPoolCircuit
+import Computability.BorderVNP.PackedBankPadding
+import Computability.BorderVNP.PackedPoolCircuit
 
 /-! # Boolean public fields for the origin and terminal sparse records
 

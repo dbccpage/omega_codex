@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.Family
-import analysis.fourier.wave_packets.packet.Identification
+import Analysis.Fourier.WavePackets.Rough.Packet.Family
+import Analysis.Fourier.WavePackets.Packet.Identification
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

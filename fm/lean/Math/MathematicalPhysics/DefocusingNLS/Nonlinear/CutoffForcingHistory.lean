@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffResidualDuhamel
-import mathematical_physics.defocusing_nls.nonlinear.CutoffApproximateMode
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffResidualDuhamel
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffApproximateMode
 
 namespace OAI
 

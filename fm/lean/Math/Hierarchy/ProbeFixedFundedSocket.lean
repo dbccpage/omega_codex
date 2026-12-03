@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedElectedEntry
-import hierarchy.ProbeFixedFundedPartyTag
-import hierarchy.ProbeFixedWideSocketWords
+import Hierarchy.TaggedWireFundedElectedEntry
+import Hierarchy.ProbeFixedFundedPartyTag
+import Hierarchy.ProbeFixedWideSocketWords
 
 namespace OAI
 /-! # The genuine dated signed input at each elected party, after the full before-state gather -/

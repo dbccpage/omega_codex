@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColonyAffine
-import hierarchy.DescentGLPermutationRAM
+import Hierarchy.DescentPackedColonyAffine
+import Hierarchy.DescentGLPermutationRAM
 
 namespace OAI
 /-! # Feed the real winning multiplier word to the single packed affine input -/

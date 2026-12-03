@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.SingleRealConstruction
+import Computability.DegreeRigidity.Constructibility.SingleRealConstruction
 
 namespace OAI
 

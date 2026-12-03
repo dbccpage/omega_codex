@@ -1,5 +1,5 @@
-import hierarchy.GraphCutFamily
-import hierarchy.PathWitness
+import Hierarchy.GraphCutFamily
+import Hierarchy.PathWitness
 
 namespace OAI
 /-! # Every nontrivial block of a connected graph cuts an edge -/

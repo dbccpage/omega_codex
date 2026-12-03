@@ -1,5 +1,5 @@
-import computability.border_vnp.CellEmitWord
-import computability.border_vnp.CellCQFMeterPair
+import Computability.BorderVNP.CellEmitWord
+import Computability.BorderVNP.CellCQFMeterPair
 
 /-! # Input-specific physical clock for the private word emitters -/
 

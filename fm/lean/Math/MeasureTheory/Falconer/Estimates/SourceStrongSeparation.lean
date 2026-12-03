@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphScaleDirection
+import MeasureTheory.Falconer.Graphs.GraphScaleDirection
 
 namespace OAI
 

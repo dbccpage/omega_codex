@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.finiteness.IntegerExtensionDuality
-import group_theory.polycyclic_recognition.finiteness.GroupIsoDuality
-import group_theory.polycyclic_recognition.finiteness.TrivialGroupDuality
-import group_theory.polycyclic_recognition.finiteness.FiniteDimensionCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerExtensionDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.GroupIsoDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.TrivialGroupDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteDimensionCohomology
 
 namespace OAI
 

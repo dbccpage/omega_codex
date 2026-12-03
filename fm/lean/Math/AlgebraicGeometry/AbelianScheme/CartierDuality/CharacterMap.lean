@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.AffinePullback
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineCharacterValues
-import algebraic_geometry.abelian_scheme.cartier_duality.Naturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffinePullback
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineCharacterValues
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Naturality
 
 /-! # Character Map -/
 

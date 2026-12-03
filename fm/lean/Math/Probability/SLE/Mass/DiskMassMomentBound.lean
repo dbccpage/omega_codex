@@ -1,5 +1,5 @@
-import probability.sle.gauge.DiskCanonicalMoments
-import probability.sle.geometry.CanonicalDiskPotential
+import Probability.SLE.Gauge.DiskCanonicalMoments
+import Probability.SLE.Geometry.CanonicalDiskPotential
 
 namespace OAI
 

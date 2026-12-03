@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteInvariantOrbit
-import group_theory.polycyclic_recognition.algebra.HyperplaneReflection
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteInvariantOrbit
+import GroupTheory.PolycyclicRecognition.Algebra.HyperplaneReflection
 import Mathlib.Analysis.InnerProductSpace.Dual
 
 namespace OAI

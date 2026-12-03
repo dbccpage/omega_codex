@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BranchWeights
-import combinatorics.k_median_recovery.branching.BlueMerge
+import Combinatorics.KMedianRecovery.Branching.BranchWeights
+import Combinatorics.KMedianRecovery.Branching.BlueMerge
 
 namespace OAI
 

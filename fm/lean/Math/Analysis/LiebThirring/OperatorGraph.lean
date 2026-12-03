@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.Main
+import Analysis.LiebThirring.Main
 
 namespace OAI
 

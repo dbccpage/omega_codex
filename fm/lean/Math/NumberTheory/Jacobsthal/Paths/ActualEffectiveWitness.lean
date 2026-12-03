@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.EffectiveSurvivors
+import NumberTheory.Jacobsthal.Estimates.EffectiveSurvivors
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMFrozenFormat
+import Hierarchy.ProtocolRAMFrozenFormat
 
 namespace OAI
 /-! # The rectangular aperture of a frozen native format -/

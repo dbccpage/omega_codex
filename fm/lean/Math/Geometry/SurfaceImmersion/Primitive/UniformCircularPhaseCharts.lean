@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.JetPhaseChartFromReal
-import geometry.surface_immersion.primitive.CircularPhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Atlas.JetPhaseChartFromReal
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseBoundaryCurve
 
 namespace OAI
 

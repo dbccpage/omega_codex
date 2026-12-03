@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.OneCoordinateConditional
-import analysis.irrational_rotation.analysis.FiniteKernelMixture
-import analysis.irrational_rotation.product.OneCoordinateDensity
+import Analysis.IrrationalRotation.Model.OneCoordinateConditional
+import Analysis.IrrationalRotation.Analysis.FiniteKernelMixture
+import Analysis.IrrationalRotation.Product.OneCoordinateDensity
 
 namespace OAI
 

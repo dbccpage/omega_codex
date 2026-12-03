@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.BasisLift
+import NumberTheory.ArithmeticGroups.Lattices.BasisLift
 
 /-! # Bounded Basis -/
 

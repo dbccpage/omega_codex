@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.SupportedClass
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteProjection
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.SupportedClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteProjection
 
 /-! # Absolute Class -/
 

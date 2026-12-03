@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorIncidentKeys
+import ThreeFlat.Diagonal.CompressorIncidentKeys
 import Mathlib.Data.ZMod.Defs
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTDyadicMeanSquare
+import NumberTheory.TwoPoint.ShortIntervals.MRTDyadicMeanSquare
 
 namespace OAI
 

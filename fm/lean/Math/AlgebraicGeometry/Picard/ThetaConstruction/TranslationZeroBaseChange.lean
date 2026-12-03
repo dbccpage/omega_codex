@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.theta_construction.ReferenceLineTranslation
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceZeroScheme
-import algebraic_geometry.picard.theta_construction.RelativeFiniteType
-import algebraic_geometry.picard.theta_construction.RelativeZeroGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceLineTranslation
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceZeroScheme
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiniteType
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Translation Zero Base Change -/
 

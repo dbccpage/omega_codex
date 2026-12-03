@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockNames
-import mathematical_physics.navier_stokes.forced_computation.programs.PhaseBalls
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowDerivativeFormula
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockNames
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PhaseBalls
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowDerivativeFormula
 
 namespace OAI
 

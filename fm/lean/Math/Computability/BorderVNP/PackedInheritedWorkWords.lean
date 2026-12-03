@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedBirthAdjust
-import computability.border_vnp.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedInheritedBirthAdjust
+import Computability.BorderVNP.PackedInheritedEndpointViews
 
 /-! # Arithmetic words for the permanent per-site private areas
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.BidegreeCompositionReindex
-import algebra.depth_five.LocalProductAverage
+import Algebra.DepthFive.BidegreeCompositionReindex
+import Algebra.DepthFive.LocalProductAverage
 
 namespace OAI
 

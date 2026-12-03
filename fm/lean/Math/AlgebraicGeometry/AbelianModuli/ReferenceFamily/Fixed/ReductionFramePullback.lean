@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.SquareComposition
-import algebraic_geometry.abelian_moduli.reference_family.pullback.SquareCongruence
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.KernelScalarPullback
-import algebraic_geometry.abelian_moduli.reference_family.ReducedOpenFrameConverse
-import algebraic_geometry.abelian_moduli.reference_family.ReducedFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.SquareComposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.SquareCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.KernelScalarPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedOpenFrameConverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedFrame
 
 /-! # Reduction Frame Pullback -/
 

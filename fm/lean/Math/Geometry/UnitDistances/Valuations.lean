@@ -1,4 +1,4 @@
-import geometry.unit_distances.Radicals
+import Geometry.UnitDistances.Radicals
 
 namespace OAI
 

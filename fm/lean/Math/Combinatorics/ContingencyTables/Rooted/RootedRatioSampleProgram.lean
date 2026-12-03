@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleFlatProgram
-import combinatorics.contingency_tables.rooted.RootedRatioSamples
+import Combinatorics.ContingencyTables.Rooted.RootedOracleFlatProgram
+import Combinatorics.ContingencyTables.Rooted.RootedRatioSamples
 
 namespace OAI
 

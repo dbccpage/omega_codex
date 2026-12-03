@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.ClosedCenterQuotient
-import algebraic_geometry.resolution.blowups.global_coefficient.FamilyCenterChart
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedCenterQuotient
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.FamilyCenterChart
 
 /-! # Coefficient Family Center -/
 

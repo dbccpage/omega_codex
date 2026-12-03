@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.FiniteMachine
-import combinatorics.k_median_recovery.machines.SliceFold
+import Combinatorics.KMedianRecovery.Machines.FiniteMachine
+import Combinatorics.KMedianRecovery.Machines.SliceFold
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.Factorization
-import algebraic_geometry.abelian_moduli.reference_family.QuasiProjectiveAmpleness
-import algebraic_geometry.abelian_scheme.torsion_quotient.FiniteEtaleLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.QuasiProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Factorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.QuasiProjectiveAmpleness
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FiniteEtaleLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.QuasiProjectivePresentation
 
 /-! # Compatible Level -/
 

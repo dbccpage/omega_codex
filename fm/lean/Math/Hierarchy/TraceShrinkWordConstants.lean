@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorOutputCaps
-import three_flat.diagonal.ShrinkRowScan
+import ThreeFlat.Diagonal.CompressorOutputCaps
+import ThreeFlat.Diagonal.ShrinkRowScan
 
 namespace OAI
 /-! # Fixed word bounds for the native shrinking tables -/

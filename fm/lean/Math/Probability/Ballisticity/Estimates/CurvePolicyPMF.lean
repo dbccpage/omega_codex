@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.CurvePolicy
-import probability.ballisticity.geometry.AlignedSlabs
-import probability.ballisticity.coupling.FreshPolicyIndependence
+import Probability.Ballisticity.Estimates.CurvePolicy
+import Probability.Ballisticity.Geometry.AlignedSlabs
+import Probability.Ballisticity.Coupling.FreshPolicyIndependence
 
 namespace OAI
 

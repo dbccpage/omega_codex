@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.GlobalDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.LineDescentUniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.GlobalDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.LineDescentUniqueness
 
 /-! # Descent Recovery -/
 

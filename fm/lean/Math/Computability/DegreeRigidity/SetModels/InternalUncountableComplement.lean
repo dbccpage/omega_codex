@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalCountableOrdinals
-import computability.degree_rigidity.set_models.InternalInverseGraph
-import computability.degree_rigidity.set_models.InternalOrdinalSubset
+import Computability.DegreeRigidity.SetModels.InternalCountableOrdinals
+import Computability.DegreeRigidity.SetModels.InternalInverseGraph
+import Computability.DegreeRigidity.SetModels.InternalOrdinalSubset
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.ProductOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberAssociativity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedProductLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.ProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedProductLaws
 
 /-! # Group Associativity -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketInputs
-import hierarchy.TaggedWirePacketRoleOrder
+import Hierarchy.TaggedWirePacketInputs
+import Hierarchy.TaggedWirePacketRoleOrder
 
 namespace OAI
 /-! # The emitted native operands of the actual elected strip installation -/

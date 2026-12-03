@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryGroupSources
-import combinatorics.edit_approximation.queries.QueryOnlineSources
+import Combinatorics.EditApproximation.Queries.QueryGroupSources
+import Combinatorics.EditApproximation.Queries.QueryOnlineSources
 
 namespace OAI
 

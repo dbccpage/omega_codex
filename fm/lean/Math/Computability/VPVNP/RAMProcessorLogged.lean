@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMPrivateLog
-import computability.vpvnp.RAMLocalRun
+import Computability.VPVNP.RAMPrivateLog
+import Computability.VPVNP.RAMLocalRun
 
 /-!
 # The logged interpreter computes the same metered local calls

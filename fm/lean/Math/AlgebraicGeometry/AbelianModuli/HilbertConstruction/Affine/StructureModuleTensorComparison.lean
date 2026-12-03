@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.ModuleTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.ModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.ModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.ModuleTensorComparison
 
 /-! # Structure Module Tensor Comparison -/
 

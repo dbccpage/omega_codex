@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapRealCount
-import number_theory.totient_asymptotic.DyadicLogGeometry
+import NumberTheory.TotientAsymptotic.BootstrapRealCount
+import NumberTheory.TotientAsymptotic.DyadicLogGeometry
 
 namespace OAI
 

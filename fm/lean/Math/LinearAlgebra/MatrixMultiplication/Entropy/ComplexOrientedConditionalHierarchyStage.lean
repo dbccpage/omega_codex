@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexConditionalHierarchyStage
-import linear_algebra.matrix_multiplication.separation.ComplexPrefixSeparationOrientations
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexConditionalHierarchyStage
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexPrefixSeparationOrientations
 
 namespace OAI
 

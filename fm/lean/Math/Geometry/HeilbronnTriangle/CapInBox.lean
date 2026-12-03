@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AuxiliaryCap
-import geometry.heilbronn_triangle.TranslateAverage
+import Geometry.HeilbronnTriangle.AuxiliaryCap
+import Geometry.HeilbronnTriangle.TranslateAverage
 
 namespace OAI
 

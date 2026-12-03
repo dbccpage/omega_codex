@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionRatioGeometry
+import MeasureTheory.Falconer.Geometry.ProjectionRatioGeometry
 
 namespace OAI
 

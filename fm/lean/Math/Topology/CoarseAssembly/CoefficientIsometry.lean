@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.ProjectionBlocks
-import topology.coarse_assembly.SpatialLocalization
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.ProjectionBlocks
+import Topology.CoarseAssembly.SpatialLocalization
 
 namespace OAI
 

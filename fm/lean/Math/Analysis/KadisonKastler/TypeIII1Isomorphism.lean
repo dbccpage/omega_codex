@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedModularCoreType
-import analysis.kadison_kastler.PublishedCoreIsomorphism
-import analysis.kadison_kastler.SemifiniteIsomorphism
+import Analysis.KadisonKastler.PublishedModularCoreType
+import Analysis.KadisonKastler.PublishedCoreIsomorphism
+import Analysis.KadisonKastler.SemifiniteIsomorphism
 
 namespace OAI
 

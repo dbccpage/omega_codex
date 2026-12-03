@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.HiddenFlow
+import Combinatorics.UniformKServer.HiddenFlow
 
 namespace OAI
 

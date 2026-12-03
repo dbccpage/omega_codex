@@ -1,6 +1,6 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.BoundaryCharts
-import geometry.relativity.cks.SurfaceVolume
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.BoundaryCharts
+import Geometry.Relativity.CKS.SurfaceVolume
 
 namespace OAI
 

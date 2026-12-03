@@ -1,6 +1,6 @@
-import hierarchy.TraceIterationPlacement
-import three_flat.diagonal.NavigationTerminalWindow
-import three_flat.diagonal.TraceTerminalEdges
+import Hierarchy.TraceIterationPlacement
+import ThreeFlat.Diagonal.NavigationTerminalWindow
+import ThreeFlat.Diagonal.TraceTerminalEdges
 
 namespace OAI
 /-! # The native terminal padding pass fits in the actual selector and archive banks -/

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiniteTemplates
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteTemplates
 
 namespace OAI
 

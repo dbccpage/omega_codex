@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszVinogradovJacobian
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovJacobian
 
 namespace OAI
 

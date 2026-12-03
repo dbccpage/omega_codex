@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.LocalizedOneCutPropagation
-import number_theory.pi_exponent.local_algebra.RetainedMinimalPrimeFamily
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedOneCutPropagation
+import NumberTheory.PiExponent.LocalAlgebra.RetainedMinimalPrimeFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingBulkCoefficient
-import number_theory.ostmann.arithmetic.MovingTemplateProducts
-import number_theory.ostmann.arithmetic.MovingBulkOriginalCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingBulkCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateProducts
+import NumberTheory.Ostmann.Arithmetic.MovingBulkOriginalCoefficient
 
 namespace OAI
 

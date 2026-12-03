@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nilpotent_charts.CompactGroups
-import geometry.nilpotent_charts.GlobalAxes
+import Geometry.NilpotentCharts.CompactGroups
+import Geometry.NilpotentCharts.GlobalAxes
 
 namespace OAI
 

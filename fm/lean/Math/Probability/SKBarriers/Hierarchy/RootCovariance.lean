@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarHierarchyAverageAlgebra
-import probability.sk_barriers.replicas.TripleRecursiveExpansion
+import Probability.SKBarriers.Scalar.ScalarHierarchyAverageAlgebra
+import Probability.SKBarriers.Replicas.TripleRecursiveExpansion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTTypicalSieveScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalSieveScale
 import Mathlib.Analysis.PSeries
 
 namespace OAI

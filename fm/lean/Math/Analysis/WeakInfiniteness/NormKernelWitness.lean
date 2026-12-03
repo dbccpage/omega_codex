@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.DiagonalRegular
-import analysis.weak_infiniteness.ReducedOperators
-import analysis.weak_infiniteness.TensorIdealFunctional
+import Analysis.WeakInfiniteness.DiagonalRegular
+import Analysis.WeakInfiniteness.ReducedOperators
+import Analysis.WeakInfiniteness.TensorIdealFunctional
 
 namespace OAI
 

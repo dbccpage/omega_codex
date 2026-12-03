@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstMixedAllowance
-import number_theory.dirichlet_l.moments.FirstExceptionalPrefactorActual
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedFamily
+import NumberTheory.DirichletL.Moments.FirstMixedAllowance
+import NumberTheory.DirichletL.Moments.FirstExceptionalPrefactorActual
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedFamily
 
 namespace OAI
 

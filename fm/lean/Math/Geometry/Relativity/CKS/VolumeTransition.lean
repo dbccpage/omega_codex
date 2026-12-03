@@ -1,5 +1,5 @@
-import geometry.relativity.cks.LocalConstraints
-import geometry.relativity.cks.VolumeAlgebra
+import Geometry.Relativity.CKS.LocalConstraints
+import Geometry.Relativity.CKS.VolumeAlgebra
 
 namespace OAI
 

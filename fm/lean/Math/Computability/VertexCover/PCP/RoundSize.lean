@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetGraphBounds
-import computability.vertex_cover.pcp.AmplificationRound
+import Computability.VertexCover.PCP.AlphabetGraphBounds
+import Computability.VertexCover.PCP.AmplificationRound
 
 namespace OAI
 

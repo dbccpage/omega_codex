@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalCompressedNameForcing
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalCompressedNameForcing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.GHPBounds
+import Probability.FKMaps.GHPBounds
 
 namespace OAI
 

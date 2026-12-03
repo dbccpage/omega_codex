@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialPerpBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialPerpBounds
 
 namespace OAI
 

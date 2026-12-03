@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenRoom
-import computability.border_vnp.FiniteEvaluatorCubeOpenControls
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenRoom
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenControls
 
 /-! # Complete signed precondition of the four-program cube suffix -/
 

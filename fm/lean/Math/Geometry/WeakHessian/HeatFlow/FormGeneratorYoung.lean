@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.Domain
-import geometry.weak_hessian.heat_flow.FormGenerator
+import Geometry.WeakHessian.LocalBounds.Domain
+import Geometry.WeakHessian.HeatFlow.FormGenerator
 
 namespace OAI
 

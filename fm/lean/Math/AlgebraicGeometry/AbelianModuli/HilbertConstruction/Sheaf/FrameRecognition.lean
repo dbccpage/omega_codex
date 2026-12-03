@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleFrameComparisons
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConstructedCompatibleFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleFrameComparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstructedCompatibleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenMapGluing
 
 /-! # Frame Recognition -/
 

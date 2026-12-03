@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.SplitAction
+import Analysis.BiholderTransport.Coordinates.SplitAction
 
 namespace OAI
 

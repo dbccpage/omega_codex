@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMOccurrenceHeader
 
 namespace OAI
 /-! # Stock-bank destination of a physical strip occurrence -/

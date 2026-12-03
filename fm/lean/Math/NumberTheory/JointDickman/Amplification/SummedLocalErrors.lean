@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.ResidueBoxEnergy
-import number_theory.joint_dickman.amplification.IntegratedSampledError
+import NumberTheory.JointDickman.Counting.ResidueBoxEnergy
+import NumberTheory.JointDickman.Amplification.IntegratedSampledError
 
 namespace OAI
 

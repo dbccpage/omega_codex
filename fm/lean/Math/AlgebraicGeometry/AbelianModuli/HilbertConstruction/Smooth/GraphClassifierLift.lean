@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ClassifierFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ParameterPointProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.EmbeddedGraphClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ClassifierFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ParameterPointProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.EmbeddedGraphClassification
 
 /-! # Graph Classifier Lift -/
 

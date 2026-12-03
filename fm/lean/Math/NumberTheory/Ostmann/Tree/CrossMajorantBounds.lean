@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.TwoPairModeBounds
-import number_theory.ostmann.tree.TwoPairRatioEnergy
+import NumberTheory.Ostmann.Tree.TwoPairModeBounds
+import NumberTheory.Ostmann.Tree.TwoPairRatioEnergy
 
 namespace OAI
 

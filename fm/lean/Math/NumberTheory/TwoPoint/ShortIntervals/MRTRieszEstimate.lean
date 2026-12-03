@@ -1,7 +1,7 @@
-import number_theory.two_point.short_intervals.MRTRieszBoundary
-import number_theory.two_point.short_intervals.MRTRieszContour
-import number_theory.two_point.short_intervals.MRTRieszTails
-import number_theory.two_point.short_intervals.MRTSparseAbscissa
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszBoundary
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszContour
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszTails
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseAbscissa
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.CoincidenceExtension
-import algebraic_geometry.intersection_theory.projection_formula.projection.CoordinateExtension
-import algebraic_geometry.intersection_theory.projection_formula.CoincidenceClosedPointTest
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoincidenceExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.CoordinateExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoincidenceClosedPointTest
 
 /-! # Coincidence Base Locus -/
 

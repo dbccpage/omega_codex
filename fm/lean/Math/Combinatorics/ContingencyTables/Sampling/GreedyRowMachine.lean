@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.GreedyCellMachine
-import combinatorics.matching_count.machines.TreeFold
+import Combinatorics.ContingencyTables.Sampling.GreedyCellMachine
+import Combinatorics.MatchingCount.Machines.TreeFold
 
 namespace OAI
 

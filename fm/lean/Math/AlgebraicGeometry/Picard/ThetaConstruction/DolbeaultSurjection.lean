@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DolbeaultInjection
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomogeneousCovector
+import AlgebraicGeometry.Picard.ThetaConstruction.DolbeaultInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomogeneousCovector
 
 /-! # Dolbeault Surjection -/
 

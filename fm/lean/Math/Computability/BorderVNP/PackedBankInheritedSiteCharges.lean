@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankInheritedTieCount
-import computability.border_vnp.PackedInheritedPieces
-import computability.border_vnp.CellDirectoryRetained
+import Computability.BorderVNP.PackedBankInheritedTieCount
+import Computability.BorderVNP.PackedInheritedPieces
+import Computability.BorderVNP.CellDirectoryRetained
 
 /-! # Charges of the actual retained site program
 

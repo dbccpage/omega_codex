@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.SafeSwitch
-import combinatorics.matching_count.sampling.Underlying
+import Combinatorics.MatchingCount.Graphs.SafeSwitch
+import Combinatorics.MatchingCount.Sampling.Underlying
 
 namespace OAI
 

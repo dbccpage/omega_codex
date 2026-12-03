@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.SetTheory.Cardinal.ToNat
 import Mathlib.Tactic
-import number_theory.siegel_zeros.hilbert.PrimeHilbertDimension
+import NumberTheory.SiegelZeros.Hilbert.PrimeHilbertDimension
 
 namespace OAI
 

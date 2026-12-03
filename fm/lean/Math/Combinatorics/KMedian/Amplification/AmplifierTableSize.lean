@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.AmplifierProgram
-import combinatorics.k_median.machines.TableCounts
+import Combinatorics.KMedian.Amplification.AmplifierProgram
+import Combinatorics.KMedian.Machines.TableCounts
 
 namespace OAI
 

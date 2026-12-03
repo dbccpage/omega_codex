@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialMovingTemplateProduct
-import number_theory.ostmann.arithmetic.MovingAmplitudeLiveCost
-import number_theory.ostmann.arithmetic.MovingOriginalLeafMultiplier
+import NumberTheory.Ostmann.Construction.InitialMovingTemplateProduct
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeLiveCost
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalLeafMultiplier
 
 namespace OAI
 

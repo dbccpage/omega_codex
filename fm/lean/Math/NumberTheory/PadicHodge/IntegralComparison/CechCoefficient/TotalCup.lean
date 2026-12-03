@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Cup
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.TotalCoordinates
-import number_theory.padic_hodge.integral_comparison.TotalBiadditiveExt
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalCup
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Cup
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.TotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TotalBiadditiveExt
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalCup
 
 /-! # Total Cup -/
 

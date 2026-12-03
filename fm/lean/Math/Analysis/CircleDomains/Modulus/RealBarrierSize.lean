@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.UngatedBarrier
-import analysis.circle_domains.selection.RealCoordinateFamily
-import analysis.circle_domains.modulus.BandBudgetNorm
+import Analysis.CircleDomains.Modulus.UngatedBarrier
+import Analysis.CircleDomains.Selection.RealCoordinateFamily
+import Analysis.CircleDomains.Modulus.BandBudgetNorm
 
 namespace OAI
 

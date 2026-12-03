@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SquarefreeSplitCount
-import combinatorics.progressions.geometry.RealSquarefreeCoordinates
+import Combinatorics.Progressions.Estimates.SquarefreeSplitCount
+import Combinatorics.Progressions.Geometry.RealSquarefreeCoordinates
 
 namespace OAI
 

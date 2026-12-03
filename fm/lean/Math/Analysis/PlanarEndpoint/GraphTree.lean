@@ -1,9 +1,9 @@
-import analysis.planar_endpoint.DyadicGraph
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphEnergy
-import analysis.planar_endpoint.GraphLocalization
-import analysis.planar_endpoint.TimeSeparation
-import analysis.planar_endpoint.TimeTree
+import Analysis.PlanarEndpoint.DyadicGraph
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphEnergy
+import Analysis.PlanarEndpoint.GraphLocalization
+import Analysis.PlanarEndpoint.TimeSeparation
+import Analysis.PlanarEndpoint.TimeTree
 
 namespace OAI
 

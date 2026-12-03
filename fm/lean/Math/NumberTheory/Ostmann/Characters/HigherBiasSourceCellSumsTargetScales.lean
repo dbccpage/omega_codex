@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HigherBiasSourceCellSumsTargets
+import NumberTheory.Ostmann.Characters.HigherBiasSourceCellSumsTargets
 
 namespace OAI
 

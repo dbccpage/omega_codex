@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.LocalGlobalFunctions
-import algebraic_geometry.hilbert_scheme.presentations.MapStalkDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsMapRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.LocalGlobalFunctions
+import AlgebraicGeometry.HilbertScheme.Presentations.MapStalkDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsMapRigidity
 
 /-! # Global Functions -/
 

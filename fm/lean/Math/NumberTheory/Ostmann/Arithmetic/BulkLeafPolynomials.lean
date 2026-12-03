@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkSlotPolynomials
-import number_theory.ostmann.arithmetic.MovingUnitSampleBound
-import number_theory.ostmann.arithmetic.MovingLogLeaves
+import NumberTheory.Ostmann.Arithmetic.BulkSlotPolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingUnitSampleBound
+import NumberTheory.Ostmann.Arithmetic.MovingLogLeaves
 
 namespace OAI
 

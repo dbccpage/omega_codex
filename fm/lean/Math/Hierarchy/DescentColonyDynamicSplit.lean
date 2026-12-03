@@ -1,4 +1,4 @@
-import hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentColonySplitRAM
 
 namespace OAI
 /-! # Reading the actual rectangular neighbor directory in the colony split pass -/

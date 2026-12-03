@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkProcedure
-import computability.vpvnp.ShrinkStateHistory
-import computability.vpvnp.CompressionProcedureHistory
+import Computability.VPVNP.ShrinkProcedure
+import Computability.VPVNP.ShrinkStateHistory
+import Computability.VPVNP.CompressionProcedureHistory
 
 /-!
 # Local record bounds for a scheduled shrinking procedure

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.PoissonLaplace
+import Probability.Perceptron.Cascade.PoissonLaplace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ConditionalFrostman
-import measure_theory.falconer.fourier.FourierLebesgue
+import MeasureTheory.Falconer.Measures.ConditionalFrostman
+import MeasureTheory.Falconer.Fourier.FourierLebesgue
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

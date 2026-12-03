@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.VerifiedTreeCompletion
-import computability.quantum_factoring.QueueCoverage
+import Computability.QuantumFactoring.VerifiedTreeCompletion
+import Computability.QuantumFactoring.QueueCoverage
 
 namespace OAI
 

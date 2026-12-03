@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.SecondVertex
+import Algebra.Finitistic.Rectification.SecondVertex
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.TriangleCoordinates
-import geometry.hyperbolic_groups.FinitePolygonModel
-import geometry.hyperbolic_groups.FinitePolygonVoltage
+import Geometry.HyperbolicGroups.TriangleCoordinates
+import Geometry.HyperbolicGroups.FinitePolygonModel
+import Geometry.HyperbolicGroups.FinitePolygonVoltage
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.optimization.SimplexProjection
-import combinatorics.k_median.binary.BinaryListContext
-import combinatorics.k_median.binary.BinaryRationalFold
-import combinatorics.k_median.optimization.LPListFacts
+import Combinatorics.KMedian.Optimization.SimplexProjection
+import Combinatorics.KMedian.Binary.BinaryListContext
+import Combinatorics.KMedian.Binary.BinaryRationalFold
+import Combinatorics.KMedian.Optimization.LPListFacts
 
 namespace OAI
 

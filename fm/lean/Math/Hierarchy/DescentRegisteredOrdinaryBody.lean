@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredReturnPorts
-import hierarchy.DescentRegisteredPrimitiveDevice
-import hierarchy.DescentOrdinaryBarePlan
-import hierarchy.DescentIssuedOrdinaryResult
+import Hierarchy.DescentRegisteredReturnPorts
+import Hierarchy.DescentRegisteredPrimitiveDevice
+import Hierarchy.DescentOrdinaryBarePlan
+import Hierarchy.DescentIssuedOrdinaryResult
 
 namespace OAI
 /-! # The six parts of the ordinary successor on its registered public layout -/

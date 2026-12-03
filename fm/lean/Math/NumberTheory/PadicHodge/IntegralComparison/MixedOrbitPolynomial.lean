@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.MixedOrbitNewton
+import NumberTheory.PadicHodge.IntegralComparison.MixedOrbitNewton
 import Mathlib.RingTheory.Polynomial.Pochhammer
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Algebra.Polynomial.Eval.Degree

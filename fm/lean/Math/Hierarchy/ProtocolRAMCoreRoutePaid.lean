@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreRouteImage
-import hierarchy.ProtocolRAMBoughtCataloguePricedFrame
+import Hierarchy.ProtocolRAMCoreRouteImage
+import Hierarchy.ProtocolRAMBoughtCataloguePricedFrame
 
 namespace OAI
 /-! # The genuine four settlement hop sources across the paid calendar -/

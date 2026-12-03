@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.UnitBinaryProgram
-import mathematical_physics.continuum_coulomb.one_particle.TransformedGaussList
+import MathematicalPhysics.ContinuumCoulomb.Programs.UnitBinaryProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.TransformedGaussList
 
 namespace OAI
 

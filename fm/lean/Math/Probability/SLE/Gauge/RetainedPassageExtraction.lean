@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonPassageMass
-import probability.sle.gauge.ConformalCompactSausage
+import Probability.SLE.Gauge.RibbonPassageMass
+import Probability.SLE.Gauge.ConformalCompactSausage
 
 namespace OAI
 

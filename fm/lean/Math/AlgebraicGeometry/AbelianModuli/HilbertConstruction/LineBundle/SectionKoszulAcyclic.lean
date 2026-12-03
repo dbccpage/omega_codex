@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.ComplexLocalExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.ComplexLocalExactness
 
 /-! # Section Koszul Acyclic -/
 

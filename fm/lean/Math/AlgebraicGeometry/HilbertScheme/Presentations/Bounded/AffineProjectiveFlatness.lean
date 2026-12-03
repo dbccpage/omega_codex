@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded.HomogeneousFlatLocus
-import algebraic_geometry.hilbert_scheme.presentations.affine.DegreeFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.HomogeneousFlatLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.DegreeFlatness
 
 /-! # Affine Projective Flatness -/
 

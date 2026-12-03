@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarResolventModulus
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatBoxCoordinates
-import mathematical_physics.continuum_coulomb.one_particle.HeatSampleError
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarResolventModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatBoxCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HeatSampleError
 
 namespace OAI
 

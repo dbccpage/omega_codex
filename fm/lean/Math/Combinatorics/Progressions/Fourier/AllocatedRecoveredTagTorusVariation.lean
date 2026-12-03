@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.IntegerPolynomialTorusPeriod
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Fourier.IntegerPolynomialTorusPeriod
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
 
 namespace OAI
 

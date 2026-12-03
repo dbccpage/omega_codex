@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverRootPrice
-import hierarchy.TraceReceiverVisitTariff
+import Hierarchy.TraceReceiverRootPrice
+import Hierarchy.TraceReceiverVisitTariff
 
 namespace OAI
 /-! # Joint native bill specialized to the actual physical stage clock -/

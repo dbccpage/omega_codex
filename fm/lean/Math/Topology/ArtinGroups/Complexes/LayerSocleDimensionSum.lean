@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.Sum
-import topology.artin_groups.complexes.MinimalModelEquivalence
-import topology.artin_groups.complexes.SumTestEquiv
+import Topology.ArtinGroups.Complexes.Sum
+import Topology.ArtinGroups.Complexes.MinimalModelEquivalence
+import Topology.ArtinGroups.Complexes.SumTestEquiv
 
 namespace OAI
 

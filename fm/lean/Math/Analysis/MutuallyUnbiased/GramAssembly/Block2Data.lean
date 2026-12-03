@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.certificate.IntegerMerge
-import analysis.mutually_unbiased.gram_assembly.Coordinates
-import analysis.mutually_unbiased.gram_data.Block2
+import Analysis.MutuallyUnbiased.Certificate.IntegerMerge
+import Analysis.MutuallyUnbiased.GramAssembly.Coordinates
+import Analysis.MutuallyUnbiased.GramData.Block2
 
 namespace OAI
 

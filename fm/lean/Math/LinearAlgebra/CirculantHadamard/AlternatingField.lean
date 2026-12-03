@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.AlternatingProducts
-import linear_algebra.circulant_hadamard.AlternatingNorm
+import LinearAlgebra.CirculantHadamard.AlternatingProducts
+import LinearAlgebra.CirculantHadamard.AlternatingNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.MultilevelRadialPruning
-import measure_theory.falconer.angular.MultiscaleCapMass
-import measure_theory.falconer.measures.PairCorePruning
+import MeasureTheory.Falconer.Radial.MultilevelRadialPruning
+import MeasureTheory.Falconer.Angular.MultiscaleCapMass
+import MeasureTheory.Falconer.Measures.PairCorePruning
 
 namespace OAI
 

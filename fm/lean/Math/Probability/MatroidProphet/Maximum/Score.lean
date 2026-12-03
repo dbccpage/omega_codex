@@ -1,4 +1,4 @@
-import probability.matroid_prophet.BranchMix
+import Probability.MatroidProphet.BranchMix
 
 namespace OAI
 

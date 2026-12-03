@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialAngularScalar
-import mathematical_physics.defocusing_nls.profile.RadialSpectralCoercivity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularScalar
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralCoercivity
 
 namespace OAI
 

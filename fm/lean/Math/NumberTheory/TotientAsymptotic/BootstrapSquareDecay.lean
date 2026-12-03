@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.BootstrapNormalityDecay
+import NumberTheory.TotientAsymptotic.BootstrapNormalityDecay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchShape
+import Hierarchy.DescentPackedMatchShape
 
 namespace OAI
 /-! # Public bit widths of the match, topology, profile and birth fields -/

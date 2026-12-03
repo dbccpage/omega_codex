@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackModuleSections
-import arithmetic_geometry.ordinary_locus.openness.ModuleSections
-import arithmetic_geometry.ordinary_locus.openness.LineBundleProperTriviality
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackModuleSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleProperTriviality
 
 /-! # Lifted Trivializing Section -/
 

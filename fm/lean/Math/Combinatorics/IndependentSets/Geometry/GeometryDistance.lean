@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.IntegerEdgeTest
-import combinatorics.independent_sets.geometry.GeometryInitialize
-import combinatorics.independent_sets.machines.ExprDrop
+import Combinatorics.IndependentSets.Reduction.IntegerEdgeTest
+import Combinatorics.IndependentSets.Geometry.GeometryInitialize
+import Combinatorics.IndependentSets.Machines.ExprDrop
 
 namespace OAI
 

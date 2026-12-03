@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationSelected
-import number_theory.ostmann.arithmetic.HistorySignedResiduesPrecision
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorCRTBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationSelected
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesPrecision
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorCRTBasic
 
 namespace OAI
 

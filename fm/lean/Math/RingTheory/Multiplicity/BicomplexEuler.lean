@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorCechEuler
+import RingTheory.Multiplicity.TensorCechEuler
 
 namespace OAI
 

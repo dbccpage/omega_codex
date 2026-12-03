@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionEvaluation
-import number_theory.padic_hodge.integral_comparison.koszul.OrientedTopCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.OrientedTopCohomology
 
 /-! # Section Equation Quotient -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.coercivity.GridClosedLabels
-import probability.lattice_surface.coercivity.HoleGeometry
+import Probability.LatticeSurface.Coercivity.GridClosedLabels
+import Probability.LatticeSurface.Coercivity.HoleGeometry
 
 namespace OAI
 

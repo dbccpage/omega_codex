@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Primitive
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Primitive
 
 /-! # Constants -/
 

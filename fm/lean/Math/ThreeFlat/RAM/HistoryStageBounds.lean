@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageBody
-import three_flat.ram.HistoryStageChecked
+import ThreeFlat.RAM.HistoryStageBody
+import ThreeFlat.RAM.HistoryStageChecked
 
 namespace OAI
 /-! # The physical addresses visited while emitting the six stage banks -/

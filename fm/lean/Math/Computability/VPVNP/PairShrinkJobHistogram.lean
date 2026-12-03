@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationShrinkRowHistogram
-import computability.vpvnp.PairShrinkResidentMemory
-import computability.vpvnp.PairShrinkVertexImage
+import Computability.VPVNP.PairSimulationShrinkRowHistogram
+import Computability.VPVNP.PairShrinkResidentMemory
+import Computability.VPVNP.PairShrinkVertexImage
 
 /-!
 # Histogram effect of a scheduled shrinking job

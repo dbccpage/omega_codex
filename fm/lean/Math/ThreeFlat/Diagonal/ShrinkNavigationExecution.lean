@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationPass
-import three_flat.ram.AdmissionPost
-import three_flat.ram.HeaderScanState
+import ThreeFlat.Diagonal.NavigationPass
+import ThreeFlat.RAM.AdmissionPost
+import ThreeFlat.RAM.HeaderScanState
 
 namespace OAI
 /-! # Computing the installed shrinking-stage memory transform and its exact cost -/

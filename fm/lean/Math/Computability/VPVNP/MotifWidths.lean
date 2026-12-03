@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifGrid
+import Computability.VPVNP.MotifGrid
 import Mathlib.Data.Nat.Log
 
 /-!

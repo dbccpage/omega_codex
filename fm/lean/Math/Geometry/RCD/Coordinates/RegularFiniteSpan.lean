@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.WeakLaplacianOperator
-import geometry.rcd.coordinates.RegularBochnerMeasure
-import geometry.rcd.coordinates.RegularDirichletCore
-import geometry.rcd.sobolev.CompactMixedEnergy
-import geometry.rcd.sobolev.FiniteEnergyRepresentatives
+import Geometry.RCD.Sobolev.WeakLaplacianOperator
+import Geometry.RCD.Coordinates.RegularBochnerMeasure
+import Geometry.RCD.Coordinates.RegularDirichletCore
+import Geometry.RCD.Sobolev.CompactMixedEnergy
+import Geometry.RCD.Sobolev.FiniteEnergyRepresentatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBucketMasks
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.TraceBucketMasks
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # A fixed word program for the trace receiver's displacement masks -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_gram.Mobius
+import NumberTheory.CubicGram.Mobius
 import Mathlib.RingTheory.MvPowerSeries.Inverse
 
 namespace OAI

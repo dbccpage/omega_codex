@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.SlabIteration
+import Geometry.Perimeter.Regularity.SlabIteration
 
 namespace OAI
 

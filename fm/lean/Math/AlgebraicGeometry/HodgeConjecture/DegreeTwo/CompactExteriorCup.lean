@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupNaturality
-import algebraic_topology.duality.poincare.CompactSupportColimit
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupNaturality
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
 
 /-! # Compact Exterior Cup -/
 

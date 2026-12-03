@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DivisorGraphSupport
+import NumberTheory.JointDickman.Arithmetic.DivisorGraphSupport
 
 namespace OAI
 

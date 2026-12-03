@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.SourcePencilScales
-import combinatorics.sharp_ramsey.geometry.SourceRadialActivation
+import Combinatorics.SharpRamsey.Parameters.SourcePencilScales
+import Combinatorics.SharpRamsey.Geometry.SourceRadialActivation
 
 namespace OAI
 

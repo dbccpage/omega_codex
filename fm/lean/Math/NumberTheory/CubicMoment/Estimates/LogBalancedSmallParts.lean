@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.BalancedSmallPartTransfer
-import number_theory.cubic_moment.estimates.LogSmallPartTransfer
+import NumberTheory.CubicMoment.Estimates.BalancedSmallPartTransfer
+import NumberTheory.CubicMoment.Estimates.LogSmallPartTransfer
 
 namespace OAI
 

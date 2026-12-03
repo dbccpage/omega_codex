@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCubeHost
-import computability.border_vnp.FiniteDiagonalCubeTerms
+import Computability.BorderVNP.FiniteDiagonalCubeHost
+import Computability.BorderVNP.FiniteDiagonalCubeTerms
 
 /-! # Scalar weight of a genuine assigned field packet plan
 

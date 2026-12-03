@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeIntervalSums
-import number_theory.joint_dickman.amplification.LogProductBounds
+import NumberTheory.JointDickman.Arithmetic.PrimeIntervalSums
+import NumberTheory.JointDickman.Amplification.LogProductBounds
 
 namespace OAI
 

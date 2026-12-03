@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntrinsicOpenCell
-import representation_theory.theta.adelic.RealDiagonalCharacter
+import RepresentationTheory.Theta.Adelic.IntrinsicOpenCell
+import RepresentationTheory.Theta.Adelic.RealDiagonalCharacter
 
 /-! # Real Skew Diagonal -/
 

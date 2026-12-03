@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISABroadcastProof
-import computability.border_vnp.RoutingISAPaddingSchedule
-import computability.border_vnp.RoutingISARelayModel
-import computability.border_vnp.RoutingTicks
+import Computability.BorderVNP.RoutingISABroadcastProof
+import Computability.BorderVNP.RoutingISAPaddingSchedule
+import Computability.BorderVNP.RoutingISARelayModel
+import Computability.BorderVNP.RoutingTicks
 
 /-! # Tick allowance for the actual public routing passes
 

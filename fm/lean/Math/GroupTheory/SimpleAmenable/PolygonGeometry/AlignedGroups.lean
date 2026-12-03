@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.TranslatedDisjoint
+import GroupTheory.SimpleAmenable.CentralCovers.TranslatedDisjoint
 
 namespace OAI
 

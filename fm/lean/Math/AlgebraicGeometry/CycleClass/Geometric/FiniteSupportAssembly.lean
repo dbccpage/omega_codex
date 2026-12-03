@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.CompactSupportAssembly
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportAssembly
 import Mathlib.Topology.Compactness.Compact
 
 /-! # Finite Support Assembly -/

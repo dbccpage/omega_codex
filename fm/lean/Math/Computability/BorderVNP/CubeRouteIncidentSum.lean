@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteWrittenRecords
-import computability.border_vnp.TransmissionLegCapacity
+import Computability.BorderVNP.CubeRouteWrittenRecords
+import Computability.BorderVNP.TransmissionLegCapacity
 
 /-! # The exterior width charged to one native team by the compact routing table -/
 

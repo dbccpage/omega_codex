@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
-import algebraic_geometry.intersection_theory.projection_formula.generic.RankEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.RankEuler
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Surface Prime Euler -/

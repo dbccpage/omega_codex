@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.reduction.DeletionHistory
+import Combinatorics.KMedian.Reduction.DeletionHistory
 
 namespace OAI
 

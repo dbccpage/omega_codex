@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ComplexFiniteMeans
+import Combinatorics.Progressions.Estimates.ComplexFiniteMeans
 
 namespace OAI
 

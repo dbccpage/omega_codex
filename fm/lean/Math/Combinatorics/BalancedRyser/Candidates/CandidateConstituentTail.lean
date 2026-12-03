@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateConstituentMoments
-import combinatorics.balanced_ryser.candidates.CandidateConstituentTargets
-import combinatorics.balanced_ryser.probability.ProbabilityPerturbation
+import Combinatorics.BalancedRyser.Candidates.CandidateConstituentMoments
+import Combinatorics.BalancedRyser.Candidates.CandidateConstituentTargets
+import Combinatorics.BalancedRyser.Probability.ProbabilityPerturbation
 
 namespace OAI
 

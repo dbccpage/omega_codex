@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GaussianDerivativeFactors
+import NumberTheory.CubicMoment.Estimates.GaussianDerivativeFactors
 
 namespace OAI
 

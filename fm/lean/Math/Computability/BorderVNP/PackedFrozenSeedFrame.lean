@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSeedInitial
-import computability.border_vnp.PackedInheritedWorkBottomPrepSeed
+import Computability.BorderVNP.PackedFrozenSeedInitial
+import Computability.BorderVNP.PackedInheritedWorkBottomPrepSeed
 
 /-! # Readback of the augmented initial public frame on the private grouped grid -/
 

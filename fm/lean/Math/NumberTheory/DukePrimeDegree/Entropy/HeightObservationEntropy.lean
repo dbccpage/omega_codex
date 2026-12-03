@@ -1,4 +1,4 @@
-import number_theory.prime_packets.FutureConditionalEntropy
+import NumberTheory.PrimePackets.FutureConditionalEntropy
 
 namespace OAI
 

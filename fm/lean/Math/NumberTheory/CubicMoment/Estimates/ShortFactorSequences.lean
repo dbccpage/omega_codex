@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TruncatedLargeValues
+import NumberTheory.CubicMoment.Estimates.TruncatedLargeValues
 
 namespace OAI
 

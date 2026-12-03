@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic.Basic
+import Algebra.Finitistic.Basic
 
 namespace OAI
 

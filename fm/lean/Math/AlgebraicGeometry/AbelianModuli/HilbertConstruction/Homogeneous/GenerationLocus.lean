@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GenerationAffinePointCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.LiftedGenerationConditions
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GenerationAffinePointCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LiftedGenerationConditions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientClassification
 
 /-! # Generation Locus -/
 

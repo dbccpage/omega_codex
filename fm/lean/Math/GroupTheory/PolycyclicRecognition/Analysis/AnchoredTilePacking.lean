@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SequenceTilePacking
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceTilePacking
 
 namespace OAI
 

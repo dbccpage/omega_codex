@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedPoisson
-import geometry.prescribed_potential.GlobalHessian
-import geometry.prescribed_potential.LiteralWeakHessian
-import geometry.prescribed_ricci.TameApproximation
-import geometry.prescribed_ricci.FiniteCofactor
+import Geometry.PrescribedPotential.BoundedPoisson
+import Geometry.PrescribedPotential.GlobalHessian
+import Geometry.PrescribedPotential.LiteralWeakHessian
+import Geometry.PrescribedRicci.TameApproximation
+import Geometry.PrescribedRicci.FiniteCofactor
 
 namespace OAI
 

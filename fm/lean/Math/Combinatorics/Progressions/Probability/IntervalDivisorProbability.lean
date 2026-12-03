@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PositiveNormalizationError
+import Combinatorics.Progressions.Estimates.PositiveNormalizationError
 
 namespace OAI
 

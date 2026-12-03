@@ -1,10 +1,10 @@
 import Mathlib.Util.AssertNoSorry
-import hierarchy.DescentPreviousOperandLayout
-import hierarchy.DescentOrdinaryRoleRetile
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentOrdinaryRoleRetile
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! The seven previous operand fields share one native width conversion dictionary.

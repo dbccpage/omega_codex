@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RotatedLaws
+import MeasureTheory.Falconer.Estimates.RotatedLaws
 
 namespace OAI
 

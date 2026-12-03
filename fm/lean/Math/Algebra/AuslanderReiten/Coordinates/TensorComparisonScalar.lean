@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.triangular.TriangularComparison
-import algebra.auslander_reiten.hom_complex.FullHomHomotopyMaps
-import algebra.auslander_reiten.homology.TriangleConnectingProduct
-import algebra.auslander_reiten.coordinates.TwoTwistLinear
+import Algebra.AuslanderReiten.Triangular.TriangularComparison
+import Algebra.AuslanderReiten.HomComplex.FullHomHomotopyMaps
+import Algebra.AuslanderReiten.Homology.TriangleConnectingProduct
+import Algebra.AuslanderReiten.Coordinates.TwoTwistLinear
 
 namespace OAI
 

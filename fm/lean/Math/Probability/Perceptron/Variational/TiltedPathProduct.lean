@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.ProductMarkLaw
-import probability.perceptron.variational.TiltedVisitKernel
+import Probability.Perceptron.Variational.ProductMarkLaw
+import Probability.Perceptron.Variational.TiltedVisitKernel
 
 namespace OAI
 

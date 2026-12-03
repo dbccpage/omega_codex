@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.SimultaneousSelection
+import NumberTheory.EgyptianFractions.SimultaneousSelection
 
 namespace OAI
 noncomputable section

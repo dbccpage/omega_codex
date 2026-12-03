@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.Loading
-import mathematical_physics.navier_stokes.balanced_transport.Material
+import MathematicalPhysics.NavierStokes.BalancedTransport.Loading
+import MathematicalPhysics.NavierStokes.BalancedTransport.Material
 
 namespace OAI
 

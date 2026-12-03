@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.BettiSheafCompatibility
-import algebraic_geometry.divisor_class.chern.LogCech
+import AlgebraicGeometry.DivisorClass.Chern.Cech.BettiSheafCompatibility
+import AlgebraicGeometry.DivisorClass.Chern.LogCech
 
 /-! # Log Integral Sheaf -/
 

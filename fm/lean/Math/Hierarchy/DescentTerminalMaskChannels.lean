@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalScanReads
-import hierarchy.DescentTerminalWholeRows
-import hierarchy.DescentTerminalMaskedRAM
+import Hierarchy.DescentTerminalScanReads
+import Hierarchy.DescentTerminalWholeRows
+import Hierarchy.DescentTerminalMaskedRAM
 
 namespace OAI
 /-! # Original emitted SIMD words and their group digits at the masked terminal shelf -/

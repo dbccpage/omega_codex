@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialPartitionRemainder
-import analysis.kadison_kastler.FiniteProjectionAveraging
+import Analysis.KadisonKastler.TracialPartitionRemainder
+import Analysis.KadisonKastler.FiniteProjectionAveraging
 
 namespace OAI
 

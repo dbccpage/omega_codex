@@ -1,5 +1,5 @@
-import analysis.mahler.RegularPartition
-import analysis.mahler.ChartStokes
+import Analysis.Mahler.RegularPartition
+import Analysis.Mahler.ChartStokes
 
 namespace OAI
 

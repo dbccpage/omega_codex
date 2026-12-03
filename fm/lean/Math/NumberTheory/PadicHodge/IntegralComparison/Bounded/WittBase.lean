@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Site
-import number_theory.padic_hodge.integral_comparison.truncated.WittZero
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Site
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.WittZero
 
 /-! # Witt Base -/
 

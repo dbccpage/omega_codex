@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.ProductMarkLaw
-import probability.perceptron.variational.MarkedBlockParameter
-import probability.perceptron.variational.MarkTiltKernel
+import Probability.Perceptron.Variational.ProductMarkLaw
+import Probability.Perceptron.Variational.MarkedBlockParameter
+import Probability.Perceptron.Variational.MarkTiltKernel
 
 namespace OAI
 

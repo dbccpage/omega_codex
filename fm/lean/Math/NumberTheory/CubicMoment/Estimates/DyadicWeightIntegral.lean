@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeightAveraging
+import NumberTheory.CubicMoment.Estimates.HeightAveraging
 
 namespace OAI
 

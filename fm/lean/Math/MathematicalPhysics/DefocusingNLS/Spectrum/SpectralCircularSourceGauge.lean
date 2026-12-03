@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialProductGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialProductGauge
 
 namespace OAI
 

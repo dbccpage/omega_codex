@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.SquarefreeGauss
+import NumberTheory.CubicGram.SquarefreeGauss
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.ContinuationLink
 import Mathlib.Data.ZMod.Defs
 
 namespace OAI

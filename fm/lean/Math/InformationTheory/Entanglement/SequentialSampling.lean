@@ -1,4 +1,4 @@
-import information_theory.entanglement.IndependentTapes
+import InformationTheory.Entanglement.IndependentTapes
 
 namespace OAI
 

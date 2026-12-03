@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PhysicalOccupationCode
+import Analysis.CircleDomains.Probability.PhysicalOccupationCode
 
 namespace OAI
 

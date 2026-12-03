@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CorrugationRadialMetric
-import geometry.nodal_sets.elliptic.CorrugationAssembly
+import Geometry.NodalSets.Charts.CorrugationRadialMetric
+import Geometry.NodalSets.Elliptic.CorrugationAssembly
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardSheaf
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.QuotientDiagonal
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsotropicPicardImage
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardSheaf
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.QuotientDiagonal
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsotropicPicardImage
 
 /-! # Picard Image -/
 

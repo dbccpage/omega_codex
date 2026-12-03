@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.ConstructedSurfaceLoop
+import Geometry.SurfaceImmersion.Primitive.ConstructedSurfaceLoop
 
 namespace OAI
 

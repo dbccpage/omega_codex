@@ -1,5 +1,5 @@
-import geometry.nikodym.riemannian.Bundle
-import geometry.nikodym.OpenTangent
+import Geometry.Nikodym.Riemannian.Bundle
+import Geometry.Nikodym.OpenTangent
 
 noncomputable section
 open Set Bundle Manifold

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ChartKernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.DegreeIdealRelations
-import algebraic_geometry.hilbert_scheme.presentations.normalized.KernelBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.RelationPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ChartKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.DegreeIdealRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.KernelBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.RelationPresentation
 
 /-! # Homogeneous Generators -/
 

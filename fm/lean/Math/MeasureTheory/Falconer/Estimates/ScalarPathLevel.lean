@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ScalarSingleChildPruning
-import measure_theory.falconer.estimates.ScalarSeparatedPathTree
+import MeasureTheory.Falconer.Measures.ScalarSingleChildPruning
+import MeasureTheory.Falconer.Estimates.ScalarSeparatedPathTree
 
 namespace OAI
 

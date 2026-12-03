@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszGroupedException
-import number_theory.two_point.halasz.HalaszBandSummation
+import NumberTheory.TwoPoint.Halasz.HalaszGroupedException
+import NumberTheory.TwoPoint.Halasz.HalaszBandSummation
 
 namespace OAI
 

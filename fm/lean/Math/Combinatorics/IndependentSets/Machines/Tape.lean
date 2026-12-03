@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Bits
-import combinatorics.independent_sets.fourier.HonestTest
+import Combinatorics.IndependentSets.Reduction.Bits
+import Combinatorics.IndependentSets.Fourier.HonestTest
 
 namespace OAI
 

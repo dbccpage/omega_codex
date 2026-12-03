@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.UniformDerivativeContinuity
+import Geometry.Perimeter.Regularity.UniformDerivativeContinuity
 
 namespace OAI
 

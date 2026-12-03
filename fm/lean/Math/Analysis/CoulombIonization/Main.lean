@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.FullSpectral
-import analysis.coulomb_ionization.ionization.ActualTFCoefficient
-import analysis.coulomb_ionization.localization.SpinPartialOccupationKineticLintegral
-import analysis.coulomb_ionization.radial_bounds.BarrierForgottenInvariantBarrier
-import analysis.coulomb_ionization.field_analysis.UnshiftedField
-import analysis.coulomb_ionization.localization.UnshiftedEnsemble
-import analysis.coulomb_ionization.ionization.PricedSubsequence
+import Analysis.CoulombIonization.FormDomain.FullSpectral
+import Analysis.CoulombIonization.Ionization.ActualTFCoefficient
+import Analysis.CoulombIonization.Localization.SpinPartialOccupationKineticLintegral
+import Analysis.CoulombIonization.RadialBounds.BarrierForgottenInvariantBarrier
+import Analysis.CoulombIonization.FieldAnalysis.UnshiftedField
+import Analysis.CoulombIonization.Localization.UnshiftedEnsemble
+import Analysis.CoulombIonization.Ionization.PricedSubsequence
 
 namespace OAI
 

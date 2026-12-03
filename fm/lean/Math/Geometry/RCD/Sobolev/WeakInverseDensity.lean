@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EndpointLIntegralLimit
-import geometry.rcd.transport.BoundedPathDistortion
+import Geometry.RCD.Sobolev.EndpointLIntegralLimit
+import Geometry.RCD.Transport.BoundedPathDistortion
 
 namespace OAI
 

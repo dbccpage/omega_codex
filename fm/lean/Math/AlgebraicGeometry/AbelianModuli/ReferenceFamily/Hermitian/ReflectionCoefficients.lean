@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionDeterminant
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionCongruenceCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionDeterminant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionCongruenceCoefficients
 
 /-! # Reflection Coefficients -/
 

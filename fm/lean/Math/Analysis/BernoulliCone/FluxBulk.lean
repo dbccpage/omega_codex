@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.FoliationBulkGerm
+import Analysis.BernoulliCone.FoliationBulkGerm
 
 namespace OAI
 

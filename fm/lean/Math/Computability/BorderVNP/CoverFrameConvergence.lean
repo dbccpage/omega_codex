@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverFrameOperator
-import computability.border_vnp.CoverHeckeCorrespondenceWords
+import Computability.BorderVNP.CoverFrameOperator
+import Computability.BorderVNP.CoverHeckeCorrespondenceWords
 import Mathlib.Algebra.Group.Subgroup.Lattice
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 

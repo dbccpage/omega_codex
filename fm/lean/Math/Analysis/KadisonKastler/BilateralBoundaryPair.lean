@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BilateralRandomWalk
+import Analysis.KadisonKastler.BilateralRandomWalk
 
 namespace OAI
 

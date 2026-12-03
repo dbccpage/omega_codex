@@ -1,7 +1,7 @@
-import computability.degree_rigidity.ordinal_codes.LimitOmegaGraphSyntax
-import computability.degree_rigidity.set_models.ExactOmegaGraph
-import computability.degree_rigidity.constructibility.FiniteStageSetBounds
-import computability.degree_rigidity.ordinal_codes.LevelOrdinalHeight
+import Computability.DegreeRigidity.OrdinalCodes.LimitOmegaGraphSyntax
+import Computability.DegreeRigidity.SetModels.ExactOmegaGraph
+import Computability.DegreeRigidity.Constructibility.FiniteStageSetBounds
+import Computability.DegreeRigidity.OrdinalCodes.LevelOrdinalHeight
 
 namespace OAI
 

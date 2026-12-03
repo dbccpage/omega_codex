@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.GeometricProjectionOuter
-import geometry.rcd.harmonic.RescaledRadialFunction
+import Geometry.RCD.Harmonic.GeometricProjectionOuter
+import Geometry.RCD.Harmonic.RescaledRadialFunction
 
 namespace OAI
 

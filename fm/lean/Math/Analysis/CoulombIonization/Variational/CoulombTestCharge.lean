@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SmoothNewton
+import Analysis.CoulombIonization.Variational.SmoothNewton
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryMatrixForm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryMatrixForm
 
 namespace OAI
 

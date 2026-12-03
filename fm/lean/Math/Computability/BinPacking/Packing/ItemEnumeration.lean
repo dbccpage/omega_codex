@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.NodupEquivFin
-import computability.bin_packing.inventory.InventoryScores
+import Computability.BinPacking.Inventory.InventoryScores
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedResetRectangle
-import hierarchy.DescentPaddedEstimatorRows
+import Hierarchy.DescentPackedResetRectangle
+import Hierarchy.DescentPaddedEstimatorRows
 
 namespace OAI
 /-! # Readout ABI for measured reset inputs on a fixed public host and port canvas -/

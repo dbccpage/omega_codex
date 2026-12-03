@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.IterateRoutine
-import analysis.matrix_signing.realization.ListRealization
+import Analysis.MatrixSigning.Realization.IterateRoutine
+import Analysis.MatrixSigning.Realization.ListRealization
 
 namespace OAI
 

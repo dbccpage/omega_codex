@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPacketRankRead
-import hierarchy.DescentCalendarPreviousFields
-import hierarchy.DescentPhysicalResetActorOutput
+import Hierarchy.DescentNamedPacketRankRead
+import Hierarchy.DescentCalendarPreviousFields
+import Hierarchy.DescentPhysicalResetActorOutput
 
 namespace OAI
 /-! # Previous operand fields and the signed successor of a reached named reset -/

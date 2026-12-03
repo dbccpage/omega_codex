@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.geometric.SectionAlgebra
-import representation_theory.theta.geometric.MinimalNormalizedSections
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.SectionAlgebra
+import RepresentationTheory.Theta.Geometric.MinimalNormalizedSections
 import Mathlib.RingTheory.LocalRing.Module
 
 /-! # Projective Cech Model -/

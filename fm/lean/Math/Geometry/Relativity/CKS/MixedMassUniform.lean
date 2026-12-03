@@ -1,4 +1,4 @@
-import geometry.relativity.cks.MixedMassCoefficient
+import Geometry.Relativity.CKS.MixedMassCoefficient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.InterpolantCovariance
+import Combinatorics.StripMass.InterpolantCovariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.FrameInverseApply
+import Geometry.SmoothYau.Smoothness.FrameInverseApply
 
 namespace OAI
 

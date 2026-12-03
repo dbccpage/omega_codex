@@ -1,9 +1,9 @@
-import hierarchy.DescentTrunkBundleMaps
-import hierarchy.DescentBundleLanes
-import hierarchy.DescentBundleWorld
-import hierarchy.DescentBatchedReentry
-import hierarchy.DescentResetWorldHistory
-import hierarchy.DescentTrunkReadout
+import Hierarchy.DescentTrunkBundleMaps
+import Hierarchy.DescentBundleLanes
+import Hierarchy.DescentBundleWorld
+import Hierarchy.DescentBatchedReentry
+import Hierarchy.DescentResetWorldHistory
+import Hierarchy.DescentTrunkReadout
 
 namespace OAI
 /-! # The same complete operand words and bounded stride on the installed reset graph -/

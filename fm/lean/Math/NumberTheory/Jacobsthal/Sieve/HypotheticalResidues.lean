@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RationalCandidateSets
+import NumberTheory.Jacobsthal.Estimates.RationalCandidateSets
 
 namespace OAI
 

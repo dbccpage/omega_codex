@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ReferenceCoordinateData
-import geometry.surface_immersion.primitive.BoundedPrimitiveAmplitude
+import Geometry.SurfaceImmersion.Atlas.ReferenceCoordinateData
+import Geometry.SurfaceImmersion.Primitive.BoundedPrimitiveAmplitude
 
 namespace OAI
 

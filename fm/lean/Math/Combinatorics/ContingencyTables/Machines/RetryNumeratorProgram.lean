@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.BinaryPowerProgram
-import combinatorics.contingency_tables.transport.IntegerLaw
+import Combinatorics.ContingencyTables.Machines.BinaryPowerProgram
+import Combinatorics.ContingencyTables.Transport.IntegerLaw
 
 namespace OAI
 

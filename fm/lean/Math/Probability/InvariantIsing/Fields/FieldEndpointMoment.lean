@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldTailMgf
-import probability.invariant_ising.fields.FieldFiniteDomain
-import probability.invariant_ising.magnetic.MagneticFieldInverseConvex
+import Probability.InvariantIsing.Fields.FieldTailMgf
+import Probability.InvariantIsing.Fields.FieldFiniteDomain
+import Probability.InvariantIsing.Magnetic.MagneticFieldInverseConvex
 
 namespace OAI
 

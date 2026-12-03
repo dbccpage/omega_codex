@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ComplexGramTraceSecondMul
-import geometry.smooth_yau.limits.CubicConstantNonneg
-import geometry.smooth_yau.sphere_metric.FourThree
+import Geometry.SmoothYau.Estimates.ComplexGramTraceSecondMul
+import Geometry.SmoothYau.Limits.CubicConstantNonneg
+import Geometry.SmoothYau.SphereMetric.FourThree
 
 namespace OAI
 

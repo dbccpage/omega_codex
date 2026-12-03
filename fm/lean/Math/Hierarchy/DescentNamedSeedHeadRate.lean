@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedSeedHeadData
-import hierarchy.DescentSeedHeaderEnvelope
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentSeedDirectoryCapacity
-import hierarchy.DescentTerminalScheduledExtraRate
-import hierarchy.DescentNamedWideOriginalInvoice
+import Hierarchy.DescentNamedSeedHeadData
+import Hierarchy.DescentSeedHeaderEnvelope
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentSeedDirectoryCapacity
+import Hierarchy.DescentTerminalScheduledExtraRate
+import Hierarchy.DescentNamedWideOriginalInvoice
 
 namespace OAI
 /-! # Uniform initial address for the authentic dated calendar -/

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CountableForcing
+import Computability.DegreeRigidity.CohenForcing.CountableForcing
 import Mathlib.SetTheory.ZFC.Basic
 
 namespace OAI

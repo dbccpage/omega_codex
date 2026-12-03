@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPermutationBudgetInput
-import computability.near_square_root.SynchronizedPermutationBudgetRate
-import computability.near_square_root.CRTPositionClock
-import computability.near_square_root.PhysicalWalshFrontClock
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetInput
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetRate
+import Computability.NearSquareRoot.CRTPositionClock
+import Computability.NearSquareRoot.PhysicalWalshFrontClock
 
 /-! # Full native batch charge for the position program and the table-selected mask -/
 

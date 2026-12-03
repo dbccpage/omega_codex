@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMCount
+import Computability.BorderVNP.DiagonalResidueRAMCount
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Loading the residue reader from actual words and splitting its numbered inputs -/

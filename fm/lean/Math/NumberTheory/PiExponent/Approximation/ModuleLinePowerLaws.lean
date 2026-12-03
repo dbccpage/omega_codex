@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.LinePowerLaws
-import number_theory.pi_exponent.approximation.TensorPure
-import number_theory.pi_exponent.geometry.SheafificationUnitIso
+import NumberTheory.PiExponent.Approximation.LinePowerLaws
+import NumberTheory.PiExponent.Approximation.TensorPure
+import NumberTheory.PiExponent.Geometry.SheafificationUnitIso
 
 namespace OAI
 

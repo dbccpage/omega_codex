@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.BoundedResolution
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BoundedResolution
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
 
 /-! # Bounded Resolution Levels -/
 

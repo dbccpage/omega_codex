@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledTemplateBounds
+import NumberTheory.Ostmann.Construction.ScheduledTemplateBounds
 
 namespace OAI
 

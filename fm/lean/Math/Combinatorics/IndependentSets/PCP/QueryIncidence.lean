@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.ConstraintGraph
+import Combinatorics.IndependentSets.PCP.ConstraintGraph
 
 namespace OAI
 

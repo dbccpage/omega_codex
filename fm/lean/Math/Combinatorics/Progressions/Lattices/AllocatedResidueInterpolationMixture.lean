@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.PositiveFiberMarginal
-import combinatorics.progressions.geometry.PrincipalCoordinatePartition
-import combinatorics.progressions.probability.AllocatedActiveAxisSourceLaw
-import combinatorics.progressions.sampling.AllocatedWeightedGridMixture
+import Combinatorics.Progressions.Estimates.PositiveFiberMarginal
+import Combinatorics.Progressions.Geometry.PrincipalCoordinatePartition
+import Combinatorics.Progressions.Probability.AllocatedActiveAxisSourceLaw
+import Combinatorics.Progressions.Sampling.AllocatedWeightedGridMixture
 
 namespace OAI
 

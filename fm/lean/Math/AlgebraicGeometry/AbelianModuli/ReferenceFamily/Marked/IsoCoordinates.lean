@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.IsoPeriodInvariants
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FieldMarkingBallTransport
-import algebraic_geometry.abelian_moduli.reference_family.NegativeLine
-import algebraic_geometry.abelian_moduli.reference_family.Groups
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.IsoPeriodInvariants
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FieldMarkingBallTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NegativeLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
 
 /-! # Iso Coordinates -/
 

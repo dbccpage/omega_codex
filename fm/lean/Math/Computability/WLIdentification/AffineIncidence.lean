@@ -1,4 +1,4 @@
-import computability.wl_identification.PrivateLeaves
+import Computability.WLIdentification.PrivateLeaves
 
 namespace OAI
 

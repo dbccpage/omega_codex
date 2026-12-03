@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.singular.EdgeOneDefinitions
-import geometry.ruled_covering.Model
+import Geometry.CylinderCovering.Singular.EdgeOneDefinitions
+import Geometry.RuledCovering.Model
 
 namespace OAI
 

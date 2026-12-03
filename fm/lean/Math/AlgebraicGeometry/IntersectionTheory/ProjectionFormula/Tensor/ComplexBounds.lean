@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.BoundedResolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.BoundedResolution
 import Mathlib.Algebra.Homology.Monoidal
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness

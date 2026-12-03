@@ -1,5 +1,5 @@
-import computability.perfect_completeness.reduction.SourceGame
-import computability.unique_games.reduction.FinalParametersLemmas
+import Computability.PerfectCompleteness.Reduction.SourceGame
+import Computability.UniqueGames.Reduction.FinalParametersLemmas
 
 namespace OAI
 

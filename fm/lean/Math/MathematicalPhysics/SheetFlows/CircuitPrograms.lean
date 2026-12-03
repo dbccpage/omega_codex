@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.Circuits
+import MathematicalPhysics.SheetFlows.Circuits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredDateLedger
-import hierarchy.DescentRegisteredStageCalibration
+import Hierarchy.DescentRegisteredDateLedger
+import Hierarchy.DescentRegisteredStageCalibration
 
 namespace OAI
 /-! Recover each original ordinary or reset tariff directly from its named

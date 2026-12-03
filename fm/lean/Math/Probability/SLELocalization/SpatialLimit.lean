@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle_localization.SlabMoments
+import Probability.SLELocalization.SlabMoments
 
 namespace OAI
 

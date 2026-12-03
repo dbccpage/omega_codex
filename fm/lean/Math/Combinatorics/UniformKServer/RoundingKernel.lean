@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RoundingChain
-import combinatorics.uniform_k_server.Disintegration
+import Combinatorics.UniformKServer.RoundingChain
+import Combinatorics.UniformKServer.Disintegration
 
 namespace OAI
 

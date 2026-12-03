@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionOracleRational
-import combinatorics.contingency_tables.machines.RationalIntervalProgram
+import Combinatorics.ContingencyTables.Counting.CompanionOracleRational
+import Combinatorics.ContingencyTables.Machines.RationalIntervalProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRestoredPublicationFields
-import computability.border_vnp.DiagonalRestoredPinStates
+import Computability.BorderVNP.DiagonalRestoredPublicationFields
+import Computability.BorderVNP.DiagonalRestoredPinStates
 
 /-! # The native publication at the pin state of its registered site -/
 

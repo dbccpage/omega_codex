@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveFirstTailOutput
-import computability.vpvnp.LiveOutsideTailCount
+import Computability.VPVNP.LiveFirstTailOutput
+import Computability.VPVNP.LiveOutsideTailCount
 
 /-!
 # Counting the first evaluator transition after midpoint initialization

@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.SpectralCharacters
+import Analysis.PureInfiniteness.SpectralCharacters
 
 namespace OAI
 

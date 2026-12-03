@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMCapacity
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionResult
+import Computability.VPVNP.PrimedInputRAMCapacity
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionResult
 
 /-!
 # The input passes at the paper's live and virtual parameters

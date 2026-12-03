@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.intrinsic.TwistFrames
-import representation_theory.theta.geometric.PowerGaugeCover
-import algebraic_geometry.sheaf_cohomology.projective.OverFrameScalarTransfer
-import algebraic_geometry.sheaf_cohomology.projective.OpenFrameTransitivity
-import algebraic_geometry.sheaf_cohomology.projective.OverFrameTransitions
+import RepresentationTheory.Theta.Geometric.Intrinsic.TwistFrames
+import RepresentationTheory.Theta.Geometric.PowerGaugeCover
+import AlgebraicGeometry.SheafCohomology.Projective.OverFrameScalarTransfer
+import AlgebraicGeometry.SheafCohomology.Projective.OpenFrameTransitivity
+import AlgebraicGeometry.SheafCohomology.Projective.OverFrameTransitions
 
 /-! # Twist Over Frames -/
 

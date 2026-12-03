@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedTokenWidth
-import hierarchy.DescentResetSignedTokenInputs
-import hierarchy.DescentClosedReset
+import Hierarchy.DescentResetSignedTokenWidth
+import Hierarchy.DescentResetSignedTokenInputs
+import Hierarchy.DescentClosedReset
 
 namespace OAI
 /-! # Genuine dated signed-cable and marked-token table sizes at a reached reset -/

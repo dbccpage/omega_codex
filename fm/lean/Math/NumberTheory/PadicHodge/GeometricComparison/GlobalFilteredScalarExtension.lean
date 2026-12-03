@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.GlobalDeRhamCoordinate
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarFiltration
+import NumberTheory.PadicHodge.GeometricComparison.GlobalDeRhamCoordinate
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarFiltration
 
 /-! # Global Filtered Scalar Extension -/
 

@@ -1,4 +1,4 @@
-import probability.spanning_forest.WeightedCauchyBinet
+import Probability.SpanningForest.WeightedCauchyBinet
 
 namespace OAI
 

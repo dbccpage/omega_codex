@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.Feedback
+import Probability.SphericalField.Control.Feedback
 
 namespace OAI
 

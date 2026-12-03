@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceBasis
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceBasis
 
 /-! # Trace Basis Restriction -/
 

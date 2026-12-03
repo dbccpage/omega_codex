@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailVarianceLog
-import number_theory.cubic_moment.estimates.HeightBilinearScale
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailVarianceLog
+import NumberTheory.CubicMoment.Estimates.HeightBilinearScale
 
 namespace OAI
 

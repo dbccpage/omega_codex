@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredSocketKeys
-import hierarchy.DescentClosedLocalRoster
+import Hierarchy.DescentRegisteredSocketKeys
+import Hierarchy.DescentClosedLocalRoster
 
 namespace OAI
 /-! # Recovering the original site of a reached socket using the paid host and block -/

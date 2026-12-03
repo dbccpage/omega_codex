@@ -1,4 +1,4 @@
-import analysis.pde.green.FiberCoordinates
+import Analysis.PDE.Green.FiberCoordinates
 
 /-! Spatial restrictions of the actual quaternionic Hessian. -/
 

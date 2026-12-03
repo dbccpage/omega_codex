@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CoherentComparison
+import Analysis.Commutator.CoherentComparison
 
 namespace OAI
 

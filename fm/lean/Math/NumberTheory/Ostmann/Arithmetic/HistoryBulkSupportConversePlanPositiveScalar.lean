@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePlanPositive
-import number_theory.ostmann.arithmetic.HistorySmoothWeightPositiveSupportActual
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportNormalized
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePlanPositive
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightPositiveSupportActual
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportNormalized
 
 namespace OAI
 

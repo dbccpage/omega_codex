@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveDomainWindow
-import geometry.surface_immersion.primitive.PrimitiveOuterGeometry
+import Geometry.SurfaceImmersion.Primitive.PrimitiveDomainWindow
+import Geometry.SurfaceImmersion.Primitive.PrimitiveOuterGeometry
 
 namespace OAI
 

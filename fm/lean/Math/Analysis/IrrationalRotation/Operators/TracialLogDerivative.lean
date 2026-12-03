@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.spectral.CFCLogSeries
+import Analysis.IrrationalRotation.Spectral.CFCLogSeries
 
 namespace OAI
 

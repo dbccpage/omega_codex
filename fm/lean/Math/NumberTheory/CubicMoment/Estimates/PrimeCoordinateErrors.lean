@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeCoordinateDifference
-import number_theory.cubic_moment.estimates.PrimeLogCutoffMoments
+import NumberTheory.CubicMoment.Estimates.PrimeCoordinateDifference
+import NumberTheory.CubicMoment.Estimates.PrimeLogCutoffMoments
 
 namespace OAI
 

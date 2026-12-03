@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatDualLimit
+import Geometry.RCD.Heat.CompactHeatDualLimit
 
 namespace OAI
 

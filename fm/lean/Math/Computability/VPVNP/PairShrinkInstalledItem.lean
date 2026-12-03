@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkRouteABI
-import computability.vpvnp.PairShrinkReadyAfterGather
-import computability.vpvnp.PairSimulationShrinkScheduledItem
-import computability.vpvnp.PairShrinkLiveOperands
+import Computability.VPVNP.PairShrinkRouteABI
+import Computability.VPVNP.PairShrinkReadyAfterGather
+import Computability.VPVNP.PairSimulationShrinkScheduledItem
+import Computability.VPVNP.PairShrinkLiveOperands
 
 /-! # A scheduled matrix item at the site of an individual party -/
 

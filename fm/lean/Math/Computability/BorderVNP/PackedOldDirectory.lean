@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedLiveCuts
-import computability.border_vnp.PackedInverseSeeds
-import computability.border_vnp.ShortenStaticOldRows
+import Computability.BorderVNP.PackedLiveCuts
+import Computability.BorderVNP.PackedInverseSeeds
+import Computability.BorderVNP.ShortenStaticOldRows
 
 /-! # Producing the old-cable part of the successor directory
 

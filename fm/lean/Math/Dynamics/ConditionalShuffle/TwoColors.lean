@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ColorCylinder
+import Dynamics.ConditionalShuffle.ColorCylinder
 
 namespace OAI
 

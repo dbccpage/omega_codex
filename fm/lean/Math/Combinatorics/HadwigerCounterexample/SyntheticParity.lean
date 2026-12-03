@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SyntheticTolerances
+import Combinatorics.HadwigerCounterexample.SyntheticTolerances
 
 namespace OAI
 

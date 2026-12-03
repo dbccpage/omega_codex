@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FormalCoordinates
+import GroupTheory.SimpleAmenable.CentralCovers.FormalCoordinates
 
 namespace OAI
 

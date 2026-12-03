@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.CodingForcing
-import computability.degree_rigidity.representation.CommonIdealSearch
+import Computability.DegreeRigidity.Effective.CodingForcing
+import Computability.DegreeRigidity.Representation.CommonIdealSearch
 
 namespace OAI
 

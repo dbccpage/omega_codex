@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.probability.Variance
-import combinatorics.matching_count.graphs.EdgeLow
+import Combinatorics.MatchingCount.Probability.Variance
+import Combinatorics.MatchingCount.Graphs.EdgeLow
 
 namespace OAI
 

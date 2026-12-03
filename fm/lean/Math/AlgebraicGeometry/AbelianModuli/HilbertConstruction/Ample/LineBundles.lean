@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.AffineScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Powers
 
 /-! # Line Bundles -/
 

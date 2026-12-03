@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ConnectedAnalyticLocus
+import RepresentationTheory.Theta.Geometric.ConnectedAnalyticLocus
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Map Equality Locus -/

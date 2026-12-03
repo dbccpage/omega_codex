@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalIntegerEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ShearClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassEulerIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShearEulerIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BiextensionEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalIntegerEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ShearClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassEulerIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShearEulerIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BiextensionEuler
 
 /-! # Euler Square Normalization -/
 

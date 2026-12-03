@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.CompactMeasureSeparation
-import analysis.circle_domains.probability.CompactFiniteMeasureBorel
-import analysis.circle_domains.probability.ClosedProbabilitySupport
+import Analysis.CircleDomains.Probability.CompactMeasureSeparation
+import Analysis.CircleDomains.Probability.CompactFiniteMeasureBorel
+import Analysis.CircleDomains.Probability.ClosedProbabilitySupport
 
 namespace OAI
 

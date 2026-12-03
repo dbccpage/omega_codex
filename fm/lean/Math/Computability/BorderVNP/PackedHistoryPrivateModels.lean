@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryPrivateSites
-import computability.border_vnp.PackedBankDenseRoundModels
+import Computability.BorderVNP.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedBankDenseRoundModels
 
 /-! # Field models on the actual site-program lineage
 

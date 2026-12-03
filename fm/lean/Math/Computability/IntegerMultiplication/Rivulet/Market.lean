@@ -1,5 +1,5 @@
-import computability.integer_multiplication.rivulet.Menu
-import computability.integer_multiplication.morse.Buckle
+import Computability.IntegerMultiplication.Rivulet.Menu
+import Computability.IntegerMultiplication.Morse.Buckle
 
 namespace OAI
 namespace Computability

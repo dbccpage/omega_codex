@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Prices
-import linear_algebra.spectral_books.Sector
+import LinearAlgebra.SpectralBooks.Prices
+import LinearAlgebra.SpectralBooks.Sector
 
 /-! # Finite spectral wire bounds on a metric spectral space
 

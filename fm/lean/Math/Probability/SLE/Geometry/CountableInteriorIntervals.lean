@@ -1,4 +1,4 @@
-import probability.sle.gauge.CoverEvents
+import Probability.SLE.Gauge.CoverEvents
 import Mathlib.Topology.Compactness.SigmaCompact
 
 namespace OAI

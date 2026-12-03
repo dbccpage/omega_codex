@@ -1,4 +1,4 @@
-import geometry.translative_covering.PoissonConfig
+import Geometry.TranslativeCovering.PoissonConfig
 
 namespace OAI
 

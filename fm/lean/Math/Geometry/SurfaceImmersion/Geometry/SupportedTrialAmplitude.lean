@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CombinedMeanTensor
-import geometry.immersion.closed_surface.LocalMean
+import Geometry.SurfaceImmersion.Correction.CombinedMeanTensor
+import Geometry.Immersion.ClosedSurface.LocalMean
 
 namespace OAI
 

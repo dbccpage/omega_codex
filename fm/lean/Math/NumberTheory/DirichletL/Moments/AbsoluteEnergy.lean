@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceProfileMass
-import number_theory.dirichlet_l.moments.FirstTailAggregate
+import NumberTheory.DirichletL.Moments.SourceProfileMass
+import NumberTheory.DirichletL.Moments.FirstTailAggregate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.OuterPatternColoring
-import combinatorics.progression_coloring.EligiblePatternTests
-import combinatorics.progression_coloring.OuterBalanced
+import Combinatorics.ProgressionColoring.OuterPatternColoring
+import Combinatorics.ProgressionColoring.EligiblePatternTests
+import Combinatorics.ProgressionColoring.OuterBalanced
 
 namespace OAI
 

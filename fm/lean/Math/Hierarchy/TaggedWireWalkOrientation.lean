@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRowGraph
+import Hierarchy.TaggedWireRowGraph
 
 namespace OAI
 /-! # Reindexing directed walks onto their sorted physical chords -/

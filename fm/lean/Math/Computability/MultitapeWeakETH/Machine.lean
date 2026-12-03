@@ -1,4 +1,4 @@
-import computability.near_square_root.Specification
+import Computability.NearSquareRoot.Specification
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 

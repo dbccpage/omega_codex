@@ -1,6 +1,6 @@
-import hierarchy.GridChosenReceiverDescendants
-import hierarchy.GridChosenReceiverSpending
-import hierarchy.GridReceiverDirectoryRestore
+import Hierarchy.GridChosenReceiverDescendants
+import Hierarchy.GridChosenReceiverSpending
+import Hierarchy.GridReceiverDirectoryRestore
 
 namespace OAI
 /-! # Restoring the genuine installed tick's terminal directory after its cache replay -/

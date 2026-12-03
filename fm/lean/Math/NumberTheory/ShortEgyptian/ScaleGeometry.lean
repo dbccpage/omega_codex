@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ListConstruction
+import NumberTheory.ShortEgyptian.ListConstruction
 
 namespace OAI
 

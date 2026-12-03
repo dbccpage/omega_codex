@@ -1,7 +1,7 @@
-import algebraic_geometry.plane_curves.BasisNoncancellation
-import algebraic_geometry.plane_curves.CubicEquations
-import algebraic_geometry.plane_curves.Incidence
-import algebraic_geometry.plane_curves.SquareReduction
+import AlgebraicGeometry.PlaneCurves.BasisNoncancellation
+import AlgebraicGeometry.PlaneCurves.CubicEquations
+import AlgebraicGeometry.PlaneCurves.Incidence
+import AlgebraicGeometry.PlaneCurves.SquareReduction
 
 namespace OAI
 

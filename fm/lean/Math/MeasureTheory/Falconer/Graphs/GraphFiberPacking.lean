@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProductRetainedStrip
-import measure_theory.falconer.geometry.ScaledDyadicPacking
+import MeasureTheory.Falconer.Recursion.ProductRetainedStrip
+import MeasureTheory.Falconer.Geometry.ScaledDyadicPacking
 
 namespace OAI
 

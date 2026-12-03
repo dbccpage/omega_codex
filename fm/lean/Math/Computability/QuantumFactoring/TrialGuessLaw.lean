@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FairLabelMass
-import computability.quantum_factoring.TrialRetentionBounds
+import Computability.QuantumFactoring.FairLabelMass
+import Computability.QuantumFactoring.TrialRetentionBounds
 
 namespace OAI
 

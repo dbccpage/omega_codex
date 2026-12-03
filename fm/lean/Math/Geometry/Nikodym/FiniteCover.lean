@@ -1,4 +1,4 @@
-import geometry.nikodym.FullStrip
+import Geometry.Nikodym.FullStrip
 
 noncomputable section
 open _root_.MeasureTheory Set

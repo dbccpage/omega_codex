@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.HomogeneousPicardEvaluation
-import representation_theory.theta.geometric.ConstantPicardPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.HomogeneousPicardEvaluation
+import RepresentationTheory.Theta.Geometric.ConstantPicardPullback
 
 /-! # Homogeneous Line Powers -/
 

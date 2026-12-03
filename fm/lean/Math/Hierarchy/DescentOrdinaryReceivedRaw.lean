@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinarySourceReceipt
+import Hierarchy.DescentOrdinarySourceReceipt
 
 namespace OAI
 /-! # The raw comparison fields return from the actual normalized source -/

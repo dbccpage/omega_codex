@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkArithmetic
-import computability.near_square_root.ScheduleChunkCursors
+import Computability.NearSquareRoot.ScheduleChunkArithmetic
+import Computability.NearSquareRoot.ScheduleChunkCursors
 
 /-!
 # Row-major multiplication using a common pair of unary cursors

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.InvariantMeasureCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.InvariantMeasureCoordinates
 import Mathlib.MeasureTheory.Measure.Prod
 
 /-! # Product Finite Measure -/

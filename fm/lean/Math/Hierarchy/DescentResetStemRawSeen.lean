@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemTicketBook
-import hierarchy.DescentResetPeerFamilySupport
+import Hierarchy.DescentResetStemTicketBook
+import Hierarchy.DescentResetPeerFamilySupport
 
 namespace OAI
 /-! # The raw stem evidence occurs in an actual signed slot at one common block -/

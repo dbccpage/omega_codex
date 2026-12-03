@@ -1,4 +1,4 @@
-import geometry.nikodym.jacobi.Scaling
+import Geometry.Nikodym.Jacobi.Scaling
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.IsSpaceFormJacobiField

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.ExponentialEquiv
-import number_theory.arithmetic_groups.lattices.MatrixExponentialDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.ExponentialEquiv
+import NumberTheory.ArithmeticGroups.Lattices.MatrixExponentialDeterminant
 
 /-! # Continuous Operator Exponential Determinant -/
 

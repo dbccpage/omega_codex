@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import number_theory.ostmann.quadratic.QuadraticWeightedBilinearBound
+import NumberTheory.Ostmann.Quadratic.QuadraticWeightedBilinearBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.right_angled_artin.Basic
+import GroupTheory.RightAngledArtin.Basic
 import Mathlib.GroupTheory.FreeGroup.Reduce
 import Mathlib.GroupTheory.ResiduallyFinite
 import Mathlib.GroupTheory.SemidirectProduct

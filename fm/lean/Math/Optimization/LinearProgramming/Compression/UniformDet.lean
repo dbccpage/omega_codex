@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.UniformBirdIterations
-import optimization.linear_programming.compression.DetCircuit
+import Optimization.LinearProgramming.Compression.UniformBirdIterations
+import Optimization.LinearProgramming.Compression.DetCircuit
 
 /-! Join the dimension-independent stage loops and final sign correction. -/
 

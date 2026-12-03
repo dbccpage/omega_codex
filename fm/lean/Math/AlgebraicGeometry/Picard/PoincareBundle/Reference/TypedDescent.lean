@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.reference.PairingIndependence
-import algebraic_geometry.picard.poincare_bundle.SharedTorsionTypedIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.PairingIndependence
+import AlgebraicGeometry.Picard.PoincareBundle.SharedTorsionTypedIsogeny
 
 /-! # Typed Descent -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mellin.CompactScale
+import NumberTheory.DirichletL.Mellin.CompactScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.GaussTensorError
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.GaussTensorError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.lattices.OriginalKernelResidueRetained
+import Combinatorics.Progressions.Lattices.OriginalKernelResidueRetained
 
 namespace OAI
 

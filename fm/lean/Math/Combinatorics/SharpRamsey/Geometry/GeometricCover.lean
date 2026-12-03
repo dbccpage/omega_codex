@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialValidated
-import combinatorics.sharp_ramsey.geometry.QuotientHeaderGaps
-import combinatorics.sharp_ramsey.learning.SizeHeader
+import Combinatorics.SharpRamsey.Spatial.SpatialValidated
+import Combinatorics.SharpRamsey.Geometry.QuotientHeaderGaps
+import Combinatorics.SharpRamsey.Learning.SizeHeader
 
 namespace OAI
 

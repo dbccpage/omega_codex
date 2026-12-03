@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionGateRows
-import computability.border_vnp.PackedInheritedLayerEmit
+import Computability.BorderVNP.PackedSubdivisionGateRows
+import Computability.BorderVNP.PackedInheritedLayerEmit
 
 /-! # Boolean source operands for the actual sparse subdivision commands -/
 

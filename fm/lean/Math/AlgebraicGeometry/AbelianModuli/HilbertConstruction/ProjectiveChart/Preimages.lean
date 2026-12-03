@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionsProjectiveMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionsProjectiveMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Preimages -/
 

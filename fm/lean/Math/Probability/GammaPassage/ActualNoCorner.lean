@@ -1,6 +1,6 @@
-import probability.gamma_passage.NoCornerContradiction
-import probability.gamma_passage.ActualTimeConstant
-import probability.gamma_passage.AnalyticSpecialization
+import Probability.GammaPassage.NoCornerContradiction
+import Probability.GammaPassage.ActualTimeConstant
+import Probability.GammaPassage.AnalyticSpecialization
 
 namespace OAI
 

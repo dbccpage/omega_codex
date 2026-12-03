@@ -1,5 +1,5 @@
-import probability.first_passage.GridTrials
-import probability.first_passage.VerticalIntervals
+import Probability.FirstPassage.GridTrials
+import Probability.FirstPassage.VerticalIntervals
 
 namespace OAI
 

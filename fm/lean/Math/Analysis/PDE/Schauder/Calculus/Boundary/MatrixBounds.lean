@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.AffineHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.AffineHolder
 
 /-! Quantitative entrywise bounds for the matrix coordinate changes. -/
 

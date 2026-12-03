@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHolomorphicDifference
-import mathematical_physics.defocusing_nls.spectrum.SpectralNormalizedKernelLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactChainLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHolomorphicDifference
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNormalizedKernelLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactChainLimit
 
 namespace OAI
 

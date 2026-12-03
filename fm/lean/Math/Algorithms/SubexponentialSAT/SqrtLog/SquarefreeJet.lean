@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SquarefreeBasic
-import algorithms.subexponential_sat.Truncation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeBasic
+import Algorithms.SubexponentialSAT.Truncation
 
 namespace OAI.Algorithms
 

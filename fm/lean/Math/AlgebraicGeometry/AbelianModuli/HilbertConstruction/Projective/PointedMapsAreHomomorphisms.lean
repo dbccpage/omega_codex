@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.PointedMapFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedMultiplicationUnit
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.SchemeProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.PointedMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.PointedMapFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedMultiplicationUnit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.SchemeProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.PointedMorphisms
 
 /-! # Pointed Maps Are Homomorphisms -/
 

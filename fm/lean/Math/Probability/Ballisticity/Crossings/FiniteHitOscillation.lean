@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SingleAdjacentRadiusBound
+import Probability.Ballisticity.Estimates.SingleAdjacentRadiusBound
 
 namespace OAI
 

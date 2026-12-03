@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SeparateSupportPrimitive
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupDifferential
-import algebraic_topology.duality.poincare.SupportConnectingAmbient
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SeparateSupportPrimitive
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupDifferential
+import AlgebraicTopology.Duality.Poincare.SupportConnectingAmbient
 
 /-! # Support Boundary Representatives -/
 

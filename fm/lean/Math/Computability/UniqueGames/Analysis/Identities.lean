@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.Tactic.Abel
 import Std
-import computability.unique_games.analysis.DegreeCover
-import computability.unique_games.analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.DegreeCover
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
 
 namespace OAI
 

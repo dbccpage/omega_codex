@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PivotPrefixMemory
-import optimization.linear_programming.geometry.PivotPrefixTrace
-import optimization.linear_programming.geometry.OracleSegments
+import Optimization.LinearProgramming.Geometry.PivotPrefixMemory
+import Optimization.LinearProgramming.Geometry.PivotPrefixTrace
+import Optimization.LinearProgramming.Geometry.OracleSegments
 
 /-! The ABI between the signed-minor/compression oracle and the finite pivot-prefix RAM. -/
 namespace OAI

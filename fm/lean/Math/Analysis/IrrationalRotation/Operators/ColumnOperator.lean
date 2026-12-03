@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ColumnOperator
-import analysis.irrational_rotation.analysis.StrongFieldMeasurability
+import Analysis.IrrationalRotation.Model.ColumnOperator
+import Analysis.IrrationalRotation.Analysis.StrongFieldMeasurability
 import Mathlib.Topology.Instances.Rat
 
 namespace OAI

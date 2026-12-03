@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RelativeIsometry
-import topology.coarse_assembly.MultiplierUnitaryHomotopy
-import topology.coarse_assembly.CayleyNonunitalNaturality
+import Topology.CoarseAssembly.RelativeIsometry
+import Topology.CoarseAssembly.MultiplierUnitaryHomotopy
+import Topology.CoarseAssembly.CayleyNonunitalNaturality
 
 namespace OAI
 

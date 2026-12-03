@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedBoxPlanProgram
+import Computability.NearSquareRoot.SynchronizedBoxPlanProgram
 
 /-! # Depth of the generated physical box word -/
 

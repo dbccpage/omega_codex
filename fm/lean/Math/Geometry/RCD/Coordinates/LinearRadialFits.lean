@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.FiniteColumnEnergy
-import geometry.rcd.sobolev.CenteredAffineSobolev
-import geometry.rcd.harmonic.CenteredColumns
+import Geometry.RCD.Sobolev.FiniteColumnEnergy
+import Geometry.RCD.Sobolev.CenteredAffineSobolev
+import Geometry.RCD.Harmonic.CenteredColumns
 
 namespace OAI
 

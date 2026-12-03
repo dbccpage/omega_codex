@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.AffineBaseIsomorphismNeighborhood
-import algebraic_geometry.hilbert_scheme.presentations.OpenPullbackIsomorphismTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.AffineBaseIsomorphismNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.OpenPullbackIsomorphismTransport
 import Mathlib.AlgebraicGeometry.Stalk
 
 /-! # Affine Stalk Isomorphism Neighborhood -/

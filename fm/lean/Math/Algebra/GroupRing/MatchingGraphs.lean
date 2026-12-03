@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.BallCount
-import algebra.group_ring.PortSubdivision
+import Algebra.GroupRing.BallCount
+import Algebra.GroupRing.PortSubdivision
 
 namespace OAI
 

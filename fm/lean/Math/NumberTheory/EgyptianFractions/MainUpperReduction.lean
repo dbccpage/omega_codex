@@ -1,9 +1,9 @@
-import number_theory.egyptian_fractions.Defs
-import number_theory.egyptian_fractions.GreedyPreparation
-import number_theory.egyptian_fractions.GreedyBudget
-import number_theory.egyptian_fractions.DensityParameters
-import number_theory.egyptian_fractions.DenseExpansion
-import number_theory.egyptian_fractions.CleanupApplications
+import NumberTheory.EgyptianFractions.Defs
+import NumberTheory.EgyptianFractions.GreedyPreparation
+import NumberTheory.EgyptianFractions.GreedyBudget
+import NumberTheory.EgyptianFractions.DensityParameters
+import NumberTheory.EgyptianFractions.DenseExpansion
+import NumberTheory.EgyptianFractions.CleanupApplications
 
 namespace OAI
 noncomputable section

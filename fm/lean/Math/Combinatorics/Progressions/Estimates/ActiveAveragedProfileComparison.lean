@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.PartitionedIdealSupport
-import combinatorics.progressions.lattices.RegularizedAffineComparison
-import combinatorics.progressions.probability.CoefficientDensityAverage
+import Combinatorics.Progressions.Geometry.PartitionedIdealSupport
+import Combinatorics.Progressions.Lattices.RegularizedAffineComparison
+import Combinatorics.Progressions.Probability.CoefficientDensityAverage
 
 namespace OAI
 

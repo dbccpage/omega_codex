@@ -1,7 +1,7 @@
-import analysis.metric_entropy.MatrixEntropy
-import analysis.metric_entropy.RobustDirections
-import analysis.metric_entropy.FiniteFieldRows
-import analysis.metric_entropy.Compression
+import Analysis.MetricEntropy.MatrixEntropy
+import Analysis.MetricEntropy.RobustDirections
+import Analysis.MetricEntropy.FiniteFieldRows
+import Analysis.MetricEntropy.Compression
 
 namespace OAI
 

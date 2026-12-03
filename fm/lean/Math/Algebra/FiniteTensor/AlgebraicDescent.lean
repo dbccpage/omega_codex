@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.finite_tensor.ClosedSpecialization
-import algebra.finite_tensor.CoefficientDescent
-import algebra.finite_tensor.KernelRelations
+import Algebra.FiniteTensor.ClosedSpecialization
+import Algebra.FiniteTensor.CoefficientDescent
+import Algebra.FiniteTensor.KernelRelations
 
 namespace OAI
 

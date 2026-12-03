@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.TopologicalConePrism
-import category_theory.thomason.gray.TripleGlobeCylinderSource
-import category_theory.thomason.simplicial.TopologicalDeformationTransport
-import category_theory.thomason.transfer.HornAttachmentWeakEquivalences
+import CategoryTheory.Thomason.Gray.TopologicalConePrism
+import CategoryTheory.Thomason.Gray.TripleGlobeCylinderSource
+import CategoryTheory.Thomason.Simplicial.TopologicalDeformationTransport
+import CategoryTheory.Thomason.Transfer.HornAttachmentWeakEquivalences
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 namespace OAI

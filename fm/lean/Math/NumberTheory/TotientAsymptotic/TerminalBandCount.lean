@@ -1,8 +1,8 @@
-import number_theory.totient_asymptotic.FixedTerminalMass
-import number_theory.totient_asymptotic.SmoothTerminalMassBound
-import number_theory.totient_asymptotic.TerminalMassSeries
-import number_theory.totient_asymptotic.PrefixResidualCount
-import number_theory.totient_asymptotic.SmallTerminalPrefix
+import NumberTheory.TotientAsymptotic.FixedTerminalMass
+import NumberTheory.TotientAsymptotic.SmoothTerminalMassBound
+import NumberTheory.TotientAsymptotic.TerminalMassSeries
+import NumberTheory.TotientAsymptotic.PrefixResidualCount
+import NumberTheory.TotientAsymptotic.SmallTerminalPrefix
 
 namespace OAI
 

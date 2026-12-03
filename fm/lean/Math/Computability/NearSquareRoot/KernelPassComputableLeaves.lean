@@ -1,8 +1,8 @@
-import computability.near_square_root.KernelPassComputablePacked
-import computability.near_square_root.KernelComputableSelector
-import computability.near_square_root.KernelComputableAddressXor
-import computability.near_square_root.KernelComputableAddressLeaves
-import computability.near_square_root.KernelComputableMatrix
+import Computability.NearSquareRoot.KernelPassComputablePacked
+import Computability.NearSquareRoot.KernelComputableSelector
+import Computability.NearSquareRoot.KernelComputableAddressXor
+import Computability.NearSquareRoot.KernelComputableAddressLeaves
+import Computability.NearSquareRoot.KernelComputableMatrix
 
 /-! # Primitive recursive dense matrices for the binary template leaves -/
 

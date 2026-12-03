@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.SieveBoundary
+import NumberTheory.TwoPointCorrelations.SieveBoundary
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

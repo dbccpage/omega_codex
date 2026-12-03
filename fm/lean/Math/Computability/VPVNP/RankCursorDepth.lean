@@ -1,7 +1,7 @@
-import computability.vpvnp.RankCursorPorts
-import computability.vpvnp.RAMTapePublicExprLog
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RankCursorPorts
+import Computability.VPVNP.RAMTapePublicExprLog
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.RoutineSpace
 
 /-! # Preparing the depth of the Schur product from a binary matrix dimension
 

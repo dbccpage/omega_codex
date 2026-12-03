@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.WeightedProgressionRates
+import NumberTheory.Ostmann.ZeroDensity.WeightedProgressionRates
 
 namespace OAI
 

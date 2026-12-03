@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.JordanFillLimits
+import Analysis.CircleDomains.Topology.JordanFillLimits
 
 namespace OAI
 

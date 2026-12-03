@@ -1,6 +1,6 @@
-import linear_algebra.tensor_spectrum.multiplicative.Averages
-import linear_algebra.tensor_spectrum.multiplicative.Compactness
-import linear_algebra.tensor_spectrum.multiplicative.Error
+import LinearAlgebra.TensorSpectrum.Multiplicative.Averages
+import LinearAlgebra.TensorSpectrum.Multiplicative.Compactness
+import LinearAlgebra.TensorSpectrum.Multiplicative.Error
 
 /-!
 # A compact convex fixed-point theorem for normalized multiplication

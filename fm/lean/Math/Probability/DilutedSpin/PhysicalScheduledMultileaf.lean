@@ -1,7 +1,7 @@
-import probability.diluted_spin.RootChildSumIntegrability
-import probability.diluted_spin.RootProjectionIntegrability
-import probability.diluted_spin.RootShiftIntegrability
-import probability.diluted_spin.ScheduledRootMultileaf
+import Probability.DilutedSpin.RootChildSumIntegrability
+import Probability.DilutedSpin.RootProjectionIntegrability
+import Probability.DilutedSpin.RootShiftIntegrability
+import Probability.DilutedSpin.ScheduledRootMultileaf
 
 namespace OAI
 

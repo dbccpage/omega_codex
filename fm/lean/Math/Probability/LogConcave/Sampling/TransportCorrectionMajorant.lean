@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.analysis.CenteringPotential
-import probability.log_concave.jet_estimates.FlowJetMajorant
-import probability.log_concave.sampling.HarmonicKernel
+import Probability.LogConcave.Analysis.CenteringPotential
+import Probability.LogConcave.JetEstimates.FlowJetMajorant
+import Probability.LogConcave.Sampling.HarmonicKernel
 
 namespace OAI
 

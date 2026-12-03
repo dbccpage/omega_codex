@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.LocalReflectionlessTransform
-import analysis.riesz_rectifiability.limits.IsometricWeakTransform
-import analysis.riesz_rectifiability.foundations.UnweightedCappedEquation
+import Analysis.RieszRectifiability.Rigidity.LocalReflectionlessTransform
+import Analysis.RieszRectifiability.Limits.IsometricWeakTransform
+import Analysis.RieszRectifiability.Foundations.UnweightedCappedEquation
 
 namespace OAI
 

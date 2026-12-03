@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.Completion
+import Analysis.TracialSplitting.Completion
 
 namespace OAI
 

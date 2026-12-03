@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.Constants
-import geometry.cat0_fillings.scaling.HighCoefficient
-import geometry.cat0_fillings.density.RadialBound
-import geometry.cat0_fillings.variational.Extremizer
+import Geometry.CAT0Fillings.Constants
+import Geometry.CAT0Fillings.Scaling.HighCoefficient
+import Geometry.CAT0Fillings.Density.RadialBound
+import Geometry.CAT0Fillings.Variational.Extremizer
 
 namespace OAI
 

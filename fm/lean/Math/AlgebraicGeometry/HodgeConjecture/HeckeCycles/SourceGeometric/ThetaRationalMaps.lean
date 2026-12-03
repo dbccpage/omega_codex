@@ -1,7 +1,7 @@
 import Lean.LibrarySuggestions.Basic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaCandidate
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DenseSurjectiveParameter
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalDensity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaCandidate
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DenseSurjectiveParameter
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalDensity
 
 /-! # Theta Rational Maps -/
 

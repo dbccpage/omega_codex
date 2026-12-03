@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.AtomicCoefficients
-import analysis.commutator.AtomicDecomposition
-import analysis.commutator.MinimalCorner
+import Analysis.Commutator.AtomicCoefficients
+import Analysis.Commutator.AtomicDecomposition
+import Analysis.Commutator.MinimalCorner
 
 namespace OAI
 

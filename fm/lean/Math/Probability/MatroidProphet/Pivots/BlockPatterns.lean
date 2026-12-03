@@ -1,4 +1,4 @@
-import probability.matroid_prophet.pivots.Blocks
+import Probability.MatroidProphet.Pivots.Blocks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.affine.CoverRefinement
-import algebraic_geometry.formal_geometry.completion.pro_etale.DisjointSections
-import algebraic_geometry.formal_geometry.completion.finite_torsor.TorsorSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.CoverRefinement
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.DisjointSections
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.TorsorSheaf
 
 /-! # Affine Cover -/
 

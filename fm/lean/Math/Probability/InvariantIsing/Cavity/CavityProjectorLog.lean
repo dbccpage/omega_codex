@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectorCutoffLaw
-import probability.invariant_ising.cavity.CavityLogCovariance
+import Probability.InvariantIsing.Cavity.CavityProjectorCutoffLaw
+import Probability.InvariantIsing.Cavity.CavityLogCovariance
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import three_flat.ram.TickTerminalRootRun
-import three_flat.ram.TickTerminalRecords
-import three_flat.ram.TickPhysicalABI
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.RAM.TickTerminalRootRun
+import ThreeFlat.RAM.TickTerminalRecords
+import ThreeFlat.RAM.TickPhysicalABI
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # Word-size bounds for running one selected terminal root -/

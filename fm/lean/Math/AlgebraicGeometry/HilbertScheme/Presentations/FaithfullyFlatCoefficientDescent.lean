@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientDescentCompatibility
-import algebraic_geometry.hilbert_scheme.presentations.flat.IdealDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfullyFlatIdealEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientDescentCompatibility
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.IdealDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfullyFlatIdealEquality
 import Mathlib.Algebra.Category.Ring.Constructions
 
 /-! # Faithfully Flat Coefficient Descent -/

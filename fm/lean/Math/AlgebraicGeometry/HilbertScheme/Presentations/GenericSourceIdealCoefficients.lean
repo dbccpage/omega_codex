@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.AffineOpenCover
-import algebraic_geometry.hilbert_scheme.presentations.projective.TensorPullbackCoefficients
-import algebraic_geometry.hilbert_scheme.presentations.NoetherianFlatFamilyFree
-import algebraic_geometry.hilbert_scheme.presentations.affine.CoefficientOpenCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.AffineOpenCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.TensorPullbackCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.NoetherianFlatFamilyFree
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.CoefficientOpenCover
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Generic Source Ideal Coefficients -/

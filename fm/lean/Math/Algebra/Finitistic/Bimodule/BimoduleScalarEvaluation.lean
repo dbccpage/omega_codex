@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleSingleEvaluation
+import Algebra.Finitistic.Bimodule.BimoduleSingleEvaluation
 
 namespace OAI
 noncomputable section

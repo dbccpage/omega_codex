@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.AutomorphismGraphPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PolarizedIsomorphismsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.AutomorphismGraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PolarizedIsomorphismsFinite
 
 /-! # Automorphisms Finite -/
 

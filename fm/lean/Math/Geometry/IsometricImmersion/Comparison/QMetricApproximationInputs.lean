@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.QPulseFirstJetBudget
+import Geometry.IsometricImmersion.Pulses.QPulseFirstJetBudget
 
 namespace OAI
 

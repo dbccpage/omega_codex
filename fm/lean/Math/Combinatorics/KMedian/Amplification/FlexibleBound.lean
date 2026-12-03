@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.amplification.FlexibleAmplifier
+import Combinatorics.KMedian.Amplification.FlexibleAmplifier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellLoopBound
-import computability.border_vnp.CellLoopCounter
-import computability.border_vnp.CellRecordScan
+import Computability.BorderVNP.CellLoopBound
+import Computability.BorderVNP.CellLoopCounter
+import Computability.BorderVNP.CellRecordScan
 
 /-! # Executing one repetition of a sparse private command block
 

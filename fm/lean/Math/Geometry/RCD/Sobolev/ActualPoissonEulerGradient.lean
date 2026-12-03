@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.ActualPoissonCommutatorSpan
-import geometry.rcd.sobolev.ActualPoissonDifference
-import geometry.rcd.sobolev.PoissonSpanLift
-import geometry.rcd.sobolev.CorrectionInteriorEnergy
-import geometry.rcd.sobolev.GradientProductInput
+import Geometry.RCD.Sobolev.ActualPoissonCommutatorSpan
+import Geometry.RCD.Sobolev.ActualPoissonDifference
+import Geometry.RCD.Sobolev.PoissonSpanLift
+import Geometry.RCD.Sobolev.CorrectionInteriorEnergy
+import Geometry.RCD.Sobolev.GradientProductInput
 
 namespace OAI
 

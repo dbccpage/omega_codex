@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeMomentCoefficient
-import number_theory.cubic_moment.estimates.SmallSecondConductorPowers
+import NumberTheory.CubicMoment.Estimates.PrimeMomentCoefficient
+import NumberTheory.CubicMoment.Estimates.SmallSecondConductorPowers
 
 namespace OAI
 

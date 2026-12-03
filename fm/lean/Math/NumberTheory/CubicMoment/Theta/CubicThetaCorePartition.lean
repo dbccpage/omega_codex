@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaQuotientManifold
-import number_theory.cubic_moment.theta.CubicThetaQuotientCore
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientManifold
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientCore
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

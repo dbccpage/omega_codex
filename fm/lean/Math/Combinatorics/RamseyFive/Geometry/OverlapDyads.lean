@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.DegreeStrengthCount
-import combinatorics.ramsey_five.entropy.MomentWeightedCover
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.DegreeStrengthCount
+import Combinatorics.RamseyFive.Entropy.MomentWeightedCover
 
 namespace OAI
 

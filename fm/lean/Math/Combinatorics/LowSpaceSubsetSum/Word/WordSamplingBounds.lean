@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.word.WordRepresentationHistory
-import combinatorics.low_space_subset_sum.word.WordRunLaw
-import combinatorics.low_space_subset_sum.separators.SeparatorStoredSpace
+import Combinatorics.LowSpaceSubsetSum.Word.WordRepresentationHistory
+import Combinatorics.LowSpaceSubsetSum.Word.WordRunLaw
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorStoredSpace
 
 namespace OAI
 

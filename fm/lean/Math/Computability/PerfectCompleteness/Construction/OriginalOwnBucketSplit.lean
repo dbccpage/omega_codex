@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.HierarchicalMatrixTable
-import computability.perfect_completeness.construction.OriginalCutBucketReplacement
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
-import computability.perfect_completeness.sampling.OriginalWholeCutLaw
+import Computability.PerfectCompleteness.Algebra.HierarchicalMatrixTable
+import Computability.PerfectCompleteness.Construction.OriginalCutBucketReplacement
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Sampling.OriginalWholeCutLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.LabelIndexVolumes
+import Computability.BorderVNP.LabelIndexVolumes
 
 /-! # Physical label-index initialization from disjoint arrays and total width bounds -/
 

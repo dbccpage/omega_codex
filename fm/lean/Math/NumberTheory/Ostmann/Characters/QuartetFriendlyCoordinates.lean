@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.RationalQuartetValue
-import number_theory.ostmann.tree.CrossPairHeldAverage
+import NumberTheory.Ostmann.Tree.RationalQuartetValue
+import NumberTheory.Ostmann.Tree.CrossPairHeldAverage
 
 namespace OAI
 

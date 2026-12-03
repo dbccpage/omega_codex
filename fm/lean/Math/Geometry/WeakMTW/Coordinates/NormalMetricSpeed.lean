@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalDifferential
-import geometry.weak_mtw.coordinates.LocalDistance
+import Geometry.WeakMTW.Coordinates.NormalDifferential
+import Geometry.WeakMTW.Coordinates.LocalDistance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedDetour
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridWalk
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedDetour
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridWalk
 
 namespace OAI
 

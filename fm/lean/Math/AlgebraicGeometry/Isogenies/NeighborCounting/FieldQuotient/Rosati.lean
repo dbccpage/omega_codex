@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientRosati
-import algebraic_geometry.isogenies.neighbor_counting.field.DualPicardKernel
-import algebraic_geometry.isogenies.neighbor_counting.field.PoincarePullback
-import algebraic_geometry.isogenies.neighbor_counting.field.FiniteKernelCancellation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientRosati
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.DualPicardKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.PoincarePullback
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.FiniteKernelCancellation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
 
 /-! # Rosati -/
 

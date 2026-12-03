@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PeriodicMatrixUnits
-import analysis.kadison_kastler.MatrixAveraging
-import analysis.kadison_kastler.WeakCPLimits
+import Analysis.KadisonKastler.PeriodicMatrixUnits
+import Analysis.KadisonKastler.MatrixAveraging
+import Analysis.KadisonKastler.WeakCPLimits
 
 namespace OAI
 

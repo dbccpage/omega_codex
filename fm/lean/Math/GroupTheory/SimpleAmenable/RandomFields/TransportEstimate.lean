@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.SignalRemainder
-import group_theory.simple_amenable.random_fields.FieldSignalData
-import group_theory.simple_amenable.simplicial.BitReindex
+import GroupTheory.SimpleAmenable.RandomFields.SignalRemainder
+import GroupTheory.SimpleAmenable.RandomFields.FieldSignalData
+import GroupTheory.SimpleAmenable.Simplicial.BitReindex
 
 namespace OAI
 

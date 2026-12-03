@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatVarianceSobolev
+import Geometry.RCD.Heat.HeatVarianceSobolev
 
 namespace OAI
 

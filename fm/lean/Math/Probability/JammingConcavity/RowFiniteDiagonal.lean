@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowZeroRefinementClosureRowDensityScoreIdentity
+import Probability.JammingConcavity.RowZeroRefinementClosureRowDensityScoreIdentity
 
 namespace OAI
 

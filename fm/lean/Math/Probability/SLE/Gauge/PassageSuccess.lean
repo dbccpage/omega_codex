@@ -1,4 +1,4 @@
-import probability.sle.gauge.FirstFrontPassage
+import Probability.SLE.Gauge.FirstFrontPassage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SmoothPrincipalValueExtension
+import Analysis.LipschitzHilbert.Estimates.SmoothPrincipalValueExtension
 
 namespace OAI
 

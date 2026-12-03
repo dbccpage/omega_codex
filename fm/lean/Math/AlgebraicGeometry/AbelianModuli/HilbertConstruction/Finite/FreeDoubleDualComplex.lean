@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualFunctor
 
 /-! # Free Double Dual Complex -/
 

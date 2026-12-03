@@ -1,5 +1,5 @@
-import computability.vpvnp.LivePublicExpr
-import computability.vpvnp.LiveHeaderProgram
+import Computability.VPVNP.LivePublicExpr
+import Computability.VPVNP.LiveHeaderProgram
 
 /-!
 # Arithmetic expressions for the complete live header operand bank

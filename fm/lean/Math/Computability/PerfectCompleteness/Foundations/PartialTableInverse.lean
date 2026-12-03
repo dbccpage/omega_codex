@@ -1,5 +1,5 @@
-import computability.perfect_completeness.algebra.MatrixInverse
-import computability.perfect_completeness.foundations.DummyEliminationLemmas
+import Computability.PerfectCompleteness.Algebra.MatrixInverse
+import Computability.PerfectCompleteness.Foundations.DummyEliminationLemmas
 
 namespace OAI
 

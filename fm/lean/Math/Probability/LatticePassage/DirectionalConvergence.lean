@@ -1,5 +1,5 @@
-import probability.lattice_passage.MetricConcentration
-import probability.lattice_passage.MeanPositivity
+import Probability.LatticePassage.MetricConcentration
+import Probability.LatticePassage.MeanPositivity
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Analysis.PSeries
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularStoppedProductLowSaving
-import number_theory.cubic_moment.decomposition.DistinguishedStoppingWeights
-import number_theory.cubic_moment.decomposition.StoppedKernelRange
-import number_theory.cubic_moment.estimates.FixedStoppingMesh
+import NumberTheory.CubicMoment.Angular.AngularStoppedProductLowSaving
+import NumberTheory.CubicMoment.Decomposition.DistinguishedStoppingWeights
+import NumberTheory.CubicMoment.Decomposition.StoppedKernelRange
+import NumberTheory.CubicMoment.Estimates.FixedStoppingMesh
 
 namespace OAI
 

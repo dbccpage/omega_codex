@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.UniformComparison
-import representation_theory.hecke.GaloisValuationFrom
-import representation_theory.hecke.EstablishedAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.MarkedLevel
-import representation_theory.satake.RationalStructure
+import AlgebraicGeometry.HodgeConjecture.UniformComparison
+import RepresentationTheory.Hecke.GaloisValuationFrom
+import RepresentationTheory.Hecke.EstablishedAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.MarkedLevel
+import RepresentationTheory.Satake.RationalStructure
 
 /-! # Uniform Comparison Canonical -/
 

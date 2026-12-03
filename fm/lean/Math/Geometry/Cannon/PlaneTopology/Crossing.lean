@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.DevelopedFaces
-import geometry.cannon.planar_graphs.Steps
+import Geometry.Cannon.PlaneTopology.DevelopedFaces
+import Geometry.Cannon.PlanarGraphs.Steps
 
 namespace OAI
 

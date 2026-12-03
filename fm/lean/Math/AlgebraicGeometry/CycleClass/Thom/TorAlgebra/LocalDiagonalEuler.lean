@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DiagonalLength
-import algebraic_geometry.cycle_class.thom.tor_algebra.LocalizedLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DiagonalLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LocalizedLength
 
 /-! # Local Diagonal Euler -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SurfaceCrosscapPreparation
+import Geometry.SurfaceImmersion.Whitney.SurfaceCrosscapPreparation
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

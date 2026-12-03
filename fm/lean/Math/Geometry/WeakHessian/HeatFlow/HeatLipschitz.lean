@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatAbs
-import geometry.weak_hessian.heat_flow.WeightedHeatFTC
-import geometry.weak_hessian.heat_flow.HeatCost
+import Geometry.WeakHessian.HeatFlow.CheegerHeatAbs
+import Geometry.WeakHessian.HeatFlow.WeightedHeatFTC
+import Geometry.WeakHessian.HeatFlow.HeatCost
 
 namespace OAI
 

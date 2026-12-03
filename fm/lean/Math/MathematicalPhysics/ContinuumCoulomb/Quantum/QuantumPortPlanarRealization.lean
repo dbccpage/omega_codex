@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPlanarRoutes
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarDegree
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPlanarRoutes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarDegree
 
 namespace OAI
 

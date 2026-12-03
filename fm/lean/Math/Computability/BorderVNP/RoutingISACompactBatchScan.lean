@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACompactBatchRow
+import Computability.BorderVNP.RoutingISACompactBatchRow
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Native batch scan over all compact cell inputs

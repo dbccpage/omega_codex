@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.prime.MultivariablePrimitive
-import algebraic_geometry.crystalline.cohomology.koszul.PartialPrimitive
-import algebraic_geometry.crystalline.cohomology.koszul.SuccessiveHomotopy
-import algebraic_geometry.crystalline.cohomology.OrdinaryPolynomialEq
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.MultivariablePrimitive
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.PartialPrimitive
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.SuccessiveHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryPolynomialEq
 
 /-! # Multivariable Koszul -/
 

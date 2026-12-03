@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.FlexEstimates
-import combinatorics.uniform_k_server.CoarseData
+import Combinatorics.UniformKServer.FlexEstimates
+import Combinatorics.UniformKServer.CoarseData
 
 namespace OAI
 

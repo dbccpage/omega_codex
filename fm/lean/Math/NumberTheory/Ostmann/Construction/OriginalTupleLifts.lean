@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.OriginalOffWitnessMoment
-import number_theory.ostmann.quadratic.QuadraticWitnessLift
-import number_theory.ostmann.construction.PrimeTupleAverages
-import number_theory.ostmann.construction.PrimeProductTranslations
+import NumberTheory.Ostmann.Construction.OriginalOffWitnessMoment
+import NumberTheory.Ostmann.Quadratic.QuadraticWitnessLift
+import NumberTheory.Ostmann.Construction.PrimeTupleAverages
+import NumberTheory.Ostmann.Construction.PrimeProductTranslations
 
 namespace OAI
 

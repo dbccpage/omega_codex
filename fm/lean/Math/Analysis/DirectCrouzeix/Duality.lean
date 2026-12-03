@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.SingularPairs
+import Analysis.DirectCrouzeix.SingularPairs
 
 namespace OAI
 

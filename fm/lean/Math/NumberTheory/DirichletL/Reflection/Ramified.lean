@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.ThreeBlocks
+import NumberTheory.DirichletL.Reflection.ThreeBlocks
 
 namespace OAI
 

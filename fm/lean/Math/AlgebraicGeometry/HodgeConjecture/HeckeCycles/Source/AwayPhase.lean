@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SplittingProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.CoordinateBlockMatrix
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.LocalBlockConjugation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.LocalProductBlocks
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockFixedPhase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SplittingProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.CoordinateBlockMatrix
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.LocalBlockConjugation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.LocalProductBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockFixedPhase
 
 /-! # Away Phase -/
 

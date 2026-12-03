@@ -1,5 +1,5 @@
-import geometry.relativity.cks.FoliationFrameRegularity
-import geometry.relativity.cks.PhysicalMomentumCoordinate
+import Geometry.Relativity.CKS.FoliationFrameRegularity
+import Geometry.Relativity.CKS.PhysicalMomentumCoordinate
 
 namespace OAI
 

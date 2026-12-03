@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.ActualRuledCrosscapStrip
-import geometry.surface_immersion.geometry.CompactVaryingFrameTube
-import geometry.surface_immersion.whitney.RulingLinearTarget
+import Geometry.SurfaceImmersion.Whitney.ActualRuledCrosscapStrip
+import Geometry.SurfaceImmersion.Geometry.CompactVaryingFrameTube
+import Geometry.SurfaceImmersion.Whitney.RulingLinearTarget
 
 namespace OAI
 

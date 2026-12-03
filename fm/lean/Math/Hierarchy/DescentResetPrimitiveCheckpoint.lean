@@ -1,7 +1,7 @@
-import hierarchy.DescentPrimitiveCheckpointShape
-import hierarchy.DescentResetPrimitivePage
-import hierarchy.DescentResetNodeBooks
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.DescentPrimitiveCheckpointShape
+import Hierarchy.DescentResetPrimitivePage
+import Hierarchy.DescentResetNodeBooks
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # One permanent physical primitive-role bank for each successor block -/

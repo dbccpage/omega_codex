@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFiniteMembership
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellPathProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRetainedRoutes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFiniteMembership
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellPathProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRetainedRoutes
 
 namespace OAI
 

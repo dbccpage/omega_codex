@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.CoordinateEvaluation
-import algebraic_geometry.comparison.betti.projective_twist.FrameTransitions
+import AlgebraicGeometry.Comparison.Betti.Projective.CoordinateEvaluation
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.FrameTransitions
 
 /-! # Transition Evaluation -/
 

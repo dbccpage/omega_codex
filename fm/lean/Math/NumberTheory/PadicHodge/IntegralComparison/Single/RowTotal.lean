@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexProjections
-import number_theory.padic_hodge.integral_comparison.CohomologyConcentration
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexProjections
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyConcentration
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Row Total -/

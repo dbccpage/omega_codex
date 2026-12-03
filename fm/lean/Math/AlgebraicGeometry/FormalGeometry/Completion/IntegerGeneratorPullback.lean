@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.FiberPullback
-import algebraic_geometry.formal_geometry.completion.ConstantCoherence
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.FiberPullback
+import AlgebraicGeometry.FormalGeometry.Completion.ConstantCoherence
 
 /-! # Integer Generator Pullback -/
 

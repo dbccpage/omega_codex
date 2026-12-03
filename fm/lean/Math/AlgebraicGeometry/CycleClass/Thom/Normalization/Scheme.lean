@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.finite.Normalization
-import algebraic_geometry.cycle_class.thom.ResidueDegree
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.CycleClass.Thom.Finite.Normalization
+import AlgebraicGeometry.CycleClass.Thom.ResidueDegree
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 import Mathlib.AlgebraicGeometry.Normalization
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.RingTheory.KrullDimension.Field

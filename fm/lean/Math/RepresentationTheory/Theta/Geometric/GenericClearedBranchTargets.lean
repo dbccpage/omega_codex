@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.GenericPELFamily
-import representation_theory.theta.geometric.intrinsic.BranchLattices
+import RepresentationTheory.Theta.Geometric.Reference.GenericPELFamily
+import RepresentationTheory.Theta.Geometric.Intrinsic.BranchLattices
 
 /-! # Generic Cleared Branch Targets -/
 

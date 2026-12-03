@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ExactProjective
-import geometry.complex_torus.riemann_projectivity.ProjectiveIrreducibilityOf
+import Geometry.ComplexTorus.RiemannProjectivity.ExactProjective
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveIrreducibilityOf
 
 /-! # Projective Model -/
 

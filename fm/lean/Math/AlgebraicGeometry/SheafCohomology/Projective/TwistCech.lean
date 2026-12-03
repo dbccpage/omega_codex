@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFirstFrame
-import algebraic_geometry.sheaf_cohomology.projective.BaseFrameNaturality
-import algebraic_geometry.sheaf_cohomology.projective.IntegerTwistTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFirstFrame
+import AlgebraicGeometry.SheafCohomology.Projective.BaseFrameNaturality
+import AlgebraicGeometry.SheafCohomology.Projective.IntegerTwistTransitions
 
 /-! # Twist Cech -/
 

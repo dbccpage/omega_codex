@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchPrepared
+import Hierarchy.DescentPackedMatchPrepared
 
 namespace OAI
 /-! # Bit price of the two physical initializer and scan phases -/

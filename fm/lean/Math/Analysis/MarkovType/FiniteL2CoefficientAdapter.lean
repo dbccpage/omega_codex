@@ -1,9 +1,9 @@
-import analysis.markov_type.SequenceL2JConvex
-import analysis.markov_type.CoefficientLowerPower
-import analysis.markov_type.FiniteL2
-import analysis.markov_type.FiniteMartingaleConditional
-import analysis.markov_type.FiniteMartingalePairing
-import analysis.markov_type.FinitePowerMeanBound
+import Analysis.MarkovType.SequenceL2JConvex
+import Analysis.MarkovType.CoefficientLowerPower
+import Analysis.MarkovType.FiniteL2
+import Analysis.MarkovType.FiniteMartingaleConditional
+import Analysis.MarkovType.FiniteMartingalePairing
+import Analysis.MarkovType.FinitePowerMeanBound
 
 namespace OAI
 

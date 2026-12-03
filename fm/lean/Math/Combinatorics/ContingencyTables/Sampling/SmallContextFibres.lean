@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.PhysicalCompletionFibres
+import Combinatorics.ContingencyTables.Sampling.PhysicalCompletionFibres
 
 namespace OAI
 

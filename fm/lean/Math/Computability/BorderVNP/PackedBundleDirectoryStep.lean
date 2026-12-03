@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBundleDirectoryImage
+import Computability.BorderVNP.PackedBundleDirectoryImage
 
 /-! # Native execution of one complete cell in the stable bundle directory -/
 

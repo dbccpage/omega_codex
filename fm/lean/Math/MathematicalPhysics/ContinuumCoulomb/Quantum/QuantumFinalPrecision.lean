@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryXZPromise
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRouteOutputBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryXZPromise
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRouteOutputBounds
 
 namespace OAI
 

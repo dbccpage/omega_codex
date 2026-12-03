@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundInternalRowSetZF
-import set_theory.partition_principle.definability.GroundOutsideRowCodes
-import set_theory.partition_principle.forcing.GroundSeparatedRowConditions
+import SetTheory.PartitionPrinciple.Definability.GroundInternalRowSetZF
+import SetTheory.PartitionPrinciple.Definability.GroundOutsideRowCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundSeparatedRowConditions
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.EffectiveHilbertDifference
-import algebraic_geometry.formal_geometry.completion.GeneratedAmpleBundle
-import algebraic_geometry.formal_geometry.completion.affine.ProjectiveEmbedding
-import algebraic_geometry.formal_geometry.completion.endomorphism.PicardQuadratic
+import AlgebraicGeometry.FormalGeometry.Completion.EffectiveHilbertDifference
+import AlgebraicGeometry.FormalGeometry.Completion.GeneratedAmpleBundle
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.ProjectiveEmbedding
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.PicardQuadratic
 
 /-! # Hilbert Difference -/
 

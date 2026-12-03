@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothMellinDerivatives
+import NumberTheory.Ostmann.ZeroDensity.SmoothMellinDerivatives
 
 namespace OAI
 

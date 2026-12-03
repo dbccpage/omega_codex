@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemMux
-import hierarchy.DescentZipBook
+import Hierarchy.DescentResetStemMux
+import Hierarchy.DescentZipBook
 
 namespace OAI
 /-! # A shared native lookup directory for actor selections and their merge -/

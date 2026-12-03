@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Extend
-import topology.artin_groups.complexes.TermwiseSplitInjection
+import Topology.ArtinGroups.Harmonic.Extend
+import Topology.ArtinGroups.Complexes.TermwiseSplitInjection
 
 namespace OAI
 

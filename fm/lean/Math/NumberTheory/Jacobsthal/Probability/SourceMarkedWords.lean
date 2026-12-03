@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RawWordSpaces
+import NumberTheory.Jacobsthal.Paths.RawWordSpaces
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.sensitivity.ConstructedSeed
-import combinatorics.sensitivity.PowerAmplification
-import combinatorics.sensitivity.SeparationArithmetic
+import Combinatorics.Sensitivity.ConstructedSeed
+import Combinatorics.Sensitivity.PowerAmplification
+import Combinatorics.Sensitivity.SeparationArithmetic
 
 namespace OAI
 

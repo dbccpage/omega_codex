@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.TorsionHyperplaneSparsity
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GeometricConfiguration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.TorsionHyperplaneSparsity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GeometricConfiguration
 
 /-! # Hyperplane Sparsity -/
 

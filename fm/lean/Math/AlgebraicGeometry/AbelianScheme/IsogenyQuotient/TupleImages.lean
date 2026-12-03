@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TuplePoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TuplePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
 
 /-! # Tuple Images -/
 

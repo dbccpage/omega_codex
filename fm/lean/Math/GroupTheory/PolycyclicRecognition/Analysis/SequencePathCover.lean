@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SequencePathPacking
-import group_theory.polycyclic_recognition.analysis.LowerPacking
+import GroupTheory.PolycyclicRecognition.Analysis.SequencePathPacking
+import GroupTheory.PolycyclicRecognition.Analysis.LowerPacking
 
 namespace OAI
 

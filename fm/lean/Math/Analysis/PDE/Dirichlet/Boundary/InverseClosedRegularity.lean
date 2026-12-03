@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.InverseCompactness
+import Analysis.PDE.Dirichlet.Boundary.InverseCompactness
 
 noncomputable section
 open Set Module Filter

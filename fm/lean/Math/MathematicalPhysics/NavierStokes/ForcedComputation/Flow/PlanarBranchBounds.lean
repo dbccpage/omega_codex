@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPrimitiveBounds
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarBranchAnchors
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPrimitiveBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarBranchAnchors
 
 namespace OAI
 

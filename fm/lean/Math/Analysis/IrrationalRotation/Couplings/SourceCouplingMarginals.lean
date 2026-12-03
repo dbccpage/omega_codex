@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.SourceCouplingMarginals
-import analysis.irrational_rotation.couplings.ProductCouplingCircleSource
-import analysis.irrational_rotation.couplings.ProductConditionalCrossing
+import Analysis.IrrationalRotation.Model.SourceCouplingMarginals
+import Analysis.IrrationalRotation.Couplings.ProductCouplingCircleSource
+import Analysis.IrrationalRotation.Couplings.ProductConditionalCrossing
 
 namespace OAI
 

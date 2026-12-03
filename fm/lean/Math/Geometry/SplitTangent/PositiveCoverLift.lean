@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.HolomorphicTangentMapAt
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.RationalCoverLift
+import Geometry.SplitTangent.HolomorphicTangentMapAt
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.RationalCoverLift
 
 namespace OAI
 

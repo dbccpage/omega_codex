@@ -1,5 +1,5 @@
-import probability.sle.mass.RandomMeasureDifference
-import probability.sle.mass.LevelConditionalMean
+import Probability.SLE.Mass.RandomMeasureDifference
+import Probability.SLE.Mass.LevelConditionalMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AuxiliarySamplingLaw
-import geometry.heilbronn_triangle.ParameterSequence
+import Geometry.HeilbronnTriangle.AuxiliarySamplingLaw
+import Geometry.HeilbronnTriangle.ParameterSequence
 
 namespace OAI
 

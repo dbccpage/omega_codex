@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.AwayChartPullback
-import algebraic_geometry.intersection_theory.projection_formula.projective.LinearChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AwayChartPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LinearChart
 
 /-! # Chart Fractions -/
 

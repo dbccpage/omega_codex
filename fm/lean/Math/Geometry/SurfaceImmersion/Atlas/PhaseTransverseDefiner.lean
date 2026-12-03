@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseChartGeometry
-import geometry.surface_immersion.geometry.CovectorPullbackParameters
-import geometry.surface_immersion.primitive.CircularBoundaryTangencies
+import Geometry.SurfaceImmersion.Atlas.PhaseChartGeometry
+import Geometry.SurfaceImmersion.Geometry.CovectorPullbackParameters
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryTangencies
 
 namespace OAI
 

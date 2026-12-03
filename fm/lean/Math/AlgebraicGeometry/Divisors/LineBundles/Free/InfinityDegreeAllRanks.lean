@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.free.SymmetricInfinityChowDegree
-import algebraic_geometry.divisors.line_bundles.ZeroModuleProjective
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowIsomorphismDegree
+import AlgebraicGeometry.Divisors.LineBundles.Free.SymmetricInfinityChowDegree
+import AlgebraicGeometry.Divisors.LineBundles.ZeroModuleProjective
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowIsomorphismDegree
 
 /-! # Infinity Degree All Ranks -/
 

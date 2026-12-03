@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.SOSResidual
+import Analysis.NuclearUltrapower.SOSResidual
 
 namespace OAI
 

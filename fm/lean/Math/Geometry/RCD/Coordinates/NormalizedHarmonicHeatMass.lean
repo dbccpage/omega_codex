@@ -1,5 +1,5 @@
-import geometry.rcd.heat.SelectedHarmonicHeatMass
-import geometry.rcd.coordinates.NormalizedHeatMassLimit
+import Geometry.RCD.Heat.SelectedHarmonicHeatMass
+import Geometry.RCD.Coordinates.NormalizedHeatMassLimit
 
 namespace OAI
 

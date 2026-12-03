@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorSectionComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoverTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorSectionComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoverTensorComparison
 
 /-! # Global Tensor Comparison -/
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.BoxImageComparison
-import combinatorics.progressions.geometry.TwoBoxSmoothingComplex
-import combinatorics.progressions.probability.PairedProductDensity
+import Combinatorics.Progressions.Geometry.BoxImageComparison
+import Combinatorics.Progressions.Geometry.TwoBoxSmoothingComplex
+import Combinatorics.Progressions.Probability.PairedProductDensity
 
 namespace OAI
 

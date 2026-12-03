@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicCofactorMellin
-import number_theory.ordinary_correlations.absolute_defect.DyadicCoefficientEnergy
-import number_theory.ordinary_correlations.absolute_defect.PrimeWindow
-import number_theory.ordinary_correlations.absolute_defect.Surviving
-import number_theory.ordinary_correlations.absolute_defect.HalfLeLogTwo
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicCofactorMellin
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicCoefficientEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeWindow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Surviving
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.HalfLeLogTwo
 
 namespace OAI
 

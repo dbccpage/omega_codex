@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ScaledNearData
-import geometry.taming_compatibility.differential_forms.RadialRHSIdentification
+import Geometry.TamingCompatibility.DifferentialForms.ScaledNearData
+import Geometry.TamingCompatibility.DifferentialForms.RadialRHSIdentification
 
 namespace OAI
 

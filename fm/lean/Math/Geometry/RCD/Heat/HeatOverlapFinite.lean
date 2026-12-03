@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatDensityL2
-import geometry.rcd.heat.CanonicalHeatKernel
-import geometry.rcd.heat.HeatOffDiagonalL2
+import Geometry.RCD.Heat.HeatDensityL2
+import Geometry.RCD.Heat.CanonicalHeatKernel
+import Geometry.RCD.Heat.HeatOffDiagonalL2
 
 namespace OAI
 

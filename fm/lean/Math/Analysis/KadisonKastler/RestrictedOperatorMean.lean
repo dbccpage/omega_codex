@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OperatorMeanEquivariance
-import analysis.kadison_kastler.OperatorFieldValues
+import Analysis.KadisonKastler.OperatorMeanEquivariance
+import Analysis.KadisonKastler.OperatorFieldValues
 
 namespace OAI
 

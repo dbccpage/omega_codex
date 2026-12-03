@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CappedTransform
-import analysis.riesz_rectifiability.kernel.FarRieszTransform
-import analysis.riesz_rectifiability.nets.DensityCancellation
+import Analysis.RieszRectifiability.Foundations.CappedTransform
+import Analysis.RieszRectifiability.Kernel.FarRieszTransform
+import Analysis.RieszRectifiability.Nets.DensityCancellation
 
 namespace OAI
 

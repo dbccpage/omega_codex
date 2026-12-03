@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.BridgeMass
-import combinatorics.polynomial_vacuum.bridge.HalfPlaneArchMass
+import Combinatorics.PolynomialVacuum.Cylinder.BridgeMass
+import Combinatorics.PolynomialVacuum.Bridge.HalfPlaneArchMass
 
 namespace OAI
 

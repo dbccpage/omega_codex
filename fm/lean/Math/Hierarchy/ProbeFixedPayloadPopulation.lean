@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProbeFixedStripCounts
 
 namespace OAI
 /-! # Population of the outer payload's physical failure-live column -/

@@ -1,4 +1,4 @@
-import probability.continuum_transition.PairEnergy
+import Probability.ContinuumTransition.PairEnergy
 
 namespace OAI
 

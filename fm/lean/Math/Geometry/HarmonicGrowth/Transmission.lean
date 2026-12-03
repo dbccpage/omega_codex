@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.PulseODE
-import geometry.harmonic_growth.SmoothWord
+import Geometry.HarmonicGrowth.PulseODE
+import Geometry.HarmonicGrowth.SmoothWord
 
 namespace OAI
 

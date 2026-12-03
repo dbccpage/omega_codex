@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.TCasimirAugmentation
-import algebra.auslander_reiten.bar.TwistedBar
-import algebra.auslander_reiten.cocycles.CocycleExt
+import Algebra.AuslanderReiten.Bar.TCasimirAugmentation
+import Algebra.AuslanderReiten.Bar.TwistedBar
+import Algebra.AuslanderReiten.Cocycles.CocycleExt
 
 namespace OAI
 

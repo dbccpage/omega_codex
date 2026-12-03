@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledPriorFubini
+import NumberTheory.Ostmann.Construction.ScheduledPriorFubini
 
 namespace OAI
 

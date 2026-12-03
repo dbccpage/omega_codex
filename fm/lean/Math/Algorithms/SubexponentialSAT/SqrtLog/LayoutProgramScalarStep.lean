@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalar
-import algorithms.subexponential_sat.sqrt_log.RowSelectionProgramTotalStream
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalar
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionProgramTotalStream
 
 namespace OAI.Algorithms
 

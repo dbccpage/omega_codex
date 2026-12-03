@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityScalarRecursion
+import Probability.InvariantIsing.Cavity.CavityScalarRecursion
 
 namespace OAI
 

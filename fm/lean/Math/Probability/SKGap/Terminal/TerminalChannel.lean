@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.terminal.TerminalProbability
-import probability.sk_gap.terminal.TerminalHighProbability
-import probability.sk_gap.posterior.ChannelTranslation
+import Probability.SKGap.Terminal.TerminalProbability
+import Probability.SKGap.Terminal.TerminalHighProbability
+import Probability.SKGap.Posterior.ChannelTranslation
 
 namespace OAI
 

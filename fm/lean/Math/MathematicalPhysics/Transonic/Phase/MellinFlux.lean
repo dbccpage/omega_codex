@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.MellinWeights
+import MathematicalPhysics.Transonic.Phase.MellinWeights
 
 namespace OAI
 

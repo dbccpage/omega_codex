@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FaithfulTraceGNS
-import analysis.kadison_kastler.FiniteAveraging
-import analysis.kadison_kastler.TraceLimits
+import Analysis.KadisonKastler.FaithfulTraceGNS
+import Analysis.KadisonKastler.FiniteAveraging
+import Analysis.KadisonKastler.TraceLimits
 
 namespace OAI
 

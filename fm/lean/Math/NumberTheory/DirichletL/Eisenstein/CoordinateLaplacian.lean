@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.RadialProfiles
-import number_theory.dirichlet_l.cubic_sieve.CanonicalLogEnergy
+import NumberTheory.DirichletL.CubicSieve.RadialProfiles
+import NumberTheory.DirichletL.CubicSieve.CanonicalLogEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.FreeDualBaseChange
-import number_theory.padic_hodge.integral_comparison.koszul.DualFlatBaseChange
-import number_theory.padic_hodge.integral_comparison.koszul.ResolutionOrientation
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FreeDualBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DualFlatBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ResolutionOrientation
 
 /-! # Dual Base Change Naturality -/
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.PeriodicFourier
+import Geometry.PolarProducts.PeriodicFourier
 
 namespace OAI
 

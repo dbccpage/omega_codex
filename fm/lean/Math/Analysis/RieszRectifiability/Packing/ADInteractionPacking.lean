@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.NormalizedGramDecay
+import Analysis.RieszRectifiability.Foundations.NormalizedGramDecay
 
 namespace OAI
 

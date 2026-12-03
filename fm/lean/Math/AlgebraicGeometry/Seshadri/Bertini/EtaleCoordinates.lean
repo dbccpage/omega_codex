@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.HyperplaneFamilies
+import AlgebraicGeometry.Seshadri.Bertini.HyperplaneFamilies
 
 namespace OAI
 

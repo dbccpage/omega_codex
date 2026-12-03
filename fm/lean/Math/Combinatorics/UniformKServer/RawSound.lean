@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.OfflineDynamic
-import combinatorics.uniform_k_server.RawBounded
+import Combinatorics.UniformKServer.OfflineDynamic
+import Combinatorics.UniformKServer.RawBounded
 
 namespace OAI
 

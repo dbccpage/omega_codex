@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.Scaled
-import mathematical_physics.transonic.exterior.Trace
+import MathematicalPhysics.Transonic.Exterior.Scaled
+import MathematicalPhysics.Transonic.Exterior.Trace
 
 namespace OAI
 

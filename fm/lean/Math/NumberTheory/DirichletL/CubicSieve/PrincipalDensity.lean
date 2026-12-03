@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.RetainedDualBounds
+import NumberTheory.DirichletL.QuadraticSieve.RetainedDualBounds
 
 namespace OAI
 

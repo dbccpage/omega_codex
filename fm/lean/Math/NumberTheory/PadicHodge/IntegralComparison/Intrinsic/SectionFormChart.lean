@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.base.ProperOrdinaryFormCharts
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperOrdinaryFormCharts
 import Mathlib.RingTheory.Artinian.Ring
 
 /-! # Section Form Chart -/

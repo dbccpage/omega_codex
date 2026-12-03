@@ -1,4 +1,4 @@
-import probability.continuum_transition.RootVolume
+import Probability.ContinuumTransition.RootVolume
 
 namespace OAI
 

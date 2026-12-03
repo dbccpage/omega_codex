@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.GenericSurjectiveRealNormal
+import Analysis.SymmetricDomains.GenericSurjectiveRealNormal
 
 namespace OAI
 

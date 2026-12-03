@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.DiskCurvatureProfiles
-import geometry.isometric_immersion.curvature.PatchCurvatureProfiles
+import Geometry.IsometricImmersion.Curvature.DiskCurvatureProfiles
+import Geometry.IsometricImmersion.Curvature.PatchCurvatureProfiles
 import Mathlib.Basic.Countable.Basic
 import Mathlib.Logic.Encodable.Basic
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.RadialProfiles
+import Geometry.Relativity.CKS.RadialProfiles
 
 namespace OAI
 

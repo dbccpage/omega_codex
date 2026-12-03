@@ -1,6 +1,6 @@
-import combinatorics.progressions.sampling.AllocatedFixedPathForecastErrorBudget
-import combinatorics.progressions.sampling.ForecastAmbientPrecision
-import combinatorics.progressions.sampling.ForecastJointScaleNormalization
+import Combinatorics.Progressions.Sampling.AllocatedFixedPathForecastErrorBudget
+import Combinatorics.Progressions.Sampling.ForecastAmbientPrecision
+import Combinatorics.Progressions.Sampling.ForecastJointScaleNormalization
 
 namespace OAI
 

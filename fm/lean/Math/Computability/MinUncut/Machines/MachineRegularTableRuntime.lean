@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.MachineRegularTableTrace
-import computability.min_uncut.machines.MachineCanonicalOutput
-import computability.min_uncut.pcp.PreprocessingStageMaps
+import Computability.MinUncut.Machines.MachineRegularTableTrace
+import Computability.MinUncut.Machines.MachineCanonicalOutput
+import Computability.MinUncut.PCP.PreprocessingStageMaps
 
 namespace OAI
 

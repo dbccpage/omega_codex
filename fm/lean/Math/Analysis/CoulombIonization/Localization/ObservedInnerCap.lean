@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.PricedCoulombTail
-import analysis.coulomb_ionization.field_analysis.ObservedFieldScale
+import Analysis.CoulombIonization.Ionization.PricedCoulombTail
+import Analysis.CoulombIonization.FieldAnalysis.ObservedFieldScale
 
 namespace OAI
 

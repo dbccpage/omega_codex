@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CornerAngleBound
+import Analysis.KadisonKastler.CornerAngleBound
 import Mathlib.Analysis.Normed.Module.Normalize
 
 namespace OAI

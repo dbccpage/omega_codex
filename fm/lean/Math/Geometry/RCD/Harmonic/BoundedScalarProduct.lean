@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.WeightedAffineComposition
+import Geometry.RCD.Harmonic.WeightedAffineComposition
 
 namespace OAI
 

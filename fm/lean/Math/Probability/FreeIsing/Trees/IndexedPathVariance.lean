@@ -1,4 +1,4 @@
-import probability.free_ising.trees.PathVariance
+import Probability.FreeIsing.Trees.PathVariance
 
 namespace OAI
 

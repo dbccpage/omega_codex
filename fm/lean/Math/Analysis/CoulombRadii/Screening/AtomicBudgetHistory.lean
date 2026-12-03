@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.localization.AtomicHistory
+import Analysis.CoulombRadii.Localization.AtomicHistory
 
 namespace OAI
 

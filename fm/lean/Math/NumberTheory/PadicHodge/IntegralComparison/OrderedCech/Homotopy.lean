@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Retraction
-import number_theory.padic_hodge.integral_comparison.cech.TupleRestrictionAlgebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.free_cech.TupleHomotopyIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.free_cech.TupleHomotopySupport
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Retraction
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TupleRestrictionAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FreeCech.TupleHomotopyIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FreeCech.TupleHomotopySupport
 import Mathlib.Algebra.Homology.Homotopy
 
 /-! # Homotopy -/

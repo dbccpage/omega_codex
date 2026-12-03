@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.DischargedMinorArcBox
-import number_theory.joint_dickman.amplification.GeometricDiscardedArcs
-import number_theory.joint_dickman.amplification.WeightedBoxErrors
+import NumberTheory.JointDickman.Amplification.DischargedMinorArcBox
+import NumberTheory.JointDickman.Amplification.GeometricDiscardedArcs
+import NumberTheory.JointDickman.Amplification.WeightedBoxErrors
 
 namespace OAI
 

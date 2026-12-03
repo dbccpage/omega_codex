@@ -1,4 +1,4 @@
-import analysis.daugavet.Model
+import Analysis.Daugavet.Model
 
 namespace OAI
 

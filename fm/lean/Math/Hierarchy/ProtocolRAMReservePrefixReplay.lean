@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPrefixLayout
-import hierarchy.ProtocolRAMReserveUse
+import Hierarchy.ProtocolRAMCalendarPrefixLayout
+import Hierarchy.ProtocolRAMReserveUse
 
 namespace OAI
 /-! # Native cumulative reserve debits in a permanent page for every date -/

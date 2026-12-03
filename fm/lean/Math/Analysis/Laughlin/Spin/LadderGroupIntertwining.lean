@@ -1,4 +1,4 @@
-import analysis.laughlin.asymptotics.UpperSpinDynamics
+import Analysis.Laughlin.Asymptotics.UpperSpinDynamics
 
 namespace OAI
 

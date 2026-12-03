@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairs
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
-import number_theory.padic_hodge.geometric_comparison.section.GeometricRestriction
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreePullback
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairs
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
+import NumberTheory.PadicHodge.GeometricComparison.Section.GeometricRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreePullback
 
 /-! # Pair Section Algebra Pullback -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CountedTrace
-import combinatorics.k_median_recovery.encoding.Matrix
+import Combinatorics.KMedianRecovery.Recovery.CountedTrace
+import Combinatorics.KMedianRecovery.Encoding.Matrix
 
 namespace OAI
 

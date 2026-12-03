@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineEncoding
-import optimization.linear_programming.price_game.MarketSolverBounds
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineEncoding
+import Optimization.LinearProgramming.PriceGame.MarketSolverBounds
 
 /-! Encoding the terminal reward update at the selected expert. -/
 

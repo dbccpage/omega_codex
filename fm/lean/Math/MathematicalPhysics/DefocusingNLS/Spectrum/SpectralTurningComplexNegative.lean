@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningNegativeIntegral
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleIntegralComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningNegativeIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleIntegralComparison
 
 namespace OAI
 

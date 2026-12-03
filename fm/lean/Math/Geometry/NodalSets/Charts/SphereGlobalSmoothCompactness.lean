@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartLimitGluing
-import geometry.nodal_sets.elliptic.UniformSubsequenceLimit
+import Geometry.NodalSets.Charts.SphereChartLimitGluing
+import Geometry.NodalSets.Elliptic.UniformSubsequenceLimit
 
 namespace OAI
 

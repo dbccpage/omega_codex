@@ -1,5 +1,5 @@
-import geometry.singular_homology.SingularCoverChains
-import geometry.singular_homology.SingularSmallChains
+import Geometry.SingularHomology.SingularCoverChains
+import Geometry.SingularHomology.SingularSmallChains
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 namespace OAI

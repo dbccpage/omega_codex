@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.ManifoldBidegree
-import algebraic_topology.de_rham.comparison.ManifoldDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldBidegree
+import AlgebraicTopology.DeRham.Comparison.ManifoldDolbeault
 
 /-! # Manifold Dolbeault -/
 

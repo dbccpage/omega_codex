@@ -1,4 +1,4 @@
-import probability.directional_walk.ContactBins
+import Probability.DirectionalWalk.ContactBins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.FirstContinuation
-import number_theory.dirichlet_l.detector.HighRowsFirstNeighborhood
+import NumberTheory.DirichletL.PrimeRows.FirstContinuation
+import NumberTheory.DirichletL.Detector.HighRowsFirstNeighborhood
 
 namespace OAI
 

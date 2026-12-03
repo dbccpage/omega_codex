@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.FieldMarkingCoordinateChange
+import RepresentationTheory.Theta.Geometric.FieldMarkingCoordinateChange
 
 /-! # Field Marking Period Invariants -/
 

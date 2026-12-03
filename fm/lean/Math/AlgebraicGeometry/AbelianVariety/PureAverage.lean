@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.BettiNumbers
-import analysis.differential_forms.manifold.PurePullback
+import AlgebraicGeometry.AbelianVariety.BettiNumbers
+import Analysis.DifferentialForms.Manifold.PurePullback
 import Mathlib.Analysis.Convex.Integral
 
 /-! # Pure Average -/

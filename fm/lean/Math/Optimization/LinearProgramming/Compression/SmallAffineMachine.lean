@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.AffineRAMInput
+import Optimization.LinearProgramming.Compression.AffineRAMInput
 
 /-! A fixed scalar RAM checks all-small proxy affine forms by exact three-way comparison. -/
 

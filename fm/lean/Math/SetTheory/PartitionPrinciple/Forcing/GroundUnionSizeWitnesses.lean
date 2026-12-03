@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundRegularFormulas
-import set_theory.partition_principle.geometry.GroundBelowFamilies
+import SetTheory.PartitionPrinciple.Definability.GroundRegularFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundBelowFamilies
 
 namespace OAI
 

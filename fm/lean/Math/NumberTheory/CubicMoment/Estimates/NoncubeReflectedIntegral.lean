@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NoncubeMellinIntegral
-import number_theory.cubic_moment.estimates.MellinConjugation
+import NumberTheory.CubicMoment.Estimates.NoncubeMellinIntegral
+import NumberTheory.CubicMoment.Estimates.MellinConjugation
 
 namespace OAI
 

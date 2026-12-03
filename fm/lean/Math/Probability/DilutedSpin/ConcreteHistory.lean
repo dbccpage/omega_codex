@@ -1,6 +1,6 @@
-import probability.diluted_spin.FullSelectedThermal
-import probability.diluted_spin.PrefixProjection
-import probability.diluted_spin.RootMultileafMatrix
+import Probability.DilutedSpin.FullSelectedThermal
+import Probability.DilutedSpin.PrefixProjection
+import Probability.DilutedSpin.RootMultileafMatrix
 
 namespace OAI
 

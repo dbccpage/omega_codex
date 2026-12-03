@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparsePolydiscBlocks
+import NumberTheory.Ostmann.Characters.SparsePolydiscBlocks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.WeakVolterra
-import mathematical_physics.navier_stokes.velocity_detection.HeatKernelsIntegrableOnInvSqrt
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicHeat
+import MathematicalPhysics.NavierStokes.VelocityDetection.WeakVolterra
+import MathematicalPhysics.NavierStokes.VelocityDetection.HeatKernelsIntegrableOnInvSqrt
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicHeat
 
 namespace OAI
 

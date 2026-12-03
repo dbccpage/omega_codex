@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.jacobian.Coordinates
+import Geometry.CAT0Fillings.Jacobian.Coordinates
 
 namespace OAI
 

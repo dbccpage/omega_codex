@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.Model
+import Combinatorics.GraphThreshold.Model
 
 namespace OAI
 

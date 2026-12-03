@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeListOps
-import combinatorics.matching_count.complexity.TreePolynomialLists
+import Combinatorics.MatchingCount.Machines.TreeListOps
+import Combinatorics.MatchingCount.Complexity.TreePolynomialLists
 
 namespace OAI
 

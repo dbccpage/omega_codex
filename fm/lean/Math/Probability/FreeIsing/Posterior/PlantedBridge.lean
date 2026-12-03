@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.Bridge
+import Probability.FreeIsing.Brownian.Bridge
 
 namespace OAI
 

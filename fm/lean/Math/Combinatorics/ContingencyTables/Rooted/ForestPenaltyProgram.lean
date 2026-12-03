@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.ForestAffineProgram
+import Combinatorics.ContingencyTables.Rooted.ForestAffineProgram
 
 namespace OAI
 

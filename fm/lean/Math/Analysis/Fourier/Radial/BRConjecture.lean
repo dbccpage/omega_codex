@@ -1,5 +1,5 @@
-import analysis.fourier.radial.BREndpoints
-import analysis.fourier.bochner_riesz.LowerRange
+import Analysis.Fourier.Radial.BREndpoints
+import Analysis.Fourier.BochnerRiesz.LowerRange
 
 /-! The complete Bochner--Riesz consequence, including p=1 and p=∞. -/
 

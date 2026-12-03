@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.DualAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FormCovariance
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.DualAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FormCovariance
 
 /-! # Multiplier Sign -/
 

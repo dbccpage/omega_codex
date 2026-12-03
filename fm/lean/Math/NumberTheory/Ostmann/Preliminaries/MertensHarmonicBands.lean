@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.MertensPrimeBands
+import NumberTheory.Ostmann.Preliminaries.MertensPrimeBands
 
 namespace OAI
 

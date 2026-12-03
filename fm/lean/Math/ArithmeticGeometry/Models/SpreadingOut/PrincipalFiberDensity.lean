@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.PrincipalFlatShrink
-import arithmetic_geometry.models.spreading_out.GeometricFieldComponents
+import ArithmeticGeometry.Models.SpreadingOut.PrincipalFlatShrink
+import ArithmeticGeometry.Models.SpreadingOut.GeometricFieldComponents
 
 /-! # Principal Fiber Density -/
 

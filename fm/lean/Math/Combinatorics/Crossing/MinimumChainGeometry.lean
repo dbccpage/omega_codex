@@ -1,5 +1,5 @@
-import combinatorics.crossing.PolygonalChainShortcuts
-import combinatorics.crossing.CollinearSegmentUnion
+import Combinatorics.Crossing.PolygonalChainShortcuts
+import Combinatorics.Crossing.CollinearSegmentUnion
 
 namespace OAI
 

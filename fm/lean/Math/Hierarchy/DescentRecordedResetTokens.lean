@@ -1,7 +1,7 @@
-import hierarchy.DescentRecordedPeriod
-import hierarchy.DescentTerminalSiteTokens
-import hierarchy.DescentReentryExteriorTokens
-import hierarchy.DescentGrainMeasurements
+import Hierarchy.DescentRecordedPeriod
+import Hierarchy.DescentTerminalSiteTokens
+import Hierarchy.DescentReentryExteriorTokens
+import Hierarchy.DescentGrainMeasurements
 
 namespace OAI
 /-! # Local scalar nodes and original hub pins on the selected chronological reset -/

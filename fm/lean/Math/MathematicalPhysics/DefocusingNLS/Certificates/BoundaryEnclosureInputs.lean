@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryCertificateSemantics
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryCertificateSemantics
 
 namespace OAI
 

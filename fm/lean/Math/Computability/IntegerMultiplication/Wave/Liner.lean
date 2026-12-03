@@ -1,4 +1,4 @@
-import computability.integer_multiplication.wave.Ticket
+import Computability.IntegerMultiplication.Wave.Ticket
 
 namespace OAI
 namespace Computability

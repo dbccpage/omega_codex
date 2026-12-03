@@ -1,4 +1,4 @@
-import probability.fk_maps.Matching
+import Probability.FKMaps.Matching
 
 namespace OAI
 

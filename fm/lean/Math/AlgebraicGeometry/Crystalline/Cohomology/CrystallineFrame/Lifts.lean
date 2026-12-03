@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.AffineFrameCover
+import AlgebraicGeometry.Crystalline.Cohomology.AffineFrameCover
 
 /-! # Lifts -/
 

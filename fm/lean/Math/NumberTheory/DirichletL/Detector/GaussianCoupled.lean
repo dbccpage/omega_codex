@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianLogWindow
+import NumberTheory.DirichletL.Detector.GaussianLogWindow
 
 namespace OAI
 

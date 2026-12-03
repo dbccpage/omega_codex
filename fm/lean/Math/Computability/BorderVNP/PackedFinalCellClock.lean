@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFinalCellFields
-import computability.border_vnp.PackedSupplementResources
-import computability.border_vnp.PackedFinalCellRowBounds
-import computability.border_vnp.PackedFieldBoundSites
-import computability.border_vnp.RoutingISATypedPrivateClock
+import Computability.BorderVNP.PackedFinalCellFields
+import Computability.BorderVNP.PackedSupplementResources
+import Computability.BorderVNP.PackedFinalCellRowBounds
+import Computability.BorderVNP.PackedFieldBoundSites
+import Computability.BorderVNP.RoutingISATypedPrivateClock
 
 /-! # Native signed execution on the actual owner-sorted geometry packet -/
 

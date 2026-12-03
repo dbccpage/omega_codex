@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularBochnerWeakDirectional
-import geometry.rcd.sobolev.ScalarDimensionalBochner
-import geometry.rcd.coordinates.RegularCoreBochner
-import geometry.rcd.coordinates.RegularTestAlgebra
+import Geometry.RCD.Coordinates.RegularBochnerWeakDirectional
+import Geometry.RCD.Sobolev.ScalarDimensionalBochner
+import Geometry.RCD.Coordinates.RegularCoreBochner
+import Geometry.RCD.Coordinates.RegularTestAlgebra
 
 namespace OAI
 

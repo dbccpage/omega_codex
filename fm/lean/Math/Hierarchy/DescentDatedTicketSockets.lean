@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketSocketCore
-import hierarchy.DescentOrdinaryRawObservedWords
+import Hierarchy.DescentDatedTicketSocketCore
+import Hierarchy.DescentOrdinaryRawObservedWords
 
 namespace OAI
 /-! # The retained and newborn tickets read from the six emitted raw material columns -/

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleGlobalGeneration
-import number_theory.pi_exponent.approximation.ClosedPushforwardLinear
-import number_theory.pi_exponent.local_algebra.PositiveCoherentExtFiniteness
+import NumberTheory.PiExponent.Ampleness.AmpleGlobalGeneration
+import NumberTheory.PiExponent.Approximation.ClosedPushforwardLinear
+import NumberTheory.PiExponent.LocalAlgebra.PositiveCoherentExtFiniteness
 
 namespace OAI
 

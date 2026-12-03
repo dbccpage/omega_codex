@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PEL
+import AlgebraicGeometry.AbelianScheme.TateComparison.PEL
 
 /-! # PEL Isogenies -/
 

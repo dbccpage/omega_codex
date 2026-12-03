@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularCoreHessianBound
+import Geometry.RCD.Coordinates.RegularCoreHessianBound
 
 namespace OAI
 

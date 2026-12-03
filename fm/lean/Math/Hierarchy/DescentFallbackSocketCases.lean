@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarBankEndpoint
-import hierarchy.DescentCalendarTreeRootSocket
-import hierarchy.DescentCalendarTreeLeafSocket
-import hierarchy.DescentCalendarTreeArcSocket
+import Hierarchy.DescentCalendarBankEndpoint
+import Hierarchy.DescentCalendarTreeRootSocket
+import Hierarchy.DescentCalendarTreeLeafSocket
+import Hierarchy.DescentCalendarTreeArcSocket
 
 namespace OAI
 /-! Both ordered formal operands and all p-words of a reached exception-tree gate. -/

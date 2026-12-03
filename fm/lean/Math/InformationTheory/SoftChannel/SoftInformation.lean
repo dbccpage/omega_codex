@@ -1,4 +1,4 @@
-import information_theory.soft_channel.Contraction
+import InformationTheory.SoftChannel.Contraction
 
 namespace OAI
 

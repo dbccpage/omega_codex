@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.StationaryApproximation
-import group_theory.polycyclic_recognition.algebra.CouplingTransfer
+import GroupTheory.PolycyclicRecognition.Analysis.StationaryApproximation
+import GroupTheory.PolycyclicRecognition.Algebra.CouplingTransfer
 
 namespace OAI
 

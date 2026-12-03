@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.BaseChangeUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.BaseChangeUniversality
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Affine Pullback -/

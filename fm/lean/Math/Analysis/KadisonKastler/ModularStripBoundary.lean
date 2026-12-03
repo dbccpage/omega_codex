@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularStripKernel
+import Analysis.KadisonKastler.ModularStripKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.SupportDimension
-import algebraic_geometry.intersection_theory.projection_formula.finite.ClosedComponents
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.SupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ClosedComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowMoving
 
 /-! # Proper Moving -/
 

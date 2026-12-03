@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.UniversalConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectivePresentationConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.UniversalConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectivePresentationConstants
 
 /-! # Universal Constants -/
 

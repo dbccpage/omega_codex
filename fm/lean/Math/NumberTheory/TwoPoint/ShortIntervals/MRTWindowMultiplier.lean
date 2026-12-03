@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTLogWindow
-import number_theory.two_point.short_intervals.MRTFourierCauchy
+import NumberTheory.TwoPoint.ShortIntervals.MRTLogWindow
+import NumberTheory.TwoPoint.ShortIntervals.MRTFourierCauchy
 
 namespace OAI
 

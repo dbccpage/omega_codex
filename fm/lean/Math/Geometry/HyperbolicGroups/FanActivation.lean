@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.IndexedFanCounts
-import geometry.hyperbolic_groups.IndexedFanCards
+import Geometry.HyperbolicGroups.IndexedFanCounts
+import Geometry.HyperbolicGroups.IndexedFanCards
 
 namespace OAI
 

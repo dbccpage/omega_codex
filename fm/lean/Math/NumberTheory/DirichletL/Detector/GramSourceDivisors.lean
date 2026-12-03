@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramCommonEnergy
-import number_theory.dirichlet_l.detector.GramIdealMass
+import NumberTheory.DirichletL.Detector.GramCommonEnergy
+import NumberTheory.DirichletL.Detector.GramIdealMass
 
 namespace OAI
 

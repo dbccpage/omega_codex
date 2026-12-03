@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.constant.ComplexPrismCone
-import number_theory.padic_hodge.integral_comparison.cech_prism.ModuleTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagonalMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionRowRestriction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSliceResolution
+import NumberTheory.PadicHodge.IntegralComparison.Constant.ComplexPrismCone
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.ModuleTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagonalMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionRowRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSliceResolution
 
 /-! # Cech Prism -/
 

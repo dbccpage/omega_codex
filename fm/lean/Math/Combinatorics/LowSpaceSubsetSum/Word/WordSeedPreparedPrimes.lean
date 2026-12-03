@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.word.WordLayoutPreparation
-import combinatorics.low_space_subset_sum.word.WordSeedFactorExecution
-import combinatorics.low_space_subset_sum.word.WordSeedHistory
+import Combinatorics.LowSpaceSubsetSum.Word.WordLayoutPreparation
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedFactorExecution
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedHistory
 
 namespace OAI
 

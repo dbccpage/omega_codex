@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.VelocityDetectorBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.VelocityDetectorBounds
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Analysis.Real.Pi.Bounds
 

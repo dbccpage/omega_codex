@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularBalancedLogSmallTwist
-import number_theory.cubic_moment.estimates.BalancedFullRows
+import NumberTheory.CubicMoment.Angular.AngularBalancedLogSmallTwist
+import NumberTheory.CubicMoment.Estimates.BalancedFullRows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TfFunctional
-import analysis.coulomb_radii.field_analysis.MinimizerMidpointControl
+import Analysis.CoulombRadii.ThomasFermi.TfFunctional
+import Analysis.CoulombRadii.FieldAnalysis.MinimizerMidpointControl
 
 namespace OAI
 

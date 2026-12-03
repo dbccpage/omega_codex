@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.complexity.SingleCellBasisBudget
-import probability.log_concave.sampling.CenteringVelocityJoint
+import Probability.LogConcave.Complexity.SingleCellBasisBudget
+import Probability.LogConcave.Sampling.CenteringVelocityJoint
 
 namespace OAI
 

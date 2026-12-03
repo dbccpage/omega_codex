@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.Topology
-import algebraic_geometry.crystalline.cohomology.ContinuousSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.ContinuousSheaf
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 import Mathlib.CategoryTheory.Limits.Constructions.EpiMono
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology

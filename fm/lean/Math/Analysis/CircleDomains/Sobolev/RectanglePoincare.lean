@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.TensorAverageBound
-import analysis.circle_domains.topology.IntervalPoincare
+import Analysis.CircleDomains.Sobolev.TensorAverageBound
+import Analysis.CircleDomains.Topology.IntervalPoincare
 
 namespace OAI
 

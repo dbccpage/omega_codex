@@ -1,10 +1,10 @@
-import combinatorics.progressions.estimates.GaussianNonzeroIndex
-import combinatorics.progressions.estimates.PrimitiveNormalDilation
-import combinatorics.progressions.estimates.TemperaturePrimitiveNormal
-import combinatorics.progressions.lattices.StandardLatticeGaussianBound
-import combinatorics.progressions.polynomial.MonomialSignedIndex
-import combinatorics.progressions.polynomial.PolynomialPartitionBudget
-import combinatorics.progressions.polynomial.SchmidtIntervalBudget
+import Combinatorics.Progressions.Estimates.GaussianNonzeroIndex
+import Combinatorics.Progressions.Estimates.PrimitiveNormalDilation
+import Combinatorics.Progressions.Estimates.TemperaturePrimitiveNormal
+import Combinatorics.Progressions.Lattices.StandardLatticeGaussianBound
+import Combinatorics.Progressions.Polynomial.MonomialSignedIndex
+import Combinatorics.Progressions.Polynomial.PolynomialPartitionBudget
+import Combinatorics.Progressions.Polynomial.SchmidtIntervalBudget
 
 namespace OAI
 

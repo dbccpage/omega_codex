@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameScalar
-import algebraic_geometry.quotients.finite_descent.PullbackScalarsValue
-import algebraic_geometry.quotients.finite_descent.CartesianProductIs
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackScalarsValue
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianProductIs
 
 /-! # Axis Rigidity -/
 

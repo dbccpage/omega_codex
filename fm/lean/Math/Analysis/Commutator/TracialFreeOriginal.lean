@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.TracialDoubleCompression
-import analysis.commutator.TracialRangeCommutation
-import analysis.commutator.TracialRepresentedCorner
-import analysis.commutator.VectorFreeOriginalBound
+import Analysis.Commutator.TracialDoubleCompression
+import Analysis.Commutator.TracialRangeCommutation
+import Analysis.Commutator.TracialRepresentedCorner
+import Analysis.Commutator.VectorFreeOriginalBound
 
 namespace OAI
 

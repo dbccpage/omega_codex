@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.relative.HomogenizationTransform
+import AlgebraicGeometry.Resolution.Blowups.Relative.HomogenizationTransform
 
 /-! # Homogenized Interval Transform -/
 

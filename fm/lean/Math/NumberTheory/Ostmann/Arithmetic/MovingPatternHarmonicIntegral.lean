@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternCoefficientMass
-import number_theory.ostmann.arithmetic.MovingPrimePatternProducts
-import number_theory.ostmann.arithmetic.HarmonicPairIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingPatternCoefficientMass
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternProducts
+import NumberTheory.Ostmann.Arithmetic.HarmonicPairIntegral
 
 namespace OAI
 

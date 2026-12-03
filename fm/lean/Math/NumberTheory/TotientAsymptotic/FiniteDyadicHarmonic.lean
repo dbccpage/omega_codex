@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.DyadicCollisionMass
+import NumberTheory.TotientAsymptotic.DyadicCollisionMass
 import Mathlib.NumberTheory.Harmonic.Bounds
 
 namespace OAI

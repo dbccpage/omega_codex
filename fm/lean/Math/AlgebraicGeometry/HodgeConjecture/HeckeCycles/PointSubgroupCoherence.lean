@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.ParameterPointCoherence
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitSubgroups
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.ParameterPointCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitSubgroups
 
 /-! # Point Subgroup Coherence -/
 

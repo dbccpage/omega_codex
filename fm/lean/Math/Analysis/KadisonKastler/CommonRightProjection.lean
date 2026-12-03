@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonRightAction
-import analysis.factor_generation.HilbertLimits
+import Analysis.KadisonKastler.CommonRightAction
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

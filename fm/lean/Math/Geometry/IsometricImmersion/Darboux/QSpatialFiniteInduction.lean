@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QSpatialInductionStep
+import Geometry.IsometricImmersion.Darboux.QSpatialInductionStep
 
 namespace OAI
 

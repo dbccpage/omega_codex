@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.BaseSections
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCech
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseSections
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCech
 import Mathlib.LinearAlgebra.DFinsupp
 
 /-! # Ordered Cech Object -/

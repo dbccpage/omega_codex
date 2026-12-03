@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanControlledFolner
-import group_theory.polycyclic_recognition.analysis.CocyclePullbackSublinear
+import GroupTheory.PolycyclicRecognition.Geometry.CartanControlledFolner
+import GroupTheory.PolycyclicRecognition.Analysis.CocyclePullbackSublinear
 
 namespace OAI
 

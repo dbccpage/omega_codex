@@ -1,7 +1,7 @@
-import computability.logspace.CompressionEvaluation
-import computability.logspace.DiagonalEvaluation
-import computability.logspace.TerminalEvaluation
-import computability.logspace.TransitionEvaluation
+import Computability.Logspace.CompressionEvaluation
+import Computability.Logspace.DiagonalEvaluation
+import Computability.Logspace.TerminalEvaluation
+import Computability.Logspace.TransitionEvaluation
 
 namespace OAI
 

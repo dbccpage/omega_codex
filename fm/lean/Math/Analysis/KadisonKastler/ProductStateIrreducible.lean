@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProductStateCentralizer
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.ProductStateCentralizer
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

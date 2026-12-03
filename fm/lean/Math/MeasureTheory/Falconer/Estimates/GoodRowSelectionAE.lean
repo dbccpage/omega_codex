@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.GoodRowSelection
+import MeasureTheory.Falconer.Estimates.GoodRowSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.RotationDiffuse
-import analysis.irrational_rotation.analysis.ConcretePredualModels
+import Analysis.IrrationalRotation.Rotation.RotationDiffuse
+import Analysis.IrrationalRotation.Analysis.ConcretePredualModels
 
 namespace OAI
 

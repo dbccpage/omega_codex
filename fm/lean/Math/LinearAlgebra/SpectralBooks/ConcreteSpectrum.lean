@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.SiteSpectrum
-import linear_algebra.spectral_books.site_tensor.Nonzero
-import linear_algebra.spectral_books.site_tensor.Diagonal
+import LinearAlgebra.SpectralBooks.SiteSpectrum
+import LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
 
 /-! # The compact spectrum of actual finite-party tensors -/
 

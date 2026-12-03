@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.entropy.BinaryWords
-import probability.critical_percolation.entropy.BinarySwitches
+import Probability.CriticalPercolation.Entropy.BinaryWords
+import Probability.CriticalPercolation.Entropy.BinarySwitches
 
 namespace OAI
 

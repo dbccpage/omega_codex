@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ThetaTest
-import representation_theory.weil.adelic_splitting.CharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.CharacterProduct
 
 /-! # Theta Quadratic -/
 

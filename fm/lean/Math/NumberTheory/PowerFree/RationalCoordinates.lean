@@ -1,4 +1,4 @@
-import number_theory.power_free.NormHilbert
+import NumberTheory.PowerFree.NormHilbert
 
 namespace OAI
 

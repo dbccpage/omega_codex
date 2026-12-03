@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.DiagonalEstimateChangingBudget
-import number_theory.ostmann.characters.DiagonalEstimateChangingSum
-import number_theory.ostmann.characters.DiagonalEstimateGapBudget
-import number_theory.ostmann.characters.DiagonalEstimateSourcePreserving
+import NumberTheory.Ostmann.Characters.DiagonalEstimateChangingBudget
+import NumberTheory.Ostmann.Characters.DiagonalEstimateChangingSum
+import NumberTheory.Ostmann.Characters.DiagonalEstimateGapBudget
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourcePreserving
 
 namespace OAI
 

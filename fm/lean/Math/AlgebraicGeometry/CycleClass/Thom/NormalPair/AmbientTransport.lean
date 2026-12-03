@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalFin
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalFin
 
 /-! # Ambient Transport -/
 

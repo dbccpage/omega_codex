@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NormalizedFactorProduct
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedFactorProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.conclusions.JacobsthalBudgetSeparation
-import number_theory.jacobsthal.conclusions.JacobsthalFinite
-import number_theory.jacobsthal.estimates.RootCutoffSurvivors
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalBudgetSeparation
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalFinite
+import NumberTheory.Jacobsthal.Estimates.RootCutoffSurvivors
 
 namespace OAI
 

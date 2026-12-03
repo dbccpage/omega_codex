@@ -1,5 +1,5 @@
-import analysis.brenier.DensityCDF
-import analysis.brenier.Sections
+import Analysis.Brenier.DensityCDF
+import Analysis.Brenier.Sections
 
 namespace OAI
 

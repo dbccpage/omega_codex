@@ -1,4 +1,4 @@
-import hierarchy.DescentRecordedRootArrays
+import Hierarchy.DescentRecordedRootArrays
 
 namespace OAI
 /-! # Physical reads for the original fallback snapshot at the attained receiver -/

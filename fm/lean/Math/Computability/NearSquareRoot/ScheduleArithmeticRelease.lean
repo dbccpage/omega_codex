@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleArithmeticClocks
-import computability.near_square_root.ScheduleStagingComparisons
+import Computability.NearSquareRoot.ScheduleArithmeticClocks
+import Computability.NearSquareRoot.ScheduleStagingComparisons
 
 /-! # Releasing calibrated arithmetic source files as one uniform multiplier -/
 

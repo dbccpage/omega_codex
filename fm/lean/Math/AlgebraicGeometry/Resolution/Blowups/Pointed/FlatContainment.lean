@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.CenterDescent
+import AlgebraicGeometry.Resolution.Blowups.Etale.CenterDescent
 import Mathlib.RingTheory.LocalProperties.Basic
 
 /-! # Flat Containment -/

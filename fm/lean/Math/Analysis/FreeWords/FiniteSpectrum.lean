@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.SpectralCuts
+import Analysis.FreeWords.SpectralCuts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ParameterSquareData
-import algebraic_geometry.picard.poincare_bundle.SquareIntrinsicBaseFormula
+import AlgebraicGeometry.Picard.PoincareBundle.ParameterSquareData
+import AlgebraicGeometry.Picard.PoincareBundle.SquareIntrinsicBaseFormula
 
 /-! # Parameter Square Point Formula -/
 

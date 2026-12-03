@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaBottomRowAction
-import number_theory.cubic_moment.theta.CubicThetaMobiusGenerators
+import NumberTheory.CubicMoment.Theta.CubicThetaBottomRowAction
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusGenerators
 
 namespace OAI
 

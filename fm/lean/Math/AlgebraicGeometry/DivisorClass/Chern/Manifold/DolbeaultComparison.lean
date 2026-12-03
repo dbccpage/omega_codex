@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.abelian.ManifoldDeRham
-import algebraic_geometry.divisor_class.chern.ManifoldDolbeaultZeroKernel
-import algebraic_geometry.divisor_class.chern.MixedDerivativeProjection
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.ManifoldDeRham
+import AlgebraicGeometry.DivisorClass.Chern.ManifoldDolbeaultZeroKernel
+import AlgebraicGeometry.DivisorClass.Chern.MixedDerivativeProjection
 
 /-! # Dolbeault Comparison -/
 

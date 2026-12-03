@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ProperCompactThomSupport
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSupportedThomCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ProperCompactThomSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSupportedThomCup
 
 /-! # Proper Compact Thom Stage -/
 

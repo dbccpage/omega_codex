@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.principal.LinearIsomorphismNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.LinearIsomorphismNeighborhood
 import Mathlib.RingTheory.Localization.BaseChange
 
 /-! # Tensor Isomorphism Neighborhood -/

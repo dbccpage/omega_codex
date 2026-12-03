@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.LogarithmicProgram
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceNaturality
+import AlgebraicGeometry.Resolution.Blowups.Surface.LogarithmicProgram
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceNaturality
 
 /-! # Logarithmic Program Naturality -/
 

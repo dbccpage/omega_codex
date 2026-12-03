@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.LocallyConstant
-import analysis.differential_forms.manifold.FunctionMultiplication
+import Analysis.DifferentialForms.Manifold.LocallyConstant
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
 
 /-! # Smooth Scalar Construction -/
 

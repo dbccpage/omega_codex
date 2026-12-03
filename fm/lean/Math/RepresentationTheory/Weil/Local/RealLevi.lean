@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealReflectionLift
-import representation_theory.weil.local.SquareDeterminantLift
+import RepresentationTheory.Weil.Local.RealReflectionLift
+import RepresentationTheory.Weil.Local.SquareDeterminantLift
 
 /-! # Real Levi -/
 

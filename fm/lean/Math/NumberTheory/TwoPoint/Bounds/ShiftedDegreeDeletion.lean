@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.VariableDegreeDeletion
+import NumberTheory.TwoPoint.Bounds.VariableDegreeDeletion
 
 namespace OAI
 

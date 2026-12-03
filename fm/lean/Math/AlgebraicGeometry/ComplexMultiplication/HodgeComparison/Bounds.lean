@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.EllipticLocal
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EllipticLocal
 
 /-! # Bounds -/
 

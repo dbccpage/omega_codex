@@ -1,6 +1,6 @@
-import combinatorics.ryser.hypergraph.Cover
-import combinatorics.ryser.hypergraph.Matching
-import combinatorics.ryser.hypergraph.Partite
+import Combinatorics.Ryser.Hypergraph.Cover
+import Combinatorics.Ryser.Hypergraph.Matching
+import Combinatorics.Ryser.Hypergraph.Partite
 import Mathlib.Data.Nat.Prime.Infinite
 
 namespace OAI

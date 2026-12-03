@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SlowLogarithmicExtent
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SlowLogarithmicExtent
 
 namespace OAI
 

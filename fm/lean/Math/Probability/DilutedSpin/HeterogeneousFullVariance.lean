@@ -1,4 +1,4 @@
-import probability.diluted_spin.HeterogeneousTwoPoisson
+import Probability.DilutedSpin.HeterogeneousTwoPoisson
 
 namespace OAI
 

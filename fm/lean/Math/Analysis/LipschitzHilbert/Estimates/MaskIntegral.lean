@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MaskComparison
-import analysis.lipschitz_hilbert.estimates.WeakTwoIntegral
+import Analysis.LipschitzHilbert.Estimates.MaskComparison
+import Analysis.LipschitzHilbert.Estimates.WeakTwoIntegral
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

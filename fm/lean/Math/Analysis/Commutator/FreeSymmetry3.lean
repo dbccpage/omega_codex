@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CrossingPairings
+import Analysis.Commutator.CrossingPairings
 
 namespace OAI
 

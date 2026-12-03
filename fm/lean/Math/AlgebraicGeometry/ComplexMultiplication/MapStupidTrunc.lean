@@ -1,5 +1,5 @@
-import algebra.homology.MapExtend
-import algebra.homology.StupidTruncation
+import Algebra.Homology.MapExtend
+import Algebra.Homology.StupidTruncation
 
 /-! # Map Stupid Trunc -/
 

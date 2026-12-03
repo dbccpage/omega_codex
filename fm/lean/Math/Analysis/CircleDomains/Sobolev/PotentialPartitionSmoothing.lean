@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PotentialSobolevWitness
-import analysis.circle_domains.sobolev.PositivePartitionSmoothing
+import Analysis.CircleDomains.Sobolev.PotentialSobolevWitness
+import Analysis.CircleDomains.Sobolev.PositivePartitionSmoothing
 
 namespace OAI
 

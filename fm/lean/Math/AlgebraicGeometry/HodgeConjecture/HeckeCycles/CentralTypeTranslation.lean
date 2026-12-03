@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
-import algebraic_geometry.abelian_scheme.central_action.CentralRepresentatives
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.CentralAction.CentralRepresentatives
 
 /-! # Central Type Translation -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentOriginalOperandSetup
-import hierarchy.DescentOriginalPublishedRegisters
-import hierarchy.DescentOriginalMiddleRegions
-import hierarchy.DescentOriginalFundedSetup
-import hierarchy.DescentNamedResetVenueRate
-import hierarchy.DescentDatedResetScalarRoom
+import Hierarchy.DescentOriginalOperandSetup
+import Hierarchy.DescentOriginalPublishedRegisters
+import Hierarchy.DescentOriginalMiddleRegions
+import Hierarchy.DescentOriginalFundedSetup
+import Hierarchy.DescentNamedResetVenueRate
+import Hierarchy.DescentDatedResetScalarRoom
 
 namespace OAI
 /-! # Bounding a whole compiled reset from its dated public parameters and two predecessor words -/

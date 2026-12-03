@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.Bicomplex
-import algebraic_geometry.comparison.betti.complex.SheafForget
-import algebraic_geometry.comparison.betti.TotalAdditiveFunctor
+import AlgebraicGeometry.Comparison.Betti.Godement.Bicomplex
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafForget
+import AlgebraicGeometry.Comparison.Betti.TotalAdditiveFunctor
 
 /-! # Total Quasi Iso -/
 

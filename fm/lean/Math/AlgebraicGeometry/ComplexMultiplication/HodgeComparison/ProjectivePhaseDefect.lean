@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveConnectionCech
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveConnectionCech
 
 /-! # Projective Phase Defect -/
 

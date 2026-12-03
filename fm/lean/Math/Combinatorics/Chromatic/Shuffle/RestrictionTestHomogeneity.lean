@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.LeadingIndex
-import combinatorics.chromatic.shuffle.TensorFiltration
-import combinatorics.chromatic.shuffle.Degree
-import combinatorics.chromatic.walls.TensorFiltrationInterchange
+import Combinatorics.Chromatic.Shuffle.LeadingIndex
+import Combinatorics.Chromatic.Shuffle.TensorFiltration
+import Combinatorics.Chromatic.Shuffle.Degree
+import Combinatorics.Chromatic.Walls.TensorFiltrationInterchange
 
 namespace OAI
 

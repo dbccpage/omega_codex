@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.SingletonCenteredCatalog
-import number_theory.two_point.walks.AttachedCatalogAvoidance
-import number_theory.two_point.bounds.MainPaddingTests
+import NumberTheory.TwoPoint.Bounds.SingletonCenteredCatalog
+import NumberTheory.TwoPoint.Walks.AttachedCatalogAvoidance
+import NumberTheory.TwoPoint.Bounds.MainPaddingTests
 
 namespace OAI
 

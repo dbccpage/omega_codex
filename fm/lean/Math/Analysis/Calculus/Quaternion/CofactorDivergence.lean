@@ -1,5 +1,5 @@
-import analysis.calculus.quaternion.DirectionalHessian
-import linear_algebra.moore.NullLagrangian
+import Analysis.Calculus.Quaternion.DirectionalHessian
+import LinearAlgebra.Moore.NullLagrangian
 
 /-! The unconditional divergence identity for the actual Moore cofactor of a
 quaternionic Hessian. No definiteness or nonsingularity hypothesis is used. -/

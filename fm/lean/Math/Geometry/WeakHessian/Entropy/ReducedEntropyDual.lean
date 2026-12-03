@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatEntropyTransport
+import Geometry.WeakHessian.HeatFlow.HeatEntropyTransport
 
 namespace OAI
 

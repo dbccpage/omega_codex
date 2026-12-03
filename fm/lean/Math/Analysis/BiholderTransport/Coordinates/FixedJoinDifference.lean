@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.FixedJoinMiddle
-import analysis.biholder_transport.cost_geometry.DividedPullback
+import Analysis.BiholderTransport.Regularity.FixedJoinMiddle
+import Analysis.BiholderTransport.CostGeometry.DividedPullback
 
 namespace OAI
 

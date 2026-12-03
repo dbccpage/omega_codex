@@ -1,4 +1,4 @@
-import category_theory.thick_closure.DerivedHom
+import CategoryTheory.ThickClosure.DerivedHom
 
 namespace OAI
 

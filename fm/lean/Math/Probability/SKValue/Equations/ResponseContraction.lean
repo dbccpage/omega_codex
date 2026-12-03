@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.TestPatch
+import Probability.SKValue.Equations.TestPatch
 
 namespace OAI
 

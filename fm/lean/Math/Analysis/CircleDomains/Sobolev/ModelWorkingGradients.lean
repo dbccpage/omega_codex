@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.HolomorphicWeakRows
-import analysis.circle_domains.transfer.ModelWorkingCoordinates
+import Analysis.CircleDomains.Sobolev.HolomorphicWeakRows
+import Analysis.CircleDomains.Transfer.ModelWorkingCoordinates
 
 namespace OAI
 

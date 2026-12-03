@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicOscillatorBranch
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicGaussianCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicOscillatorBranch
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicGaussianCovariance
 
 /-! # Intrinsic Oscillator Identification -/
 

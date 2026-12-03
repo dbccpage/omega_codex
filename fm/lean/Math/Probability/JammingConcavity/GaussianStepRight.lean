@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.GaussianStepSlope
+import Probability.JammingConcavity.GaussianStepSlope
 
 namespace OAI
 

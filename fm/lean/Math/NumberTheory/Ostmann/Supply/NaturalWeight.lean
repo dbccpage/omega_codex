@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.KernelEmpirical
-import number_theory.ostmann.supply.WeightPointwiseBound
+import NumberTheory.Ostmann.Supply.KernelEmpirical
+import NumberTheory.Ostmann.Supply.WeightPointwiseBound
 
 namespace OAI
 

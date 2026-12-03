@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CountMoments
-import analysis.coulomb_radii.thomas_fermi.TFCountTest
+import Analysis.CoulombRadii.Screening.CountMoments
+import Analysis.CoulombRadii.ThomasFermi.TFCountTest
 
 namespace OAI
 

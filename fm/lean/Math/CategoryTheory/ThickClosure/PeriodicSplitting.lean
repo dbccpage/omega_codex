@@ -1,4 +1,4 @@
-import category_theory.thick_closure.PrincipalModules
+import CategoryTheory.ThickClosure.PrincipalModules
 
 namespace OAI
 

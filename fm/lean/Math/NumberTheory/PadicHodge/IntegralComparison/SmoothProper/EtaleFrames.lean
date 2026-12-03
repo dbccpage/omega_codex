@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.EtaleCover
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroFrameProduct
-import number_theory.padic_hodge.integral_comparison.open.EtaleZeroFrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.EtaleCover
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroFrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.Open.EtaleZeroFrameProduct
 
 /-! # Etale Frames -/
 

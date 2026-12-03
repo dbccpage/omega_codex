@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.PredictionSeries
-import dynamics.entropy_counterexample.PredictionInput
-import dynamics.entropy_counterexample.LocalPredictionInput
-import dynamics.entropy_counterexample.MapRegularity
+import Dynamics.EntropyCounterexample.PredictionSeries
+import Dynamics.EntropyCounterexample.PredictionInput
+import Dynamics.EntropyCounterexample.LocalPredictionInput
+import Dynamics.EntropyCounterexample.MapRegularity

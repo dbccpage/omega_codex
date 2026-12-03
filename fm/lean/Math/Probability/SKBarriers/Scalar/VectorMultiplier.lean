@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.EmbeddedSites
-import probability.sk_barriers.scalar.VectorAverage
-import probability.sk_barriers.scalar.MultiplierTaylor
+import Probability.SKBarriers.Scalar.EmbeddedSites
+import Probability.SKBarriers.Scalar.VectorAverage
+import Probability.SKBarriers.Scalar.MultiplierTaylor
 
 namespace OAI
 

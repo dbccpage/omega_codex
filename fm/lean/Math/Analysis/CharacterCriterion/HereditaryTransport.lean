@@ -1,4 +1,4 @@
-import analysis.character_criterion.SquareZeroCone
+import Analysis.CharacterCriterion.SquareZeroCone
 
 namespace OAI
 

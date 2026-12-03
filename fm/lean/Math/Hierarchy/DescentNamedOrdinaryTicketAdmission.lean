@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedTicketPreparationTotal
-import hierarchy.DescentDatedBookedChip
-import hierarchy.DescentRegisteredArgumentGatherRoom
-import hierarchy.DescentRegisteredOrdinaryResultRoom
-import hierarchy.DescentMaterialIssuedDigit
+import Hierarchy.DescentDatedTicketPreparationTotal
+import Hierarchy.DescentDatedBookedChip
+import Hierarchy.DescentRegisteredArgumentGatherRoom
+import Hierarchy.DescentRegisteredOrdinaryResultRoom
+import Hierarchy.DescentMaterialIssuedDigit
 
 namespace OAI
 /-! The ordinary ticket's incoming memory ranges and word widths on its registered hardware. -/

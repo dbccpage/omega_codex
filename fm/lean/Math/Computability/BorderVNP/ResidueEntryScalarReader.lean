@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryScalar
-import computability.border_vnp.ResidueEntryReaderExtension
+import Computability.BorderVNP.ResidueEntryScalar
+import Computability.BorderVNP.ResidueEntryReaderExtension
 
 /-! # A single polynomial-size entry reader for all field coefficients
 

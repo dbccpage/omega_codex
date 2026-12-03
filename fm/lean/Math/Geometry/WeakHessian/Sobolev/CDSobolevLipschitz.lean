@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedCost
-import geometry.weak_hessian.heat_flow.HeatComparison
-import geometry.weak_hessian.heat_flow.HeatProbability
-import geometry.weak_hessian.curvature.Doubling
-import geometry.weak_hessian.sobolev.SobolevLipschitz
+import Geometry.WeakHessian.LocalBounds.BoundedCost
+import Geometry.WeakHessian.HeatFlow.HeatComparison
+import Geometry.WeakHessian.HeatFlow.HeatProbability
+import Geometry.WeakHessian.Curvature.Doubling
+import Geometry.WeakHessian.Sobolev.SobolevLipschitz
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothMeanCodeLevels
-import analysis.circle_domains.selection.PhysicalRealCodeLevels
+import Analysis.CircleDomains.Sobolev.SmoothMeanCodeLevels
+import Analysis.CircleDomains.Selection.PhysicalRealCodeLevels
 
 namespace OAI
 

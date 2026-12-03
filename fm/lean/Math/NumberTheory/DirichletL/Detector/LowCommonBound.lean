@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowGaussianSum
-import number_theory.dirichlet_l.detector.RayPoolDisjoint
+import NumberTheory.DirichletL.Detector.LowGaussianSum
+import NumberTheory.DirichletL.Detector.RayPoolDisjoint
 
 namespace OAI
 

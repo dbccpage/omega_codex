@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualBaseChange
 
 /-! # Base Change -/
 

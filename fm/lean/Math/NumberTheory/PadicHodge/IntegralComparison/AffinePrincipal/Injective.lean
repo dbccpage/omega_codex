@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ShiftedOpenInjectiveResolution
-import number_theory.padic_hodge.integral_comparison.additive.AugmentedCechQuasiIso
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
-import number_theory.padic_hodge.integral_comparison.principal.AdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.ShiftedOpenInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.Additive.AugmentedCechQuasiIso
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdditiveSections
 
 /-! # Injective -/
 

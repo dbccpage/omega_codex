@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.Components
-import algebraic_geometry.comparison.betti.smooth.ReferenceCongruence
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Components
+import AlgebraicGeometry.Comparison.Betti.Smooth.ReferenceCongruence
 
 /-! # Component -/
 

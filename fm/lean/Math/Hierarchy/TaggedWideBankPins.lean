@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterNetwork
+import Hierarchy.TaggedShorterNetwork
 
 namespace OAI
 /-! # Static pins of a packed bank in the reported native host -/

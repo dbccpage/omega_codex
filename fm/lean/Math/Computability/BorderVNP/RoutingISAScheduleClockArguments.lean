@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAScheduleClockPhases
-import computability.border_vnp.CellTeamPreparedPaths
-import computability.border_vnp.DiagonalNativePhaseLimits
+import Computability.BorderVNP.RoutingISAScheduleClockPhases
+import Computability.BorderVNP.CellTeamPreparedPaths
+import Computability.BorderVNP.DiagonalNativePhaseLimits
 
 /-! # Finite argument and probe charges at every actual preparing return -/
 

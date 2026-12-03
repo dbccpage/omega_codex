@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Bonds
+import Combinatorics.Hamiltonian.Bonds
 
 namespace OAI
 

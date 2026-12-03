@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionSurfaces
-import analysis.riesz_rectifiability.restart.ActiveSurfaceNonCollapse
+import Analysis.RieszRectifiability.Restart.ActiveRegionSurfaces
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceNonCollapse
 
 namespace OAI
 

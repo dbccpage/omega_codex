@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchFinal
-import hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentPackedMatchFinal
+import Hierarchy.DescentPackedMatchedAll
 
 namespace OAI
 /-! # Reusing the all-key descriptor words at their original addresses -/

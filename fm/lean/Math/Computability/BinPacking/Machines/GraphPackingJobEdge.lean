@@ -1,4 +1,4 @@
-import computability.bin_packing.machines.GraphPackingJobCleanup
+import Computability.BinPacking.Machines.GraphPackingJobCleanup
 
 namespace OAI
 

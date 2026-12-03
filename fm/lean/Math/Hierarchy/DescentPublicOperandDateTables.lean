@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicOperandBankRead
+import Hierarchy.DescentPublicOperandBankRead
 
 namespace OAI
 /-! # Query and all seven operand fields from the preceding date's public inputs -/

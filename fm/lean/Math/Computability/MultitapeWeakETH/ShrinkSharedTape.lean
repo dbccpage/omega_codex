@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkDemandAddress
-import computability.multitape_weak_eth.HiddenLookup
+import Computability.MultitapeWeakETH.ShrinkDemandAddress
+import Computability.MultitapeWeakETH.HiddenLookup
 
 /-! # Reading a selected shrinking map's shared hidden wire by its dense ID -/
 

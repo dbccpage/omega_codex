@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOccurrenceTicket
-import hierarchy.DescentDatedRawDonorMembership
+import Hierarchy.DescentDatedOccurrenceTicket
+import Hierarchy.DescentDatedRawDonorMembership
 
 namespace OAI
 /-! # All eight fields of the genuine ordinary ticket in the old donor chart -/

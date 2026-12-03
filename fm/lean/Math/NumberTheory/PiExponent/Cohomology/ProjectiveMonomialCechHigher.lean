@@ -2,7 +2,7 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Finsupp.SMulWithZero
 import Mathlib.Tactic.Abel
-import number_theory.pi_exponent.cohomology.ProjectiveMonomialCech
+import NumberTheory.PiExponent.Cohomology.ProjectiveMonomialCech
 
 namespace OAI
 

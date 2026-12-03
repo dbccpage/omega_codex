@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixBlockEnergy
+import Analysis.FreeEntropy.MatrixBlockEnergy
 
 namespace OAI
 

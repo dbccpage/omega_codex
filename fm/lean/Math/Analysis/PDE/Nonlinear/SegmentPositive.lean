@@ -1,7 +1,7 @@
-import analysis.pde.nonlinear.Segment
-import analysis.pde.nonlinear.MatrixPositive
-import linear_algebra.moore.Concavity
-import analysis.pde.dirichlet.EllipticData
+import Analysis.PDE.Nonlinear.Segment
+import Analysis.PDE.Nonlinear.MatrixPositive
+import LinearAlgebra.Moore.Concavity
+import Analysis.PDE.Dirichlet.EllipticData
 
 /-! The genuine segment linearization is strictly elliptic between positive Hessians. -/
 

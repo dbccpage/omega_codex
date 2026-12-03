@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SignedLipschitzMeasure
-import geometry.rcd.sobolev.CompactLipschitzTests
+import Geometry.RCD.Sobolev.SignedLipschitzMeasure
+import Geometry.RCD.Sobolev.CompactLipschitzTests
 
 namespace OAI
 

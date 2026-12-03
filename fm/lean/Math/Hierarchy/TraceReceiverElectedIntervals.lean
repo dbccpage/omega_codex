@@ -1,7 +1,7 @@
-import hierarchy.GridReceiverIntervalInputs
-import hierarchy.TraceReceiverEntryTables
-import hierarchy.TraceReceiverDescendantExecution
-import hierarchy.TraceReceiverSeedOffset
+import Hierarchy.GridReceiverIntervalInputs
+import Hierarchy.TraceReceiverEntryTables
+import Hierarchy.TraceReceiverDescendantExecution
+import Hierarchy.TraceReceiverSeedOffset
 
 namespace OAI
 /-! # The selected receiver's genuine S5 source offsets -/

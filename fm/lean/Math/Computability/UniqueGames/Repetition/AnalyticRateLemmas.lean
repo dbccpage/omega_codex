@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.Positivity
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.repetition.AnalyticCheegerLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Repetition.AnalyticCheegerLemmas
 
 namespace OAI
 

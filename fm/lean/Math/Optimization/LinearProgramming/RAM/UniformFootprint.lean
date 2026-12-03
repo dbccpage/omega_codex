@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 import Mathlib.Data.Finset.Basic
 import Mathlib.Tactic
 

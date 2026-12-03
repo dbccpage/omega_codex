@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.Permutations
-import algebraic_geometry.picard.poincare_bundle.ExtensionTransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.Permutations
+import AlgebraicGeometry.Picard.PoincareBundle.ExtensionTransportComposition
 
 /-! # Transport -/
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.OneFormsIntrinsicLattice
-import representation_theory.theta.DerivativeFactorizationAdelicLattice
-import algebraic_geometry.hodge_conjecture.theta_cycle.MatrixCalculus
+import RepresentationTheory.Theta.OneFormsIntrinsicLattice
+import RepresentationTheory.Theta.DerivativeFactorizationAdelicLattice
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MatrixCalculus
 
 /-! # Intrinsic Holomorphic -/
 

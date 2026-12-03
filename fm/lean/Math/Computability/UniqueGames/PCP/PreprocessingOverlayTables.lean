@@ -1,7 +1,7 @@
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.CloudRoundingLemmas
-import computability.unique_games.pcp.ExpanderTables
-import computability.unique_games.pcp.OverlayLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.CloudRoundingLemmas
+import Computability.UniqueGames.PCP.ExpanderTables
+import Computability.UniqueGames.PCP.OverlayLemmas
 
 namespace OAI
 

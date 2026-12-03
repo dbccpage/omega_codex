@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.FiniteSets
-import combinatorics.ryser.incidence.ScalarCoverGeometry
+import Combinatorics.Ryser.Incidence.FiniteSets
+import Combinatorics.Ryser.Incidence.ScalarCoverGeometry
 import Mathlib.Algebra.Group.Pointwise.Finset.Scalar
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

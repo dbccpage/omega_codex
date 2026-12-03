@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HamiltonJacobiWeakEnergy
-import geometry.rcd.heat.ScaledHeatJointEquation
+import Geometry.RCD.Sobolev.HamiltonJacobiWeakEnergy
+import Geometry.RCD.Heat.ScaledHeatJointEquation
 
 namespace OAI
 

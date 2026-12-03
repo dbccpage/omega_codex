@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.ActualFlatFEquation
-import analysis.affine_bernstein.ActualInvariantTube
-import analysis.affine_bernstein.TubeChartConstruction
-import analysis.affine_bernstein.InverseTracePullback
+import Analysis.AffineBernstein.ActualFlatFEquation
+import Analysis.AffineBernstein.ActualInvariantTube
+import Analysis.AffineBernstein.TubeChartConstruction
+import Analysis.AffineBernstein.InverseTracePullback
 
 namespace OAI
 

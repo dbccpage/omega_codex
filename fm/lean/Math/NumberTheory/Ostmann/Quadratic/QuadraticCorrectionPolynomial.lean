@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGcdCorrectionsGrowth
-import number_theory.ostmann.quadratic.QuadraticDyadicCount
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdCorrectionsGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicCount
 
 namespace OAI
 

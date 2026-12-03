@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabKernelEstimates
-import mathematical_physics.continuum_coulomb.one_particle.PlanarGroundTransform
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabKernelEstimates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarGroundTransform
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 

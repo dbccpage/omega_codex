@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.Complement
-import number_theory.quaternion.arithmetic.NonzeroTangentProjection
-import number_theory.quaternion.arithmetic.PrimeBlockDecomposition
-import number_theory.quaternion.arithmetic.SinglePlaceNondiscrete
+import NumberTheory.Quaternion.Arithmetic.Complement
+import NumberTheory.Quaternion.Arithmetic.NonzeroTangentProjection
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockDecomposition
+import NumberTheory.Quaternion.Arithmetic.SinglePlaceNondiscrete
 
 /-! # Tangent Inclusion -/
 

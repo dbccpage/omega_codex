@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.metric.CenteredMatrices
-import combinatorics.thin_trees.metric.CompactDuality
+import Combinatorics.ThinTrees.Metric.CenteredMatrices
+import Combinatorics.ThinTrees.Metric.CompactDuality
 
 namespace OAI
 

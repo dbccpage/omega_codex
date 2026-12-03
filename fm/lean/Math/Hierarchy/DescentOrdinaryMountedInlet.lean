@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryInletControls
-import hierarchy.DescentOrdinaryRoleControlFields
+import Hierarchy.DescentOrdinaryInletControls
+import Hierarchy.DescentOrdinaryRoleControlFields
 
 namespace OAI
 /-! # The previous, newborn, and receiver controls on one mounted ordinary tape -/

@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.shells.ShellEffectiveScale
+import MeasureTheory.FalconerCompletion.Shells.ShellEffectiveScale
 
 namespace OAI
 

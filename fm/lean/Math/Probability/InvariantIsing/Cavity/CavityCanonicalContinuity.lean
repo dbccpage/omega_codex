@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCanonicalLabels
+import Probability.InvariantIsing.Cavity.CavityCanonicalLabels
 
 namespace OAI
 

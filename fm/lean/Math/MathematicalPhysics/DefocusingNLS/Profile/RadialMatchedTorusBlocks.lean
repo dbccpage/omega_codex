@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedStableTransfer
-import mathematical_physics.defocusing_nls.linear.TorusStableBlocks
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileEndpoint
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedStableTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.TorusStableBlocks
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileEndpoint
 
 namespace OAI
 

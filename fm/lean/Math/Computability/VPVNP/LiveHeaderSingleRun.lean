@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderScalarStages
-import computability.vpvnp.LiveHeaderPrefix
+import Computability.VPVNP.LiveHeaderScalarStages
+import Computability.VPVNP.LiveHeaderPrefix
 
 namespace OAI
 namespace Computability

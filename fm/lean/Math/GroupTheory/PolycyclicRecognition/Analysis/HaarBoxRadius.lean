@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxRadiusVolume
-import group_theory.polycyclic_recognition.geometry.CanonicalExponentialMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxRadiusVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalExponentialMeasure
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 namespace OAI

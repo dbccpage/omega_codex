@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.collisions.PhysicalCollision
-import analysis.hard_sphere.bridges.RouteMarginals
+import Analysis.HardSphere.Collisions.PhysicalCollision
+import Analysis.HardSphere.Bridges.RouteMarginals
 
 namespace OAI
 

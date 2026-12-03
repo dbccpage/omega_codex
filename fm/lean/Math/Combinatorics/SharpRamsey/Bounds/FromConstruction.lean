@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.bounds.Lower
+import Combinatorics.SharpRamsey.Bounds.Lower
 
 namespace OAI
 

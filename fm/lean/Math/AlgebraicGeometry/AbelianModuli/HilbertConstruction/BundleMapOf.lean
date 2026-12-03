@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.BundleMapComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.BundleMapComposition
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Bundle Map Of -/

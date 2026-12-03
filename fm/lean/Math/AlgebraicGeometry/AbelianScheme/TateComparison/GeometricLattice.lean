@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteGeneration
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
-import algebraic_geometry.abelian_scheme.tate_comparison.TensorLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteGeneration
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.TensorLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyLattices
 
 /-! # Geometric Lattice -/
 

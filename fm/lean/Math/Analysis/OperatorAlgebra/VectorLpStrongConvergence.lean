@@ -1,4 +1,4 @@
-import analysis.operator_algebra.VectorLpMultiplier
+import Analysis.OperatorAlgebra.VectorLpMultiplier
 
 namespace OAI
 

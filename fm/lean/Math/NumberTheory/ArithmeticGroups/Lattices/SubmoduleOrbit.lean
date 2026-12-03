@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.finite.Module
+import NumberTheory.ArithmeticGroups.Lattices.Finite.Module
 
 /-! # Submodule Orbit -/
 

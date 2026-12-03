@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.JointPhaseLimit
+import Analysis.CircleDomains.Uniformization.JointPhaseLimit
 
 namespace OAI
 

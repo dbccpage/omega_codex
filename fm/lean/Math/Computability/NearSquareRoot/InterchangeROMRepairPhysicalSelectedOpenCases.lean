@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedSweepOpen
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedCorrectionOpen
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedSweepOpen
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedCorrectionOpen
 
 /-! # The four routed leaves of the selected Hermite program -/
 

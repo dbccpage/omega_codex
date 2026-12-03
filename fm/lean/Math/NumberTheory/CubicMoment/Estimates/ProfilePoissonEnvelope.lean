@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ProfilePoissonAbsolute
-import number_theory.cubic_moment.estimates.QuantitativeNoncube
-import number_theory.cubic_moment.estimates.PoissonTailSum
+import NumberTheory.CubicMoment.Estimates.ProfilePoissonAbsolute
+import NumberTheory.CubicMoment.Estimates.QuantitativeNoncube
+import NumberTheory.CubicMoment.Estimates.PoissonTailSum
 
 namespace OAI
 noncomputable section

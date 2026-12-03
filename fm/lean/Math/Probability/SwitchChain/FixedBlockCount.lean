@@ -1,5 +1,5 @@
-import probability.switch_chain.FixedBlockPartitions
-import probability.switch_chain.FiberLabelCounting
+import Probability.SwitchChain.FixedBlockPartitions
+import Probability.SwitchChain.FiberLabelCounting
 
 namespace OAI
 

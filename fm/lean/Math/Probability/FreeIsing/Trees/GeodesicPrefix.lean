@@ -1,4 +1,4 @@
-import probability.free_ising.trees.PathPrefix
+import Probability.FreeIsing.Trees.PathPrefix
 
 namespace OAI
 

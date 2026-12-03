@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.VerifierToCNF
+import Computability.VertexCover.PCP.VerifierToCNF
 
 namespace OAI
 

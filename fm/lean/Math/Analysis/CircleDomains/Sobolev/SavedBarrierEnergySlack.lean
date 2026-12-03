@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SavedBarrierEnergy
-import analysis.circle_domains.sobolev.BarrierEnergyAssembly
+import Analysis.CircleDomains.Sobolev.SavedBarrierEnergy
+import Analysis.CircleDomains.Sobolev.BarrierEnergyAssembly
 
 namespace OAI
 

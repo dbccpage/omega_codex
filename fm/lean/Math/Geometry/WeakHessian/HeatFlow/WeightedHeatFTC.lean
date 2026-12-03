@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.measure.RadialCutoffLp
-import geometry.weak_hessian.heat_flow.WeightedHeatPairing
+import Geometry.WeakHessian.Measure.RadialCutoffLp
+import Geometry.WeakHessian.HeatFlow.WeightedHeatPairing
 
 namespace OAI
 

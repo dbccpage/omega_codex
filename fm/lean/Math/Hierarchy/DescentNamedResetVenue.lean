@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedResetVenue
-import hierarchy.DescentNamedFundedChart
-import hierarchy.DescentDatedActorSetup
-import hierarchy.DescentDatedPublicOutput
+import Hierarchy.DescentDatedResetVenue
+import Hierarchy.DescentNamedFundedChart
+import Hierarchy.DescentDatedActorSetup
+import Hierarchy.DescentDatedPublicOutput
 
 namespace OAI
 /-! # Concrete physical dimensions of the reset-to-reached handover -/

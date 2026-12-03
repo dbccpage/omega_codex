@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerLineAction
-import algebraic_geometry.divisor_class.chern.line.RoughAnti
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerLineAction
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughAnti
 
 /-! # Rough Laplacian -/
 

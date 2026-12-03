@@ -1,8 +1,8 @@
-import probability.invariant_ising.fields.CascadeUnweightedAncestry
-import probability.invariant_ising.fields.SeedForestPairData
-import probability.invariant_ising.fields.NoiseReplicaPairData
-import probability.invariant_ising.arrays.ReplicaPushforward
-import probability.ising_perceptron.SamplingIndependent
+import Probability.InvariantIsing.Fields.CascadeUnweightedAncestry
+import Probability.InvariantIsing.Fields.SeedForestPairData
+import Probability.InvariantIsing.Fields.NoiseReplicaPairData
+import Probability.InvariantIsing.Arrays.ReplicaPushforward
+import Probability.IsingPerceptron.SamplingIndependent
 
 namespace OAI
 

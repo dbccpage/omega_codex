@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongCutoffGradient
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalElliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongCutoffGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalElliptic
 
 /-! # Nested Cutoff Identities -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PrincipalPhysical
-import number_theory.dirichlet_l.detector.PrincipalRemainderBounds
+import NumberTheory.DirichletL.Detector.PrincipalPhysical
+import NumberTheory.DirichletL.Detector.PrincipalRemainderBounds
 
 namespace OAI
 

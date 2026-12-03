@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ExponentialIntegration
-import number_theory.arithmetic_groups.lattices.SolvableLiePreservers
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialIntegration
+import NumberTheory.ArithmeticGroups.Lattices.SolvableLiePreservers
 
 /-! # Matrix Invariant Exponential -/
 

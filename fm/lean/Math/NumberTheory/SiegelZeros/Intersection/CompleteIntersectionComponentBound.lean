@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.estimates.ComponentMultiplicityBound
-import number_theory.siegel_zeros.local_algebra.RegularParameterSelection
+import NumberTheory.SiegelZeros.Estimates.ComponentMultiplicityBound
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularParameterSelection
 
 namespace OAI
 

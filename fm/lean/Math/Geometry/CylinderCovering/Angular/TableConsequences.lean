@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.TableCover
+import Geometry.CylinderCovering.Angular.TableCover
 
 namespace OAI
 

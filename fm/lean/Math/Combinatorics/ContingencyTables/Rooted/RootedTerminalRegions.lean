@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedPhysicalTables
-import combinatorics.contingency_tables.rooted.RootedNearMass
-import combinatorics.contingency_tables.counting.CompanionTerminalRegions
+import Combinatorics.ContingencyTables.Rooted.RootedPhysicalTables
+import Combinatorics.ContingencyTables.Rooted.RootedNearMass
+import Combinatorics.ContingencyTables.Counting.CompanionTerminalRegions
 
 namespace OAI
 

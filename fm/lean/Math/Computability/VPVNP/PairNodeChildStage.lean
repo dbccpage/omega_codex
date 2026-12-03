@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildScanCost
-import computability.vpvnp.PairNodeChildHeader
-import computability.vpvnp.PairTypedVertexJobs
+import Computability.VPVNP.PairNodeChildScanCost
+import Computability.VPVNP.PairNodeChildHeader
+import Computability.VPVNP.PairTypedVertexJobs
 
 /-!
 # The complete child argument stage of a native parent visit

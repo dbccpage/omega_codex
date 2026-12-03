@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecNodeSizeProgram
-import algorithms.subexponential_sat.ExecCNFWidthDriver
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecNodeSizeProgram
+import Algorithms.SubexponentialSAT.ExecCNFWidthDriver
 
 namespace OAI.Algorithms
 

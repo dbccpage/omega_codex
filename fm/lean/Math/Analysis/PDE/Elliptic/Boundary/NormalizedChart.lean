@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.Normal
-import analysis.pde.elliptic.boundary.LocalExtension
+import Analysis.PDE.Elliptic.Boundary.Normal
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
 
 /-! Normalized globally smooth charts agreeing with the actual local IFT
 chart near the closed unit ball, with image in any prescribed neighborhood. -/

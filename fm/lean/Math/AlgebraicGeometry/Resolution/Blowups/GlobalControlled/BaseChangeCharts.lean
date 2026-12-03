@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.ControlledIdealNaturality
-import algebraic_geometry.resolution.blowups.global_blowup.MapGluing
+import AlgebraicGeometry.Resolution.Blowups.Affine.ControlledIdealNaturality
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapGluing
 
 /-! # Base Change Charts -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CloudReplacement
-import computability.vpvnp.GraphRounding
-import computability.vpvnp.LayerWalk
-import computability.vpvnp.PortWalkRealization
+import Computability.VPVNP.CloudReplacement
+import Computability.VPVNP.GraphRounding
+import Computability.VPVNP.LayerWalk
+import Computability.VPVNP.PortWalkRealization
 
 /-!
 # Iterating cloud replacement at a fixed degree

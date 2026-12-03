@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.DerivedMapSquare
-import number_theory.padic_hodge.geometric_comparison.first_three.FunctorialInteger
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreePullback
-import number_theory.padic_hodge.geometric_comparison.integral.DeRhamOneCech
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.DerivedMapSquare
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.FunctorialInteger
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreePullback
+import NumberTheory.PadicHodge.GeometricComparison.Integral.DeRhamOneCech
 
 /-! # Cohomology Projection -/
 

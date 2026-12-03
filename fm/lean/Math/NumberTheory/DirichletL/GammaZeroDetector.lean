@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.hecke.Dyadic
-import number_theory.dirichlet_l.hecke.LogarithmicInput
-import number_theory.dirichlet_l.hecke.DeletionBounds
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Hecke.Dyadic
+import NumberTheory.DirichletL.Hecke.LogarithmicInput
+import NumberTheory.DirichletL.Hecke.DeletionBounds
 import Mathlib.Analysis.Complex.RemovableSingularity
 
 namespace OAI

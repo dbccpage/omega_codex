@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SquareAverageComparison
+import Analysis.CircleDomains.Sobolev.SquareAverageComparison
 
 namespace OAI
 

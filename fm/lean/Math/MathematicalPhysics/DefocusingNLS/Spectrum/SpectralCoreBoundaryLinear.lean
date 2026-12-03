@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeCoreBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeCoreBoundary
 
 namespace OAI
 

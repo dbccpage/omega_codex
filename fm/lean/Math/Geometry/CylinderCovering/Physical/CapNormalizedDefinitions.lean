@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.physical.CapFiniteDefinitions
-import geometry.cylinder_covering.convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Physical.CapFiniteDefinitions
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Symbols
-import number_theory.padic_hodge.integral_comparison.relative.DiagramComplexMap
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Symbols
+import NumberTheory.PadicHodge.IntegralComparison.Relative.DiagramComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
 
 /-! # Change -/
 

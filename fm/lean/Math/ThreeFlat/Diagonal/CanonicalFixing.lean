@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalBlock
+import ThreeFlat.Diagonal.PhysicalBlock
 
 namespace OAI
 /-! # Eliminating the forced words in a block fixing

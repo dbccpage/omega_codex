@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.Extension
-import analysis.sphere_isometry.BarycentricPurity
-import analysis.sphere_isometry.IteratedSubdivision
-import analysis.sphere_isometry.SubdivisionPointRestriction
+import Analysis.SphereIsometry.Extension
+import Analysis.SphereIsometry.BarycentricPurity
+import Analysis.SphereIsometry.IteratedSubdivision
+import Analysis.SphereIsometry.SubdivisionPointRestriction

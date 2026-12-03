@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FieldPointCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FieldPointCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheaf
 
 /-! # Field Coefficient Identity -/
 

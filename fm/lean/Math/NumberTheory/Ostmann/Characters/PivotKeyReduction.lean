@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OriginalPivotTransfer
+import NumberTheory.Ostmann.Construction.OriginalPivotTransfer
 
 namespace OAI
 

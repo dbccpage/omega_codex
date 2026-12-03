@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CompactTransfer
-import analysis.irrational_rotation.analysis.EndpointLoss
+import Analysis.IrrationalRotation.Model.CompactTransfer
+import Analysis.IrrationalRotation.Analysis.EndpointLoss
 
 namespace OAI
 

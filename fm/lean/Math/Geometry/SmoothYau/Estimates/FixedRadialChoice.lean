@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.RadialFiniteDualNorm
+import Geometry.SmoothYau.Geometry.RadialFiniteDualNorm
 
 namespace OAI
 

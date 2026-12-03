@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ShiftedHeightTail
+import Analysis.RieszRectifiability.Kernel.ShiftedHeightTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.LocalCycleDetection
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalCycleDetection
 
 /-! # Residue Cycle Lifting -/
 

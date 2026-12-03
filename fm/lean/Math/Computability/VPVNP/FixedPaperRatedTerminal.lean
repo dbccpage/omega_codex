@@ -1,12 +1,12 @@
-import computability.vpvnp.FixedPaperPairRuns
-import computability.vpvnp.LiveVirtualPairQuietPrelude
-import computability.vpvnp.LiveVirtualPairVertexCounters
-import computability.vpvnp.LiveRatedVertexDeposits
-import computability.vpvnp.LiveRatedTerminalFrames
-import computability.vpvnp.LiveVirtualPairBranchCharge
-import computability.vpvnp.LiveTerminalWorkerTransport
-import computability.vpvnp.LiveRatedArcMemory
-import computability.vpvnp.LiveRatedRowCharges
+import Computability.VPVNP.FixedPaperPairRuns
+import Computability.VPVNP.LiveVirtualPairQuietPrelude
+import Computability.VPVNP.LiveVirtualPairVertexCounters
+import Computability.VPVNP.LiveRatedVertexDeposits
+import Computability.VPVNP.LiveRatedTerminalFrames
+import Computability.VPVNP.LiveVirtualPairBranchCharge
+import Computability.VPVNP.LiveTerminalWorkerTransport
+import Computability.VPVNP.LiveRatedArcMemory
+import Computability.VPVNP.LiveRatedRowCharges
 
 /-! # Assembling the actual selected sites into the fixed terminal program
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.Template
+import Geometry.HyperbolicGroups.Template
 
 namespace OAI
 

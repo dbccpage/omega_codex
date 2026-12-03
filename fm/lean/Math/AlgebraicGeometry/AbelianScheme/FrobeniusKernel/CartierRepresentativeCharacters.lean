@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
-import algebraic_geometry.abelian_scheme.cartier_duality.Evaluation
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Evaluation
 
 /-! # Cartier Representative Characters -/
 

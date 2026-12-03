@@ -1,4 +1,4 @@
-import computability.border_vnp.OrderedMatrixComponents
+import Computability.BorderVNP.OrderedMatrixComponents
 
 /-!
 # Degree-coordinate maps for specialization to words

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.sheaf.CechPullbackTotal
-import algebraic_geometry.divisor_class.chern.FlasqueCechD
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechPullbackTotal
+import AlgebraicGeometry.DivisorClass.Chern.FlasqueCechD
 
 /-! # Vertical Pullback Square -/
 

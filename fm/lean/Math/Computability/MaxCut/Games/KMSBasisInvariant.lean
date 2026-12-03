@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.MatrixFourier
-import computability.max_cut.games.RowErasureSliceQuotient
+import Computability.MaxCut.Games.MatrixFourier
+import Computability.MaxCut.Games.RowErasureSliceQuotient
 
 namespace OAI
 

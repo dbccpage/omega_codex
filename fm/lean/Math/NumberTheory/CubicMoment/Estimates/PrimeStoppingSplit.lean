@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeBins
+import NumberTheory.CubicMoment.Estimates.PrimeBins
 
 namespace OAI
 

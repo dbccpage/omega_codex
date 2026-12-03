@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianResponse
-import probability.sk_barriers.hierarchy.HierarchyLevels
+import Probability.SKBarriers.Gaussian.GaussianResponse
+import Probability.SKBarriers.Hierarchy.HierarchyLevels
 
 namespace OAI
 

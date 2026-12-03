@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCablePhysical
-import computability.border_vnp.GeometryOutputPrefix
-import computability.border_vnp.TransmissionDataColumns
+import Computability.BorderVNP.PackedCablePhysical
+import Computability.BorderVNP.GeometryOutputPrefix
+import Computability.BorderVNP.TransmissionDataColumns
 
 /-! # Native public cable and delivery columns
 

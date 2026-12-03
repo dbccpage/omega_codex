@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ParameterEstimates
-import number_theory.joint_dickman.amplification.OscillatoryTests
+import NumberTheory.JointDickman.Amplification.ParameterEstimates
+import NumberTheory.JointDickman.Amplification.OscillatoryTests
 
 namespace OAI
 

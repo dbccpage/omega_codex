@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DirectedPrimePhase
-import number_theory.ostmann.construction.TransferCompletePhase
+import NumberTheory.Ostmann.Construction.DirectedPrimePhase
+import NumberTheory.Ostmann.Construction.TransferCompletePhase
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.RadialTypeIIntegral
-import number_theory.cubic_moment.estimates.TypeICutoffWindow
-import number_theory.cubic_moment.estimates.TypeIProductFourier
-import number_theory.cubic_moment.estimates.SharpHeightPartition
+import NumberTheory.CubicMoment.Estimates.RadialTypeIIntegral
+import NumberTheory.CubicMoment.Estimates.TypeICutoffWindow
+import NumberTheory.CubicMoment.Estimates.TypeIProductFourier
+import NumberTheory.CubicMoment.Estimates.SharpHeightPartition
 
 namespace OAI
 

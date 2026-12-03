@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PositiveFormPullback
-import algebraic_geometry.abelian_variety.AveragingDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveFormPullback
+import AlgebraicGeometry.AbelianVariety.AveragingDerivative
 
 /-! # Positive Form Average -/
 

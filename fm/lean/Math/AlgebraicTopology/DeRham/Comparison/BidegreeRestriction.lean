@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Bidegree
-import algebraic_topology.de_rham.comparison.ComplexTangent
+import Analysis.DifferentialForms.Manifold.Bidegree
+import AlgebraicTopology.DeRham.Comparison.ComplexTangent
 
 /-! # Bidegree Restriction -/
 

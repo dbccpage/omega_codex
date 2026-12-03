@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.IntrinsicOperators
-import algebraic_geometry.divisor_class.chern.abelian.CechClasses
+import AlgebraicGeometry.DivisorClass.Chern.Cech.IntrinsicOperators
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechClasses
 
 /-! # Sheaf Boundaries -/
 

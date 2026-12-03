@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.site_tensor.OneIndexRelocation
-import linear_algebra.spectral_books.IndependentRelocation
-import linear_algebra.spectral_books.MovingNode
-import linear_algebra.spectral_books.cube_table.CubeCost
+import LinearAlgebra.SpectralBooks.SiteTensor.OneIndexRelocation
+import LinearAlgebra.SpectralBooks.IndependentRelocation
+import LinearAlgebra.SpectralBooks.MovingNode
+import LinearAlgebra.SpectralBooks.CubeTable.CubeCost
 
 /-! # The product endpoint bound for actual exterior splitting nodes
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.AdicCompletionLinear
-import number_theory.padic_hodge.period_invariants.ScalarNullhomotopyEta
+import NumberTheory.PadicHodge.PeriodInvariants.AdicCompletionLinear
+import NumberTheory.PadicHodge.PeriodInvariants.ScalarNullhomotopyEta
 
 /-! # Adic Completion Contraction -/
 

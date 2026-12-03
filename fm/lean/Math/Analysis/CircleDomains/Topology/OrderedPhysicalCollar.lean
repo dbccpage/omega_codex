@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CircleArgumentOrder
-import analysis.circle_domains.selection.CircuitReparametrization
-import analysis.circle_domains.topology.CenteredBoundary
+import Analysis.CircleDomains.Topology.CircleArgumentOrder
+import Analysis.CircleDomains.Selection.CircuitReparametrization
+import Analysis.CircleDomains.Topology.CenteredBoundary
 
 namespace OAI
 

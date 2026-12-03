@@ -1,13 +1,13 @@
-import category_theory.thomason.gray.FixedPathCylinders
-import category_theory.thomason.simplicial.HomotopyFiberPathEquivalence
-import category_theory.thomason.simplicial.KanSimplexContinuousFibers
-import category_theory.thomason.simplicial.RealizationCellClosure
-import category_theory.thomason.simplicial.SingularAcyclicFibers
-import category_theory.thomason.simplicial.SingularCubeNaturality
-import category_theory.thomason.simplicial.SubdivisionFaceImages
-import category_theory.thomason.simplicial.SubdivisionUnions
-import category_theory.thomason.simplicial.TruncationCongruence
-import category_theory.thomason.simplicial.WeakPathSurjectivity
+import CategoryTheory.Thomason.Gray.FixedPathCylinders
+import CategoryTheory.Thomason.Simplicial.HomotopyFiberPathEquivalence
+import CategoryTheory.Thomason.Simplicial.KanSimplexContinuousFibers
+import CategoryTheory.Thomason.Simplicial.RealizationCellClosure
+import CategoryTheory.Thomason.Simplicial.SingularAcyclicFibers
+import CategoryTheory.Thomason.Simplicial.SingularCubeNaturality
+import CategoryTheory.Thomason.Simplicial.SubdivisionFaceImages
+import CategoryTheory.Thomason.Simplicial.SubdivisionUnions
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Simplicial.WeakPathSurjectivity
 import Mathlib.AlgebraicTopology.SimplicialSet.Horn
 import Mathlib.CategoryTheory.LiftingProperties.Adjunction
 

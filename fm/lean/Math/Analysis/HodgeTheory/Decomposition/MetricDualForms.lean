@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.SymbolDifferential
-import analysis.hodge_theory.decomposition.ExteriorPair
+import Analysis.HodgeTheory.Decomposition.SymbolDifferential
+import Analysis.HodgeTheory.Decomposition.ExteriorPair
 
 /-! # Metric Dual Forms -/
 

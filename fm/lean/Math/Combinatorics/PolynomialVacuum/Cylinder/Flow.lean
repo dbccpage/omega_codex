@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.PairingTarget
+import Combinatorics.PolynomialVacuum.Pairing.PairingTarget
 
 namespace OAI
 

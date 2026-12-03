@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapLinearStability
+import Geometry.SurfaceImmersion.Whitney.CrosscapLinearStability
 
 namespace OAI
 

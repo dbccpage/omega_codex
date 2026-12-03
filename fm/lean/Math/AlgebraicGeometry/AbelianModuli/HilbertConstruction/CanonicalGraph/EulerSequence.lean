@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Euler
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.PowerEulerScaling
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.SectionPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Euler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.PowerEulerScaling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.SectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
 
 /-! # Euler Sequence -/
 

@@ -2,7 +2,7 @@ import Mathlib.Analysis.Normed.Lp.PiLp
 import Mathlib.Analysis.Convex.Segment
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 import Mathlib.Tactic
-import linear_algebra.spectral_books.SpineConditioning
+import LinearAlgebra.SpectralBooks.SpineConditioning
 
 /-!
 # The metric of the three-page book

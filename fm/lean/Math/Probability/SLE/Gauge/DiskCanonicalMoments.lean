@@ -1,4 +1,4 @@
-import probability.sle.mass.DiskLevelTests
+import Probability.SLE.Mass.DiskLevelTests
 
 namespace OAI
 

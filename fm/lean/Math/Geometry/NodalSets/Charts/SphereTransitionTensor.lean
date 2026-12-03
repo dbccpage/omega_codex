@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.IntrinsicChartTensor
-import geometry.nodal_sets.charts.SphereTransitionFrame
+import Geometry.NodalSets.Charts.IntrinsicChartTensor
+import Geometry.NodalSets.Charts.SphereTransitionFrame
 
 namespace OAI
 

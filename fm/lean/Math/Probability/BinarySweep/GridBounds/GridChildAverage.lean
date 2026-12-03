@@ -1,8 +1,8 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GroupedMoments
-import probability.binary_sweep.grid_bounds.GroupingGeometry
-import probability.binary_sweep.grid_bounds.GridSplitFree
-import probability.binary_sweep.finite_laws.IndependentPush
+import Probability.BinarySweep.GridBounds.GroupedMoments
+import Probability.BinarySweep.GridBounds.GroupingGeometry
+import Probability.BinarySweep.GridBounds.GridSplitFree
+import Probability.BinarySweep.FiniteLaws.IndependentPush
 
 namespace OAI
 

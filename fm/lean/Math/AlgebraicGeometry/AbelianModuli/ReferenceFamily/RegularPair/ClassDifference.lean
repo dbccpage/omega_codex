@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassAddition
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassZeroCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassZeroCriterion
 
 /-! # Class Difference -/
 

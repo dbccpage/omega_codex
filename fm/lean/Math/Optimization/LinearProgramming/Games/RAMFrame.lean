@@ -1,4 +1,4 @@
-import optimization.linear_programming.games.RAMLayout
+import Optimization.LinearProgramming.Games.RAMLayout
 
 namespace OAI
 namespace Optimization

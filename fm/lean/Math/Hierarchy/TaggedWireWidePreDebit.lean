@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireWideGoodsChange
-import hierarchy.TaggedWirePreDebit
-import hierarchy.ProbeFixedReadbackProducer
-import hierarchy.ProbeFixedRepairWordRoom
+import Hierarchy.TaggedWireWideGoodsChange
+import Hierarchy.TaggedWirePreDebit
+import Hierarchy.ProbeFixedReadbackProducer
+import Hierarchy.ProbeFixedRepairWordRoom
 
 namespace OAI
 /-! # Dated debit of each original physically available commodity -/

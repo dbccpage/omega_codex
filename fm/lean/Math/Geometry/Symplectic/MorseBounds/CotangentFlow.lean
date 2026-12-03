@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.SymplecticFlow
+import Geometry.Symplectic.MorseBounds.SymplecticFlow
 
 namespace OAI
 

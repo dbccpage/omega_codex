@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorTables
-import hierarchy.DescentRotorReset
+import Hierarchy.DescentRotorTables
+import Hierarchy.DescentRotorReset
 
 namespace OAI
 /-! # Routing the packed rows of a good base -/

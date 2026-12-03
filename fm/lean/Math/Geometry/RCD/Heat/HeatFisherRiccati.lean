@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatFisherDimensional
-import geometry.rcd.heat.FisherSourceMoment
-import geometry.rcd.sobolev.ShiftedSobolevProduct
+import Geometry.RCD.Heat.HeatFisherDimensional
+import Geometry.RCD.Heat.FisherSourceMoment
+import Geometry.RCD.Sobolev.ShiftedSobolevProduct
 
 namespace OAI
 

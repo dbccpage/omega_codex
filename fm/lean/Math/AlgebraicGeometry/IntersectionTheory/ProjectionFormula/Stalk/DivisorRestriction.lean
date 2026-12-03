@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.Localization
-import algebraic_geometry.intersection_theory.projection_formula.ValuativeCenterFields
-import algebraic_geometry.intersection_theory.projection_formula.regular.FunctionOrder
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.Localization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ValuativeCenterFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.FunctionOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalOrder
 
 /-! # Divisor Restriction -/
 

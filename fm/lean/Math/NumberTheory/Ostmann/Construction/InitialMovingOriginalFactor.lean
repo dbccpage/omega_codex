@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingCoefficientFactor
-import number_theory.ostmann.construction.InitialHalfBulkProduct
+import NumberTheory.Ostmann.Construction.InitialMovingCoefficientFactor
+import NumberTheory.Ostmann.Construction.InitialHalfBulkProduct
 
 namespace OAI
 

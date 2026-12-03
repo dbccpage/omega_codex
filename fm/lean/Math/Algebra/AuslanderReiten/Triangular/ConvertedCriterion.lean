@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.ConeCriterion
-import algebra.auslander_reiten.triangular.TriangularCochain
-import algebra.auslander_reiten.triangular.ConvertedStructure
+import Algebra.AuslanderReiten.Cones.ConeCriterion
+import Algebra.AuslanderReiten.Triangular.TriangularCochain
+import Algebra.AuslanderReiten.Triangular.ConvertedStructure
 
 namespace OAI
 

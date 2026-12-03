@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimaryIdealMoments
-import number_theory.cubic_moment.estimates.SmoothHeckeMoment
+import NumberTheory.CubicMoment.Estimates.PrimaryIdealMoments
+import NumberTheory.CubicMoment.Estimates.SmoothHeckeMoment
 
 namespace OAI
 

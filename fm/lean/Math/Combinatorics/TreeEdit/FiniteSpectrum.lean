@@ -1,5 +1,5 @@
-import combinatorics.tree_edit.FiniteShifts
-import combinatorics.tree_edit.FiniteFourier
+import Combinatorics.TreeEdit.FiniteShifts
+import Combinatorics.TreeEdit.FiniteFourier
 
 namespace OAI
 

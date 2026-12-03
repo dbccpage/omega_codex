@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.FourierConvolution
-import mathematical_physics.defocusing_nls.linear.FourierAbsolute
-import mathematical_physics.defocusing_nls.linear.SobolevProductWeights
+import MathematicalPhysics.DefocusingNLS.Linear.FourierConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.FourierAbsolute
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevProductWeights
 
 namespace OAI
 

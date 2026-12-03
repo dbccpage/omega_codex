@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CKSPhysicalCoefficients
-import geometry.relativity.cks.CKSTensorFields
+import Geometry.Relativity.CKS.CKSPhysicalCoefficients
+import Geometry.Relativity.CKS.CKSTensorFields
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSlotAddresses
+import Computability.VPVNP.CompressorSlotAddresses
 
 /-!
 # Ordering actual compressor arc records at each endpoint

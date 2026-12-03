@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Basic.Complex.Basic
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.jets.DerivativeIdeals
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.Jets.DerivativeIdeals
 
 namespace OAI
 

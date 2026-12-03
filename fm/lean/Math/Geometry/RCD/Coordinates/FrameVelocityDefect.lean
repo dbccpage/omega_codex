@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FrameResidualDefect
+import Geometry.RCD.Coordinates.FrameResidualDefect
 
 namespace OAI
 

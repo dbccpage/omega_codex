@@ -1,6 +1,6 @@
-import computability.border_vnp.ResiduePinsFinite
-import computability.border_vnp.ResidueSeparableParameter
-import computability.border_vnp.ResidueApproximationMixed
+import Computability.BorderVNP.ResiduePinsFinite
+import Computability.BorderVNP.ResidueSeparableParameter
+import Computability.BorderVNP.ResidueApproximationMixed
 
 /-! # Residue pins on the nonsingular parameter branch
 

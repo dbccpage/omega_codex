@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianHilbertPair
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.EnergyCoercivity
-import algebraic_geometry.divisor_class.chern.HilbertCoerciveEnergyBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianHilbertPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.EnergyCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.HilbertCoerciveEnergyBound
 
 /-! # Laplacian Primitive Bound -/
 

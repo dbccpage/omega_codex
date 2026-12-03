@@ -1,4 +1,4 @@
-import analysis.integral_means.CompactClass
+import Analysis.IntegralMeans.CompactClass
 
 namespace OAI
 

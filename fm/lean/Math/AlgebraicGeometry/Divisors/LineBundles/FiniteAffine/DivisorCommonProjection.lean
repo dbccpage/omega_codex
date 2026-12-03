@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.IntersectionSupport
-import algebraic_geometry.divisors.line_bundles.finite.AffineDivisorGysinProjection
-import algebraic_geometry.divisors.line_bundles.finite_support.GraphBaseRange
-import algebraic_geometry.cycle_class.thom.projection.BothSupportEnlargement
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.IntersectionSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.AffineDivisorGysinProjection
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.GraphBaseRange
+import AlgebraicGeometry.CycleClass.Thom.Projection.BothSupportEnlargement
 
 /-! # Divisor Common Projection -/
 

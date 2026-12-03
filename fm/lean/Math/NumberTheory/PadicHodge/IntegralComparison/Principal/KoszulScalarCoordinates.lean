@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.KoszulTerminalCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul_point.ScalarAmbient
+import NumberTheory.PadicHodge.IntegralComparison.Principal.KoszulTerminalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.ScalarAmbient
 
 /-! # Koszul Scalar Coordinates -/
 

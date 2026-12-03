@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialOrbitExterior
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialOrbitExterior
 import Mathlib.Algebra.Polynomial.Basis
 import Mathlib.RingTheory.Algebraic.Integral
 

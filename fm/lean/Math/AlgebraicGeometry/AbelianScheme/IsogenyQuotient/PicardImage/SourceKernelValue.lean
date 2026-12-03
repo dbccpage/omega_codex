@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceMap
-import algebraic_geometry.picard.homomorphisms.UnbundledGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceMap
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGroup
 
 /-! # Source Kernel Value -/
 

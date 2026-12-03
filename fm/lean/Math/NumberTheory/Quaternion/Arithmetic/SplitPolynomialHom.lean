@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.SplitPolynomials
-import number_theory.quaternion.arithmetic.SplitGroup
-import number_theory.quaternion.arithmetic.PolynomialCurveTransport
-import number_theory.quaternion.arithmetic.SpecialLinearAdeles
+import NumberTheory.Quaternion.Arithmetic.SplitPolynomials
+import NumberTheory.Quaternion.Arithmetic.SplitGroup
+import NumberTheory.Quaternion.Arithmetic.PolynomialCurveTransport
+import NumberTheory.Quaternion.Arithmetic.SpecialLinearAdeles
 
 /-! # Split Polynomial Hom -/
 

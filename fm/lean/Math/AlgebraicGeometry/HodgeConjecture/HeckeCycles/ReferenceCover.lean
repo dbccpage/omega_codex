@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import number_theory.arithmetic_groups.Diagonal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import NumberTheory.ArithmeticGroups.Diagonal
 
 /-! # Reference Cover -/
 

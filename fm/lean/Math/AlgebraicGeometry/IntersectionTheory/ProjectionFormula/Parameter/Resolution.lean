@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.ScalarQuotient
-import algebraic_geometry.intersection_theory.projection_formula.parameter.QuasiIso
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.ScalarQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.QuasiIso
 import Mathlib.RingTheory.Flat.TorsionFree
 
 /-! # Resolution -/

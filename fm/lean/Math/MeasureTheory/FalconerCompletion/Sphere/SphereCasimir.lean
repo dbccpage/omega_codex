@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.SumSqWedge
+import MeasureTheory.FalconerCompletion.Angular.SumSqWedge
 
 namespace OAI
 

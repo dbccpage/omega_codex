@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkBundleAbsolute
-import computability.vpvnp.CompressorRefreshStageFrame
-import computability.vpvnp.CompressorSlotFillFootprint
+import Computability.VPVNP.CompressorShrinkBundleAbsolute
+import Computability.VPVNP.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorSlotFillFootprint
 
 /-!
 # Probes of dense shrinking width, prefix, AB and absolute-ID workers

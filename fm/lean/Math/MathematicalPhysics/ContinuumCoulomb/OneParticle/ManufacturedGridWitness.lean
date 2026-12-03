@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearQuadratureScale
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearQuadratureScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.BallFramePositivity
-import representation_theory.theta.adelic.ComplexPhaseCoordinates
+import RepresentationTheory.Theta.Adelic.BallFramePositivity
+import RepresentationTheory.Theta.Adelic.ComplexPhaseCoordinates
 
 /-! # Hodge Metric Positivity -/
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.estimates.ActualQMomentLower
-import geometry.isometric_immersion.pulses.QPulseFirstJetBudget
+import Geometry.IsometricImmersion.Estimates.ActualQMomentLower
+import Geometry.IsometricImmersion.Pulses.QPulseFirstJetBudget
 
 namespace OAI
 

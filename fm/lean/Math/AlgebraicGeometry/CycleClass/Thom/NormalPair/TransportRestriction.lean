@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.AmbientTransport
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.AmbientTransport
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Transport Restriction -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticGaussianLaplace
+import Probability.InvariantIsing.Magnetic.MagneticGaussianLaplace
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 namespace OAI

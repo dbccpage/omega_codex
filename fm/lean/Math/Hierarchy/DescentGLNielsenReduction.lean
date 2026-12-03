@@ -1,4 +1,4 @@
-import hierarchy.DescentGLNielsenOps
+import Hierarchy.DescentGLNielsenOps
 
 namespace OAI
 /-! # Isolating one coordinate of an arbitrary measured binary linear layout -/

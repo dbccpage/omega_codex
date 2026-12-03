@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.OrderedCechEq
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechEq
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Ordered Cech Zero Gluing -/

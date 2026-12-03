@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Holder
+import Analysis.PDE.Elliptic.Boundary.Holder
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

@@ -1,5 +1,5 @@
-import hierarchy.GraphContractions
-import linear_algebra.spectral_books.PortNetwork
+import Hierarchy.GraphContractions
+import LinearAlgebra.SpectralBooks.PortNetwork
 
 namespace OAI
 /-! # Splitting the vertex coefficients of a contraction into wire ends

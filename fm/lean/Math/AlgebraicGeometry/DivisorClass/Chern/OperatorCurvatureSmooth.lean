@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.OperatorConnectionCurvature
+import AlgebraicGeometry.DivisorClass.Chern.OperatorConnectionCurvature
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 
 /-! # Operator Curvature Smooth -/

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.WeightedPartialSumBound
-import number_theory.ordinary_correlations.absolute_defect.PrimeCount
-import number_theory.ordinary_correlations.absolute_defect.SmoothPart
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightedPartialSumBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCount
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SmoothPart
 
 namespace OAI
 

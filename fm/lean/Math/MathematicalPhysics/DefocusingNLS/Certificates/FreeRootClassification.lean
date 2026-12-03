@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.FreeSymmetryZeros
-import mathematical_physics.defocusing_nls.certificates.FreeOutgoingNonvanishing
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeSymmetryZeros
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeOutgoingNonvanishing
 
 namespace OAI
 

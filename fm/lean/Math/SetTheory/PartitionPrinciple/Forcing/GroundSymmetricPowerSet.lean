@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundGraphValueDescendantWitnesses
+import SetTheory.PartitionPrinciple.Forcing.GroundGraphValueDescendantWitnesses
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.MatrixMetric
-import analysis.affine_bernstein.FlatFCalculus
-import analysis.affine_bernstein.JointTubeMetrics
+import Analysis.AffineBernstein.MatrixMetric
+import Analysis.AffineBernstein.FlatFCalculus
+import Analysis.AffineBernstein.JointTubeMetrics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.AdelicPatch
+import NumberTheory.PrimePackets.AdelicPatch
 
 namespace OAI
 

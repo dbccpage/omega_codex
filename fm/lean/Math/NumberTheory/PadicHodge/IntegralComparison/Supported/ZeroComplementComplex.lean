@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.ZeroComplement
+import NumberTheory.PadicHodge.IntegralComparison.Supported.ZeroComplement
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Zero Complement Complex -/

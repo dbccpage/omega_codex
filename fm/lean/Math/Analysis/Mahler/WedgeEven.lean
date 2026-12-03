@@ -1,5 +1,5 @@
-import analysis.mahler.WedgeAssociativity
-import analysis.mahler.WedgeCalculus
+import Analysis.Mahler.WedgeAssociativity
+import Analysis.Mahler.WedgeCalculus
 
 namespace OAI
 

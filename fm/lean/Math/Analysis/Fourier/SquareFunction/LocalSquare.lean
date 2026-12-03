@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.EuclideanSharp
-import analysis.fourier.square_function.VectorMaximal
+import Analysis.Fourier.SquareFunction.EuclideanSharp
+import Analysis.Fourier.SquareFunction.VectorMaximal
 
 /-! Finite-vector inequalities and normalized Cauchy--Schwarz for oscillation. -/
 

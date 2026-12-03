@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeSparseStage
-import combinatorics.matching_count.algorithm.TreeGeneratedCertificate
-import combinatorics.matching_count.algorithm.TreeCertificate
+import Combinatorics.MatchingCount.Tapes.TreeSparseStage
+import Combinatorics.MatchingCount.Algorithm.TreeGeneratedCertificate
+import Combinatorics.MatchingCount.Algorithm.TreeCertificate
 
 namespace OAI
 

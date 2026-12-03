@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProcessorLoopBurst
+import Computability.BorderVNP.FiniteProcessorLoopBurst
 
 /-! # Physical read interval and native finite-field callback
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.FiniteSmootherApproximation
+import Geometry.SurfaceImmersion.Correction.FiniteSmootherApproximation
 
 namespace OAI
 

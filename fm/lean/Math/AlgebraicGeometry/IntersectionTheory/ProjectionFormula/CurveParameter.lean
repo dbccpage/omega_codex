@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 
 /-! # Curve Parameter -/
 

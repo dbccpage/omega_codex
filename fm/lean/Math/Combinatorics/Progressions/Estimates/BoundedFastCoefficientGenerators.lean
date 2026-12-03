@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.FastCoefficientSpanning
+import Combinatorics.Progressions.Linear.FastCoefficientSpanning
 
 namespace OAI
 

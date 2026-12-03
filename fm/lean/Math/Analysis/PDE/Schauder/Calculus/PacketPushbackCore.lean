@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.parameter.Value
-import analysis.pde.schauder.calculus.PositiveImplicitFamily
-import analysis.pde.schauder.calculus.PhysicalPushback
+import Analysis.PDE.Schauder.Calculus.Parameter.Value
+import Analysis.PDE.Schauder.Calculus.PositiveImplicitFamily
+import Analysis.PDE.Schauder.Calculus.PhysicalPushback
 
 open Set Module
 open scoped ContDiff ComplexOrder Matrix.Norms.Elementwise

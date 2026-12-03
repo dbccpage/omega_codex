@@ -1,5 +1,5 @@
-import analysis.fourier.cone.Diagonal
-import analysis.fourier.restriction.LocalSmoothing
+import Analysis.Fourier.Cone.Diagonal
+import Analysis.Fourier.Restriction.LocalSmoothing
 
 open OAI.Analysis.Fourier.Wave
 

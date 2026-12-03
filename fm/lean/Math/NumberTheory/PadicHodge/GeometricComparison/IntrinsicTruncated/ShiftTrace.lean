@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftSerreTrace
-import number_theory.padic_hodge.integral_comparison.finite_etale.IntrinsicTraceBijective
-import number_theory.padic_hodge.integral_comparison.intrinsic.FiniteEtaleCoverTrace
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftSerreTrace
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.IntrinsicTraceBijective
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FiniteEtaleCoverTrace
 
 /-! # Shift Trace -/
 

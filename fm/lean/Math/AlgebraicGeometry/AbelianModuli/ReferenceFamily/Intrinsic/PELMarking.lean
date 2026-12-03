@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.NumberFieldAction
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalLattice
-import algebraic_geometry.abelian_moduli.reference_family.Datum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.NumberFieldAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
 
 /-! # PEL Marking -/
 

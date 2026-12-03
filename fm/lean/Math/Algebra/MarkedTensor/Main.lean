@@ -1,3 +1,3 @@
-import algebra.marked_tensor.Holonomy
-import algebra.marked_tensor.PolynomialAdjoint
-import algebra.frobenius_obstruction.Obstruction
+import Algebra.MarkedTensor.Holonomy
+import Algebra.MarkedTensor.PolynomialAdjoint
+import Algebra.FrobeniusObstruction.Obstruction

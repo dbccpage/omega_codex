@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.AngularMoment2
-import measure_theory.falconer_completion.shells.IntegrableCoeffNormPower
+import MeasureTheory.FalconerCompletion.Graphs.AngularMoment2
+import MeasureTheory.FalconerCompletion.Shells.IntegrableCoeffNormPower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.dynamics.Squared
-import probability.log_concave.dynamics.NormSubSqThree
+import Probability.LogConcave.Dynamics.Squared
+import Probability.LogConcave.Dynamics.NormSubSqThree
 
 namespace OAI
 

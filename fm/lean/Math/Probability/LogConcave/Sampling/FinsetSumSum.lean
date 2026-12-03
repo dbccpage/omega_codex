@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.AnalyticBase
-import probability.log_concave.jet_estimates.Squared
+import Probability.LogConcave.Sampling.AnalyticBase
+import Probability.LogConcave.JetEstimates.Squared
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.SmoothRepresentative
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.AntiRepresentative
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.SmoothRepresentative
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.AntiRepresentative
 
 /-! # Smooth Anti -/
 

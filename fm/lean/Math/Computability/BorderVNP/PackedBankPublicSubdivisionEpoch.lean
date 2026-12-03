@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankPublicSubdivision
-import computability.border_vnp.PackedHistoryOuterPrivateSites
-import computability.border_vnp.PackedSiteRecords
-import computability.border_vnp.ShortenEpochRoundDenseExecutionRecords
+import Computability.BorderVNP.PackedBankPublicSubdivision
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedSiteRecords
+import Computability.BorderVNP.ShortenEpochRoundDenseExecutionRecords
 
 /-! # Public record cap at the actual inputs of an enriched epoch -/
 

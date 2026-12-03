@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.AugmentInverse
+import Algebra.OddKaplansky.AugmentInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CompactTestHarmonicReplacements
-import geometry.rcd.harmonic.InnerHarmonicLimit
+import Geometry.RCD.Sobolev.CompactTestHarmonicReplacements
+import Geometry.RCD.Harmonic.InnerHarmonicLimit
 
 namespace OAI
 

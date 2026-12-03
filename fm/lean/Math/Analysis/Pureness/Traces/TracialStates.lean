@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.Fullness
+import Analysis.Pureness.Divisibility.Fullness
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 
 namespace OAI

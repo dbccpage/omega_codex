@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedActualCommon
-import number_theory.cubic_moment.decomposition.StoppedDivisorModel
-import number_theory.cubic_moment.decomposition.StoppedDivisorCutoff
+import NumberTheory.CubicMoment.Decomposition.StoppedActualCommon
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorModel
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorCutoff
 
 namespace OAI
 

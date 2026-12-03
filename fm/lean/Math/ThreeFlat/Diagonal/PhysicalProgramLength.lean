@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.ProgramDirectoryData
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.ProgramDirectoryData
 
 namespace OAI
 /-! # Stage count of the physical program on each realized history -/

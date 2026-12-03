@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedIssuedRoles
-import hierarchy.DescentIssuedOrdinalRoom
-import hierarchy.DescentIssuedQueryBudget
+import Hierarchy.DescentDatedIssuedRoles
+import Hierarchy.DescentIssuedOrdinalRoom
+import Hierarchy.DescentIssuedQueryBudget
 
 namespace OAI
 /-! Reconstruct all seven native ordinal fields from the actual retained, rotor and public tickets. -/

@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ResidueIntervalCount
+import NumberTheory.EgyptianFractions.ResidueIntervalCount
 
 namespace OAI
 noncomputable section

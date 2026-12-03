@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.BorelRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.ShellCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Characters
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeScalarExtension
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BorelRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.ShellCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Characters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeScalarExtension
 
 /-! # Constant Term -/
 

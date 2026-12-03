@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tensor.TensorClassification
-import analysis.kadison_similarity.tensor.EndpointBounds
+import Analysis.KadisonSimilarity.Tensor.TensorClassification
+import Analysis.KadisonSimilarity.Tensor.EndpointBounds
 
 namespace OAI
 

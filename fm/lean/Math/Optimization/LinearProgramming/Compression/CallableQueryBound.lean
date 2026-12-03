@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.CallableDirectProxy
-import optimization.linear_programming.compression.PreparedWindow
+import Optimization.LinearProgramming.Compression.CallableDirectProxy
+import Optimization.LinearProgramming.Compression.PreparedWindow
 
 /-! A uniform allocation and time polynomial for repeated native proxy comparisons. -/
 namespace OAI

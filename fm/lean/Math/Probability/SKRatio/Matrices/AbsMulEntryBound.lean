@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianCoordinateMemLp
-import probability.sk_ratio.matrices.IntegralAbsSet
+import Probability.SKRatio.Matrices.GaussianCoordinateMemLp
+import Probability.SKRatio.Matrices.IntegralAbsSet
 
 namespace OAI
 

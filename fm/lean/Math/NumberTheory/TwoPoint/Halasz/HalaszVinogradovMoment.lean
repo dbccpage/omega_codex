@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszVinogradovOrthogonality
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovOrthogonality
 
 namespace OAI
 

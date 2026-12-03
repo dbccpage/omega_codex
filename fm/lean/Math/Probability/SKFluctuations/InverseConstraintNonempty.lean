@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.InverseControlMeasureCalculus
+import Probability.SKFluctuations.InverseControlMeasureCalculus
 
 namespace OAI
 

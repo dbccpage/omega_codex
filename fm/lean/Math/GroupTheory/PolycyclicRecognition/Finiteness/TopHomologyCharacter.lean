@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.HomologyOrientationEquiv
-import group_theory.polycyclic_recognition.algebra.RankOneCharacter
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyOrientationEquiv
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneCharacter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNRestrictionOrder
+import Combinatorics.Chromatic.Walls.HNRestrictionOrder
 
 namespace OAI
 

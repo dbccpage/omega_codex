@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockTateCoordinates
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteGeneration
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockTateCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteGeneration
 
 /-! # Tate Block Basis -/
 

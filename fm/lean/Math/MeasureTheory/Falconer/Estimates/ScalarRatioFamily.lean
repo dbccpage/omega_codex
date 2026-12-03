@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarZoom
+import MeasureTheory.Falconer.Estimates.ScalarZoom
 
 namespace OAI
 

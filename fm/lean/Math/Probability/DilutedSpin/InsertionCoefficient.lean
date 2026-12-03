@@ -1,5 +1,5 @@
-import probability.diluted_spin.RawPatternIdentity
-import probability.diluted_spin.ReservoirShapeLimit
+import Probability.DilutedSpin.RawPatternIdentity
+import Probability.DilutedSpin.ReservoirShapeLimit
 
 namespace OAI
 

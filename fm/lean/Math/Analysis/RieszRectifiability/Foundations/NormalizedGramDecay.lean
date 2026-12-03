@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.GeometricGramRows
+import Analysis.RieszRectifiability.Foundations.GeometricGramRows
 
 namespace OAI
 

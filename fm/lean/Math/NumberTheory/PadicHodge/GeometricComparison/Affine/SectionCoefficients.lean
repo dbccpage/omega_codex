@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.CoordinateLocalization
-import algebraic_geometry.crystalline.cohomology.affine.Cech
+import NumberTheory.PadicHodge.GeometricComparison.Affine.CoordinateLocalization
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Cech
 
 /-! # Section Coefficients -/
 

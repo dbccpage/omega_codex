@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SmoothFunctionAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OscillatorHomAssembly
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SmoothFunctionAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OscillatorHomAssembly
 
 /-! # Oscillator Closure -/
 

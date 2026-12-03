@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.CanonicalComplexPrefix
-import number_theory.two_point.walks.RetainedBoundaryScale
+import NumberTheory.TwoPoint.Walks.CanonicalComplexPrefix
+import NumberTheory.TwoPoint.Walks.RetainedBoundaryScale
 
 namespace OAI
 

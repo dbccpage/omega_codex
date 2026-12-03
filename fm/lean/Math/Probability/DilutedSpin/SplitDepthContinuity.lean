@@ -1,5 +1,5 @@
-import probability.diluted_spin.HistoryGeometry
-import probability.diluted_spin.ShapeMean
+import Probability.DilutedSpin.HistoryGeometry
+import Probability.DilutedSpin.ShapeMean
 
 namespace OAI
 

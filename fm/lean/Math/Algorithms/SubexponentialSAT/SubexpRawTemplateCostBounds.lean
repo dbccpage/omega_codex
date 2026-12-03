@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawTemplateBounds
-import algorithms.subexponential_sat.SubexpRawTemplateContext
-import algorithms.subexponential_sat.SubexpFactorRoutingBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawTemplateBounds
+import Algorithms.SubexponentialSAT.SubexpRawTemplateContext
+import Algorithms.SubexponentialSAT.SubexpFactorRoutingBounds
 
 namespace OAI.Algorithms
 

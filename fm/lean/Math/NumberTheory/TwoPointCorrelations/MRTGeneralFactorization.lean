@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTGeneralPrimeMean
+import NumberTheory.TwoPointCorrelations.MRTGeneralPrimeMean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.directional_walk.DirectionalReduction
+import Probability.DirectionalWalk.DirectionalReduction
 
 namespace OAI
 

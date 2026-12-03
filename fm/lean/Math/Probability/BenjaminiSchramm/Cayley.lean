@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.FullConclusion
+import Probability.BenjaminiSchramm.FullConclusion
 import Mathlib.Combinatorics.SimpleGraph.Cayley
 
 namespace OAI

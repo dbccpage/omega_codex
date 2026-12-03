@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.potentials.SmoothMetricLipschitz
-import geometry.weak_mtw.potentials.IntermediateParameterFamily
-import geometry.weak_mtw.potentials.UniformLocalLipschitz
+import Geometry.WeakMTW.Potentials.SmoothMetricLipschitz
+import Geometry.WeakMTW.Potentials.IntermediateParameterFamily
+import Geometry.WeakMTW.Potentials.UniformLocalLipschitz
 
 namespace OAI
 

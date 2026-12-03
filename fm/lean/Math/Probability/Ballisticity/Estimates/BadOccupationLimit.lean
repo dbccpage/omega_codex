@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.stationary.BadCrossingEpisodes
+import Probability.Ballisticity.Stationary.BadCrossingEpisodes
 
 namespace OAI
 

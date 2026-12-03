@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.FourierSecondMoment
-import number_theory.egyptian_fractions.FejerBounds
+import NumberTheory.EgyptianFractions.FourierSecondMoment
+import NumberTheory.EgyptianFractions.FejerBounds
 
 namespace OAI
 noncomputable section

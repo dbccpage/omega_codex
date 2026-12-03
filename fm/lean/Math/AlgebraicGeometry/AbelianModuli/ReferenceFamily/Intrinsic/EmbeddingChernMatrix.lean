@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingTracePairing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingHodgeRanks
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingTracePairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingHodgeRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianMarking
 
 /-! # Embedding Chern Matrix -/
 

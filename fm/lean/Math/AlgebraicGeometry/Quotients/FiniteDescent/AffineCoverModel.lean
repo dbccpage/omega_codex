@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CechCoverHomology
+import AlgebraicGeometry.Quotients.FiniteDescent.CechCoverHomology
 
 /-! # Affine Cover Model -/
 

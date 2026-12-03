@@ -1,6 +1,6 @@
-import analysis.ancient_flat.kernel.ClassicalBase
-import analysis.ancient_flat.evolution.MovingUnique
-import analysis.ancient_flat.evolution.DilationCore
+import Analysis.AncientFlat.Kernel.ClassicalBase
+import Analysis.AncientFlat.Evolution.MovingUnique
+import Analysis.AncientFlat.Evolution.DilationCore
 
 namespace OAI
 noncomputable section

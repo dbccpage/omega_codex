@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.StationaryApproximation
-import probability.sk_barriers.parisi.QuantileWeakCompactness
-import probability.sk_barriers.parisi.CDFWeakLimit
+import Probability.SKBarriers.Scalar.StationaryApproximation
+import Probability.SKBarriers.Parisi.QuantileWeakCompactness
+import Probability.SKBarriers.Parisi.CDFWeakLimit
 
 namespace OAI
 

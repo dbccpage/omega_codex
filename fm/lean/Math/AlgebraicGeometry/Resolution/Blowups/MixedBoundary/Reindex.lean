@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.Equations
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
-import algebraic_geometry.resolution.blowups.boundary.OpenChartRestriction
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.Equations
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartRestriction
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
 
 /-! # Reindex -/
 

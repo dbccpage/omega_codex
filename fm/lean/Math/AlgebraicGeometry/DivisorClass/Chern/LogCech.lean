@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.Obj
-import algebraic_geometry.divisor_class.chern.Logarithms
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Obj
+import AlgebraicGeometry.DivisorClass.Chern.Logarithms
 
 /-! # Log Cech -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeFeatureShortError
-import number_theory.joint_dickman.counting.PrescribedCenterShort
+import NumberTheory.JointDickman.Arithmetic.PrimeFeatureShortError
+import NumberTheory.JointDickman.Counting.PrescribedCenterShort
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.CardFilterContainment
-import combinatorics.ramsey_five.decoding.OffFiberPairs
+import Combinatorics.RamseyFive.Geometry.CardFilterContainment
+import Combinatorics.RamseyFive.Decoding.OffFiberPairs
 
 namespace OAI
 

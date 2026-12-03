@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SampledHistogramError
-import number_theory.joint_dickman.amplification.FourierProfileTail
+import NumberTheory.JointDickman.Probability.SampledHistogramError
+import NumberTheory.JointDickman.Amplification.FourierProfileTail
 
 namespace OAI
 

@@ -14,10 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SubdivisionAffineMesh
+import AlgebraicTopology.Singular.SubdivisionAffineMesh
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Analysis.Normed.Module.Convex
-import algebraic_topology.singular.ExcisionLebesgue
+import AlgebraicTopology.Singular.ExcisionLebesgue
 
 /-! # Subdivision Affine Relative Mesh -/
 

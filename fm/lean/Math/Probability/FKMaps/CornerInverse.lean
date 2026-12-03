@@ -1,4 +1,4 @@
-import probability.fk_maps.CornerInsertion
+import Probability.FKMaps.CornerInsertion
 
 namespace OAI
 

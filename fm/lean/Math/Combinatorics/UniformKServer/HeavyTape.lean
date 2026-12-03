@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyFiniteLaw
+import Combinatorics.UniformKServer.HeavyFiniteLaw
 
 namespace OAI
 

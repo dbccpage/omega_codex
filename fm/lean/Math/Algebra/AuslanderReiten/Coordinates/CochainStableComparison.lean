@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.StableHomotopyIso
-import algebra.auslander_reiten.cones.CochainCokernel
+import Algebra.AuslanderReiten.Stable.StableHomotopyIso
+import Algebra.AuslanderReiten.Cones.CochainCokernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarCompactExtremal
+import Geometry.EinsteinFour.ScalarCompactExtremal
 
 namespace OAI
 

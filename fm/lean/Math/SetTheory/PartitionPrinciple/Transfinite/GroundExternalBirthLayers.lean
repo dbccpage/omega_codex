@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ExternalFamilySlotCodes
-import set_theory.partition_principle.geometry.GroundPreparationFamilyImages
+import SetTheory.PartitionPrinciple.Definability.ExternalFamilySlotCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundPreparationFamilyImages
 
 namespace OAI
 

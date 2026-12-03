@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.GammaColumnMixed
-import geometry.rcd.sobolev.OrthonormalHarmonicLipschitz
+import Geometry.RCD.Sobolev.GammaColumnMixed
+import Geometry.RCD.Sobolev.OrthonormalHarmonicLipschitz
 
 namespace OAI
 

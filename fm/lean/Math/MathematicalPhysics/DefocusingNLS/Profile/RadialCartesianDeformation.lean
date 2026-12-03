@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformDeformation
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Asymptotics.Lemmas
 

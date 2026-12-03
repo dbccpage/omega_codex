@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedHomDescent
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.QuotientFactor
-import algebraic_geometry.abelian_scheme.torsion_quotient.Quasi
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedHomDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.QuotientFactor
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Quasi
 
 /-! # Recovered Descent -/
 

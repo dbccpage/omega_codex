@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.HermitianGaussianQuadratic
-import probability.invariant_ising.gaussian.GaussianGramResolvent
+import Probability.InvariantIsing.Gaussian.HermitianGaussianQuadratic
+import Probability.InvariantIsing.Gaussian.GaussianGramResolvent
 
 namespace OAI
 

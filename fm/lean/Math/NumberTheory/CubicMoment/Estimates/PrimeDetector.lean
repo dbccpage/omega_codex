@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FixedScalePowers
-import number_theory.cubic_gram.Mobius
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
+import NumberTheory.CubicGram.Mobius
 
 namespace OAI
 

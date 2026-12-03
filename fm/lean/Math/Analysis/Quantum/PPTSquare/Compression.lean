@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.TraceCompletion
+import Analysis.Quantum.PPTSquare.TraceCompletion
 
 namespace OAI
 

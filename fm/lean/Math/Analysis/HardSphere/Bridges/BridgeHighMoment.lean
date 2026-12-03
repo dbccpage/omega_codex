@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.PathLift
-import analysis.hard_sphere.bridges.MeshLegHit
+import Analysis.HardSphere.Cutoffs.PathLift
+import Analysis.HardSphere.Bridges.MeshLegHit
 
 namespace OAI
 

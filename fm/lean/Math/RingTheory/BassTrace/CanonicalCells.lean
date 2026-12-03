@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.CellTriangulation
+import RingTheory.BassTrace.CellTriangulation
 
 namespace OAI
 

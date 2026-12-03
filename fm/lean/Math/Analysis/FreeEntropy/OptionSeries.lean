@@ -1,4 +1,4 @@
-import analysis.free_entropy.SpectralMatrixProducer
+import Analysis.FreeEntropy.SpectralMatrixProducer
 
 namespace OAI
 

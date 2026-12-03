@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PrincipalExteriorGerm
+import Analysis.CircleDomains.Selection.PrincipalExteriorGerm
 
 namespace OAI
 

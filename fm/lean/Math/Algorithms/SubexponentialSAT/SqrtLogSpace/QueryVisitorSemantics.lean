@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorCorrect
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorLoad
-import algorithms.subexponential_sat.sqrt_log_space.QueryRepresentativeFold
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleSource
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorHead
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleWords
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorLoad
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryRepresentativeFold
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleSource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorHead
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleWords
 
 /-! Concrete execution of the two representative passes. The saved frame
 stack is traversed in place, and every semantic dictionary is the one written

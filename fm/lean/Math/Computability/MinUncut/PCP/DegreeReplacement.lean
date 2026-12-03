@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.GraphTables
+import Computability.MinUncut.PCP.GraphTables
 
 namespace OAI
 

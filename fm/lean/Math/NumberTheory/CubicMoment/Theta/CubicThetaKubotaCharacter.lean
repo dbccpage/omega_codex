@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaKubotaMultiplication
+import NumberTheory.CubicMoment.Theta.CubicThetaKubotaMultiplication
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.EmbeddedMultiplicationHilbertPolynomials
-import arithmetic_geometry.ordinary_locus.openness.FiniteFlatProjectiveDegree
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationRank
+import ArithmeticGeometry.OrdinaryLocus.Openness.EmbeddedMultiplicationHilbertPolynomials
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteFlatProjectiveDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationRank
 
 /-! # Multiplication Degree -/
 

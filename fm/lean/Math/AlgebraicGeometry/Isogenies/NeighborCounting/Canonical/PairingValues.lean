@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedKernelOf
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedPolarizationAdapter
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedKernelOf
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedPolarizationAdapter
 
 /-! # Pairing Values -/
 

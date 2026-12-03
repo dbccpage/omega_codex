@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.AssignmentGeneration
-import group_theory.simple_amenable.central_covers.AlphabetAlignedGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.AssignmentGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.AlphabetAlignedGeneration
 
 namespace OAI
 

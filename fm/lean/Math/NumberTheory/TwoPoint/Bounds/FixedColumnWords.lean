@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.HighRankWordEvents
+import NumberTheory.TwoPoint.Walks.HighRankWordEvents
 import Mathlib.Data.List.OfFn
 
 namespace OAI

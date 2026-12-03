@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.WittFiniteBasis
-import number_theory.padic_hodge.period_invariants.FiniteEtalePerfectAlgebra
+import NumberTheory.PadicHodge.PeriodInvariants.WittFiniteBasis
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtalePerfectAlgebra
 
 /-! # Finite Etale Witt Module -/
 

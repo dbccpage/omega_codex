@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundStructuralForcingHistoryConstruction
-import set_theory.partition_principle.forcing.StructuralAssignmentActionLaws
-import set_theory.partition_principle.geometry.PresentedRowAssignmentTotality
+import SetTheory.PartitionPrinciple.Forcing.GroundStructuralForcingHistoryConstruction
+import SetTheory.PartitionPrinciple.Forcing.StructuralAssignmentActionLaws
+import SetTheory.PartitionPrinciple.Geometry.PresentedRowAssignmentTotality
 
 namespace OAI
 

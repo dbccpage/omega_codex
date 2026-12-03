@@ -1,5 +1,5 @@
-import probability.matroid_prophet.pivots.Basic
-import probability.matroid_prophet.pivots.GreedyScan
+import Probability.MatroidProphet.Pivots.Basic
+import Probability.MatroidProphet.Pivots.GreedyScan
 
 namespace OAI
 

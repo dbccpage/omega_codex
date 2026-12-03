@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.FieldCalculus
-import analysis.pde.elliptic.boundary.schauder.Drift
-import analysis.pde.dirichlet.RealOperator
+import Analysis.PDE.Elliptic.Boundary.FieldCalculus
+import Analysis.PDE.Elliptic.Boundary.Schauder.Drift
+import Analysis.PDE.Dirichlet.RealOperator
 
 /-! Exact differentiation by a variable vector field.  Unlike a rigid-motion
 commutator, this retains the curvature terms needed for a boundary chart. -/

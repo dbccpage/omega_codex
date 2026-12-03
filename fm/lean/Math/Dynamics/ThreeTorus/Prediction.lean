@@ -1,4 +1,4 @@
-import dynamics.three_torus.TensorPackets
+import Dynamics.ThreeTorus.TensorPackets
 
 namespace OAI
 

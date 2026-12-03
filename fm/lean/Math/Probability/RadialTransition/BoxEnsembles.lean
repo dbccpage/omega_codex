@@ -1,4 +1,4 @@
-import probability.radial_transition.DeletedInteractions
+import Probability.RadialTransition.DeletedInteractions
 
 namespace OAI
 

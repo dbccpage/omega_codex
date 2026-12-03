@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OppositeCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TraceFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OppositeCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TraceFrame
 
 /-! # Oriented Trace Frame -/
 

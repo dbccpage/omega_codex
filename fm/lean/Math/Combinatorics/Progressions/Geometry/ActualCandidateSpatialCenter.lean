@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedExternalCandidateSamplerFamily
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidateSamplerFamily
 
 namespace OAI
 

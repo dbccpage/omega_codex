@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralDividedDifferenceEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDividedDifferenceEstimate
 
 namespace OAI
 

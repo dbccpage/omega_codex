@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.Annihilation
+import Analysis.Laughlin.Fock.Annihilation
 
 namespace OAI
 

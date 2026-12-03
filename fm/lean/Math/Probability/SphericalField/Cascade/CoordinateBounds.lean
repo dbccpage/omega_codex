@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.gaussian.Fractional
+import Probability.SphericalField.Gaussian.Fractional
 
 namespace OAI
 

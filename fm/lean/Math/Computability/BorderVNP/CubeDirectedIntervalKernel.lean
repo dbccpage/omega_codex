@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeDirectedInterval
+import Computability.BorderVNP.CubeDirectedInterval
 
 /-! # Native per-cable instruction block for the public cube-packet interval pass -/
 

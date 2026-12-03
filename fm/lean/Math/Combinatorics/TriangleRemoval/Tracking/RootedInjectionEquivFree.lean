@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.RootedTemplates
+import Combinatorics.TriangleRemoval.Embeddings.RootedTemplates
 
 namespace OAI
 

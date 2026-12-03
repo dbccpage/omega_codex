@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PathForest
+import Combinatorics.TriangleRemoval.Process.PathForest
 
 namespace OAI
 

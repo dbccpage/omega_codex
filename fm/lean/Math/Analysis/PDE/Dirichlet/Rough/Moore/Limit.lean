@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.VaryingCoefficientLimit
-import analysis.normed.function.holder.C2HolderEquationLimit
-import linear_algebra.moore.Boundary
+import Analysis.PDE.Dirichlet.VaryingCoefficientLimit
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
+import LinearAlgebra.Moore.Boundary
 
 open Set Module Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise BoundedContinuousFunction

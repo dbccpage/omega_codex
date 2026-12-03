@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameCech
-import number_theory.padic_hodge.geometric_comparison.bounded.CechConeGlobal
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
-import algebraic_geometry.crystalline.cohomology.affine.OpenFiniteProductPreservation
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameCech
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CechConeGlobal
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.OpenFiniteProductPreservation
 
 /-! # Global Edge -/
 

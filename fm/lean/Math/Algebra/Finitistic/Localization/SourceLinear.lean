@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.SourceVerdier
+import Algebra.Finitistic.Localization.SourceVerdier
 
 namespace OAI
 noncomputable section

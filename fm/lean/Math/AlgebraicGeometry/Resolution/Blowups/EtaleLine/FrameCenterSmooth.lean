@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale_line.HorizontalDerivation
-import algebraic_geometry.resolution.blowups.DualFrameBlowupSmooth
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.HorizontalDerivation
+import AlgebraicGeometry.Resolution.Blowups.DualFrameBlowupSmooth
 
 /-! # Frame Center Smooth -/
 

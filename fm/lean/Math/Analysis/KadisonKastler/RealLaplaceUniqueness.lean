@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.LocalLaplaceUniqueness
+import Analysis.KadisonKastler.LocalLaplaceUniqueness
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 import Mathlib.MeasureTheory.Measure.OpenPos
 

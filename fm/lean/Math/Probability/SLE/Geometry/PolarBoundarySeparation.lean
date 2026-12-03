@@ -1,5 +1,5 @@
-import probability.sle.geometry.ClosedArcCrossing
-import probability.sle.loewner.UnivalentArcRayCrossing
+import Probability.SLE.Geometry.ClosedArcCrossing
+import Probability.SLE.Loewner.UnivalentArcRayCrossing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.BallArithmetic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnitaryMatrix
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnitaryMatrix
 
 /-! # Theta Archimedean Action -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ChartDerivation
-import algebraic_geometry.resolution.blowups.ControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.ChartDerivation
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransform
 
 /-! # Differential Blowup Transform -/
 

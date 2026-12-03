@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.GradedTopCoordinates
-import combinatorics.progressions.linear.SplitPreimageSpanning
+import Combinatorics.Progressions.Geometry.GradedTopCoordinates
+import Combinatorics.Progressions.Linear.SplitPreimageSpanning
 
 namespace OAI
 

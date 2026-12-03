@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TypicalCharacterEndpoints
-import number_theory.ostmann.construction.TargetPrimeWords
+import NumberTheory.Ostmann.Construction.TypicalCharacterEndpoints
+import NumberTheory.Ostmann.Construction.TargetPrimeWords
 
 namespace OAI
 

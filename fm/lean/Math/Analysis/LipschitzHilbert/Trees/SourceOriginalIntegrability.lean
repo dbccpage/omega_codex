@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedMaskSums
+import Analysis.LipschitzHilbert.Trees.SourceAssignedMaskSums
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.ScaledSmoothSeries
+import Analysis.Conductivity.Variational.ScaledSmoothSeries
 
 namespace OAI
 

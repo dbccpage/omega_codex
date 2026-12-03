@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingStepLipschitz
-import mathematical_physics.defocusing_nls.linear.ExpandingStepExistence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStepLipschitz
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStepExistence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.rcd_heat.Foundations
+import Analysis.RCDHeat.Foundations
 import Mathlib.MeasureTheory.Measure.Real
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelRecoveryTarget
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelPointFamilyIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PresentationIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelProjectionIdentities
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelRecoveryTarget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelPointFamilyIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PresentationIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelProjectionIdentities
 
 /-! # Point Recovery Target -/
 

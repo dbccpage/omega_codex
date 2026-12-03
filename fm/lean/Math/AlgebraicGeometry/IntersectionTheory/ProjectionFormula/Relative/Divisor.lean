@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.FiberDimension
-import algebraic_geometry.intersection_theory.projection_formula.generic.FiberFields
-import algebraic_geometry.intersection_theory.projection_formula.FunctionDivisor
-import algebraic_geometry.intersection_theory.projection_formula.BirationalPrincipalDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.FiberDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.FiberFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FunctionDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalPrincipalDivisor
 
 /-! # Divisor -/
 

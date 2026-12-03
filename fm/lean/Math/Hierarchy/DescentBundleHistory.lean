@@ -1,4 +1,4 @@
-import hierarchy.DescentBoundedBitHistory
+import Hierarchy.DescentBoundedBitHistory
 
 namespace OAI
 /-! # Whole payload operands of an ordinary retained local history -/

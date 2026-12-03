@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalWindowRescaling
-import analysis.lipschitz_hilbert.fourier.PartitionedBandFormL1
+import Analysis.LipschitzHilbert.Fourier.VerticalWindowRescaling
+import Analysis.LipschitzHilbert.Fourier.PartitionedBandFormL1
 
 namespace OAI
 

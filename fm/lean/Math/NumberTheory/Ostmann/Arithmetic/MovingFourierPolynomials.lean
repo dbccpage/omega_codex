@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingFourierFactor
-import number_theory.ostmann.characters.PolynomialWeightPair
-import number_theory.ostmann.construction.TransferConjugations
+import NumberTheory.Ostmann.Arithmetic.MovingFourierFactor
+import NumberTheory.Ostmann.Characters.PolynomialWeightPair
+import NumberTheory.Ostmann.Construction.TransferConjugations
 
 namespace OAI
 

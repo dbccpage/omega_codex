@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.PointSectionAvoidance
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.RingSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.PointSectionAvoidance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.RingSectionBasis
 
 /-! # Finite Point Section Avoidance -/
 

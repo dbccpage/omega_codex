@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PhysicalPoisson
-import analysis.coulomb_radii.thomas_fermi.TFInterior
-import analysis.coulomb_radii.thomas_fermi.LpParameter
-import analysis.coulomb_radii.thomas_fermi.TFCountTest
+import Analysis.CoulombRadii.FieldAnalysis.PhysicalPoisson
+import Analysis.CoulombRadii.ThomasFermi.TFInterior
+import Analysis.CoulombRadii.ThomasFermi.LpParameter
+import Analysis.CoulombRadii.ThomasFermi.TFCountTest
 
 namespace OAI
 

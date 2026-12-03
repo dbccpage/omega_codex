@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPeerActorChart
-import hierarchy.DescentResetCompactGeometry
-import hierarchy.DescentResetTrunkCompactActors
+import Hierarchy.DescentResetPeerActorChart
+import Hierarchy.DescentResetCompactGeometry
+import Hierarchy.DescentResetTrunkCompactActors
 
 namespace OAI
 /-! # Reading truthful old roots and raw palette digits from compact reset rows -/

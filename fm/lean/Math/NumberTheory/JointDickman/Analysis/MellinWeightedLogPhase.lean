@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.IncreasingPartialSummation
-import number_theory.joint_dickman.analysis.MellinSieveRegularity
-import number_theory.joint_dickman.analysis.CharacterLogPhase
+import NumberTheory.JointDickman.Amplification.IncreasingPartialSummation
+import NumberTheory.JointDickman.Analysis.MellinSieveRegularity
+import NumberTheory.JointDickman.Analysis.CharacterLogPhase
 
 namespace OAI
 

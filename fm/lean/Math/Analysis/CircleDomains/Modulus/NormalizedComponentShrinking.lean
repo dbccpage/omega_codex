@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ComponentSphereRealization
-import analysis.circle_domains.modulus.ConformalNormalization
+import Analysis.CircleDomains.Topology.ComponentSphereRealization
+import Analysis.CircleDomains.Modulus.ConformalNormalization
 
 namespace OAI
 

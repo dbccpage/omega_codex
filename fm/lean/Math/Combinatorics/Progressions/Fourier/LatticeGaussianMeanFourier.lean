@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.LatticeGaussianPoisson
-import combinatorics.progressions.polynomial.SchmidtGaussianMean
+import Combinatorics.Progressions.Lattices.LatticeGaussianPoisson
+import Combinatorics.Progressions.Polynomial.SchmidtGaussianMean
 
 namespace OAI
 

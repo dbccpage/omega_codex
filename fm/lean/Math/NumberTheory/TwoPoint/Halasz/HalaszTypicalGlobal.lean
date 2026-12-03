@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszShortMean
-import number_theory.two_point.short_intervals.MRTDyadicPrefix
+import NumberTheory.TwoPoint.Halasz.HalaszShortMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTDyadicPrefix
 
 namespace OAI
 

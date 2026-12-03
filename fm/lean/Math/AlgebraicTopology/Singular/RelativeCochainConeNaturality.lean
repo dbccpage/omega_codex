@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.singular.RelativeCochainG
-import algebra.homology.LinearDualNaturality
-import algebra.homology.DerivedCategoryConeNaturality
+import AlgebraicTopology.Singular.RelativeCochainG
+import Algebra.Homology.LinearDualNaturality
+import Algebra.Homology.DerivedCategoryConeNaturality
 
 /-! # Relative Cochain Cone Naturality -/
 

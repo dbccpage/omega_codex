@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafFieldCode
+import Computability.VPVNP.PairSimulationLeafFieldCode
 
 /-! # Correctness of the private length and value rows for a scalar field -/
 

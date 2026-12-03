@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ControlledPrescribedMarkedNativeFactorization
-import combinatorics.progressions.geometry.AllocatedExternalLocalChartKeepBounds
-import combinatorics.progressions.polynomial.VectorPolynomialSliceInterpolation
+import Combinatorics.Progressions.Estimates.ControlledPrescribedMarkedNativeFactorization
+import Combinatorics.Progressions.Geometry.AllocatedExternalLocalChartKeepBounds
+import Combinatorics.Progressions.Polynomial.VectorPolynomialSliceInterpolation
 
 namespace OAI
 

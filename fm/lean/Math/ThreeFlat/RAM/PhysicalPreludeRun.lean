@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalPrelude
-import three_flat.ram.PhysicalPreludeMemory
-import three_flat.ram.PhysicalPreludeBounds
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.PhysicalPrelude
+import ThreeFlat.RAM.PhysicalPreludeMemory
+import ThreeFlat.RAM.PhysicalPreludeBounds
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Executing the six linked preparation phases on the real input tape -/

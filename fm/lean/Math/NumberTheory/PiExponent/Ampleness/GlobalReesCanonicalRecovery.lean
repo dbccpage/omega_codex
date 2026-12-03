@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AffineReesCanonicalRecovery
-import number_theory.pi_exponent.ampleness.GlobalReesRecoveryComparison
+import NumberTheory.PiExponent.Ampleness.AffineReesCanonicalRecovery
+import NumberTheory.PiExponent.Ampleness.GlobalReesRecoveryComparison
 
 namespace OAI
 

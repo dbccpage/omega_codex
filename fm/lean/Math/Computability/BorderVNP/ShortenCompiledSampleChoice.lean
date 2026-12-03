@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverDeckPackConcentration
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.ShortenPreparedDeckTransport
+import Computability.BorderVNP.CoverDeckPackConcentration
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenPreparedDeckTransport
 
 /-! # Equation (6.2) for the compiled choices of actual geometric pack samples -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.ConstrainedCharacterSum
-import number_theory.ostmann.tree.TensorParseval
+import NumberTheory.Ostmann.Tree.ConstrainedCharacterSum
+import NumberTheory.Ostmann.Tree.TensorParseval
 
 namespace OAI
 

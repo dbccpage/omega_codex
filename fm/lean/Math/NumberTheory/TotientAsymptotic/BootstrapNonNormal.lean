@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.DyadicLogGeometry
+import NumberTheory.TotientAsymptotic.DyadicLogGeometry
 
 namespace OAI
 

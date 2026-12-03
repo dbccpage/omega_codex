@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedFieldIdentity
-import analysis.coulomb_ionization.form_domain.ShiftedCoulombIntegrable
+import Analysis.CoulombIonization.FieldAnalysis.RetainedFieldIdentity
+import Analysis.CoulombIonization.FormDomain.ShiftedCoulombIntegrable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.TriangularEndpointKernel
+import Analysis.IrrationalRotation.Analysis.TriangularEndpointKernel
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Function.Floor
 

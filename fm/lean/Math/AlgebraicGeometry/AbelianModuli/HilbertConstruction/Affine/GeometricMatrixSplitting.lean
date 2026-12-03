@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SmallIndexMatrixSplitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.FrameOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmallIndexMatrixSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.FrameOpenCover
 
 /-! # Geometric Matrix Splitting -/
 

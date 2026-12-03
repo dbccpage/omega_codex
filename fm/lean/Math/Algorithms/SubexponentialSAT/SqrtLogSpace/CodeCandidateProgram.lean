@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.CodeCandidates
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.sqrt_log_space.Enumerators
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CodeCandidates
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Enumerators
 
 /-! Fixed-table conversion of one odometer tuple to one arithmetic candidate.
 The input contains only the current candidate. The output is reversed scalar

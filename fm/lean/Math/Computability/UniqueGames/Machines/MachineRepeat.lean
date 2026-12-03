@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

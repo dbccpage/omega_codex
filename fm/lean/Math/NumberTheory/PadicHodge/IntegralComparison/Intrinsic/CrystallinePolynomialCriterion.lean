@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.CrystallinePlusShift
-import number_theory.padic_hodge.integral_comparison.intrinsic.IntegerPolynomialNormalization
-import number_theory.padic_hodge.integral_comparison.PrimeToEvaluation
-import number_theory.padic_hodge.integral_comparison.EvenCharacteristicEvaluation
-import number_theory.padic_hodge.geometric_comparison.ProjectiveBettiDimension
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.CrystallinePlusShift
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.IntegerPolynomialNormalization
+import NumberTheory.PadicHodge.IntegralComparison.PrimeToEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.EvenCharacteristicEvaluation
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveBettiDimension
 
 /-! # Crystalline Polynomial Criterion -/
 

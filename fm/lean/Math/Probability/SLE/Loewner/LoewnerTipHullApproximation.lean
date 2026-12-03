@@ -1,6 +1,6 @@
-import probability.sle.geometry.HalfPlaneBoundaryDerivative
-import probability.sle.loewner.LoewnerHeightClearance
-import probability.sle.loewner.LoewnerInverseDriverContinuity
+import Probability.SLE.Geometry.HalfPlaneBoundaryDerivative
+import Probability.SLE.Loewner.LoewnerHeightClearance
+import Probability.SLE.Loewner.LoewnerInverseDriverContinuity
 
 namespace OAI
 

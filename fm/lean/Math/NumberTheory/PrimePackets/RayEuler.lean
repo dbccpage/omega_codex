@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RayCharacter
+import NumberTheory.PrimePackets.RayCharacter
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetOriginHaloRAM
-import hierarchy.DescentResetOriginalSlots
-import hierarchy.ProtocolRAMRowChoiceFits
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.DescentResetOriginHaloRAM
+import Hierarchy.DescentResetOriginalSlots
+import Hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # One-based old halo numbers on every real signed donor's compact predecessor -/

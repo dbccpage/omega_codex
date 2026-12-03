@@ -1,4 +1,4 @@
-import computability.random_mean.RandomTables
+import Computability.RandomMean.RandomTables
 
 namespace OAI
 

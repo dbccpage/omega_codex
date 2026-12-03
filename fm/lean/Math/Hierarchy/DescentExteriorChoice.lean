@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorCoefficient
+import Hierarchy.DescentExteriorCoefficient
 
 namespace OAI
 /-! # Combining a genuine selected history with the two physical proposal planes -/

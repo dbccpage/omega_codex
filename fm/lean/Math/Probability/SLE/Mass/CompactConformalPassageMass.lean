@@ -1,7 +1,7 @@
-import probability.sle.gauge.ConformalCompactSausage
-import probability.sle.gauge.RibbonPassageMass
-import probability.sle.SausageCharge
-import probability.sle.gauge.RetainedPassageExtraction
+import Probability.SLE.Gauge.ConformalCompactSausage
+import Probability.SLE.Gauge.RibbonPassageMass
+import Probability.SLE.SausageCharge
+import Probability.SLE.Gauge.RetainedPassageExtraction
 
 namespace OAI
 

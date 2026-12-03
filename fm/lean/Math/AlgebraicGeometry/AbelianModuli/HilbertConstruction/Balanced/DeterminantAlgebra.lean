@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantBlockDegrees
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantBlockDegrees
 
 /-! # Determinant Algebra -/
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.LogPath
+import Geometry.Convex.GeneralMahler.LogPath
 
 namespace OAI
 /-! Exact linear and nonnegative surplus terms in the log identity. -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTaggedTransfer
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTaggedTransfer
 
 namespace OAI
 

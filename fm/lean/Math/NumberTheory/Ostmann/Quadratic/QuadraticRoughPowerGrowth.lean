@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticIterationPowerCost
+import NumberTheory.Ostmann.Quadratic.QuadraticIterationPowerCost
 
 namespace OAI
 

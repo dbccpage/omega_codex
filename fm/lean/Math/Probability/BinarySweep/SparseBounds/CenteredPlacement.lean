@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.conditional.AugmentedComplement
+import Probability.BinarySweep.Conditional.AugmentedComplement
 
 namespace OAI
 

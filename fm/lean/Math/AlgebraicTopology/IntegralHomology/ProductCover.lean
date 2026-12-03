@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.FiniteCover
-import algebraic_topology.integral_homology.HyperplaneFiber
+import AlgebraicTopology.IntegralHomology.FiniteCover
+import AlgebraicTopology.IntegralHomology.HyperplaneFiber
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

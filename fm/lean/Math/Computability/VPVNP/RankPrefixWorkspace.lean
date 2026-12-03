@@ -1,7 +1,7 @@
-import computability.vpvnp.RankCoordinateRegisters
-import computability.vpvnp.SliceArithmeticCallCopies
-import computability.vpvnp.SliceArithmeticCallClear
-import computability.vpvnp.SpaceRunMonotone
+import Computability.VPVNP.RankCoordinateRegisters
+import Computability.VPVNP.SliceArithmeticCallCopies
+import Computability.VPVNP.SliceArithmeticCallClear
+import Computability.VPVNP.SpaceRunMonotone
 
 /-!
 # Reusing the rank workspace across prefix queries

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FiniteSampling
+import Geometry.HyperbolicGroups.FiniteSampling
 
 namespace OAI
 

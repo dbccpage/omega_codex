@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.ExactAdjunction
-import algebraic_geometry.crystalline.cohomology.ExactDerived
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.ExactAdjunction
+import AlgebraicGeometry.Crystalline.Cohomology.ExactDerived
 
 /-! # Derived Adjunction -/
 

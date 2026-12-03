@@ -1,4 +1,4 @@
-import computability.witnessed_choice.TraceGraphs
+import Computability.WitnessedChoice.TraceGraphs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackWords
-import computability.vpvnp.RankQueryStackField
-import computability.vpvnp.UniversalCountStackBounds
+import Computability.VPVNP.RankQueryStackWords
+import Computability.VPVNP.RankQueryStackField
+import Computability.VPVNP.UniversalCountStackBounds
 
 /-!
 # Encoding a Schur continuation as ten registers

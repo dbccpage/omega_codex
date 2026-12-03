@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceFrequencySum
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitSource
-import number_theory.ostmann.characters.TemplateAmplitudeSourceUnits
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceFrequencySum
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitSource
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeSourceUnits
 
 namespace OAI
 

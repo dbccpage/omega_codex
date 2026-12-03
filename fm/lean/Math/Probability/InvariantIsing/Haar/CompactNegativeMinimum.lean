@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.CompactParabolicMinimum
+import Probability.InvariantIsing.Haar.CompactParabolicMinimum
 
 namespace OAI
 

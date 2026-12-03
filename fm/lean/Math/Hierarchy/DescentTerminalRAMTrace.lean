@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRAMDetector
-import hierarchy.DescentTerminalSortTrace
-import hierarchy.TaggedSortLiftFour
+import Hierarchy.DescentTerminalRAMDetector
+import Hierarchy.DescentTerminalSortTrace
+import Hierarchy.TaggedSortLiftFour
 
 namespace OAI
 /-! # Genuine chronological RAM histories checked by the lifted short sorts -/

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.Coordinates
-import algebraic_geometry.relative_triviality.Charts
+import AlgebraicGeometry.RelativeTriviality.Coordinates
+import AlgebraicGeometry.RelativeTriviality.Charts
 
 namespace OAI
 

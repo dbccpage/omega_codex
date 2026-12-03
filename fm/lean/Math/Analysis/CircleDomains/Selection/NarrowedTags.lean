@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.TagDelay
-import analysis.circle_domains.selection.ResidualPieceAssembly
+import Analysis.CircleDomains.Selection.TagDelay
+import Analysis.CircleDomains.Selection.ResidualPieceAssembly
 
 namespace OAI
 

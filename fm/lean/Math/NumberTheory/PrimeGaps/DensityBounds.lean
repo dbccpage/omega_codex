@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.Density
+import NumberTheory.PrimeGaps.Density
 
 namespace OAI
 

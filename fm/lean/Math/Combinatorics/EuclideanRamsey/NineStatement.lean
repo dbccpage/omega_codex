@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.Nine
+import Combinatorics.EuclideanRamsey.Nine
 
 namespace OAI
 

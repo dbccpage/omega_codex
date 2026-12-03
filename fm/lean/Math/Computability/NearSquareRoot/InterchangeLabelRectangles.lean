@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeFar
-import computability.near_square_root.InterchangeLabels
-import computability.near_square_root.InterchangeRectangle
+import Computability.NearSquareRoot.InterchangeFar
+import Computability.NearSquareRoot.InterchangeLabels
+import Computability.NearSquareRoot.InterchangeRectangle
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

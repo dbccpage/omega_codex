@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FamilyLevelIsoSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.UniversalLevelRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubsingletonSheafExistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyLevelIsoSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.UniversalLevelRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubsingletonSheafExistence
 
 /-! # Modeled Target Iso Existence -/
 

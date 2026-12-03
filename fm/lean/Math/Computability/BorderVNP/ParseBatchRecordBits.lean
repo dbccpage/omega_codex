@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchRecordsPacked
-import computability.vpvnp.RAMSerialization
+import Computability.BorderVNP.ParseBatchRecordsPacked
+import Computability.VPVNP.RAMSerialization
 import Mathlib.Data.Fin.VecNotation
 
 /-! # Bit encodings of preorder records, with canonical fixed-width padding -/

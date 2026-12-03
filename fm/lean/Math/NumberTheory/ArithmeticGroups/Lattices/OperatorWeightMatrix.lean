@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
-import number_theory.arithmetic_groups.lattices.positive.DerivationNilpotence
-import number_theory.arithmetic_groups.lattices.weight.BlockProjection
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationNilpotence
+import NumberTheory.ArithmeticGroups.Lattices.Weight.BlockProjection
 
 /-! # Operator Weight Matrix -/
 

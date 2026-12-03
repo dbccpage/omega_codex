@@ -1,4 +1,4 @@
-import hierarchy.TraceResourcePublisher
+import Hierarchy.TraceResourcePublisher
 
 namespace OAI
 /-! # Word-room conditions for the fixed registration scans -/

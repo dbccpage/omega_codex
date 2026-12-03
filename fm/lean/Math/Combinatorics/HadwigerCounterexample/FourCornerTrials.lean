@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ConditionalFourCorners
+import Combinatorics.HadwigerCounterexample.ConditionalFourCorners
 
 namespace OAI
 

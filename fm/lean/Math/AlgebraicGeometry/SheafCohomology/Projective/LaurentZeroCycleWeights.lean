@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeightAssembly
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechZeroCycles
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeightAssembly
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechZeroCycles
 
 /-! # Laurent Zero Cycle Weights -/
 

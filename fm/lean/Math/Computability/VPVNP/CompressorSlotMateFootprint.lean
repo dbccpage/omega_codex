@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotMateColumns
-import computability.vpvnp.CompressorSlotFillFootprint
-import computability.vpvnp.CompressorSlotScanFootprint
+import Computability.VPVNP.CompressorSlotMateColumns
+import Computability.VPVNP.CompressorSlotFillFootprint
+import Computability.VPVNP.CompressorSlotScanFootprint
 
 /-!
 # External addresses of the three mate-table passes

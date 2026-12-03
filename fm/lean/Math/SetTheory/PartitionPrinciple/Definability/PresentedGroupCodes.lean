@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.UnionEntryFormula
-import set_theory.partition_principle.transfinite.OrdinalRecursionTraces
+import SetTheory.PartitionPrinciple.Definability.UnionEntryFormula
+import SetTheory.PartitionPrinciple.Transfinite.OrdinalRecursionTraces
 
 namespace OAI
 

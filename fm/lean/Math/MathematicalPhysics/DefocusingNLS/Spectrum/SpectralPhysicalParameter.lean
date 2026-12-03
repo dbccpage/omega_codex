@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralParameterShear
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralParameterShear
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalAnalytic
 
 namespace OAI
 

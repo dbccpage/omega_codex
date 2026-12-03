@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RoundingChain
+import Combinatorics.UniformKServer.RoundingChain
 
 namespace OAI
 

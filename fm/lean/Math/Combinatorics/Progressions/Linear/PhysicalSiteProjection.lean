@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalSingleSiteAmbient
+import Combinatorics.Progressions.Estimates.PhysicalSingleSiteAmbient
 
 namespace OAI
 

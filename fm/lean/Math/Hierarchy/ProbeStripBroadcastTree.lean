@@ -1,7 +1,7 @@
-import hierarchy.ProbeShapeMenus
-import hierarchy.ProbeStrip
-import hierarchy.ProbeArbitraryPlacement
-import linear_algebra.spectral_books.port_graph.PortChordWidths
+import Hierarchy.ProbeShapeMenus
+import Hierarchy.ProbeStrip
+import Hierarchy.ProbeArbitraryPlacement
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
 
 namespace OAI
 /-! # Original core sockets for the bounded strip broadcast -/

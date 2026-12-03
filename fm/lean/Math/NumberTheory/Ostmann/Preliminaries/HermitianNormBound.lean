@@ -1,5 +1,5 @@
 import Mathlib.Analysis.CStarAlgebra.Matrix
-import number_theory.ostmann.preliminaries.HermitianEigenvector
+import NumberTheory.Ostmann.Preliminaries.HermitianEigenvector
 
 namespace OAI
 

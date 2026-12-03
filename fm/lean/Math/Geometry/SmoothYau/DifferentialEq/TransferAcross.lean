@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.TransverseZeroKernel
+import Geometry.SmoothYau.Spectrum.TransverseZeroKernel
 
 namespace OAI
 

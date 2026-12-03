@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRDerivative
-import probability.invariant_ising.cavity.CavityFiniteField
+import Probability.InvariantIsing.Cavity.CavityRDerivative
+import Probability.InvariantIsing.Cavity.CavityFiniteField
 
 namespace OAI
 

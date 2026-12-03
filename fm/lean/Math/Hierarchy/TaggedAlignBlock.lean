@@ -1,5 +1,5 @@
-import hierarchy.TaggedAlignRows
-import hierarchy.TaggedAlignmentPrefix
+import Hierarchy.TaggedAlignRows
+import Hierarchy.TaggedAlignmentPrefix
 
 namespace OAI
 /-! # Correctness of the two-terminal alignment block

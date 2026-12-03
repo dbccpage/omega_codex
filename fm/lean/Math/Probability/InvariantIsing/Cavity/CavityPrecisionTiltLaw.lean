@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityPrecisionTiltMoments
+import Probability.InvariantIsing.Cavity.CavityPrecisionTiltMoments
 import Mathlib.Probability.Moments.ComplexMGF
 
 namespace OAI

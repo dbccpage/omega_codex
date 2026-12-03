@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorProbeFields
-import computability.vpvnp.RAMProcessorReadWord
-import computability.vpvnp.RAMProcessorFlow
+import Computability.VPVNP.RAMProcessorProbeFields
+import Computability.VPVNP.RAMProcessorReadWord
+import Computability.VPVNP.RAMProcessorFlow
 
 /-!
 # External read guesses on the architectural processor bank

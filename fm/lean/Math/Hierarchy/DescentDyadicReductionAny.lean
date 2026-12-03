@@ -1,4 +1,4 @@
-import hierarchy.DescentDyadicReductionGhosts
+import Hierarchy.DescentDyadicReductionGhosts
 
 namespace OAI
 /-! # The dyadic reduction's fixed passes on arbitrary old memory -/

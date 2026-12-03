@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledCanvasRoom
-import hierarchy.DescentScheduledRepackKey
-import hierarchy.DescentOriginalResetBounds
+import Hierarchy.DescentScheduledCanvasRoom
+import Hierarchy.DescentScheduledRepackKey
+import Hierarchy.DescentOriginalResetBounds
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

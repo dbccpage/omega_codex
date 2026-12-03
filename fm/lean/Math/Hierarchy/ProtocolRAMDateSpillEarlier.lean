@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterCommonScan
+import Hierarchy.TaggedShorterCommonScan
 
 namespace OAI
 /-! # Removing the zero-weight permanent edge prefix from the dated spill ranks -/

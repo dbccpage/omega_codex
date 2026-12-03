@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePromise
-import mathematical_physics.continuum_coulomb.reduction.Model
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePromise
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Model
 
 namespace OAI
 

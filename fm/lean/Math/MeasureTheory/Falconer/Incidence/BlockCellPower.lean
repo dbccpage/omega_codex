@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockCellNormalPower
-import measure_theory.falconer.incidence.BlockCellGoodGain
+import MeasureTheory.Falconer.Incidence.BlockCellNormalPower
+import MeasureTheory.Falconer.Incidence.BlockCellGoodGain
 
 namespace OAI
 

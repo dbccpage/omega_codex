@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Torsion
-import algebraic_geometry.abelian_moduli.reference_family.ConstantSectionsOn
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
-import algebraic_geometry.foundations.scheme.StandardSmoothDimension
-import algebraic_geometry.betti.SmoothDimension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Torsion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConstantSectionsOn
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.Foundations.Scheme.StandardSmoothDimension
+import AlgebraicGeometry.Betti.SmoothDimension
 
 /-! # Intrinsic Adapter -/
 

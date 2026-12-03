@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.coordinate.LineContractionPrimitive
-import algebraic_geometry.comparison.betti.open.DolbeaultCorrection
+import AlgebraicGeometry.Comparison.Betti.Coordinate.LineContractionPrimitive
+import AlgebraicGeometry.Comparison.Betti.Open.DolbeaultCorrection
 
 /-! # Line Higher Form Elimination -/
 

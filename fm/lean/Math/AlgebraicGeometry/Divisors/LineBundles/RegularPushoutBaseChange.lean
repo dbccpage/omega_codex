@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.RegularTensorBaseChange
-import algebraic_geometry.divisors.line_bundles.RegularRingEquiv
+import AlgebraicGeometry.Divisors.LineBundles.RegularTensorBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.RegularRingEquiv
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.RingTheory.RingHom.Flat
 

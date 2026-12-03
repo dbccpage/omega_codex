@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.WindowBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WindowBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AllocatedSpatialLogPolynomial
+import Combinatorics.Progressions.Polynomial.AllocatedSpatialLogPolynomial
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.PoissonWeight
-import probability.sk_gap.terminal.PairingPairingAddError
+import Probability.SKGap.Localization.PoissonWeight
+import Probability.SKGap.Terminal.PairingPairingAddError
 
 namespace OAI
 

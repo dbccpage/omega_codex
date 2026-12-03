@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TransformedGaugeCover
-import representation_theory.theta.geometric.PowerGaugeCover
+import RepresentationTheory.Theta.Geometric.TransformedGaugeCover
+import RepresentationTheory.Theta.Geometric.PowerGaugeCover
 
 /-! # Transformed Gauge Transitions -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HarmonicGradientInput
-import geometry.rcd.harmonic.RadialDerivativeNorms
+import Geometry.RCD.Sobolev.HarmonicGradientInput
+import Geometry.RCD.Harmonic.RadialDerivativeNorms
 
 namespace OAI
 

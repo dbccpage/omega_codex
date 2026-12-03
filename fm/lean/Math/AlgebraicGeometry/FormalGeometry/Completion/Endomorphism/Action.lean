@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.CohomologyFunctoriality
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
+import AlgebraicGeometry.FormalGeometry.Completion.CohomologyFunctoriality
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
 
 /-! # Action -/
 

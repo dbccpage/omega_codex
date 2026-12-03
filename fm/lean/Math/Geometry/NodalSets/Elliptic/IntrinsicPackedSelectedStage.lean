@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.IntrinsicTotalResidual
-import geometry.nodal_sets.elliptic.IntrinsicNoncriticalPlacement
-import geometry.nodal_sets.hausdorff.FixedDomainPackedNodal
+import Geometry.NodalSets.Coefficients.IntrinsicTotalResidual
+import Geometry.NodalSets.Elliptic.IntrinsicNoncriticalPlacement
+import Geometry.NodalSets.Hausdorff.FixedDomainPackedNodal
 
 namespace OAI
 

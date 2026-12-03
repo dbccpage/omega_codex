@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.CriticalH1Linear
+import Geometry.TamingCompatibility.Elliptic.CriticalH1Linear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CanonicalCompactEndpoints
+import Geometry.RCD.Heat.CanonicalCompactEndpoints
 
 namespace OAI
 

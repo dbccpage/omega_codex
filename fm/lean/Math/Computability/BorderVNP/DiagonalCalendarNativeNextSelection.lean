@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarNativeNext
+import Computability.BorderVNP.DiagonalCalendarNativeNext
 
 /-! # Agreement of the measured calendar and its selected sparse calls
 

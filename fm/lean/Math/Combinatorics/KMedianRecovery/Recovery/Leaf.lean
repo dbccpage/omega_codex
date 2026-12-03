@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.LeafBracket
-import combinatorics.k_median_recovery.recovery.Finished
+import Combinatorics.KMedianRecovery.Recovery.LeafBracket
+import Combinatorics.KMedianRecovery.Recovery.Finished
 
 namespace OAI
 

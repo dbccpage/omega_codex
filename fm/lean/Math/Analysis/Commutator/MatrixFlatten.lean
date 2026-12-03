@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixTraceFaithful
+import Analysis.Commutator.MatrixTraceFaithful
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.MovingBaseFlow
-import group_theory.polycyclic_recognition.geometry.GradedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.MovingBaseFlow
+import GroupTheory.PolycyclicRecognition.Geometry.GradedHeight
 
 namespace OAI
 

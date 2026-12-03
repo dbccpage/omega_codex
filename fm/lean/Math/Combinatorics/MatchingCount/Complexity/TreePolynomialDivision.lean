@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeNatDivision
-import combinatorics.matching_count.complexity.TreePolynomialLists
+import Combinatorics.MatchingCount.Arithmetic.TreeNatDivision
+import Combinatorics.MatchingCount.Complexity.TreePolynomialLists
 
 namespace OAI
 

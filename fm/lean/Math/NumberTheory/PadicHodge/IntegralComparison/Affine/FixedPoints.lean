@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.Geometry
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Geometry
 
 /-! # Fixed Points -/
 

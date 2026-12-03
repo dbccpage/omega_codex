@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableArithmetic
+import Computability.NearSquareRoot.CRTTableArithmetic
 
 /-! Generate one complete padded axis table by enumerating its addresses in unary. -/
 

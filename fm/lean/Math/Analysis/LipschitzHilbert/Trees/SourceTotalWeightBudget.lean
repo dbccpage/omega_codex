@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopWeightIntegral
-import analysis.lipschitz_hilbert.estimates.TopAreaAverage
+import Analysis.LipschitzHilbert.Estimates.TopWeightIntegral
+import Analysis.LipschitzHilbert.Estimates.TopAreaAverage
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

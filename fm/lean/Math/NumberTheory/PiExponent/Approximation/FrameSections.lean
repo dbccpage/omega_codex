@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.FrameCoefficients
+import NumberTheory.PiExponent.Polynomials.FrameCoefficients
 
 namespace OAI
 

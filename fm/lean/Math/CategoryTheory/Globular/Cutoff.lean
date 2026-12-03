@@ -1,4 +1,4 @@
-import category_theory.globular.Homotopy
+import CategoryTheory.Globular.Homotopy
 
 namespace OAI
 

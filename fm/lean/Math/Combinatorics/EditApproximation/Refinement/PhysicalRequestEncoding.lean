@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalDependencyRank
-import combinatorics.edit_approximation.refinement.PhysicalNodeEncoding
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalDependencyRank
+import Combinatorics.EditApproximation.Refinement.PhysicalNodeEncoding
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

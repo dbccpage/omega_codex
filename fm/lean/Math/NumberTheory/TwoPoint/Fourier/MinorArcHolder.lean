@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcWindowFourth
+import NumberTheory.TwoPoint.Fourier.MinorArcWindowFourth
 import Mathlib.Algebra.Order.Chebyshev
 
 namespace OAI

@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.signed_program.SignedPackedBudget
-import linear_algebra.spectral_books.signed_program.SignedVerifierFamily
-import linear_algebra.spectral_books.independent_set_graph.IntegralIndependentSetFamily
-import linear_algebra.spectral_books.TreeProfileShortening
-import linear_algebra.spectral_books.signed_program.SignedProgramParser
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedPackedBudget
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedVerifierFamily
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IntegralIndependentSetFamily
+import LinearAlgebra.SpectralBooks.TreeProfileShortening
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramParser
 
 /-! # The signed universal verifier and independent-set hardness in the Tree case
 

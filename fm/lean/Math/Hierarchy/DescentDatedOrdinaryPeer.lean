@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNamedBlock
-import hierarchy.DescentOrdinarySignedMeta
+import Hierarchy.DescentDatedNamedBlock
+import Hierarchy.DescentOrdinarySignedMeta
 
 namespace OAI
 /-! # Peer slots of ordinary public fragments and their signed resident parents -/

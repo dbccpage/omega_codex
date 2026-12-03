@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SimpleFieldData
-import probability.invariant_ising.core.FiniteIndexMagnetic
-import probability.invariant_ising.spectral.MeasureMagneticLawInvariance
+import Probability.InvariantIsing.Fields.SimpleFieldData
+import Probability.InvariantIsing.Core.FiniteIndexMagnetic
+import Probability.InvariantIsing.Spectral.MeasureMagneticLawInvariance
 
 namespace OAI
 

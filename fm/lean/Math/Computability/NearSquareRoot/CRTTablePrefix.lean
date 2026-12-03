@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableControlPacking
-import computability.near_square_root.CRTControlledBenesMask
+import Computability.NearSquareRoot.CRTTableControlPacking
+import Computability.NearSquareRoot.CRTControlledBenesMask
 
 /-! # Projecting the CRT controls from the most-significant-first prefix -/
 

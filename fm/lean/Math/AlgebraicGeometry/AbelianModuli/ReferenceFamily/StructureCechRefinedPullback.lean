@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CechSheafPullback
-import algebraic_geometry.abelian_moduli.reference_family.StructurePullbackLinear
-import algebraic_geometry.abelian_moduli.reference_family.StructureCechPullbackData
-import algebraic_geometry.abelian_moduli.reference_family.cech.Add
-import algebraic_geometry.divisor_class.chern.cech.ClassRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CechSheafPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructurePullbackLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureCechPullbackData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.Add
+import AlgebraicGeometry.DivisorClass.Chern.Cech.ClassRefinement
 
 /-! # Structure Cech Refined Pullback -/
 

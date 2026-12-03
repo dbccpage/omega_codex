@@ -1,6 +1,6 @@
-import computability.integer_multiplication.thin.Rank
-import computability.near_square_root.InterchangeBQuestLocal
-import computability.near_square_root.BoundedBranch
+import Computability.IntegerMultiplication.Thin.Rank
+import Computability.NearSquareRoot.InterchangeBQuestLocal
+import Computability.NearSquareRoot.BoundedBranch
 
 /-! # A fixed three-ruler carve and its header-free flattening machine
 

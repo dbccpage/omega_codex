@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.SourceTPresentationComparison
+import Computability.DegreeRigidity.Representation.SourceTPresentationComparison
 
 namespace OAI
 

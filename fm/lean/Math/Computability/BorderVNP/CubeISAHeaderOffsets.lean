@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALengthImage
+import Computability.BorderVNP.CubeISALengthImage
 
 /-! # Compact offsets of the cube declaration in the common header
 

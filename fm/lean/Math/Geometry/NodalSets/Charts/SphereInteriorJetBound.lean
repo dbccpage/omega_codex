@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactMultiplierLemmas
-import geometry.nodal_sets.spectral.SphereEigenForcingDerivativeBound
+import Geometry.NodalSets.Elliptic.RealCompactMultiplierLemmas
+import Geometry.NodalSets.Spectral.SphereEigenForcingDerivativeBound
 
 namespace OAI
 

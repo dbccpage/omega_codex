@@ -1,7 +1,7 @@
-import hierarchy.DescentCompactVenuePeers
-import hierarchy.DescentDatedVenueRate
-import hierarchy.DescentVenueQuantityState
-import hierarchy.DescentFundedCensusRate
+import Hierarchy.DescentCompactVenuePeers
+import Hierarchy.DescentDatedVenueRate
+import Hierarchy.DescentVenueQuantityState
+import Hierarchy.DescentFundedCensusRate
 
 namespace OAI
 /-! # The charged census and the next stage's physical source banks -/

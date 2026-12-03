@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.PreparedTransitionCache
-import combinatorics.contingency_tables.transport.BooleanCountTransport
+import Combinatorics.ContingencyTables.Machines.PreparedTransitionCache
+import Combinatorics.ContingencyTables.Transport.BooleanCountTransport
 
 namespace OAI
 

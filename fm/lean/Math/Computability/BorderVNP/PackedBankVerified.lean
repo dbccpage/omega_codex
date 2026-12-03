@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankLocationBounds
+import Computability.BorderVNP.PackedBankLocationBounds
 
 /-! # Verified physical seed-bank packet stage
 

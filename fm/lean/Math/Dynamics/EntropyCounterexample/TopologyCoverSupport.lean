@@ -1,3 +1,3 @@
-import dynamics.entropy_counterexample.RawBaseGoodCover
-import geometry.singular_homology.TetrahedronGoodCoverBundle
-import dynamics.entropy_counterexample.SphereCoverGeometry
+import Dynamics.EntropyCounterexample.RawBaseGoodCover
+import Geometry.SingularHomology.TetrahedronGoodCoverBundle
+import Dynamics.EntropyCounterexample.SphereCoverGeometry

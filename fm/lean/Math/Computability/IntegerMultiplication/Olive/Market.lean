@@ -1,4 +1,4 @@
-import computability.integer_multiplication.olive.Axis
+import Computability.IntegerMultiplication.Olive.Axis
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.TorusGeometry
-import mathematical_physics.navier_stokes.shear_flows.Regularity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TorusGeometry
+import MathematicalPhysics.NavierStokes.ShearFlows.Regularity
 
 namespace OAI
 

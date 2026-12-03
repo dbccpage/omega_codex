@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.ShortcutDuality
+import Combinatorics.ThinTrees.ShortcutDuality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalSpanDenominators
+import GroupTheory.PolycyclicRecognition.Algebra.RationalSpanDenominators
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.local_algebra.FiniteStalkSum
-import algebraic_geometry.seshadri.local_algebra.ClosedStalk
+import AlgebraicGeometry.Seshadri.LocalAlgebra.FiniteStalkSum
+import AlgebraicGeometry.Seshadri.LocalAlgebra.ClosedStalk
 
 namespace OAI
 

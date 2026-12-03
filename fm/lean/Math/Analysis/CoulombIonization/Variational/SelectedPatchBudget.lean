@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.DeletedFieldBudget
-import analysis.coulomb_ionization.radial_bounds.RadialSelectedCounts
+import Analysis.CoulombIonization.FieldAnalysis.DeletedFieldBudget
+import Analysis.CoulombIonization.RadialBounds.RadialSelectedCounts
 
 namespace OAI
 

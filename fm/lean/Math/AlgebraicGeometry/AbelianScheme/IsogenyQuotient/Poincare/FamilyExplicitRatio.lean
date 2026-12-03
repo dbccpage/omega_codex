@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.FamilyScalarRatio
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarFrameTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.FamilyScalarRatio
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarFrameTarget
 
 /-! # Family Explicit Ratio -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BranchFrameLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagRecursion
-import algebraic_geometry.abelian_scheme.tate_comparison.LinearFlagRecursion
+import AlgebraicGeometry.AbelianScheme.TateComparison.BranchFrameLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagRecursion
+import AlgebraicGeometry.AbelianScheme.TateComparison.LinearFlagRecursion
 
 /-! # Recursive Chosen Flag Equiv -/
 

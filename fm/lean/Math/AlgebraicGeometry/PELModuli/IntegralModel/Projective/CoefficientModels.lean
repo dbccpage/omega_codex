@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
-import representation_theory.theta.geometric.projective.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
+import RepresentationTheory.Theta.Geometric.Projective.BaseChange
 
 /-! # Coefficient Models -/
 

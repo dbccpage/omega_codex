@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.ConcretePredualCore
+import Analysis.IrrationalRotation.Analysis.ConcretePredualCore
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Analysis.Normed.Module.DoubleDual
 

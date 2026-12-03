@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakExposureComparison
-import probability.benjamini_schramm.SlabSecondMoment
+import Probability.BenjaminiSchramm.PeakExposureComparison
+import Probability.BenjaminiSchramm.SlabSecondMoment
 
 namespace OAI
 

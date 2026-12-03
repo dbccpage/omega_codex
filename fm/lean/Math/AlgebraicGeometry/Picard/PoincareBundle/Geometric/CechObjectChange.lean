@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.InvariantObjectChange
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.InvariantObjectChange
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
 
 /-! # Cech Object Change -/
 

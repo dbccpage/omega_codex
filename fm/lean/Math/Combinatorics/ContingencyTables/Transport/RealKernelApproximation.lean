@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalWalks
-import combinatorics.contingency_tables.transport.MetropolisChain
+import Combinatorics.ContingencyTables.Transport.RationalWalks
+import Combinatorics.ContingencyTables.Transport.MetropolisChain
 
 namespace OAI
 

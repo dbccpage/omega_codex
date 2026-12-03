@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! Append-only original RAM scans and literal pages for an ordinary signed date. -/

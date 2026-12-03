@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.ExactRows
-import analysis.laughlin_gap.RationalFourCertificate
+import Analysis.LaughlinGap.ExactRows
+import Analysis.LaughlinGap.RationalFourCertificate
 
 namespace OAI
 

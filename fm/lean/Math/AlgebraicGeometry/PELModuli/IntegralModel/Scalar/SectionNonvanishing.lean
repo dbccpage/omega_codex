@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.BasePointSectionMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.BasePointSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Section Nonvanishing -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.jet.LiftData
-import analysis.pde.schauder.boundary.jet.LiftFirst
+import Analysis.PDE.Schauder.Boundary.Jet.LiftData
+import Analysis.PDE.Schauder.Boundary.Jet.LiftFirst
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

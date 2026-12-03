@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalCalendarLookupReportTests
-import computability.border_vnp.DiagonalCalendarLookupOriginalDelivery
-import computability.border_vnp.DiagonalCalendarLookupFragmentGeometry
-import computability.border_vnp.DiagonalReplayOriginalDelivery
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalCalendarLookupReportTests
+import Computability.BorderVNP.DiagonalCalendarLookupOriginalDelivery
+import Computability.BorderVNP.DiagonalCalendarLookupFragmentGeometry
+import Computability.BorderVNP.DiagonalReplayOriginalDelivery
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
 
 /-! # Delivery to original rows on each returning lookup site -/
 

@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.FiniteDefinitions
-import geometry.cylinder_covering.radial.PairedSweepDefinitions
-import geometry.cylinder_covering.convexity.CylinderSimilarity
+import Geometry.CylinderCovering.Physical.FiniteDefinitions
+import Geometry.CylinderCovering.Radial.PairedSweepDefinitions
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
 
 namespace OAI
 

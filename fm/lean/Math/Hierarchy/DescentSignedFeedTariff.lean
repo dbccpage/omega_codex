@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedFeedPrefix
-import hierarchy.DescentDatedSignedLimits
+import Hierarchy.DescentSignedFeedPrefix
+import Hierarchy.DescentDatedSignedLimits
 
 namespace OAI
 /-! # Local instruction coefficients and the cost of a packed row on two host populations -/

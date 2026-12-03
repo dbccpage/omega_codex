@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.CommonAffineOrbitEvaluation
+import Combinatorics.Progressions.Lattices.CommonAffineOrbitEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBaseDepthLayout
-import hierarchy.DescentColonyCandidateHardware
+import Hierarchy.DescentBaseDepthLayout
+import Hierarchy.DescentColonyCandidateHardware
 
 namespace OAI
 /-! # Clock and ROM bounds for the actual native depth algorithm -/

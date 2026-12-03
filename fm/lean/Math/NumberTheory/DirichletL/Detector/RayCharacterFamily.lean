@@ -1,10 +1,10 @@
-import number_theory.dirichlet_l.prime_rows.BufferedBin
-import number_theory.dirichlet_l.detector.RayPhaseAmplitude
-import number_theory.dirichlet_l.prime_rows.PrincipalMask
-import number_theory.dirichlet_l.prime_rows.Conductor
-import number_theory.dirichlet_l.prime_rows.RowPartition
-import number_theory.dirichlet_l.hecke.PrimeScale
-import number_theory.dirichlet_l.hecke.PrimeNonprincipal
+import NumberTheory.DirichletL.PrimeRows.BufferedBin
+import NumberTheory.DirichletL.Detector.RayPhaseAmplitude
+import NumberTheory.DirichletL.PrimeRows.PrincipalMask
+import NumberTheory.DirichletL.PrimeRows.Conductor
+import NumberTheory.DirichletL.PrimeRows.RowPartition
+import NumberTheory.DirichletL.Hecke.PrimeScale
+import NumberTheory.DirichletL.Hecke.PrimeNonprincipal
 
 namespace OAI
 

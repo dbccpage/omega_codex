@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TranslationRoutingHelpers
-import group_theory.simple_amenable.central_covers.ShiftedRouting
-import group_theory.simple_amenable.central_covers.CanonicalSlotStars
+import GroupTheory.SimpleAmenable.PolygonGeometry.TranslationRoutingHelpers
+import GroupTheory.SimpleAmenable.CentralCovers.ShiftedRouting
+import GroupTheory.SimpleAmenable.CentralCovers.CanonicalSlotStars
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.FiniteChartDerivativeSize
+import Geometry.NodalSets.Charts.FiniteChartDerivativeSize
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.CorollaryModel
+import Combinatorics.InfiniteMatroid.CorollaryModel
 
 namespace OAI
 

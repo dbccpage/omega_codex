@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ConditionalConvolution
-import analysis.irrational_rotation.model.LaurentConvolution
+import Analysis.IrrationalRotation.Model.ConditionalConvolution
+import Analysis.IrrationalRotation.Model.LaurentConvolution
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 import Mathlib
 

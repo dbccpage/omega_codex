@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.CurvedRegularity
-import analysis.pde.variational.BoundaryH1
+import Analysis.PDE.Weak.Boundary.CurvedRegularity
+import Analysis.PDE.Variational.BoundaryH1
 
 noncomputable section
 open Set Filter _root_.MeasureTheory InnerProductSpace

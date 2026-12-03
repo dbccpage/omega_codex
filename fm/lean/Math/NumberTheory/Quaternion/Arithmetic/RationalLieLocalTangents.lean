@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.InfinitesimalSemisimpleSpan
-import number_theory.quaternion.arithmetic.SemisimpleLocalTangents
+import NumberTheory.Quaternion.Arithmetic.InfinitesimalSemisimpleSpan
+import NumberTheory.Quaternion.Arithmetic.SemisimpleLocalTangents
 
 /-! # Rational Lie Local Tangents -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CanonicalAffineEnergy
-import number_theory.joint_dickman.counting.BinExceptionalEnergy
+import NumberTheory.JointDickman.Counting.CanonicalAffineEnergy
+import NumberTheory.JointDickman.Counting.BinExceptionalEnergy
 
 namespace OAI
 

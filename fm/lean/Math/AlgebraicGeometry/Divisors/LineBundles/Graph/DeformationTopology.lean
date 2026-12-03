@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.DeformationSmooth
-import algebraic_geometry.divisors.line_bundles.graph.Conormal
-import algebraic_geometry.cycle_class.thom.SeparatedSchemeTopology
+import AlgebraicGeometry.Divisors.LineBundles.Graph.DeformationSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Conormal
+import AlgebraicGeometry.CycleClass.Thom.SeparatedSchemeTopology
 
 /-! # Deformation Topology -/
 

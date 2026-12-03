@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridBoxBudget
+import Computability.BorderVNP.PackedGridBoxBudget
 
 /-! # Exact contraction of the sparse one-copy private box
 

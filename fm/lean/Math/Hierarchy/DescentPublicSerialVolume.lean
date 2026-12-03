@@ -1,4 +1,4 @@
-import hierarchy.DescentFallbackMixedQueryBound
+import Hierarchy.DescentFallbackMixedQueryBound
 
 namespace OAI
 /-! The public operand table cannot issue a serial beyond the full old-item roster. -/

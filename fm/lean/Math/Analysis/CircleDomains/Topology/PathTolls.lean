@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.VisitCardinality
-import analysis.circle_domains.selection.MeanVisits
+import Analysis.CircleDomains.Selection.VisitCardinality
+import Analysis.CircleDomains.Selection.MeanVisits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPrimitiveReceipts
-import hierarchy.DescentTerminalBoundaryBasis
-import hierarchy.DescentLocalPrivateNames
-import hierarchy.DescentTerminalMaskOperands
+import Hierarchy.DescentTerminalPrimitiveReceipts
+import Hierarchy.DescentTerminalBoundaryBasis
+import Hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentTerminalMaskOperands
 
 namespace OAI
 /-! # The physical q-band operand digit of a true restricted, numbered scalar recipe -/

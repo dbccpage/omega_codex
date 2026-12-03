@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.Fiber
-import optimization.linear_programming.compression.ProjectionRational
+import Optimization.LinearProgramming.Compression.Fiber
+import Optimization.LinearProgramming.Compression.ProjectionRational
 
 /-! Uniform projection onto the generator coordinates, followed by bounded rational
 realization in the fiber. The two bounds are independent of the number of clipping rows. -/

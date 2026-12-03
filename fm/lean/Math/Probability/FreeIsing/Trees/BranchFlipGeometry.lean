@@ -1,5 +1,5 @@
-import probability.free_ising.trees.BroadcastLocality
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Trees.BroadcastLocality
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

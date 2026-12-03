@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackMonoidIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedMonoidHomEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackMonoidIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedMonoidHomEquations
 
 /-! # Pointed Base Change -/
 

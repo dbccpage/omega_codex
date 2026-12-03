@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaInversionGeometry
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionGeometry
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

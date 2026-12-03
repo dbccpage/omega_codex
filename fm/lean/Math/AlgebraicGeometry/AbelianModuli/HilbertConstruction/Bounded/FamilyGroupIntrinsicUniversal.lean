@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FamilyGroupRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FamilyGroupRepresentation
 
 /-! # Family Group Intrinsic Universal -/
 

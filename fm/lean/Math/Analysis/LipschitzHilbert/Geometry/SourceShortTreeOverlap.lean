@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.geometry.SourceWhitneyPacking
-import analysis.lipschitz_hilbert.estimates.SnappedLattice
-import analysis.lipschitz_hilbert.estimates.TileLatticeEnvelope
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Geometry.SourceWhitneyPacking
+import Analysis.LipschitzHilbert.Estimates.SnappedLattice
+import Analysis.LipschitzHilbert.Estimates.TileLatticeEnvelope
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
 
 namespace OAI
 

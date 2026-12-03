@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.GeneratorFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SymplecticCoordinateLemmas
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.GeneratorFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SymplecticCoordinateLemmas
 
 /-! # Generator Projection -/
 

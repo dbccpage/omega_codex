@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProperSubspaceCount
-import combinatorics.progressions.lattices.IntegerAbsInterval
+import Combinatorics.Progressions.Estimates.ProperSubspaceCount
+import Combinatorics.Progressions.Lattices.IntegerAbsInterval
 
 namespace OAI
 

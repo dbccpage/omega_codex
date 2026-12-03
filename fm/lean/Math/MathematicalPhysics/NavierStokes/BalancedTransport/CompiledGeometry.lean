@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.balanced_transport.Bridge
-import mathematical_physics.navier_stokes.balanced_transport.Routing
-import mathematical_physics.navier_stokes.balanced_transport.MotionField
+import MathematicalPhysics.NavierStokes.BalancedTransport.Bridge
+import MathematicalPhysics.NavierStokes.BalancedTransport.Routing
+import MathematicalPhysics.NavierStokes.BalancedTransport.MotionField
 
 namespace OAI
 

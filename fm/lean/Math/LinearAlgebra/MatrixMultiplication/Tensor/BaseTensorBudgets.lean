@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.BaseTensors
-import linear_algebra.matrix_multiplication.completion.RecursiveCompletion
+import LinearAlgebra.MatrixMultiplication.Tensor.BaseTensors
+import LinearAlgebra.MatrixMultiplication.Completion.RecursiveCompletion
 
 namespace OAI
 

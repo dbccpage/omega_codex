@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.BochnerGramSource
-import geometry.rcd.sobolev.MeasureLaplacianUniqueness
-import geometry.rcd.metric.SignedWeightedRadon
-import geometry.rcd.metric.SignedRadonLocal
+import Geometry.RCD.Sobolev.BochnerGramSource
+import Geometry.RCD.Sobolev.MeasureLaplacianUniqueness
+import Geometry.RCD.Metric.SignedWeightedRadon
+import Geometry.RCD.Metric.SignedRadonLocal
 
 namespace OAI
 

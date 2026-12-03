@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkResidentDirectory
-import computability.vpvnp.CompressorScanProgress
+import Computability.VPVNP.CompressorShrinkResidentDirectory
+import Computability.VPVNP.CompressorScanProgress
 
 /-! # Accesses and guard progress of the two native resident-owner scans -/
 

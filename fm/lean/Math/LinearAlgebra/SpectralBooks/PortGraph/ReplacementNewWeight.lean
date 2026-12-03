@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.port_graph.ReplacementNewWeightPadding
-import linear_algebra.spectral_books.port_graph.ReplacementEncoder
-import linear_algebra.spectral_books.port_graph.ReplacementUniform
-import linear_algebra.spectral_books.port_graph.RecordReplacementSmall
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementClosure
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementNewWeightPadding
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmall
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
 
 /-! # Factoring the accepted forward replacement weight along its paired stubs -/
 

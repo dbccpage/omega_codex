@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCoordinateRetraction
-import geometry.taming_compatibility.hodge.HodgeVolterraKernel
+import Geometry.TamingCompatibility.Hodge.HodgeCoordinateRetraction
+import Geometry.TamingCompatibility.Hodge.HodgeVolterraKernel
 
 namespace OAI
 

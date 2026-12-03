@@ -1,7 +1,7 @@
-import algebra.depth_five.ConfiguredRankData
-import algebra.depth_five.ImmFiniteMatrix
-import algebra.depth_five.BidegreeDimension
-import algebra.depth_five.ImmFirstMomentParameters
+import Algebra.DepthFive.ConfiguredRankData
+import Algebra.DepthFive.ImmFiniteMatrix
+import Algebra.DepthFive.BidegreeDimension
+import Algebra.DepthFive.ImmFirstMomentParameters
 
 namespace OAI
 

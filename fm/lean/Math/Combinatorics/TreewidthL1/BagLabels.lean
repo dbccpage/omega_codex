@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.TreeMarkov
+import Combinatorics.TreewidthL1.TreeMarkov
 
 namespace OAI
 

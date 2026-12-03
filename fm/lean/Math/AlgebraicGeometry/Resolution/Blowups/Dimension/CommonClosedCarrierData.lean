@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CarrierBaseChange
-import algebraic_geometry.resolution.blowups.etale.SchemeDimension
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CarrierBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.SchemeDimension
 
 /-! # Common Closed Carrier Data -/
 

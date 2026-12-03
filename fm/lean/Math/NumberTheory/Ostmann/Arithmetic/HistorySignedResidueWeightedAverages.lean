@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallAverageActual
-import number_theory.ostmann.arithmetic.HistorySignedResidueAverages
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallAverageActual
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueAverages
 
 namespace OAI
 

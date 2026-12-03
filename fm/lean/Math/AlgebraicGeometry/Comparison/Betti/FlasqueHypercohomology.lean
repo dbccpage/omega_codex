@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FlasqueConstantExt
-import algebraic_geometry.comparison.betti.acyclic.LinearHomDerived
+import AlgebraicGeometry.Comparison.Betti.FlasqueConstantExt
+import AlgebraicGeometry.Comparison.Betti.Acyclic.LinearHomDerived
 
 /-! # Flasque Hypercohomology -/
 

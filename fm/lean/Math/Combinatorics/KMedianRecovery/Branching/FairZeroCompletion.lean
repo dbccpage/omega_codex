@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.ProbabilityProd
-import combinatorics.k_median_recovery.recovery.ZeroObjective
-import combinatorics.k_median_recovery.branching.ZeroSuccessfulCompletion
-import combinatorics.k_median_recovery.branching.ObservableSuccessfulProbability
+import Combinatorics.KMedianRecovery.Sampling.ProbabilityProd
+import Combinatorics.KMedianRecovery.Recovery.ZeroObjective
+import Combinatorics.KMedianRecovery.Branching.ZeroSuccessfulCompletion
+import Combinatorics.KMedianRecovery.Branching.ObservableSuccessfulProbability
 
 namespace OAI
 

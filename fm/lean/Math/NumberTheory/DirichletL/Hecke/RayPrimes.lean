@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.RayFamily
-import number_theory.dirichlet_l.prime_counting.RayAsymptotic
-import number_theory.dirichlet_l.prime_counting.IdealPrimeMass
+import NumberTheory.DirichletL.Hecke.RayFamily
+import NumberTheory.DirichletL.PrimeCounting.RayAsymptotic
+import NumberTheory.DirichletL.PrimeCounting.IdealPrimeMass
 
 namespace OAI
 

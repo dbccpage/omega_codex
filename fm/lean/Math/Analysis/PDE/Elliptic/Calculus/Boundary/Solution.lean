@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.calculus.boundary.CoordinateSource
+import Analysis.PDE.Elliptic.Calculus.Boundary.CoordinateSource
 
 /-! Explicit varying data for the nonlinear boundary third-derivative
 estimate. No third-derivative norm or differentiated PDE is assumed. -/

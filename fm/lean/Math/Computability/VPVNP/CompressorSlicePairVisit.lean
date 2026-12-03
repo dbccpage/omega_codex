@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSliceRAM
+import Computability.VPVNP.CompressorSliceRAM
 
 /-!
 # Indexed RAM visits for the interval scan

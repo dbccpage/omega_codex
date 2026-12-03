@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.ProjectiveSections
-import algebraic_geometry.hilbert_scheme.presentations.cech.FlatImages
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.ProjectiveSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.FlatImages
 
 /-! # Projective Augmentation -/
 

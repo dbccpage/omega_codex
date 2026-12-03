@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BoundedL1PotentialBarrier
-import analysis.coulomb_ionization.radial_bounds.RotationShellBarrier
+import Analysis.CoulombIonization.RadialBounds.BoundedL1PotentialBarrier
+import Analysis.CoulombIonization.RadialBounds.RotationShellBarrier
 
 namespace OAI
 

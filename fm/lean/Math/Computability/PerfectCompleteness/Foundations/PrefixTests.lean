@@ -1,5 +1,5 @@
 import Lean.Elab.Tactic.Omega
-import computability.perfect_completeness.reduction.HierarchicalFixedAdviceFamilyLemmas
+import Computability.PerfectCompleteness.Reduction.HierarchicalFixedAdviceFamilyLemmas
 
 namespace OAI
 

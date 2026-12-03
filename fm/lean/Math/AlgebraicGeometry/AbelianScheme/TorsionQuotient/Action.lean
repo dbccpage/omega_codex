@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.ActionComposition
-import algebraic_geometry.quotients.finite_descent.OrbitQuotientExists
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.ActionComposition
+import AlgebraicGeometry.Quotients.FiniteDescent.OrbitQuotientExists
 
 /-! # Action -/
 

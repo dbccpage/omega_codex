@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAHeaderInstallSetup
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.CubeISAHeaderInstallSetup
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-! # Writing the thirteen static fields into physical memory -/
 

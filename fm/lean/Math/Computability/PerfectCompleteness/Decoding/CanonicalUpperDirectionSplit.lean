@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.CanonicalDirections
-import computability.perfect_completeness.foundations.QuarterBalanceLemmas
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalDirections
+import Computability.PerfectCompleteness.Foundations.QuarterBalanceLemmas
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
 
 namespace OAI
 

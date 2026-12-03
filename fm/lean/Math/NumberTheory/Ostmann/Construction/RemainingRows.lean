@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.AssignmentReinsert
-import number_theory.ostmann.construction.CountedRows
-import number_theory.ostmann.construction.FavorableHalfRows
+import NumberTheory.Ostmann.Construction.AssignmentReinsert
+import NumberTheory.Ostmann.Construction.CountedRows
+import NumberTheory.Ostmann.Construction.FavorableHalfRows
 
 namespace OAI
 

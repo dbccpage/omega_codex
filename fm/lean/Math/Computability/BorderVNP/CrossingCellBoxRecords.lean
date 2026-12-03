@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingCellBox
+import Computability.BorderVNP.CrossingCellBox
 
 /-!
 # The sparse box record of a bank junction

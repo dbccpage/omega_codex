@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedNonhubCap
-import hierarchy.DescentCoalescedUnitCap
+import Hierarchy.DescentRecordedNonhubCap
+import Hierarchy.DescentCoalescedUnitCap
 
 namespace OAI
 /-! # The cap for each ordinary site in the final next-stage graph -/

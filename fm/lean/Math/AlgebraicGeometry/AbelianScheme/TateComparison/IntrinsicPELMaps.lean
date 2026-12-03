@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalPeriodNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.NumberFieldAction
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalPeriodNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.NumberFieldAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
 
 /-! # Intrinsic PEL Maps -/
 

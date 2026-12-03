@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.SegreTensorChart
-import algebraic_geometry.albanese.construction.SegreLocal
+import AlgebraicGeometry.Albanese.Construction.SegreTensorChart
+import AlgebraicGeometry.Albanese.Construction.SegreLocal
 
 /-! # Segre Closed -/
 

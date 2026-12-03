@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentLiveOrder
-import computability.border_vnp.DiagonalExternalFragmentCandidates
+import Computability.BorderVNP.DiagonalExternalFragmentLiveOrder
+import Computability.BorderVNP.DiagonalExternalFragmentCandidates
 
 /-! # Live-fragment order after placement at the actual final cells -/
 

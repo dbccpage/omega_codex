@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalContactMatrix
-import mathematical_physics.continuum_coulomb.reduction.SourceHoppingBudget
-import mathematical_physics.continuum_coulomb.many_body.HubbardTolerance
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalContactMatrix
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceHoppingBudget
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardTolerance
 
 namespace OAI
 

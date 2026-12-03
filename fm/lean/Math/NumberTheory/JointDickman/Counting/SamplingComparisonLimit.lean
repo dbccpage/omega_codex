@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ScaledSamplingComparison
+import NumberTheory.JointDickman.Counting.ScaledSamplingComparison
 
 namespace OAI
 

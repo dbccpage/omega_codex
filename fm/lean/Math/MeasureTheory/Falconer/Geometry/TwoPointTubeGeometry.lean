@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.PublishedFurstenberg
+import MeasureTheory.Falconer.Incidence.PublishedFurstenberg
 import Mathlib.Tactic
 
 namespace OAI

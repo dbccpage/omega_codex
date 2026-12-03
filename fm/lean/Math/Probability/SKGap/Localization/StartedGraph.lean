@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryRecipe
-import probability.sk_gap.localization.StartedRecipe
-import probability.sk_gap.matrix.CorrectionTrace
-import probability.sk_gap.matrix.ClosedTreeMatrix
+import Probability.SKGap.Stability.OrdinaryRecipe
+import Probability.SKGap.Localization.StartedRecipe
+import Probability.SKGap.Matrix.CorrectionTrace
+import Probability.SKGap.Matrix.ClosedTreeMatrix
 
 namespace OAI
 

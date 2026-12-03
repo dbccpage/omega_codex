@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.ComplexRectangularASI
-import linear_algebra.matrix_fields.construction.ExactStatisticWords
-import linear_algebra.matrix_fields.construction.JointMaskedAssignment
+import LinearAlgebra.MatrixFields.Construction.ComplexRectangularASI
+import LinearAlgebra.MatrixFields.Construction.ExactStatisticWords
+import LinearAlgebra.MatrixFields.Construction.JointMaskedAssignment
 
 namespace OAI
 

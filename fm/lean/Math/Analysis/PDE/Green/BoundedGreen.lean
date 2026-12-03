@@ -1,4 +1,4 @@
-import analysis.pde.green.BoundaryGreen
+import Analysis.PDE.Green.BoundaryGreen
 
 /-! Localization removes support assumptions from Green's identity on bounded domains. -/
 

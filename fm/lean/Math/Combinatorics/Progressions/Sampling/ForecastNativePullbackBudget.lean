@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.AllocatedFullSiteSupport
-import combinatorics.progressions.lattices.ForecastIntegerAxisSplit
-import combinatorics.progressions.sampling.AllocatedOriginalSampleForecastAtom
+import Combinatorics.Progressions.Geometry.AllocatedFullSiteSupport
+import Combinatorics.Progressions.Lattices.ForecastIntegerAxisSplit
+import Combinatorics.Progressions.Sampling.AllocatedOriginalSampleForecastAtom
 
 namespace OAI
 

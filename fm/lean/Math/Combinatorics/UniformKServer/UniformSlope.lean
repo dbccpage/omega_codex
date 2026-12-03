@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.OfflineLaw
+import Combinatorics.UniformKServer.OfflineLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionRulers
-import computability.near_square_root.PrecisionButterflyLayer
-import computability.near_square_root.PrecisionButterflyPrepare
+import Computability.NearSquareRoot.PrecisionRulers
+import Computability.NearSquareRoot.PrecisionButterflyLayer
+import Computability.NearSquareRoot.PrecisionButterflyPrepare
 
 /-! # Generating the complete odd-bit normalization header
 

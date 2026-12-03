@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelProductReplacementMatchedOriginalSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelProductReplacementMatchedOriginalSamples
 
 namespace OAI
 

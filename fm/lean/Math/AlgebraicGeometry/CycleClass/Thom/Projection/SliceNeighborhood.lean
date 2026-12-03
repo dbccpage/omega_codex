@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.projection.SliceEquations
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceEquations
 
 /-! # Slice Neighborhood -/
 

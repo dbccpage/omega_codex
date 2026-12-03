@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.RingTheory.Flat.CategoryTheory
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalAllCechTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.FactorDegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalAllCechTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.FactorDegreeZero
 
 /-! # Section Cech Tensor Comparison -/
 

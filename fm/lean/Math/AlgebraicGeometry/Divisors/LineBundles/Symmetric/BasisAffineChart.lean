@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisChart
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisCover
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineSchemeIso
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceRank
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisChart
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisCover
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineSchemeIso
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceRank
 
 /-! # Basis Affine Chart -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinarySelectedInputs
-import hierarchy.DescentArchiveCellReads
+import Hierarchy.DescentOrdinarySelectedInputs
+import Hierarchy.DescentArchiveCellReads
 
 namespace OAI
 /-! The physically acquired old header and range fields come from the complete previous packed register. -/

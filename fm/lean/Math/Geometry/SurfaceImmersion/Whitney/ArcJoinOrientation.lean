@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothCompactArc
+import Geometry.SurfaceImmersion.Whitney.SmoothCompactArc
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeckCandidateScore
+import Computability.BorderVNP.PackedDeckCandidateScore
 
 /-! # A logarithmic working width for the varying-norm score -/
 

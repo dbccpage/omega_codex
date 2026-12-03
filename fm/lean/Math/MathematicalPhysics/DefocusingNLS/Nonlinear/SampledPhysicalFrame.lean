@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileCoordinateLimit
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalFrame
-import mathematical_physics.defocusing_nls.nonlinear.FiniteOperatorConvergence
-import mathematical_physics.defocusing_nls.linear.ExpandingCoordinateMap
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileCoordinateLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalFrame
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteOperatorConvergence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCoordinateMap
 
 namespace OAI
 

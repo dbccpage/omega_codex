@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.StandardJetFourier
+import Combinatorics.Progressions.Fourier.StandardJetFourier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalOnlineEquality
-import combinatorics.edit_approximation.refinement.PhysicalLocalRefinementEquality
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalOnlineEquality
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalRefinementEquality
 
 namespace OAI
 

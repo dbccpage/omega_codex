@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideNumberedDate
-import hierarchy.TaggedWideBranchRoleMap
-import hierarchy.ProbeFixedDatedWireFits
+import Hierarchy.TaggedWideNumberedDate
+import Hierarchy.TaggedWideBranchRoleMap
+import Hierarchy.ProbeFixedDatedWireFits
 
 namespace OAI
 /-! # Authenticated branch roles from the original funded settlement -/

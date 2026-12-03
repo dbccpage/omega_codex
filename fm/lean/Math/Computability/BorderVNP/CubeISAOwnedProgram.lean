@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedStrictScatter
-import computability.border_vnp.CubeISAOwnedVertexRow
+import Computability.BorderVNP.CubeISAOwnedStrictScatter
+import Computability.BorderVNP.CubeISAOwnedVertexRow
 
 /-! # Concrete programs for each incident side of a team-owned row -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderBatchInput
-import optimization.linear_programming.geometry.BorderPackedState
+import Optimization.LinearProgramming.Geometry.BorderBatchInput
+import Optimization.LinearProgramming.Geometry.BorderPackedState
 
 /-! Frame and width proofs for completed geometric border batches. -/
 namespace OAI

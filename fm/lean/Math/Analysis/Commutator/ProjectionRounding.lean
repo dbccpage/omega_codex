@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.NormalTraceProjection
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.NormalTraceProjection
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

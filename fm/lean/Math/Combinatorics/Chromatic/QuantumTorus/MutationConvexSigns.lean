@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.GeometricMutation
+import Combinatorics.Chromatic.QuantumTorus.GeometricMutation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.sheafified.CochainPairing
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.CochainPairing
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
 
 /-! # Cochain Unit -/
 

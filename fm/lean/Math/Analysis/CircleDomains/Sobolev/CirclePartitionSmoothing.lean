@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PartitionMixing
-import analysis.circle_domains.topology.CircleLiftTransitions
+import Analysis.CircleDomains.Sobolev.PartitionMixing
+import Analysis.CircleDomains.Topology.CircleLiftTransitions
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentExteriorCoordinates
-import hierarchy.DescentExteriorHeader
-import hierarchy.DescentNativeInput
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentExteriorCoordinates
+import Hierarchy.DescentExteriorHeader
+import Hierarchy.DescentNativeInput
 
 namespace OAI
 /-! # Exterior chunk indices are genuine independently copied public pins -/

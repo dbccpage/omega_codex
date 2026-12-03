@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.shear_flows.Regularity
-import mathematical_physics.navier_stokes.shear_flows.ShearFlow
+import MathematicalPhysics.NavierStokes.ShearFlows.Regularity
+import MathematicalPhysics.NavierStokes.ShearFlows.ShearFlow
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandPathBill
-import hierarchy.DescentDatedOperandOriginalHeads
-import hierarchy.DescentPhysicalSignedLayout
+import Hierarchy.DescentOperandPathBill
+import Hierarchy.DescentDatedOperandOriginalHeads
+import Hierarchy.DescentPhysicalSignedLayout
 
 namespace OAI
 /-! # The shared four-hop path and rank headers on an actual date -/

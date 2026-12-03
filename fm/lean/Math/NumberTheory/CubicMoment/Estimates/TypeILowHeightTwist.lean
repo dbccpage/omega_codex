@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogarithmicPhase
-import number_theory.cubic_moment.estimates.TypeILow
+import NumberTheory.CubicMoment.Estimates.LogarithmicPhase
+import NumberTheory.CubicMoment.Estimates.TypeILow
 
 namespace OAI
 

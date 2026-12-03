@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.FiniteOverwriteHull
-import computability.degree_rigidity.representation.OriginalRealCohenFactorization
+import Computability.DegreeRigidity.Effective.FiniteOverwriteHull
+import Computability.DegreeRigidity.Representation.OriginalRealCohenFactorization
 
 namespace OAI
 

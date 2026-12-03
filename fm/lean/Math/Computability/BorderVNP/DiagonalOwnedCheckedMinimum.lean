@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepOwnedPhysical
-import computability.border_vnp.RoutingISASignedPrepBroadcast
+import Computability.BorderVNP.RoutingISASignedPrepOwnedPhysical
+import Computability.BorderVNP.RoutingISASignedPrepBroadcast
 
 /-! # Recovering the physical owned assignment after the native minimum test -/
 

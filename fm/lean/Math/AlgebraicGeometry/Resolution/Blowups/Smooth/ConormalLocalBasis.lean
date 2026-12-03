@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.quotient.ConormalProjective
-import algebraic_geometry.resolution.blowups.quotient.LocalizedConormal
-import algebraic_geometry.resolution.blowups.LocalizedModuleFreeTransport
+import AlgebraicGeometry.Resolution.Blowups.Quotient.ConormalProjective
+import AlgebraicGeometry.Resolution.Blowups.Quotient.LocalizedConormal
+import AlgebraicGeometry.Resolution.Blowups.LocalizedModuleFreeTransport
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-! # Conormal Local Basis -/

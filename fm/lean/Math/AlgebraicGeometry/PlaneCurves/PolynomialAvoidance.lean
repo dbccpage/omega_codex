@@ -2,7 +2,7 @@ import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Analysis.Complex.Cardinality
 import Mathlib.Data.Set.Countable
-import algebraic_geometry.plane_curves.Configuration
+import AlgebraicGeometry.PlaneCurves.Configuration
 
 namespace OAI
 

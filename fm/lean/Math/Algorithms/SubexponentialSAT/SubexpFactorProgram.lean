@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ParserProgram
-import algorithms.subexponential_sat.BinaryArithmetic
-import algorithms.subexponential_sat.ArrayPrograms
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.SAT
-import algorithms.subexponential_sat.FactorReduction
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ParserProgram
+import Algorithms.SubexponentialSAT.BinaryArithmetic
+import Algorithms.SubexponentialSAT.ArrayPrograms
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.SAT
+import Algorithms.SubexponentialSAT.FactorReduction
 
 namespace OAI.Algorithms
 

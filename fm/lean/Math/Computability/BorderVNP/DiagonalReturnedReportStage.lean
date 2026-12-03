@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenReportKTerm
+import Computability.BorderVNP.DiagonalFrozenReportKTerm
 
 /-! # Report stages on the frame that supplied the candidate sites -/
 

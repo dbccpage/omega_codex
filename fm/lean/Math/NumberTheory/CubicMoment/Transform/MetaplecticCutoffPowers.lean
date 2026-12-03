@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularModelOuter
+import NumberTheory.CubicMoment.Angular.AngularModelOuter
 
 namespace OAI
 

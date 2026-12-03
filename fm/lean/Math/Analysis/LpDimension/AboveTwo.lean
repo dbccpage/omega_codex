@@ -1,4 +1,4 @@
-import analysis.lp_dimension.AboveParameters
+import Analysis.LpDimension.AboveParameters
 
 namespace OAI
 

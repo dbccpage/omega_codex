@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeBudget
+import Computability.BorderVNP.CubeBudget
 
 /-! # Physical packet-end slots on the padded ordered label pairs
 

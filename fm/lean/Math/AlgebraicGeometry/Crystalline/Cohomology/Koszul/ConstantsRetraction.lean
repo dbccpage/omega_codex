@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.koszul.SuccessiveHomotopy
-import algebraic_geometry.crystalline.cohomology.TensorDegree
-import algebraic_geometry.crystalline.cohomology.SingleRetraction
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.SuccessiveHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.TensorDegree
+import AlgebraicGeometry.Crystalline.Cohomology.SingleRetraction
 
 /-! # Constants Retraction -/
 

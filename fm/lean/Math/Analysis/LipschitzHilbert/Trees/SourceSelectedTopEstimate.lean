@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceRootedSelectedTree
-import analysis.lipschitz_hilbert.trees.SourceTopReferenceGeometry
+import Analysis.LipschitzHilbert.Trees.SourceRootedSelectedTree
+import Analysis.LipschitzHilbert.Trees.SourceTopReferenceGeometry
 
 namespace OAI
 

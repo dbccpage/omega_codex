@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.SmoothMultiplier
-import analysis.coulomb_radii.field_analysis.PoissonInterior
+import Analysis.CoulombRadii.Localization.SmoothMultiplier
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
 
 namespace OAI
 

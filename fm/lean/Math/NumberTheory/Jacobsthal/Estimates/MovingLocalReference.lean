@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.ReferenceHighIntervals
+import NumberTheory.Jacobsthal.Partitions.ReferenceHighIntervals
 
 namespace OAI
 

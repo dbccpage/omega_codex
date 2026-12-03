@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.PhaseBathtub
+import Analysis.CoulombIonization.Variational.PhaseBathtub
 
 namespace OAI
 

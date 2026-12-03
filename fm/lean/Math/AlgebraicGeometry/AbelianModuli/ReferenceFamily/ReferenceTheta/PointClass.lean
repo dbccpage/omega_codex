@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.TranslationClassComparison
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPointLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.TranslationClassComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPointLine
 
 /-! # Point Class -/
 

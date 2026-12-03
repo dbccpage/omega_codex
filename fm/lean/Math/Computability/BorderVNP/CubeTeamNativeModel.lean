@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeFirstMinimum
-import computability.border_vnp.CubeTeams
+import Computability.BorderVNP.CubeFirstMinimum
+import Computability.BorderVNP.CubeTeams
 
 /-! # Integer words for the rational team loads of Section 8.2 -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.HolomorphicForms
-import algebraic_geometry.comparison.betti.holomorphic.Factorization
+import AlgebraicGeometry.Comparison.Betti.Algebraic.HolomorphicForms
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Factorization
 
 /-! # Holomorphic -/
 

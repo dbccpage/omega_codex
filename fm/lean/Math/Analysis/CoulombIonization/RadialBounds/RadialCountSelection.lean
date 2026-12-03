@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.CutCountDomination
+import Analysis.CoulombIonization.Fermionic.CutCountDomination
 
 namespace OAI
 

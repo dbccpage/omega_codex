@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.LocallyNilpotentDerivation
-import number_theory.arithmetic_groups.lattices.BoundedRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.LocallyNilpotentDerivation
+import NumberTheory.ArithmeticGroups.Lattices.BoundedRepresentation
 
 /-! # Degree -/
 

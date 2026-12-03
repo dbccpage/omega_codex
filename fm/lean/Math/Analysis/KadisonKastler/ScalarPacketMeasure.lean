@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularCommutantPackets
-import analysis.kadison_kastler.RegularPacketLocalization
-import analysis.kadison_kastler.StateActionAverages
+import Analysis.KadisonKastler.RegularCommutantPackets
+import Analysis.KadisonKastler.RegularPacketLocalization
+import Analysis.KadisonKastler.StateActionAverages
 
 namespace OAI
 

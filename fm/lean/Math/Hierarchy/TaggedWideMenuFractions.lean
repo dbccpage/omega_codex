@@ -1,4 +1,4 @@
-import hierarchy.ProbePhysicalTypeMenu
+import Hierarchy.ProbePhysicalTypeMenu
 
 namespace OAI
 /-! # A common price interval for every retained width code -/

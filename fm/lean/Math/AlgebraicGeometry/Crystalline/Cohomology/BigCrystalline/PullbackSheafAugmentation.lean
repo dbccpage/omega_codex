@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackSheafTransport
-import algebraic_geometry.crystalline.cohomology.mapped.AugmentationZero
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackSheafTransport
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.AugmentationZero
 
 /-! # Pullback Sheaf Augmentation -/
 

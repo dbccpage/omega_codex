@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularGapOrthogonality
+import Combinatorics.Chromatic.Walls.TriangularGapOrthogonality
 
 namespace OAI
 

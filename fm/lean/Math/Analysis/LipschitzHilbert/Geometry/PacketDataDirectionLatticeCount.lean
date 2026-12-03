@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedBoxSeparation
-import analysis.lipschitz_hilbert.estimates.TileLatticeEnvelope
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedBoxSeparation
+import Analysis.LipschitzHilbert.Estimates.TileLatticeEnvelope
 
 namespace OAI
 

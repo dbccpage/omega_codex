@@ -1,7 +1,7 @@
-import algebraic_geometry.stable_coordinate.FrameScaling
-import algebraic_geometry.stable_coordinate.DeterminantWeights
-import algebraic_geometry.stable_coordinate.DeterminantDomain
-import algebraic_geometry.stable_coordinate.BundleCharts
+import AlgebraicGeometry.StableCoordinate.FrameScaling
+import AlgebraicGeometry.StableCoordinate.DeterminantWeights
+import AlgebraicGeometry.StableCoordinate.DeterminantDomain
+import AlgebraicGeometry.StableCoordinate.BundleCharts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.BoundedFrobeniusGlobal
-import number_theory.padic_hodge.geometric_comparison.bounded.FlasqueCechGlobal
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechTotal
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.BoundedFrobeniusGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.FlasqueCechGlobal
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechTotal
 
 /-! # Flasque Frobenius -/
 

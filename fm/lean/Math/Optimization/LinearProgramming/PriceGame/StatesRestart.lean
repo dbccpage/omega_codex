@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.StatesRounding
-import optimization.linear_programming.recovery.Restart
+import Optimization.LinearProgramming.PriceGame.StatesRounding
+import Optimization.LinearProgramming.Recovery.Restart
 
 /-! # Restarting an extremal-sign learner on a geometric label service
 

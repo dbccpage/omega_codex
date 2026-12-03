@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.SpreadData
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticFieldPointSpreading
+import AlgebraicGeometry.PELModuli.CMPoints.SpreadData
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticFieldPointSpreading
 
 /-! # Spread Reference Comparison -/
 

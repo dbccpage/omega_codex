@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryGeometryRate
-import computability.border_vnp.TransmissionChosenArenaRate
-import computability.border_vnp.RoutingISATickBudget
+import Computability.BorderVNP.PackedHistoryGeometryRate
+import Computability.BorderVNP.TransmissionChosenArenaRate
+import Computability.BorderVNP.RoutingISATickBudget
 
 /-! # Clock for the selected stretch reader's physical history prefix
 

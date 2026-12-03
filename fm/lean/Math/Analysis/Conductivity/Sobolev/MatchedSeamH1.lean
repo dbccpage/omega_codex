@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.WholeWeakClosure
-import analysis.conductivity.walls.SeamL2
+import Analysis.Conductivity.Variational.WholeWeakClosure
+import Analysis.Conductivity.Walls.SeamL2
 
 namespace OAI
 

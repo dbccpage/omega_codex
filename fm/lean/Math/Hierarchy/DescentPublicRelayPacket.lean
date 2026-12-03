@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicOperandRows
-import hierarchy.DescentDatedOperandPacketRows
-import hierarchy.DescentFallbackWindowSources
+import Hierarchy.DescentPublicOperandRows
+import Hierarchy.DescentDatedOperandPacketRows
+import Hierarchy.DescentFallbackWindowSources
 
 namespace OAI
 /-! The signed input and the two source coordinates read by the original true-trunk query. -/

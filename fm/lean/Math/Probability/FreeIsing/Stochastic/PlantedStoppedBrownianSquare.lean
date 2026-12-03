@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayMoments
-import probability.free_ising.stochastic.StoppedBrownianArraySquare
+import Probability.FreeIsing.Brownian.ArrayMoments
+import Probability.FreeIsing.Stochastic.StoppedBrownianArraySquare
 
 namespace OAI
 

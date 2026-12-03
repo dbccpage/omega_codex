@@ -1,13 +1,13 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ModeledNormalChart
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
-import algebraic_geometry.resolution.blowups.global_component.CenterRestriction
-import algebraic_geometry.resolution.blowups.global_surface.CenterEtaleRestriction
-import algebraic_geometry.resolution.blowups.global_coefficient.BoundRestriction
-import algebraic_geometry.resolution.blowups.global.MixedCenterCoordinateChart
-import algebraic_geometry.resolution.blowups.global.MixedCenterSupportCharts
-import algebraic_geometry.resolution.blowups.component.BoundaryCenter
-import algebraic_geometry.resolution.blowups.curve.CoefficientBoundaryCenter
-import algebraic_geometry.resolution.blowups.open.CoverDimension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ModeledNormalChart
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.CenterRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.CenterEtaleRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.BoundRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterCoordinateChart
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterSupportCharts
+import AlgebraicGeometry.Resolution.Blowups.Component.BoundaryCenter
+import AlgebraicGeometry.Resolution.Blowups.Curve.CoefficientBoundaryCenter
+import AlgebraicGeometry.Resolution.Blowups.Open.CoverDimension
 
 /-! # Logarithmic Center Boundary -/
 

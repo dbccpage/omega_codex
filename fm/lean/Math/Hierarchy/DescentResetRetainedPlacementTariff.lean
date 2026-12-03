@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedPlacement
-import hierarchy.DescentResetStemProjectExprTariff
+import Hierarchy.DescentResetRetainedPlacement
+import Hierarchy.DescentResetStemProjectExprTariff
 
 namespace OAI
 /-! # Instruction and hardware invoice for compact reset operand relocation -/

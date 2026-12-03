@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
 
 /-! # Base Cech Vanishing Transfer -/
 

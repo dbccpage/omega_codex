@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryModelConfig
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarizationSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryModelConfig
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarizationSpectrum
 
 namespace OAI
 

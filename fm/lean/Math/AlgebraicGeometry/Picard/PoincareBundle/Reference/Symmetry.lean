@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareInterchange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.MultipleSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.DiagonalMultiplicationCompatibility
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PulledMultiplicationUnits
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareInterchange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.MultipleSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.DiagonalMultiplicationCompatibility
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PulledMultiplicationUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Symmetry -/
 

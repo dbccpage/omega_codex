@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.ChoiFactor
-import analysis.weak_infiniteness.NuclearExact
-import analysis.weak_infiniteness.UnitalCuntzEmbedding
+import Analysis.WeakInfiniteness.ChoiFactor
+import Analysis.WeakInfiniteness.NuclearExact
+import Analysis.WeakInfiniteness.UnitalCuntzEmbedding
 
 namespace OAI
 

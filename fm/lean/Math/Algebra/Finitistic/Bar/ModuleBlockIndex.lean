@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.LiteralMultibarCoordinates
+import Algebra.Finitistic.Bar.LiteralMultibarCoordinates
 
 namespace OAI
 noncomputable section

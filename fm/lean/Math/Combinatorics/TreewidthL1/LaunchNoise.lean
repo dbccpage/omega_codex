@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.Padding
+import Combinatorics.TreewidthL1.Padding
 
 namespace OAI
 

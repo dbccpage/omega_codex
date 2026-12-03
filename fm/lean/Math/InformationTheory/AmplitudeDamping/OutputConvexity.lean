@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.ThermalEntropy
+import InformationTheory.AmplitudeDamping.ThermalEntropy
 
 namespace OAI
 

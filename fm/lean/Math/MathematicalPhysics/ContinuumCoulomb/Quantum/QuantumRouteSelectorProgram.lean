@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTaggedRouteProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumParallelRouteSearch
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTaggedRouteProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumParallelRouteSearch
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.PerturbationWeights
-import probability.invariant_ising.arrays.OverlapBounds
+import Probability.InvariantIsing.Arrays.PerturbationWeights
+import Probability.InvariantIsing.Arrays.OverlapBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledGroup
-import algebraic_geometry.picard.homomorphisms.UnbundledTensorPower
-import algebraic_geometry.picard.homomorphisms.SheafPowers
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGroup
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledTensorPower
+import AlgebraicGeometry.Picard.Homomorphisms.SheafPowers
 
 /-! # Unbundled Powers -/
 

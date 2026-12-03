@@ -1,6 +1,6 @@
-import number_theory.catalan.energy.ManuscriptBarrierFieldIntervals
-import number_theory.catalan.first_barrier.BarrierCaseOnePointY1
-import number_theory.catalan.second_barrier.BarrierCaseTwoLogApprox
+import NumberTheory.Catalan.Energy.ManuscriptBarrierFieldIntervals
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOnePointY1
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoLogApprox
 
 namespace OAI
 

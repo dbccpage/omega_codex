@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.UpperTailAggregation
-import number_theory.cubic_moment.angular.AngularUpperTailEnvelope
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedAggregation
-import number_theory.cubic_moment.estimates.PrimeModelLogTail
+import NumberTheory.CubicMoment.Estimates.UpperTailAggregation
+import NumberTheory.CubicMoment.Angular.AngularUpperTailEnvelope
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedAggregation
+import NumberTheory.CubicMoment.Estimates.PrimeModelLogTail
 
 namespace OAI
 

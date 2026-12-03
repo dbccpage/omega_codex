@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaLevelReciprocity
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelReciprocity
 
 namespace OAI
 

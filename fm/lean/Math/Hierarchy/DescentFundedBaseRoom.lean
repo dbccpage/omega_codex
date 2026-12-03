@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedBaseNumber
-import hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentFundedBaseNumber
+import Hierarchy.DescentFundedClipChoice
 
 namespace OAI
 /-! The ordinary geometric and pricing registers before the argument pitch is purchased. -/

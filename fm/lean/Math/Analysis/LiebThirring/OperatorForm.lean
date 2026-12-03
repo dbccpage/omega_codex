@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.CoerciveInverse
+import Analysis.LiebThirring.CoerciveInverse
 
 namespace OAI
 

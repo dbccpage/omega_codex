@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RieszTailEstimate
+import NumberTheory.Ostmann.ZeroDensity.RieszTailEstimate
 
 namespace OAI
 

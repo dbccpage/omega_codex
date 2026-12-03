@@ -1,4 +1,4 @@
-import hierarchy.TaggedData
+import Hierarchy.TaggedData
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Tactic
 

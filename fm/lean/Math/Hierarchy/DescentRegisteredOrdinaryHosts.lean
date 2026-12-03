@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedDonorCode
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentDatedRegisteredPages
-import hierarchy.DescentRegisteredPrefixNodes
+import Hierarchy.DescentNamedDonorCode
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedRegisteredPages
+import Hierarchy.DescentRegisteredPrefixNodes
 
 namespace OAI
 /-! # Occupied ordinary host ordinals in the compact registered operand sheet -/

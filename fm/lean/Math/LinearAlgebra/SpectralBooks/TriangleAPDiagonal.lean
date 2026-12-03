@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.MaskDiagonalPrice
-import linear_algebra.spectral_books.TriangleAPFormat
-import linear_algebra.spectral_books.DiagonalProduct
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.TriangleAPFormat
+import LinearAlgebra.SpectralBooks.DiagonalProduct
 
 /-! # The diagonal inside the arithmetic-progression tensor
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderLayout
-import optimization.linear_programming.compression.MinorBatch
+import Optimization.LinearProgramming.Geometry.BorderLayout
+import Optimization.LinearProgramming.Compression.MinorBatch
 
 /-! Materialization of signed (possibly zero) prefix minors with ordinary RAM instructions. -/
 namespace OAI

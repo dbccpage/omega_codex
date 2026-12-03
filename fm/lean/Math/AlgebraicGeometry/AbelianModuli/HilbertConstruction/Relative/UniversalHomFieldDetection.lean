@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.LocalHomFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomLocalRingDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFieldEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackMonoidIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.LocalHomFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomLocalRingDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFieldEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackMonoidIso
 
 /-! # Universal Hom Field Detection -/
 

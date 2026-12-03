@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ComplexNumericalPrefix
+import NumberTheory.TwoPoint.Bounds.ComplexNumericalPrefix
 
 namespace OAI
 

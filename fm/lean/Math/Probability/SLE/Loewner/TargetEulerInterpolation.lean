@@ -1,4 +1,4 @@
-import probability.sle.loewner.TargetEulerBridge
+import Probability.SLE.Loewner.TargetEulerBridge
 
 namespace OAI
 

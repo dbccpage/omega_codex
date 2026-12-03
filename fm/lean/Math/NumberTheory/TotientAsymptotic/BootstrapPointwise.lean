@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapGoodCount
-import number_theory.totient_asymptotic.CoarseTotientBounds
+import NumberTheory.TotientAsymptotic.BootstrapGoodCount
+import NumberTheory.TotientAsymptotic.CoarseTotientBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedMatrixPacket
-import hierarchy.DescentPreparedOperandPairRead
+import Hierarchy.DescentIssuedMatrixPacket
+import Hierarchy.DescentPreparedOperandPairRead
 
 namespace OAI
 /-! # Retile the two reached root packets on the same published parent directory -/

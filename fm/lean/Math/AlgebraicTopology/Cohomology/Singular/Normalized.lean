@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import algebraic_topology.cohomology.singular.Smooth
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.Smooth
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate
 
 /-! # Normalized -/

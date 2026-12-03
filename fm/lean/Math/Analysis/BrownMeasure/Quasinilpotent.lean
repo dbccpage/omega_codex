@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.brown_measure.LogDerivative
-import analysis.brown_measure.RootSeries
+import Analysis.BrownMeasure.LogDerivative
+import Analysis.BrownMeasure.RootSeries
 
 namespace OAI
 

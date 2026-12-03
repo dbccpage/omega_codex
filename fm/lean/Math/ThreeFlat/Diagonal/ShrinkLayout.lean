@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkMotif
-import three_flat.diagonal.SlotCounts
+import ThreeFlat.Diagonal.ShrinkMotif
+import ThreeFlat.Diagonal.SlotCounts
 
 namespace OAI
 /-! # One common placement of the shrinking motifs

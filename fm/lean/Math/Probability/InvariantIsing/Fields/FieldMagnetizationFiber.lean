@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldMagnetization
+import Probability.InvariantIsing.Fields.FieldMagnetization
 
 namespace OAI
 

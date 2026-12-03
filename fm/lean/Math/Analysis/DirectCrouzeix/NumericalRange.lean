@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.Model
+import Analysis.DirectCrouzeix.Model
 
 namespace OAI
 

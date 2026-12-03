@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.ConnectingHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.ConnectingHomomorphism
 
 /-! # Connecting Map -/
 

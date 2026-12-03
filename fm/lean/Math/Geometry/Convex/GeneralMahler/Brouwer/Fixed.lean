@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.brouwer.Simplex
+import Geometry.Convex.GeneralMahler.Brouwer.Simplex
 
 namespace OAI
 /-! General fixed point for compact convex subsets of real normed spaces. -/

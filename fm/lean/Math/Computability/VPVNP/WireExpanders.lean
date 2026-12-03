@@ -1,6 +1,6 @@
-import computability.vpvnp.Expanders
-import computability.vpvnp.GraphConnectivity
-import computability.vpvnp.SpectralCubeObstruction
+import Computability.VPVNP.Expanders
+import Computability.VPVNP.GraphConnectivity
+import Computability.VPVNP.SpectralCubeObstruction
 
 /-!
 # Common expanders for spectral wire pseudometrics

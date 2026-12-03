@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialCauchySchwarz
-import analysis.tracial_splitting.GNSRepresentations
+import Analysis.KadisonKastler.TracialCauchySchwarz
+import Analysis.TracialSplitting.GNSRepresentations
 
 namespace OAI
 

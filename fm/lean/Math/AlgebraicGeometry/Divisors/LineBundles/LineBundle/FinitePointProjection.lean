@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.FiniteSupportProjection
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FiniteSupportProjection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
 
 /-! # Finite Point Projection -/
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.DiskMassMomentBound
-import probability.sle.stochastic.WienerCoefficientLimit
+import Probability.SLE.Mass.DiskMassMomentBound
+import Probability.SLE.Stochastic.WienerCoefficientLimit
 
 namespace OAI
 

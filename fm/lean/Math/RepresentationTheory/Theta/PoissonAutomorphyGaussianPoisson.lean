@@ -1,7 +1,7 @@
-import representation_theory.theta.CosetPoisson
-import representation_theory.theta.CosetTests
-import representation_theory.theta.AdelicTopology
-import representation_theory.theta.Generators
+import RepresentationTheory.Theta.CosetPoisson
+import RepresentationTheory.Theta.CosetTests
+import RepresentationTheory.Theta.AdelicTopology
+import RepresentationTheory.Theta.Generators
 
 /-! # Poisson Automorphy Gaussian Poisson -/
 

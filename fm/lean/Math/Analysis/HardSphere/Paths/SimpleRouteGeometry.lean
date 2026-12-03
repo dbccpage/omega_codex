@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.SlotMultiplicity
-import analysis.hard_sphere.allocation.PhysicalRouteGeometry
-import analysis.hard_sphere.allocation.RouteCenters
+import Analysis.HardSphere.Conditioning.SlotMultiplicity
+import Analysis.HardSphere.Allocation.PhysicalRouteGeometry
+import Analysis.HardSphere.Allocation.RouteCenters
 
 namespace OAI
 

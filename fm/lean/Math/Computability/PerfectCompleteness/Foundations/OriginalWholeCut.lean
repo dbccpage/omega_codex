@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.OriginalTerminalSplitLemmas
-import computability.perfect_completeness.machines.OriginalWholeCutTape
+import Computability.PerfectCompleteness.Foundations.OriginalTerminalSplitLemmas
+import Computability.PerfectCompleteness.Machines.OriginalWholeCutTape
 
 namespace OAI
 

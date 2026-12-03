@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.FixedPathAverage
-import analysis.lipschitz_hilbert.phase.PredictionCells
+import Analysis.LipschitzHilbert.Trees.FixedPathAverage
+import Analysis.LipschitzHilbert.Phase.PredictionCells
 
 namespace OAI
 

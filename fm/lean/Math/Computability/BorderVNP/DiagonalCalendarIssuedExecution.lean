@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalRemainingRequest
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarIssuedSource
+import Computability.BorderVNP.DiagonalRemainingRequest
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarIssuedSource
 
 /-! # Issued column of the signed calendar
 

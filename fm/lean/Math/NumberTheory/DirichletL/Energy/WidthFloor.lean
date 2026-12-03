@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.WidthSchedule
-import number_theory.dirichlet_l.energy.Bands
+import NumberTheory.DirichletL.Energy.WidthSchedule
+import NumberTheory.DirichletL.Energy.Bands
 
 namespace OAI
 

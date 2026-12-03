@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RetainedRatioTest
-import number_theory.joint_dickman.probability.ConditionalCoinSupport
+import NumberTheory.JointDickman.Amplification.RetainedRatioTest
+import NumberTheory.JointDickman.Probability.ConditionalCoinSupport
 
 namespace OAI
 

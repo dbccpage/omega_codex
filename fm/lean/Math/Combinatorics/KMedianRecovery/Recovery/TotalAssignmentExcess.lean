@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.AllBadCostBound
-import combinatorics.k_median_recovery.recovery.IncomingSwapBound
+import Combinatorics.KMedianRecovery.Geometry.AllBadCostBound
+import Combinatorics.KMedianRecovery.Recovery.IncomingSwapBound
 
 namespace OAI
 

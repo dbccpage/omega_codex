@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Ideal.Quotient.Operations
-import number_theory.pi_exponent.jets.CompactLogJetIdeal
-import number_theory.pi_exponent.jets.JetPowerIdealCoprime
+import NumberTheory.PiExponent.Jets.CompactLogJetIdeal
+import NumberTheory.PiExponent.Jets.JetPowerIdealCoprime
 
 namespace OAI
 

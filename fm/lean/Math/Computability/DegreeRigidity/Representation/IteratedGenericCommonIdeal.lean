@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalCommonRequirements
-import computability.degree_rigidity.cohen_forcing.TaggedProductGeneric
-import computability.degree_rigidity.cohen_forcing.InternalCohenFilters
+import Computability.DegreeRigidity.SetModels.InternalCommonRequirements
+import Computability.DegreeRigidity.CohenForcing.TaggedProductGeneric
+import Computability.DegreeRigidity.CohenForcing.InternalCohenFilters
 
 namespace OAI
 

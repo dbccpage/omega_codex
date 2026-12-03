@@ -1,5 +1,5 @@
-import probability.matroid_secretary.transport.GeneralSimulationModel
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Transport.GeneralSimulationModel
+import Probability.MatroidProphet.Main
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

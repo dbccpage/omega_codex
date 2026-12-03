@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.TotientDivisorBound
-import number_theory.joint_dickman.arithmetic.DivisorSumReindex
+import NumberTheory.JointDickman.Arithmetic.TotientDivisorBound
+import NumberTheory.JointDickman.Arithmetic.DivisorSumReindex
 
 namespace OAI
 

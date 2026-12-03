@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFinalTieNatural
-import computability.border_vnp.PackedFinalTieTerminal
-import computability.border_vnp.PackedBankSortedCell
+import Computability.BorderVNP.PackedFinalTieNatural
+import Computability.BorderVNP.PackedFinalTieTerminal
+import Computability.BorderVNP.PackedBankSortedCell
 
 /-! # Absolute binding words consumed by the final sparse-cell template -/
 

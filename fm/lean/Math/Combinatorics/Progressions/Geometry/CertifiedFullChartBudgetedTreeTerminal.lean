@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CertifiedFullChartBudgetedTreeBounds
+import Combinatorics.Progressions.Geometry.CertifiedFullChartBudgetedTreeBounds
 
 namespace OAI
 

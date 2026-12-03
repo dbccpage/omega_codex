@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.WaveSecondJet
+import Geometry.NodalSets.Waves.WaveSecondJet
 
 namespace OAI
 

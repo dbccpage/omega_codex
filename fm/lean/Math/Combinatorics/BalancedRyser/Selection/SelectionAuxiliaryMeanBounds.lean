@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionCensoredMeans
+import Combinatorics.BalancedRyser.Selection.SelectionCensoredMeans
 
 namespace OAI
 

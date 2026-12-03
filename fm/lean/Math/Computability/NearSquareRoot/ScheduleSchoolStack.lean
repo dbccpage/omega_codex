@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleSchoolPrograms
-import computability.near_square_root.ScheduleSchoolSegments
-import computability.near_square_root.ScheduleSchoolDispatch
+import Computability.NearSquareRoot.ScheduleSchoolPrograms
+import Computability.NearSquareRoot.ScheduleSchoolSegments
+import Computability.NearSquareRoot.ScheduleSchoolDispatch
 
 /-! # Bounded stack-machine run of the schoolbook fallback -/
 

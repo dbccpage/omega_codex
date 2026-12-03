@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialQuotientFactor
-import analysis.kadison_kastler.FiniteType
+import Analysis.KadisonKastler.TracialQuotientFactor
+import Analysis.KadisonKastler.FiniteType
 
 namespace OAI
 

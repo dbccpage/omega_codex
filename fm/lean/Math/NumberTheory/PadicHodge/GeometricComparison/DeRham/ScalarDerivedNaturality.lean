@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarIntegerNaturality
-import algebraic_geometry.comparison.betti.derived.ComplexSquare
-import algebraic_geometry.comparison.betti.derived.ShiftCoherence
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarIntegerNaturality
+import AlgebraicGeometry.Comparison.Betti.Derived.ComplexSquare
+import AlgebraicGeometry.Comparison.Betti.Derived.ShiftCoherence
 
 /-! # Scalar Derived Naturality -/
 

@@ -1,4 +1,4 @@
-import geometry.riemannian.NikodymAmbientDistanceLower
+import Geometry.Riemannian.NikodymAmbientDistanceLower
 
 noncomputable section
 open Set Bundle Manifold _root_.MeasureTheory Filter Metric

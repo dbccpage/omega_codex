@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.AdviceLaw
-import computability.directed_feedback.games.RowErasureSliceQuotient
+import Computability.DirectedFeedback.Games.AdviceLaw
+import Computability.DirectedFeedback.Games.RowErasureSliceQuotient
 
 namespace OAI
 

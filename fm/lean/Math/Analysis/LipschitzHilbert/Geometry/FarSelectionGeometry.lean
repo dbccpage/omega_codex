@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MaximalContainmentExclusion
-import analysis.lipschitz_hilbert.geometry.UniformNearSelection
+import Analysis.LipschitzHilbert.Estimates.MaximalContainmentExclusion
+import Analysis.LipschitzHilbert.Geometry.UniformNearSelection
 
 namespace OAI
 

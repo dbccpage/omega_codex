@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedLayerEndpoints
-import computability.border_vnp.PackedOldDirectory
+import Computability.BorderVNP.PackedInheritedLayerEndpoints
+import Computability.BorderVNP.PackedOldDirectory
 
 /-! # Genuine source of the old interval lengths and starts
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweep
-import computability.near_square_root.SynchronizedPermutationBatchSemantics
-import computability.integer_multiplication.code.CodePolyBasic
+import Computability.NearSquareRoot.SynchronizedPermutationSweep
+import Computability.NearSquareRoot.SynchronizedPermutationBatchSemantics
+import Computability.IntegerMultiplication.Code.CodePolyBasic
 
 /-! # A physical half-stage over the coefficient records in their original order -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticSlabClosedDerivatives
-import probability.invariant_ising.magnetic.MagneticInverseComparison
+import Probability.InvariantIsing.Magnetic.MagneticSlabClosedDerivatives
+import Probability.InvariantIsing.Magnetic.MagneticInverseComparison
 
 namespace OAI
 

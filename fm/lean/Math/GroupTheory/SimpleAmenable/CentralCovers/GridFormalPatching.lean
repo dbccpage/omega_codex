@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.IndividualGridSplits
-import group_theory.simple_amenable.central_covers.TemplateRelators
-import group_theory.simple_amenable.polygon_geometry.SupportedCellPatching
+import GroupTheory.SimpleAmenable.CentralCovers.IndividualGridSplits
+import GroupTheory.SimpleAmenable.CentralCovers.TemplateRelators
+import GroupTheory.SimpleAmenable.PolygonGeometry.SupportedCellPatching
 
 namespace OAI
 

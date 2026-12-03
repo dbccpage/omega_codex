@@ -1,4 +1,4 @@
-import geometry.hirsch.Pruning
+import Geometry.Hirsch.Pruning
 
 noncomputable section
 

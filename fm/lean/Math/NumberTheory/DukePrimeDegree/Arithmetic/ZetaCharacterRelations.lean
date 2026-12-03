@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.ConjugateSubfields
+import NumberTheory.DukePrimeDegree.Arithmetic.ConjugateSubfields
 
 namespace OAI
 

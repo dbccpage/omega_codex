@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarHeatConstants
+import Probability.InvariantIsing.Haar.HaarHeatConstants
 
 namespace OAI
 

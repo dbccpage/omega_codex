@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedSeedRun
-import three_flat.ram.HistorySeedControl
-import three_flat.ram.HistorySeedWindow
+import Hierarchy.HistorySelectedSeedRun
+import ThreeFlat.RAM.HistorySeedControl
+import ThreeFlat.RAM.HistorySeedWindow
 
 namespace OAI
 /-! # Retained seed caches and their chronological record pointers -/

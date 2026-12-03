@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.AbelianFamily
-import arithmetic_geometry.descent.cm_variety.EmbeddedFiberPresentations
-import arithmetic_geometry.descent.cm_variety.SmoothArithmetic
-import arithmetic_geometry.descent.cm_variety.AbelianParameter
+import ArithmeticGeometry.Descent.CMVariety.AbelianFamily
+import ArithmeticGeometry.Descent.CMVariety.EmbeddedFiberPresentations
+import ArithmeticGeometry.Descent.CMVariety.SmoothArithmetic
+import ArithmeticGeometry.Descent.CMVariety.AbelianParameter
 
 /-! # Abelian -/
 

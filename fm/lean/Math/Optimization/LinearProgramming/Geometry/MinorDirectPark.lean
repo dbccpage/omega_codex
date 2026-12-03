@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableOddBlock
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.CallableOddBlock
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Borrow a third scalar for bounded counting while retaining every caller register.
 The consumed request tag can store the old scalar because its original value is known on the branch. -/

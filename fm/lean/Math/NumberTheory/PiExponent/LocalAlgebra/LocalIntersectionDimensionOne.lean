@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.KrullDimension.LocalRing
-import number_theory.pi_exponent.local_algebra.LocalIntersectionPrimeFactors
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionPrimeFactors
 
 namespace OAI
 

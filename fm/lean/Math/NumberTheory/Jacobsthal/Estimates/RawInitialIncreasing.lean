@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RawIncreasingPrefix
+import NumberTheory.Jacobsthal.Paths.RawIncreasingPrefix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListMap
+import Combinatorics.KMedian.Binary.BinaryListMap
 
 namespace OAI
 

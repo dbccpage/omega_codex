@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNF
-import algorithms.subexponential_sat.ExecSunflowerSearch
-import algorithms.subexponential_sat.ExecClauseCost
-import algorithms.subexponential_sat.ExecSparsifyWorklist
-import algorithms.subexponential_sat.SparsificationBudget
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNF
+import Algorithms.SubexponentialSAT.ExecSunflowerSearch
+import Algorithms.SubexponentialSAT.ExecClauseCost
+import Algorithms.SubexponentialSAT.ExecSparsifyWorklist
+import Algorithms.SubexponentialSAT.SparsificationBudget
 
 namespace OAI.Algorithms
 

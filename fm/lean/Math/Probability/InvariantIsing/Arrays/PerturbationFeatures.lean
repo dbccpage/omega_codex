@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.OverlapBounds
-import probability.invariant_ising.pressure.Concentration
-import probability.ising_perceptron.ReplicaEnergyCovarianceBound
+import Probability.InvariantIsing.Arrays.OverlapBounds
+import Probability.InvariantIsing.Pressure.Concentration
+import Probability.IsingPerceptron.ReplicaEnergyCovarianceBound
 
 namespace OAI
 

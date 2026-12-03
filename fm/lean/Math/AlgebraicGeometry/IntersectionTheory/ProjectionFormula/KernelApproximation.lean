@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.FreeSubmodule
-import algebraic_geometry.intersection_theory.projection_formula.SecondKernelDimension
-import algebraic_geometry.intersection_theory.projection_formula.ComplexDeterminantBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.FreeSubmodule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SecondKernelDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ComplexDeterminantBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
 
 /-! # Kernel Approximation -/
 

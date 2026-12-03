@@ -1,6 +1,6 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientMetricOperations
-import analysis.pureness.quasitrace.QuasitraceQuotientNormContinuity
-import analysis.pureness.quasitrace.QuasitraceQuotientBoundedLimits
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientMetricOperations
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientNormContinuity
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientBoundedLimits
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.UniformGramCore
+import Optimization.LinearProgramming.Geometry.UniformGramCore
 
 /-! Polynomial runtime bounds for the Gram core and its optional input loader. -/
 

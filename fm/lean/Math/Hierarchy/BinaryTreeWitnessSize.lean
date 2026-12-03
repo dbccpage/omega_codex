@@ -1,5 +1,5 @@
-import hierarchy.BinaryTree
-import computability.vpvnp.PolynomialBounds
+import Hierarchy.BinaryTree
+import Computability.VPVNP.PolynomialBounds
 import Mathlib.Data.Nat.Log
 
 namespace OAI

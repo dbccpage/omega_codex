@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic_frame.RealTransport
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.RealTransport
 
 /-! # Transport Group -/
 

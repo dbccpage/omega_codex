@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchwartzObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchwartzObservation
 
 namespace OAI
 

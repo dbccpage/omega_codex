@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.AppendJensen
+import Analysis.CoulombRadii.FormDomain.AppendJensen
 
 namespace OAI
 

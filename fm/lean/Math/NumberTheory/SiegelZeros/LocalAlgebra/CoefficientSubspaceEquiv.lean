@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.hilbert.HilbertSeries
+import NumberTheory.SiegelZeros.Hilbert.HilbertSeries
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.OrbitCardinality
-import geometry.heilbronn_triangle.StabilizerConjugation
-import geometry.heilbronn_triangle.DiagonalDetImage
-import geometry.heilbronn_triangle.PrimePowerGL
+import Geometry.HeilbronnTriangle.OrbitCardinality
+import Geometry.HeilbronnTriangle.StabilizerConjugation
+import Geometry.HeilbronnTriangle.DiagonalDetImage
+import Geometry.HeilbronnTriangle.PrimePowerGL
 
 namespace OAI
 

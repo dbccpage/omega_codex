@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarVariations
-import mathematical_physics.navier_stokes.shear_flows.MaterialFlow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarVariations
+import MathematicalPhysics.NavierStokes.ShearFlows.MaterialFlow
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Pi
 import Std
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.Model
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Model
 
 namespace OAI
 

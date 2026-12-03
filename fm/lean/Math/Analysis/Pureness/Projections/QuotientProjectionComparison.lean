@@ -1,4 +1,4 @@
-import analysis.pureness.projections.QuotientMaximalMatch
+import Analysis.Pureness.Projections.QuotientMaximalMatch
 
 namespace OAI
 noncomputable section

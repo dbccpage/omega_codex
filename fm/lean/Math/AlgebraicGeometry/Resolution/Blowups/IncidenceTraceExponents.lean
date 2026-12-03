@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
 
 /-! # Incidence Trace Exponents -/
 

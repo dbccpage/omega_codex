@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoutes
-import hierarchy.ProtocolRAMRouteSettlement
+import Hierarchy.TaggedWireRoutes
+import Hierarchy.ProtocolRAMRouteSettlement
 
 namespace OAI
 /-! # The two terminal discharges on the very same width reported by the RAM -/

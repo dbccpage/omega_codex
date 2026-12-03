@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.StableResolutionIdentity
+import GroupTheory.PolycyclicRecognition.Finiteness.StableResolutionIdentity
 
 namespace OAI
 

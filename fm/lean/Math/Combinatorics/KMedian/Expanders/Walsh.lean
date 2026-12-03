@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.SpectralWalk
-import combinatorics.k_median.pcp.Boundary
+import Combinatorics.KMedian.Expanders.SpectralWalk
+import Combinatorics.KMedian.PCP.Boundary
 
 namespace OAI
 

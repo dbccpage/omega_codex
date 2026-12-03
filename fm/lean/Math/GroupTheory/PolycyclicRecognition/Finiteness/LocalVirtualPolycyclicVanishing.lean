@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.SmallCoefficientFiniteIndex
-import group_theory.polycyclic_recognition.finiteness.LocalInductionVanishing
-import group_theory.polycyclic_recognition.finiteness.PolyZDuality
-import group_theory.polycyclic_recognition.algebra.Nilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.SmallCoefficientFiniteIndex
+import GroupTheory.PolycyclicRecognition.Finiteness.LocalInductionVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.PolyZDuality
+import GroupTheory.PolycyclicRecognition.Algebra.Nilpotent
 
 namespace OAI
 

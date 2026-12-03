@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.ResidueSupports
+import NumberTheory.Ostmann.Preliminaries.ResidueSupports
 
 namespace OAI
 

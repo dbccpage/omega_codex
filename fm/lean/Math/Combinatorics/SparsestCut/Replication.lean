@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.CutDuality
+import Combinatorics.SparsestCut.CutDuality
 
 namespace OAI
 

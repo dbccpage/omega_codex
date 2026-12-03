@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SectorNormalized
-import number_theory.dirichlet_l.reflection.ShellRows
+import NumberTheory.DirichletL.Reflection.SectorNormalized
+import NumberTheory.DirichletL.Reflection.ShellRows
 
 namespace OAI
 

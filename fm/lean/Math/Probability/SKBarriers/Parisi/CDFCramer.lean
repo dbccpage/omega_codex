@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFOverlapConvergence
-import probability.sk_barriers.parisi.CDFSemigroup
-import probability.sk_barriers.scalar.ScalarHierarchyCramer
-import probability.sk_barriers.parisi.CDFEndpoint
+import Probability.SKBarriers.Parisi.CDFOverlapConvergence
+import Probability.SKBarriers.Parisi.CDFSemigroup
+import Probability.SKBarriers.Scalar.ScalarHierarchyCramer
+import Probability.SKBarriers.Parisi.CDFEndpoint
 
 namespace OAI
 

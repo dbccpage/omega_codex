@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.QuadraticJacobian
-import measure_theory.falconer.angular.PublishedGnomonic
+import MeasureTheory.Falconer.Fourier.QuadraticJacobian
+import MeasureTheory.Falconer.Angular.PublishedGnomonic
 
 namespace OAI
 

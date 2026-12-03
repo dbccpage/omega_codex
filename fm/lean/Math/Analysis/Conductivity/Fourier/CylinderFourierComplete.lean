@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.AxialDecayL2
+import Analysis.Conductivity.Variational.AxialDecayL2
 
 namespace OAI
 

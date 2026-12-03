@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHolomorphicFixedLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralSubunitCoefficients
-import mathematical_physics.defocusing_nls.profile.RadialShootingComplexLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHolomorphicFixedLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSubunitCoefficients
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingComplexLimit
 
 namespace OAI
 

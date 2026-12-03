@@ -1,5 +1,5 @@
-import three_flat.routing.SpillBankBoard
-import three_flat.routing.SpillReserveSelect
+import ThreeFlat.Routing.SpillBankBoard
+import ThreeFlat.Routing.SpillReserveSelect
 
 namespace OAI
 /-! # Combining the primary and reserve output assignments -/

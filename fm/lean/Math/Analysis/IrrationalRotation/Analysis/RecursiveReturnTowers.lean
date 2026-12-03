@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.TowerItineraryRefinement
+import Analysis.IrrationalRotation.Analysis.TowerItineraryRefinement
 
 namespace OAI
 

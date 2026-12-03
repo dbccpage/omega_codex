@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.matrices.ElementaryGenerators
+import GroupTheory.PeriodicGroups.Matrices.ElementaryGenerators
 
 namespace OAI
 

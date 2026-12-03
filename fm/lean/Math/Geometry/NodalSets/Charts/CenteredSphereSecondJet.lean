@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.ContDiff.Comp
-import geometry.nodal_sets.charts.CenteredSphereChart
+import Geometry.NodalSets.Charts.CenteredSphereChart
 
 namespace OAI
 

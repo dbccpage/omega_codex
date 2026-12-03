@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.WeightedSquarefreeMean
-import number_theory.cubic_moment.estimates.SquarefreeThirdMoment
-import number_theory.cubic_moment.estimates.DivisorRowEnergy
+import NumberTheory.CubicMoment.Estimates.WeightedSquarefreeMean
+import NumberTheory.CubicMoment.Estimates.SquarefreeThirdMoment
+import NumberTheory.CubicMoment.Estimates.DivisorRowEnergy
 
 namespace OAI
 

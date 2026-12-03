@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.LoopInitialization
+import Computability.MinUncut.Machines.LoopInitialization
 
 namespace OAI
 

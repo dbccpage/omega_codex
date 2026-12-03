@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SwitchChecks
+import Computability.MultitapeWeakETH.SwitchChecks
 
 /-! # Contraction of the packed lifted switch state -/
 

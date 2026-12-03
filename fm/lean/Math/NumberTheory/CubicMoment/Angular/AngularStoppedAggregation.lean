@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularStoppedTailBound
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedAggregation
-import number_theory.cubic_moment.estimates.PrimeModelLogTail
+import NumberTheory.CubicMoment.Angular.AngularStoppedTailBound
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedAggregation
+import NumberTheory.CubicMoment.Estimates.PrimeModelLogTail
 
 namespace OAI
 

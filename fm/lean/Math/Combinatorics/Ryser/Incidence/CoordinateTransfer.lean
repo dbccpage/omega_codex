@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.Pencils
-import combinatorics.ryser.incidence.CoordinateTransferSet
+import Combinatorics.Ryser.Incidence.Pencils
+import Combinatorics.Ryser.Incidence.CoordinateTransferSet
 
 namespace OAI
 

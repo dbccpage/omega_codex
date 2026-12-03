@@ -1,5 +1,5 @@
-import geometry.hyperbolic_groups.MetricProduct
-import three_flat.RadialContraction
+import Geometry.HyperbolicGroups.MetricProduct
+import ThreeFlat.RadialContraction
 
 namespace OAI
 /-! # Geodesic rays to a common escaping endpoint

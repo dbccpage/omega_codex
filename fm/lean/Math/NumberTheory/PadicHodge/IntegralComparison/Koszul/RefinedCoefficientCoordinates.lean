@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedCoefficientFraction
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedScalarFraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedCoefficientFraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedScalarFraction
 
 /-! # Refined Coefficient Coordinates -/
 

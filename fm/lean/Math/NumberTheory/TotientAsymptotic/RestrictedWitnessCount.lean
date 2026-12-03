@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.TupleMassBound
-import number_theory.totient_asymptotic.PrefixSize
-import number_theory.totient_asymptotic.MassMajorant
-import number_theory.totient_asymptotic.WitnessCollision
+import NumberTheory.TotientAsymptotic.TupleMassBound
+import NumberTheory.TotientAsymptotic.PrefixSize
+import NumberTheory.TotientAsymptotic.MassMajorant
+import NumberTheory.TotientAsymptotic.WitnessCollision
 
 namespace OAI
 

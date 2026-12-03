@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.SumComparison
-import computability.degree_rigidity.computability.Joins
+import Computability.DegreeRigidity.OrdinalCodes.SumComparison
+import Computability.DegreeRigidity.Computability.Joins
 
 namespace OAI
 

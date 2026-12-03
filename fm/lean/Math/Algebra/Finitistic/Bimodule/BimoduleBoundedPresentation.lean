@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleDerivedPresentation
+import Algebra.Finitistic.Bimodule.BimoduleDerivedPresentation
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFormatBounds
-import hierarchy.TaggedWidthInduction
+import Hierarchy.TaggedWideFormatBounds
+import Hierarchy.TaggedWidthInduction
 
 namespace OAI
 /-! # Balanced shorter formats in the domain of the tagged induction -/

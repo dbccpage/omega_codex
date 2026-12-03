@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.ActualSymbolEstimates
-import measure_theory.falconer.angular.CircleLocalIntegral
+import MeasureTheory.Falconer.Fourier.ActualSymbolEstimates
+import MeasureTheory.Falconer.Angular.CircleLocalIntegral
 
 namespace OAI
 

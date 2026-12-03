@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGridMajorant
+import NumberTheory.CubicMoment.Theta.CubicThetaGridMajorant
 
 namespace OAI
 

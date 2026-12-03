@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.BlockFamilyMatrices
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveLocalLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BlockFamilyMatrices
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveLocalLift
 
 /-! # Block Family Lift -/
 

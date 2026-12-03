@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialMovingWeight
-import number_theory.ostmann.arithmetic.MovingInitialCoefficient
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitude
+import NumberTheory.Ostmann.Construction.InitialMovingWeight
+import NumberTheory.Ostmann.Arithmetic.MovingInitialCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitude
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.CylinderBasics
-import probability.free_ising.spins.Kernel
-import probability.free_ising.trees.EdgeCylinders
+import Probability.FreeIsing.Estimates.CylinderBasics
+import Probability.FreeIsing.Spins.Kernel
+import Probability.FreeIsing.Trees.EdgeCylinders
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerClosedQuadraticEnergy
-import geometry.weak_hessian.heat_flow.FormGeneratorYoung
-import geometry.weak_hessian.transport.BoundedHopfMap
+import Geometry.WeakHessian.Sobolev.CheegerClosedQuadraticEnergy
+import Geometry.WeakHessian.HeatFlow.FormGeneratorYoung
+import Geometry.WeakHessian.Transport.BoundedHopfMap
 
 namespace OAI
 

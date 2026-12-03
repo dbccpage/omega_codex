@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RegularJordanParametrization
-import analysis.circle_domains.sobolev.MixedCircuitSmoothness
+import Analysis.CircleDomains.Topology.RegularJordanParametrization
+import Analysis.CircleDomains.Sobolev.MixedCircuitSmoothness
 
 namespace OAI
 

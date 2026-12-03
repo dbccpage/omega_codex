@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.TailProductBounds
+import Combinatorics.BalancedRyser.Probability.TailProductBounds
 
 namespace OAI
 

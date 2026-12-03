@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SquarefreeSupportPermutation
+import Combinatorics.Progressions.Geometry.SquarefreeSupportPermutation
 
 namespace OAI
 

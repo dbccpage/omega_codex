@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineCoefficientResidueWidths
+import Combinatorics.Progressions.Lattices.AffineCoefficientResidueWidths
 
 namespace OAI
 

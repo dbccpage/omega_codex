@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalSchedule
-import computability.border_vnp.PackedHistoryNormalizedEnriched
+import Computability.BorderVNP.PackedTerminalSchedule
+import Computability.BorderVNP.PackedHistoryNormalizedEnriched
 
 /-!
 # Compiled terminal rounding on the complete stored state

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.CentralSlopeJet
-import analysis.conductivity.variational.CentralLocalAgreement
+import Analysis.Conductivity.Geometry.CentralSlopeJet
+import Analysis.Conductivity.Variational.CentralLocalAgreement
 
 namespace OAI
 

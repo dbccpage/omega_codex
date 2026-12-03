@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.ColoredExpansion
+import Analysis.FreeWords.ColoredExpansion
 
 namespace OAI
 

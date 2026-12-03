@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNSpanning
+import Combinatorics.Chromatic.Walls.HNSpanning
 
 namespace OAI
 

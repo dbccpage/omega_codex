@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.PrimeRectangleBudget
-import linear_algebra.finite_fourier.PrimeRectangleDiagonal
-import linear_algebra.finite_fourier.PrimeRectanglePencilAction
-import linear_algebra.finite_fourier.PrimeRectangleChargedCompiler
-import linear_algebra.finite_fourier.PrimeRectangleFreeCompiler
-import linear_algebra.finite_fourier.PrimeRoutedUniformPencil
+import LinearAlgebra.FiniteFourier.PrimeRectangleBudget
+import LinearAlgebra.FiniteFourier.PrimeRectangleDiagonal
+import LinearAlgebra.FiniteFourier.PrimeRectanglePencilAction
+import LinearAlgebra.FiniteFourier.PrimeRectangleChargedCompiler
+import LinearAlgebra.FiniteFourier.PrimeRectangleFreeCompiler
+import LinearAlgebra.FiniteFourier.PrimeRoutedUniformPencil
 
 /-! # Recursive cost of the labeled ordinary query pencil
 

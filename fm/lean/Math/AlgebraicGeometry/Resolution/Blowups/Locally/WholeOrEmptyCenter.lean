@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.locally.ZeroOrUnitIdeal
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CarrierBaseChange
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruentMaps
-import algebraic_geometry.resolution.blowups.global_coefficient.ZeroCenter
+import AlgebraicGeometry.Resolution.Blowups.Locally.ZeroOrUnitIdeal
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CarrierBaseChange
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruentMaps
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ZeroCenter
 
 /-! # Whole Or Empty Center -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedTaggedOperandBanks
-import hierarchy.DescentDatedOperandTagRead
-import hierarchy.DescentPriorOperandRawFields
-import hierarchy.DescentDatedOperandAny
-import hierarchy.DescentDatedOperandWordBank
-import hierarchy.DescentOperandLaneRead
+import Hierarchy.DescentDatedTaggedOperandBanks
+import Hierarchy.DescentDatedOperandTagRead
+import Hierarchy.DescentPriorOperandRawFields
+import Hierarchy.DescentDatedOperandAny
+import Hierarchy.DescentDatedOperandWordBank
+import Hierarchy.DescentOperandLaneRead
 
 namespace OAI
 /-! # Running the original dated operand resolver on noncanonical unused reset fields -/

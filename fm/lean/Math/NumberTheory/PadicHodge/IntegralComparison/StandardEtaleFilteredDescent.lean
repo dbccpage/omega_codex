@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.FilteredPolynomialRelations
+import NumberTheory.PadicHodge.IntegralComparison.FilteredPolynomialRelations
 import Mathlib.RingTheory.Etale.StandardEtale
 
 /-! # Standard Etale Filtered Descent -/

@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.ClippedColdFiniteLimit
-import mathematical_physics.boltzmann.branching.ClippedColdTime
-import mathematical_physics.boltzmann.branching.WeightedJetStability
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.jets.ColdMildRepresentative
+import MathematicalPhysics.Boltzmann.Branching.ClippedColdFiniteLimit
+import MathematicalPhysics.Boltzmann.Branching.ClippedColdTime
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetStability
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.ColdMildRepresentative
 
 namespace OAI
 

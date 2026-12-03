@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.FailureEvent
+import Computability.DirectedFeedback.RankGraph.FailureEvent
 
 namespace OAI
 

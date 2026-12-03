@@ -1,5 +1,5 @@
-import combinatorics.crossing.ExteriorChordMeeting
-import combinatorics.crossing.VertexEndpointPorts
+import Combinatorics.Crossing.ExteriorChordMeeting
+import Combinatorics.Crossing.VertexEndpointPorts
 
 namespace OAI
 

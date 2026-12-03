@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ProjectedEulerIdentity
-import geometry.rcd.harmonic.HarmonicRadialBound
-import geometry.rcd.coordinates.RadialFitRestriction
+import Geometry.RCD.Sobolev.ProjectedEulerIdentity
+import Geometry.RCD.Harmonic.HarmonicRadialBound
+import Geometry.RCD.Coordinates.RadialFitRestriction
 
 namespace OAI
 

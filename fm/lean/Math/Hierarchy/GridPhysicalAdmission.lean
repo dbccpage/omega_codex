@@ -1,8 +1,8 @@
-import hierarchy.GridAdmissionRoom
-import hierarchy.GridSimulationHistories
-import hierarchy.GridStructuralCapture
-import hierarchy.TraceSeedVisit
-import hierarchy.GridTraceCap
+import Hierarchy.GridAdmissionRoom
+import Hierarchy.GridSimulationHistories
+import Hierarchy.GridStructuralCapture
+import Hierarchy.TraceSeedVisit
+import Hierarchy.GridTraceCap
 
 namespace OAI
 /-! # The physical program that admits exactly the grid's simulated histories -/

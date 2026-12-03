@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SectionEquationQuotient
+import NumberTheory.PadicHodge.IntegralComparison.SectionEquationQuotient
 
 /-! # Section Ideal Quotient -/
 

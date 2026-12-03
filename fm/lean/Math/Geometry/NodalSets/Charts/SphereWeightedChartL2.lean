@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereEnergyL2Map
-import geometry.nodal_sets.charts.SphereReferenceMeasureInvariance
+import Geometry.NodalSets.Charts.SphereEnergyL2Map
+import Geometry.NodalSets.Charts.SphereReferenceMeasureInvariance
 
 namespace OAI
 

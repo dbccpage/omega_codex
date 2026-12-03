@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialCellPriors
-import number_theory.ostmann.construction.FavorableBlockEndpoint
+import NumberTheory.Ostmann.Construction.InitialCellPriors
+import NumberTheory.Ostmann.Construction.FavorableBlockEndpoint
 
 namespace OAI
 

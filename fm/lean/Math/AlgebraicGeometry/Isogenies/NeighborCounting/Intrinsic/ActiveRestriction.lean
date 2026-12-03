@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.OneStepKernelRecovery
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Containment
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.OneStepKernelRecovery
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Containment
 
 /-! # Active Restriction -/
 

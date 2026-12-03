@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.LowerProjectedOriginalSuccessLemmas
-import computability.perfect_completeness.repetition.CleanPhysicalReplayLaw
+import Computability.PerfectCompleteness.Decoding.LowerProjectedOriginalSuccessLemmas
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplayLaw
 
 namespace OAI
 

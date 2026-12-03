@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.ArrangementGraph
-import number_theory.ostmann.tree.PartitionProducts
+import NumberTheory.Ostmann.Tree.ArrangementGraph
+import NumberTheory.Ostmann.Tree.PartitionProducts
 
 namespace OAI
 

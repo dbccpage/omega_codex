@@ -1,7 +1,7 @@
-import hierarchy.DescentOldSenderBook
-import hierarchy.DescentPreparedSenderPrior
-import hierarchy.DescentResetPeerObservedFallback
-import hierarchy.DescentRotorReservationSources
+import Hierarchy.DescentOldSenderBook
+import Hierarchy.DescentPreparedSenderPrior
+import Hierarchy.DescentResetPeerObservedFallback
+import Hierarchy.DescentRotorReservationSources
 
 namespace OAI
 /-! # The measured signed sender on its original padded host and rank directory -/

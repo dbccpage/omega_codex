@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.ClosedPushforwardCoherent
+import NumberTheory.PiExponent.Approximation.ClosedPushforwardCoherent
 
 namespace OAI
 

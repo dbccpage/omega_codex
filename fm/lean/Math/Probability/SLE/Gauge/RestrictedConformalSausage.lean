@@ -1,5 +1,5 @@
-import probability.sle.gauge.ConformalSausageTransfer
-import probability.sle.mass.StoppedConformalPassageMass
+import Probability.SLE.Gauge.ConformalSausageTransfer
+import Probability.SLE.Mass.StoppedConformalPassageMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.FactorScalarAlgebra
-import representation_theory.theta.adelic.IntrinsicSkewDiagonal
-import representation_theory.theta.adelic.NormWeilComparison
-import representation_theory.theta.adelic.NormalizedNormGaussian
+import RepresentationTheory.Theta.Adelic.FactorScalarAlgebra
+import RepresentationTheory.Theta.Adelic.IntrinsicSkewDiagonal
+import RepresentationTheory.Theta.Adelic.NormWeilComparison
+import RepresentationTheory.Theta.Adelic.NormalizedNormGaussian
 
 /-! # First Factor Scalar -/
 

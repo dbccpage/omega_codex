@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.CoordinatePoleIso
-import representation_theory.theta.geometric.CoordinatePoleNonvanishing
-import representation_theory.theta.geometric.LineSectionNonvanishingPullback
+import RepresentationTheory.Theta.Geometric.CoordinatePoleIso
+import RepresentationTheory.Theta.Geometric.CoordinatePoleNonvanishing
+import RepresentationTheory.Theta.Geometric.LineSectionNonvanishingPullback
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Hyperplane Pullback Ampleness -/

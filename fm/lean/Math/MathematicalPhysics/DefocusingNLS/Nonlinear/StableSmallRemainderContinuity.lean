@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableEndpointContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableEndpointContinuity
 
 namespace OAI
 

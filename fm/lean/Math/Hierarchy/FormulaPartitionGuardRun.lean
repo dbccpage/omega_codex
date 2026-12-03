@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitionKernelRun
-import hierarchy.FormulaPartitionSegments
+import Hierarchy.FormulaPartitionKernelRun
+import Hierarchy.FormulaPartitionSegments
 import Mathlib.Data.List.OfFn
 
 namespace OAI

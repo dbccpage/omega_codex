@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialEtaDefs
+import NumberTheory.Ostmann.Construction.InitialEtaDefs
 
 namespace OAI
 

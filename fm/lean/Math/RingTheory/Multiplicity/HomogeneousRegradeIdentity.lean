@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootChartAtlasGlobalCoefficient
+import RingTheory.Multiplicity.RootChartAtlasGlobalCoefficient
 
 namespace OAI
 

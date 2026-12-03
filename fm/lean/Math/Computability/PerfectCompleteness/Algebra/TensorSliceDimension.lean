@@ -2,7 +2,7 @@ import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.Tactic.NormNum
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Exchanges
+import Combinatorics.ListHadwiger.Exchanges
 
 namespace OAI
 

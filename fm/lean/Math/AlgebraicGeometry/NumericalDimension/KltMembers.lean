@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.BoundaryDiscrepancies
-import algebraic_geometry.numerical_dimension.GenericMembers
+import AlgebraicGeometry.NumericalDimension.BoundaryDiscrepancies
+import AlgebraicGeometry.NumericalDimension.GenericMembers
 
 namespace OAI
 

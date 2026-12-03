@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakCountComparison
+import Probability.BenjaminiSchramm.PeakCountComparison
 
 namespace OAI
 

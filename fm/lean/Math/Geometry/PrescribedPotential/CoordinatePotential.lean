@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.CoordinateBalls
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.CoordinateBalls
 
 namespace OAI
 

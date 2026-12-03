@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.ThreeGram
+import Analysis.LaughlinFock.ThreeGram
 
 namespace OAI
 

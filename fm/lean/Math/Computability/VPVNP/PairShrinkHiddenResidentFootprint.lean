@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHiddenFootprint
-import computability.vpvnp.PairShrinkHiddenRows
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairShrinkHiddenFootprint
+import Computability.VPVNP.PairShrinkHiddenRows
+import Computability.VPVNP.PairTerminalFootprint
 
 /-!
 # The selected hidden pass reads below the terminal controller

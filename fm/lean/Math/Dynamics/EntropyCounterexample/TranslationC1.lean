@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.Embedding
-import dynamics.entropy_counterexample.SphereTranslation
+import Dynamics.EntropyCounterexample.Embedding
+import Dynamics.EntropyCounterexample.SphereTranslation
 
 namespace OAI
 

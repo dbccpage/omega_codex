@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.LPMinimumSelection
-import combinatorics.k_median.binary.BinaryIterations
-import combinatorics.k_median.optimization.LPBinaryStart
+import Combinatorics.KMedian.Optimization.LPMinimumSelection
+import Combinatorics.KMedian.Binary.BinaryIterations
+import Combinatorics.KMedian.Optimization.LPBinaryStart
 
 namespace OAI
 

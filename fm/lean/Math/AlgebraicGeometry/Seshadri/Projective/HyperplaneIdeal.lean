@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.PolynomialCharts
-import algebraic_geometry.seshadri.sheaves.CartierModule
-import algebraic_geometry.seshadri.local_algebra.LinearRadical
+import AlgebraicGeometry.Seshadri.Projective.PolynomialCharts
+import AlgebraicGeometry.Seshadri.Sheaves.CartierModule
+import AlgebraicGeometry.Seshadri.LocalAlgebra.LinearRadical
 
 namespace OAI
 

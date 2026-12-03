@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CompactCutoffSource
-import geometry.rcd.coordinates.SplittingApproximation
+import Geometry.RCD.Sobolev.CompactCutoffSource
+import Geometry.RCD.Coordinates.SplittingApproximation
 
 namespace OAI
 

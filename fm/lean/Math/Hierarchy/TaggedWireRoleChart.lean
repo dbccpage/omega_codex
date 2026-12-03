@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoleRoomCore
-import hierarchy.TaggedWireRoleProgramCore
+import Hierarchy.TaggedWireRoleRoomCore
+import Hierarchy.TaggedWireRoleProgramCore
 
 namespace OAI
 /-! # Native socket addresses for a sized role table -/

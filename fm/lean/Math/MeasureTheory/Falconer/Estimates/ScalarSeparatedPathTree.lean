@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarPathNodes
-import measure_theory.falconer.estimates.ScalarSeparatedTree
+import MeasureTheory.Falconer.Estimates.ScalarPathNodes
+import MeasureTheory.Falconer.Estimates.ScalarSeparatedTree
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Naturality
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Forms
-import representation_theory.theta.geometric.ComponentVarieties
-import algebraic_geometry.complex_multiplication.hodge.Transport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Naturality
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Forms
+import RepresentationTheory.Theta.Geometric.ComponentVarieties
+import AlgebraicGeometry.ComplexMultiplication.Hodge.Transport
 
 /-! # Base -/
 

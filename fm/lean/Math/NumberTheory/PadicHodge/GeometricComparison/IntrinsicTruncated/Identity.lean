@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Connected
-import number_theory.padic_hodge.integral_comparison.GroupBaseChangeIdentity
-import number_theory.padic_hodge.integral_comparison.NilpotentAffineSections
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Connected
+import NumberTheory.PadicHodge.IntegralComparison.GroupBaseChangeIdentity
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentAffineSections
 
 /-! # Identity -/
 

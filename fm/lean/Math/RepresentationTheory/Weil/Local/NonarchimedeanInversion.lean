@@ -1,4 +1,4 @@
-import representation_theory.weil.local.CompactCharacter
+import RepresentationTheory.Weil.Local.CompactCharacter
 
 /-! # Nonarchimedean Inversion -/
 

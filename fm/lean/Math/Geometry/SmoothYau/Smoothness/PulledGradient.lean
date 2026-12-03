@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ExistsPreparationCovector
-import geometry.smooth_yau.estimates.RadialSpeedPositiveAnnulus
-import geometry.smooth_yau.geometry.MetricGradient
-import geometry.smooth_yau.limits.CoordinateForm
+import Geometry.SmoothYau.Estimates.ExistsPreparationCovector
+import Geometry.SmoothYau.Estimates.RadialSpeedPositiveAnnulus
+import Geometry.SmoothYau.Geometry.MetricGradient
+import Geometry.SmoothYau.Limits.CoordinateForm
 
 namespace OAI
 

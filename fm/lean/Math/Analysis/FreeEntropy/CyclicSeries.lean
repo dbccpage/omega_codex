@@ -1,4 +1,4 @@
-import analysis.free_entropy.SemicircularSeries
+import Analysis.FreeEntropy.SemicircularSeries
 
 namespace OAI
 

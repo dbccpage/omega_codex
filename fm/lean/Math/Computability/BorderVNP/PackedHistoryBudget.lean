@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryOuter
+import Computability.BorderVNP.PackedHistoryOuter
 
 /-! # Gate and guess budget for the compiled full Boolean history
 

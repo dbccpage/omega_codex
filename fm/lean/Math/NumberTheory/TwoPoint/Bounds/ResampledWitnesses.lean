@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.WitnessMetadata
-import number_theory.two_point.walks.WitnessMetadataBounds
-import number_theory.two_point.walks.WordResampling
+import NumberTheory.TwoPoint.Walks.WitnessMetadata
+import NumberTheory.TwoPoint.Walks.WitnessMetadataBounds
+import NumberTheory.TwoPoint.Walks.WordResampling
 
 namespace OAI
 

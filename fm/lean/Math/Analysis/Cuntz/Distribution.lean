@@ -1,4 +1,4 @@
-import analysis.cuntz.RegularizedState
+import Analysis.Cuntz.RegularizedState
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

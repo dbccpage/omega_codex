@@ -1,6 +1,6 @@
-import three_flat.ExpanderCesaroMatrix
-import three_flat.ExpanderCloudWalkCount
-import three_flat.ExpanderCloudAverage
+import ThreeFlat.ExpanderCesaroMatrix
+import ThreeFlat.ExpanderCloudWalkCount
+import ThreeFlat.ExpanderCloudAverage
 
 namespace OAI
 /-! # The integer arc table for a Cesàro step

@@ -1,10 +1,10 @@
-import combinatorics.gotsman_linial.Statement
-import combinatorics.gotsman_linial.BlockCoupling
-import combinatorics.gotsman_linial.Commutator
-import combinatorics.gotsman_linial.CubeOperators
-import combinatorics.gotsman_linial.EdgeRecovery
-import combinatorics.gotsman_linial.GradingShift
-import combinatorics.gotsman_linial.BlockVanishing
+import Combinatorics.GotsmanLinial.Statement
+import Combinatorics.GotsmanLinial.BlockCoupling
+import Combinatorics.GotsmanLinial.Commutator
+import Combinatorics.GotsmanLinial.CubeOperators
+import Combinatorics.GotsmanLinial.EdgeRecovery
+import Combinatorics.GotsmanLinial.GradingShift
+import Combinatorics.GotsmanLinial.BlockVanishing
 import Mathlib.Tactic.Ring
 
 namespace OAI

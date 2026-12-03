@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactPencil
-import mathematical_physics.defocusing_nls.spectrum.SpectralComplexMultiplierLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactPencil
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralComplexMultiplierLimit
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.Normed.Operator.Prod
 

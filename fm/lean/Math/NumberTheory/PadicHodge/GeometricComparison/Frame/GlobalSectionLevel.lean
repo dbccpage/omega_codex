@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenSectionCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded_level.FramePulledMap
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FramePulledMap
 
 /-! # Global Section Level -/
 

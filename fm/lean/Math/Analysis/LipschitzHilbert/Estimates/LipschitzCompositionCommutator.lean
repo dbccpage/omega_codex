@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.CompactCompositionCommutator
-import analysis.lipschitz_hilbert.geometry.SmoothDirectionApproximation
-import analysis.lipschitz_hilbert.fourier.LineCompositionLimit
+import Analysis.LipschitzHilbert.Estimates.CompactCompositionCommutator
+import Analysis.LipschitzHilbert.Geometry.SmoothDirectionApproximation
+import Analysis.LipschitzHilbert.Fourier.LineCompositionLimit
 
 namespace OAI
 

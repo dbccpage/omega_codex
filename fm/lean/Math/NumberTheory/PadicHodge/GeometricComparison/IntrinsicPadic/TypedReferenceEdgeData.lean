@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalConeCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalHomologyFactors
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalHomologyFactors
 
 /-! # Typed Reference Edge Data -/
 

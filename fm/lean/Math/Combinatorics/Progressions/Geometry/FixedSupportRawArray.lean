@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RawPolynomialReconstruction
+import Combinatorics.Progressions.Polynomial.RawPolynomialReconstruction
 
 namespace OAI
 

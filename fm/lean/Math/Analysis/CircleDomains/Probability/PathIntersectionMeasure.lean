@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PathImageCount
+import Analysis.CircleDomains.Topology.PathImageCount
 import Mathlib.MeasureTheory.Measure.Count
 import Mathlib.MeasureTheory.Measure.GiryMonad
 

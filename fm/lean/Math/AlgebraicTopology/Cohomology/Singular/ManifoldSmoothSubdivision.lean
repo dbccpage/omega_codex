@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.SubcomplexSubdivision
-import algebraic_topology.cohomology.singular.ManifoldSmoothSimplexComposition
+import AlgebraicTopology.Cohomology.Singular.SubcomplexSubdivision
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSimplexComposition
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
 
 /-! # Manifold Smooth Subdivision -/

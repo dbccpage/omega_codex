@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.OpenFrameAgreement
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TensorTransition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.OpenFrameAgreement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TensorTransition
 
 /-! # Tensor Transition -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedRun
-import computability.border_vnp.CubeTeamOwnedDiagonalDispatch
-import computability.border_vnp.CubeScatterPaddingBanksPast
+import Computability.BorderVNP.CubeTeamOwnedRun
+import Computability.BorderVNP.CubeTeamOwnedDiagonalDispatch
+import Computability.BorderVNP.CubeScatterPaddingBanksPast
 
 /-! # Physical input of the complete owned-group traversal -/
 

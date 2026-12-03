@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.DiagonalCechLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechInjectiveLevelHomotopy
-import number_theory.padic_hodge.geometric_comparison.section.HomotopySquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.DiagonalCechLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechInjectiveLevelHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.Section.HomotopySquare
 
 /-! # Diagonal Injective Level Homotopy -/
 

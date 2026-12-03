@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.ConstituentGeometry
-import geometry.periodic_tiling.AETilingCountable
+import Geometry.PeriodicTiling.ConstituentGeometry
+import Geometry.PeriodicTiling.AETilingCountable
 
 namespace OAI
 

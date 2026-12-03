@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffCoordinateOperator
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffCoordinateOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticBlockModulus
-import probability.invariant_ising.cavity.CavityFieldModulus
+import Probability.InvariantIsing.Magnetic.MagneticBlockModulus
+import Probability.InvariantIsing.Cavity.CavityFieldModulus
 
 namespace OAI
 

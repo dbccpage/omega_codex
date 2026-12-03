@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.AdelicCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Nonzero
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.AdelicCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Nonzero
 
 /-! # Theta Graph -/
 

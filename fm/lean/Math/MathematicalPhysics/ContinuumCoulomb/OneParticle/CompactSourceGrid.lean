@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactSourceTransport
-import mathematical_physics.continuum_coulomb.one_particle.InverseFifthCutoffGrid
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCoulombTranslation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactSourceTransport
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.InverseFifthCutoffGrid
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCoulombTranslation
 
 namespace OAI
 

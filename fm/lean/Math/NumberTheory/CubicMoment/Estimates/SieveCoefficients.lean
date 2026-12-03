@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeJoin
-import number_theory.cubic_gram.SieveMajorant
+import NumberTheory.CubicMoment.Estimates.SquarefreeJoin
+import NumberTheory.CubicGram.SieveMajorant
 
 namespace OAI
 

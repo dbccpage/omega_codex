@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.HomSectionsEquiv
-import number_theory.padic_hodge.integral_comparison.affine_principal.Sections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomSectionsEquiv
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Sections
 
 /-! # Hom Principal Ext -/
 

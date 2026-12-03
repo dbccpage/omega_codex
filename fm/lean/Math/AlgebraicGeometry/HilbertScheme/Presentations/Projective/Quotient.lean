@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.Quotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Quotient
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialMeanPowerBound
-import measure_theory.falconer.radial.RadialCollisionDeletion
+import MeasureTheory.Falconer.Radial.RadialMeanPowerBound
+import MeasureTheory.Falconer.Radial.RadialCollisionDeletion
 
 namespace OAI
 

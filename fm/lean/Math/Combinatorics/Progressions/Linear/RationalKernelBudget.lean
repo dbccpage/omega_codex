@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.RationalHeightBudget
-import combinatorics.progressions.estimates.RationalSubspaces
+import Combinatorics.Progressions.Dynamics.RationalHeightBudget
+import Combinatorics.Progressions.Estimates.RationalSubspaces
 
 namespace OAI
 

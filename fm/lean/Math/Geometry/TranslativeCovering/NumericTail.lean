@@ -1,4 +1,4 @@
-import geometry.translative_covering.CoveringAsymptotics
+import Geometry.TranslativeCovering.CoveringAsymptotics
 
 namespace OAI
 

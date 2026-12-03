@@ -1,6 +1,6 @@
-import computability.integer_multiplication.strip.Bearing
-import computability.integer_multiplication.loom.Skein
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
+import Computability.IntegerMultiplication.Strip.Bearing
+import Computability.IntegerMultiplication.Loom.Skein
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
 
 /-! # A fixed physical command for concatenating the rows of a prefix pass -/
 

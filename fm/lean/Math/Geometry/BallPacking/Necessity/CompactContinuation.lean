@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.FiniteContinuation
+import Geometry.BallPacking.Necessity.FiniteContinuation
 
 namespace OAI
 

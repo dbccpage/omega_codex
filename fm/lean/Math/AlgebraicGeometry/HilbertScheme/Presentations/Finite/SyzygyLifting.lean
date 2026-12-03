@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.SyzygyBound
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.SyzygyBound
 
 /-! # Syzygy Lifting -/
 

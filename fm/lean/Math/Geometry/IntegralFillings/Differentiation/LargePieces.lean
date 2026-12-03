@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.differentiation.TwoPoint
+import Geometry.IntegralFillings.Differentiation.TwoPoint
 
 namespace OAI
 

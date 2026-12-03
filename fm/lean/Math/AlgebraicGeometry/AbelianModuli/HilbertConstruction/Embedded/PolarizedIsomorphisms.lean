@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.PolarizedFamilyMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Functor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.PolarizedFamilyMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Functor
 
 /-! # Polarized Isomorphisms -/
 

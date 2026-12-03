@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
-import number_theory.padic_hodge.geometric_comparison.ComplexExtensionHom
-import number_theory.padic_hodge.geometric_comparison.section.Hypercohomology
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
+import NumberTheory.PadicHodge.GeometricComparison.ComplexExtensionHom
+import NumberTheory.PadicHodge.GeometricComparison.Section.Hypercohomology
 
 /-! # Total Extension Composition -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.proper_image.GenericFiber
-import algebraic_geometry.cycle_class.thom.proper_image.EtaleLocus
-import algebraic_geometry.cycle_class.thom.proper_image.SupportFields
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.GenericFiber
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.EtaleLocus
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.SupportFields
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.RingTheory.Unramified.LocalStructure
 

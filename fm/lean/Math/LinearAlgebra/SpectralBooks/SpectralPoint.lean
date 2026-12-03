@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Tensor
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorBatching
+import LinearAlgebra.SpectralBooks.Tensor
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorBatching
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # Spectral evaluation and tensor rank

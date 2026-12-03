@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExteriorParsedPrefixes
-import computability.border_vnp.DiagonalCommonHeaderExtent
-import computability.border_vnp.DiagonalAllBroadcastReadback
+import Computability.BorderVNP.DiagonalExteriorParsedPrefixes
+import Computability.BorderVNP.DiagonalCommonHeaderExtent
+import Computability.BorderVNP.DiagonalAllBroadcastReadback
 
 /-! # Native routed preparations on the actual substituted pin and parsed header -/
 

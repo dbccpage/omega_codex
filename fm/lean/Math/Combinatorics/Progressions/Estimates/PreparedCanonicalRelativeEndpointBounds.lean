@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.PreparedFiniteNestedSourcePowerBudget
-import combinatorics.progressions.estimates.PreparedFiniteNestedEndpointRequirement
-import combinatorics.progressions.estimates.PreparedRelativeInitializerScalarInputs
+import Combinatorics.Progressions.Dynamics.PreparedFiniteNestedSourcePowerBudget
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedEndpointRequirement
+import Combinatorics.Progressions.Estimates.PreparedRelativeInitializerScalarInputs
 
 namespace OAI
 

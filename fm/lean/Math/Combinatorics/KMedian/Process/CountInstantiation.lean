@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.process.CountGeometry
-import combinatorics.k_median.process.CountSource
-import combinatorics.k_median.process.CountSize
-import combinatorics.k_median.process.CountTail
+import Combinatorics.KMedian.Process.CountGeometry
+import Combinatorics.KMedian.Process.CountSource
+import Combinatorics.KMedian.Process.CountSize
+import Combinatorics.KMedian.Process.CountTail
 
 namespace OAI
 

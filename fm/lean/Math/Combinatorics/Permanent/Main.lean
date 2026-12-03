@@ -1,4 +1,4 @@
-import combinatorics.permanent.Perturbation
+import Combinatorics.Permanent.Perturbation
 
 namespace OAI
 

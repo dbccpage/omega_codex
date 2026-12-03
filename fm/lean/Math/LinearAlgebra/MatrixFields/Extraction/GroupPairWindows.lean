@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.GroupAssignmentRetention
-import linear_algebra.matrix_fields.entropy.JointCompatibilityRateLimit
+import LinearAlgebra.MatrixFields.Construction.GroupAssignmentRetention
+import LinearAlgebra.MatrixFields.Entropy.JointCompatibilityRateLimit
 
 namespace OAI
 

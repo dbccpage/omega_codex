@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeColor
+import Combinatorics.MatchingCount.Machines.TreeColor
 
 namespace OAI
 

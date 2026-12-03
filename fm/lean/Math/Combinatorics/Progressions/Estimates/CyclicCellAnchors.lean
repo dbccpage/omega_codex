@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.InteriorIntervalCutoff
+import Combinatorics.Progressions.Estimates.InteriorIntervalCutoff
 
 namespace OAI
 

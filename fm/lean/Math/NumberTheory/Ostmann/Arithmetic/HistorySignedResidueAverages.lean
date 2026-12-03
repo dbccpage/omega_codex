@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCRTFourProducts
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationPairedCRT
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTFourProducts
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationPairedCRT
 
 namespace OAI
 

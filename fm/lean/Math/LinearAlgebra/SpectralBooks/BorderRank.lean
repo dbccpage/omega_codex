@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Tensor
+import LinearAlgebra.SpectralBooks.Tensor
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 

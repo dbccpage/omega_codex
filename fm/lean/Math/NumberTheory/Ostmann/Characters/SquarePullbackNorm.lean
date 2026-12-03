@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Norm
-import number_theory.ostmann.quadratic.KernelResidueCount
+import NumberTheory.Ostmann.Quadratic.KernelResidueCount
 
 namespace OAI
 

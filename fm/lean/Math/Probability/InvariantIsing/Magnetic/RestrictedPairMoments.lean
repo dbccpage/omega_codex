@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedPairSpinKernel
+import Probability.InvariantIsing.Magnetic.RestrictedPairSpinKernel
 
 namespace OAI
 

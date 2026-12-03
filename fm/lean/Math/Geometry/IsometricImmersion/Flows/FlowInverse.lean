@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowBounds
+import Geometry.IsometricImmersion.Flows.FlowBounds
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 namespace OAI

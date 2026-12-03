@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.RationalObservables
-import combinatorics.matching_count.arithmetic.TreeFractionExtra
-import combinatorics.matching_count.machines.TreeStateTable
-import combinatorics.matching_count.graphs.TreeGeometry
+import Combinatorics.MatchingCount.Algorithm.RationalObservables
+import Combinatorics.MatchingCount.Arithmetic.TreeFractionExtra
+import Combinatorics.MatchingCount.Machines.TreeStateTable
+import Combinatorics.MatchingCount.Graphs.TreeGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetParentCodec
-import hierarchy.DescentRosterOrder
+import Hierarchy.DescentResetParentCodec
+import Hierarchy.DescentRosterOrder
 
 namespace OAI
 /-! # Source-slot decoding of the reset cable controller -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.WordLeading
-import probability.sk_gap.matrix.WordLoop
+import Probability.SKGap.Matrix.WordLeading
+import Probability.SKGap.Matrix.WordLoop
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.CallProgram
+import Computability.MultitapeWeakETH.CallProgram
 
 /-! # Equality of bounded physical calls and the native RAM interpreter -/
 

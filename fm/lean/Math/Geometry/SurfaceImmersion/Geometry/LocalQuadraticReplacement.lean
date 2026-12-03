@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CutoffFlatJetBound
-import geometry.surface_immersion.geometry.SurfaceQuadraticTaylor
+import Geometry.SurfaceImmersion.Atlas.CutoffFlatJetBound
+import Geometry.SurfaceImmersion.Geometry.SurfaceQuadraticTaylor
 
 namespace OAI
 

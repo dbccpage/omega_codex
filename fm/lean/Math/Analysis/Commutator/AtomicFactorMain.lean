@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.AtomicDecomposition
-import analysis.commutator.AtomicFinite
-import analysis.commutator.AtomicInfinite
-import analysis.commutator.FiniteDimensionalMain
-import analysis.commutator.ProperlyInfiniteMain
+import Analysis.Commutator.AtomicDecomposition
+import Analysis.Commutator.AtomicFinite
+import Analysis.Commutator.AtomicInfinite
+import Analysis.Commutator.FiniteDimensionalMain
+import Analysis.Commutator.ProperlyInfiniteMain
 
 namespace OAI
 

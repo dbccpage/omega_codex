@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.CharacterAverages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.CharacterAverages
 
 /-! # Character Average Values -/
 

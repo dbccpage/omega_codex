@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.FiniteLieIdeals
+import NumberTheory.Quaternion.Arithmetic.FiniteLieIdeals
 
 /-! # Lie Ideal Orbit -/
 

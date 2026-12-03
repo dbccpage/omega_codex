@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSFourthMomentPointShuffle
+import Computability.MaxCut.Games.KMSFourthMomentPointShuffle
 
 namespace OAI
 

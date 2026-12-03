@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationTerminalBlocks
-import computability.vpvnp.PairSimulationTerminalTraceEquiv
-import computability.vpvnp.PairSimulationTerminalPhaseBuild
-import computability.vpvnp.PairSimulationTraceJobs
+import Computability.VPVNP.PairSimulationTerminalBlocks
+import Computability.VPVNP.PairSimulationTerminalTraceEquiv
+import Computability.VPVNP.PairSimulationTerminalPhaseBuild
+import Computability.VPVNP.PairSimulationTraceJobs
 
 /-!
 # Terminal payloads and site witnesses in the five native phases

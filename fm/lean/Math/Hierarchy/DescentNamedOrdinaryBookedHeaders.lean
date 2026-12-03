@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRegisteredHeaders
-import hierarchy.DescentRegisteredOrdinaryResultRoom
+import Hierarchy.DescentDatedRegisteredHeaders
+import Hierarchy.DescentRegisteredOrdinaryResultRoom
 
 namespace OAI
 /-! # Measured native header fields on the physically registered ordinary date -/

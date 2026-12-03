@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.EtaleGerms
+import Geometry.KahlerSplitting.EtaleGerms
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.tao.TaoFamily
-import analysis.mutually_unbiased.tao_certificate.Conclusion
-import analysis.mutually_unbiased.cubic.CubicClassification
+import Analysis.MutuallyUnbiased.Tao.TaoFamily
+import Analysis.MutuallyUnbiased.TaoCertificate.Conclusion
+import Analysis.MutuallyUnbiased.Cubic.CubicClassification
 
 namespace OAI
 

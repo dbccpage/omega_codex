@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalSplitting
+import Combinatorics.KMedian.Geometry.RationalSplitting
 
 namespace OAI
 

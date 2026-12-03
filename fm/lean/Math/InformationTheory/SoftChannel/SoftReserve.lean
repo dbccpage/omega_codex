@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.MonotoneDissipation
-import information_theory.soft_channel.PerspectiveInequality
+import InformationTheory.BooleanNoise.MonotoneDissipation
+import InformationTheory.SoftChannel.PerspectiveInequality
 
 namespace OAI
 

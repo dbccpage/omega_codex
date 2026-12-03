@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryChargedFamilySpace
-import combinatorics.edit_approximation.binary.BinaryNormalizationSpace
-import combinatorics.edit_approximation.queries.QueryFamilyMemo
+import Combinatorics.EditApproximation.Queries.QueryChargedFamilySpace
+import Combinatorics.EditApproximation.Binary.BinaryNormalizationSpace
+import Combinatorics.EditApproximation.Queries.QueryFamilyMemo
 
 namespace OAI
 

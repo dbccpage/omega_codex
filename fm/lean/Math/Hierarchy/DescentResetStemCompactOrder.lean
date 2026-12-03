@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemRoster
-import hierarchy.DescentPackedTicketChronology
-import hierarchy.DescentCableDonorNames
+import Hierarchy.DescentResetStemRoster
+import Hierarchy.DescentPackedTicketChronology
+import Hierarchy.DescentCableDonorNames
 
 namespace OAI
 /-! # Comparing actual old stem grains with bounded local coordinates -/

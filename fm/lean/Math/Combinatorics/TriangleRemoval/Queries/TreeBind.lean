@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.UnitTime
-import combinatorics.triangle_removal.probability.ProductPMF
+import Combinatorics.TriangleRemoval.Coupling.UnitTime
+import Combinatorics.TriangleRemoval.Probability.ProductPMF
 
 namespace OAI
 

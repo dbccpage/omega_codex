@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.BalancedTensorLeftExact
-import algebra.auslander_reiten.tensor.BalancedTensorProjective
-import algebra.auslander_reiten.base_change.ScalarExtensionComplete
+import Algebra.AuslanderReiten.Tensor.BalancedTensorLeftExact
+import Algebra.AuslanderReiten.Tensor.BalancedTensorProjective
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionComplete
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat

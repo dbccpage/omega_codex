@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalPairedRoute
+import Analysis.HardSphere.Allocation.PhysicalPairedRoute
 
 namespace OAI
 

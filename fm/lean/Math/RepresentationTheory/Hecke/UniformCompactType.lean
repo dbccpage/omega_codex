@@ -1,6 +1,6 @@
-import representation_theory.hecke.OrdinaryCompactType
-import representation_theory.hecke.ModelBlockCharacters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
+import RepresentationTheory.Hecke.OrdinaryCompactType
+import RepresentationTheory.Hecke.ModelBlockCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
 
 /-! # Uniform Compact Type -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.TotalAssignmentExcess
-import combinatorics.k_median_recovery.geometry.ClusterCost
-import combinatorics.k_median_recovery.recovery.Chosen
+import Combinatorics.KMedianRecovery.Recovery.TotalAssignmentExcess
+import Combinatorics.KMedianRecovery.Geometry.ClusterCost
+import Combinatorics.KMedianRecovery.Recovery.Chosen
 
 namespace OAI
 

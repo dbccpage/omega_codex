@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnGreen
-import mathematical_physics.defocusing_nls.spectrum.SpectralNormalizedBoundarySystem
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningRegularizedWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnGreen
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNormalizedBoundarySystem
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningRegularizedWeight
 
 namespace OAI
 

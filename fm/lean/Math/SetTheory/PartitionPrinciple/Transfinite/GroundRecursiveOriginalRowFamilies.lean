@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRecursiveRowNameActions
+import SetTheory.PartitionPrinciple.Forcing.GroundRecursiveRowNameActions
 
 namespace OAI
 

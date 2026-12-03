@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.HomotopyVertexEvaluation
-import algebra.finitistic.localization.PresentedQuotientAction
+import Algebra.Finitistic.Localization.HomotopyVertexEvaluation
+import Algebra.Finitistic.Localization.PresentedQuotientAction
 
 namespace OAI
 noncomputable section

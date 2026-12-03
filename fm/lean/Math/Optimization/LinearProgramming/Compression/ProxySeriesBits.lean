@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxySeriesOperandBits
+import Optimization.LinearProgramming.Compression.ProxySeriesOperandBits
 
 /-! Bit sizes at every visited state of the fixed truncated-logarithm RAM program. -/
 

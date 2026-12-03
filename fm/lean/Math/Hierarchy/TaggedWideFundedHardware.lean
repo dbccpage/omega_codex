@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideParentSiteFrame
+import Hierarchy.TaggedWideParentSiteFrame
 
 namespace OAI
 /-! # Closing the public hardware quantifiers from the signed site executions -/

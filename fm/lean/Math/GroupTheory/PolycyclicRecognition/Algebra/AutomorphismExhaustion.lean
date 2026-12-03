@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CountableUnionDimension
-import group_theory.polycyclic_recognition.analysis.GroupDimensionTransport
-import group_theory.polycyclic_recognition.algebra.TorsionFreeCyclicExtension
+import GroupTheory.PolycyclicRecognition.Algebra.CountableUnionDimension
+import GroupTheory.PolycyclicRecognition.Analysis.GroupDimensionTransport
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeCyclicExtension
 
 namespace OAI
 

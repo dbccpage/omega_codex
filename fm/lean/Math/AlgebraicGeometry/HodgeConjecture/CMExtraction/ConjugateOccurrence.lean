@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ParameterConjugation
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CentralFinite
-import algebraic_geometry.hodge_conjecture.cm_extraction.CharacterRefinement
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
-import algebraic_geometry.complex_multiplication.ScalarDescent
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ParameterConjugation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CentralFinite
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CharacterRefinement
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
+import AlgebraicGeometry.ComplexMultiplication.ScalarDescent
 
 /-! # Conjugate Occurrence -/
 

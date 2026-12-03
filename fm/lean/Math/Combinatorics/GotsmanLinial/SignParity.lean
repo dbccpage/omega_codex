@@ -1,5 +1,5 @@
-import combinatorics.gotsman_linial.Statement
-import combinatorics.gotsman_linial.PolynomialDegree
+import Combinatorics.GotsmanLinial.Statement
+import Combinatorics.GotsmanLinial.PolynomialDegree
 import Mathlib.InformationTheory.Hamming
 import Mathlib.Tactic
 

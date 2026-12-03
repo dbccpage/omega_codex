@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CyclicCutNeighborhood
-import combinatorics.progressions.estimates.ImageExtensionInverseBounds
+import Combinatorics.Progressions.Estimates.CyclicCutNeighborhood
+import Combinatorics.Progressions.Estimates.ImageExtensionInverseBounds
 
 namespace OAI
 

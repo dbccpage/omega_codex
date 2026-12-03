@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FreePrimitiveCriterion
+import Combinatorics.Progressions.Estimates.FreePrimitiveCriterion
 
 namespace OAI
 

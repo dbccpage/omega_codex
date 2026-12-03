@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.RequestProbeSession
+import Optimization.LinearProgramming.Compression.RequestProbeSession
 
 /-! A fixed polynomial bounds the duration and every word in the variable-dimension
 request dialogue as a function of its initial encoded length. -/

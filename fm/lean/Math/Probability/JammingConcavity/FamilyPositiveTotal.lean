@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.StableJumpIntegral
+import Probability.JammingConcavity.StableJumpIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.gamma_passage.CrossingLocalized
-import probability.gamma_passage.Stationarity
+import Probability.GammaPassage.CrossingLocalized
+import Probability.GammaPassage.Stationarity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentRotorAlphabet
 
 namespace OAI
 namespace Hierarchy.DescentOrdinaryPalette

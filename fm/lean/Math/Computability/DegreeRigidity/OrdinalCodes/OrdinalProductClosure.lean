@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalProductSyntax
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalProductSyntax
 import Mathlib.SetTheory.Ordinal.Exponential
 
 namespace OAI

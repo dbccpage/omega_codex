@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.IntrinsicComparison
-import algebraic_geometry.picard.poincare_bundle.intrinsic.LineRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.IntrinsicComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.LineRecovery
 
 /-! # Descent Recovery -/
 

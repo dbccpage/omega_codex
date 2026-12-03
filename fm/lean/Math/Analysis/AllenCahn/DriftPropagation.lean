@@ -1,4 +1,4 @@
-import analysis.allen_cahn.DriftMaximum
+import Analysis.AllenCahn.DriftMaximum
 
 namespace OAI
 

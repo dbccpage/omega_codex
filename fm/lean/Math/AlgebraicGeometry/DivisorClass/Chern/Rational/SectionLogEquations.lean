@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.SectionWinding
-import algebraic_geometry.divisor_class.chern.BundleLogarithms
-import algebraic_geometry.divisor_class.chern.WindingSingular
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SectionWinding
+import AlgebraicGeometry.DivisorClass.Chern.BundleLogarithms
+import AlgebraicGeometry.DivisorClass.Chern.WindingSingular
 
 /-! # Section Log Equations -/
 

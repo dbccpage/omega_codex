@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiPositivity
+import Geometry.EinsteinFour.JacobiPositivity
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

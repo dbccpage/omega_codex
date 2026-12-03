@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.NNRealArtanhFormula
-import probability.free_ising.martingales.UniformIntegral
+import Probability.FreeIsing.Estimates.NNRealArtanhFormula
+import Probability.FreeIsing.Martingales.UniformIntegral
 
 namespace OAI
 

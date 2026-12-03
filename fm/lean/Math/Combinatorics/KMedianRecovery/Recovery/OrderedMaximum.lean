@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CategoricalRule
+import Combinatorics.KMedianRecovery.Branching.CategoricalRule
 
 namespace OAI
 

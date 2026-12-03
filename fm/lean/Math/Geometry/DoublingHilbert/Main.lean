@@ -1,5 +1,5 @@
-import geometry.doubling_hilbert.Crossings
-import geometry.doubling_hilbert.Doubling
+import Geometry.DoublingHilbert.Crossings
+import Geometry.DoublingHilbert.Doubling
 
 namespace OAI
 

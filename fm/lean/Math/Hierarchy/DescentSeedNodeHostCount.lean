@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedCountImage
+import Hierarchy.DescentSeedCountImage
 
 namespace OAI
 /-! # The public host count survives the seed node chart and counter clear -/

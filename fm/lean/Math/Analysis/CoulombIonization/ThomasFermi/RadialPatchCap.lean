@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RadialPatchGeometry
-import analysis.coulomb_ionization.thomas_fermi.TFNonradialOscillation
+import Analysis.CoulombIonization.RadialBounds.RadialPatchGeometry
+import Analysis.CoulombIonization.ThomasFermi.TFNonradialOscillation
 
 namespace OAI
 

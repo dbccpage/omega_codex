@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.moore.GlobalSchauder
-import analysis.pde.dirichlet.rough.moore.Equiv
+import Analysis.PDE.Dirichlet.Moore.GlobalSchauder
+import Analysis.PDE.Dirichlet.Rough.Moore.Equiv
 
 open Set Module Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

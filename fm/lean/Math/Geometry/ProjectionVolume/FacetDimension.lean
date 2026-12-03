@@ -1,5 +1,5 @@
-import geometry.projection_volume.FacetUniqueness
-import geometry.projection_volume.ProjectionNullity
+import Geometry.ProjectionVolume.FacetUniqueness
+import Geometry.ProjectionVolume.ProjectionNullity
 
 namespace OAI
 

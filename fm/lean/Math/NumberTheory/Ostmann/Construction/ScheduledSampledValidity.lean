@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledNodeEquations
-import number_theory.ostmann.construction.ScheduledNodeUnits
-import number_theory.ostmann.construction.SampledPrimeProducts
+import NumberTheory.Ostmann.Construction.ScheduledNodeEquations
+import NumberTheory.Ostmann.Construction.ScheduledNodeUnits
+import NumberTheory.Ostmann.Construction.SampledPrimeProducts
 
 namespace OAI
 

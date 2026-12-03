@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedReceipts
-import hierarchy.ProtocolRAMRepairCommodity
-import hierarchy.ProbePaidRoleCost
-import hierarchy.ProtocolRAMCalendarFeedCharge
+import Hierarchy.ProbeFixedReceipts
+import Hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.ProbePaidRoleCost
+import Hierarchy.ProtocolRAMCalendarFeedCharge
 
 namespace OAI
 /-! # Original-strip and physical spill costs in the archived positive receipt -/

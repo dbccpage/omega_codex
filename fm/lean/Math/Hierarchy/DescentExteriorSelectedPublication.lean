@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorPublished
+import Hierarchy.DescentExteriorPublished
 
 namespace OAI
 /-! # The terminal chart reads its physically published selected matrix -/

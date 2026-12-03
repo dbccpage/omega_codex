@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.ScalarChainExpansion
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Taylor.ScalarChainExpansion
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 import Mathlib.Data.List.Perm.Basic
 import Mathlib.Data.List.Count
 

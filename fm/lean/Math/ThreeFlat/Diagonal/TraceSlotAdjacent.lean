@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceWordTests
-import three_flat.diagonal.TraceSlotOrder
+import ThreeFlat.Diagonal.TraceWordTests
+import ThreeFlat.Diagonal.TraceSlotOrder
 import Mathlib.Data.List.ChainOfFn
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageConjugate
-import computability.near_square_root.InterchangeStageLayouts
+import Computability.NearSquareRoot.InterchangeStageConjugate
+import Computability.NearSquareRoot.InterchangeStageLayouts
 
 /-!
 # Original and rectangle basis changes in the physical field order

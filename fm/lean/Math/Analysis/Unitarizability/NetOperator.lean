@@ -1,4 +1,4 @@
-import analysis.unitarizability.SphereNet
+import Analysis.Unitarizability.SphereNet
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 
 namespace OAI

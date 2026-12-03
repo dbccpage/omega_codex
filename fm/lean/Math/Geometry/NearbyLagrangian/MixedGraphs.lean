@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.PhaseRegularity
-import geometry.nearby_lagrangian.GeneratingAction
+import Geometry.NearbyLagrangian.PhaseRegularity
+import Geometry.NearbyLagrangian.GeneratingAction
 
 namespace OAI
 

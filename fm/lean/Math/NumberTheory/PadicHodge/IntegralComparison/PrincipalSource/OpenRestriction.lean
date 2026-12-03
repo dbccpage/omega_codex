@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSectionNaturality
-import number_theory.padic_hodge.integral_comparison.supported.CechHomotopyEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechHomotopyEquivalence
 
 /-! # Open Restriction -/
 

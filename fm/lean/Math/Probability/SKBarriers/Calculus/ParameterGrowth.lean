@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.LocalGaussian
+import Probability.SKBarriers.Gaussian.LocalGaussian
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDualPoissonTruncation
+import NumberTheory.Ostmann.QuadraticSieveDualPoissonTruncation
 
 namespace OAI
 

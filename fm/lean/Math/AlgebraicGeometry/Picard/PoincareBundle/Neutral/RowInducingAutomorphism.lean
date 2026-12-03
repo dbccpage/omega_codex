@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.FramedInducingFormula
-import algebraic_geometry.picard.poincare_bundle.ProperFiberAutomorphismScalar
-import algebraic_geometry.picard.poincare_bundle.NaturalOriginLineFrames
+import AlgebraicGeometry.Picard.PoincareBundle.FramedInducingFormula
+import AlgebraicGeometry.Picard.PoincareBundle.ProperFiberAutomorphismScalar
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalOriginLineFrames
 
 /-! # Row Inducing Automorphism -/
 

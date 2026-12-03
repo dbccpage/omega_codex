@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.StableSelectors
+import SetTheory.PartitionConsistency.Models.StableSelectors
 
 namespace OAI
 

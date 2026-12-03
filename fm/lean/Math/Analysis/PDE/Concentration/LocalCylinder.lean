@@ -1,5 +1,5 @@
-import analysis.pde.concentration.cylinder.Average
-import analysis.pde.concentration.SmoothExtension
+import Analysis.PDE.Concentration.Cylinder.Average
+import Analysis.PDE.Concentration.SmoothExtension
 
 namespace OAI.Analysis.PDE.Concentration
 

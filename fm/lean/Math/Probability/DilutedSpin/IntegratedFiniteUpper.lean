@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityGapFubini
-import probability.diluted_spin.FunctionalStability
-import probability.diluted_spin.PhysicalFieldOrder
+import Probability.DilutedSpin.CavityGapFubini
+import Probability.DilutedSpin.FunctionalStability
+import Probability.DilutedSpin.PhysicalFieldOrder
 
 namespace OAI
 

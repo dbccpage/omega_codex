@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.FiberCutInduction
-import algebraic_geometry.intersection_theory.projection_formula.projection.FiberEquations
-import algebraic_geometry.intersection_theory.projection_formula.finite.EtaleNeighborhoods
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FiberCutInduction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.FiberEquations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.EtaleNeighborhoods
 
 /-! # Separating Finite -/
 

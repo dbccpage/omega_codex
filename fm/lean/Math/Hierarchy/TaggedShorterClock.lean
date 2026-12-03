@@ -1,7 +1,7 @@
-import hierarchy.TaggedShorterCPURow
-import hierarchy.TaggedRadixPins
-import three_flat.diagonal.TraceCpuPacket
-import three_flat.diagonal.TraceClockSites
+import Hierarchy.TaggedShorterCPURow
+import Hierarchy.TaggedRadixPins
+import ThreeFlat.Diagonal.TraceCpuPacket
+import ThreeFlat.Diagonal.TraceClockSites
 
 namespace OAI
 /-! # Canonically padded finite CPU history checked on its stored bits -/

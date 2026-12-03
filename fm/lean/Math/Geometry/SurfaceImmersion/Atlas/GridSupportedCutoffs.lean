@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.CompactPartition
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
-import geometry.immersion.closed_surface.MeanSupport
+import Geometry.Immersion.ClosedSurface.CompactPartition
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
+import Geometry.Immersion.ClosedSurface.MeanSupport
 
 namespace OAI
 

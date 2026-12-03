@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.NormalLinearizationHomotopy
+import Geometry.SurfaceImmersion.Whitney.NormalLinearizationHomotopy
 
 namespace OAI
 

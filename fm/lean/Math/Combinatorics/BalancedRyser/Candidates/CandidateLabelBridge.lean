@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateRootCount
-import combinatorics.balanced_ryser.probability.RootPatternModel
+import Combinatorics.BalancedRyser.Candidates.CandidateRootCount
+import Combinatorics.BalancedRyser.Probability.RootPatternModel
 
 namespace OAI
 

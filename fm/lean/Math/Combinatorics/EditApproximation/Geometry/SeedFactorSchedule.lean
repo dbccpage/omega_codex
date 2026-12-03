@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.StageWarmup
-import combinatorics.edit_approximation.geometry.Parameters
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.StageWarmup
+import Combinatorics.EditApproximation.Geometry.Parameters
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

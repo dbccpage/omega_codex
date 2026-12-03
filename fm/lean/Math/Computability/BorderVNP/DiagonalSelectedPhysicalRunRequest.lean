@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedIssuedFrame
+import Computability.BorderVNP.DiagonalSelectedIssuedFrame
 
 /-! # The types left after fixing the physical source of the signed evaluator -/
 

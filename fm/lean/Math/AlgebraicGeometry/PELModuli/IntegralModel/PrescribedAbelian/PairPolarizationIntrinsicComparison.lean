@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationComparison
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.ComparedFamilyMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.ComparedFamilyMorphism
 
 /-! # Pair Polarization Intrinsic Comparison -/
 

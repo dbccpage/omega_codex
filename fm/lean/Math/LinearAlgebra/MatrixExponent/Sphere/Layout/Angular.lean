@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.sphere.layout.Squares
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
 
 /-!
 # Summing widths at cells and throughout the surface

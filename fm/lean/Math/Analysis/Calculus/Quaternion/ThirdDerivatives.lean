@@ -1,5 +1,5 @@
-import analysis.calculus.quaternion.CofactorSymbol
-import analysis.pde.dirichlet.Hessian
+import Analysis.Calculus.Quaternion.CofactorSymbol
+import Analysis.PDE.Dirichlet.Hessian
 
 /-! Actual third Fréchet derivatives and the derivative of the quaternionic Hessian. -/
 

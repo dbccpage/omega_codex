@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyAllocatedSuffix
+import Computability.BorderVNP.DiagonalTallyAllocatedSuffix
 
 /-! # Native selection and materialization of all cell and cube operands -/
 

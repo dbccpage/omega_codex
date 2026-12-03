@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramTerminalStage
+import Computability.VPVNP.LiveProgramTerminalStage
 
 /-!
 # Handoff of a deterministic evaluator stage in the complete live program

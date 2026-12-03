@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedExtensionKernel
-import number_theory.padic_hodge.integral_comparison.LocalizedConormalBases
-import algebraic_geometry.resolution.blowups.quotient.ConormalProjective
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedExtensionKernel
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedConormalBases
+import AlgebraicGeometry.Resolution.Blowups.Quotient.ConormalProjective
 
 /-! # Localized Quotient Extension -/
 

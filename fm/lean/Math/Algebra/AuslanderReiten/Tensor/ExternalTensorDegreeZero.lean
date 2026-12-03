@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorBottom
+import Algebra.AuslanderReiten.Tensor.ExternalTensorBottom
 
 namespace OAI
 

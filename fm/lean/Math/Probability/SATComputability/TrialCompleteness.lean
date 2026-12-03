@@ -1,5 +1,5 @@
-import probability.sat_computability.CompiledTrials
-import probability.sat_computability.PressureSigns
+import Probability.SATComputability.CompiledTrials
+import Probability.SATComputability.PressureSigns
 
 namespace OAI
 

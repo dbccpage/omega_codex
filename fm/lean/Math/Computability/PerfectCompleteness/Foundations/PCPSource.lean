@@ -1,8 +1,8 @@
-import computability.perfect_completeness.foundations.NormalizationLemmas
-import computability.perfect_completeness.machines.BinaryFormulaLemmas
-import computability.perfect_completeness.repetition.SourceAmplification
-import computability.unique_games.pcp.ExpanderTables
-import computability.unique_games.pcp.TableGapReductionLemmas
+import Computability.PerfectCompleteness.Foundations.NormalizationLemmas
+import Computability.PerfectCompleteness.Machines.BinaryFormulaLemmas
+import Computability.PerfectCompleteness.Repetition.SourceAmplification
+import Computability.UniqueGames.PCP.ExpanderTables
+import Computability.UniqueGames.PCP.TableGapReductionLemmas
 
 namespace OAI
 

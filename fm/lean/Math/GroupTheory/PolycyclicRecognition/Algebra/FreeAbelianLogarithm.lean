@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TorsionFreeAbelianRank
-import group_theory.polycyclic_recognition.algebra.ComplexSquareLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeAbelianRank
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexSquareLogarithm
 import Mathlib.Algebra.Group.TypeTags.Hom
 import Mathlib.Algebra.Module.LinearMap.Defs
 

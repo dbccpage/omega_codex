@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

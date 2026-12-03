@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTreeNodeReaders
+import Computability.VPVNP.PairTreeNodeReaders
 
 /-! # Reachability of every role visit on arbitrary private streams -/
 

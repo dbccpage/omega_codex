@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.HessianActionIntegral
-import geometry.rcd.metric.IntegralSquareProduct
-import geometry.rcd.metric.ShiftedRadonBounds
+import Geometry.RCD.Sobolev.HessianActionIntegral
+import Geometry.RCD.Metric.IntegralSquareProduct
+import Geometry.RCD.Metric.ShiftedRadonBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochMatching
-import computability.border_vnp.ShortenEpochConcentration
-import computability.border_vnp.ShortenEpochLocality
+import Computability.BorderVNP.ShortenEpochMatching
+import Computability.BorderVNP.ShortenEpochConcentration
+import Computability.BorderVNP.ShortenEpochLocality
 
 /-!
 # Quantitative estimates for one combining step

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.RelativeScaleBudget
-import combinatorics.triangle_removal.process.TriangleLiftCount
+import Combinatorics.TriangleRemoval.Process.RelativeScaleBudget
+import Combinatorics.TriangleRemoval.Process.TriangleLiftCount
 
 namespace OAI
 

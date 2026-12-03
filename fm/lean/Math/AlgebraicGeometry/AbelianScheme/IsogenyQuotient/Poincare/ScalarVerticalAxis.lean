@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarAxisGroup
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberSectionIsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarAxisGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberSectionIsoTransport
 
 /-! # Scalar Vertical Axis -/
 

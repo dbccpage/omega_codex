@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.CycleEnergy
+import Dynamics.ConditionalShuffle.CycleEnergy
 
 namespace OAI
 

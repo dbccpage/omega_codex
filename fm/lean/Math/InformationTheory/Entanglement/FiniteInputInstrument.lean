@@ -1,5 +1,5 @@
-import information_theory.entanglement.DefaultNull
-import information_theory.entanglement.ChoiTransfer
+import InformationTheory.Entanglement.DefaultNull
+import InformationTheory.Entanglement.ChoiTransfer
 
 namespace OAI
 

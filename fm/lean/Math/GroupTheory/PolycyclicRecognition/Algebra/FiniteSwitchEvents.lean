@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.IndependentSwitchParameters
+import GroupTheory.PolycyclicRecognition.Algebra.IndependentSwitchParameters
 
 namespace OAI
 

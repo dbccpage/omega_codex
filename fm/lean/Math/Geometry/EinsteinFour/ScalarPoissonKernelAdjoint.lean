@@ -1,5 +1,5 @@
-import geometry.einstein_four.ScalarPoissonKernelCommutator
-import geometry.einstein_four.ScalarPoissonKernelPerturbation
+import Geometry.EinsteinFour.ScalarPoissonKernelCommutator
+import Geometry.EinsteinFour.ScalarPoissonKernelPerturbation
 
 namespace OAI
 

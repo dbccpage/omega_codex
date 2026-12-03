@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.BundleSelect
-import optimization.linear_programming.recovery.InitialPairShared
-import optimization.linear_programming.recovery.PairBuilderPublish
-import optimization.linear_programming.recovery.PrincipalMath
+import Optimization.LinearProgramming.Recovery.BundleSelect
+import Optimization.LinearProgramming.Recovery.InitialPairShared
+import Optimization.LinearProgramming.Recovery.PairBuilderPublish
+import Optimization.LinearProgramming.Recovery.PrincipalMath
 
 /-! Identify the rows retained by the first marked LP subspace call. Both
 branches refer to the actual adjacent matrices exported by the pair builder. -/

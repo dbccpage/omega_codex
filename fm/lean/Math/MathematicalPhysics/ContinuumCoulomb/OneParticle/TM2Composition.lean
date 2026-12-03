@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.PolynomialTimeSize
-import computability.min_uncut.machines.MachineSubstitution
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialTimeSize
+import Computability.MinUncut.Machines.MachineSubstitution
 
 namespace OAI
 

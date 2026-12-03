@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CyclicFactorCompression
-import analysis.kadison_kastler.ProjectionModuleMaps
+import Analysis.KadisonKastler.CyclicFactorCompression
+import Analysis.KadisonKastler.ProjectionModuleMaps
 
 namespace OAI
 

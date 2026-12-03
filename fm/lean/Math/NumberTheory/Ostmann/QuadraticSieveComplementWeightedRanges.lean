@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveWeightedDivisorRanges
+import NumberTheory.Ostmann.QuadraticSieveWeightedDivisorRanges
 
 namespace OAI
 

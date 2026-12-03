@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.DenseExtension
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylAnalysis
+import RepresentationTheory.Weil.AdelicSplitting.DenseExtension
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylAnalysis
 
 /-! # Archimedean Weyl Hilbert -/
 

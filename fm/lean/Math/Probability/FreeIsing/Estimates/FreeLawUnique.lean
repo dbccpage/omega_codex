@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.FiniteMarginals
-import probability.free_ising.estimates.LawUniqueness
-import probability.free_ising.trees.ConnectedHull
+import Probability.FreeIsing.Estimates.FiniteMarginals
+import Probability.FreeIsing.Estimates.LawUniqueness
+import Probability.FreeIsing.Trees.ConnectedHull
 
 namespace OAI
 

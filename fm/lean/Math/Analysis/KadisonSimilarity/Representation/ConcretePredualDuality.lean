@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.ConcretePredual
+import Analysis.KadisonSimilarity.Representation.ConcretePredual
 import Mathlib.Analysis.Normed.Module.HahnBanach
 
 namespace OAI

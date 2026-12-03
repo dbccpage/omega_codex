@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.Subgradient
-import analysis.biholder_transport.calculus.SecondDerivativeTaylor
-import analysis.biholder_transport.linear_algebra.EigenOrder
+import Analysis.BiholderTransport.Contact.Subgradient
+import Analysis.BiholderTransport.Calculus.SecondDerivativeTaylor
+import Analysis.BiholderTransport.LinearAlgebra.EigenOrder
 
 namespace OAI
 

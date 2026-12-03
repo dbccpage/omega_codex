@@ -1,4 +1,4 @@
-import analysis.laughlin.operators.NormalOrder
+import Analysis.Laughlin.Operators.NormalOrder
 
 namespace OAI
 

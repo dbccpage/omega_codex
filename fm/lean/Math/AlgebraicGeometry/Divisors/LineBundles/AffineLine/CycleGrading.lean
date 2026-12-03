@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.Dimension
-import algebraic_geometry.divisors.line_bundles.affine_line.Support
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.Dimension
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Support
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Cycle Grading -/
 

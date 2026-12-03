@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactAxisRectangle
-import geometry.surface_immersion.whitney.CrosscapConnectingArc
+import Geometry.SurfaceImmersion.Geometry.CompactAxisRectangle
+import Geometry.SurfaceImmersion.Whitney.CrosscapConnectingArc
 
 namespace OAI
 

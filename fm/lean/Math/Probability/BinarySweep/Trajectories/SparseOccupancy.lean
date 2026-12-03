@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.UniformFiniteProbability
+import Probability.BinarySweep.FiniteLaws.UniformFiniteProbability
 
 namespace OAI
 

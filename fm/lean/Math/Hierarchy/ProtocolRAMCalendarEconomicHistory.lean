@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarEconomicBootFrame
+import Hierarchy.ProtocolRAMCalendarEconomicBootFrame
 
 namespace OAI
 /-! # Every immutable economic operand remains resident through each native score pass -/

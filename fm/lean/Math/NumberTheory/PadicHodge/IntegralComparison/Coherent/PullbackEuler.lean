@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.coherent.EulerFunctoriality
-import algebraic_geometry.quotients.finite_descent.TensorPullback
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.EulerFunctoriality
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
 
 /-! # Pullback Euler -/
 

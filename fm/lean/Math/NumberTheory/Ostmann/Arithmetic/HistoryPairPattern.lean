@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryRepeatedRenamingPattern
+import NumberTheory.Ostmann.Arithmetic.HistoryRepeatedRenamingPattern
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.FiniteSpecialLinearCorrection
-import number_theory.arithmetic_groups.lattices.QuotientMeasure
-import number_theory.quaternion.arithmetic.Ambient
+import NumberTheory.Quaternion.Arithmetic.FiniteSpecialLinearCorrection
+import NumberTheory.ArithmeticGroups.Lattices.QuotientMeasure
+import NumberTheory.Quaternion.Arithmetic.Ambient
 
 /-! # Adelic Group -/
 

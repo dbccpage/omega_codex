@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HarmonicWordPriors
-import number_theory.ostmann.construction.InitialWordLowerBound
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.InitialWordLowerBound
 
 namespace OAI
 

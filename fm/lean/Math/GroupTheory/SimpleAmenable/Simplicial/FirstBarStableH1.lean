@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.FirstBarComponentsFinite
-import group_theory.simple_amenable.homology.ChainPositiveCokernel
+import GroupTheory.SimpleAmenable.Simplicial.FirstBarComponentsFinite
+import GroupTheory.SimpleAmenable.Homology.ChainPositiveCokernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicTwoCoefficient
-import algebraic_geometry.complex_multiplication.hodge_comparison.ClosedTwo
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicTwoCoefficient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ClosedTwo
 
 /-! # Closed Two Derivatives -/
 

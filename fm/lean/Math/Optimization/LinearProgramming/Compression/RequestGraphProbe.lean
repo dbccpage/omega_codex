@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestGraphDyadicProbe
-import optimization.linear_programming.lattice.BitProbeRatios
+import Optimization.LinearProgramming.Compression.RequestGraphDyadicProbe
+import Optimization.LinearProgramming.Lattice.BitProbeRatios
 
 /-! Construct the first bisection action from the graph-grid row pair. -/
 namespace OAI

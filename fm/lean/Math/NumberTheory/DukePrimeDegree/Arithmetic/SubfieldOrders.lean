@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ZetaCharacterRelations
-import number_theory.duke_prime_degree.dynamics.SubgroupInduction
+import NumberTheory.DukePrimeDegree.Arithmetic.ZetaCharacterRelations
+import NumberTheory.DukePrimeDegree.Dynamics.SubgroupInduction
 
 namespace OAI
 

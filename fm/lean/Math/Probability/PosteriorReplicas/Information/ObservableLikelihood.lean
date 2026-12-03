@@ -1,6 +1,6 @@
-import probability.posterior_replicas.gaussian.GaussianWishart
-import probability.posterior_replicas.gaussian.ObservableGaussian
-import probability.posterior_replicas.information.ReplicaFiniteKL
+import Probability.PosteriorReplicas.Gaussian.GaussianWishart
+import Probability.PosteriorReplicas.Gaussian.ObservableGaussian
+import Probability.PosteriorReplicas.Information.ReplicaFiniteKL
 
 namespace OAI
 

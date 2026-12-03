@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.harmonic.CommonFrequencyLift
-import number_theory.jacobsthal.sieve.KloostermanPrimeExponent
+import NumberTheory.Jacobsthal.Harmonic.CommonFrequencyLift
+import NumberTheory.Jacobsthal.Sieve.KloostermanPrimeExponent
 
 namespace OAI
 

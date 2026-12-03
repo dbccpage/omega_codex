@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.Basic
-import number_theory.two_point_correlations.PretentiousDistance
+import NumberTheory.TwoPointCorrelations.Basic
+import NumberTheory.TwoPointCorrelations.PretentiousDistance
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCheckedFieldNativeWriter
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalCalendarOwnerAdmission
-import computability.border_vnp.DiagonalOriginalCandidateFamilyTerm
+import Computability.BorderVNP.DiagonalCheckedFieldNativeWriter
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarOwnerAdmission
+import Computability.BorderVNP.DiagonalOriginalCandidateFamilyTerm
 
 /-! # The original native candidate from the returned reports on the same frozen calendar -/
 

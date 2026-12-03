@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.LeftDescent
-import algebraic_geometry.intersection_theory.projection_formula.Symmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.LeftDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Symmetry
 
 /-! # Descent -/
 

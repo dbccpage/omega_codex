@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FockSector
-import mathematical_physics.continuum_coulomb.many_body.FockSlaterTensor
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockSector
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockSlaterTensor
 
 namespace OAI
 

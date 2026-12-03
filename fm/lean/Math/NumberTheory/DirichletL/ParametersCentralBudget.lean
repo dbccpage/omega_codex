@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ParametersDetectorScales
+import NumberTheory.DirichletL.ParametersDetectorScales
 
 namespace OAI
 

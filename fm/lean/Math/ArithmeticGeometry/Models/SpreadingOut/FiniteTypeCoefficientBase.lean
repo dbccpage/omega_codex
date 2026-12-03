@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.OpenModel
-import arithmetic_geometry.models.spreading_out.Diagram
+import ArithmeticGeometry.Models.SpreadingOut.OpenModel
+import ArithmeticGeometry.Models.SpreadingOut.Diagram
 
 /-! # Finite Type Coefficient Base -/
 

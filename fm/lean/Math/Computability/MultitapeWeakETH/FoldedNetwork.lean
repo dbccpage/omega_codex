@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Tables
+import Computability.MultitapeWeakETH.Tables
 import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-! # Common supply graph for the shifted four-column tables

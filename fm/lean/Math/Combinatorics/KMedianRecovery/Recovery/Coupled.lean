@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RegularMap
-import combinatorics.k_median_recovery.sampling.PrefixData
+import Combinatorics.KMedianRecovery.Recovery.RegularMap
+import Combinatorics.KMedianRecovery.Sampling.PrefixData
 
 namespace OAI
 

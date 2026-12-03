@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.InitialSplittingSequence
+import Geometry.RCD.Coordinates.InitialSplittingSequence
 
 namespace OAI
 

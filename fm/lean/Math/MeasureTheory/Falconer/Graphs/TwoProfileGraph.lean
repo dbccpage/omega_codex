@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.TwoGraphChildren
+import MeasureTheory.Falconer.Graphs.TwoGraphChildren
 
 namespace OAI
 

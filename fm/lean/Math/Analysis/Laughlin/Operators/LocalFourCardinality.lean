@@ -1,5 +1,5 @@
 import Mathlib.Data.Fin.Basic
-import analysis.laughlin.operators.LocalFourIndexEquiv
+import Analysis.Laughlin.Operators.LocalFourIndexEquiv
 
 namespace OAI
 

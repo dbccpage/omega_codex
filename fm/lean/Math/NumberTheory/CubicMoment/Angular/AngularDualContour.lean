@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularDualTail
-import number_theory.cubic_moment.estimates.HeckeDualContour
+import NumberTheory.CubicMoment.Angular.AngularDualTail
+import NumberTheory.CubicMoment.Estimates.HeckeDualContour
 
 namespace OAI
 

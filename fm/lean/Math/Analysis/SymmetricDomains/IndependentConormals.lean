@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryParameterPeakMaximizer
-import analysis.symmetric_domains.PositiveMaximizerFiber
+import Analysis.SymmetricDomains.BoundaryParameterPeakMaximizer
+import Analysis.SymmetricDomains.PositiveMaximizerFiber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressionParameters
-import computability.vpvnp.RAMSiteBounds
+import Computability.VPVNP.CompressionParameters
+import Computability.VPVNP.RAMSiteBounds
 
 /-!
 # Integer computations of the transcript parameters

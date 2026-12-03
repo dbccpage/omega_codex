@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistMapCoefficients
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenModuleTower
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousGeneratorImage
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistMapCoefficients
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenModuleTower
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousGeneratorImage
 
 /-! # Negative Twist Column Range -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedEpochFold
-import hierarchy.DescentTerminalObservationPrefix
+import Hierarchy.DescentPackedEpochFold
+import Hierarchy.DescentTerminalObservationPrefix
 
 namespace OAI
 /-! # Packed physical rejection exactly matches the dependent history decoder -/

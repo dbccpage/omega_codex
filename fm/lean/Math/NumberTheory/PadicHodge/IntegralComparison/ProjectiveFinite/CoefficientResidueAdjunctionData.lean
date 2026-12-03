@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.ResidueAdjunction
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientEvaluation
-import number_theory.padic_hodge.integral_comparison.projective.ResidueLocalAdjunction
-import number_theory.padic_hodge.integral_comparison.smooth.FormCoherence
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.ResidueAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ResidueLocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.FormCoherence
 
 /-! # Coefficient Residue Adjunction Data -/
 

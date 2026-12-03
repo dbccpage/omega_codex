@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CornerBridgePath
+import Geometry.SurfaceImmersion.Whitney.CornerBridgePath
 
 namespace OAI
 

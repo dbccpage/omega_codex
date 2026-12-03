@@ -1,6 +1,6 @@
-import hierarchy.DescentNormalize
-import hierarchy.DescentScannedHost
-import hierarchy.DescentSelectedHubs
+import Hierarchy.DescentNormalize
+import Hierarchy.DescentScannedHost
+import Hierarchy.DescentSelectedHubs
 
 namespace OAI
 /-! # The genuine normalization and uniform core unit at a chosen physical subround -/

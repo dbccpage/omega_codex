@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterHistoryScan
-import hierarchy.TaggedShorterControlSort
-import hierarchy.TaggedRadixPins
+import Hierarchy.TaggedShorterHistoryScan
+import Hierarchy.TaggedShorterControlSort
+import Hierarchy.TaggedRadixPins
 
 namespace OAI
 /-! # The single opened tagged sort used by the physical RAM read audit -/

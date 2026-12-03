@@ -1,8 +1,8 @@
-import number_theory.joint_dickman.counting.CountingOriginParameter
-import number_theory.joint_dickman.counting.CountingSlowMean
-import number_theory.joint_dickman.amplification.FiniteRampApproximation
-import number_theory.joint_dickman.counting.EnergyMeanComparison
-import number_theory.joint_dickman.amplification.GraphSquareRemoval
+import NumberTheory.JointDickman.Counting.CountingOriginParameter
+import NumberTheory.JointDickman.Counting.CountingSlowMean
+import NumberTheory.JointDickman.Amplification.FiniteRampApproximation
+import NumberTheory.JointDickman.Counting.EnergyMeanComparison
+import NumberTheory.JointDickman.Amplification.GraphSquareRemoval
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.bounded_hochschild.CollisionBounds
-import analysis.bounded_hochschild.HarmonicSums
-import analysis.bounded_hochschild.MatrixDilation
+import Analysis.BoundedHochschild.CollisionBounds
+import Analysis.BoundedHochschild.HarmonicSums
+import Analysis.BoundedHochschild.MatrixDilation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FreeForm
+import Analysis.LiebThirring.FreeForm
 
 namespace OAI
 

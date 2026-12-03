@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualMatrixTrace
-import number_theory.two_point.bounds.ActualPaddingWeights
-import number_theory.two_point.bounds.PrimeTraceParameters
+import NumberTheory.TwoPoint.Bounds.ActualMatrixTrace
+import NumberTheory.TwoPoint.Bounds.ActualPaddingWeights
+import NumberTheory.TwoPoint.Bounds.PrimeTraceParameters
 
 namespace OAI
 

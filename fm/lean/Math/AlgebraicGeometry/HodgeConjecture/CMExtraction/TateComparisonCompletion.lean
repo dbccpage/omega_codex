@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TateComparison
-import algebraic_geometry.abelian_scheme.central_action.AlbaneseExt
+import RepresentationTheory.Theta.Geometric.TateComparison
+import AlgebraicGeometry.AbelianScheme.CentralAction.AlbaneseExt
 
 /-! # Tate Comparison Completion -/
 

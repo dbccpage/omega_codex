@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitApproximationDegree
+import NumberTheory.TwoPoint.Circuits.CircuitApproximationDegree
 
 namespace OAI
 

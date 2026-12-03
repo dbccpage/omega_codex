@@ -1,5 +1,5 @@
-import computability.depth_three.Circuit
-import computability.depth_three.RestrictionNormalization
+import Computability.DepthThree.Circuit
+import Computability.DepthThree.RestrictionNormalization
 
 namespace OAI
 

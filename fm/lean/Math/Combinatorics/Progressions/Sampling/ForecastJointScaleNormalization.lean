@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ForecastIntegerAxisSplit
+import Combinatorics.Progressions.Lattices.ForecastIntegerAxisSplit
 
 namespace OAI
 

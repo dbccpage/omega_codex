@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceBoxReproduction
+import Analysis.LipschitzHilbert.Trees.SourceBoxReproduction
 
 namespace OAI
 

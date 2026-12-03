@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ExpandedWordPairBound
+import NumberTheory.Ostmann.Construction.ExpandedWordPairBound
 
 namespace OAI
 

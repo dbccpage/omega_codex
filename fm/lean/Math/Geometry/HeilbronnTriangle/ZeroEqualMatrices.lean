@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.ZeroEqualAdditional
-import geometry.heilbronn_triangle.EqualCoordinatePacking
+import Geometry.HeilbronnTriangle.ZeroEqualAdditional
+import Geometry.HeilbronnTriangle.EqualCoordinatePacking
 
 namespace OAI
 

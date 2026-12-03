@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RefinementInitialSupport
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.RefinementInitialSupport
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.EmbeddedChartRestriction
-import algebraic_geometry.hilbert_scheme.presentations.PiRestrictionEquiv
+import AlgebraicGeometry.HilbertScheme.Presentations.EmbeddedChartRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.PiRestrictionEquiv
 
 /-! # Embedded Module Cech -/
 

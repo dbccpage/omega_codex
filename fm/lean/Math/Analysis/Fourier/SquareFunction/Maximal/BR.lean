@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.maximal.BRNorm
+import Analysis.Fourier.SquareFunction.Maximal.BRNorm
 
 open OAI.Analysis.Fourier.Wave
 

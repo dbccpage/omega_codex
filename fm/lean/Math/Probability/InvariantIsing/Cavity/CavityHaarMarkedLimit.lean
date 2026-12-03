@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarMarkedLaw
-import probability.invariant_ising.cavity.CavityWeakRadialCutoff
+import Probability.InvariantIsing.Cavity.CavityHaarMarkedLaw
+import Probability.InvariantIsing.Cavity.CavityWeakRadialCutoff
 
 namespace OAI
 

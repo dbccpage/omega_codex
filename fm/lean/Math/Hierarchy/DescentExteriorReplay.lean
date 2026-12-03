@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # One physical host-register update for each distinct exterior ancestry -/

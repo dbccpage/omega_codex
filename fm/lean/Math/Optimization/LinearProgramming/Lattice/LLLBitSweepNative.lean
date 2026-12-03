@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.LLLBitSweep
-import optimization.linear_programming.lattice.BitColumnNative
-import optimization.linear_programming.lattice.LLLColumnTrace
+import Optimization.LinearProgramming.Lattice.LLLBitSweep
+import Optimization.LinearProgramming.Lattice.BitColumnNative
+import Optimization.LinearProgramming.Lattice.LLLColumnTrace
 
 /-! Every sweep-cursor state is a column visit of the actual native computation or its
 terminal state. Thus size estimates on those visits justify the checked tape guard. -/

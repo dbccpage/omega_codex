@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedMaskSums
-import analysis.lipschitz_hilbert.trees.SourceMaskIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedMaskSums
+import Analysis.LipschitzHilbert.Trees.SourceMaskIntegral
 
 namespace OAI
 

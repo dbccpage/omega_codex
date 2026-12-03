@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.FiniteAffine
+import RingTheory.DirectFiniteness.FiniteAffine
 
 namespace OAI
 

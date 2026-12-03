@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.PairShrinkRoleMapStart
-import computability.vpvnp.PairShrinkCallABI
-import computability.vpvnp.PairShrinkHiddenRows
-import computability.vpvnp.PairShrinkHiddenInputs
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.PairShrinkRoleMapStart
+import Computability.VPVNP.PairShrinkCallABI
+import Computability.VPVNP.PairShrinkHiddenRows
+import Computability.VPVNP.PairShrinkHiddenInputs
 
 /-!
 # The selected shrinking site's hidden arguments in the packed calendar

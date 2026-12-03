@@ -1,4 +1,4 @@
-import geometry.einstein_four.ActualModelIdentification
+import Geometry.EinsteinFour.ActualModelIdentification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.Values
-import number_theory.padic_hodge.integral_comparison.exterior.WordSign
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.Values
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.WordSign
 
 /-! # Leibniz -/
 

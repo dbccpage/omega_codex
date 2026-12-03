@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SheafResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SheafResolution
 
 /-! # Sheaf Cycle Sequences -/
 

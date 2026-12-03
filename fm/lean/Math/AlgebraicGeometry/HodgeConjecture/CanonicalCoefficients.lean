@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.CoefficientCups
+import AlgebraicGeometry.HodgeConjecture.CoefficientCups
 import Mathlib.RingTheory.Flat.Basic
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Canonical Coefficients -/
 

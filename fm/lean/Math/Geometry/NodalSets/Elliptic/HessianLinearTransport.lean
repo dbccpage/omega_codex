@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.LocalMetricJetContinuityLemmas
+import Geometry.NodalSets.Charts.LocalMetricJetContinuityLemmas
 
 namespace OAI
 

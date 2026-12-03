@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.ExtKunnethMap
+import Algebra.AuslanderReiten.Ext.ExtKunnethMap
 
 namespace OAI
 

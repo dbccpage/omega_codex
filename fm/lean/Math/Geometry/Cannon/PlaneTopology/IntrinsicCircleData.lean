@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.circle_packing.StrictCutsGiveAngles
-import geometry.cannon.planar_graphs.TriangularCounts
-import geometry.cannon.plane_topology.MetricStarFlat
-import geometry.cannon.circle_packing.Demand
+import Geometry.Cannon.CirclePacking.StrictCutsGiveAngles
+import Geometry.Cannon.PlanarGraphs.TriangularCounts
+import Geometry.Cannon.PlaneTopology.MetricStarFlat
+import Geometry.Cannon.CirclePacking.Demand
 
 namespace OAI
 

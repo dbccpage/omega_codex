@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Homotopy
+import AlgebraicTopology.Cohomology.Singular.Homotopy
 
 /-! # Cohomology Homeomorph Cancellation -/
 

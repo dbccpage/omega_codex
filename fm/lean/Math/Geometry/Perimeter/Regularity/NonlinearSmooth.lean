@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.LinearSchauder
-import geometry.perimeter.regularity.NonlinearLocalGain
+import Geometry.Perimeter.Regularity.LinearSchauder
+import Geometry.Perimeter.Regularity.NonlinearLocalGain
 
 namespace OAI
 

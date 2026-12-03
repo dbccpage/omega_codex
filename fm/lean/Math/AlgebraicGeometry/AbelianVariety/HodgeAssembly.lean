@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.PureMonomials
-import algebraic_geometry.abelian_variety.GeometricProduct
+import AlgebraicGeometry.AbelianVariety.PureMonomials
+import AlgebraicGeometry.AbelianVariety.GeometricProduct
 
 /-! # Hodge Assembly -/
 

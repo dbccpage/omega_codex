@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.GeneratedPhaseGaussian
-import geometry.smooth_yau.limits.ClosedPhaseMatrixValid
+import Geometry.SmoothYau.Estimates.GeneratedPhaseGaussian
+import Geometry.SmoothYau.Limits.ClosedPhaseMatrixValid
 
 namespace OAI
 

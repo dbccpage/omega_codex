@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FreeProjectionWords
-import analysis.kadison_kastler.PrescribedTuples
-import analysis.kadison_kastler.ThroughLabelBounds
+import Analysis.KadisonKastler.FreeProjectionWords
+import Analysis.KadisonKastler.PrescribedTuples
+import Analysis.KadisonKastler.ThroughLabelBounds
 
 namespace OAI
 

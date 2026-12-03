@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianActiveRelation
+import MeasureTheory.Falconer.Slicing.GaussianActiveRelation
 
 namespace OAI
 

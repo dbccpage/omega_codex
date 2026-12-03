@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.LossPullbacks
-import analysis.path_selection.SectorLimits
+import Analysis.PathSelection.LossPullbacks
+import Analysis.PathSelection.SectorLimits
 
 namespace OAI
 

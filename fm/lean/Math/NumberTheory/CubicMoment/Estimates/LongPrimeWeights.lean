@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeCutoffDerivative
-import number_theory.cubic_moment.estimates.PrimeWeightVariation
-import number_theory.cubic_moment.estimates.LongPrimeSW
+import NumberTheory.CubicMoment.Estimates.PrimeCutoffDerivative
+import NumberTheory.CubicMoment.Estimates.PrimeWeightVariation
+import NumberTheory.CubicMoment.Estimates.LongPrimeSW
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterReturnedOwnedDirectory
-import computability.border_vnp.RoutingISASignedPrepJoint
+import Computability.BorderVNP.CubeScatterReturnedOwnedDirectory
+import Computability.BorderVNP.RoutingISASignedPrepJoint
 
 /-! # The owned-group fiber on its actual common row words -/
 

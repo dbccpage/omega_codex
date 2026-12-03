@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.differential_forms.manifold.Algebra
-import analysis.differential_forms.manifold.ManifoldBidegree
-import analysis.differential_forms.manifold.Derivative
-import analysis.differential_forms.Coordinates
+import Analysis.DifferentialForms.Manifold.Algebra
+import Analysis.DifferentialForms.Manifold.ManifoldBidegree
+import Analysis.DifferentialForms.Manifold.Derivative
+import Analysis.DifferentialForms.Coordinates
 
 /-! # Pairing Continuity -/
 

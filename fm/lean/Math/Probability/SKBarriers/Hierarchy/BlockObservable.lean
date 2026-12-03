@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.BlockDerivativeSum
-import probability.sk_barriers.interpolation.FiniteCovarianceComparison
+import Probability.SKBarriers.Hierarchy.BlockDerivativeSum
+import Probability.SKBarriers.Interpolation.FiniteCovarianceComparison
 
 namespace OAI
 

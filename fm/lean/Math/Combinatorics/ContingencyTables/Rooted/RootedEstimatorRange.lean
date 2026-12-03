@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleEstimator
-import combinatorics.contingency_tables.counting.CompanionEstimatorRange
+import Combinatorics.ContingencyTables.Rooted.RootedOracleEstimator
+import Combinatorics.ContingencyTables.Counting.CompanionEstimatorRange
 
 namespace OAI
 

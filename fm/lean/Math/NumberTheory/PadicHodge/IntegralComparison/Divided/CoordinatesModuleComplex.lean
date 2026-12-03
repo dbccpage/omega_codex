@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.divided.CoordinatesModuleMaps
-import number_theory.padic_hodge.integral_comparison.divided.CoordinatesDeRham
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Divided.CoordinatesModuleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Divided.CoordinatesDeRham
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
 
 /-! # Coordinates Module Complex -/
 

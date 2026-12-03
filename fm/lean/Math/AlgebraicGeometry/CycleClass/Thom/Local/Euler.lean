@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ReferenceSectionEulerStep
-import algebraic_geometry.cycle_class.thom.cycle.AtPoint
+import AlgebraicGeometry.CycleClass.Thom.ReferenceSectionEulerStep
+import AlgebraicGeometry.CycleClass.Thom.Cycle.AtPoint
 
 /-! # Euler -/
 

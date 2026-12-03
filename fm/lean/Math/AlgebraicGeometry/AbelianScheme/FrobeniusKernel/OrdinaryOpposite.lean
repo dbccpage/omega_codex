@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleDual
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryOppositeModels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Multiplicative
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PairedKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleDual
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryOppositeModels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Multiplicative
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PairedKernels
 
 /-! # Ordinary Opposite -/
 

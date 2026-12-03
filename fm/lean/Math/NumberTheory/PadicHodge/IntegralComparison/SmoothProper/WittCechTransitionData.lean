@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittTupleReductionNaturality
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechCohomology
-import number_theory.padic_hodge.integral_comparison.frame_cech.Differential
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittTupleReductionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechCohomology
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Differential
 
 /-! # Witt Cech Transition Data -/
 

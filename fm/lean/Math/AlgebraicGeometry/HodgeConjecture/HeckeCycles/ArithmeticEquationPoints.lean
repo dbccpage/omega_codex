@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SourceSpecialEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionComparisonModel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionPointProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluatedLiftProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationResidueTest
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SourceSpecialEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionComparisonModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionPointProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluatedLiftProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationResidueTest
 
 /-! # Arithmetic Equation Points -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.ConstructedContinuousCopies
-import probability.free_ising.conditioning.Copies
+import Probability.FreeIsing.Conditioning.ConstructedContinuousCopies
+import Probability.FreeIsing.Conditioning.Copies
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMSiegelPhase
-import algebraic_geometry.complex_multiplication.LatticeGaussian
+import AlgebraicGeometry.ComplexMultiplication.CMSiegelPhase
+import AlgebraicGeometry.ComplexMultiplication.LatticeGaussian
 import Mathlib.Analysis.Calculus.SmoothSeries
 
 /-! # Siegel Theta Series -/

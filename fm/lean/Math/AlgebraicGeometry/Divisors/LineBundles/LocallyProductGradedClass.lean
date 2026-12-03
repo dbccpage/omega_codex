@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.LocallyProductCycleGrading
-import algebraic_geometry.divisors.line_bundles.LocallyProductAbsoluteClass
-import algebraic_geometry.divisors.line_bundles.scheme.PrincipalCycleClassZero
+import AlgebraicGeometry.Divisors.LineBundles.LocallyProductCycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.LocallyProductAbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PrincipalCycleClassZero
 
 /-! # Locally Product Graded Class -/
 

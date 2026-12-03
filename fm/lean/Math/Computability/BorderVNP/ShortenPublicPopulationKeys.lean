@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicPopulation
-import computability.border_vnp.CoverDeckProductKey
-import computability.border_vnp.CoverProductPlacementFrame
+import Computability.BorderVNP.ShortenPublicPopulation
+import Computability.BorderVNP.CoverDeckProductKey
+import Computability.BorderVNP.CoverProductPlacementFrame
 
 /-! # Numeric bin addresses from moved product-tile wires
 

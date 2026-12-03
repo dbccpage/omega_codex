@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PairCharts
+import GroupTheory.PolycyclicRecognition.Algebra.PairCharts
 import Mathlib.MeasureTheory.Group.Prod
 
 namespace OAI

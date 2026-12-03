@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateCutoffs
-import number_theory.totient_asymptotic.BootstrapNormalityDecay
+import NumberTheory.TotientAsymptotic.CoordinateCutoffs
+import NumberTheory.TotientAsymptotic.BootstrapNormalityDecay
 
 namespace OAI
 

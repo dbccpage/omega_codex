@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.LatticeTopology
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
-import representation_theory.theta.AdelicTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.LatticeTopology
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
+import RepresentationTheory.Theta.AdelicTopology
 
 /-! # Rational Lattice Topology -/
 

@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.GeometricConnected
-import number_theory.quaternion.arithmetic.PerfectCentralQuotient
-import number_theory.quaternion.arithmetic.AlgebraicHypotheses
-import number_theory.arithmetic_groups.lattices.ZariskiCommutator
+import NumberTheory.Quaternion.Arithmetic.GeometricConnected
+import NumberTheory.Quaternion.Arithmetic.PerfectCentralQuotient
+import NumberTheory.Quaternion.Arithmetic.AlgebraicHypotheses
+import NumberTheory.ArithmeticGroups.Lattices.ZariskiCommutator
 
 /-! # Geometric Structure -/
 

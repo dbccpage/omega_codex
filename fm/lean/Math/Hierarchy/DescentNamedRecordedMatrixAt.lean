@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPublicRootRows
-import hierarchy.DescentNamedOperandDimensions
-import hierarchy.DescentOriginalRecordedMatrix
+import Hierarchy.DescentNamedPublicRootRows
+import Hierarchy.DescentNamedOperandDimensions
+import Hierarchy.DescentOriginalRecordedMatrix
 
 namespace OAI
 /-! # Recorded public matrix on one named actor execution -/

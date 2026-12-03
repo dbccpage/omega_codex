@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexPELRigidity
-import algebraic_geometry.abelian_moduli.reference_family.pure.PELAdapter
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexPELRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.PELAdapter
 
 /-! # Complex Rigidity -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GeneratingComparisonCover
-import algebraic_geometry.divisor_class.chern.GeneratingScalarGauge
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingComparisonCover
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingScalarGauge
 
 /-! # Generating Gauge Identity -/
 

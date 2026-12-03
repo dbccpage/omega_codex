@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CommonSectionAmbientDensityMultiple
+import Combinatorics.Progressions.Probability.CommonSectionAmbientDensityMultiple
 
 namespace OAI
 

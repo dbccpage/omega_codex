@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedEarlyScaledMixture
+import Combinatorics.Progressions.Probability.AllocatedEarlyScaledMixture
 
 namespace OAI
 

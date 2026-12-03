@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.LineTangentConormalExpansion
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.CupSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.LineTangentConormalExpansion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.CupSymmetry
 
 /-! # Line Tangent Cup Boundary -/
 

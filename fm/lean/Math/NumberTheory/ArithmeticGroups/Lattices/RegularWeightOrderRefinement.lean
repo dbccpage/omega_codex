@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.DenseRegularSplitElements
-import number_theory.arithmetic_groups.lattices.OrderedSplitWeightData
+import NumberTheory.ArithmeticGroups.Lattices.DenseRegularSplitElements
+import NumberTheory.ArithmeticGroups.Lattices.OrderedSplitWeightData
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sum
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.Diagonal
-import computability.vpvnp.PairCoefficient
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.Diagonal
+import Computability.VPVNP.PairCoefficient
+import Computability.VPVNP.UniversalMachine
 
 /-!
 # The diagonal criterion for the explicit grammar and machine

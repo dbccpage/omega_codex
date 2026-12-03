@@ -1,4 +1,4 @@
-import geometry.projection_volume.PolytopeCauchy
+import Geometry.ProjectionVolume.PolytopeCauchy
 
 namespace OAI
 

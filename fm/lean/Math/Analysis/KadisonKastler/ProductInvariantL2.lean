@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProductInvariantIntegrals
-import analysis.kadison_kastler.ShiftInvariantFunctions
-import analysis.kadison_kastler.ScalarWeakLimit
+import Analysis.KadisonKastler.ProductInvariantIntegrals
+import Analysis.KadisonKastler.ShiftInvariantFunctions
+import Analysis.KadisonKastler.ScalarWeakLimit
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondexpL2
 
 namespace OAI

@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFinalTieActive
-import computability.border_vnp.PackedFinalTieOrder
-import computability.border_vnp.PackedFinalTiePhysical
-import computability.border_vnp.PackedFrozenNineWords
-import computability.border_vnp.PackedFrozenTapeSections
+import Computability.BorderVNP.PackedFinalTieActive
+import Computability.BorderVNP.PackedFinalTieOrder
+import Computability.BorderVNP.PackedFinalTiePhysical
+import Computability.BorderVNP.PackedFrozenNineWords
+import Computability.BorderVNP.PackedFrozenTapeSections
 
 /-! # Complete final binding sections on the actual sparse site IDs
 

@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.ProjectiveJoins
+import Combinatorics.Ryser.Geometry.ProjectiveJoins
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Image
 

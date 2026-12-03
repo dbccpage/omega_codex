@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.MultiaffineBiasBudget
-import combinatorics.progressions.polynomial.MultiaffinePhaseDifference
+import Combinatorics.Progressions.Dynamics.MultiaffineBiasBudget
+import Combinatorics.Progressions.Polynomial.MultiaffinePhaseDifference
 
 namespace OAI
 

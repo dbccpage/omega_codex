@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenMeasuredRound
-import computability.border_vnp.ShortenPreparedCatalog
-import computability.border_vnp.ShortenCatalogProgram
+import Computability.BorderVNP.ShortenMeasuredRound
+import Computability.BorderVNP.ShortenPreparedCatalog
+import Computability.BorderVNP.ShortenCatalogProgram
 
 /-!
 # Preparing the physical stage before choosing the epoch fan-in

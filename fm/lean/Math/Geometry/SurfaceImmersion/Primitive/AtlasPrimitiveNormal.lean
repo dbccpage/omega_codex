@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveNormalCoordinates
-import geometry.surface_immersion.geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Primitive.PrimitiveNormalCoordinates
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
 
 namespace OAI
 

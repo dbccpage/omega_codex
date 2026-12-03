@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.DividedPowers.DPMorphism
-import algebraic_geometry.picard.homomorphisms.Frobenius
+import AlgebraicGeometry.Picard.Homomorphisms.Frobenius
 
 /-! # Characteristic Divided Frobenius -/
 

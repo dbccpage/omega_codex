@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.zero_level.FormFiniteness
-import number_theory.padic_hodge.integral_comparison.pd.BaseQuotientDifferential
-import algebraic_geometry.crystalline.cohomology.ZeroIdeal
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.FormFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.PD.BaseQuotientDifferential
+import AlgebraicGeometry.Crystalline.Cohomology.ZeroIdeal
 
 /-! # De Rham Complex -/
 

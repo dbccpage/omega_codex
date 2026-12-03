@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetParseval
-import number_theory.ostmann.characters.UniformMellin
+import NumberTheory.Ostmann.Characters.QuartetParseval
+import NumberTheory.Ostmann.Characters.UniformMellin
 
 namespace OAI
 

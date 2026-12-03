@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.IndexedMultibarTotal
+import Algebra.Finitistic.Bar.IndexedMultibarTotal
 import Mathlib.Algebra.Homology.DerivedCategory.Basic
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 

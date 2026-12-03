@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleDensity
-import combinatorics.contingency_tables.counting.CompanionOracleJointLaw
+import Combinatorics.ContingencyTables.Rooted.RootedOracleDensity
+import Combinatorics.ContingencyTables.Counting.CompanionOracleJointLaw
 
 namespace OAI
 

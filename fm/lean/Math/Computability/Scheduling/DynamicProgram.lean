@@ -1,4 +1,4 @@
-import computability.scheduling.EffectiveFamily
+import Computability.Scheduling.EffectiveFamily
 
 namespace OAI
 

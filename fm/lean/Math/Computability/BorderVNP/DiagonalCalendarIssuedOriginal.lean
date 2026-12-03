@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOwnedOriginal
-import computability.border_vnp.DiagonalCalendarReportGeometryRep
+import Computability.BorderVNP.DiagonalCalendarOwnedOriginal
+import Computability.BorderVNP.DiagonalCalendarReportGeometryRep
 
 /-! # Original signed reports on the literal issued calendar geometry -/
 

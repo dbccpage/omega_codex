@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.LogarithmicBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicBoundaryReindex
 
 /-! # Logarithmic Etale Map -/
 

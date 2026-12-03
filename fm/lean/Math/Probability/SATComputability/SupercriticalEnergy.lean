@@ -1,5 +1,5 @@
-import probability.sat_computability.CandidateEnergy
-import probability.sat_computability.DeletionScaling
+import Probability.SATComputability.CandidateEnergy
+import Probability.SATComputability.DeletionScaling
 
 namespace OAI
 

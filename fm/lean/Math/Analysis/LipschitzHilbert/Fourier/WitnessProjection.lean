@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.WitnessTransfer
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Estimates.WitnessTransfer
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

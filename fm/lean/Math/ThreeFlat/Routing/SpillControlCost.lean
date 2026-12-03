@@ -1,5 +1,5 @@
-import three_flat.routing.SpillControlNetwork
-import three_flat.concentrator.TwoPassBank
+import ThreeFlat.Routing.SpillControlNetwork
+import ThreeFlat.Concentrator.TwoPassBank
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
 

@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Noetherian
-import number_theory.pi_exponent.geometry.CurveNormalizationLocalRing
+import NumberTheory.PiExponent.Geometry.CurveNormalizationLocalRing
 
 namespace OAI
 

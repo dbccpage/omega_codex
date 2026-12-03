@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ReducedTensorTwo
+import GroupTheory.SimpleAmenable.Homology.ReducedTensorTwo
 
 namespace OAI
 

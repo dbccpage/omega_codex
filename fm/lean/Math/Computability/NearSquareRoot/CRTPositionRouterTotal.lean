@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionRouter
-import computability.near_square_root.CRTPositionCommandTotal
+import Computability.NearSquareRoot.CRTPositionRouter
+import Computability.NearSquareRoot.CRTPositionCommandTotal
 
 /-! # Termination and correctness of every generated router -/
 

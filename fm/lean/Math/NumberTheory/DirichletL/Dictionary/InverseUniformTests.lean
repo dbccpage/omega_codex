@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseUniformFamily
-import number_theory.dirichlet_l.hecke.DetectorDyadicCutoff
+import NumberTheory.DirichletL.Dictionary.InverseUniformFamily
+import NumberTheory.DirichletL.Hecke.DetectorDyadicCutoff
 
 namespace OAI
 

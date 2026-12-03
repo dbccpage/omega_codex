@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.CappedRepresentativePos
+import Analysis.VlasovMaxwell.Population.CappedRepresentativePos
 
 namespace OAI
 

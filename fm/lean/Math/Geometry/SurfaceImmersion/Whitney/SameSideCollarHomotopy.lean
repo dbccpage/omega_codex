@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.HomotopyCollarDerivative
+import Geometry.SurfaceImmersion.Whitney.HomotopyCollarDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.DimensionChow
-import algebraic_geometry.divisors.line_bundles.point.CycleChow
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleChow
 
 /-! # Chow Transport -/
 

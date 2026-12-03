@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.TotalUnlitCountEqSubtype
-import number_theory.ordinary_correlations.high_trace.EdgeInjective
-import number_theory.ordinary_correlations.high_trace.GapShapes
+import NumberTheory.OrdinaryCorrelations.HighTrace.TotalUnlitCountEqSubtype
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapShapes
 
 namespace OAI
 

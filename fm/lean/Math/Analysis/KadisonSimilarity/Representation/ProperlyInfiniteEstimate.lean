@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.FullColumnTheorem
-import analysis.kadison_similarity.representation.IsometricTransfer
-import analysis.kadison_similarity.representation.OrthogonalColumns
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
+import Analysis.KadisonSimilarity.Representation.IsometricTransfer
+import Analysis.KadisonSimilarity.Representation.OrthogonalColumns
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 
 namespace OAI

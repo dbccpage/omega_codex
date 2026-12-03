@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.NormUltrapowerArrayTest
-import analysis.jiang_su.nonunital.SIRepresentatives
-import analysis.jiang_su.nonunital.RationalTerms
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.NormUltrapowerArrayTest
+import Analysis.JiangSu.Nonunital.SIRepresentatives
+import Analysis.JiangSu.Nonunital.RationalTerms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TickMountedPins
+import ThreeFlat.RAM.TickMountedPins
 import Mathlib.Data.Nat.ModEq
 
 namespace OAI

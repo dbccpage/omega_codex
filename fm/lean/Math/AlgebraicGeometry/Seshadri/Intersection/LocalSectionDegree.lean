@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.AffineSectionQuotient
+import AlgebraicGeometry.Seshadri.Divisors.AffineSectionQuotient
 
 namespace OAI
 

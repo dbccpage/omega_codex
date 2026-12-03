@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassGroup
 import Mathlib.Algebra.Group.Hom.Basic
 
 /-! # Shear Classes -/

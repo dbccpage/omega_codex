@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.fourth.Tensor
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tensor
 
 noncomputable section
 open Set Filter

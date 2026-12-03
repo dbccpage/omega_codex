@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.OperatorPartition
-import analysis.fourier.bochner_riesz.FiniteNorm
+import Analysis.Fourier.BochnerRiesz.OperatorPartition
+import Analysis.Fourier.BochnerRiesz.FiniteNorm
 
 open OAI.Analysis.Fourier.Wave
 

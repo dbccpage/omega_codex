@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarIntegratedJumps
-import combinatorics.uniform_k_server.SwitchFiniteLedger
-import combinatorics.uniform_k_server.StarPotentialBounds
+import Combinatorics.UniformKServer.StarIntegratedJumps
+import Combinatorics.UniformKServer.SwitchFiniteLedger
+import Combinatorics.UniformKServer.StarPotentialBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.PatternRounding
+import Geometry.TranslativeCovering.PatternRounding
 
 namespace OAI
 

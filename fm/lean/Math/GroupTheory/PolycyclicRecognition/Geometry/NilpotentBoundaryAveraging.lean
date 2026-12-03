@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.HaarAveragingScales
-import group_theory.polycyclic_recognition.analysis.NilpotentBallVolume
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarSymmetry
-import group_theory.polycyclic_recognition.geometry.BoundaryHeight
+import GroupTheory.PolycyclicRecognition.Analysis.HaarAveragingScales
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBallVolume
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarSymmetry
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryHeight
 
 namespace OAI
 

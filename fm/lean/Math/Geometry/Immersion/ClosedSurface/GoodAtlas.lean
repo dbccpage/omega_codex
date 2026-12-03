@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.GridPhases
-import geometry.immersion.closed_surface.AtlasWeights
-import geometry.immersion.closed_surface.MetricBounds
+import Geometry.Immersion.ClosedSurface.GridPhases
+import Geometry.Immersion.ClosedSurface.AtlasWeights
+import Geometry.Immersion.ClosedSurface.MetricBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.marked.SurfaceStratum
-import algebraic_geometry.abelian_moduli.reference_family.polarized.IsoPeriodInvariants
-import representation_theory.theta.geometric.FieldMarkingKernelRank
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.SurfaceStratum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.IsoPeriodInvariants
+import RepresentationTheory.Theta.Geometric.FieldMarkingKernelRank
 
 /-! # Object Test Fiber Marking -/
 

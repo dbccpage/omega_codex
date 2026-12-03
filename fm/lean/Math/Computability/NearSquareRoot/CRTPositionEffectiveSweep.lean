@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledDispatch
-import computability.near_square_root.ScheduleRegisterTagFold
+import Computability.NearSquareRoot.CRTControlledDispatch
+import Computability.NearSquareRoot.ScheduleRegisterTagFold
 
 /-! # The physical command for a variable position sweep
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundRefinementAssignmentImages
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementAssignmentImages
 
 namespace OAI
 

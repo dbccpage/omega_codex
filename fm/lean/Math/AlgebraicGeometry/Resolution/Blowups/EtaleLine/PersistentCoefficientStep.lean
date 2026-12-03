@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.etale_line.FrameCoefficientStep
-import algebraic_geometry.resolution.blowups.etale_line.FamilyCover
-import algebraic_geometry.resolution.blowups.coefficient.UnitBlowup
-import algebraic_geometry.resolution.blowups.relative.MaximumOrderTransform
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.FrameCoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.FamilyCover
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitBlowup
+import AlgebraicGeometry.Resolution.Blowups.Relative.MaximumOrderTransform
 
 /-! # Persistent Coefficient Step -/
 

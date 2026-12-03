@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserIntegralBound
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserIntegralBound
 
 namespace OAI
 

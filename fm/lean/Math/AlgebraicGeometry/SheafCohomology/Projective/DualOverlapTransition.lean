@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.DualOpenFrames
-import algebraic_geometry.sheaf_cohomology.projective.OverScalarRestriction
-import algebraic_geometry.sheaf_cohomology.projective.GeneralDualFrameScalar
+import AlgebraicGeometry.SheafCohomology.Projective.DualOpenFrames
+import AlgebraicGeometry.SheafCohomology.Projective.OverScalarRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.GeneralDualFrameScalar
 
 /-! # Dual Overlap Transition -/
 

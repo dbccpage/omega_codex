@@ -1,4 +1,4 @@
-import algebra.determinantal.GenericPolars
+import Algebra.Determinantal.GenericPolars
 
 namespace OAI
 

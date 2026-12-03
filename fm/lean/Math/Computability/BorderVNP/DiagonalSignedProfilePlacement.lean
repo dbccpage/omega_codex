@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPhysicalGeometryStripe
-import computability.border_vnp.DiagonalCubeStartupWorkspace
-import computability.border_vnp.DiagonalExternalFreeGroups
-import computability.border_vnp.TransmissionJointReads
-import computability.border_vnp.FiniteProcessorScale
+import Computability.BorderVNP.DiagonalPhysicalGeometryStripe
+import Computability.BorderVNP.DiagonalCubeStartupWorkspace
+import Computability.BorderVNP.DiagonalExternalFreeGroups
+import Computability.BorderVNP.TransmissionJointReads
+import Computability.BorderVNP.FiniteProcessorScale
 
 /-! # The signed profile's two physical stripes and its reserved geometry addresses
 

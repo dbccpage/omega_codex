@@ -1,6 +1,6 @@
-import hierarchy.DescentCanonicalFrontScene
-import hierarchy.DescentResetStemCalendarTemplate
-import hierarchy.DescentResetStemPhysicalJob
+import Hierarchy.DescentCanonicalFrontScene
+import Hierarchy.DescentResetStemCalendarTemplate
+import Hierarchy.DescentResetStemPhysicalJob
 
 namespace OAI
 /-! # The calendar and the reached graph run the same signed stem instruction stream -/

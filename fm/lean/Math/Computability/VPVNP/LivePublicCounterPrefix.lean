@@ -1,4 +1,4 @@
-import computability.vpvnp.LivePublicCounter
+import Computability.VPVNP.LivePublicCounter
 
 /-!
 # Loading the two auxiliary operands read from the processor's own prefix

@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicMultiplicityOperator
-import representation_theory.theta.kernel.IntrinsicUnitaryBasis
-import representation_theory.theta.kernel.IntrinsicCompactProjector
+import RepresentationTheory.Theta.Kernel.IntrinsicMultiplicityOperator
+import RepresentationTheory.Theta.Kernel.IntrinsicUnitaryBasis
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactProjector
 
 /-! # Intrinsic Compact Operators -/
 

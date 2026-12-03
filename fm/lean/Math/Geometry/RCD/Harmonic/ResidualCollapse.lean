@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.ResidualSamplingError
+import Geometry.RCD.Harmonic.ResidualSamplingError
 
 namespace OAI
 

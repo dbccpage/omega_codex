@@ -1,10 +1,10 @@
-import hierarchy.DescentPhysicalResetDateTariff
-import hierarchy.DescentPhysicalFundedCost
-import hierarchy.DescentFundedSetupInvoice
-import hierarchy.DescentDatedResetVenuePrice
-import hierarchy.DescentRetainedHomeMoverTariff
-import hierarchy.DescentPrimitiveBirthTariff
-import hierarchy.DescentPrimitiveCheckpointTariff
+import Hierarchy.DescentPhysicalResetDateTariff
+import Hierarchy.DescentPhysicalFundedCost
+import Hierarchy.DescentFundedSetupInvoice
+import Hierarchy.DescentDatedResetVenuePrice
+import Hierarchy.DescentRetainedHomeMoverTariff
+import Hierarchy.DescentPrimitiveBirthTariff
+import Hierarchy.DescentPrimitiveCheckpointTariff
 
 namespace OAI
 /-! Cost of the eight native programs between the rank registers and the published node pages. -/

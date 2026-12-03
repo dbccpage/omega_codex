@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.ProtectedRationals
-import linear_algebra.finite_fourier.DenominatorPrimes
-import linear_algebra.finite_fourier.open_convolution.OpenConvolutionBaseChange
-import linear_algebra.finite_fourier.OpenConvolutionClear
+import LinearAlgebra.FiniteFourier.ProtectedRationals
+import LinearAlgebra.FiniteFourier.DenominatorPrimes
+import LinearAlgebra.FiniteFourier.OpenConvolution.OpenConvolutionBaseChange
+import LinearAlgebra.FiniteFourier.OpenConvolutionClear
 
 /-! # Clearing open reductions over protected rationals
 

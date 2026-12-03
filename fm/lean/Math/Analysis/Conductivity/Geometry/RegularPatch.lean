@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.Unchanged
+import Analysis.Conductivity.Variational.Unchanged
 
 namespace OAI
 

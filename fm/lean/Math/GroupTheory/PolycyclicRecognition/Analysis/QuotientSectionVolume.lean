@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.QuotientSectionHaar
-import group_theory.polycyclic_recognition.geometry.ExponentialHaarImage
-import group_theory.polycyclic_recognition.analysis.TranslatedBoxMass
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionHaar
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHaarImage
+import GroupTheory.PolycyclicRecognition.Analysis.TranslatedBoxMass
 
 namespace OAI
 

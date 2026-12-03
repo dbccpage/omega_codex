@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RootedMap
-import geometry.hyperbolic_groups.IndexedFillingValue
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMap
+import Geometry.HyperbolicGroups.IndexedFillingValue
 
 /-! # Relabelling a rooted spherical map
 

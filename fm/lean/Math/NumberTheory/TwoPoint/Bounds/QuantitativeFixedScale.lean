@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.FinalCorrelationBound
-import number_theory.two_point.walks.RetainedFinalScale
-import number_theory.two_point.bounds.QuantitativeFinalWindows
+import NumberTheory.TwoPoint.Bounds.FinalCorrelationBound
+import NumberTheory.TwoPoint.Walks.RetainedFinalScale
+import NumberTheory.TwoPoint.Bounds.QuantitativeFinalWindows
 
 namespace OAI
 

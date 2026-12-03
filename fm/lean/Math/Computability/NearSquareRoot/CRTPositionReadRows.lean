@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionLayerTable
+import Computability.NearSquareRoot.CRTPositionLayerTable
 
 /-! # Interpreting unary position read tables on full address words
 

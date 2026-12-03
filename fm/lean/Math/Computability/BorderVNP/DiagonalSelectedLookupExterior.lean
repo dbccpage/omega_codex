@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
 
 /-! # The issuing exterior of a returned site on the common wire -/
 

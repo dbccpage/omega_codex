@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.FiniteExcessMassCap
-import combinatorics.progressions.probability.IntervalDivisorProbability
+import Combinatorics.Progressions.Probability.FiniteExcessMassCap
+import Combinatorics.Progressions.Probability.IntervalDivisorProbability
 
 namespace OAI
 

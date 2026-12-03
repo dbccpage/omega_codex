@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactNormalTriple
-import geometry.surface_immersion.primitive.PeriodicFamilies
+import Geometry.SurfaceImmersion.Geometry.CompactNormalTriple
+import Geometry.SurfaceImmersion.Primitive.PeriodicFamilies
 
 namespace OAI
 

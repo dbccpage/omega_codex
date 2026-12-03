@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.MachineClone100Finish
+import Computability.DirectedFeedback.RankGraph.MachineClone100Finish
 
 namespace OAI
 

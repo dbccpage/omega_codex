@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemProjected
+import Hierarchy.DescentResetStemProjected
 
 namespace OAI
 /-! # Reading a reblocked original signed chip across the actual reset stem pass -/

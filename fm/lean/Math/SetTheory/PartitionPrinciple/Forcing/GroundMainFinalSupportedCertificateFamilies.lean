@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.SupportedCertificateFamilyFormulas
-import set_theory.partition_principle.geometry.GroundMainFinalDecidedVisibility
+import SetTheory.PartitionPrinciple.Definability.SupportedCertificateFamilyFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalDecidedVisibility
 
 namespace OAI
 

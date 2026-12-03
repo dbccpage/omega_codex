@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ExistsBoxIccSubsetOpen
-import geometry.smooth_yau.geometry.ExistsGlobalBoxAmplifiedProfile
-import geometry.smooth_yau.geometry.SphericalBaseProfileChartHessian
+import Geometry.SmoothYau.Estimates.ExistsBoxIccSubsetOpen
+import Geometry.SmoothYau.Geometry.ExistsGlobalBoxAmplifiedProfile
+import Geometry.SmoothYau.Geometry.SphericalBaseProfileChartHessian
 
 namespace OAI
 

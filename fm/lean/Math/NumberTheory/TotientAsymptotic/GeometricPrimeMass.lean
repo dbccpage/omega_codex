@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.GeometricContractedFamily
-import number_theory.totient_asymptotic.PrefixBoxGrid
-import number_theory.totient_asymptotic.GeometricLowerBudget
+import NumberTheory.TotientAsymptotic.GeometricContractedFamily
+import NumberTheory.TotientAsymptotic.PrefixBoxGrid
+import NumberTheory.TotientAsymptotic.GeometricLowerBudget
 
 namespace OAI
 

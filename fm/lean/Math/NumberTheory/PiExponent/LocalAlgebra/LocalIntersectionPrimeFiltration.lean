@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
-import number_theory.pi_exponent.local_algebra.LocalizedFiltrationLength
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedFiltrationLength
 
 namespace OAI
 

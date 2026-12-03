@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.ConditionalConvolution
-import analysis.irrational_rotation.couplings.ConditionalL2Tail
-import analysis.irrational_rotation.analysis.OmittedEvents
-import analysis.irrational_rotation.analysis.FiniteWindowIntegralLower
-import analysis.irrational_rotation.couplings.ConditionalConvolutionPointwise
+import Analysis.IrrationalRotation.Model.ConditionalConvolution
+import Analysis.IrrationalRotation.Couplings.ConditionalL2Tail
+import Analysis.IrrationalRotation.Analysis.OmittedEvents
+import Analysis.IrrationalRotation.Analysis.FiniteWindowIntegralLower
+import Analysis.IrrationalRotation.Couplings.ConditionalConvolutionPointwise
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.BranchLabels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.SourceExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingParameterCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BranchEnumeration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.BranchLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.SourceExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingParameterCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BranchEnumeration
 
 /-! # Extended Labels -/
 

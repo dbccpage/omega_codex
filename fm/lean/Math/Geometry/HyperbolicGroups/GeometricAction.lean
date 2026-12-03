@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.CATZeroFurther
+import Geometry.HyperbolicGroups.CATZeroFurther
 
 namespace OAI
 

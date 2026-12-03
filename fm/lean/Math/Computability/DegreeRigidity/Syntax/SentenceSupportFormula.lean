@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SentenceSupportCertificate
-import computability.degree_rigidity.syntax.SentenceFamilyFormula
+import Computability.DegreeRigidity.Syntax.SentenceSupportCertificate
+import Computability.DegreeRigidity.Syntax.SentenceFamilyFormula
 
 namespace OAI
 

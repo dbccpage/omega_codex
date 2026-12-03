@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.ChamberPositionProducer
+import Geometry.CubicTorus.Reflection.ChamberPositionProducer
 
 namespace OAI
 

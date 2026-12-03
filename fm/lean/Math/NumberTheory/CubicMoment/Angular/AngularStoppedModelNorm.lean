@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.decomposition.StoppedModelNorm
-import number_theory.cubic_moment.decomposition.StoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedModelNorm
+import NumberTheory.CubicMoment.Decomposition.StoppedCharacterRows
 
 namespace OAI
 

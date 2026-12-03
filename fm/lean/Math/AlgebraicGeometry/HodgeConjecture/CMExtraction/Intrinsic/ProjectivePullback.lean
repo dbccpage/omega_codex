@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Base
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Base
 
 /-! # Projective Pullback -/
 

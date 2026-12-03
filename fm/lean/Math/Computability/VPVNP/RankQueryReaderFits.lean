@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryUniformResources
-import computability.vpvnp.MacaulayTargetBudgets
-import computability.vpvnp.RankCoordinateSliceTargets
+import Computability.VPVNP.RankQueryUniformResources
+import Computability.VPVNP.MacaulayTargetBudgets
+import Computability.VPVNP.RankCoordinateSliceTargets
 
 /-! # Numerical premises of the canonical slice-coordinate reader -/
 

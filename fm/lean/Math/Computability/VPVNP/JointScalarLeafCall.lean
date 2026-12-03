@@ -1,4 +1,4 @@
-import computability.vpvnp.JointScalarLeafPrepare
+import Computability.VPVNP.JointScalarLeafPrepare
 
 /-! # Composing the two count calls and the signed field conversion -/
 

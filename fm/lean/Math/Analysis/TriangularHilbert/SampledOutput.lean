@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.BoundedBox
+import Analysis.TriangularHilbert.BoundedBox
 
 namespace OAI
 

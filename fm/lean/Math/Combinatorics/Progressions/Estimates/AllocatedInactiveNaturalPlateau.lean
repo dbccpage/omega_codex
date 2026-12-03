@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.ForecastInactiveFixedSpectrum
+import Combinatorics.Progressions.Fourier.ForecastInactiveFixedSpectrum
 
 namespace OAI
 

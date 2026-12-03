@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.ModularHalfExponentExceptions
-import combinatorics.progressions.estimates.ModularUnitGCD
-import combinatorics.progressions.lattices.ModularAffineSpatialGCD
-import combinatorics.progressions.linear.AllocatedModularRankBadProduct
-import combinatorics.progressions.linear.AllocatedModularRankFullProductLaw
+import Combinatorics.Progressions.Estimates.ModularHalfExponentExceptions
+import Combinatorics.Progressions.Estimates.ModularUnitGCD
+import Combinatorics.Progressions.Lattices.ModularAffineSpatialGCD
+import Combinatorics.Progressions.Linear.AllocatedModularRankBadProduct
+import Combinatorics.Progressions.Linear.AllocatedModularRankFullProductLaw
 
 namespace OAI
 

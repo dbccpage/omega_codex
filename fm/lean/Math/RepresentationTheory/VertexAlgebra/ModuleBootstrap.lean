@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleGeneratorMajorant
-import representation_theory.vertex_algebra.ModuleBlockSquareBound
+import RepresentationTheory.VertexAlgebra.ModuleGeneratorMajorant
+import RepresentationTheory.VertexAlgebra.ModuleBlockSquareBound
 
 namespace OAI
 

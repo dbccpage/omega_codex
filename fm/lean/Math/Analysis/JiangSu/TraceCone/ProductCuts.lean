@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.AbsoluteComparison
-import analysis.jiang_su.trace_cone.RankCyclic
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.AbsoluteComparison
+import Analysis.JiangSu.TraceCone.RankCyclic
 
 namespace OAI
 

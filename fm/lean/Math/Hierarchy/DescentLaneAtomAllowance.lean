@@ -1,4 +1,4 @@
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # Absorbing all actual p-lane router births in one chronological slot allowance -/

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.SupportedOperator
+import Analysis.HodgeTheory.Decomposition.SupportedOperator
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 
 /-! # Cutoff Commutator -/

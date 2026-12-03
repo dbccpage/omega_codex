@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.UnaryTelescope
+import Analysis.LipschitzHilbert.Trees.UnaryTelescope
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Algebra.BigOperators.Module
 

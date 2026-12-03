@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMomentSourceHost
-import algorithms.subexponential_sat.SubexpOuterJobs
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMomentSourceHost
+import Algorithms.SubexponentialSAT.SubexpOuterJobs
 
 namespace OAI.Algorithms
 

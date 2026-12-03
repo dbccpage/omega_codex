@@ -1,4 +1,4 @@
-import probability.classical_on.LatticeRadius
+import Probability.ClassicalON.LatticeRadius
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.DomainPhysicalOccupation
-import analysis.circle_domains.selection.TaggedPhysicalRestriction
-import analysis.circle_domains.modulus.IntervalChartCost
+import Analysis.CircleDomains.Probability.DomainPhysicalOccupation
+import Analysis.CircleDomains.Selection.TaggedPhysicalRestriction
+import Analysis.CircleDomains.Modulus.IntervalChartCost
 
 namespace OAI
 

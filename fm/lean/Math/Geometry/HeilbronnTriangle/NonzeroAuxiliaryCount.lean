@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.NonzeroWeightedCount
-import geometry.heilbronn_triangle.SmallDeterminantWeight
-import geometry.heilbronn_triangle.PrimePowerData
-import geometry.heilbronn_triangle.AuxiliarySamplingLaw
+import Geometry.HeilbronnTriangle.NonzeroWeightedCount
+import Geometry.HeilbronnTriangle.SmallDeterminantWeight
+import Geometry.HeilbronnTriangle.PrimePowerData
+import Geometry.HeilbronnTriangle.AuxiliarySamplingLaw
 
 namespace OAI
 

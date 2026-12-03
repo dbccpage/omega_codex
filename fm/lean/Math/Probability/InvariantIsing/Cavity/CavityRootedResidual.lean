@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityQuadraticOneReplica
+import Probability.InvariantIsing.Cavity.CavityQuadraticOneReplica
 
 namespace OAI
 

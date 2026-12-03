@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AtomicFactorMain
-import analysis.commutator.FiniteFactorTrace
-import analysis.commutator.NonfiniteFactor
-import analysis.commutator.TracedSeparableFactorMain
+import Analysis.Commutator.AtomicFactorMain
+import Analysis.Commutator.FiniteFactorTrace
+import Analysis.Commutator.NonfiniteFactor
+import Analysis.Commutator.TracedSeparableFactorMain
 
 namespace OAI
 

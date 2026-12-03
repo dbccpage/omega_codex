@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.StrongReturns
-import number_theory.duke_prime_degree.dynamics.CentralizerFlow
+import NumberTheory.DukePrimeDegree.Dynamics.StrongReturns
+import NumberTheory.DukePrimeDegree.Dynamics.CentralizerFlow
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.cotype.UniformL1
+import Analysis.Cotype.UniformL1
 import Mathlib.Analysis.Normed.Module.HahnBanach
 
 namespace OAI

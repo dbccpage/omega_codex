@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.blowup.DisjointCenter
-import algebraic_geometry.resolution.blowups.blowup.BlowupLift
-import algebraic_geometry.resolution.blowups.global_blowup.Nonzero
-import algebraic_geometry.resolution.blowups.locally.PrincipalRegular
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Blowup.DisjointCenter
+import AlgebraicGeometry.Resolution.Blowups.Blowup.BlowupLift
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Nonzero
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalRegular
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
 
 /-! # Local -/
 

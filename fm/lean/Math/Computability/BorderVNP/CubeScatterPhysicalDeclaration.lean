@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterRawArenaDelivery
-import computability.border_vnp.CubeTeamOwnedScannerWords
-import computability.border_vnp.CubeScatterRawPayload
+import Computability.BorderVNP.CubeScatterRawArenaDelivery
+import Computability.BorderVNP.CubeTeamOwnedScannerWords
+import Computability.BorderVNP.CubeScatterRawPayload
 
 /-! # Actual native team histories give the distributed declaration checker -/
 

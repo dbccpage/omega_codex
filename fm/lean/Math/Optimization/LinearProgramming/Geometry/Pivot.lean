@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.PivotQueries
-import optimization.linear_programming.geometry.PivotRounding
-import optimization.linear_programming.geometry.Circuits
-import optimization.linear_programming.elimination.Basic
+import Optimization.LinearProgramming.Geometry.PivotQueries
+import Optimization.LinearProgramming.Geometry.PivotRounding
+import Optimization.LinearProgramming.Geometry.Circuits
+import Optimization.LinearProgramming.Elimination.Basic
 import Mathlib.Data.List.MinMax
 import Init.Data.Vector.OfFn
 

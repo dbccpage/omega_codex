@@ -1,4 +1,4 @@
-import computability.fourier_transform.RecursiveBatches
+import Computability.FourierTransform.RecursiveBatches
 
 namespace OAI
 namespace PowerSaving.RAM

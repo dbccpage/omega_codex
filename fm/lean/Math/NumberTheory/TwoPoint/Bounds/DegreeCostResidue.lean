@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.DegreeCostComparison
-import number_theory.two_point.bounds.PaddingResidueEvent
-import number_theory.two_point.bounds.PrimePaddingDeletion
+import NumberTheory.TwoPoint.Bounds.DegreeCostComparison
+import NumberTheory.TwoPoint.Bounds.PaddingResidueEvent
+import NumberTheory.TwoPoint.Bounds.PrimePaddingDeletion
 
 namespace OAI
 

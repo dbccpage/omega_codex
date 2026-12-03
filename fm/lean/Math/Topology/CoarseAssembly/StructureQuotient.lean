@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RoeIdealizer
+import Topology.CoarseAssembly.RoeIdealizer
 import Mathlib.RingTheory.TwoSidedIdeal.Basic
 
 namespace OAI

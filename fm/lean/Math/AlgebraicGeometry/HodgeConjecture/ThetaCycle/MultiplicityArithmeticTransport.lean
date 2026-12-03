@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicTensorComplexCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicReference
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicTensorComplexCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicReference
 
 /-! # Multiplicity Arithmetic Transport -/
 

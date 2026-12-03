@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicMixedChartPair
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricCoefficientDivergence
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartTestDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicMixedChartPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricCoefficientDivergence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartTestDifferential
 
 /-! # Holomorphic Test Differential -/
 

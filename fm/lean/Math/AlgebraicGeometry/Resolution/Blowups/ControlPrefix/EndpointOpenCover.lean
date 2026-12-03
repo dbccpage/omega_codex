@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonOpen
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonOpen
 
 /-! # Endpoint Open Cover -/
 

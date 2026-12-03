@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SeparatedPacketForm
+import Analysis.LipschitzHilbert.Packets.SeparatedPacketForm
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

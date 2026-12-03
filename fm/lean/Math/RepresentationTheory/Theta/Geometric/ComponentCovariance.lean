@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.active.BranchSum
-import representation_theory.theta.geometric.IntrinsicSum
-import representation_theory.theta.geometric.period.ChartFaithfulness
-import representation_theory.theta.geometric.period.AlgebraicFaithfulness
+import RepresentationTheory.Theta.Geometric.Active.BranchSum
+import RepresentationTheory.Theta.Geometric.IntrinsicSum
+import RepresentationTheory.Theta.Geometric.Period.ChartFaithfulness
+import RepresentationTheory.Theta.Geometric.Period.AlgebraicFaithfulness
 
 /-! # Component Covariance -/
 

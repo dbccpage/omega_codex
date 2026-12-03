@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.L2
-import analysis.coulomb_ionization.fermionic.Pauli
-import analysis.coulomb_ionization.form_domain.L2
+import Analysis.CoulombIonization.Variational.L2
+import Analysis.CoulombIonization.Fermionic.Pauli
+import Analysis.CoulombIonization.FormDomain.L2
 
 namespace OAI
 

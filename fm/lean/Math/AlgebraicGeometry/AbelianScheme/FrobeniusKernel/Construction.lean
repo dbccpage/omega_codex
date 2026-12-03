@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryOperators
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedFrobenius
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDuality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryOperators
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedFrobenius
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDuality
 
 /-! # Construction -/
 

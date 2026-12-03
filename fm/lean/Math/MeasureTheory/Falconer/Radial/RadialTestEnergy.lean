@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialFatou
+import MeasureTheory.Falconer.Radial.RadialFatou
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

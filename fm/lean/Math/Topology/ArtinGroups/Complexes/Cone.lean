@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.HomotopyConeMap
+import Topology.ArtinGroups.Complexes.HomotopyConeMap
 
 namespace OAI
 

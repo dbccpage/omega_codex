@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternSquareError
-import number_theory.ostmann.arithmetic.MovingPatternActualLines
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSquareError
+import NumberTheory.Ostmann.Arithmetic.MovingPatternActualLines
 
 namespace OAI
 

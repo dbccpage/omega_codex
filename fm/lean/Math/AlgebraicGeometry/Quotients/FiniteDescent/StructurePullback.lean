@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 
 /-! # Structure Pullback -/
 

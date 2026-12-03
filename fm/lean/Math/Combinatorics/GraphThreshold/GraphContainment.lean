@@ -1,5 +1,5 @@
-import combinatorics.graph_threshold.GraphEncoding
-import combinatorics.graph_threshold.EmbeddingExtension
+import Combinatorics.GraphThreshold.GraphEncoding
+import Combinatorics.GraphThreshold.EmbeddingExtension
 
 namespace OAI
 

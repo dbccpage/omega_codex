@@ -1,9 +1,9 @@
 import Mathlib
-import computability.finite_compiler.Control
-import computability.finite_compiler.Normalization
-import computability.finite_compiler.Simulator
-import computability.finite_compiler.Transition
-import group_theory.finite_type.TwistedBrin
+import Computability.FiniteCompiler.Control
+import Computability.FiniteCompiler.Normalization
+import Computability.FiniteCompiler.Simulator
+import Computability.FiniteCompiler.Transition
+import GroupTheory.FiniteType.TwistedBrin
 
 namespace OAI
 

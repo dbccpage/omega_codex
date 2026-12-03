@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.RegularAmbientManifold
-import algebraic_geometry.complex_multiplication.reference.FlatteningDifferentiable
+import AlgebraicGeometry.ComplexMultiplication.Reference.RegularAmbientManifold
+import AlgebraicGeometry.ComplexMultiplication.Reference.FlatteningDifferentiable
 
 /-! # Regular Flattening Chart -/
 

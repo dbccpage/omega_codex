@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchySegmentTrace
-import probability.sk_barriers.hierarchy.BlockMassValue
+import Probability.SKBarriers.Hierarchy.HierarchySegmentTrace
+import Probability.SKBarriers.Hierarchy.BlockMassValue
 
 namespace OAI
 

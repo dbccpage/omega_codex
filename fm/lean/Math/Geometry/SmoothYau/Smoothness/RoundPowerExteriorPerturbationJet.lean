@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.AnnularRelativeMargin
-import geometry.smooth_yau.limits.CompactExteriorBackgroundDomination
+import Geometry.SmoothYau.Geometry.AnnularRelativeMargin
+import Geometry.SmoothYau.Limits.CompactExteriorBackgroundDomination
 
 namespace OAI
 

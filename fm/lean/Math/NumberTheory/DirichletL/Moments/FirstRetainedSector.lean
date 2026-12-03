@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstCommonFourierTransport
-import number_theory.dirichlet_l.moments.FirstSectorTransform
-import number_theory.dirichlet_l.moments.SecondSectorColumns
+import NumberTheory.DirichletL.Moments.FirstCommonFourierTransport
+import NumberTheory.DirichletL.Moments.FirstSectorTransform
+import NumberTheory.DirichletL.Moments.SecondSectorColumns
 
 namespace OAI
 

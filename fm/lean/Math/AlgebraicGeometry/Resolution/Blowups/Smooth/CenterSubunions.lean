@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.ComponentBoundaryAtlas
-import algebraic_geometry.resolution.blowups.smooth.ComaximalFactor
-import algebraic_geometry.resolution.blowups.integral.IdealSheafProducts
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ComponentBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ComaximalFactor
+import AlgebraicGeometry.Resolution.Blowups.Integral.IdealSheafProducts
 
 /-! # Center Subunions -/
 

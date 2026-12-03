@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapCallRun
+import Computability.VPVNP.PairSimulationMapCallRun
 
 /-!
 # Complete motif call table including initialization

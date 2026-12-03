@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.NormalBandAllocation
-import number_theory.totient_asymptotic.BandStates
-import number_theory.totient_asymptotic.LargestPrimeCofactor
+import NumberTheory.TotientAsymptotic.NormalBandAllocation
+import NumberTheory.TotientAsymptotic.BandStates
+import NumberTheory.TotientAsymptotic.LargestPrimeCofactor
 
 namespace OAI
 

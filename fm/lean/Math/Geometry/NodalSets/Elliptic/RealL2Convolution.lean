@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
-import geometry.nodal_sets.elliptic.RealL2PairingRepresentatives
-import geometry.nodal_sets.elliptic.RealL2SmoothTesting
-import geometry.nodal_sets.elliptic.RealL2TranslationContinuity
-import geometry.nodal_sets.elliptic.RealWeakConvolution
+import Geometry.NodalSets.Elliptic.RealL2PairingRepresentatives
+import Geometry.NodalSets.Elliptic.RealL2SmoothTesting
+import Geometry.NodalSets.Elliptic.RealL2TranslationContinuity
+import Geometry.NodalSets.Elliptic.RealWeakConvolution
 
 namespace OAI
 

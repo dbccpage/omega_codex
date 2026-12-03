@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.FieldMean
+import Analysis.Conductivity.Variational.FieldMean
 
 namespace OAI
 

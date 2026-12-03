@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.DimensionOne
+import CategoryTheory.Thomason.DimensionOne
 
 namespace OAI
 

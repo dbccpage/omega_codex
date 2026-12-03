@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.CovectorWedge
+import AlgebraicTopology.Kunneth.CovectorWedge
 import Mathlib.GroupTheory.Perm.Fin
 import Mathlib.GroupTheory.Perm.Sign
 import Mathlib.Analysis.Calculus.DifferentialForm.Basic

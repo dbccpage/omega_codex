@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicOperandCarrier
-import hierarchy.DescentMeasuredOperandKey
-import hierarchy.DescentPreparedRotorInputs
+import Hierarchy.DescentPublicOperandCarrier
+import Hierarchy.DescentMeasuredOperandKey
+import Hierarchy.DescentPreparedRotorInputs
 
 namespace OAI
 /-! # Original chronological order of the public rotor operands in a measured matrix row -/

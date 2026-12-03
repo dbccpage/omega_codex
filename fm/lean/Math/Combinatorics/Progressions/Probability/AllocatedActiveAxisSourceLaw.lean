@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedFrozenTupleGrouping
+import Combinatorics.Progressions.Estimates.AllocatedFrozenTupleGrouping
 
 namespace OAI
 

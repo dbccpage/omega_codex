@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.HermitianCoercivity
-import geometry.prescribed_ricci.HermitianTensorEnergy
-import geometry.prescribed_ricci.MatrixCompactBounds
+import Geometry.PrescribedRicci.HermitianCoercivity
+import Geometry.PrescribedRicci.HermitianTensorEnergy
+import Geometry.PrescribedRicci.MatrixCompactBounds
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.egyptian_fractions.FiveProducts
-import number_theory.egyptian_fractions.RationalDivisorLift
-import number_theory.egyptian_fractions.RationalDivisorSupplyAlgebra
-import number_theory.egyptian_fractions.CollisionCounting
-import number_theory.egyptian_fractions.PrimeTripleExclusion
-import number_theory.egyptian_fractions.SupplyAsymptotics
+import NumberTheory.EgyptianFractions.FiveProducts
+import NumberTheory.EgyptianFractions.RationalDivisorLift
+import NumberTheory.EgyptianFractions.RationalDivisorSupplyAlgebra
+import NumberTheory.EgyptianFractions.CollisionCounting
+import NumberTheory.EgyptianFractions.PrimeTripleExclusion
+import NumberTheory.EgyptianFractions.SupplyAsymptotics
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.EarlyAllocatedAffineL1Scales
+import Combinatorics.Progressions.Lattices.EarlyAllocatedAffineL1Scales
 
 namespace OAI
 

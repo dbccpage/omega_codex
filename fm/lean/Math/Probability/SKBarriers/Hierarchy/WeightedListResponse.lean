@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarResponseBounds
-import probability.sk_barriers.scalar.ScalarWeightedVector
-import probability.sk_barriers.replicas.TripleRetainedStats
+import Probability.SKBarriers.Scalar.ScalarResponseBounds
+import Probability.SKBarriers.Scalar.ScalarWeightedVector
+import Probability.SKBarriers.Replicas.TripleRetainedStats
 
 namespace OAI
 

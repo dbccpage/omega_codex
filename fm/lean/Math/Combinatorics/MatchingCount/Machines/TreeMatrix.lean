@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.TreeWeightsCorrect
+import Combinatorics.MatchingCount.Algorithm.TreeWeightsCorrect
 
 namespace OAI
 

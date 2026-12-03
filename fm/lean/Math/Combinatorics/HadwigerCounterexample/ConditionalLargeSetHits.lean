@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SimultaneousProjection
+import Combinatorics.HadwigerCounterexample.SimultaneousProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPopulationPage
-import hierarchy.DescentPackedActorRaster
+import Hierarchy.DescentTerminalPopulationPage
+import Hierarchy.DescentPackedActorRaster
 
 namespace OAI
 /-! # Transpose and concatenate the previous actor mask into the terminal occupied channels -/

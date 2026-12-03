@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.doubling_hilbert.SparseCoordinates
-import geometry.doubling_hilbert.CoordinateSupport
-import geometry.doubling_hilbert.Auerbach
-import geometry.doubling_hilbert.CoordinateMap
-import geometry.doubling_hilbert.Main
+import Geometry.DoublingHilbert.SparseCoordinates
+import Geometry.DoublingHilbert.CoordinateSupport
+import Geometry.DoublingHilbert.Auerbach
+import Geometry.DoublingHilbert.CoordinateMap
+import Geometry.DoublingHilbert.Main
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMAdviceLocal
-import hierarchy.ProtocolRAMCalendarChargePages
-import hierarchy.ProtocolRAMCalendarEconomicHeader
+import Hierarchy.ProtocolRAMAdviceLocal
+import Hierarchy.ProtocolRAMCalendarChargePages
+import Hierarchy.ProtocolRAMCalendarEconomicHeader
 
 namespace OAI
 /-! # The public economic tables have no cross-address dependencies on the private input -/

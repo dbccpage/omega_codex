@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CoefficientSubgroupTangentBound
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Subgroup
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Multiplicative
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockLieEquiv
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafRetracts
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CoefficientSubgroupTangentBound
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Subgroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Multiplicative
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockLieEquiv
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafRetracts
 
 /-! # Split Block Lie Bound -/
 

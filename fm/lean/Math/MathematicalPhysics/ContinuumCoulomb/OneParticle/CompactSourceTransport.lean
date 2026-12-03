@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactCoulombJets
-import mathematical_physics.continuum_coulomb.one_particle.CoulombSourceCubature
-import mathematical_physics.continuum_coulomb.nuclei.TransportedCoulombDerivative
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactCoulombJets
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombSourceCubature
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedCoulombDerivative
 
 namespace OAI
 

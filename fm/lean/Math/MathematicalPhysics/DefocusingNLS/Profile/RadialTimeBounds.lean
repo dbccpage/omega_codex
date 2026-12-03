@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialEulerBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialEulerBounds
 
 namespace OAI
 

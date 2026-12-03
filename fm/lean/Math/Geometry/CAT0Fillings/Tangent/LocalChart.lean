@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.tangent.Coordinates
-import geometry.cat0_fillings.tangent.Kernel
+import Geometry.CAT0Fillings.Tangent.Coordinates
+import Geometry.CAT0Fillings.Tangent.Kernel
 
 namespace OAI
 

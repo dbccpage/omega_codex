@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroTensorPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroTensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassMonoid
 
 /-! # Classes -/
 

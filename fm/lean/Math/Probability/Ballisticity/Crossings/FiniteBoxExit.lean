@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.DirectBridge
-import probability.ballisticity.estimates.VisitTrials
+import Probability.Ballisticity.Estimates.DirectBridge
+import Probability.Ballisticity.Estimates.VisitTrials
 
 namespace OAI
 

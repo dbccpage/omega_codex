@@ -1,11 +1,11 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryPrime
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeModel
-import algebraic_geometry.hodge_conjecture.cm_extraction.OppositeChoiceCompatibility
-import representation_theory.hecke.IntrinsicParameters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPoints
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryModel
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrimeBounds
-import algebraic_geometry.hodge_conjecture.cm_extraction.FixedClosureOrdinaryDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryPrime
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OppositeChoiceCompatibility
+import RepresentationTheory.Hecke.IntrinsicParameters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPoints
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrimeBounds
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FixedClosureOrdinaryDensity
 
 /-! # Ordinary Setup -/
 

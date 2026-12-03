@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Parallel
+import Computability.IntegerMultiplication.Net.Parallel
 
 namespace OAI
 namespace Computability

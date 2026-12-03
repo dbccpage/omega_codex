@@ -1,4 +1,4 @@
-import combinatorics.square_difference.CircleDistance
+import Combinatorics.SquareDifference.CircleDistance
 
 namespace OAI
 

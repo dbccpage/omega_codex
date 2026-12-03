@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Neighborhood
+import Analysis.Fourier.Restriction.Neighborhood
 import Mathlib.MeasureTheory.Group.LIntegral
 
 open OAI.Analysis.Fourier.Wave

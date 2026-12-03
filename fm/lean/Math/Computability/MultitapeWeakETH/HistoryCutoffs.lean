@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.HistoryVisitBounds
+import Computability.MultitapeWeakETH.HistoryVisitBounds
 
 /-! # Clock and storage constants for the witness walk at the sparse volume -/
 

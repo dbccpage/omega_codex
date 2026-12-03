@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.ProbeMargins
-import set_theory.partition_consistency.algebra.MergerCones
+import SetTheory.PartitionConsistency.Algebra.ProbeMargins
+import SetTheory.PartitionConsistency.Algebra.MergerCones
 
 namespace OAI
 

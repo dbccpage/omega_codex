@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.probability.FiniteHistoryPairLaw
-import number_theory.jacobsthal.probability.SourceThresholdCoupling
-import number_theory.jacobsthal.probability.SuccessfulMarkedCoordinates
+import NumberTheory.Jacobsthal.Probability.FiniteHistoryPairLaw
+import NumberTheory.Jacobsthal.Probability.SourceThresholdCoupling
+import NumberTheory.Jacobsthal.Probability.SuccessfulMarkedCoordinates
 
 namespace OAI
 

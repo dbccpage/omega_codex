@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankSortedCell
-import computability.border_vnp.PackedBankRoundSites
-import computability.border_vnp.PackedHistoryPrivateSites
-import computability.border_vnp.ShortenPublicParallelNames
+import Computability.BorderVNP.PackedBankSortedCell
+import Computability.BorderVNP.PackedBankRoundSites
+import Computability.BorderVNP.PackedHistoryPrivateSites
+import Computability.BorderVNP.ShortenPublicParallelNames
 
 /-! # Public physical slot of each stored private factor
 

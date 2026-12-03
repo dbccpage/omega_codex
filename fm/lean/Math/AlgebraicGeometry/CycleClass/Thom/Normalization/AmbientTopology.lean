@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.AmbientMap
-import algebraic_geometry.cycle_class.thom.SmoothNormalizationDivisor
+import AlgebraicGeometry.CycleClass.Thom.Normalization.AmbientMap
+import AlgebraicGeometry.CycleClass.Thom.SmoothNormalizationDivisor
 
 /-! # Ambient Topology -/
 

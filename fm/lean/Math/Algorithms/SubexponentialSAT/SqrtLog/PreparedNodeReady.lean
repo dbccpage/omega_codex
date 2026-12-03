@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PreparedNodeReadyClean
-import algorithms.subexponential_sat.sqrt_log.PreparedNodeReadyNumeric
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeAddressedQuery
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PreparedNodeReadyClean
+import Algorithms.SubexponentialSAT.SqrtLog.PreparedNodeReadyNumeric
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeAddressedQuery
 
 namespace OAI.Algorithms
 

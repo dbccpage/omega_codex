@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.DistinctMomentBound
+import NumberTheory.Ostmann.QuadraticCenter.DistinctMomentBound
 
 namespace OAI
 

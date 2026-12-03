@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.RibbonLocal
+import Combinatorics.StripMass.RibbonLocal
 
 namespace OAI
 

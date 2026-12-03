@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionNormDecomposition
+import Analysis.KadisonKastler.ProjectionNormDecomposition
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 

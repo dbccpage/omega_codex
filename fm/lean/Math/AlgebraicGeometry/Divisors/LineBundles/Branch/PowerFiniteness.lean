@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.branch.LocalFiniteness
-import algebraic_geometry.divisors.line_bundles.branch.PowerExact
-import algebraic_geometry.divisors.line_bundles.NilpotentPeriodic
+import AlgebraicGeometry.Divisors.LineBundles.Branch.LocalFiniteness
+import AlgebraicGeometry.Divisors.LineBundles.Branch.PowerExact
+import AlgebraicGeometry.Divisors.LineBundles.NilpotentPeriodic
 
 /-! # Power Finiteness -/
 

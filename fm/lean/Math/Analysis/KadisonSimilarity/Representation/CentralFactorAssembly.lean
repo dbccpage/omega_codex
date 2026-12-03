@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FiniteFactorFreeness
-import analysis.kadison_similarity.ConditionalMain
+import Analysis.KadisonSimilarity.FreeProduct.FiniteFactorFreeness
+import Analysis.KadisonSimilarity.ConditionalMain
 
 namespace OAI
 

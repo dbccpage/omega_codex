@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.RootMeshIntegral
+import NumberTheory.Ostmann.Arithmetic.RootMeshIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CountableAdditivity
+import Topology.CoarseAssembly.CountableAdditivity
 import Mathlib.Topology.Homotopy.Basic
 import Mathlib.Analysis.Convex.Basic
 

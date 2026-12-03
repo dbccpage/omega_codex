@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismOrdinaryCech
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameSource
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.RefinedCoefficient
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismOrdinaryCech
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameSource
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.RefinedCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientNaturality
 
 /-! # Morphism Coefficient Cech -/
 

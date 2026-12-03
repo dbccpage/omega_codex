@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedOracleConfigProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleConfigProgram
 
 namespace OAI
 

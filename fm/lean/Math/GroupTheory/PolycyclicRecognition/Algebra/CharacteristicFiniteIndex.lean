@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolycyclicFiniteGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicFiniteGeneration
 
 namespace OAI
 

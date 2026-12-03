@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.BitSampling
+import Combinatorics.UniformKServer.BitSampling
 
 namespace OAI
 

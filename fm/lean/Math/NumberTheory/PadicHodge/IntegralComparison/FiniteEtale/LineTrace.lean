@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceDuality
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceDuality
 import Mathlib.LinearAlgebra.Contraction
 
 /-! # Line Trace -/

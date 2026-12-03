@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrameEnergyError
-import geometry.rcd.coordinates.FrameResidualEnergy
+import Geometry.RCD.Coordinates.FrameEnergyError
+import Geometry.RCD.Coordinates.FrameResidualEnergy
 
 namespace OAI
 

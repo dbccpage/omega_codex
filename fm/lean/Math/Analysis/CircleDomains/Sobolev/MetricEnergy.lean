@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ComponentControl
+import Analysis.CircleDomains.Topology.ComponentControl
 
 namespace OAI
 

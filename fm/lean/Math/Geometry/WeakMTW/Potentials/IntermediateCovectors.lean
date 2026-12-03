@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.GradientCoordinates
-import geometry.weak_mtw.potentials.IntermediateUniformRegularity
+import Geometry.WeakMTW.Potentials.GradientCoordinates
+import Geometry.WeakMTW.Potentials.IntermediateUniformRegularity
 
 namespace OAI
 

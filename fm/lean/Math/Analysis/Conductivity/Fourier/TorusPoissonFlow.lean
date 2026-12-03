@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.L2SpectralMultiplier
-import analysis.conductivity.geometry.TorusExponential
+import Analysis.Conductivity.Sobolev.L2SpectralMultiplier
+import Analysis.Conductivity.Geometry.TorusExponential
 
 namespace OAI
 

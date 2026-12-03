@@ -1,12 +1,12 @@
-import analysis.brenier.CanonicalPaths
-import analysis.brenier.ClosedPaths
-import analysis.brenier.Coordinates
-import analysis.brenier.MapTransport
-import analysis.brenier.MovingBoundary
-import analysis.brenier.PlaneEnvelopes
-import analysis.brenier.SharpSlices
-import analysis.brenier.Sharpness
-import analysis.brenier.SliceInterpolation
+import Analysis.Brenier.CanonicalPaths
+import Analysis.Brenier.ClosedPaths
+import Analysis.Brenier.Coordinates
+import Analysis.Brenier.MapTransport
+import Analysis.Brenier.MovingBoundary
+import Analysis.Brenier.PlaneEnvelopes
+import Analysis.Brenier.SharpSlices
+import Analysis.Brenier.Sharpness
+import Analysis.Brenier.SliceInterpolation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompressedSubplanNode
+import Geometry.RCD.Transport.CompressedSubplanNode
 
 namespace OAI
 

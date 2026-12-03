@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryVectorBookRead
-import hierarchy.DescentDatedOperandHeaderPair
+import Hierarchy.DescentOrdinaryVectorBookRead
+import Hierarchy.DescentDatedOperandHeaderPair
 
 namespace OAI
 /-! The four old-node columns of an operand are the authenticated outputs of the same W gather. -/

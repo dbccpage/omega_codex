@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Integral.Layercake
-import number_theory.jacobsthal.estimates.InverseWeightGrowth
+import NumberTheory.Jacobsthal.Estimates.InverseWeightGrowth
 
 namespace OAI
 

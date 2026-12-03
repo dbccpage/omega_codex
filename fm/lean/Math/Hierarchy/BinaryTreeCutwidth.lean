@@ -1,5 +1,5 @@
-import hierarchy.BinaryTreeCrossing
-import hierarchy.BinaryTree
+import Hierarchy.BinaryTreeCrossing
+import Hierarchy.BinaryTree
 import Mathlib.Data.Nat.Log
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ComponentHalfDistance
-import geometry.rcd.coordinates.NormalizedSubplanNodes
+import Geometry.RCD.Metric.ComponentHalfDistance
+import Geometry.RCD.Coordinates.NormalizedSubplanNodes
 
 namespace OAI
 

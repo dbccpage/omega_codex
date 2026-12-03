@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.GermComposition
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicGerms
+import AlgebraicGeometry.Comparison.Betti.GermComposition
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicGerms
 
 /-! # Germ Maps -/
 

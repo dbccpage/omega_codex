@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageSelect
-import computability.near_square_root.InterchangeROMStageTableGenerate
+import Computability.NearSquareRoot.InterchangeROMStageSelect
+import Computability.NearSquareRoot.InterchangeROMStageTableGenerate
 
 /-! # A selected template's five physical vector gates -/
 

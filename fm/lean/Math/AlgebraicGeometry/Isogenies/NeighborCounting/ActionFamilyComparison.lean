@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
 
 /-! # Action Family Comparison -/
 

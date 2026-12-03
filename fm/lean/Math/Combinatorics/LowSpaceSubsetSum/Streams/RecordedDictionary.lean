@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.DictionaryPrefixes
-import combinatorics.low_space_subset_sum.streams.DictionaryProvenance
-import combinatorics.low_space_subset_sum.search.StoppedStreamJoin
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryPrefixes
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryProvenance
+import Combinatorics.LowSpaceSubsetSum.Search.StoppedStreamJoin
 
 namespace OAI
 

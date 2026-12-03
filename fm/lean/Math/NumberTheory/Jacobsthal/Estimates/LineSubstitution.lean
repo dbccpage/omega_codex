@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.PolynomialValueBound
+import NumberTheory.Jacobsthal.Harmonic.PolynomialValueBound
 
 namespace OAI
 

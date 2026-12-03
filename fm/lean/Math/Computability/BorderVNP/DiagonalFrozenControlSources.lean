@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenProfile
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenProfile
 
 /-! # Reading the physical control and sort operands appended to the frozen terminal -/
 

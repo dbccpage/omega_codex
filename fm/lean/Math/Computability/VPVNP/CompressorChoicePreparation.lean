@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorChoiceRoot
-import computability.vpvnp.CompressorChoiceRAM
+import Computability.VPVNP.CompressorChoiceRoot
+import Computability.VPVNP.CompressorChoiceRAM
 
 /-!
 # Reading actual demand widths and preparing a compressor term

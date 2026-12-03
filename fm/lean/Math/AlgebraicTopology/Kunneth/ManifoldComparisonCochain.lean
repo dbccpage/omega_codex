@@ -1,6 +1,6 @@
-import algebraic_topology.kunneth.SimplexComparisonHomotopy
-import algebraic_topology.kunneth.ManifoldCupRestriction
-import algebraic_topology.de_rham.comparison.SmoothSimplexClass
+import AlgebraicTopology.Kunneth.SimplexComparisonHomotopy
+import AlgebraicTopology.Kunneth.ManifoldCupRestriction
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexClass
 
 /-! # Manifold Comparison Cochain -/
 

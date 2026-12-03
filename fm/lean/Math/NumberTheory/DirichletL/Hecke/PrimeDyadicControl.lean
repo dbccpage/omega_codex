@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DyadicControl
-import number_theory.dirichlet_l.hecke.DeletionDerivative
+import NumberTheory.DirichletL.Hecke.DyadicControl
+import NumberTheory.DirichletL.Hecke.DeletionDerivative
 
 namespace OAI
 

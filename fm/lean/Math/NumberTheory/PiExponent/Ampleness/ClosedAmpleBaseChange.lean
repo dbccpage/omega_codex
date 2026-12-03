@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
 
 namespace OAI
 

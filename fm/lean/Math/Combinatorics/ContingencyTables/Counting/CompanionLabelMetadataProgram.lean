@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.PairedFactorialProgram
-import combinatorics.contingency_tables.counting.CompanionComputedProposal
-import combinatorics.contingency_tables.transport.DirectedBFSCode
+import Combinatorics.ContingencyTables.Machines.PairedFactorialProgram
+import Combinatorics.ContingencyTables.Counting.CompanionComputedProposal
+import Combinatorics.ContingencyTables.Transport.DirectedBFSCode
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Lower
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.ThetaGraph
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Poisson
-import representation_theory.weil.local.GenerationSymplectic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Lower
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.ThetaGraph
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Poisson
+import RepresentationTheory.Weil.Local.GenerationSymplectic
 
 /-! # Split -/
 

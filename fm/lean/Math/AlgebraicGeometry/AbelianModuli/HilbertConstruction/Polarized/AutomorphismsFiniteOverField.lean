@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.AutomorphismsFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.IsomorphismPullbackFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.AutomorphismsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.IsomorphismPullbackFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Automorphisms Finite Over Field -/

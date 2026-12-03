@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedTensorNative
+import Algebra.AuslanderReiten.Tensor.BalancedTensorNative
 
 namespace OAI
 

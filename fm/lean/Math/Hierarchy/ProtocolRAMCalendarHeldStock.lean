@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarHeld
-import hierarchy.ProtocolRAMCalendarFeedPurchase
-import hierarchy.ProtocolRAMCalendarFeedStock
+import Hierarchy.ProtocolRAMCalendarHeld
+import Hierarchy.ProtocolRAMCalendarFeedPurchase
+import Hierarchy.ProtocolRAMCalendarFeedStock
 
 namespace OAI
 /-! # Conservation of native stock and the undelivered part of a scheduled reserve -/

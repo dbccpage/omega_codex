@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.RowEncode
+import Combinatorics.KMedianRecovery.Encoding.RowEncode
 
 namespace OAI
 

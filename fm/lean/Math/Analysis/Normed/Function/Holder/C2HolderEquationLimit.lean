@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.C2HolderQuaternion
-import analysis.normed.function.holder.C2HolderCompactLimit
-import analysis.pde.dirichlet.EquationLimit
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
+import Analysis.Normed.Function.Holder.C2HolderCompactLimit
+import Analysis.PDE.Dirichlet.EquationLimit
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction Matrix.Norms.Elementwise ComplexOrder

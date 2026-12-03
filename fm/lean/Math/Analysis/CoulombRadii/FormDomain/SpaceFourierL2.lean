@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.PacketFrame
-import analysis.coulomb_radii.field_analysis.FrameImageDensity
-import analysis.coulomb_radii.packets.ComplexWindow
+import Analysis.CoulombRadii.ThomasFermi.PacketFrame
+import Analysis.CoulombRadii.FieldAnalysis.FrameImageDensity
+import Analysis.CoulombRadii.Packets.ComplexWindow
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.sle.gauge.SerpentineActualGuide
-import probability.sle.gauge.SerpentineMarkedReflection
-import probability.sle.gauge.ExperimentClearance
-import probability.sle.geometry.MarkedSurvivingBall
+import Probability.SLE.Gauge.SerpentineActualGuide
+import Probability.SLE.Gauge.SerpentineMarkedReflection
+import Probability.SLE.Gauge.ExperimentClearance
+import Probability.SLE.Geometry.MarkedSurvivingBall
 
 namespace OAI
 

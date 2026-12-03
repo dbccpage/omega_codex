@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedGoodRouter
-import hierarchy.DescentOrderedExceptionalRouter
-import hierarchy.DescentMixedRouter
+import Hierarchy.DescentOrderedGoodRouter
+import Hierarchy.DescentOrderedExceptionalRouter
+import Hierarchy.DescentMixedRouter
 
 namespace OAI
 /-! # One installed bank of chronologically addressed rotor and fallback tables -/

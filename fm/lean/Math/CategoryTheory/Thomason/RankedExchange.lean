@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.TopSequences
+import CategoryTheory.Thomason.TopSequences
 
 namespace OAI
 

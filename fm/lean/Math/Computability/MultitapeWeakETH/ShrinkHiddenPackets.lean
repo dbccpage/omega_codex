@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkHiddenScan
-import computability.vpvnp.PairShrinkHiddenTypedDecode
+import Computability.MultitapeWeakETH.ShrinkHiddenScan
+import Computability.VPVNP.PairShrinkHiddenTypedDecode
 
 /-! # Recovering the typed absorbed edges from their private bit prefix -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningCutCode
-import optimization.linear_programming.price_game.LearningPathMachine
+import Optimization.LinearProgramming.PriceGame.LearningCutCode
+import Optimization.LinearProgramming.PriceGame.LearningPathMachine
 
 /-! Compile a tightened observation into literal binary-stack programs. Index tests, integer
 minimum, and floor/ceiling of a rational input all execute on their serialized operands. -/

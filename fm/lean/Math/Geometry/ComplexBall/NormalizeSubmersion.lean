@@ -1,4 +1,4 @@
-import geometry.complex_ball.ArithmeticQuotientBoostBall
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
 
 /-! # Normalize Submersion -/
 

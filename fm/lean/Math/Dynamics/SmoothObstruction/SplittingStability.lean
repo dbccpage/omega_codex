@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.GreenOperator
-import dynamics.smooth_obstruction.ExteriorPowers
+import Dynamics.SmoothObstruction.GreenOperator
+import Dynamics.SmoothObstruction.ExteriorPowers
 
 namespace OAI
 

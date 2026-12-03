@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicForms
-import algebraic_geometry.hodge_conjecture.cm_variety.Torus
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.RationalAlgebraic
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicForms
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Torus
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.RationalAlgebraic
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 /-! # Algebraic Pure Primitive -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.gauss_sum.SquarePhaseFactorization
-import number_theory.dirichlet_l.gauss_sum.MixedConversion
+import NumberTheory.DirichletL.GaussSum.SquarePhaseFactorization
+import NumberTheory.DirichletL.GaussSum.MixedConversion
 
 namespace OAI
 

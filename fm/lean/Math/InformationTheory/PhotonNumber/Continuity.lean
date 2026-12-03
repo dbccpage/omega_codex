@@ -1,4 +1,4 @@
-import information_theory.photon_number.BeamTrace
+import InformationTheory.PhotonNumber.BeamTrace
 
 namespace OAI
 

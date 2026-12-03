@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.IntegerSampling
-import geometry.heilbronn_triangle.MixtureLifting
+import Geometry.HeilbronnTriangle.IntegerSampling
+import Geometry.HeilbronnTriangle.MixtureLifting
 
 namespace OAI
 

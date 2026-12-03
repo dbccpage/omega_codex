@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalControllerCode
+import Computability.VPVNP.PairTraversalControllerCode
 
 /-!
 # The complete read-only traversal dispatcher prefix

@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.WalkExpansion
-import combinatorics.ryser.incidence.WalkExtraction
+import Combinatorics.Ryser.Incidence.WalkExpansion
+import Combinatorics.Ryser.Incidence.WalkExtraction
 import Mathlib.Algebra.Field.Basic
 import Mathlib.Algebra.GroupWithZero.Units.Basic
 

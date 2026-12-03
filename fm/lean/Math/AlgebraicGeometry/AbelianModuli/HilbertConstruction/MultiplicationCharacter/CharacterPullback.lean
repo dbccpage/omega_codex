@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.Sheaves
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.SummandFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.Sheaves
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.SummandFunctoriality
 
 /-! # Character Pullback -/
 

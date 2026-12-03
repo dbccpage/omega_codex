@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarArbitraryConcat
+import Probability.SKFluctuations.ScalarArbitraryConcat
 
 namespace OAI
 

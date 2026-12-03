@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.DimensionBound
-import algebraic_geometry.betti.AffineDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.DimensionBound
+import AlgebraicGeometry.Betti.AffineDimension
 import Mathlib.RingTheory.RingHom.StandardSmooth
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.MatrixTangent
+import Analysis.LiebThirring.MatrixTangent
 
 namespace OAI
 

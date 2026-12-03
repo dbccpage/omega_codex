@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterComponents
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterComponents
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhood
 
 /-! # Comaximal Factor -/
 

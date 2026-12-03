@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.diagram.Wide
-import linear_algebra.matrix_exponent.diagram.Permute
+import LinearAlgebra.MatrixExponent.Diagram.Wide
+import LinearAlgebra.MatrixExponent.Diagram.Permute
 
 /-! # Indexing independent copies of a bit bundle -/
 

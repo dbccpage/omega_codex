@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientModuleCharts
-import algebraic_geometry.hilbert_scheme.presentations.cech.Boundaries
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientModuleCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Boundaries
 
 /-! # Coefficient Module Cech -/
 

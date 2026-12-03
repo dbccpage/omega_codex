@@ -1,6 +1,6 @@
-import computability.unique_games.decoding.ActualSeedSamplingLemmas
-import computability.unique_games.decoding.SelectedFiberLaw
-import computability.unique_games.decoding.SparseLawLemmas
+import Computability.UniqueGames.Decoding.ActualSeedSamplingLemmas
+import Computability.UniqueGames.Decoding.SelectedFiberLaw
+import Computability.UniqueGames.Decoding.SparseLawLemmas
 
 namespace OAI
 

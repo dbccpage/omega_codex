@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularPrimeProductPolynomialBounds
-import number_theory.cubic_moment.estimates.HighWideTail
-import number_theory.cubic_moment.estimates.PrimeTailCoefficientEnergy
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Estimates.HighWideTail
+import NumberTheory.CubicMoment.Estimates.PrimeTailCoefficientEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ComplexMap
+import NumberTheory.PadicHodge.GeometricComparison.ComplexMap
 import Mathlib.Algebra.Homology.DerivedCategory.Linear
 
 /-! # Image -/

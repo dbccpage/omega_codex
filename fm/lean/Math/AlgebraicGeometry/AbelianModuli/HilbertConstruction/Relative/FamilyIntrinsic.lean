@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ClosedFamilyTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.IntrinsicPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ProjectiveCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ClosedFamilyTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.IntrinsicPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ProjectiveCriterion
 
 /-! # Family Intrinsic -/
 

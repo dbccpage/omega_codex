@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexMatrixTensor
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

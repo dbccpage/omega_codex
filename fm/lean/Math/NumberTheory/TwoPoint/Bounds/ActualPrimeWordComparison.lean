@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualWordComparison
-import number_theory.two_point.bounds.ActualPrimeMatrix
-import number_theory.two_point.bounds.PrimePairCatalog
+import NumberTheory.TwoPoint.Bounds.ActualWordComparison
+import NumberTheory.TwoPoint.Bounds.ActualPrimeMatrix
+import NumberTheory.TwoPoint.Bounds.PrimePairCatalog
 
 namespace OAI
 

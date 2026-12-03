@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.FatEnclosure
-import analysis.lipschitz_hilbert.geometry.LaceyLiPacking
+import Analysis.LipschitzHilbert.Geometry.FatEnclosure
+import Analysis.LipschitzHilbert.Geometry.LaceyLiPacking
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.GlobalGrowth
+import Analysis.RieszRectifiability.Kernel.GlobalGrowth
 
 namespace OAI
 

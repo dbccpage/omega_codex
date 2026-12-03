@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.TransverseRegularity
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TransverseRegularity
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.RingTheory.TensorProduct.Quotient
 

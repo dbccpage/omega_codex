@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedDivisorAnnulus
-import number_theory.cubic_moment.decomposition.StoppedDivisorDyadic
-import number_theory.cubic_moment.decomposition.StoppedDivisorAnnulus
-import number_theory.cubic_moment.estimates.DivisorNoncubeDyadic
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedDivisorAnnulus
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorDyadic
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorAnnulus
+import NumberTheory.CubicMoment.Estimates.DivisorNoncubeDyadic
 
 namespace OAI
 

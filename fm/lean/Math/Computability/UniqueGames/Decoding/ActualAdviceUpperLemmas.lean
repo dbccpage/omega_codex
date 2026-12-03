@@ -1,8 +1,8 @@
-import computability.unique_games.decoding.ActualAdviceStochasticBridgeLemmas
-import computability.unique_games.decoding.ActualSpectralLemmas
-import computability.unique_games.decoding.AdviceImageLaw
-import computability.unique_games.decoding.VisiblePoliciesLemmas
-import computability.unique_games.decoding.VisibleTransferLemmas
+import Computability.UniqueGames.Decoding.ActualAdviceStochasticBridgeLemmas
+import Computability.UniqueGames.Decoding.ActualSpectralLemmas
+import Computability.UniqueGames.Decoding.AdviceImageLaw
+import Computability.UniqueGames.Decoding.VisiblePoliciesLemmas
+import Computability.UniqueGames.Decoding.VisibleTransferLemmas
 
 namespace OAI
 

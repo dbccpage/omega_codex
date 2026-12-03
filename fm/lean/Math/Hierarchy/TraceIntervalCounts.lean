@@ -1,4 +1,4 @@
-import hierarchy.FactorBucketInputs
+import Hierarchy.FactorBucketInputs
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

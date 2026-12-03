@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.DyadicHaarUnitary
-import analysis.kadison_similarity.free_product.SmallFreeCornerData
+import Analysis.KadisonSimilarity.FreeProduct.DyadicHaarUnitary
+import Analysis.KadisonSimilarity.FreeProduct.SmallFreeCornerData
 
 namespace OAI
 

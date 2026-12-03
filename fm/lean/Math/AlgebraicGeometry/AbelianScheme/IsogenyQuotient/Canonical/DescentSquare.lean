@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FramedBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.ScalarDescentSymmetry
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FramedBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ScalarDescentSymmetry
 
 /-! # Descent Square -/
 

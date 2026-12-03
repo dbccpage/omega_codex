@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellChainGeometry
-import analysis.riesz_rectifiability.flatness.FlatCellSeeds
+import Analysis.RieszRectifiability.Nets.CellChainGeometry
+import Analysis.RieszRectifiability.Flatness.FlatCellSeeds
 
 namespace OAI
 

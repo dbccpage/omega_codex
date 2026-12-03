@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.LocalCompactWaves
-import geometry.nodal_sets.waves.ScaledLatticeGaussianSum
+import Geometry.NodalSets.Waves.LocalCompactWaves
+import Geometry.NodalSets.Waves.ScaledLatticeGaussianSum
 
 namespace OAI
 

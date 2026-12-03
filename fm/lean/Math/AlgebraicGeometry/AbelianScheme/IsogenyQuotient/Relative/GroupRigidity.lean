@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PointGroupDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PointGroupDetection
 
 /-! # Group Rigidity -/
 

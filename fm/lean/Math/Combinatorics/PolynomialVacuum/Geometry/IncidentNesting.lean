@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.bridge.NestingSystems
+import Combinatorics.PolynomialVacuum.Bridge.NestingSystems
 
 namespace OAI
 

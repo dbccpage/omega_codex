@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRoleLookup
+import Hierarchy.DescentTerminalRoleLookup
 
 namespace OAI
 /-! The original packed register and both scalar-lookup outputs at a native RAM row. -/

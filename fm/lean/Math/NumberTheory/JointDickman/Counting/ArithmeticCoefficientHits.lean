@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoefficientDigitEvents
-import number_theory.joint_dickman.arithmetic.PrimeDigitArithmetic
+import NumberTheory.JointDickman.Counting.CoefficientDigitEvents
+import NumberTheory.JointDickman.Arithmetic.PrimeDigitArithmetic
 
 namespace OAI
 

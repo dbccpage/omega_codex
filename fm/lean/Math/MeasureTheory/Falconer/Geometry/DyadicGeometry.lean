@@ -1,4 +1,4 @@
-import measure_theory.falconer.DistanceSet
+import MeasureTheory.Falconer.DistanceSet
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FinCases

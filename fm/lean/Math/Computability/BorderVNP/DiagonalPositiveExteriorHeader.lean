@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveExteriorRoutes
-import computability.border_vnp.DiagonalPositiveHeaderReturns
-import computability.border_vnp.DiagonalJointExterior
+import Computability.BorderVNP.DiagonalPositiveExteriorRoutes
+import Computability.BorderVNP.DiagonalPositiveHeaderReturns
+import Computability.BorderVNP.DiagonalJointExterior
 
 /-! # Reindexing all positive physical exteriors by their exact received fields -/
 

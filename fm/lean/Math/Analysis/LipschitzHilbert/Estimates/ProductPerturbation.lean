@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.PredictionNormalization
+import Analysis.LipschitzHilbert.Phase.PredictionNormalization
 import Mathlib.MeasureTheory.Group.Arithmetic
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteModuleCech
-import ring_theory.multiplicity.ReesRootBundle
+import RingTheory.Multiplicity.FiniteModuleCech
+import RingTheory.Multiplicity.ReesRootBundle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalCutoff
 
 namespace OAI
 

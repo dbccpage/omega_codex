@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualBlockGeometry
-import analysis.lipschitz_hilbert.trees.SourceSlottedLattice
-import analysis.lipschitz_hilbert.estimates.ErrorSourceBridge
+import Analysis.LipschitzHilbert.Trees.SourceResidualBlockGeometry
+import Analysis.LipschitzHilbert.Trees.SourceSlottedLattice
+import Analysis.LipschitzHilbert.Estimates.ErrorSourceBridge
 
 namespace OAI
 

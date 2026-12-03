@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeBox
+import NumberTheory.TotientAsymptotic.PrimeBox
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

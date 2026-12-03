@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.square_zero.Factorization
-import representation_theory.theta.geometric.square_zero.TensorDescent
+import RepresentationTheory.Theta.Geometric.SquareZero.Factorization
+import RepresentationTheory.Theta.Geometric.SquareZero.TensorDescent
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Ideal -/

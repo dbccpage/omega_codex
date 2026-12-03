@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakLocalizedTests
-import geometry.rcd.sobolev.InnerBallCutoffSequence
+import Geometry.RCD.Sobolev.WeakLocalizedTests
+import Geometry.RCD.Sobolev.InnerBallCutoffSequence
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

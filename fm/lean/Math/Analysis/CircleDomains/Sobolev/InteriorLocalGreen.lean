@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactPlanarCurl
+import Analysis.CircleDomains.Topology.CompactPlanarCurl
 
 namespace OAI
 

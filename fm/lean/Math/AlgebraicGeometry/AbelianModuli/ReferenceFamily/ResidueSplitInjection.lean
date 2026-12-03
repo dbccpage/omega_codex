@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.SplitInjection
-import algebraic_geometry.abelian_moduli.reference_family.LocalizationTensorEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.SplitInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LocalizationTensorEquiv
 import Mathlib.RingTheory.LocalRing.Module
 
 /-! # Residue Split Injection -/

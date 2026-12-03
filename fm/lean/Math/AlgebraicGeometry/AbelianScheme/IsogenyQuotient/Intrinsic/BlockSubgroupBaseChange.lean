@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockBaseChangeGroup
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ParameterSubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockBaseChangeGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ParameterSubgroupTransport
 
 /-! # Block Subgroup Base Change -/
 

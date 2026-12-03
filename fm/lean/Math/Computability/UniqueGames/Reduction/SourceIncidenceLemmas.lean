@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.reduction.ActualSourceLemmas
-import computability.unique_games.reduction.GameEncodingSizeLemmas
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
+import Computability.UniqueGames.Reduction.GameEncodingSizeLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.ArrangementGraph
+import NumberTheory.Ostmann.Tree.ArrangementGraph
 
 namespace OAI
 

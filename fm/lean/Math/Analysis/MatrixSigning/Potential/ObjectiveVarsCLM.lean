@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.ValueBranch
-import analysis.matrix_signing.potential.JetBoundProjection
-import analysis.matrix_signing.calculus.NormMultilinearTwo
+import Analysis.MatrixSigning.Potential.ValueBranch
+import Analysis.MatrixSigning.Potential.JetBoundProjection
+import Analysis.MatrixSigning.Calculus.NormMultilinearTwo
 
 namespace OAI
 

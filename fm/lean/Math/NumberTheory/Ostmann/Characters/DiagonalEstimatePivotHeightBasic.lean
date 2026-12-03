@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceDefs
-import number_theory.ostmann.characters.SourceTemplateIndices
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceDefs
+import NumberTheory.Ostmann.Characters.SourceTemplateIndices
 
 namespace OAI
 

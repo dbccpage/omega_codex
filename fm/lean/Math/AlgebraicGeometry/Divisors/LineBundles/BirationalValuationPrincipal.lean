@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.BirationalValuationComp
-import algebraic_geometry.divisors.line_bundles.MorphismOrderStalk
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
+import AlgebraicGeometry.Divisors.LineBundles.BirationalValuationComp
+import AlgebraicGeometry.Divisors.LineBundles.MorphismOrderStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
 
 /-! # Birational Valuation Principal -/
 

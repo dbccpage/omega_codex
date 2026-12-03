@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseMarketResult
+import Hierarchy.ProtocolRAMPurchaseMarketResult
 
 namespace OAI
 /-! # Exact low-level memory updates of every chronological purchase scan -/

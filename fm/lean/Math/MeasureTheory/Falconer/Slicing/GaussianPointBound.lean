@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianPointMoment
-import measure_theory.falconer.slicing.GaussianSliceMass
+import MeasureTheory.Falconer.Slicing.GaussianPointMoment
+import MeasureTheory.Falconer.Slicing.GaussianSliceMass
 
 namespace OAI
 

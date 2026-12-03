@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.RationalBallPoint
+import AlgebraicGeometry.PELModuli.CMPoints.RationalBallPoint
 
 /-! # Local Rational Ball Point -/
 

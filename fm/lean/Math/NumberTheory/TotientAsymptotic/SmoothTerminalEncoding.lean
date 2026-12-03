@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.OrderedFactorizations
-import number_theory.totient_asymptotic.SmoothResidualMass
-import number_theory.totient_asymptotic.TupleRecovery
-import number_theory.totient_asymptotic.SmoothSuffix
+import NumberTheory.TotientAsymptotic.OrderedFactorizations
+import NumberTheory.TotientAsymptotic.SmoothResidualMass
+import NumberTheory.TotientAsymptotic.TupleRecovery
+import NumberTheory.TotientAsymptotic.SmoothSuffix
 
 namespace OAI
 

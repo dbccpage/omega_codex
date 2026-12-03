@@ -1,4 +1,4 @@
-import geometry.projection_bodies.SignSpectrum
+import Geometry.ProjectionBodies.SignSpectrum
 
 namespace OAI
 

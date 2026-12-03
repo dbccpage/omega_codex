@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SupportedWeakSourceBound
-import geometry.rcd.heat.CompactSubsetTimePairing
+import Geometry.RCD.Sobolev.SupportedWeakSourceBound
+import Geometry.RCD.Heat.CompactSubsetTimePairing
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

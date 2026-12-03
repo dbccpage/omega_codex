@@ -1,4 +1,4 @@
-import analysis.mahler.ConvexCompletion
+import Analysis.Mahler.ConvexCompletion
 import Mathlib.LinearAlgebra.StdBasis
 
 namespace OAI

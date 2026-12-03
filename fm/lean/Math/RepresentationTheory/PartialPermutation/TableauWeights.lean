@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.partial_permutation.TailBounds
-import representation_theory.partial_permutation.DeficitCounts
-import representation_theory.partial_permutation.PartitionAsymptotics
+import RepresentationTheory.PartialPermutation.TailBounds
+import RepresentationTheory.PartialPermutation.DeficitCounts
+import RepresentationTheory.PartialPermutation.PartitionAsymptotics
 
 namespace OAI
 

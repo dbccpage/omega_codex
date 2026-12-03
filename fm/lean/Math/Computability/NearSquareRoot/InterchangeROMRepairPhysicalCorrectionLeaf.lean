@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionPacket
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionPacket
 
 /-! # Compiled correction leaf on an ordinary repair packet -/
 

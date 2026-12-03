@@ -1,4 +1,4 @@
-import hierarchy.GridNativeDistribution
+import Hierarchy.GridNativeDistribution
 
 namespace OAI
 /-! # Distribution on the originally selected machine, address chart and clock -/

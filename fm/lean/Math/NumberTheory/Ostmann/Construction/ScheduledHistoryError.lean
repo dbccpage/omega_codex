@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledFrequencyBounds
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.FiberHeight
+import Analysis.Mahler.FiberHeight
 
 namespace OAI
 

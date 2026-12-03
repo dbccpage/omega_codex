@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.MarkedDirectionCoordinates
+import Combinatorics.Progressions.Geometry.MarkedDirectionCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterAdminFrame
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.PrimedCounterAdminFrame
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Initial parser state after the primed input passes

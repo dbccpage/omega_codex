@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.PolarizedRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.IsomorphismUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.PolarizedRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.IsomorphismUniqueness
 
 /-! # Iso Rigidity -/
 

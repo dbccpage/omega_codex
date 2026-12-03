@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cascade.WeightedCDF
-import probability.perceptron.variational.MarkedVariance
+import Probability.Perceptron.Cascade.WeightedCDF
+import Probability.Perceptron.Variational.MarkedVariance
 
 namespace OAI
 

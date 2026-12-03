@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.planar_surgery.PlanarReturnEmbedding
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyIncidence
-import geometry.hyperbolic_groups.IndexedFace
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnEmbedding
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+import Geometry.HyperbolicGroups.IndexedFace
 
 /-! # Reading each patch's stub order in the glued map -/
 

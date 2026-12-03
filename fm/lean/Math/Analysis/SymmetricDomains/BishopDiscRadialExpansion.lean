@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.BishopAnalyticDiscs
-import analysis.symmetric_domains.BishopNormalZeroDeformation
+import Analysis.SymmetricDomains.BishopAnalyticDiscs
+import Analysis.SymmetricDomains.BishopNormalZeroDeformation
 
 namespace OAI
 

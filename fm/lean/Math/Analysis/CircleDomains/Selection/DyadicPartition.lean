@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.DyadicTimes
+import Analysis.CircleDomains.Selection.DyadicTimes
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.SpecificLimits.Basic
 

@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.DiagonalRegroupingActualMatching
-import number_theory.ostmann.construction.FavorableGiant
-import number_theory.ostmann.construction.HalfTransform
-import number_theory.ostmann.construction.SourceAssignmentSupport
-import number_theory.ostmann.construction.SourceRangeSeparationPriors
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingActualMatching
+import NumberTheory.Ostmann.Construction.FavorableGiant
+import NumberTheory.Ostmann.Construction.HalfTransform
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationPriors
 
 namespace OAI
 

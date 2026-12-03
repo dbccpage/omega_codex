@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GaussianCutoff
-import representation_theory.weil.local.DiagonalQuadratic
+import RepresentationTheory.Weil.UnitarySplitting.GaussianCutoff
+import RepresentationTheory.Weil.Local.DiagonalQuadratic
 
 /-! # Gaussian Cutoff Comparison -/
 

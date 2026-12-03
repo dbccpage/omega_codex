@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.SynchronizedAnnuli
-import number_theory.duke_prime_degree.dynamics.TwoAnnularEqualReturns
-import number_theory.duke_prime_degree.geometry.LeafRegularSet
+import NumberTheory.DukePrimeDegree.Geometry.SynchronizedAnnuli
+import NumberTheory.DukePrimeDegree.Dynamics.TwoAnnularEqualReturns
+import NumberTheory.DukePrimeDegree.Geometry.LeafRegularSet
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.ProjectiveTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedCoordinateChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.CoordinateIdealProjectiveIso
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyReconstruction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.ProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedCoordinateChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.CoordinateIdealProjectiveIso
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyReconstruction
 
 /-! # Family Transport -/
 

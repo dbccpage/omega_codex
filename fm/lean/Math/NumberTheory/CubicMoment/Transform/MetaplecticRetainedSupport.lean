@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticFreeFrequency
-import number_theory.cubic_moment.transform.MetaplecticCoefficientMass
+import NumberTheory.CubicMoment.Transform.MetaplecticFreeFrequency
+import NumberTheory.CubicMoment.Transform.MetaplecticCoefficientMass
 
 namespace OAI
 

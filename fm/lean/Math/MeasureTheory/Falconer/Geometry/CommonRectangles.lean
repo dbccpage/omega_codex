@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FiniteFamilyOverlap
+import MeasureTheory.Falconer.Estimates.FiniteFamilyOverlap
 import Mathlib.Data.Finset.Prod
 
 namespace OAI

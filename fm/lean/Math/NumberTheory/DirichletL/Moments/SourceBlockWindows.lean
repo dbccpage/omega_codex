@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondBlockSupport
-import number_theory.dirichlet_l.moments.SourceDyadicShell
+import NumberTheory.DirichletL.Moments.SecondBlockSupport
+import NumberTheory.DirichletL.Moments.SourceDyadicShell
 
 namespace OAI
 

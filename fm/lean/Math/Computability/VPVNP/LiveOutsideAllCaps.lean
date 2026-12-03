@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveOutsidePreparedGroup
-import computability.vpvnp.LiveOutsideCallCapacity
+import Computability.VPVNP.LiveOutsidePreparedGroup
+import Computability.VPVNP.LiveOutsideCallCapacity
 
 /-!
 # Simultaneous resource bounds for Section 14.2

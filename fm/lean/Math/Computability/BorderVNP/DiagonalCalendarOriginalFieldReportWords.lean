@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOriginalFieldWriter
-import computability.border_vnp.DiagonalVisitedRetainedReportWords
+import Computability.BorderVNP.DiagonalCalendarOriginalFieldWriter
+import Computability.BorderVNP.DiagonalVisitedRetainedReportWords
 
 /-! # The signed report following an issued field's original native writer -/
 

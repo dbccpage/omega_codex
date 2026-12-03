@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.InheritedMaskAction
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMaskAction
 import Mathlib.SetTheory.Cardinal.Finite
 
 namespace OAI

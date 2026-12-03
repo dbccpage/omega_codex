@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TraceHilbertExtension
-import analysis.kadison_kastler.MatrixRetractionTransport
-import analysis.kadison_kastler.FiniteVectorMatrixDensity
-import analysis.kadison_kastler.FiniteTraceWeakLimit
+import Analysis.KadisonKastler.TraceHilbertExtension
+import Analysis.KadisonKastler.MatrixRetractionTransport
+import Analysis.KadisonKastler.FiniteVectorMatrixDensity
+import Analysis.KadisonKastler.FiniteTraceWeakLimit
 
 namespace OAI
 

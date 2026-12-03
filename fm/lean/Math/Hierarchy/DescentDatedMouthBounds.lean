@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryMouthPrice
-import hierarchy.DescentMouthNumericBounds
-import hierarchy.DescentOrdinaryArgumentWidths
+import Hierarchy.DescentOrdinaryMouthPrice
+import Hierarchy.DescentMouthNumericBounds
+import Hierarchy.DescentOrdinaryArgumentWidths
 
 namespace OAI
 /-! The word counts, row costs and real LUT widths at the funded ordinary date

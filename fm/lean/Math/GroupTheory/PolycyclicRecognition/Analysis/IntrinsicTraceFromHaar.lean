@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.TraceFromKernelHaar
-import group_theory.polycyclic_recognition.geometry.IntrinsicTriangularRealization
+import GroupTheory.PolycyclicRecognition.Analysis.TraceFromKernelHaar
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicTriangularRealization
 
 namespace OAI
 

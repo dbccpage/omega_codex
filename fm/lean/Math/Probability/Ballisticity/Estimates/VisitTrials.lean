@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.renewal.Regeneration
+import Probability.Ballisticity.Renewal.Regeneration
 
 namespace OAI
 

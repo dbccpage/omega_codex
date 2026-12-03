@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ProductActionDecomposition
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitBlocks
-import algebraic_geometry.abelian_scheme.tate_comparison.Equivariance
+import AlgebraicGeometry.AbelianScheme.TateComparison.ProductActionDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.Equivariance
 
 /-! # Block Maps -/
 

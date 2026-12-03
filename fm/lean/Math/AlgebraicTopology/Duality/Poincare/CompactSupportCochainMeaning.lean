@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.CompactSupportCohomology
+import AlgebraicTopology.Duality.Poincare.CompactSupportCohomology
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.CategoryTheory.Limits.Types.Filtered
 

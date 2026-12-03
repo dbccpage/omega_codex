@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.PrimitiveRieszComparison
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveRieszComparison
 
 namespace OAI
 

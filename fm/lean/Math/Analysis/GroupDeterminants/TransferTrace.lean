@@ -1,4 +1,4 @@
-import analysis.group_determinants.ShearTrace
+import Analysis.GroupDeterminants.ShearTrace
 
 namespace OAI
 

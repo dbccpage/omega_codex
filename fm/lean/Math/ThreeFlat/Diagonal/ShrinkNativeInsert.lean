@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkNativeOwner
+import ThreeFlat.Diagonal.ShrinkNativeOwner
 
 namespace OAI
 /-! # Restoring the deleted binary color coordinate of an ordered child -/

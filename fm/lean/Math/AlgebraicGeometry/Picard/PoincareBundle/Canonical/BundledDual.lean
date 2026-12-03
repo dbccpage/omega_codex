@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.GivenDualGroupCompatibility
-import algebraic_geometry.picard.poincare_bundle.SharedTorsionTypedIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.GivenDualGroupCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.SharedTorsionTypedIsogeny
 
 /-! # Bundled Dual -/
 

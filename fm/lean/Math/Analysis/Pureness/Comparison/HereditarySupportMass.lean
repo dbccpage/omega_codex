@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.HereditaryApproximation
+import Analysis.Pureness.Comparison.HereditaryApproximation
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 
 namespace OAI

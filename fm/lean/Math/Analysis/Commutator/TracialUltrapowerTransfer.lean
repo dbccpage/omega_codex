@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CStarContractiveLifts
-import analysis.commutator.TracialSequenceCompression
-import analysis.commutator.TracialSequenceTrace
-import analysis.commutator.TracialUltrapower
+import Analysis.Commutator.CStarContractiveLifts
+import Analysis.Commutator.TracialSequenceCompression
+import Analysis.Commutator.TracialSequenceTrace
+import Analysis.Commutator.TracialUltrapower
 
 namespace OAI
 

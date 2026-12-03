@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ExcessContextProfiles
+import Combinatorics.ContingencyTables.Transport.ExcessContextProfiles
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FiniteWordRationalLaw
-import combinatorics.contingency_tables.counting.CountingInputSymbols
-import combinatorics.contingency_tables.counting.CountingBranchProgram
+import Combinatorics.ContingencyTables.Machines.FiniteWordRationalLaw
+import Combinatorics.ContingencyTables.Counting.CountingInputSymbols
+import Combinatorics.ContingencyTables.Counting.CountingBranchProgram
 
 namespace OAI
 

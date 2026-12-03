@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Polynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.SectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Polynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.SectionPolynomial
 
 /-! # Intrinsic Polynomial -/
 

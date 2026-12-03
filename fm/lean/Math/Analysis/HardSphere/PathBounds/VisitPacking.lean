@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.ReverseConfigurationPath
-import analysis.hard_sphere.bridges.NormalizedPrefix
-import analysis.hard_sphere.geometry.LargeParentMarked
+import Analysis.HardSphere.Conditioning.ReverseConfigurationPath
+import Analysis.HardSphere.Bridges.NormalizedPrefix
+import Analysis.HardSphere.Geometry.LargeParentMarked
 
 namespace OAI
 

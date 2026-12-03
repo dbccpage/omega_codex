@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.PeriodInvariantsFrobeniusPullback
-import number_theory.padic_hodge.geometric_comparison.CanonicalSmallPullback
+import NumberTheory.PadicHodge.GeometricComparison.PeriodInvariantsFrobeniusPullback
+import NumberTheory.PadicHodge.GeometricComparison.CanonicalSmallPullback
 
 /-! # Canonical Small Frobenius -/
 

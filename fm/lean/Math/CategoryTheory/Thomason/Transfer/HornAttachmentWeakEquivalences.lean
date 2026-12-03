@@ -1,6 +1,6 @@
-import category_theory.thomason.simplicial.RealizationSubcomplexSemantics
-import category_theory.thomason.simplicial.SkeletalWeakEquivalences
-import category_theory.thomason.transfer.WeakFactorizationRecognition
+import CategoryTheory.Thomason.Simplicial.RealizationSubcomplexSemantics
+import CategoryTheory.Thomason.Simplicial.SkeletalWeakEquivalences
+import CategoryTheory.Thomason.Transfer.WeakFactorizationRecognition
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
 namespace OAI

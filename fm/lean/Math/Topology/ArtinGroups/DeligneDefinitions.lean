@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.Model
+import Topology.ArtinGroups.Model
 
 namespace OAI
 

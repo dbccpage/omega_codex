@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootStageQuotient
+import RingTheory.Multiplicity.RootStageQuotient
 
 namespace OAI
 

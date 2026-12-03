@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.ArrayInnovationProjection
-import probability.free_ising.gaussian.ArrayCharacterization
-import probability.free_ising.stochastic.WienerSampler
+import Probability.FreeIsing.Estimates.ArrayInnovationProjection
+import Probability.FreeIsing.Gaussian.ArrayCharacterization
+import Probability.FreeIsing.Stochastic.WienerSampler
 
 namespace OAI
 

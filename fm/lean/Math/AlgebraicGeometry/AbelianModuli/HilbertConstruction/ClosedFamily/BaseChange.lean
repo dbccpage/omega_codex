@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.Families
 
 /-! # Base Change -/
 

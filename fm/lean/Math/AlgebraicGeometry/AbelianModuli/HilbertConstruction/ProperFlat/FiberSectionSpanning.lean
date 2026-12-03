@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberSectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ScalarSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionValueAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ScalarSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionValueAdditive
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 

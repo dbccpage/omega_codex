@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.UniformGramCore
+import Optimization.LinearProgramming.Geometry.UniformGramCore
 
 /-! Numerical guard for the row projection and its residual difference. -/
 namespace OAI

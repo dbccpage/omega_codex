@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartMap
-import algebraic_geometry.sheaf_cohomology.projective.EmptySupportCycleEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartMap
+import AlgebraicGeometry.SheafCohomology.Projective.EmptySupportCycleEvaluation
 
 /-! # Laurent Zero Component Coefficients -/
 

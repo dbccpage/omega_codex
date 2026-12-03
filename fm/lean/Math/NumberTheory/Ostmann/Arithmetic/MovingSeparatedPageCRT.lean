@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedCRT
-import number_theory.ostmann.zero_density.PageRegularAverage
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedCRT
+import NumberTheory.Ostmann.ZeroDensity.PageRegularAverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.scheduling.RankCosts
+import Computability.Scheduling.RankCosts
 
 namespace OAI
 

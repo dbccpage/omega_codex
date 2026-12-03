@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.ConeExactness
-import algebra.auslander_reiten.stable.StableIsomorphism
+import Algebra.AuslanderReiten.Cones.ConeExactness
+import Algebra.AuslanderReiten.Stable.StableIsomorphism
 
 namespace OAI
 

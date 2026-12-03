@@ -1,4 +1,4 @@
-import measure_theory.self_similar.BandSelection
+import MeasureTheory.SelfSimilar.BandSelection
 
 namespace OAI
 

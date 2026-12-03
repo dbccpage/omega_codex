@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalCountableClosure
+import Computability.DegreeRigidity.SetModels.InternalCountableClosure
 import Mathlib.SetTheory.ZFC.Ordinal
 
 namespace OAI

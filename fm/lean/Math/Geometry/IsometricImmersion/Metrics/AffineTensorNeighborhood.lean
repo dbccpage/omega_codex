@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.AffineTensorJetBounds
-import geometry.isometric_immersion.assembly.SupportedNeighborhoods
+import Geometry.IsometricImmersion.Calculus.AffineTensorJetBounds
+import Geometry.IsometricImmersion.Assembly.SupportedNeighborhoods
 
 namespace OAI
 

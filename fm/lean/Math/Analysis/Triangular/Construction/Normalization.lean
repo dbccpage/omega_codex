@@ -1,5 +1,5 @@
-import analysis.triangular.schwartz.FourierPair
-import analysis.triangular.signs.FarSigns
+import Analysis.Triangular.Schwartz.FourierPair
+import Analysis.Triangular.Signs.FarSigns
 
 namespace OAI
 

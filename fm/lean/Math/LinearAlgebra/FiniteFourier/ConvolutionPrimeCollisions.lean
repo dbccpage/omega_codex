@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.ConvolutionPrimeColoring
-import linear_algebra.finite_fourier.ConvolutionDyadicProgressions
-import linear_algebra.finite_fourier.ConvolutionShiftedPrimes
-import number_theory.joint_dickman.amplification.ReciprocalTail
+import LinearAlgebra.FiniteFourier.ConvolutionPrimeColoring
+import LinearAlgebra.FiniteFourier.ConvolutionDyadicProgressions
+import LinearAlgebra.FiniteFourier.ConvolutionShiftedPrimes
+import NumberTheory.JointDickman.Amplification.ReciprocalTail
 import Mathlib.Tactic
 
 /-! # Counting shared odd prime factors on two axes

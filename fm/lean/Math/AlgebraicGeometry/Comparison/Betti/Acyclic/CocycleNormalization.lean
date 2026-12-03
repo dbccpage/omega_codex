@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.acyclic.HomDerived
-import algebraic_geometry.comparison.betti.InjectiveCocycleNormalization
-import algebraic_geometry.comparison.betti.ResolutionCocycleNaturality
+import AlgebraicGeometry.Comparison.Betti.Acyclic.HomDerived
+import AlgebraicGeometry.Comparison.Betti.InjectiveCocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.ResolutionCocycleNaturality
 
 /-! # Cocycle Normalization -/
 

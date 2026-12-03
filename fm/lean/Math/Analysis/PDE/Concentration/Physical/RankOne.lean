@@ -1,5 +1,5 @@
-import analysis.pde.concentration.physical.Background
-import linear_algebra.moore.OuterPencil
+import Analysis.PDE.Concentration.Physical.Background
+import LinearAlgebra.Moore.OuterPencil
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

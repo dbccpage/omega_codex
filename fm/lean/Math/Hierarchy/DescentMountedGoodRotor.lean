@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalRotorCount
-import hierarchy.DescentMountedGoodNode
-import hierarchy.DescentInstalledNames
-import hierarchy.DescentInstalledLaneRange
+import Hierarchy.DescentOriginalRotorCount
+import Hierarchy.DescentMountedGoodNode
+import Hierarchy.DescentInstalledNames
+import Hierarchy.DescentInstalledLaneRange
 
 namespace OAI
 /-! # The physical good-bank instruction, its ordinal and its exact range in the installed reset -/

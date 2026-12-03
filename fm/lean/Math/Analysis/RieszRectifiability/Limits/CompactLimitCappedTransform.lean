@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLimitCappedL2
-import analysis.riesz_rectifiability.foundations.CappedTransformL2
+import Analysis.RieszRectifiability.Limits.CompactLimitCappedL2
+import Analysis.RieszRectifiability.Foundations.CappedTransformL2
 
 namespace OAI
 

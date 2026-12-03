@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FirstWeightedTuple
-import number_theory.cubic_moment.estimates.BalancedTruncatedProductMoment
+import NumberTheory.CubicMoment.Estimates.FirstWeightedTuple
+import NumberTheory.CubicMoment.Estimates.BalancedTruncatedProductMoment
 
 namespace OAI
 

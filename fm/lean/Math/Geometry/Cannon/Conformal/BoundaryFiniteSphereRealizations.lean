@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryUniformCirclePacking
-import geometry.cannon.plane_topology.BoundaryRadiusControl
-import geometry.cannon.plane_topology.ClosedInsideSegment
-import geometry.cannon.conformal.SphereTile
-import geometry.cannon.modulus.UniformOriginalChargingCounts
+import Geometry.Cannon.Boundary.BoundaryUniformCirclePacking
+import Geometry.Cannon.PlaneTopology.BoundaryRadiusControl
+import Geometry.Cannon.PlaneTopology.ClosedInsideSegment
+import Geometry.Cannon.Conformal.SphereTile
+import Geometry.Cannon.Modulus.UniformOriginalChargingCounts
 
 namespace OAI
 

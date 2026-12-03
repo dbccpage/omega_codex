@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.LaurentExponents
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentExponents
 import Mathlib.RingTheory.MvPolynomial.Basic
 import Mathlib.RingTheory.Localization.Away.Basic
 

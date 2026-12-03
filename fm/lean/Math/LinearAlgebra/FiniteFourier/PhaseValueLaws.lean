@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PhasePrice
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.ScalarRestriction
+import LinearAlgebra.FiniteFourier.PhasePrice
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.ScalarRestriction
 
 /-! # Spectral values of sums and scalar multiples of controlled phases -/
 

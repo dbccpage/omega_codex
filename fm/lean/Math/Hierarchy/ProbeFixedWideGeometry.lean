@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedSourceGeometry
-import hierarchy.ProbeFixedOriginalSocketBounds
-import hierarchy.TaggedWidePlacement
-import hierarchy.ProtocolRAMCatalystTerminalLayout
+import Hierarchy.ProbeFixedSourceGeometry
+import Hierarchy.ProbeFixedOriginalSocketBounds
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.ProtocolRAMCatalystTerminalLayout
 
 namespace OAI
 /-! # All seven geometry operands of the fixed wide placement fit at settlement -/

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.CylinderMeasure
+import MathematicalPhysics.NavierStokes.VelocityDetection.CylinderMeasure
 
 namespace OAI
 

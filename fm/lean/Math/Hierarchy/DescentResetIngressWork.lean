@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCanvasIngressBill
-import hierarchy.DescentOriginalPitchPages
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentResetCanvasIngressBill
+import Hierarchy.DescentOriginalPitchPages
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! Row work and shared lookup work of the charged reset ingress, with the two real pitches. -/

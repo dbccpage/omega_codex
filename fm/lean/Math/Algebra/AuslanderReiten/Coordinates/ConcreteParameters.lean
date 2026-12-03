@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.Parameters
-import algebra.auslander_reiten.resolutions.CProjectiveResolution
+import Algebra.AuslanderReiten.Parameters
+import Algebra.AuslanderReiten.Resolutions.CProjectiveResolution
 
 namespace OAI
 

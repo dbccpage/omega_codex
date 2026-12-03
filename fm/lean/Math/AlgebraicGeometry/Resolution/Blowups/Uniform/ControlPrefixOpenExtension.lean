@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.uniform.SupportedCenterExtension
-import algebraic_geometry.resolution.blowups.global_blowup.OpenComparison
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Uniform.SupportedCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenComparison
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
 
 /-! # Control Prefix Open Extension -/
 

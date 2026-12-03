@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.HighWeightDensityWave
-import number_theory.ostmann.quadratic_center.WeightedQuadraticCorrelation
+import NumberTheory.Ostmann.ZeroDensity.HighWeightDensityWave
+import NumberTheory.Ostmann.QuadraticCenter.WeightedQuadraticCorrelation
 
 namespace OAI
 

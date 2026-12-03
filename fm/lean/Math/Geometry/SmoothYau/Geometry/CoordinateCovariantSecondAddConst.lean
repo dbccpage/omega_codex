@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ActualRadialCorrugationStrict
+import Geometry.SmoothYau.Estimates.ActualRadialCorrugationStrict
 
 namespace OAI
 

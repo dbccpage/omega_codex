@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.OriginalStationaryPower
-import measure_theory.falconer.geometry.FarNormalizedBound
+import MeasureTheory.Falconer.Fourier.OriginalStationaryPower
+import MeasureTheory.Falconer.Geometry.FarNormalizedBound
 
 namespace OAI
 

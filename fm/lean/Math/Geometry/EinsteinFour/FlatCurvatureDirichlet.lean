@@ -1,6 +1,6 @@
-import geometry.einstein_four.FlatDirichletThreshold
-import geometry.einstein_four.JacobiCurvatureCap
-import geometry.einstein_four.JacobiSchemeMatrix
+import Geometry.EinsteinFour.FlatDirichletThreshold
+import Geometry.EinsteinFour.JacobiCurvatureCap
+import Geometry.EinsteinFour.JacobiSchemeMatrix
 
 namespace OAI
 

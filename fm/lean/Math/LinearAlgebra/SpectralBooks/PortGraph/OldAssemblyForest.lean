@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordContourReturn
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyReturn
+import LinearAlgebra.SpectralBooks.PortGraph.RecordContourReturn
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
 
 /-! # The forest and stub order of the reconstructed old map
 

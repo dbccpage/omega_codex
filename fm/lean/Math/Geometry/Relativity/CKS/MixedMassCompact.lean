@@ -1,4 +1,4 @@
-import geometry.relativity.cks.MixedMassUniform
+import Geometry.Relativity.CKS.MixedMassUniform
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DynkinTrees
+import Combinatorics.Progressions.Estimates.DynkinTrees
 
 namespace OAI
 

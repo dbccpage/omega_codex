@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SupportedTrialAmplitude
-import geometry.surface_immersion.atlas.CombinedTensorBounds
+import Geometry.SurfaceImmersion.Geometry.SupportedTrialAmplitude
+import Geometry.SurfaceImmersion.Atlas.CombinedTensorBounds
 
 namespace OAI
 

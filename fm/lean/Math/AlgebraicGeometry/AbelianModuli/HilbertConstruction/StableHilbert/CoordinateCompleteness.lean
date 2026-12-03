@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FieldCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FieldCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.GlobalSections
 
 /-! # Coordinate Completeness -/
 

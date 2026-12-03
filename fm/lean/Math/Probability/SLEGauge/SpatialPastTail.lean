@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.PlanarGrid
-import probability.sle_gauge.NormalizedDiskMass
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.PlanarGrid
+import Probability.SLEGauge.NormalizedDiskMass
 
 namespace OAI
 

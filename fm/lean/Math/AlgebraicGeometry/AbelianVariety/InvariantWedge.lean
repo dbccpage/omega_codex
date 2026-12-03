@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.PureAverage
-import algebraic_topology.kunneth.ManifoldWedge
-import algebraic_topology.kunneth.WedgeAlgebra
+import AlgebraicGeometry.AbelianVariety.PureAverage
+import AlgebraicTopology.Kunneth.ManifoldWedge
+import AlgebraicTopology.Kunneth.WedgeAlgebra
 
 /-! # Invariant Wedge -/
 

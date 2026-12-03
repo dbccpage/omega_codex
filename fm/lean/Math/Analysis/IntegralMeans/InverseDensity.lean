@@ -1,4 +1,4 @@
-import analysis.integral_means.ExpectedDensity
+import Analysis.IntegralMeans.ExpectedDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoutingOutputs
-import computability.border_vnp.PackedSuppliedOffsetPhysical
-import computability.border_vnp.PackedCableColumns
+import Computability.BorderVNP.PackedRoutingOutputs
+import Computability.BorderVNP.PackedSuppliedOffsetPhysical
+import Computability.BorderVNP.PackedCableColumns
 
 /-! # Physical addressing of all compiled routing subarrays -/
 

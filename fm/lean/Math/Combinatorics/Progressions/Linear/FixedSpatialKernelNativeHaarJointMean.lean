@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastOriginalNativeHaarJointMean
+import Combinatorics.Progressions.Sampling.ForecastOriginalNativeHaarJointMean
 
 namespace OAI
 

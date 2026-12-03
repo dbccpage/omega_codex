@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalNormalCandidates
-import number_theory.totient_asymptotic.CandidatePrimeList
+import NumberTheory.TotientAsymptotic.LocalNormalCandidates
+import NumberTheory.TotientAsymptotic.CandidatePrimeList
 
 namespace OAI
 

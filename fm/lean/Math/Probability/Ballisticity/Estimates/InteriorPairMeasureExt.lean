@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ProductNormalJointPast
+import Probability.Ballisticity.Estimates.ProductNormalJointPast
 
 namespace OAI
 

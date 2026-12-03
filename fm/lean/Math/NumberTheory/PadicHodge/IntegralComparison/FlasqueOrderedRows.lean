@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.FlasqueCechZero
-import number_theory.padic_hodge.integral_comparison.FlasqueCechSubfamily
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Exact
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechZero
-import number_theory.padic_hodge.integral_comparison.module.ProductScalarKernel
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueCechZero
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueCechSubfamily
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Exact
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechZero
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductScalarKernel
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Flasque Ordered Rows -/

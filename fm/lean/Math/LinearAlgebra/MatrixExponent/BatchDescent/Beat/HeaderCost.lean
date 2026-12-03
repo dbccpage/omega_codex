@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.assembly.template.Issue
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.history.Length
-import linear_algebra.matrix_exponent.batch_descent.phase.ResetRate
-import linear_algebra.matrix_exponent.batch_descent.Sweep
-import linear_algebra.matrix_exponent.batch_descent.trail.TraceNet
-import linear_algebra.matrix_exponent.batch_descent.trail.One
-import linear_algebra.matrix_exponent.assembly.template.Network
-import linear_algebra.matrix_exponent.batch_descent.Transform
+import LinearAlgebra.MatrixExponent.Assembly.Template.Issue
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.History.Length
+import LinearAlgebra.MatrixExponent.BatchDescent.Phase.ResetRate
+import LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.One
+import LinearAlgebra.MatrixExponent.Assembly.Template.Network
+import LinearAlgebra.MatrixExponent.BatchDescent.Transform
 
 /-! # A common description for all branches of one wire-saving step -/
 

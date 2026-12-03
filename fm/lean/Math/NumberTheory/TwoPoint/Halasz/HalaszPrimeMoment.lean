@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPrimeEnergyCover
-import number_theory.two_point.halasz.HalaszNonsingularMoment
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeEnergyCover
+import NumberTheory.TwoPoint.Halasz.HalaszNonsingularMoment
 
 namespace OAI
 

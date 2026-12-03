@@ -1,5 +1,5 @@
-import hierarchy.DescentDistinctPrivateKey
-import hierarchy.DescentHaloAtSource
+import Hierarchy.DescentDistinctPrivateKey
+import Hierarchy.DescentHaloAtSource
 
 namespace OAI
 /-! The physical ordinary capture slot counts true visits at the source host. -/

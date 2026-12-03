@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FrequencyScaleSupremum
-import number_theory.dirichlet_l.moments.PositiveSummability
+import NumberTheory.DirichletL.Moments.FrequencyScaleSupremum
+import NumberTheory.DirichletL.Moments.PositiveSummability
 
 namespace OAI
 

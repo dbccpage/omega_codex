@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinPrefixInterval
-import number_theory.joint_dickman.analysis.MellinLowFrequencyEnergy
+import NumberTheory.JointDickman.Analysis.MellinPrefixInterval
+import NumberTheory.JointDickman.Analysis.MellinLowFrequencyEnergy
 
 namespace OAI
 

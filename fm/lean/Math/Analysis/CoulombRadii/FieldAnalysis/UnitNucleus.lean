@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FiniteProdSum
-import analysis.coulomb_radii.field_analysis.LeftPotential
+import Analysis.CoulombRadii.FieldAnalysis.FiniteProdSum
+import Analysis.CoulombRadii.FieldAnalysis.LeftPotential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszTypicalCount
-import number_theory.two_point.short_intervals.MRTBandSeparation
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalCount
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandSeparation
 
 namespace OAI
 

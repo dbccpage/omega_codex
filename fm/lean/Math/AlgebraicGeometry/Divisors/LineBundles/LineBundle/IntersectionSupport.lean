@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
-import algebraic_geometry.divisors.line_bundles.point.DimensionSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.Point.DimensionSpecialization
 
 /-! # Intersection Support -/
 

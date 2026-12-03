@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalRectangularAliases
-import hierarchy.DescentTerminalReceiptOrdinals
-import hierarchy.DescentNamedEnteringColumns
-import hierarchy.DescentTerminalPurchasedSockets
+import Hierarchy.DescentTerminalRectangularAliases
+import Hierarchy.DescentTerminalReceiptOrdinals
+import Hierarchy.DescentNamedEnteringColumns
+import Hierarchy.DescentTerminalPurchasedSockets
 
 namespace OAI
 /-! # The normalized leaf's measured primitive receipts at its exact reached coordinates -/

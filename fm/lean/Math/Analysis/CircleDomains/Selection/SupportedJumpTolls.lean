@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.JumpTollLowerBound
+import Analysis.CircleDomains.Selection.JumpTollLowerBound
 
 namespace OAI
 

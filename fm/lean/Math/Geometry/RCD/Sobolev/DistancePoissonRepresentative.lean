@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistancePoissonMeanData
-import geometry.rcd.coordinates.RegularCoreRepresentative
+import Geometry.RCD.Sobolev.DistancePoissonMeanData
+import Geometry.RCD.Coordinates.RegularCoreRepresentative
 
 namespace OAI
 

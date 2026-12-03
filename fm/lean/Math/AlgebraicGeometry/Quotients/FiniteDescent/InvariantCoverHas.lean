@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Cover.Directed
-import algebraic_geometry.quotients.finite_descent.AffineCoverExistsQuotient
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCoverExistsQuotient
 
 /-! # Invariant Cover Has -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.CechReduction
-import ring_theory.multiplicity.RootCechCoefficients
-import ring_theory.multiplicity.RootSectionDiagram
+import RingTheory.Multiplicity.CechReduction
+import RingTheory.Multiplicity.RootCechCoefficients
+import RingTheory.Multiplicity.RootSectionDiagram
 
 namespace OAI
 

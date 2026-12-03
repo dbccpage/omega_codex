@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticHierarchy
+import Computability.DegreeRigidity.Computability.ArithmeticHierarchy
 
 namespace OAI
 

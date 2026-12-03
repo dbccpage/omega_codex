@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.OpenGraphHausdorff
+import Analysis.CircleDomains.Topology.OpenGraphHausdorff
 import Mathlib.MeasureTheory.Measure.Regular
 
 namespace OAI

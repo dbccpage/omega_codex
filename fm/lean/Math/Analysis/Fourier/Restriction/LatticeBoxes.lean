@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.CellSeries
+import Analysis.Fourier.Restriction.CellSeries
 
 open OAI.Analysis.Fourier.Wave
 

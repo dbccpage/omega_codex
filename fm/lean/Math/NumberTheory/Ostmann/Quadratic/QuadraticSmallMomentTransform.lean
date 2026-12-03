@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallPairTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallPairTransform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
-import number_theory.padic_hodge.integral_comparison.InjectiveSectionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSectionCohomology
 
 /-! # Exhaustive Sheaf Section Complex -/
 

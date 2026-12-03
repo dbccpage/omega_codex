@@ -1,10 +1,10 @@
-import geometry.surface_immersion.correction.SmoothedMetricIncrement
-import geometry.surface_immersion.correction.UniformSmoothingInputProfiles
-import geometry.surface_immersion.geometry.CompactSectionBounds
-import geometry.surface_immersion.correction.GlobalSmoothedMetricStep
-import geometry.surface_immersion.correction.TensorSmoothingSymmetry
-import geometry.surface_immersion.correction.SmoothedInputAdmissibility
-import geometry.surface_immersion.geometry.GlobalInputRecurrence
+import Geometry.SurfaceImmersion.Correction.SmoothedMetricIncrement
+import Geometry.SurfaceImmersion.Correction.UniformSmoothingInputProfiles
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Correction.GlobalSmoothedMetricStep
+import Geometry.SurfaceImmersion.Correction.TensorSmoothingSymmetry
+import Geometry.SurfaceImmersion.Correction.SmoothedInputAdmissibility
+import Geometry.SurfaceImmersion.Geometry.GlobalInputRecurrence
 
 namespace OAI
 

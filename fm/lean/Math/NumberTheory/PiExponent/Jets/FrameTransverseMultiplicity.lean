@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.jets.TaylorRectangular
+import NumberTheory.PiExponent.Jets.TaylorRectangular
 
 namespace OAI
 

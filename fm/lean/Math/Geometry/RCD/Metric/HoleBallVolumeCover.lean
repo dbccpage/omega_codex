@@ -1,5 +1,5 @@
-import geometry.rcd.metric.CompactHoleBallCover
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Metric.CompactHoleBallCover
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 
 namespace OAI
 

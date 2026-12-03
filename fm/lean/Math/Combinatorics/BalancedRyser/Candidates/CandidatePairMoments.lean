@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidatePairFibers
-import combinatorics.balanced_ryser.probability.FiniteCenteredPatternLemmas
+import Combinatorics.BalancedRyser.Candidates.CandidatePairFibers
+import Combinatorics.BalancedRyser.Probability.FiniteCenteredPatternLemmas
 
 namespace OAI
 

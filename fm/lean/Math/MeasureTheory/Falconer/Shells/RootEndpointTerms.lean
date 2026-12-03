@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RootLeibnizBounds
-import measure_theory.falconer.angular.InverseCircleArcLength
+import MeasureTheory.Falconer.Estimates.RootLeibnizBounds
+import MeasureTheory.Falconer.Angular.InverseCircleArcLength
 
 namespace OAI
 

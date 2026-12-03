@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ExtExactFunctorNaturality
+import AlgebraicGeometry.Comparison.Betti.ExtExactFunctorNaturality
 
 /-! # Exact Functor Ext Cocycle -/
 

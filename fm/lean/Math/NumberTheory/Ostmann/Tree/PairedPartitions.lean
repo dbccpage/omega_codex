@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.PartitionProducts
-import number_theory.ostmann.tree.FiberProjection
-import number_theory.ostmann.characters.CycleMovingPair
+import NumberTheory.Ostmann.Tree.PartitionProducts
+import NumberTheory.Ostmann.Tree.FiberProjection
+import NumberTheory.Ostmann.Characters.CycleMovingPair
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalAdmittedPinnedFrames
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalRoutedCoreReadback
-import computability.border_vnp.DiagonalBootedRouteDecoding
+import Computability.BorderVNP.DiagonalAdmittedPinnedFrames
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalBootedRouteDecoding
 
 /-! # The bare and supported prefix decoder on the selected routed report cells -/
 

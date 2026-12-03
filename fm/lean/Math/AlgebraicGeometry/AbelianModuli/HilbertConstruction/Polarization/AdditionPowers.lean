@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.AdditionBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.AdditionBundle
 
 /-! # Addition Powers -/
 

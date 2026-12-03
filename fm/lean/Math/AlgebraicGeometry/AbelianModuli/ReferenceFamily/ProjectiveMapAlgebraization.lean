@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicAlgebraizationGraph
-import geometry.complex_torus.riemann_projectivity.ManifoldProjective
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCoordinatesM
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveScheme
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicAlgebraizationGraph
+import Geometry.ComplexTorus.RiemannProjectivity.ManifoldProjective
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCoordinatesM
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveScheme
 
 /-! # Projective Map Algebraization -/
 

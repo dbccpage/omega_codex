@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.interior.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Interior.Model
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Field.Basic
@@ -8,7 +8,7 @@ import Mathlib.Tactic.Ring
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.rectangle.speedup.Dense
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
 
 /-! # Private formulas and shared measurements -/
 

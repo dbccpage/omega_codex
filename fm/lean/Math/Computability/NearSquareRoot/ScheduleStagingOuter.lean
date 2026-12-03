@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleStagingControl
-import computability.near_square_root.ScheduleStagingBlocks
-import computability.near_square_root.ScheduleStagingCycle
-import computability.near_square_root.ScheduleStagingPorts
+import Computability.NearSquareRoot.ScheduleStagingControl
+import Computability.NearSquareRoot.ScheduleStagingBlocks
+import Computability.NearSquareRoot.ScheduleStagingCycle
+import Computability.NearSquareRoot.ScheduleStagingPorts
 
 /-!
 # The physical loop around a staged digit call

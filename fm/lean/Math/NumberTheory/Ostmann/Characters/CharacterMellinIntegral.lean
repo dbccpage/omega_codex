@@ -2,7 +2,7 @@ import Mathlib.Analysis.MellinTransform
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.Analysis.Analytic.Uniqueness
-import number_theory.ostmann.characters.CharacterRightHalfPlane
+import NumberTheory.Ostmann.Characters.CharacterRightHalfPlane
 
 namespace OAI
 

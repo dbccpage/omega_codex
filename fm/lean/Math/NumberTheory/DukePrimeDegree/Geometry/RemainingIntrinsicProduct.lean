@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingEuclideanCoordinates
-import number_theory.prime_packets.AmbientLeaves
+import NumberTheory.DukePrimeDegree.Geometry.RemainingEuclideanCoordinates
+import NumberTheory.PrimePackets.AmbientLeaves
 
 namespace OAI
 

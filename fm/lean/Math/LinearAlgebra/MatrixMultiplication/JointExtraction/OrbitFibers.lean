@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.EquivOrbitTransport
+import LinearAlgebra.MatrixMultiplication.Recovery.EquivOrbitTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.CycleDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.CycleDetection
 
 /-! # Cycle Lifting -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CommonNonzeroBound
-import number_theory.cubic_moment.estimates.CommonOuterPowers
+import NumberTheory.CubicMoment.Estimates.CommonNonzeroBound
+import NumberTheory.CubicMoment.Estimates.CommonOuterPowers
 
 namespace OAI
 

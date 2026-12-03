@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresheafConeLevelCoordinates
-import number_theory.padic_hodge.integral_comparison.constant.ComplexPrismCone
-import number_theory.padic_hodge.integral_comparison.cech_prism.Regrouped
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafConeLevelCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Constant.ComplexPrismCone
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Regrouped
 
 /-! # Presheaf Global Augmentation -/
 

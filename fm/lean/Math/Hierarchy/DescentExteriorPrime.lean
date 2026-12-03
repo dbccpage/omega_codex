@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorReelPrograms
+import Hierarchy.DescentExteriorReelPrograms
 
-import hierarchy.DescentExteriorRotationLog
+import Hierarchy.DescentExteriorRotationLog
 
 namespace OAI
 

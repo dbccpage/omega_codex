@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.HeavyIntervalWidth
-import combinatorics.progression_coloring.LiteralLabelRectangles
-import combinatorics.progression_coloring.LabelFiber
+import Combinatorics.ProgressionColoring.HeavyIntervalWidth
+import Combinatorics.ProgressionColoring.LiteralLabelRectangles
+import Combinatorics.ProgressionColoring.LabelFiber
 
 namespace OAI
 

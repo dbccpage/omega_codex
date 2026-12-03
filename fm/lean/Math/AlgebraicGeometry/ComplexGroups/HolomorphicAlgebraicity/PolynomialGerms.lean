@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicGerms
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicGerms
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Algebra.Polynomial.Eval.Degree
 

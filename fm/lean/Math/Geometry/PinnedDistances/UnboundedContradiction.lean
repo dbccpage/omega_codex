@@ -1,4 +1,4 @@
-import geometry.pinned_distances.TreeContradiction
+import Geometry.PinnedDistances.TreeContradiction
 
 namespace OAI
 

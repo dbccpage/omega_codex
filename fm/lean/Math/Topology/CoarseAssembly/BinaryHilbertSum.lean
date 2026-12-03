@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FredholmModule
+import Topology.CoarseAssembly.FredholmModule
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 namespace OAI

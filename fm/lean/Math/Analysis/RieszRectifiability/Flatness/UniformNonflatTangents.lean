@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.GlobalLowerDiameter
-import analysis.riesz_rectifiability.limits.UniformNonflatLimits
+import Analysis.RieszRectifiability.Foundations.GlobalLowerDiameter
+import Analysis.RieszRectifiability.Limits.UniformNonflatLimits
 
 namespace OAI
 

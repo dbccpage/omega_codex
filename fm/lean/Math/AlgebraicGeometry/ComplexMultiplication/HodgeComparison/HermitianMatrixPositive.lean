@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.InverseCoefficientCancellation
-import analysis.hodge_theory.decomposition.MetricFiber
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.InverseCoefficientCancellation
+import Analysis.HodgeTheory.Decomposition.MetricFiber
 import Mathlib.Analysis.InnerProductSpace.GramMatrix
 
 /-! # Hermitian Matrix Positive -/

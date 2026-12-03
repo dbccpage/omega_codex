@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameSheafProductMap
-import number_theory.padic_hodge.integral_comparison.frame.DiagramProduct
-import number_theory.padic_hodge.integral_comparison.crystalline.CochainCup
-import number_theory.padic_hodge.integral_comparison.presheaf.ConeCechCohomology
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.BalancedProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameSheafProductMap
+import NumberTheory.PadicHodge.IntegralComparison.Frame.DiagramProduct
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CochainCup
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ConeCechCohomology
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.BalancedProduct
 
 /-! # Frame Cohomology Product -/
 

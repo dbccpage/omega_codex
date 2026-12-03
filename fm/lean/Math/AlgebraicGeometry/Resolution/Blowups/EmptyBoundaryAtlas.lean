@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
-import algebraic_geometry.resolution.blowups.smooth.DifferentialIdealSheaf
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Empty Boundary Atlas -/

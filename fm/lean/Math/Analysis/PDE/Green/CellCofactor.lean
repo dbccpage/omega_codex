@@ -1,4 +1,4 @@
-import analysis.pde.green.CellFirstGreen
+import Analysis.PDE.Green.CellFirstGreen
 
 /-! Cofactor energy positivity and the background estimate on periodic cells. -/
 

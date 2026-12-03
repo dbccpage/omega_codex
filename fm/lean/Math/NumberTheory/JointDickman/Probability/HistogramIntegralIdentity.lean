@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.HistogramFourierRegularity
-import number_theory.joint_dickman.amplification.GeometricSampledIntegral
+import NumberTheory.JointDickman.Probability.HistogramFourierRegularity
+import NumberTheory.JointDickman.Amplification.GeometricSampledIntegral
 
 namespace OAI
 

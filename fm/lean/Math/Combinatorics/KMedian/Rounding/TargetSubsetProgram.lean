@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseTargetSubset
-import combinatorics.k_median.programs.CardinalRoundProgram
-import combinatorics.k_median.programs.LastFractionProgram
+import Combinatorics.KMedian.Sparse.SparseTargetSubset
+import Combinatorics.KMedian.Programs.CardinalRoundProgram
+import Combinatorics.KMedian.Programs.LastFractionProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBatchResources
-import hierarchy.ProtocolRAMPostFactorResources
+import Hierarchy.ProtocolRAMBatchResources
+import Hierarchy.ProtocolRAMPostFactorResources
 
 namespace OAI
 /-! # Fixed text and linear work from the actual operands of a posted repair -/

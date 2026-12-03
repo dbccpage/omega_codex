@@ -1,4 +1,4 @@
-import probability.classical_on.LatticeModes
+import Probability.ClassicalON.LatticeModes
 
 namespace OAI
 

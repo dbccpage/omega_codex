@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.ProbabilityOperatorRelations
-import analysis.kadison_kastler.MeasurablePoisson
+import Analysis.KadisonKastler.ProbabilityOperatorRelations
+import Analysis.KadisonKastler.MeasurablePoisson
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
-import analysis.kadison_kastler.CompleteAmplification
-import analysis.kadison_kastler.MatrixCommutantDistance
+import Analysis.KadisonKastler.CompleteAmplification
+import Analysis.KadisonKastler.MatrixCommutantDistance
 
 namespace OAI
 

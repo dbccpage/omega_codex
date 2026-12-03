@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.LowerDimensions
-import geometry.periodic_tiling.ThreeDimensions
+import Geometry.PeriodicTiling.LowerDimensions
+import Geometry.PeriodicTiling.ThreeDimensions
 
 namespace OAI
 

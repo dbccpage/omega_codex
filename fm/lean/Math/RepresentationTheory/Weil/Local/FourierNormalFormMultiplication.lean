@@ -1,4 +1,4 @@
-import representation_theory.weil.local.SymmetricMatrixOperations
+import RepresentationTheory.Weil.Local.SymmetricMatrixOperations
 
 /-! # Fourier Normal Form Multiplication -/
 

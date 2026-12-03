@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.balanced_transport.UniversalMachine
-import mathematical_physics.navier_stokes.balanced_transport.Realization
-import mathematical_physics.navier_stokes.balanced_transport.ElementaryTemplate
-import mathematical_physics.navier_stokes.balanced_transport.EffectiveConstruction
+import MathematicalPhysics.NavierStokes.BalancedTransport.UniversalMachine
+import MathematicalPhysics.NavierStokes.BalancedTransport.Realization
+import MathematicalPhysics.NavierStokes.BalancedTransport.ElementaryTemplate
+import MathematicalPhysics.NavierStokes.BalancedTransport.EffectiveConstruction
 
 namespace OAI
 

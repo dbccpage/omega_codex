@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ClosedSerreVanishing
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroSections
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedSerreVanishing
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroSections
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Closed Twist Sections -/
 

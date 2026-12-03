@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.ExtractionBounds
+import Combinatorics.ThinTrees.ExtractionBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.CohomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.CohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
 
 /-! # Acyclic Cover -/
 

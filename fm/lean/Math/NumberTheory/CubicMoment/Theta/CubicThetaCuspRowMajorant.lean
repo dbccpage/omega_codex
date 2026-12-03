@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEisensteinBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinBounds
 
 namespace OAI
 

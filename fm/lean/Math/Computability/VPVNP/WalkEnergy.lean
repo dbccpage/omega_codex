@@ -1,4 +1,4 @@
-import computability.vpvnp.Barycenter
+import Computability.VPVNP.Barycenter
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.FieldSimp

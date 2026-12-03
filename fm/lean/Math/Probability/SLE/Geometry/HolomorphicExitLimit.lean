@@ -1,5 +1,5 @@
-import probability.sle.geometry.HarmonicExitLimit
-import probability.sle.stochastic.PlanarHolomorphicTests
+import Probability.SLE.Geometry.HarmonicExitLimit
+import Probability.SLE.Stochastic.PlanarHolomorphicTests
 
 namespace OAI
 

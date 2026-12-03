@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSmoothChartWeak
-import number_theory.cubic_moment.theta.CubicThetaArithmeticGlobalWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothChartWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticGlobalWeak
 
 namespace OAI
 

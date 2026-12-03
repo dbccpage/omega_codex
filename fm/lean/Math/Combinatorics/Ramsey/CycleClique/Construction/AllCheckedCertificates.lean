@@ -1,16 +1,16 @@
-import combinatorics.ramsey.cycle_clique.construction.CoverageK5
-import combinatorics.ramsey.cycle_clique.construction.CoverageK6
-import combinatorics.ramsey.cycle_clique.construction.CoverageK7
-import combinatorics.ramsey.cycle_clique.construction.CoverageK8
-import combinatorics.ramsey.cycle_clique.construction.CoverageK9
-import combinatorics.ramsey.cycle_clique.construction.CoverageK10
-import combinatorics.ramsey.cycle_clique.construction.CoverageK11
-import combinatorics.ramsey.cycle_clique.construction.CoverageK12
-import combinatorics.ramsey.cycle_clique.construction.CoverageK13
-import combinatorics.ramsey.cycle_clique.construction.CoverageK14
-import combinatorics.ramsey.cycle_clique.construction.CoverageK15
-import combinatorics.ramsey.cycle_clique.construction.CoverageK16
-import combinatorics.ramsey.cycle_clique.construction.CoverageK17
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK5
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK6
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK7
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK8
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK9
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK10
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK11
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK12
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK13
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK14
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK15
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK16
+import Combinatorics.Ramsey.CycleClique.Construction.CoverageK17
 
 namespace OAI
 

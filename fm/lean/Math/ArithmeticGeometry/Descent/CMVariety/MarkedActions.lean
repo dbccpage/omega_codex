@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.MarkedPeriodClassification
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
+import ArithmeticGeometry.Descent.CMVariety.MarkedPeriodClassification
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Marked Actions -/

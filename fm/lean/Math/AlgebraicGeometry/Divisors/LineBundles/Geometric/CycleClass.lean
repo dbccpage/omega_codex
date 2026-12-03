@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.GeometricClassDescent
-import algebraic_geometry.divisors.line_bundles.geometric.MapCharacterization
+import AlgebraicGeometry.Divisors.LineBundles.Principal.GeometricClassDescent
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.MapCharacterization
 
 /-! # Cycle Class -/
 

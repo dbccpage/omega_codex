@@ -1,5 +1,5 @@
-import analysis.pde.green.physical.Faces
-import analysis.pde.green.localized.Green
+import Analysis.PDE.Green.Physical.Faces
+import Analysis.PDE.Green.Localized.Green
 
 /-! The actual current and determinant Green fluxes have compatible artificial
 box faces: periodic real faces cancel and all other active faces miss the fiber. -/

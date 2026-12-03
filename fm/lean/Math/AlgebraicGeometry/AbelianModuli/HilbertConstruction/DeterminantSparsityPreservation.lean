@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LabeledDeterminantSpanCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.MonomialAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LabeledDeterminantSpanCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.MonomialAlgebra
 
 /-! # Determinant Sparsity Preservation -/
 

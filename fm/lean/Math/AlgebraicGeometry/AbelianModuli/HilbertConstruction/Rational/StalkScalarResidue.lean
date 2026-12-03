@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointResidue
 import Mathlib.RingTheory.Etale.Basic
 
 /-! # Stalk Scalar Residue -/

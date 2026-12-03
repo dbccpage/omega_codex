@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightChamberLimits
+import GroupTheory.PolycyclicRecognition.Geometry.WeightChamberLimits
 import Mathlib.Analysis.Convex.KreinMilman
 
 namespace OAI

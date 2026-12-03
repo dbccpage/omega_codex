@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularSnapshot
-import analysis.lipschitz_hilbert.phase.SourceActivePrediction
+import Analysis.LipschitzHilbert.Phase.AngularSnapshot
+import Analysis.LipschitzHilbert.Phase.SourceActivePrediction
 
 namespace OAI
 

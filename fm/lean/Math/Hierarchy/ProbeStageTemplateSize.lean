@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageFabric
-import hierarchy.ProbeStageScale
+import Hierarchy.ProbeStageFabric
+import Hierarchy.ProbeStageScale
 
 namespace OAI
 /-! # Group widths and total positions of the fixed subdivision template -/

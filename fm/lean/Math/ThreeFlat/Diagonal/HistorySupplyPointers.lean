@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryGroupedFactor
+import ThreeFlat.Diagonal.HistoryGroupedFactor
 
 namespace OAI
 /-! # Numerical source selection at a surviving or absorbed motif edge -/

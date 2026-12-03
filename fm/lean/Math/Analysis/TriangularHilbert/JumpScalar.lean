@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MeshJump
+import Analysis.TriangularHilbert.MeshJump
 
 namespace OAI
 

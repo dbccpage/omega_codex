@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.ProperTraceBase
-import number_theory.padic_hodge.integral_comparison.projective.TraceAdjunctionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ProperTraceBase
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TraceAdjunctionNaturality
 
 /-! # Proper Trace -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceDispatch
+import Computability.BorderVNP.FiniteDiagonalUnitTraceDispatch
 
 /-! # Partition of the field-weighted native tuples by their common physical tag -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.OpenCover
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.OpenCover
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientSheaf
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Coefficient Constant -/

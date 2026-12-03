@@ -1,4 +1,4 @@
-import probability.continuum_transition.Model
+import Probability.ContinuumTransition.Model
 
 namespace OAI
 

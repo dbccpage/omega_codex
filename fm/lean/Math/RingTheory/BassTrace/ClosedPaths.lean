@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.FiniteAverages
+import RingTheory.BassTrace.FiniteAverages
 
 namespace OAI
 

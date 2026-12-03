@@ -1,5 +1,5 @@
-import computability.border_vnp.CellVisitClock
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.CellVisitClock
+import Computability.BorderVNP.TeamScales
 
 /-! # Binary width of polynomially bounded private loop and address fields -/
 

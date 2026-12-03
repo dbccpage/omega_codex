@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualRepresentable
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairZeroTrivial
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualZeroTrivial
-import algebraic_geometry.pel_moduli.integral_model.PairPoincareClassOrigin
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualRepresentable
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairZeroTrivial
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualZeroTrivial
+import AlgebraicGeometry.PELModuli.IntegralModel.PairPoincareClassOrigin
 
 /-! # Pair Dual Data -/
 

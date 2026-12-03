@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TotalOneQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalOneQuasiIso
 
 /-! # Component Homology -/
 

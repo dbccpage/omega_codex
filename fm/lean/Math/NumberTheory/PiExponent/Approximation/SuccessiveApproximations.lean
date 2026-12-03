@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.approximation.ApproximationSelection
+import NumberTheory.PiExponent.Approximation.ApproximationSelection
 
 namespace OAI
 

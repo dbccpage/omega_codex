@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldAdjacentOrder
-import probability.invariant_ising.fields.FieldTerminalGenerator
+import Probability.InvariantIsing.Fields.FieldAdjacentOrder
+import Probability.InvariantIsing.Fields.FieldTerminalGenerator
 
 namespace OAI
 

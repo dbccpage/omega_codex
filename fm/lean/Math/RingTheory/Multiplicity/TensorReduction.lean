@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorIdealRange
+import RingTheory.Multiplicity.TensorIdealRange
 
 namespace OAI
 

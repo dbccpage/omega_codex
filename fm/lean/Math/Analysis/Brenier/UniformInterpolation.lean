@@ -1,7 +1,7 @@
-import analysis.brenier.AffineCertificate
-import analysis.brenier.Basic
-import analysis.brenier.BoundaryStrip
-import analysis.brenier.SupportingInterpolation
+import Analysis.Brenier.AffineCertificate
+import Analysis.Brenier.Basic
+import Analysis.Brenier.BoundaryStrip
+import Analysis.Brenier.SupportingInterpolation
 
 namespace OAI
 

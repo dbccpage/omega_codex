@@ -1,5 +1,5 @@
-import hierarchy.DescentOldSenderPhysical
-import hierarchy.DescentResetOppositeRectangle
+import Hierarchy.DescentOldSenderPhysical
+import Hierarchy.DescentResetOppositeRectangle
 
 namespace OAI
 /-! # Sending an emitted old ticket to the matching signed donor on the measured GL rows -/

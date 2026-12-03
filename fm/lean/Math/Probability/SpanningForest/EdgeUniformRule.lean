@@ -1,6 +1,6 @@
-import probability.spanning_forest.EdgeIID
-import probability.spanning_forest.EdgeAllocationMeasurable
-import probability.spanning_forest.NoCollisionExtension
+import Probability.SpanningForest.EdgeIID
+import Probability.SpanningForest.EdgeAllocationMeasurable
+import Probability.SpanningForest.NoCollisionExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.comparison.ComparisonSourceBounds
-import geometry.isometric_immersion.comparison.FiniteApproximationJets
+import Geometry.IsometricImmersion.Comparison.ComparisonSourceBounds
+import Geometry.IsometricImmersion.Comparison.FiniteApproximationJets
 
 namespace OAI
 

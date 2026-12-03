@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.FourAnchorsCounting
-import combinatorics.ryser.geometry.ProjectiveJoins
+import Combinatorics.Ryser.Incidence.FourAnchorsCounting
+import Combinatorics.Ryser.Geometry.ProjectiveJoins
 
 namespace OAI
 

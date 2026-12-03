@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.GraphFilter
-import geometry.weak_hessian.local_bounds.TripleTimeContinuity
+import Geometry.WeakHessian.LocalBounds.GraphFilter
+import Geometry.WeakHessian.LocalBounds.TripleTimeContinuity
 
 namespace OAI
 

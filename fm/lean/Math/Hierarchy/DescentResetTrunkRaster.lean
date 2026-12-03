@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkSource
-import hierarchy.DescentResetStemMetadata
+import Hierarchy.DescentResetTrunkSource
+import Hierarchy.DescentResetStemMetadata
 
 namespace OAI
 /-! # Resolving the trunk on a public host pair, for occupied and empty groups -/

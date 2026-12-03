@@ -1,5 +1,5 @@
-import probability.spanning_forest.GraphFreeKernel
-import probability.spanning_forest.FiniteCycleIncidence
+import Probability.SpanningForest.GraphFreeKernel
+import Probability.SpanningForest.FiniteCycleIncidence
 
 namespace OAI
 

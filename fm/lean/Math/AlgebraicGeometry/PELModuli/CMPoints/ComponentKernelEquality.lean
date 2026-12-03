@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ClosedCoefficientPeriods
-import algebraic_geometry.abelian_moduli.reference_family.normalized.HodgeLine
+import AlgebraicGeometry.PELModuli.CMPoints.ClosedCoefficientPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.HodgeLine
 
 /-! # Component Kernel Equality -/
 

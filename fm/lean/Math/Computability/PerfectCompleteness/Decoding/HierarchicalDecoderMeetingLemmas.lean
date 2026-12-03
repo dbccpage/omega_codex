@@ -1,10 +1,10 @@
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import computability.perfect_completeness.algebra.AffineDecoderMeeting
-import computability.perfect_completeness.algebra.RightDecoderAffineSuccess
-import computability.perfect_completeness.algebra.TensorRowAdviceLemmas
-import computability.perfect_completeness.algebra.TensorSliceDimension
-import computability.perfect_completeness.decoding.HierarchicalLeftDecoder
-import computability.perfect_completeness.reduction.FixedRows
+import Computability.PerfectCompleteness.Algebra.AffineDecoderMeeting
+import Computability.PerfectCompleteness.Algebra.RightDecoderAffineSuccess
+import Computability.PerfectCompleteness.Algebra.TensorRowAdviceLemmas
+import Computability.PerfectCompleteness.Algebra.TensorSliceDimension
+import Computability.PerfectCompleteness.Decoding.HierarchicalLeftDecoder
+import Computability.PerfectCompleteness.Reduction.FixedRows
 
 namespace OAI
 

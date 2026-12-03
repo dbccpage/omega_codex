@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ProhibitedCatalogEncoding
+import NumberTheory.TwoPoint.Walks.ProhibitedCatalogEncoding
 
 namespace OAI
 

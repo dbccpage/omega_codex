@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondSquarefreeBlock
-import number_theory.dirichlet_l.moments.MobiusHarmonicMass
+import NumberTheory.DirichletL.Moments.SecondSquarefreeBlock
+import NumberTheory.DirichletL.Moments.MobiusHarmonicMass
 
 namespace OAI
 

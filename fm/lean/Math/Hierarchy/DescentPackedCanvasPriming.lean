@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedCanvasProfile
-import hierarchy.DescentPackedResetPriming
-import hierarchy.DescentPackedCanvasPublication
+import Hierarchy.DescentPackedCanvasProfile
+import Hierarchy.DescentPackedResetPriming
+import Hierarchy.DescentPackedCanvasPublication
 
 namespace OAI
 /-! # The authentic measured estimator emitter on one fixed public RAM canvas -/

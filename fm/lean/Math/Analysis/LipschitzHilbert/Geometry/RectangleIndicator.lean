@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.RectangleArea
+import Analysis.LipschitzHilbert.Geometry.RectangleArea
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SquarePoincareEnergy
-import analysis.circle_domains.modulus.SquareQuarterOscillation
+import Analysis.CircleDomains.Sobolev.SquarePoincareEnergy
+import Analysis.CircleDomains.Modulus.SquareQuarterOscillation
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib.Analysis.Complex.Polynomial.Basic
-import analysis.quantum.ppt_square.Modular
-import analysis.quantum.ppt_square.GaloisAction
-import analysis.quantum.ppt_square.SplittingSetup
-import analysis.quantum.ppt_square.FieldExtension
-import analysis.quantum.ppt_square.EigenGalois
+import Analysis.Quantum.PPTSquare.Modular
+import Analysis.Quantum.PPTSquare.GaloisAction
+import Analysis.Quantum.PPTSquare.SplittingSetup
+import Analysis.Quantum.PPTSquare.FieldExtension
+import Analysis.Quantum.PPTSquare.EigenGalois
 
 namespace OAI
 

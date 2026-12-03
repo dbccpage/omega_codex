@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableColumnRegrouping
-import analysis.bounded_hochschild.MatrixCornerCommutant
+import Analysis.BoundedHochschild.CountableColumnRegrouping
+import Analysis.BoundedHochschild.MatrixCornerCommutant
 
 namespace OAI
 

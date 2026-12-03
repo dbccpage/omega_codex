@@ -1,5 +1,5 @@
 import Mathlib.Data.List.FinRange
-import computability.border_vnp.PackedInheritedCovers
+import Computability.BorderVNP.PackedInheritedCovers
 
 /-! # Stable public names of inherited incidence rows
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeHostScatterIncidence
-import computability.border_vnp.CubeTeamRowClock
-import computability.border_vnp.CubeTeamBudgetGuard
+import Computability.BorderVNP.CubeHostScatterIncidence
+import Computability.BorderVNP.CubeTeamRowClock
+import Computability.BorderVNP.CubeTeamBudgetGuard
 
 /-! # Charging the native host scatter to the physical team budget of Section 8.2
 

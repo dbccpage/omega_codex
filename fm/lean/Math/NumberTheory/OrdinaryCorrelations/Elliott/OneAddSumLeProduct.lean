@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.high_trace.Epsilon
-import number_theory.ordinary_correlations.high_trace.ChargeKappaPos
-import number_theory.ordinary_correlations.absolute_defect.OneBounded
-import number_theory.ordinary_correlations.absolute_defect.Core
-import number_theory.ordinary_correlations.absolute_defect.CorePrime
-import number_theory.ordinary_correlations.absolute_defect.PrimeWeight
-import number_theory.ordinary_correlations.elliott.PrimeDefect
+import NumberTheory.OrdinaryCorrelations.HighTrace.Epsilon
+import NumberTheory.OrdinaryCorrelations.HighTrace.ChargeKappaPos
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Core
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CorePrime
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeWeight
+import NumberTheory.OrdinaryCorrelations.Elliott.PrimeDefect
 
 namespace OAI
 

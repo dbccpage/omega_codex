@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.LatticeVector
+import Probability.Ballisticity.Geometry.LatticeVector
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SubsetThinning
-import number_theory.joint_dickman.counting.CoefficientDomination
+import NumberTheory.JointDickman.Amplification.SubsetThinning
+import NumberTheory.JointDickman.Counting.CoefficientDomination
 
 namespace OAI
 

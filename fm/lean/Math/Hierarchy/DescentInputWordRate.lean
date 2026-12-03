@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredInputNumbers
-import hierarchy.DescentRegisteredWidthCalendar
+import Hierarchy.DescentRegisteredInputNumbers
+import Hierarchy.DescentRegisteredWidthCalendar
 
 namespace OAI
 /-! # One date rate for both physically copied predecessor fields -/

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.UniformDirectional
+import Geometry.NodalSets.Elliptic.UniformDirectional
 
 namespace OAI
 

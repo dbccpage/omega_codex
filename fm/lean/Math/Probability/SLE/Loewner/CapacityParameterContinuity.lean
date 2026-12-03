@@ -1,4 +1,4 @@
-import probability.sle.loewner.CapacityForwardDerivative
+import Probability.SLE.Loewner.CapacityForwardDerivative
 
 namespace OAI
 

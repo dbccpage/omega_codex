@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.FullColumnTheorem
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
 
 namespace OAI
 

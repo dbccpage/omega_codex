@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.LocalAffineMoments
-import geometry.rcd.coordinates.EuclideanAffineTaylor
+import Geometry.RCD.Harmonic.LocalAffineMoments
+import Geometry.RCD.Coordinates.EuclideanAffineTaylor
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 
 namespace OAI

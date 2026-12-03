@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalOnline
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalGroups
-import combinatorics.edit_approximation.binary.BinaryCachedContinuation
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalOnline
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalGroups
+import Combinatorics.EditApproximation.Binary.BinaryCachedContinuation
 
 namespace OAI
 

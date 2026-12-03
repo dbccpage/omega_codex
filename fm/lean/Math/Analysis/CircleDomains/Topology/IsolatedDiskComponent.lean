@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.AnalyticCircleImage
+import Analysis.CircleDomains.Topology.AnalyticCircleImage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.lattice_passage.ProductVariance
+import Probability.LatticePassage.ProductVariance
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

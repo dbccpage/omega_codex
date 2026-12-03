@@ -1,4 +1,4 @@
-import geometry.rcd.heat.EntropyPowerBarrier
+import Geometry.RCD.Heat.EntropyPowerBarrier
 
 namespace OAI
 

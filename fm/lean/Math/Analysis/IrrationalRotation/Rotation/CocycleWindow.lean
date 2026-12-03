@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductScaleCocycleWindow
-import analysis.irrational_rotation.product.ProductCocycleWindow
-import analysis.irrational_rotation.rotation.CircleCocycleWindow
-import analysis.irrational_rotation.rotation.ProjectionCocycleWindow
+import Analysis.IrrationalRotation.Product.ProductScaleCocycleWindow
+import Analysis.IrrationalRotation.Product.ProductCocycleWindow
+import Analysis.IrrationalRotation.Rotation.CircleCocycleWindow
+import Analysis.IrrationalRotation.Rotation.ProjectionCocycleWindow
 
 

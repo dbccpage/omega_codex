@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistogramNetwork
+import Computability.BorderVNP.PackedHistogramNetwork
 import Mathlib.Order.Preorder.Finite
 
 /-! # Deterministic simultaneous weighted bucket queries

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import number_theory.ostmann.construction.SmoothGiantPrior
+import NumberTheory.Ostmann.Construction.SmoothGiantPrior
 
 namespace OAI
 

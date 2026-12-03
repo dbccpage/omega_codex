@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.ModuleRestriction
-import algebraic_geometry.hilbert_scheme.presentations.localized.DegreePieces
-import algebraic_geometry.hilbert_scheme.presentations.WeightedFreeModules
-import algebraic_geometry.hilbert_scheme.presentations.LaurentRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.ModuleRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.DegreePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedFreeModules
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentRestriction
 
 /-! # Module Restriction -/
 

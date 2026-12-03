@@ -1,6 +1,6 @@
-import topology.artin_groups.harmonic.Coset
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedProfile
+import Topology.ArtinGroups.Harmonic.Coset
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedProfile
 
 namespace OAI
 

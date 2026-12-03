@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.IncomingLossRate
-import mathematical_physics.boltzmann.collision.SphereIsometryMeasure
+import MathematicalPhysics.Boltzmann.Branching.IncomingLossRate
+import MathematicalPhysics.Boltzmann.Collision.SphereIsometryMeasure
 import Mathlib.Probability.Kernel.Composition.MeasureComp
 import Mathlib.Probability.Kernel.Composition.Prod
 

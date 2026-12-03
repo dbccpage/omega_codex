@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzIndex
+import Computability.BorderVNP.CoverLorentzIndex
 
 /-!
 # Short words in the congruence layers

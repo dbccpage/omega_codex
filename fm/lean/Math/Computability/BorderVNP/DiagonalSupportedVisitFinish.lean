@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalLocalPacketFinish
-import computability.border_vnp.DiagonalUniformPostReceipt
-import computability.border_vnp.DiagonalSignedPreparedOperands
+import Computability.BorderVNP.DiagonalLocalPacketFinish
+import Computability.BorderVNP.DiagonalUniformPostReceipt
+import Computability.BorderVNP.DiagonalSignedPreparedOperands
 
 /-! # Actual finish receipts and clocks after the full supported pre-call program -/
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.local.GeneralQuadraticAlgebra
-import representation_theory.weil.local.GeneralGaussianCoefficient
-import representation_theory.weil.local.NormalizedFresnel
+import RepresentationTheory.Weil.Local.GeneralQuadraticAlgebra
+import RepresentationTheory.Weil.Local.GeneralGaussianCoefficient
+import RepresentationTheory.Weil.Local.NormalizedFresnel
 
 /-! # General Fresnel Operator -/
 

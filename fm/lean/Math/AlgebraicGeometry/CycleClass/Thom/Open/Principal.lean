@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.RationalOrderTransport
-import algebraic_geometry.cycle_class.thom.PushforwardFiber
+import AlgebraicGeometry.CycleClass.Thom.RationalOrderTransport
+import AlgebraicGeometry.CycleClass.Thom.PushforwardFiber
 
 /-! # Principal -/
 

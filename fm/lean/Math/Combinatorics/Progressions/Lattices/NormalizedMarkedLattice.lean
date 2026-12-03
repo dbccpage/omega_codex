@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MarkedPureEvaluation
+import Combinatorics.Progressions.Estimates.MarkedPureEvaluation
 
 namespace OAI
 

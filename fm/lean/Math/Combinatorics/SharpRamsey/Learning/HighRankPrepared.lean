@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.HighRankReplacement
-import combinatorics.sharp_ramsey.windows.GoodPopulation
-import combinatorics.sharp_ramsey.reciprocal.PreparedReciprocal
-import combinatorics.sharp_ramsey.marking.HighRankConflict
+import Combinatorics.SharpRamsey.Execution.HighRankReplacement
+import Combinatorics.SharpRamsey.Windows.GoodPopulation
+import Combinatorics.SharpRamsey.Reciprocal.PreparedReciprocal
+import Combinatorics.SharpRamsey.Marking.HighRankConflict
 
 namespace OAI
 

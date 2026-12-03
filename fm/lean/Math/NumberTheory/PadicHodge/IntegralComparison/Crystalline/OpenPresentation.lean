@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCover
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCover
 
 /-! # Open Presentation -/
 

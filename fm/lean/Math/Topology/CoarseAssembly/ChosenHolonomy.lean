@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.FiniteWords
-import topology.coarse_assembly.TranscendentalUnit
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.FiniteWords
+import Topology.CoarseAssembly.TranscendentalUnit
 
 namespace OAI
 

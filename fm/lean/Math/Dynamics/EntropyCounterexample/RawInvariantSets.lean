@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.SkewProduct
+import Dynamics.EntropyCounterexample.SkewProduct
 
 namespace OAI
 

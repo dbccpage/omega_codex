@@ -1,8 +1,8 @@
-import combinatorics.complete_crossing.DrawingMarks
-import combinatorics.crossing.CurveDiskIsolation
-import combinatorics.crossing.FiniteDiskCollar
-import combinatorics.crossing.IntervalSegmentStrict
-import combinatorics.crossing.OrderedPassages
+import Combinatorics.CompleteCrossing.DrawingMarks
+import Combinatorics.Crossing.CurveDiskIsolation
+import Combinatorics.Crossing.FiniteDiskCollar
+import Combinatorics.Crossing.IntervalSegmentStrict
+import Combinatorics.Crossing.OrderedPassages
 
 namespace OAI
 

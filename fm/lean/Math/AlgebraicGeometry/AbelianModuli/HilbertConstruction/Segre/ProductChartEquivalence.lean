@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProductChartMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProductChartMaps
 
 /-! # Product Chart Equivalence -/
 

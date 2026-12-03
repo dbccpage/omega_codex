@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.VectorStateTracialRepresentation
+import Analysis.KadisonKastler.VectorStateTracialRepresentation
 
 namespace OAI
 

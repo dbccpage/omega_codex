@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.PositiveBlocks
+import Analysis.DirectCrouzeix.PositiveBlocks
 
 namespace OAI
 

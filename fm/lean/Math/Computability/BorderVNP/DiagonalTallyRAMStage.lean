@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalTallyRAMFrame
-import computability.border_vnp.DiagonalTallyRAMTrace
-import computability.border_vnp.DiagonalTallyRAMValues
-import computability.border_vnp.DiagonalTallyBitsPack
+import Computability.BorderVNP.DiagonalTallyRAMFrame
+import Computability.BorderVNP.DiagonalTallyRAMTrace
+import Computability.BorderVNP.DiagonalTallyRAMValues
+import Computability.BorderVNP.DiagonalTallyBitsPack
 
 /-! # Linked execution of the complete distributed tally stage
 

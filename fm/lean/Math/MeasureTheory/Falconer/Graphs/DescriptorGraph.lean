@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SuffixScales
-import measure_theory.falconer.graphs.EligibleDyadicGraph
+import MeasureTheory.Falconer.Estimates.SuffixScales
+import MeasureTheory.Falconer.Graphs.EligibleDyadicGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteClipping
+import Combinatorics.KMedian.Probability.FiniteClipping
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularLimitFiniteEuclidean
-import geometry.rcd.metric.IsometricBallMeasure
-import geometry.rcd.metric.PowerBallFullImage
+import Geometry.RCD.Coordinates.RegularLimitFiniteEuclidean
+import Geometry.RCD.Metric.IsometricBallMeasure
+import Geometry.RCD.Metric.PowerBallFullImage
 
 namespace OAI
 

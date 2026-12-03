@@ -1,9 +1,9 @@
-import computability.vpvnp.GraphCertificateExtraction
-import computability.vpvnp.LinearNormalization
-import computability.vpvnp.MacaulayRelations
-import computability.vpvnp.MonicGraphRelation
-import computability.vpvnp.PerronBounds
-import computability.vpvnp.PerronRelation
+import Computability.VPVNP.GraphCertificateExtraction
+import Computability.VPVNP.LinearNormalization
+import Computability.VPVNP.MacaulayRelations
+import Computability.VPVNP.MonicGraphRelation
+import Computability.VPVNP.PerronBounds
+import Computability.VPVNP.PerronRelation
 
 /-! # The effective weak Nullstellensatz bound for the evaluator
 

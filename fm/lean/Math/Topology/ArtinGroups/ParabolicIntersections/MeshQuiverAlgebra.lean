@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshQuiverWords
+import Topology.ArtinGroups.ParabolicIntersections.MeshQuiverWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.SplitAtPlace
-import representation_theory.theta.adelic.AllNonsplitAtPlace
+import RepresentationTheory.Theta.Adelic.SplitAtPlace
+import RepresentationTheory.Theta.Adelic.AllNonsplitAtPlace
 
 /-! # All Places Local Splitting -/
 

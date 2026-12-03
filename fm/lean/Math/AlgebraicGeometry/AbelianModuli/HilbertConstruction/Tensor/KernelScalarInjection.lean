@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Monomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.KernelScalarExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Monomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.KernelScalarExactness
 
 /-! # Kernel Scalar Injection -/
 

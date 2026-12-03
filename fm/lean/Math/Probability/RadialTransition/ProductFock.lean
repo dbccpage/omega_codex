@@ -1,4 +1,4 @@
-import probability.radial_transition.ConfigurationMaps
+import Probability.RadialTransition.ConfigurationMaps
 
 namespace OAI
 

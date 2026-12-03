@@ -1,5 +1,5 @@
-import computability.finite_compiler.Rewriting
-import computability.finite_compiler.Effectivity
+import Computability.FiniteCompiler.Rewriting
+import Computability.FiniteCompiler.Effectivity
 
 namespace OAI
 

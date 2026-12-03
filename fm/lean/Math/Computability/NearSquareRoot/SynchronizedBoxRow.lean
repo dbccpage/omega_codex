@@ -1,8 +1,8 @@
-import computability.near_square_root.SynchronizedBoxPlan
-import computability.near_square_root.SynchronizedBatchSlotProduct
-import computability.near_square_root.SynchronizedBoxLayout
-import computability.near_square_root.SynchronizedScheduleStages
-import computability.near_square_root.SynchronizedStageAdjoint
+import Computability.NearSquareRoot.SynchronizedBoxPlan
+import Computability.NearSquareRoot.SynchronizedBatchSlotProduct
+import Computability.NearSquareRoot.SynchronizedBoxLayout
+import Computability.NearSquareRoot.SynchronizedScheduleStages
+import Computability.NearSquareRoot.SynchronizedStageAdjoint
 
 /-! # Decoding the individual physical coordinates and rows of a computed box -/
 

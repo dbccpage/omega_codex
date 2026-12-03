@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.AdditionSieveDensity
+import NumberTheory.JointDickman.Arithmetic.AdditionSieveDensity
 
 namespace OAI
 

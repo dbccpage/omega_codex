@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.InputReduction
+import Probability.BenjaminiSchramm.InputReduction
 
 namespace OAI
 

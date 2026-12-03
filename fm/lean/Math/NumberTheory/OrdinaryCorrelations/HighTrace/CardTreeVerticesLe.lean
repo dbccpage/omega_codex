@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.TreeOccurrencesEmptyOfFree
+import NumberTheory.OrdinaryCorrelations.HighTrace.TreeOccurrencesEmptyOfFree
 
 namespace OAI
 

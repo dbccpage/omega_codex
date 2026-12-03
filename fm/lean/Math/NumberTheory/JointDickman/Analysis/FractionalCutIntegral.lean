@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.FractionalPowerHorizontal
+import NumberTheory.JointDickman.Analysis.FractionalPowerHorizontal
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.Normed.Group.Bounded
 

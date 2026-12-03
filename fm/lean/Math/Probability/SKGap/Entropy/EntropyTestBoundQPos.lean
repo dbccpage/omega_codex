@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.entropy.ScalarEntropyTarget
+import Probability.SKGap.Entropy.ScalarEntropyTarget
 
 namespace OAI
 

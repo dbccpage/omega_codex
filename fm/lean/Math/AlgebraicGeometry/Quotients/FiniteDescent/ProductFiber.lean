@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.FamilyCechBaseChange
-import algebraic_geometry.quotients.finite_descent.CechCoverConstructionEquality
-import algebraic_geometry.quotients.finite_descent.CartesianBundle
+import AlgebraicGeometry.Quotients.FiniteDescent.FamilyCechBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.CechCoverConstructionEquality
+import AlgebraicGeometry.Quotients.FiniteDescent.CartesianBundle
 
 /-! # Product Fiber -/
 

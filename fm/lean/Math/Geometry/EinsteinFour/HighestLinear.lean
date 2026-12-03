@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestCoordinates
+import Geometry.EinsteinFour.HighestCoordinates
 
 namespace OAI
 

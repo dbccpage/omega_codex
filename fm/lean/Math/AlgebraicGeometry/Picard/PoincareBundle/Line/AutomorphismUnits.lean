@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.LineEndomorphisms
+import AlgebraicGeometry.Isogenies.NeighborCounting.LineEndomorphisms
 
 /-! # Automorphism Units -/
 

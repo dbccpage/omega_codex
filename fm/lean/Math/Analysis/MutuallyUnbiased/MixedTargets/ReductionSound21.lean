@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.mixed_targets.ReductionData21
-import analysis.mutually_unbiased.mixed_semantics.Sound26
-import analysis.mutually_unbiased.mixed_semantics.Sound27
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionData21
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound26
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound27
 
 namespace OAI
 

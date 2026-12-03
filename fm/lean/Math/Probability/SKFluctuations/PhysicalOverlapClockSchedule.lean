@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalForkSumMoments
+import Probability.SKFluctuations.PhysicalForkSumMoments
 
 namespace OAI
 

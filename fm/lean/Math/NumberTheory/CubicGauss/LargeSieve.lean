@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.Recurrence
+import NumberTheory.CubicGauss.Recurrence
 
 namespace OAI
 

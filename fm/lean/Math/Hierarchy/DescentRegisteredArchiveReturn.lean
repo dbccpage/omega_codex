@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisterArchiveInduction
+import Hierarchy.DescentRegisterArchiveInduction
 
 namespace OAI
 /-! # Attaching a returned archive to the physical move that wrote it -/

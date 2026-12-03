@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.WitnessProgramBodyCode
-import optimization.linear_programming.recovery.MaskedPreparationCost
-import optimization.linear_programming.ram.CallablePublicDecision
+import Optimization.LinearProgramming.Recovery.WitnessProgramBodyCode
+import Optimization.LinearProgramming.Recovery.MaskedPreparationCost
+import Optimization.LinearProgramming.RAM.CallablePublicDecision
 
 /-! The ordinary finite RAM and its dimension-only public clock, shared by all scalar fields. -/
 

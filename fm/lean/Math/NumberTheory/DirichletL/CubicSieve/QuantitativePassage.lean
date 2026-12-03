@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.InputEnergy
+import NumberTheory.DirichletL.MeanSquare.InputEnergy
 
 namespace OAI
 

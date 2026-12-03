@@ -1,7 +1,7 @@
-import algebraic_geometry.stable_coordinate.GradedDegeneration
-import algebraic_geometry.stable_coordinate.LaurentPresentation
-import algebraic_geometry.stable_coordinate.LaurentWeightedMap
-import algebraic_geometry.stable_coordinate.LaurentLNDDescent
+import AlgebraicGeometry.StableCoordinate.GradedDegeneration
+import AlgebraicGeometry.StableCoordinate.LaurentPresentation
+import AlgebraicGeometry.StableCoordinate.LaurentWeightedMap
+import AlgebraicGeometry.StableCoordinate.LaurentLNDDescent
 
 namespace OAI
 

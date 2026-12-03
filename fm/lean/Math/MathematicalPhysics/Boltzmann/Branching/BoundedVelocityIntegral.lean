@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.FiniteDepthKernelOrder
+import MathematicalPhysics.Boltzmann.Compactness.FiniteDepthKernelOrder
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 
 namespace OAI

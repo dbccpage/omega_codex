@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairNumerators
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsLinear
+import NumberTheory.Ostmann.Arithmetic.HistoryPairNumerators
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsLinear
 
 namespace OAI
 

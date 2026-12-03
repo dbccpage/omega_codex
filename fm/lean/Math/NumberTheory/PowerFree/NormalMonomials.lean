@@ -1,4 +1,4 @@
-import number_theory.power_free.Sieve
+import NumberTheory.PowerFree.Sieve
 
 namespace OAI
 

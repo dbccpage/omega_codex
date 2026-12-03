@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.LabelSize
-import combinatorics.k_median_recovery.branching.BlueBlocksMachine
-import combinatorics.k_median_recovery.branching.BlueTable
+import Combinatorics.KMedianRecovery.Encoding.LabelSize
+import Combinatorics.KMedianRecovery.Branching.BlueBlocksMachine
+import Combinatorics.KMedianRecovery.Branching.BlueTable
 
 namespace OAI
 

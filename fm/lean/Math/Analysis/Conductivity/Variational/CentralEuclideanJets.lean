@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CentralEuclideanBridge
+import Analysis.Conductivity.Variational.CentralEuclideanBridge
 
 namespace OAI
 

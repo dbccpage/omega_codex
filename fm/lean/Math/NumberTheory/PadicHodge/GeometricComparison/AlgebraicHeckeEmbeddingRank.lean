@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.AlgebraicHeckeComparisons
-import number_theory.padic_hodge.geometric_comparison.TowerFilteredHeckeRank
-import number_theory.padic_hodge.geometric_comparison.HeckeCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicHeckeComparisons
+import NumberTheory.PadicHodge.GeometricComparison.TowerFilteredHeckeRank
+import NumberTheory.PadicHodge.GeometricComparison.HeckeCoefficient
 
 /-! # Algebraic Hecke Embedding Rank -/
 

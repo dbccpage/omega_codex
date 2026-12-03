@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.bilinear.InvariantSystem
-import number_theory.arithmetic_groups.lattices.AveragedGramMatrix
-import number_theory.arithmetic_groups.lattices.RationalSubspaceDensity
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.InvariantSystem
+import NumberTheory.ArithmeticGroups.Lattices.AveragedGramMatrix
+import NumberTheory.ArithmeticGroups.Lattices.RationalSubspaceDensity
 
 /-! # Form Descent -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafScalarLoad
-import computability.vpvnp.PrimedCounterVirtualFuel
+import Computability.VPVNP.PairSimulationLeafScalarLoad
+import Computability.VPVNP.PrimedCounterVirtualFuel
 
 /-!
 # Scalar sources for initializing the virtual verifier's private stacks

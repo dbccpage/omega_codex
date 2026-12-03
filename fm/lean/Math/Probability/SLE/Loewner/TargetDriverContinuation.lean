@@ -1,5 +1,5 @@
-import probability.sle.MomentGauge
-import probability.sle.geometry.RestartContinuationKernel
+import Probability.SLE.MomentGauge
+import Probability.SLE.Geometry.RestartContinuationKernel
 
 namespace OAI
 

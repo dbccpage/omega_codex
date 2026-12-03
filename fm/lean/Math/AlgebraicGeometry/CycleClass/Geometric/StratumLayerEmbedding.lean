@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.AnalyticSupportFiltration
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothImmersion
-import algebraic_geometry.complex_points.analytic.StratumSeparation
+import AlgebraicGeometry.CycleClass.Geometric.AnalyticSupportFiltration
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.StratumSeparation
 
 /-! # Stratum Layer Embedding -/
 

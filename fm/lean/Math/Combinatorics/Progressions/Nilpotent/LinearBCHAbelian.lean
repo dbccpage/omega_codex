@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Lie.BaseChange
-import combinatorics.progressions.nilpotent.BCHNonlinearRemainder
+import Combinatorics.Progressions.Nilpotent.BCHNonlinearRemainder
 
 namespace OAI
 

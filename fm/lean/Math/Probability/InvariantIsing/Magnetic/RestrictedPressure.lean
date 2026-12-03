@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinPrior
-import probability.invariant_ising.pressure.Concentration
+import Probability.InvariantIsing.Magnetic.RestrictedSpinPrior
+import Probability.InvariantIsing.Pressure.Concentration
 
 namespace OAI
 

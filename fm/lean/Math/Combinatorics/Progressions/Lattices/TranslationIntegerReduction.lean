@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import combinatorics.progressions.geometry.TopSupportSubstitution
-import combinatorics.progressions.polynomial.PolynomialTranslationActionCompatibility
+import Combinatorics.Progressions.Geometry.TopSupportSubstitution
+import Combinatorics.Progressions.Polynomial.PolynomialTranslationActionCompatibility
 
 namespace OAI
 

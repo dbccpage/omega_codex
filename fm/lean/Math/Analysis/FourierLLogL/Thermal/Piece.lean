@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.History
+import Analysis.FourierLLogL.Thermal.History
 
 /-! # Finite input pieces and spectra, using counting measure for the observation coordinate -/
 

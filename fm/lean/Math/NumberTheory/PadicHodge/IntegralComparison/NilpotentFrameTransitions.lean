@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.closed.PowerLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FromOpenFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReindexedOpenFrameTransitions
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PowerLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FromOpenFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReindexedOpenFrameTransitions
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Nilpotent Frame Transitions -/

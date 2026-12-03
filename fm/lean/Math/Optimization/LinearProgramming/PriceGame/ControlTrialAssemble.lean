@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialPackets
+import Optimization.LinearProgramming.PriceGame.ControlTrialPackets
 
 namespace OAI
 namespace Optimization

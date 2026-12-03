@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Products
+import Geometry.LatticeCovering.Products
 
 namespace OAI
 

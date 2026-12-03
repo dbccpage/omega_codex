@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedRowSlicedIdealCoordinates
+import Combinatorics.Progressions.Geometry.AllocatedRowSlicedIdealCoordinates
 
 namespace OAI
 

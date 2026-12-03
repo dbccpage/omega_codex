@@ -8,7 +8,7 @@ import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Tactic
 import Mathlib.Topology.Algebra.ConstMulAction
 import Mathlib.Topology.DiscreteSubset
-import combinatorics.progressions.estimates.RationalImageIntersections
+import Combinatorics.Progressions.Estimates.RationalImageIntersections
 
 namespace OAI
 

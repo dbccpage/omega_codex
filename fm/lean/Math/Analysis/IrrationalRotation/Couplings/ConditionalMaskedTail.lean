@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.MaskedCauchySchwarz
-import analysis.irrational_rotation.analysis.MaskedTail
+import Analysis.IrrationalRotation.Analysis.MaskedCauchySchwarz
+import Analysis.IrrationalRotation.Analysis.MaskedTail
 
 namespace OAI
 

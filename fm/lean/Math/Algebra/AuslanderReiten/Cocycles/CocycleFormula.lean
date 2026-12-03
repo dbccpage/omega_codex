@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cocycles.SparseCocycle
-import algebra.auslander_reiten.cocycles.CocycleDifferential
+import Algebra.AuslanderReiten.Cocycles.SparseCocycle
+import Algebra.AuslanderReiten.Cocycles.CocycleDifferential
 import Mathlib.Algebra.Module.BigOperators
 import Mathlib.Tactic.Module
 

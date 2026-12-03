@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.support.PurityChart
+import Geometry.Borsuk.Support.PurityChart
 
 namespace OAI
 

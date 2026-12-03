@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleIso
 import Mathlib.AlgebraicGeometry.Fiber
 
 /-! # Line Bundle Proper Triviality -/

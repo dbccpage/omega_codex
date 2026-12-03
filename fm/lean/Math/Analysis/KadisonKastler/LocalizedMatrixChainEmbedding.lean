@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixChainEmbedding
-import analysis.kadison_kastler.LocalizedGroupEmbedding
+import Analysis.KadisonKastler.MatrixChainEmbedding
+import Analysis.KadisonKastler.LocalizedGroupEmbedding
 
 namespace OAI
 

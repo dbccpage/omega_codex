@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Analytic.Uniqueness
-import number_theory.ostmann.zero_density.RealCharacterComplexification
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterComplexification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.FullCoefficientGrid
+import NumberTheory.Ostmann.QuadraticCenter.FullCoefficientGrid
 
 namespace OAI
 

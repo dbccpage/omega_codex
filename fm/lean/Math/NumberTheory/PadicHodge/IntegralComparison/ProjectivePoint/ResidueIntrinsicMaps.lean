@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueRefinementCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueRefinementCoordinates
 
 /-! # Residue Intrinsic Maps -/
 

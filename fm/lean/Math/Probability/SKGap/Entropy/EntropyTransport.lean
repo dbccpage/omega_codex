@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ScalarFixedPointJoined
+import Probability.SKGap.Localization.ScalarFixedPointJoined
 
 namespace OAI
 

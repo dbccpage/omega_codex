@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryBufferedSharedCost
+import Combinatorics.EditApproximation.Queries.QueryBufferedSharedCost
 
 namespace OAI
 

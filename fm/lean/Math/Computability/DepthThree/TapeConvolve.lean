@@ -1,4 +1,4 @@
-import computability.depth_three.TapeConvolutionPrepare
+import Computability.DepthThree.TapeConvolutionPrepare
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.IsometricCylinderEmbedding
-import geometry.cylinder_covering.barycentric.LocalDictionary
+import Geometry.CylinderCovering.Convexity.IsometricCylinderEmbedding
+import Geometry.CylinderCovering.Barycentric.LocalDictionary
 
 namespace OAI
 

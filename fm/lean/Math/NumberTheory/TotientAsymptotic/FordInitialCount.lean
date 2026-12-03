@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordInitialFiber
+import NumberTheory.TotientAsymptotic.FordInitialFiber
 
 namespace OAI
 

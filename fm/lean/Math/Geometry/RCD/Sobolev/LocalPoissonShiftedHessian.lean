@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.RegularCoreShiftedMeasure
-import geometry.rcd.metric.ShiftedRadonBounds
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
-import geometry.rcd.coordinates.LocalConstantRepresentative
-import geometry.rcd.metric.LocalDensitySource
+import Geometry.RCD.Coordinates.RegularCoreShiftedMeasure
+import Geometry.RCD.Metric.ShiftedRadonBounds
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Coordinates.LocalConstantRepresentative
+import Geometry.RCD.Metric.LocalDensitySource
 
 namespace OAI
 

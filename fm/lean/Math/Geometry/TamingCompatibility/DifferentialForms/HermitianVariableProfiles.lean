@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianCoefficientBounds
+import Geometry.TamingCompatibility.DifferentialForms.HermitianCoefficientBounds
 
 namespace OAI
 

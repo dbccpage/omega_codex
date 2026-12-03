@@ -1,4 +1,4 @@
-import algebra.depth_five.DegreeDistances
+import Algebra.DepthFive.DegreeDistances
 
 namespace OAI
 

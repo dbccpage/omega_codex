@@ -1,6 +1,6 @@
-import computability.vpvnp.CursorRouteChecker
-import computability.vpvnp.PrimedCounterGuessWord
-import computability.vpvnp.PairSimulationRouteSuccessorWord
+import Computability.VPVNP.CursorRouteChecker
+import Computability.VPVNP.PrimedCounterGuessWord
+import Computability.VPVNP.PairSimulationRouteSuccessorWord
 
 /-!
 # Native mask geometry at a cursor position

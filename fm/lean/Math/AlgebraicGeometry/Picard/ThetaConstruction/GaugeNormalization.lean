@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.InfinitesimalGauge
-import representation_theory.theta.geometric.dual.CoefficientHolomorphic
-import representation_theory.theta.geometric.UnitaryAutomorphyRigidity
+import AlgebraicGeometry.Picard.ThetaConstruction.InfinitesimalGauge
+import RepresentationTheory.Theta.Geometric.Dual.CoefficientHolomorphic
+import RepresentationTheory.Theta.Geometric.UnitaryAutomorphyRigidity
 
 /-! # Gauge Normalization -/
 

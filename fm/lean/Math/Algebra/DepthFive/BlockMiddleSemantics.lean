@@ -1,5 +1,5 @@
-import algebra.depth_five.UpperBlockData
-import algebra.depth_five.MatrixPathSemantics
+import Algebra.DepthFive.UpperBlockData
+import Algebra.DepthFive.MatrixPathSemantics
 
 namespace OAI
 

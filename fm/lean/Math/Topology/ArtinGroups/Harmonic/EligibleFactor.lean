@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.realizations.DeligneRankBound
-import topology.artin_groups.harmonic.EligibleWithin
-import topology.artin_groups.harmonic.BinaryProductBoundary
+import Topology.ArtinGroups.Realizations.DeligneRankBound
+import Topology.ArtinGroups.Harmonic.EligibleWithin
+import Topology.ArtinGroups.Harmonic.BinaryProductBoundary
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Projection
+import Geometry.Hirsch.Projection
 
 noncomputable section
 

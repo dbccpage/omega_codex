@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.RationalSort
-import combinatorics.k_median_recovery.recovery.BottomMath
+import Combinatorics.KMedianRecovery.Encoding.RationalSort
+import Combinatorics.KMedianRecovery.Recovery.BottomMath
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PicardSmoothCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.PicardInclusionFaithfulness
-import representation_theory.theta.geometric.ParameterizedPicardClass
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PicardSmoothCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.PicardInclusionFaithfulness
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
 
 /-! # Represented Poincare Parameter -/
 

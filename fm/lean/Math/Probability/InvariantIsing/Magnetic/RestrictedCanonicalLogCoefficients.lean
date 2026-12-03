@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPhysicalLogCoefficients
-import probability.invariant_ising.magnetic.RestrictedConstantHaarLog
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalLogCoefficients
+import Probability.InvariantIsing.Magnetic.RestrictedConstantHaarLog
 
 namespace OAI
 

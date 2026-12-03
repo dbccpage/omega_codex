@@ -1,4 +1,4 @@
-import probability.radial_transition.BoxEnsembles
+import Probability.RadialTransition.BoxEnsembles
 
 namespace OAI
 

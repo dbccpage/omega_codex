@@ -1,5 +1,5 @@
-import computability.border_vnp.CellTeamSupplementalClock
-import computability.border_vnp.RoutingISATypedNativeValue
+import Computability.BorderVNP.CellTeamSupplementalClock
+import Computability.BorderVNP.RoutingISATypedNativeValue
 
 /-! # Live operand words and charged histories through the native private-cell stage -/
 

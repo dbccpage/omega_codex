@@ -1,5 +1,5 @@
-import analysis.planar_endpoint.GraphDistribution
-import analysis.planar_endpoint.information.ConditioningLimits
-import analysis.planar_endpoint.information.EventLimits
-import analysis.planar_endpoint.information.FiltrationCosts
-import analysis.planar_endpoint.information.SamplingLimits
+import Analysis.PlanarEndpoint.GraphDistribution
+import Analysis.PlanarEndpoint.Information.ConditioningLimits
+import Analysis.PlanarEndpoint.Information.EventLimits
+import Analysis.PlanarEndpoint.Information.FiltrationCosts
+import Analysis.PlanarEndpoint.Information.SamplingLimits

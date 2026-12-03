@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.OrientedDoubleTransition
+import Geometry.SurfaceImmersion.Whitney.OrientedDoubleTransition
 
 namespace OAI
 

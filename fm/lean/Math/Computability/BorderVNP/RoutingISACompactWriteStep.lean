@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACompactWriteModel
+import Computability.BorderVNP.RoutingISACompactWriteModel
 
 /-! # Safe native emission of a single packed bit -/
 

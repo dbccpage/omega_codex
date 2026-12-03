@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalCoproductComparison
-import combinatorics.chromatic.walls.UnitalCoproductNaturality
-import combinatorics.chromatic.shuffle.PolynomialExtendInjective
-import combinatorics.chromatic.walls.TensorGradeFunctor
+import Combinatorics.Chromatic.Shuffle.UnitalCoproductComparison
+import Combinatorics.Chromatic.Walls.UnitalCoproductNaturality
+import Combinatorics.Chromatic.Shuffle.PolynomialExtendInjective
+import Combinatorics.Chromatic.Walls.TensorGradeFunctor
 
 namespace OAI
 

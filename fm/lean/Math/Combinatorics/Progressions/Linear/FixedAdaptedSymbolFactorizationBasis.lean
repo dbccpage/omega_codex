@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UnnormalizedCommonSymbolFactorization
-import combinatorics.progressions.nilpotent.NiltestVerticalBounds
+import Combinatorics.Progressions.Estimates.UnnormalizedCommonSymbolFactorization
+import Combinatorics.Progressions.Nilpotent.NiltestVerticalBounds
 
 namespace OAI
 

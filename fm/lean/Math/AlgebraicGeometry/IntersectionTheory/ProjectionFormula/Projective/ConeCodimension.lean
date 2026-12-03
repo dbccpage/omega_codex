@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeDimension
-import algebraic_geometry.intersection_theory.projection_formula.finite.Codimension
-import algebraic_geometry.intersection_theory.projection_formula.projective.Dimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Codimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Dimension
 
 /-! # Cone Codimension -/
 

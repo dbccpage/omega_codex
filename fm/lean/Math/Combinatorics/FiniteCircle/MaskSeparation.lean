@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.CircleWords
+import Combinatorics.FiniteCircle.CircleWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.asymptotics.Convergence
-import analysis.laughlin.three_body.Basic
+import Analysis.Laughlin.Asymptotics.Convergence
+import Analysis.Laughlin.ThreeBody.Basic
 
 namespace OAI
 

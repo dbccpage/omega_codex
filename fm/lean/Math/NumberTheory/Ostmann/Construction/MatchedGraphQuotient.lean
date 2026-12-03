@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DirichletGraphFactor
-import number_theory.ostmann.characters.PermutedAdditiveCancellation
+import NumberTheory.Ostmann.ZeroDensity.DirichletGraphFactor
+import NumberTheory.Ostmann.Characters.PermutedAdditiveCancellation
 
 namespace OAI
 

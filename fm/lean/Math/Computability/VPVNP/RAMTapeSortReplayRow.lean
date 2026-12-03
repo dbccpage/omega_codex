@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortReplaySlot
-import computability.vpvnp.RAMTapeSortRowModel
+import Computability.VPVNP.RAMTapeSortReplaySlot
+import Computability.VPVNP.RAMTapeSortRowModel
 
 /-! # Comparison outcomes and flags on one physical sorting row -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MatchedIntervalCoverage
-import analysis.circle_domains.rigidity.MatchedCommonPoints
+import Analysis.CircleDomains.Rigidity.MatchedIntervalCoverage
+import Analysis.CircleDomains.Rigidity.MatchedCommonPoints
 
 namespace OAI
 

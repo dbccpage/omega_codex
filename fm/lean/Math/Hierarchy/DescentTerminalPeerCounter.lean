@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalNeighborVolume
-import hierarchy.DescentTerminalPointerGather
+import Hierarchy.DescentTerminalNeighborVolume
+import Hierarchy.DescentTerminalPointerGather
 
 namespace OAI
 /-! # The shared terminal table counting all true grains to a selected neighbor -/

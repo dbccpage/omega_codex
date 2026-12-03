@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.TensorMetric
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Curvature
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.TensorMetric
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Curvature
 
 /-! # Metric Twists -/
 

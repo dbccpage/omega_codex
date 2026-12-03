@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyScatter
-import computability.border_vnp.RoutingISAInverse
+import Computability.BorderVNP.DiagonalTallyScatter
+import Computability.BorderVNP.RoutingISAInverse
 
 /-! # Correctness and trace uniqueness of the native tally scatter loop -/
 

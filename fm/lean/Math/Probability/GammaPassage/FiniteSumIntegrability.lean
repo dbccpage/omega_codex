@@ -1,5 +1,5 @@
-import probability.gamma_passage.FiniteTilt
-import probability.gamma_passage.FirstMoment
+import Probability.GammaPassage.FiniteTilt
+import Probability.GammaPassage.FirstMoment
 
 namespace OAI
 

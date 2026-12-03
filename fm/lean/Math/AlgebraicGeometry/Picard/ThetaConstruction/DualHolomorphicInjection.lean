@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.LiftedGaugeTranslation
-import representation_theory.theta.geometric.HermitianTranslationCharacter
+import AlgebraicGeometry.Picard.ThetaConstruction.LiftedGaugeTranslation
+import RepresentationTheory.Theta.Geometric.HermitianTranslationCharacter
 
 /-! # Dual Holomorphic Injection -/
 

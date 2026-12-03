@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.Ring
-import computability.bin_packing.computation.Machine
+import Computability.BinPacking.Computation.Machine
 
 namespace OAI
 

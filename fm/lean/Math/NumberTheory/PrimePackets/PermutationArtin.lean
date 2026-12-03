@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.ArtinEuler
-import number_theory.prime_packets.FrobeniusCoset
+import NumberTheory.PrimePackets.ArtinEuler
+import NumberTheory.PrimePackets.FrobeniusCoset
 
 namespace OAI
 

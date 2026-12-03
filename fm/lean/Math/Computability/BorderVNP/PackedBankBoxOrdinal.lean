@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedStableOffsets
-import computability.border_vnp.PackedLookup
+import Computability.BorderVNP.PackedStableOffsets
+import Computability.BorderVNP.PackedLookup
 
 /-! # Stable box numbers inside a merged cell
 

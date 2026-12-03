@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterHistoryOrder
-import three_flat.diagonal.TraceLocalNetwork
+import Hierarchy.TaggedShorterHistoryOrder
+import ThreeFlat.Diagonal.TraceLocalNetwork
 
 namespace OAI
 /-! # Trivalent predecessor checks on the actual sorted record bits -/

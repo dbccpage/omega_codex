@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.HypersurfaceNormalCover
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.Global.HypersurfaceNormalCover
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
 
 /-! # Intrinsic Normal Open Refinement -/
 

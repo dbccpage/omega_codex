@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapHandlerAction
-import computability.vpvnp.PairSimulationMapHandlerClock
-import computability.vpvnp.PairSimulationMapEntryExact
+import Computability.VPVNP.PairSimulationMapHandlerAction
+import Computability.VPVNP.PairSimulationMapHandlerClock
+import Computability.VPVNP.PairSimulationMapEntryExact
 
 /-! # Counting an actual finite matrix action from its trace
 

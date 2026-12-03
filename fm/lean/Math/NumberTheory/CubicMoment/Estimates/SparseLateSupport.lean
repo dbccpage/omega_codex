@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SparseDivisorRankin
-import number_theory.cubic_moment.estimates.ModelOverlapCounting
+import NumberTheory.CubicMoment.Estimates.SparseDivisorRankin
+import NumberTheory.CubicMoment.Estimates.ModelOverlapCounting
 
 namespace OAI
 

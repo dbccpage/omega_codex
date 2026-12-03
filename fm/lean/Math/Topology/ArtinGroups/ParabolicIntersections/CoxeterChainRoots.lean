@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.NormalParabolic
-import topology.artin_groups.geometry.CartanOffNonpos
+import Topology.ArtinGroups.ParabolicIntersections.NormalParabolic
+import Topology.ArtinGroups.Geometry.CartanOffNonpos
 
 namespace OAI
 

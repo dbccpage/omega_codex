@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularGamma
-import number_theory.cubic_moment.estimates.HeckeCompletedOrder
+import NumberTheory.CubicMoment.Angular.AngularGamma
+import NumberTheory.CubicMoment.Estimates.HeckeCompletedOrder
 
 namespace OAI
 

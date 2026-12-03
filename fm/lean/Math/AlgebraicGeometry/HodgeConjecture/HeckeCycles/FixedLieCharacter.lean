@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsPointLieRanks
-import representation_theory.hecke.CoefficientResidueSquare
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsPointLieRanks
+import RepresentationTheory.Hecke.CoefficientResidueSquare
 
 /-! # Fixed Lie Character -/
 

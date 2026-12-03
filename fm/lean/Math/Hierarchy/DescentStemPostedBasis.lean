@@ -1,6 +1,6 @@
-import hierarchy.DescentDateStemRegisterRead
-import hierarchy.DescentPhysicalPublicOriginalFrame
-import hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentDateStemRegisterRead
+import Hierarchy.DescentPhysicalPublicOriginalFrame
+import Hierarchy.DescentPhysicalResetDateOutput
 
 namespace OAI
 /-! # The saved physical basis and the fourth peer register at stem entry -/

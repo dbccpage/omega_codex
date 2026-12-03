@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafArena
-import computability.vpvnp.PairSimulationNodeFieldSpace
-import computability.vpvnp.PairTraversalRows
-import computability.vpvnp.CompressorDescriptorSquare
+import Computability.VPVNP.PairSimulationLeafArena
+import Computability.VPVNP.PairSimulationNodeFieldSpace
+import Computability.VPVNP.PairTraversalRows
+import Computability.VPVNP.CompressorDescriptorSquare
 
 /-!
 # Physical terminal layout of the compressed pair

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFSupportContact
-import probability.sk_barriers.parisi.CDFSusceptibilityIntegral
+import Probability.SKBarriers.Parisi.CDFSupportContact
+import Probability.SKBarriers.Parisi.CDFSusceptibilityIntegral
 
 namespace OAI
 

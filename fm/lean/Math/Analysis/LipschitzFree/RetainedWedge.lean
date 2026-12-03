@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.Wedge
+import Analysis.LipschitzFree.Wedge
 
 namespace OAI
 

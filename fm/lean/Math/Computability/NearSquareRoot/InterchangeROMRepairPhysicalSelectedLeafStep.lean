@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageSelectBudget
+import Computability.NearSquareRoot.InterchangeROMStageSelectBudget
 
 /-! # Leaf-wise open execution on a selected native repair bank -/
 

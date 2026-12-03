@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.principal.TensorIsomorphismNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.TensorIsomorphismNeighborhood
 import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.RingTheory.Noetherian.Basic
 

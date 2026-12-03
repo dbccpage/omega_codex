@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FreeWordTensor
-import analysis.commutator.GNSVectorEmbedding
-import analysis.commutator.NormalGNS
-import analysis.commutator.TracialUltrapowerTransfer
+import Analysis.Commutator.FreeWordTensor
+import Analysis.Commutator.GNSVectorEmbedding
+import Analysis.Commutator.NormalGNS
+import Analysis.Commutator.TracialUltrapowerTransfer
 
 namespace OAI
 

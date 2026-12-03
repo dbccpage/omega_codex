@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.KernelCoordinateIdentity
-import number_theory.ostmann.characters.SparsePolydiscBlocks
+import NumberTheory.Ostmann.Quadratic.KernelCoordinateIdentity
+import NumberTheory.Ostmann.Characters.SparsePolydiscBlocks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.FirstCoverLocalPacking
-import number_theory.duke_prime_degree.geometry.ScaledMatrixBalls
+import NumberTheory.DukePrimeDegree.Geometry.FirstCoverLocalPacking
+import NumberTheory.DukePrimeDegree.Geometry.ScaledMatrixBalls
 
 namespace OAI
 

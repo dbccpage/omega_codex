@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.CanonicalRegularEndpoint
+import Algebra.AuslanderReiten.Evaluation.CanonicalRegularEndpoint
 
 namespace OAI
 

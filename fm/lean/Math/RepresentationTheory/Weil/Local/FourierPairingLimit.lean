@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FresnelLimit
+import RepresentationTheory.Weil.Local.FresnelLimit
 
 /-! # Fourier Pairing Limit -/
 

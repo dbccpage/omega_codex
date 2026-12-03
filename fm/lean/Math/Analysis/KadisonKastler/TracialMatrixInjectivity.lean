@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixTraceRetraction
-import analysis.kadison_kastler.ContractiveWeakLimit
-import analysis.kadison_kastler.IrreducibleMatrixSubfactor
+import Analysis.KadisonKastler.MatrixTraceRetraction
+import Analysis.KadisonKastler.ContractiveWeakLimit
+import Analysis.KadisonKastler.IrreducibleMatrixSubfactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFieldSpectator
-import number_theory.ostmann.construction.SpectatorProductNorm
+import NumberTheory.Ostmann.Arithmetic.MovingFieldSpectator
+import NumberTheory.Ostmann.Construction.SpectatorProductNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.BinIntervalProgram
-import combinatorics.contingency_tables.rooted.RootedCatalogGrid
-import combinatorics.contingency_tables.counting.CompanionCorrectionArithmetic
+import Combinatorics.ContingencyTables.Machines.BinIntervalProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCatalogGrid
+import Combinatorics.ContingencyTables.Counting.CompanionCorrectionArithmetic
 
 namespace OAI
 

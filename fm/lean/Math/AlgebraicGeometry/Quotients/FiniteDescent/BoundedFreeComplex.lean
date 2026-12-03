@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.BoundedFlatModel
+import AlgebraicGeometry.Quotients.FiniteDescent.BoundedFlatModel
 
 /-! # Bounded Free Complex -/
 

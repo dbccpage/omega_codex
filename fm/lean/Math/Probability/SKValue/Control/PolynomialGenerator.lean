@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_value.equations.ForcedGenerator
-import probability.sk_value.equations.PolynomialForced
-import probability.sk_value.equations.PolynomialObservable
-import probability.sk_value.processes.ForcedDiffusion
+import Probability.SKValue.Equations.ForcedGenerator
+import Probability.SKValue.Equations.PolynomialForced
+import Probability.SKValue.Equations.PolynomialObservable
+import Probability.SKValue.Processes.ForcedDiffusion
 
 namespace OAI
 

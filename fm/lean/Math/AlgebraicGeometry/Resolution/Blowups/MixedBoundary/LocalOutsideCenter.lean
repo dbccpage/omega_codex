@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.OutsideCenter
-import algebraic_geometry.resolution.blowups.boundary.OpenChartComposition
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.OutsideCenter
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartComposition
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
 
 /-! # Local Outside Center -/
 

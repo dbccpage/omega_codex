@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixFisherLiminf
+import Analysis.FreeEntropy.MatrixFisherLiminf
 
 namespace OAI
 

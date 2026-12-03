@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.CosineCovarianceBounds
-import geometry.nodal_sets.waves.LatticeTwoPointCovariance
-import geometry.nodal_sets.waves.PlaneWaveSecondMoment
+import Geometry.NodalSets.Waves.CosineCovarianceBounds
+import Geometry.NodalSets.Waves.LatticeTwoPointCovariance
+import Geometry.NodalSets.Waves.PlaneWaveSecondMoment
 
 namespace OAI
 

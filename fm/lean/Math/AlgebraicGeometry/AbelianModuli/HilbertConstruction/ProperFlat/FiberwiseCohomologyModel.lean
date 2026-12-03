@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.FiberCohomologyModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.FiberCohomologyModel
 
 /-! # Fiberwise Cohomology Model -/
 

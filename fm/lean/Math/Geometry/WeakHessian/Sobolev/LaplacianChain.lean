@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CompContDiffLipschitz
-import geometry.weak_hessian.calculus.GammaLimits
+import Geometry.WeakHessian.Sobolev.CompContDiffLipschitz
+import Geometry.WeakHessian.Calculus.GammaLimits
 
 namespace OAI
 

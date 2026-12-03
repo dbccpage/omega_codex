@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.ReversedPhysicalLength
-import analysis.circle_domains.topology.BasePathCodes
+import Analysis.CircleDomains.Modulus.ReversedPhysicalLength
+import Analysis.CircleDomains.Topology.BasePathCodes
 
 namespace OAI
 

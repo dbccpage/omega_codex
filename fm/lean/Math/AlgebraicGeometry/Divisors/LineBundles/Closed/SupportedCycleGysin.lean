@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.closed.SupportedImageGenerator
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportedImageGenerator
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
 
 /-! # Supported Cycle Gysin -/
 

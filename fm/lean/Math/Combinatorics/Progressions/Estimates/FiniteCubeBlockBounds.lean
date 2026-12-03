@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.WeightedBlockSupportScale
-import combinatorics.progressions.probability.FiniteCubeBlockLaw
+import Combinatorics.Progressions.Geometry.WeightedBlockSupportScale
+import Combinatorics.Progressions.Probability.FiniteCubeBlockLaw
 
 namespace OAI
 

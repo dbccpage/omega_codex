@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMControl
-import hierarchy.ProtocolConflictCheap
+import Hierarchy.ProtocolRAMControl
+import Hierarchy.ProtocolConflictCheap
 
 namespace OAI
 /-! # Chronological advice, conflict selection and replacement passes -/

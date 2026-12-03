@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.PositiveObstruction
-import algebra.affine_cancellation.DegenerationGrading
+import Algebra.AffineCancellation.PositiveObstruction
+import Algebra.AffineCancellation.DegenerationGrading
 
 namespace OAI
 

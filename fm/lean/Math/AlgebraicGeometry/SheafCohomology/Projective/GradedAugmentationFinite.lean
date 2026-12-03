@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedAugmentation
+import AlgebraicGeometry.SheafCohomology.Projective.GradedAugmentation
 
 /-! # Graded Augmentation Finite -/
 

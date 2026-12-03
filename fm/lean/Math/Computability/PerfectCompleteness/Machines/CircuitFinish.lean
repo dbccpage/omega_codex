@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.machines.CircuitEncodingLemmas
-import computability.unique_games.machines.MachineCloudPadding
-import computability.unique_games.machines.MachineCopy
+import Computability.PerfectCompleteness.Machines.CircuitEncodingLemmas
+import Computability.UniqueGames.Machines.MachineCloudPadding
+import Computability.UniqueGames.Machines.MachineCopy
 
 namespace OAI
 

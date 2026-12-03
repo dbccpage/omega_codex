@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.ConcreteDerived
-import algebraic_geometry.comparison.betti.holomorphic.DeRham
+import AlgebraicGeometry.Comparison.Betti.Projective.ConcreteDerived
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DeRham
 
 /-! # Concrete -/
 

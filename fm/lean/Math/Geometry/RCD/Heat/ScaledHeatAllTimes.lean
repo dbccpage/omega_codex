@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatTransportLimit
-import geometry.rcd.heat.AlmostMonotoneAllTimes
+import Geometry.RCD.Heat.ScaledHeatTransportLimit
+import Geometry.RCD.Heat.AlmostMonotoneAllTimes
 
 namespace OAI
 

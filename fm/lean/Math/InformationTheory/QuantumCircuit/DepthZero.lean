@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Count
+import InformationTheory.QuantumCircuit.Count
 
 namespace OAI
 

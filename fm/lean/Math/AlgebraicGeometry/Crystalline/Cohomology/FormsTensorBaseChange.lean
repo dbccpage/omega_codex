@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
-import number_theory.padic_hodge.geometric_comparison.integral.ExteriorPowerBaseChange
-import number_theory.padic_hodge.geometric_comparison.ExteriorPowerCongr
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarMap
-import number_theory.padic_hodge.geometric_comparison.integral.TwoFormsBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ExteriorPowerBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.ExteriorPowerCongr
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarMap
+import NumberTheory.PadicHodge.GeometricComparison.Integral.TwoFormsBaseChange
 
 /-! # Forms Tensor Base Change -/
 

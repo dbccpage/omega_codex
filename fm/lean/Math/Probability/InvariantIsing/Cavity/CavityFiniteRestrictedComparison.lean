@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityHaarRestrictedWeight
-import probability.invariant_ising.cavity.CavityLabeledRestrictedModel
-import probability.invariant_ising.cavity.CavityMovingRestrictedMoments
-import probability.invariant_ising.cavity.CavityStrictUniformPath
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedWeight
+import Probability.InvariantIsing.Cavity.CavityLabeledRestrictedModel
+import Probability.InvariantIsing.Cavity.CavityMovingRestrictedMoments
+import Probability.InvariantIsing.Cavity.CavityStrictUniformPath
 
 namespace OAI
 

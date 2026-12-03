@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachinePaddingRows
+import Combinatorics.IndependentSets.Machines.MachinePaddingRows
 
 namespace OAI
 

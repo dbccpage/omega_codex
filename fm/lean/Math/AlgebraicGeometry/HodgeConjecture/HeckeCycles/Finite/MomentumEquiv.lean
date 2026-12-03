@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TracePairing
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.RationalSubstitution
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TracePairing
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.RationalSubstitution
 
 /-! # Momentum Equiv -/
 

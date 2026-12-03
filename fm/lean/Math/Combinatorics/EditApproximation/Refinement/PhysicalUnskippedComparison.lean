@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalOnlineBand
-import combinatorics.edit_approximation.geometry.CellGroupSelection
+import Combinatorics.EditApproximation.Refinement.PhysicalOnlineBand
+import Combinatorics.EditApproximation.Geometry.CellGroupSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.SubgroupResolution
-import group_theory.polycyclic_recognition.algebra.FiniteRestriction
+import GroupTheory.PolycyclicRecognition.Finiteness.SubgroupResolution
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteRestriction
 import Mathlib.GroupTheory.Index
 
 namespace OAI

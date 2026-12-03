@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.NoetherianUniversalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.BaseChangeFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.NoetherianUniversalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.BaseChangeFunctor
 
 /-! # Iterated Section Constants -/
 

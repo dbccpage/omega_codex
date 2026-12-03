@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.MatrixPencils
-import combinatorics.honeycomb_chords.ChebyshevSystems
+import Combinatorics.HoneycombChords.MatrixPencils
+import Combinatorics.HoneycombChords.ChebyshevSystems
 
 namespace OAI
 

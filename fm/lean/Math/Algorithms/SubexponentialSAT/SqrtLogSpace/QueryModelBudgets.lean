@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramBanked
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramBanked
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.QueryModelBudgets
 open SqrtLog SqrtLog.LeafParametersProgram Circuit

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.SimpleArcDomainDensity
+import Analysis.CircleDomains.Probability.SimpleArcDomainDensity
 
 namespace OAI
 

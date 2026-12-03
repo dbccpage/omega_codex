@@ -1,4 +1,4 @@
-import analysis.separable_quotients.EvaluationCriterion
+import Analysis.SeparableQuotients.EvaluationCriterion
 
 namespace OAI
 

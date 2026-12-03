@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.exterior.ModulePresheaf
-import algebraic_geometry.comparison.betti.exterior.LocalizationNaturality
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModulePresheaf
+import AlgebraicGeometry.Comparison.Betti.Exterior.LocalizationNaturality
 
 /-! # Module Localization -/
 

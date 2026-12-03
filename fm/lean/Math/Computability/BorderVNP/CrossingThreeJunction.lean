@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingJunctionSites
-import computability.vpvnp.BalancedCircuit
+import Computability.BorderVNP.CrossingJunctionSites
+import Computability.VPVNP.BalancedCircuit
 
 /-!
 # Local tables for the split crossing tensor

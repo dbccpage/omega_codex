@@ -1,4 +1,4 @@
-import computability.integer_multiplication.earth.Splint
+import Computability.IntegerMultiplication.Earth.Splint
 
 namespace OAI
 namespace Computability

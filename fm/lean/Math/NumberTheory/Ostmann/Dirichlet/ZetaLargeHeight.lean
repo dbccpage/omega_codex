@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.ZetaZeroInequality
+import NumberTheory.Ostmann.Dirichlet.ZetaZeroInequality
 
 namespace OAI
 

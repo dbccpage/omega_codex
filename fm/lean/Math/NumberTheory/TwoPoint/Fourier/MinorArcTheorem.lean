@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcSquareLogError
+import NumberTheory.TwoPoint.Fourier.MinorArcSquareLogError
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedProfiledAdmission
-import hierarchy.DescentRegisteredSnapshotInput
-import hierarchy.DescentNamedPrefixState
-import hierarchy.DescentFixedResetGeometry
+import Hierarchy.DescentNamedProfiledAdmission
+import Hierarchy.DescentRegisteredSnapshotInput
+import Hierarchy.DescentNamedPrefixState
+import Hierarchy.DescentFixedResetGeometry
 
 namespace OAI
 open private source_cap from OAI.Hierarchy.DescentNamedOrdinaryCode

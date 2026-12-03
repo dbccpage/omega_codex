@@ -1,7 +1,7 @@
-import probability.free_ising.ising.CopyFixedPathBound
-import probability.free_ising.trees.IndexedPathVariance
-import probability.free_ising.trees.PathRerooting
-import probability.free_ising.trees.PathReverseRerooting
+import Probability.FreeIsing.Ising.CopyFixedPathBound
+import Probability.FreeIsing.Trees.IndexedPathVariance
+import Probability.FreeIsing.Trees.PathRerooting
+import Probability.FreeIsing.Trees.PathReverseRerooting
 
 namespace OAI
 

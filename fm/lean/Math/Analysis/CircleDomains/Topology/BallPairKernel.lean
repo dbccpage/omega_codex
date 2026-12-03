@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PairKernelEnergy
+import Analysis.CircleDomains.Sobolev.PairKernelEnergy
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

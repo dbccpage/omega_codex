@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialTimeMode
-import mathematical_physics.defocusing_nls.profile.RadialPhaseMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTimeMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhaseMode
 
 namespace OAI
 

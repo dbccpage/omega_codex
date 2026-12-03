@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.planar.PlanarSourceCover
-import combinatorics.sharp_ramsey.learning.EnumeratedCover
+import Combinatorics.SharpRamsey.Planar.PlanarSourceCover
+import Combinatorics.SharpRamsey.Learning.EnumeratedCover
 
 namespace OAI
 

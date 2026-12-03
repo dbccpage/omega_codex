@@ -1,4 +1,4 @@
-import number_theory.power_free.IntegralKernels
+import NumberTheory.PowerFree.IntegralKernels
 
 namespace OAI
 

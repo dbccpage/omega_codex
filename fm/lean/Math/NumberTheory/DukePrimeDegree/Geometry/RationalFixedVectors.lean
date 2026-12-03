@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.LatticeCentralizer
+import NumberTheory.DukePrimeDegree.Dynamics.LatticeCentralizer
 import Mathlib.Data.Matrix.Block
 
 namespace OAI

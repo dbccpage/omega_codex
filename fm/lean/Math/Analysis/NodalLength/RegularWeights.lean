@@ -1,4 +1,4 @@
-import analysis.nodal_length.AffineError
+import Analysis.NodalLength.AffineError
 
 namespace OAI
 

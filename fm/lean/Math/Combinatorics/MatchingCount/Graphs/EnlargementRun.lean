@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.probability.Tv
+import Combinatorics.MatchingCount.Probability.Tv
 
 namespace OAI
 

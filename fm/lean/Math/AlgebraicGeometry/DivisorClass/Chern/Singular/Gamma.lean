@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.CochainForget
-import algebraic_geometry.divisor_class.chern.rational.BettiCechSheafComparison
-import algebraic_geometry.divisor_class.chern.singular.GammaAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.Rational.CochainForget
+import AlgebraicGeometry.DivisorClass.Chern.Rational.BettiCechSheafComparison
+import AlgebraicGeometry.DivisorClass.Chern.Singular.GammaAugmentation
 
 /-! # Gamma -/
 

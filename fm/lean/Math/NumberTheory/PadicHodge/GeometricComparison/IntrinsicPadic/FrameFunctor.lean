@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameGenerators
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.RingExt
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RestrictionLaws
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameGenerators
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.RingExt
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RestrictionLaws
 
 /-! # Frame Functor -/
 

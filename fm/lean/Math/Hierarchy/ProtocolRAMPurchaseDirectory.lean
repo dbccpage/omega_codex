@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseDFS
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMPurchaseDFS
+import Hierarchy.ProtocolRAMScan
 import Mathlib.Data.Nat.Log
 
 namespace OAI

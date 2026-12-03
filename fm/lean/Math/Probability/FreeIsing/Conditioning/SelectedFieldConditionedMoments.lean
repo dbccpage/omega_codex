@@ -1,6 +1,6 @@
-import probability.free_ising.cavity.MomentTransport
-import probability.free_ising.conditioning.SelectedPosteriorEvenConditioning
-import probability.free_ising.energy.SelectedCriticalFieldMoments
+import Probability.FreeIsing.Cavity.MomentTransport
+import Probability.FreeIsing.Conditioning.SelectedPosteriorEvenConditioning
+import Probability.FreeIsing.Energy.SelectedCriticalFieldMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.open.CrystallinePDCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Open.CrystallinePDCoordinates
 
 /-! # Crystalline PD Component -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.FiniteSpectrumStepUpper
-import probability.invariant_ising.core.TrialGridApproximation
+import Probability.InvariantIsing.Core.FiniteSpectrumStepUpper
+import Probability.InvariantIsing.Core.TrialGridApproximation
 
 namespace OAI
 

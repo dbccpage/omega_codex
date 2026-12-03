@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.PhaseMean
+import Geometry.Immersion.ClosedSurface.PhaseMean
 
 namespace OAI
 

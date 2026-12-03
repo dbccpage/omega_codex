@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DoubleFamilyIsoDescent
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientLineDescent
+import AlgebraicGeometry.Picard.ThetaConstruction.DoubleFamilyIsoDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientLineDescent
 
 /-! # Finite Coefficient Line Model -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.WickResidual
-import linear_algebra.spectral_books.fermion.WickReversalSign
+import LinearAlgebra.SpectralBooks.Fermion.WickResidual
+import LinearAlgebra.SpectralBooks.Fermion.WickReversalSign
 
 /-! # Lengths of the unmatched Wick blocks -/
 

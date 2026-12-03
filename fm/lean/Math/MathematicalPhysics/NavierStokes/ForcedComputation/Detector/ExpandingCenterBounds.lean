@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingClockBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingClockBounds
 
 namespace OAI
 

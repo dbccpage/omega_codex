@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.LocalRandomDataQuery
-import combinatorics.edit_approximation.probability.FiniteQueryRestriction
-import combinatorics.edit_approximation.geometry.RefinementDataQueryWork
+import Combinatorics.EditApproximation.Geometry.LocalRandomDataQuery
+import Combinatorics.EditApproximation.Probability.FiniteQueryRestriction
+import Combinatorics.EditApproximation.Geometry.RefinementDataQueryWork
 
 namespace OAI
 

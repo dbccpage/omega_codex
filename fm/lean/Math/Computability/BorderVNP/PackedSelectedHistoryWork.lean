@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSelectedEpochNodeFrames
+import Computability.BorderVNP.PackedSelectedEpochNodeFrames
 
 /-! # Verified gates and guessed bits of all selected combining stages
 

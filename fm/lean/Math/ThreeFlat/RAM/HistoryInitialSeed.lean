@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalPinsNat
-import three_flat.ram.TraceBucketLayout
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.RAM.TraceBucketLayout
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Selected initial chronological nodes on the physical tick tape -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.F2
-import computability.min_uncut.analysis.Gradient
+import Computability.MinUncut.Estimates.F2
+import Computability.MinUncut.Analysis.Gradient
 
 namespace OAI
 

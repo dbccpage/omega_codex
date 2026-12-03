@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.JumpLevelRemoval
-import analysis.circle_domains.selection.FiniteJumpFloor
+import Analysis.CircleDomains.Selection.JumpLevelRemoval
+import Analysis.CircleDomains.Selection.FiniteJumpFloor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveImmersions
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveImmersions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Quasi Projective Parameter Cuts -/

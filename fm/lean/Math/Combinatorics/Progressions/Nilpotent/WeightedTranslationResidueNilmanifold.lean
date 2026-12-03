@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.WeightedTranslationResidueLattice
+import Combinatorics.Progressions.Lattices.WeightedTranslationResidueLattice
 
 namespace OAI
 

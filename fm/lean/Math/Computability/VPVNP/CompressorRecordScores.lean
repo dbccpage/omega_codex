@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordTable
-import computability.vpvnp.MotifAdmission
-import computability.vpvnp.ShrinkEnergy
+import Computability.VPVNP.CompressorRecordTable
+import Computability.VPVNP.MotifAdmission
+import Computability.VPVNP.ShrinkEnergy
 
 /-!
 # Computing the common layout from two word counters

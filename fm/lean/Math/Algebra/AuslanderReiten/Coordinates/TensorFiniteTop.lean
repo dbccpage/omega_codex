@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.TensorTopCoverSquares
-import algebra.auslander_reiten.coordinates.TensorFiniteLift
-import algebra.auslander_reiten.cones.TwoConeIteration
+import Algebra.AuslanderReiten.Coordinates.TensorTopCoverSquares
+import Algebra.AuslanderReiten.Coordinates.TensorFiniteLift
+import Algebra.AuslanderReiten.Cones.TwoConeIteration
 
 namespace OAI
 

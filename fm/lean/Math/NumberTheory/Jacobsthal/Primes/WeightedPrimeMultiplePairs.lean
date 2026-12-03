@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.UniformLower
-import number_theory.jacobsthal.partitions.SignedIntervalGeometry
+import NumberTheory.Jacobsthal.Estimates.UniformLower
+import NumberTheory.Jacobsthal.Partitions.SignedIntervalGeometry
 
 namespace OAI
 

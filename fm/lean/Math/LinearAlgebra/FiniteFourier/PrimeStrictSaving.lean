@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeWindowRepair
+import LinearAlgebra.FiniteFourier.PrimeWindowRepair
 import Mathlib.Analysis.SpecificLimits.Normed
 
 /-! # Choosing finite parameters for the prime tensor kernel

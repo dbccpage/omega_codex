@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineRegularOriginalRow
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineRegularOriginalRow
 
 namespace OAI
 

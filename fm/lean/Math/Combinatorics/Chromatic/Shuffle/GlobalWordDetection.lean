@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalWordPairing
+import Combinatorics.Chromatic.Shuffle.GlobalWordPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalAnalytic
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinRegularity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinRegularity
 
 namespace OAI
 

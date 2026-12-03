@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.AirySymbol
-import analysis.conductivity.fourier.SmoothPhase
+import Analysis.Conductivity.Variational.AirySymbol
+import Analysis.Conductivity.Fourier.SmoothPhase
 
 namespace OAI
 

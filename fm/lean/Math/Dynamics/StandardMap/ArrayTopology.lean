@@ -1,4 +1,4 @@
-import dynamics.standard_map.LimitActions
+import Dynamics.StandardMap.LimitActions
 
 namespace OAI
 

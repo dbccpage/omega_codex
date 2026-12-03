@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionEvaluation
-import computability.near_square_root.CRTPositionTableAction
+import Computability.NearSquareRoot.CRTPositionEvaluation
+import Computability.NearSquareRoot.CRTPositionTableAction
 
 /-! # Correctness and setup cost of the serialized bit-position schedule -/
 

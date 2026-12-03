@@ -1,4 +1,4 @@
-import geometry.riemannian.NikodymAmbientDistanceUpper
+import Geometry.Riemannian.NikodymAmbientDistanceUpper
 
 noncomputable section
 open Set Bundle Manifold

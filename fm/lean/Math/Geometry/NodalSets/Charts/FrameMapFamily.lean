@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.LocalAdaptedFrame
-import geometry.nodal_sets.charts.MetricConnectionFamilyLemmas
+import Geometry.NodalSets.Charts.LocalAdaptedFrame
+import Geometry.NodalSets.Charts.MetricConnectionFamilyLemmas
 
 namespace OAI
 

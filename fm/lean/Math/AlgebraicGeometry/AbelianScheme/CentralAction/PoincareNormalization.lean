@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.ZeroSliceScalars
-import algebraic_geometry.abelian_scheme.central_action.DualQuotientPolarization
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.AbelianScheme.CentralAction.ZeroSliceScalars
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualQuotientPolarization
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Poincare Normalization -/
 

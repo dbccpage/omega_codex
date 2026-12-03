@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.StressPropagatorDerivative
+import RepresentationTheory.VertexAlgebra.StressPropagatorDerivative
 
 namespace OAI
 

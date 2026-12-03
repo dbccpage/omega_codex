@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.sqrt_log_space.ResourceBudgets
-import algorithms.subexponential_sat.sqrt_log_space.SupportCountBridge
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleTraversal
-import algorithms.subexponential_sat.sqrt_log_space.LayoutSizes
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedMatrixNatural
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyInventory
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryRankMagnitude
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesPacking
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ResourceBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SupportCountBridge
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleTraversal
+import Algorithms.SubexponentialSAT.SqrtLogSpace.LayoutSizes
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedMatrixNatural
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyInventory
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryRankMagnitude
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesPacking
 
 /-! The new traversal charges only attained full integer signatures. Its
 predecessor rescans and complete-tuple visitors are additive, and the pair

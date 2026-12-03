@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DivisorNoncubeTotal
+import NumberTheory.CubicMoment.Estimates.DivisorNoncubeTotal
 
 namespace OAI
 

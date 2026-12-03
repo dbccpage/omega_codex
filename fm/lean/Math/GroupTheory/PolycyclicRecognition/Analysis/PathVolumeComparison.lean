@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.NormalizedPairPacking
-import group_theory.polycyclic_recognition.geometry.PairHeightCocycle
-import group_theory.polycyclic_recognition.analysis.CoarsePackingAsymptotics
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedPairPacking
+import GroupTheory.PolycyclicRecognition.Geometry.PairHeightCocycle
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePackingAsymptotics
 
 namespace OAI
 

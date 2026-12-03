@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Matrices
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import number_theory.arithmetic_groups.Trace
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Matrices
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import NumberTheory.ArithmeticGroups.Trace
 
 /-! # Diagonal Hermitian -/
 

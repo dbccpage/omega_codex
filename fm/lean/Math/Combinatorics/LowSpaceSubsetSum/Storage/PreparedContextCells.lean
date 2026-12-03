@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationInitializationCells
-import combinatorics.low_space_subset_sum.search.PreparedReaderContext
-import combinatorics.low_space_subset_sum.counting.ParentLiveBounds
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationInitializationCells
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedReaderContext
+import Combinatorics.LowSpaceSubsetSum.Counting.ParentLiveBounds
 
 namespace OAI
 

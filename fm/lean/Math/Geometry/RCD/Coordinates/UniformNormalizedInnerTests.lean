@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.UniformPhysicalInnerTests
-import geometry.rcd.metric.MeasuredAnnularMass
-import geometry.rcd.coordinates.NormalizedQuotientError
+import Geometry.RCD.Sobolev.UniformPhysicalInnerTests
+import Geometry.RCD.Metric.MeasuredAnnularMass
+import Geometry.RCD.Coordinates.NormalizedQuotientError
 
 namespace OAI
 

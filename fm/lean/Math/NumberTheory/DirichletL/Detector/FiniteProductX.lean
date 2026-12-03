@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.FiniteProductBounds
-import number_theory.dirichlet_l.hecke.Reciprocal
+import NumberTheory.DirichletL.Detector.FiniteProductBounds
+import NumberTheory.DirichletL.Hecke.Reciprocal
 
 namespace OAI
 

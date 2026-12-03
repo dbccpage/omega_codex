@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiSemicontinuity
+import Geometry.RCD.Transport.RenyiSemicontinuity
 
 namespace OAI
 

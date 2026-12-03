@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.AffineClosedImmersion
-import algebraic_geometry.complex_points.analytic.QuotientPointTopology
+import AlgebraicGeometry.Foundations.Scheme.AffineClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.QuotientPointTopology
 
 /-! # Closed Immersion Point Topology -/
 

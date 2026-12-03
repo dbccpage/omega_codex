@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.DivisibleInflection
-import number_theory.jacobsthal.probability.MarkedStripTotal
+import NumberTheory.Jacobsthal.Estimates.DivisibleInflection
+import NumberTheory.Jacobsthal.Probability.MarkedStripTotal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.AffinePolynomialTopology
+import GroupTheory.PolycyclicRecognition.Analysis.AffinePolynomialTopology
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import Mathlib.Topology.Algebra.Monoid
 

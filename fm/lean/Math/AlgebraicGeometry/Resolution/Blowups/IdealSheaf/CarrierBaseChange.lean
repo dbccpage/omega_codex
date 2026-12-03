@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruencePullback
-import algebraic_geometry.resolution.blowups.global_blowup.EtalePullback
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruencePullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtalePullback
 
 /-! # Carrier Base Change -/
 

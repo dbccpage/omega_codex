@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FiniteMellinProduct
-import number_theory.cubic_moment.angular.AngularSmoothShortFamily
-import number_theory.cubic_moment.estimates.ShortTupleMellin
+import NumberTheory.CubicMoment.Estimates.FiniteMellinProduct
+import NumberTheory.CubicMoment.Angular.AngularSmoothShortFamily
+import NumberTheory.CubicMoment.Estimates.ShortTupleMellin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.closed.BanachCompactness
-import analysis.pde.dirichlet.path.Solution
+import Analysis.PDE.Dirichlet.Closed.BanachCompactness
+import Analysis.PDE.Dirichlet.Path.Solution
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction

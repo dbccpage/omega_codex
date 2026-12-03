@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineGeometricTensor
-import representation_theory.theta.OneFormsIntrinsicLattice
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineGeometricTensor
+import RepresentationTheory.Theta.OneFormsIntrinsicLattice
 
 /-! # Single Intrinsic Cotangent Slots -/
 

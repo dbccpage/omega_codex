@@ -1,13 +1,13 @@
-import topology.artin_groups.parabolic_intersections.PointedResidueAllowed
-import topology.artin_groups.parabolic_intersections.PointedResidueHeightZero
-import topology.artin_groups.parabolic_intersections.PointedProfile
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCap
-import topology.artin_groups.harmonic.ResidueRank
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueAllowed
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueHeightZero
+import Topology.ArtinGroups.ParabolicIntersections.PointedProfile
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCap
+import Topology.ArtinGroups.Harmonic.ResidueRank
 import Mathlib
-import topology.artin_groups.parabolic_intersections.PointedRows
-import topology.artin_groups.harmonic.TieCode
-import topology.artin_groups.harmonic.ResidueHeightZeroVector
+import Topology.ArtinGroups.ParabolicIntersections.PointedRows
+import Topology.ArtinGroups.Harmonic.TieCode
+import Topology.ArtinGroups.Harmonic.ResidueHeightZeroVector
 
 namespace OAI
 

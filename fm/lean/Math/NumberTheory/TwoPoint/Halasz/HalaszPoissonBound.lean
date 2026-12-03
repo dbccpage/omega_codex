@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPoissonModes
+import NumberTheory.TwoPoint.Halasz.HalaszPoissonModes
 
 namespace OAI
 

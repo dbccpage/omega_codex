@@ -1,7 +1,7 @@
-import analysis.planar_endpoint.information.Conditioning
-import analysis.planar_endpoint.information.FiniteLaws
-import analysis.planar_endpoint.information.Sampling
-import analysis.planar_endpoint.information.WeakLimits
+import Analysis.PlanarEndpoint.Information.Conditioning
+import Analysis.PlanarEndpoint.Information.FiniteLaws
+import Analysis.PlanarEndpoint.Information.Sampling
+import Analysis.PlanarEndpoint.Information.WeakLimits
 
 namespace OAI
 

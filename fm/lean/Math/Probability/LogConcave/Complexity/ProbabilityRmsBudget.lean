@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.NodesContinuous
-import probability.log_concave.sampling.CenteringJointLaw
+import Probability.LogConcave.Numerics.NodesContinuous
+import Probability.LogConcave.Sampling.CenteringJointLaw
 
 namespace OAI
 

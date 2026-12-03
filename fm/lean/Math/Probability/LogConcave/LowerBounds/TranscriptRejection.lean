@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.GaussianProposalPotential
+import Probability.LogConcave.Analysis.GaussianProposalPotential
 
 namespace OAI
 

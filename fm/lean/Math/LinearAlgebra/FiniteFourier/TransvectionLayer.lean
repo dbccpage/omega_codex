@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 import Mathlib.LinearAlgebra.Matrix.Transvection
 
 /-! # A transvection on two selected registers

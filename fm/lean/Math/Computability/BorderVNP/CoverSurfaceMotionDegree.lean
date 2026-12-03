@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzCovering
-import computability.border_vnp.CoverHeckeCoverArea
+import Computability.BorderVNP.CoverLorentzCovering
+import Computability.BorderVNP.CoverHeckeCoverArea
 
 /-!
 # Degree of the local isometry on the hyperbolic surfaces

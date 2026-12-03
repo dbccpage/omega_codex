@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GammaLeftLine
+import NumberTheory.CubicMoment.Estimates.GammaLeftLine
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFamilyBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFamilyBounds
 
 namespace OAI
 

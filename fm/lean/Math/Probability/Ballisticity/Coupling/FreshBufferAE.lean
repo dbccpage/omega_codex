@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.FreshRowWeights
+import Probability.Ballisticity.Walk.FreshRowWeights
 
 namespace OAI
 

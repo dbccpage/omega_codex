@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MatrixScalarColumns
+import Analysis.BoundedHochschild.MatrixScalarColumns
 
 namespace OAI
 

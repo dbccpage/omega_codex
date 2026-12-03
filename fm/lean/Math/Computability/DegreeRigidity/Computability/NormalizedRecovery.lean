@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.StageNormalization
+import Computability.DegreeRigidity.Effective.StageNormalization
 
 namespace OAI
 

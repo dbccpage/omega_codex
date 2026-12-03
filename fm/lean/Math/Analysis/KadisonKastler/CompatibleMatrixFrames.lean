@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FullMatrixRefinement
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.FullMatrixRefinement
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

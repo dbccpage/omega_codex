@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.DiscreteSecondDerivative
+import NumberTheory.EgyptianFractions.DiscreteSecondDerivative

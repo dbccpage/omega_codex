@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlReplayMachine
-import optimization.linear_programming.price_game.ControlEncodingPad
+import Optimization.LinearProgramming.PriceGame.ControlReplayMachine
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPad
 
 /-! Convert a completed replay to a public dialogue action.  The suspended
 continuation keeps the original reverse reply tape and public header. -/

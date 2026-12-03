@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SchwarzschildConnection
-import geometry.relativity.cks.SchwarzschildHorizonExclusionDefinitions
+import Geometry.Relativity.CKS.SchwarzschildConnection
+import Geometry.Relativity.CKS.SchwarzschildHorizonExclusionDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CodeRealGenericLevels
-import analysis.circle_domains.selection.RankedIndependentLevel
+import Analysis.CircleDomains.Selection.CodeRealGenericLevels
+import Analysis.CircleDomains.Selection.RankedIndependentLevel
 
 namespace OAI
 

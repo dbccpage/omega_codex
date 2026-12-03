@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.StrongSourceFamilies
+import NumberTheory.Jacobsthal.Estimates.StrongSourceFamilies
 
 namespace OAI
 

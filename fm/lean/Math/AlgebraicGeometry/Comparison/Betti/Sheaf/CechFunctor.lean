@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.Resolution
-import algebraic_geometry.sheaf_cohomology.cech.FormalCoproductAdditive
+import AlgebraicGeometry.SheafCohomology.Cech.Resolution
+import AlgebraicGeometry.SheafCohomology.Cech.FormalCoproductAdditive
 
 /-! # Cech Functor -/
 

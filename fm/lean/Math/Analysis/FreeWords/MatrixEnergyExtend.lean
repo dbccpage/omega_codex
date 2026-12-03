@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.MatrixCommutantTrace
-import analysis.free_words.MatrixEnergyDecrease
-import analysis.free_words.MatrixProduct
-import analysis.free_words.MatrixReindex
+import Analysis.FreeWords.MatrixCommutantTrace
+import Analysis.FreeWords.MatrixEnergyDecrease
+import Analysis.FreeWords.MatrixProduct
+import Analysis.FreeWords.MatrixReindex
 
 namespace OAI
 

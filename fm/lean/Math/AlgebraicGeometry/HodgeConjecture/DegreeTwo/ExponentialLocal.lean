@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialM
-import algebraic_geometry.hodge_conjecture.degree_two.UniformizationEq
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialM
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.UniformizationEq
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Topology.IsLocalHomeomorph

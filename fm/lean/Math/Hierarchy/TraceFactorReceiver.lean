@@ -1,8 +1,8 @@
-import three_flat.ram.TickTerminalPadding
-import hierarchy.TraceReceiverForest
-import hierarchy.TraceReceiverInput
-import three_flat.ram.CapacityPadding
-import three_flat.ram.SelectedPadShape
+import ThreeFlat.RAM.TickTerminalPadding
+import Hierarchy.TraceReceiverForest
+import Hierarchy.TraceReceiverInput
+import ThreeFlat.RAM.CapacityPadding
+import ThreeFlat.RAM.SelectedPadShape
 
 namespace OAI
 /-! # Running the selected trace factors on a single receiver ROM

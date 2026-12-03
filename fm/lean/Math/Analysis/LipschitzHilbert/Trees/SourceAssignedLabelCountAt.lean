@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedLabelCount
-import analysis.lipschitz_hilbert.trees.SourceInhabitedLabels
+import Analysis.LipschitzHilbert.Trees.SourceAssignedLabelCount
+import Analysis.LipschitzHilbert.Trees.SourceInhabitedLabels
 
 namespace OAI
 

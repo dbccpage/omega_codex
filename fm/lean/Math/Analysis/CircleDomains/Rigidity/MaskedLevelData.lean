@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RestrictedCoordinateMarks
-import analysis.circle_domains.selection.PriorLevelFamily
-import analysis.circle_domains.selection.RealTestLevelData
+import Analysis.CircleDomains.Selection.RestrictedCoordinateMarks
+import Analysis.CircleDomains.Selection.PriorLevelFamily
+import Analysis.CircleDomains.Selection.RealTestLevelData
 
 namespace OAI
 

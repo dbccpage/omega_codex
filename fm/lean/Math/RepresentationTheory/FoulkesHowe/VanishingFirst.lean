@@ -1,7 +1,7 @@
-import representation_theory.foulkes_howe.Vanishing
-import representation_theory.foulkes_howe.BinaryVanishing
-import representation_theory.foulkes_howe.FirstTransfer
-import representation_theory.foulkes_howe.PowerSpan
+import RepresentationTheory.FoulkesHowe.Vanishing
+import RepresentationTheory.FoulkesHowe.BinaryVanishing
+import RepresentationTheory.FoulkesHowe.FirstTransfer
+import RepresentationTheory.FoulkesHowe.PowerSpan
 
 namespace OAI
 

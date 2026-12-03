@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonHeads
-import algebraic_geometry.resolution.blowups.CarrierCenterBaseChange
-import algebraic_geometry.resolution.blowups.CarrierBlowupEtaleSquare
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonHeads
+import AlgebraicGeometry.Resolution.Blowups.CarrierCenterBaseChange
+import AlgebraicGeometry.Resolution.Blowups.CarrierBlowupEtaleSquare
 
 /-! # Carrier Prefix Etale Base -/
 

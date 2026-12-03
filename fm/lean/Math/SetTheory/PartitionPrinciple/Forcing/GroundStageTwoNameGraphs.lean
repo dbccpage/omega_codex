@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.StageTwoClosureData
+import SetTheory.PartitionPrinciple.Transfinite.StageTwoClosureData
 
 namespace OAI
 

@@ -3,7 +3,7 @@ import Mathlib.RingTheory.IntegralClosure.GoingDown
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.RingTheory.Polynomial.IsIntegral
 import Mathlib.RingTheory.Ideal.Height
-import algebraic_geometry.divisor_class.chern.IntegralDimension
+import AlgebraicGeometry.DivisorClass.Chern.IntegralDimension
 
 /-! # Height -/
 

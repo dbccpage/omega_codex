@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.MomentRescaling
-import probability.ballisticity.estimates.SuccessfulScaledTail
+import Probability.Ballisticity.Estimates.MomentRescaling
+import Probability.Ballisticity.Estimates.SuccessfulScaledTail
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnBounds
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnResidual
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnRemote
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleOscillatoryBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnResidual
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnRemote
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleOscillatoryBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.Interface
-import computability.near_square_root.InterchangeSplitVisits
+import Computability.IntegerMultiplication.Interface
+import Computability.NearSquareRoot.InterchangeSplitVisits
 
 /-! # Release an encoded arithmetic packet with plain bit output
 

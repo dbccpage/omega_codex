@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameChartNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartAlgebraEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameChartNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartAlgebraEmbedding
 
 /-! # Ambient Normalization -/
 

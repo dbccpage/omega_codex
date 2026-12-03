@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ZeroLocus
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCone
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AnalyticFibers
-import algebraic_geometry.complex_points.analytic.ProjectiveCharts
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ZeroLocus
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCone
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AnalyticFibers
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCharts
 
 /-! # Cone Charts -/
 

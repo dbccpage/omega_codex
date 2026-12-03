@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.Decomposition
+import Analysis.MumfordShah.Decomposition
 
 namespace OAI
 

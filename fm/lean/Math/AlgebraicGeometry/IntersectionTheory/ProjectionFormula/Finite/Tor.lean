@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.Projectives
-import algebraic_geometry.intersection_theory.projection_formula.DerivedBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.tor.Flat
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Projectives
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DerivedBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Flat
 
 /-! # Tor -/
 

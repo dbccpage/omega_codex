@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.currents.GeneralPush
-import geometry.cat0_fillings.prism.ClosedFamily
-import geometry.cat0_fillings.prism.ConeMass
+import Geometry.CAT0Fillings.Currents.GeneralPush
+import Geometry.CAT0Fillings.Prism.ClosedFamily
+import Geometry.CAT0Fillings.Prism.ConeMass
 
 namespace OAI
 

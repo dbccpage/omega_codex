@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalBadPairExpansion
-import number_theory.ostmann.construction.DiagonalCounterpartReindexFinal
+import NumberTheory.Ostmann.Construction.DiagonalBadPairExpansion
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexFinal
 
 namespace OAI
 

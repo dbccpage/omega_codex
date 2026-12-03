@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordOperands
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # The public initial state at the first processor

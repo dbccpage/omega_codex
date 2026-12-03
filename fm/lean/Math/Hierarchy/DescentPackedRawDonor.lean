@@ -1,7 +1,7 @@
-import hierarchy.DescentNativeDonorROM
-import hierarchy.DescentPackedDonorEncoding
-import hierarchy.DescentRawCableRoles
-import hierarchy.DescentPackedRegroup
+import Hierarchy.DescentNativeDonorROM
+import Hierarchy.DescentPackedDonorEncoding
+import Hierarchy.DescentRawCableRoles
+import Hierarchy.DescentPackedRegroup
 
 namespace OAI
 /-! # One shared local lookup reports all eleven ordinary roles of each old donor -/

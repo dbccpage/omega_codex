@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalCohortArena
+import Hierarchy.DescentTerminalCohortArena
 
 namespace OAI
 /-! # The emitted roster, stable relative ranks and counts share one native sorting pass -/

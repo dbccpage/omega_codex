@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AmpleSlopeAlgebra
-import number_theory.pi_exponent.ampleness.NakaiInductionStep
+import NumberTheory.PiExponent.Ampleness.AmpleSlopeAlgebra
+import NumberTheory.PiExponent.Ampleness.NakaiInductionStep
 
 namespace OAI
 

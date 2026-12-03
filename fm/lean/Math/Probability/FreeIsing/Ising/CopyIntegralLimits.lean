@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.IntegralProcess
-import probability.free_ising.brownian.IntegralTransport
-import probability.free_ising.ising.CanonicalPosteriorStops
+import Probability.FreeIsing.Brownian.IntegralProcess
+import Probability.FreeIsing.Brownian.IntegralTransport
+import Probability.FreeIsing.Ising.CanonicalPosteriorStops
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.DerivativeConstant
-import number_theory.ordinary_correlations.absolute_defect.Twist
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DerivativeConstant
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Twist
 
 namespace OAI
 

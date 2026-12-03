@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.BindingBase
+import Analysis.CoulombIonization.Variational.BindingBase
 
 namespace OAI
 

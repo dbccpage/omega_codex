@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalOriginalFundedPlacementReturn
-import computability.border_vnp.DiagonalCalendarIssuedRowEmission
-import computability.border_vnp.DiagonalCalendarBareOwnedHostWords
-import computability.border_vnp.DiagonalCalendarLookupHostKeys
-import computability.border_vnp.DiagonalCalendarHostReportAtCells
-import computability.border_vnp.DiagonalReturnedEntryPlacement
-import computability.border_vnp.DiagonalSlottedReturnedReport
+import Computability.BorderVNP.DiagonalOriginalFundedPlacementReturn
+import Computability.BorderVNP.DiagonalCalendarIssuedRowEmission
+import Computability.BorderVNP.DiagonalCalendarBareOwnedHostWords
+import Computability.BorderVNP.DiagonalCalendarLookupHostKeys
+import Computability.BorderVNP.DiagonalCalendarHostReportAtCells
+import Computability.BorderVNP.DiagonalReturnedEntryPlacement
+import Computability.BorderVNP.DiagonalSlottedReturnedReport
 
 /-! # Funding the argument on the original installed source
 

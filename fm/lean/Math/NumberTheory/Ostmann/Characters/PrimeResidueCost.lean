@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PrimeFrequencyExposure
+import NumberTheory.Ostmann.Characters.PrimeFrequencyExposure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.GenerationCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.OpenSubsetMatching
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceCondition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.GenerationCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.OpenSubsetMatching
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceCondition
 
 /-! # Generation Gluing -/
 

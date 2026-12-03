@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.LinearEvenMoment
-import probability.binary_sweep.grid_bounds.BoardOverlap
+import Probability.BinarySweep.FiniteLaws.LinearEvenMoment
+import Probability.BinarySweep.GridBounds.BoardOverlap
 
 namespace OAI
 

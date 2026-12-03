@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationDefs
-import number_theory.ostmann.arithmetic.HistoryBulkGoodPatternAggregationBasic
-import number_theory.ostmann.arithmetic.HistoryCompensationBiasedKernelSumSymbolic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGoodPatternAggregationBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationBiasedKernelSumSymbolic
 
 namespace OAI
 

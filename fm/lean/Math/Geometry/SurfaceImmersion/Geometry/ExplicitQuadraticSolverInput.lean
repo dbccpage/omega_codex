@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticTargetBudget
-import geometry.surface_immersion.geometry.QuadraticOverlapSupports
-import geometry.surface_immersion.correction.PolynomialInputNorm
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticTargetBudget
+import Geometry.SurfaceImmersion.Geometry.QuadraticOverlapSupports
+import Geometry.SurfaceImmersion.Correction.PolynomialInputNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedMoveTariff
-import hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentRetainedMoveTariff
+import Hierarchy.DescentOrdinaryOverlapReserve
 
 namespace OAI
 /-! # The retained reset shuffle pays for packed rows and one half-word table allowance -/

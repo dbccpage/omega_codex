@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.CoefficientSecondFiniteness
-import number_theory.padic_hodge.integral_comparison.crystalline.CechPresheafExactness
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoefficientSecondFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CechPresheafExactness
 
 /-! # Cech Cover -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongSobolev
-import algebraic_geometry.complex_multiplication.hodge_comparison.EuclideanGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongSobolev
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EuclideanGradient
 
 /-! # Strong Sobolev Operators -/
 

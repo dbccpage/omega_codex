@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryRegroupRefs
-import computability.border_vnp.CellPacketGeometryLiveRun
+import Computability.BorderVNP.CellPacketGeometryRegroupRefs
+import Computability.BorderVNP.CellPacketGeometryLiveRun
 
 /-! # Fixed positions of the scalar row block and its true site-owner source pins -/
 

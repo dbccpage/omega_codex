@@ -1,4 +1,4 @@
-import probability.switch_chain.PairInternalRedundancy
+import Probability.SwitchChain.PairInternalRedundancy
 
 namespace OAI
 

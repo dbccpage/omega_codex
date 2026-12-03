@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.BoxEnergyPoincare
+import Analysis.Conductivity.Geometry.BoxEnergyPoincare
 
 namespace OAI
 

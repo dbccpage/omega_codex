@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicModelCompactness
+import Geometry.RCD.Harmonic.HarmonicModelCompactness
 
 namespace OAI
 

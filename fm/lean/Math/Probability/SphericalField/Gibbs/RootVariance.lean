@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.gaussian.Rotations
+import Probability.SphericalField.Gaussian.Rotations
 
 namespace OAI
 

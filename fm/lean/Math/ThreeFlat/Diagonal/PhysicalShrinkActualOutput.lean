@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkSuccessor
-import three_flat.diagonal.CompressorSuccessorFiles
-import three_flat.diagonal.ShrinkRowScan
+import ThreeFlat.Diagonal.PhysicalShrinkSuccessor
+import ThreeFlat.Diagonal.CompressorSuccessorFiles
+import ThreeFlat.Diagonal.ShrinkRowScan
 
 namespace OAI
 /-! # The branch-specific image of the actual binary shrinking stage -/

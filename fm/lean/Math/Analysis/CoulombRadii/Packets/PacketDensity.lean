@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.spectral_theory.FermiPacketSpectralTrace
+import Analysis.CoulombRadii.SpectralTheory.FermiPacketSpectralTrace
 
 namespace OAI
 

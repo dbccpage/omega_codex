@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistorySiteModelRows
-import computability.border_vnp.ShortenEnrichedNamedProgram
+import Computability.BorderVNP.PackedHistorySiteModelRows
+import Computability.BorderVNP.ShortenEnrichedNamedProgram
 
 /-! # The physical named run supplies the row coherence of private-site replay
 

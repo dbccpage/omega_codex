@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.ModuleDifferential
-import algebraic_geometry.sheaf_cohomology.cech.Augmentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ModuleDifferential
+import AlgebraicGeometry.SheafCohomology.Cech.Augmentation
 
 /-! # Module Augmentation -/
 

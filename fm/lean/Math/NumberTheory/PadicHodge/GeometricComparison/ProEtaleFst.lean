@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.WeaklyEtale
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
+import NumberTheory.PadicHodge.GeometricComparison.WeaklyEtale
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
 
 /-! # Pro Etale Fst -/
 

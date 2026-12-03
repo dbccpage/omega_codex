@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.GlobalAlignedParentCoordinates
+import Combinatorics.BalancedRyser.Local.GlobalAlignedParentCoordinates
 
 namespace OAI
 

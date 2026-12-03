@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.VanishingVariationAffineLimit
+import Geometry.RCD.Harmonic.VanishingVariationAffineLimit
 
 namespace OAI
 

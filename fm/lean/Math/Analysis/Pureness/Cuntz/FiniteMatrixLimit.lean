@@ -1,4 +1,4 @@
-import analysis.pureness.operators.FiniteCorners
+import Analysis.Pureness.Operators.FiniteCorners
 import Mathlib.Algebra.Colimit.DirectLimit
 
 namespace OAI

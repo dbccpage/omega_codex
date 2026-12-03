@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenCanonicalChart
-import computability.border_vnp.ShortenCombiningStep
+import Computability.BorderVNP.ShortenCanonicalChart
+import Computability.BorderVNP.ShortenCombiningStep
 
 /-!
 # Slotwise canonical placement for a real combined pack

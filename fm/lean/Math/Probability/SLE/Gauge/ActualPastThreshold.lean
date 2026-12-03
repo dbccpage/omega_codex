@@ -1,4 +1,4 @@
-import probability.sle.mass.PastThresholdMass
+import Probability.SLE.Mass.PastThresholdMass
 
 namespace OAI
 

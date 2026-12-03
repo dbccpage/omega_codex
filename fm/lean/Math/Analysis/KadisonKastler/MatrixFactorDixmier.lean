@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TypeIIIDixmier
+import Analysis.KadisonKastler.TypeIIIDixmier
 
 namespace OAI
 

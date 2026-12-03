@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.DirichletReduction
-import optimization.linear_programming.lattice.LLLScale
-import optimization.linear_programming.lattice.Precision
+import Optimization.LinearProgramming.Lattice.DirichletReduction
+import Optimization.LinearProgramming.Lattice.LLLScale
+import Optimization.LinearProgramming.Lattice.Precision
 
 /-! Compute the common denominator and numerators directly from the first LLL output row. -/
 

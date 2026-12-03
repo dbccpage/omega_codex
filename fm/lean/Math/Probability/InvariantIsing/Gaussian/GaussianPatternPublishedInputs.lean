@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianPatternOrbitLaw
-import probability.invariant_ising.spectral.ScaledSpectralSigned
-import probability.invariant_ising.pressure.RandomPressureMain
+import Probability.InvariantIsing.Gaussian.GaussianPatternOrbitLaw
+import Probability.InvariantIsing.Spectral.ScaledSpectralSigned
+import Probability.InvariantIsing.Pressure.RandomPressureMain
 
 namespace OAI
 

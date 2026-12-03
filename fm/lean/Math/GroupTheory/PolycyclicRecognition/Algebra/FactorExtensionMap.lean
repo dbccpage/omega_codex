@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NonabelianFactorSystem
+import GroupTheory.PolycyclicRecognition.Algebra.NonabelianFactorSystem
 import Mathlib.GroupTheory.GroupExtension.Defs
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.AnchorInteraction
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSizeFrequency
-import number_theory.ostmann.characters.TemplateOneSidedPhaseQuotient
+import NumberTheory.Ostmann.Characters.AnchorInteraction
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSizeFrequency
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseQuotient
 
 namespace OAI
 

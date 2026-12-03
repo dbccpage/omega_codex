@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GaussianKMSShift
-import analysis.kadison_kastler.GaussianStateCoefficient
+import Analysis.KadisonKastler.GaussianKMSShift
+import Analysis.KadisonKastler.GaussianStateCoefficient
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRotationProbability
-import probability.invariant_ising.cavity.CavityGroupedGram
-import probability.invariant_ising.cavity.CavitySampledBlocks
+import Probability.InvariantIsing.Cavity.CavityRotationProbability
+import Probability.InvariantIsing.Cavity.CavityGroupedGram
+import Probability.InvariantIsing.Cavity.CavitySampledBlocks
 
 namespace OAI
 

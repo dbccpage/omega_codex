@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.TameGraphFlatChart
-import geometry.cannon.planar_graphs.Region
+import Geometry.Cannon.PlaneTopology.TameGraphFlatChart
+import Geometry.Cannon.PlanarGraphs.Region
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionChoiceScan
+import Computability.BorderVNP.TransmissionChoiceScan
 
 /-! # Exact effects and chronological choices of a sparse transmission dispatch -/
 

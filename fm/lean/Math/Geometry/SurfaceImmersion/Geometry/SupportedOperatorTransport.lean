@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SupportedCoordinateChange
+import Geometry.SurfaceImmersion.Atlas.SupportedCoordinateChange
 
 namespace OAI
 

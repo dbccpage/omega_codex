@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSpecialization
+import Computability.NearSquareRoot.InterchangeSpecialization
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!

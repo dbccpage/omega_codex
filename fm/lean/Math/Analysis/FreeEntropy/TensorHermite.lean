@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianHermite
+import Analysis.FreeEntropy.GaussianHermite
 
 namespace OAI
 

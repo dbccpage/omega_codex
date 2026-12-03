@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.FreshReplicaKernel
+import Probability.Perceptron.Cavity.FreshReplicaKernel
 
 namespace OAI
 

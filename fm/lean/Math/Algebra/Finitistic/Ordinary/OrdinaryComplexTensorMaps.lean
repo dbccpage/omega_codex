@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTensorBimap
-import algebra.finitistic.ordinary.OrdinaryShiftSign
+import Algebra.Finitistic.Ordinary.OrdinaryTensorBimap
+import Algebra.Finitistic.Ordinary.OrdinaryShiftSign
 
 namespace OAI
 noncomputable section

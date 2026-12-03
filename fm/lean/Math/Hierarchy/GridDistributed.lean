@@ -1,12 +1,12 @@
-import hierarchy.GridNativeEvaluator
-import three_flat.ram.CapacityPadding
-import hierarchy.GridDescription
-import hierarchy.GridThroughIdle
-import hierarchy.GridSelector
-import hierarchy.GridProgrammed
-import hierarchy.GridTickAddresses
-import hierarchy.FactorSchedule
-import three_flat.diagonal.NativeTrace
+import Hierarchy.GridNativeEvaluator
+import ThreeFlat.RAM.CapacityPadding
+import Hierarchy.GridDescription
+import Hierarchy.GridThroughIdle
+import Hierarchy.GridSelector
+import Hierarchy.GridProgrammed
+import Hierarchy.GridTickAddresses
+import Hierarchy.FactorSchedule
+import ThreeFlat.Diagonal.NativeTrace
 
 namespace OAI
 /-! # The genuine history and wire summands on the self-programmed grid

@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.InverseShellIntegrability
-import measure_theory.falconer.estimates.ScalarInverseTransfer
+import MeasureTheory.Falconer.Shells.InverseShellIntegrability
+import MeasureTheory.Falconer.Estimates.ScalarInverseTransfer
 
 namespace OAI
 

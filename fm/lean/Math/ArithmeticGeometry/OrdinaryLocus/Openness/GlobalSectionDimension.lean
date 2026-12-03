@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-! # Global Section Dimension -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.OrderedRankDescent
+import Computability.BorderVNP.OrderedRankDescent
 
 /-!
 # Border size using circuits with constants in the ground field

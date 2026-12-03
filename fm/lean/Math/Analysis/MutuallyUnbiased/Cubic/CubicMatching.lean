@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.cubic.CubicRoots
-import analysis.mutually_unbiased.cubic.CubicHadamard
+import Analysis.MutuallyUnbiased.Cubic.CubicRoots
+import Analysis.MutuallyUnbiased.Cubic.CubicHadamard
 
 namespace OAI
 

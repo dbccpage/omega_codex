@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BooleanNetworkFurther
+import Computability.QuantumFactoring.BooleanNetworkFurther
 
 namespace OAI
 

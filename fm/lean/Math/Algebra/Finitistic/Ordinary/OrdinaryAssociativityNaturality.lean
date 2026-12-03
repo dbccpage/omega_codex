@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBalancedAssociativity
-import algebra.finitistic.ordinary.OrdinaryTensorExactness
+import Algebra.Finitistic.Ordinary.OrdinaryBalancedAssociativity
+import Algebra.Finitistic.Ordinary.OrdinaryTensorExactness
 
 namespace OAI
 noncomputable section

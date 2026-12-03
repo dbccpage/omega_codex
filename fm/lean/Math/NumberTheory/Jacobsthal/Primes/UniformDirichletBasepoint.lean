@@ -1,5 +1,5 @@
 import StrongPNT.Erdos970.PNT5_Strong
-import number_theory.jacobsthal.siegel.Main
+import NumberTheory.Jacobsthal.Siegel.Main
 
 namespace OAI
 

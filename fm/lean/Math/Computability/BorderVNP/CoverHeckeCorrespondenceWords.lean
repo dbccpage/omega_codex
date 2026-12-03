@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverHeckeCorrespondence
+import Computability.BorderVNP.CoverHeckeCorrespondence
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sigma

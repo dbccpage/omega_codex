@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.PicardNumericalDegree
+import AlgebraicGeometry.FormalGeometry.Completion.PicardNumericalDegree
 
 /-! # Numerical Degree Properties -/
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PositiveStateRepresentative
-import analysis.kadison_kastler.ModularCoisometryBicentralizer
-import analysis.kadison_kastler.SpatialBicentralizer
-import analysis.kadison_kastler.PositiveReferenceModular
+import Analysis.KadisonKastler.PositiveStateRepresentative
+import Analysis.KadisonKastler.ModularCoisometryBicentralizer
+import Analysis.KadisonKastler.SpatialBicentralizer
+import Analysis.KadisonKastler.PositiveReferenceModular
 
 namespace OAI
 

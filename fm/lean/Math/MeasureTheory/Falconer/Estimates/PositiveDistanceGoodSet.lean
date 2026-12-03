@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.DescriptorMasks
+import MeasureTheory.Falconer.Recursion.DescriptorMasks
 
 namespace OAI
 

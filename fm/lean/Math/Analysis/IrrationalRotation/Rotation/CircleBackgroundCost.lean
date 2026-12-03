@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.CircleBackgroundBumps
+import Analysis.IrrationalRotation.Rotation.CircleBackgroundBumps
 
 namespace OAI
 

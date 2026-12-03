@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import number_theory.pi_exponent.polynomials.PolynomialLocalUnmixedness
+import NumberTheory.PiExponent.Polynomials.PolynomialLocalUnmixedness
 
 namespace OAI
 

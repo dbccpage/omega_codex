@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedChargedRandomBudget
-import combinatorics.edit_approximation.geometry.ChargedRandomProgress
-import combinatorics.edit_approximation.geometry.ChargedQueryAsymptotics
-import combinatorics.edit_approximation.geometry.SourceRankedWork
+import Combinatorics.EditApproximation.Refinement.ComputedChargedRandomBudget
+import Combinatorics.EditApproximation.Geometry.ChargedRandomProgress
+import Combinatorics.EditApproximation.Geometry.ChargedQueryAsymptotics
+import Combinatorics.EditApproximation.Geometry.SourceRankedWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageRoute
-import computability.near_square_root.InterchangeStageScript
+import Computability.NearSquareRoot.InterchangeStageRoute
+import Computability.NearSquareRoot.InterchangeStageScript
 
 /-!
 # Recursive-call counts for the concrete shared stage

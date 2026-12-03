@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireRoleProgramCore
+import Hierarchy.TaggedWireRoleProgramCore
 
 namespace OAI
 /-! # Instruction count of the native signed-role column program -/

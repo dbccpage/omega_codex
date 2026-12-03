@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.AnalyticLocalInverseAt
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
+import AlgebraicGeometry.CycleClass.Thom.AnalyticLocalInverseAt
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
 
 /-! # Inclusion Local Inverse -/
 

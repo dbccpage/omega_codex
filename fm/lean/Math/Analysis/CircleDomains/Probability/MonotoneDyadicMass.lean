@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.DyadicMeasurePartition
+import Analysis.CircleDomains.Probability.DyadicMeasurePartition
 
 namespace OAI
 

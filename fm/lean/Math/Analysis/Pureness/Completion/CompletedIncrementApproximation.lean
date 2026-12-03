@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CompletedSourceLowerBound
-import analysis.pureness.traces.TraceRankApproximation
+import Analysis.Pureness.Completion.CompletedSourceLowerBound
+import Analysis.Pureness.Traces.TraceRankApproximation
 
 namespace OAI
 noncomputable section

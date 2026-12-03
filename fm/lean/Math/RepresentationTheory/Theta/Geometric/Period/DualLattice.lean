@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.IntegralDualLattice
-import representation_theory.theta.geometric.period.Hermitian
-import representation_theory.theta.geometric.reference.Basis
+import RepresentationTheory.Theta.Geometric.IntegralDualLattice
+import RepresentationTheory.Theta.Geometric.Period.Hermitian
+import RepresentationTheory.Theta.Geometric.Reference.Basis
 
 /-! # Dual Lattice -/
 

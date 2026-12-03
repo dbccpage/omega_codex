@@ -1,4 +1,4 @@
-import hierarchy.DescentResetTrunkRelay
+import Hierarchy.DescentResetTrunkRelay
 
 namespace OAI
 /-! # Live and blank words in the single public trunk slot -/

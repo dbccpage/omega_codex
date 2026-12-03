@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceVectorSlices
+import Analysis.LipschitzHilbert.Trees.SourceVectorSlices
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

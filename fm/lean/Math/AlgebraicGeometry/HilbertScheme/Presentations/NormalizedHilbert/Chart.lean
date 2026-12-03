@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialTransitions
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.Parameter
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.FiniteType
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialTransitions
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.Parameter
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.FiniteType
 
 /-! # Chart -/
 

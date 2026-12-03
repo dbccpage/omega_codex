@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryPowerDensity
+import NumberTheory.JointDickman.Amplification.AuxiliaryPowerDensity
 
 namespace OAI
 

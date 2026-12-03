@@ -1,7 +1,7 @@
-import computability.bin_packing.inventory.InventoryPrefixConservation
-import computability.bin_packing.inventory.LocalCompletionCoverage
-import computability.bin_packing.machines.PackingJobCoverage
-import computability.bin_packing.packing.PackingFeasibility
+import Computability.BinPacking.Inventory.InventoryPrefixConservation
+import Computability.BinPacking.Inventory.LocalCompletionCoverage
+import Computability.BinPacking.Machines.PackingJobCoverage
+import Computability.BinPacking.Packing.PackingFeasibility
 
 namespace OAI
 

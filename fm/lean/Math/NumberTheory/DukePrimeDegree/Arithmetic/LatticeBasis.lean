@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.FullLattice
+import NumberTheory.DukePrimeDegree.Arithmetic.FullLattice
 import Mathlib.RingTheory.Localization.Module
 import Mathlib.LinearAlgebra.FreeModule.PID
 

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PointedProbabilityCompactness
-import geometry.rcd.metric.PointedInteriorBallMass
+import Geometry.RCD.Metric.PointedProbabilityCompactness
+import Geometry.RCD.Metric.PointedInteriorBallMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.AlgebraicPoints
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicPoints
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-! # Quasi Finite Points -/

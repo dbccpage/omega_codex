@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateSlottedFrame
-import computability.border_vnp.DiagonalIssuedWriterRetention
+import Computability.BorderVNP.DiagonalCandidateSlottedFrame
+import Computability.BorderVNP.DiagonalIssuedWriterRetention
 
 /-! # The physical writer at the public operand of an original team -/
 

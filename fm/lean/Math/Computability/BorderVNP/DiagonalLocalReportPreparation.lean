@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalLocalReportAllocation
-import computability.border_vnp.DiagonalSameReportIntervals
-import computability.border_vnp.DiagonalFrozenPaddingControls
-import computability.border_vnp.DiagonalTallyGadgetReadback
-import computability.border_vnp.RoutingISASignedPrepReportDirectory
+import Computability.BorderVNP.DiagonalLocalReportAllocation
+import Computability.BorderVNP.DiagonalSameReportIntervals
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalTallyGadgetReadback
+import Computability.BorderVNP.RoutingISASignedPrepReportDirectory
 
 /-! # Entering the native report traversal on one original control return -/
 

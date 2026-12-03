@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.SingletonBandCrossing
+import Analysis.CircleDomains.Selection.SingletonBandCrossing
 
 namespace OAI
 

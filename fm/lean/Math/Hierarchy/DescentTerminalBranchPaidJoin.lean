@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBranchJoined
-import hierarchy.DescentTerminalPaidBoot
+import Hierarchy.DescentTerminalBranchJoined
+import Hierarchy.DescentTerminalPaidBoot
 
 namespace OAI
 /-! # One physical original input for hidden row words and all native chip banks -/

@@ -1,7 +1,7 @@
-import combinatorics.complete_crossing.Plane
-import combinatorics.crossing.LocalSegmentTransversality
-import combinatorics.crossing.ProperCrossingLocality
-import combinatorics.crossing.SegmentAffineForms
+import Combinatorics.CompleteCrossing.Plane
+import Combinatorics.Crossing.LocalSegmentTransversality
+import Combinatorics.Crossing.ProperCrossingLocality
+import Combinatorics.Crossing.SegmentAffineForms
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Topology.Separation.Hausdorff
 

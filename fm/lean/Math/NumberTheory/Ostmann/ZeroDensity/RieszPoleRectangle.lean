@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszContourRectangle
-import number_theory.ostmann.zero_density.SmoothContourRegularPart
+import NumberTheory.Ostmann.ZeroDensity.RieszContourRectangle
+import NumberTheory.Ostmann.ZeroDensity.SmoothContourRegularPart
 
 namespace OAI
 

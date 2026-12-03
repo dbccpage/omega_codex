@@ -1,6 +1,6 @@
-import three_flat.diagonal.FixedMotifMaxWidth
-import three_flat.diagonal.PhysicalShrink
-import three_flat.diagonal.ShrinkDemandEnergy
+import ThreeFlat.Diagonal.FixedMotifMaxWidth
+import ThreeFlat.Diagonal.PhysicalShrink
+import ThreeFlat.Diagonal.ShrinkDemandEnergy
 
 namespace OAI
 /-! # Width of each issued motif field and its numbered physical pieces -/

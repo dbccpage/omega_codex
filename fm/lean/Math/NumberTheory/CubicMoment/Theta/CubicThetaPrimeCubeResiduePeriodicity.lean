@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootAverageObservation
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeResidueTestWeight
-import number_theory.cubic_moment.theta.CubicThetaGramCubeResidueBound
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootAverageObservation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeResidueTestWeight
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeResidueBound
 
 namespace OAI
 

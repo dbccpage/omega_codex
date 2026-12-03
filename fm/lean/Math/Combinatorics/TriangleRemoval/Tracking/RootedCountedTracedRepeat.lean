@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.WitnessEmbeddingBound
-import combinatorics.triangle_removal.embeddings.EmbeddedWitnessRoots
+import Combinatorics.TriangleRemoval.Embeddings.WitnessEmbeddingBound
+import Combinatorics.TriangleRemoval.Embeddings.EmbeddedWitnessRoots
 
 namespace OAI
 

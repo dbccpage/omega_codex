@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSchedule
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.CompressorRecordsSchedule
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-!
 # Gathering the two demand widths of a shrinking motif

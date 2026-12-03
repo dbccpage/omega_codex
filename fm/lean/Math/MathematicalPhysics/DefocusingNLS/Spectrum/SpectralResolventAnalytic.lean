@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFieldAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFieldAnalytic
 import Mathlib.Analysis.Normed.Operator.Banach
 
 namespace OAI

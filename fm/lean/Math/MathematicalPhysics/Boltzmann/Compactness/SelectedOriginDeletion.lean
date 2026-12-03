@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.PositiveRestrictedChain
-import mathematical_physics.boltzmann.branching.RetainedAxialDecay
-import mathematical_physics.boltzmann.collision.AxialDecayLimit
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
-import mathematical_physics.boltzmann.compactness.SelectedLargeOutput
-import mathematical_physics.boltzmann.jets.OriginMeshLimit
+import MathematicalPhysics.Boltzmann.Approximation.PositiveRestrictedChain
+import MathematicalPhysics.Boltzmann.Branching.RetainedAxialDecay
+import MathematicalPhysics.Boltzmann.Collision.AxialDecayLimit
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Compactness.SelectedLargeOutput
+import MathematicalPhysics.Boltzmann.Jets.OriginMeshLimit
 
 namespace OAI
 

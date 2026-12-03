@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RelativeRetainedCubeSource
-import combinatorics.progressions.lattices.CoefficientResidueMixture
-import combinatorics.progressions.lattices.CubeResidueMixture
+import Combinatorics.Progressions.Estimates.RelativeRetainedCubeSource
+import Combinatorics.Progressions.Lattices.CoefficientResidueMixture
+import Combinatorics.Progressions.Lattices.CubeResidueMixture
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.QuadraticTaylorRemainder
+import MeasureTheory.Falconer.Estimates.QuadraticTaylorRemainder
 
 namespace OAI
 

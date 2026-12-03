@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PositiveImplicitCurve
-import analysis.pde.schauder.calculus.deformation.Zero
+import Analysis.PDE.Schauder.Calculus.PositiveImplicitCurve
+import Analysis.PDE.Schauder.Calculus.Deformation.Zero
 
 open Set Metric Module
 open scoped ContDiff ComplexOrder Matrix.Norms.Elementwise

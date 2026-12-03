@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtBoxEdges
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtBoxEdges
 
 namespace OAI
 

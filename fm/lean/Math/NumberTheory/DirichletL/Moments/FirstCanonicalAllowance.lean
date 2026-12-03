@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.CommonAllowance
-import number_theory.dirichlet_l.moments.SecondCanonical
-import number_theory.dirichlet_l.moments.FirstCanonicalFamily
+import NumberTheory.DirichletL.Moments.CommonAllowance
+import NumberTheory.DirichletL.Moments.SecondCanonical
+import NumberTheory.DirichletL.Moments.FirstCanonicalFamily
 
 namespace OAI
 

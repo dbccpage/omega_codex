@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.zero_density.RetainedLowZeroEstimate
+import NumberTheory.Ostmann.ZeroDensity.RetainedLowZeroEstimate
 
 namespace OAI
 

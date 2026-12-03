@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PageSelection
-import number_theory.ostmann.zero_density.PrimeLogDensityBounds
+import NumberTheory.Ostmann.ZeroDensity.PageSelection
+import NumberTheory.Ostmann.ZeroDensity.PrimeLogDensityBounds
 
 namespace OAI
 

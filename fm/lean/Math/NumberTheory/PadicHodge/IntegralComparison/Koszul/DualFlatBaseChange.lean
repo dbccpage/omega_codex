@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.FreeDualBaseChange
-import number_theory.padic_hodge.integral_comparison.koszul.FlatBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FreeDualBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.FlatBaseChange
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Dual Flat Base Change -/

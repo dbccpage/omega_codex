@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.StreamIntegrals
+import Probability.PosteriorReplicas.Regression.StreamIntegrals
 
 namespace OAI
 

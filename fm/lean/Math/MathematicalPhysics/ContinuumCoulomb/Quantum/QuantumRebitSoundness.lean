@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRealification
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRealification
 
 namespace OAI
 

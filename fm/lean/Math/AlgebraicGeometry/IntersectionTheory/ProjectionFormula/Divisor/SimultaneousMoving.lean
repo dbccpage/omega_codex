@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.PointMoving
-import algebraic_geometry.intersection_theory.projection_formula.divisor.CycleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.PointMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.CycleMoving
 
 /-! # Simultaneous Moving -/
 

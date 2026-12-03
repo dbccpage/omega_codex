@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
-import algebraic_geometry.cycle_class.thom.normal_pair.Differential
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
-import algebraic_geometry.cycle_class.thom.closed.ImmersionOpenRestriction
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairSourceSupport
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.Differential
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImmersionOpenRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairSourceSupport
 
 /-! # Nested Normal Equation -/
 

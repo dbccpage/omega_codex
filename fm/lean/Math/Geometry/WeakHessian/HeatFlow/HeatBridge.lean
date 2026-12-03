@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.VariableDissipationSobolev
-import geometry.weak_hessian.sobolev.HessianMonotone
+import Geometry.WeakHessian.Sobolev.VariableDissipationSobolev
+import Geometry.WeakHessian.Sobolev.HessianMonotone
 
 namespace OAI
 

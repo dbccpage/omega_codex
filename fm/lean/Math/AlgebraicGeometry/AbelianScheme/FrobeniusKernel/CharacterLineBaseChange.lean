@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterCharacterBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterCharacterLineSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterCharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterCharacterLineSource
 
 /-! # Character Line Base Change -/
 

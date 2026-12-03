@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ActualFordData
+import NumberTheory.TotientAsymptotic.ActualFordData
 
 namespace OAI
 

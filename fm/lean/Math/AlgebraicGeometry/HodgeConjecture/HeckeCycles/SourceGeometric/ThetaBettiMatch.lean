@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaBettiClass
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaClassMatch
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaBettiClass
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaClassMatch
 
 /-! # Theta Betti Match -/
 

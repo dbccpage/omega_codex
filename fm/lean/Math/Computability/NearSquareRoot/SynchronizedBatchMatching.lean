@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedRoutingEmbedding
-import computability.near_square_root.SynchronizedPlacementAddress
-import computability.near_square_root.SynchronizedDilationPairs
+import Computability.NearSquareRoot.SynchronizedRoutingEmbedding
+import Computability.NearSquareRoot.SynchronizedPlacementAddress
+import Computability.NearSquareRoot.SynchronizedDilationPairs
 
 /-! # Active half-Walsh pairs on the physical padded borrowing block -/
 

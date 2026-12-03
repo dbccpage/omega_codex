@@ -1,6 +1,6 @@
-import computability.integer_multiplication.phase.Room
-import computability.integer_multiplication.loom.Pleat
-import computability.integer_multiplication.packed.Column
+import Computability.IntegerMultiplication.Phase.Room
+import Computability.IntegerMultiplication.Loom.Pleat
+import Computability.IntegerMultiplication.Packed.Column
 
 namespace OAI
 namespace Computability

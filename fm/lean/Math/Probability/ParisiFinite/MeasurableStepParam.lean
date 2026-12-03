@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ScaledTimeMem
+import Probability.ParisiFinite.ScaledTimeMem
 
 namespace OAI
 

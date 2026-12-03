@@ -1,4 +1,4 @@
-import geometry.rcd.transport.LengthComponentIntegral
+import Geometry.RCD.Transport.LengthComponentIntegral
 
 namespace OAI
 

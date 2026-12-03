@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.PartitionsLemmas
-import computability.perfect_completeness.foundations.SourceClause
+import Computability.PerfectCompleteness.Foundations.PartitionsLemmas
+import Computability.PerfectCompleteness.Foundations.SourceClause
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.LinkedMainTransitionRawCodes
+import SetTheory.PartitionPrinciple.Definability.LinkedMainTransitionRawCodes
 
 namespace OAI
 

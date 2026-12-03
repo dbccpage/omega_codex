@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RationalLaurentFaithful
+import Combinatorics.Chromatic.GradedAlgebra.RationalLaurentFaithful
 
 namespace OAI
 

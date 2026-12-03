@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_boundary.CarrierClearanceSolver
-import algebraic_geometry.resolution.blowups.global_boundary.Component
-import algebraic_geometry.resolution.blowups.global.CartierDimension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.CarrierClearanceSolver
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Component
+import AlgebraicGeometry.Resolution.Blowups.Global.CartierDimension
 
 /-! # Carrier Dimension Clearance -/
 

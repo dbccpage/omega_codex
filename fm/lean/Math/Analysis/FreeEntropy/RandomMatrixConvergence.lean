@@ -1,4 +1,4 @@
-import analysis.free_entropy.UniformConvergence
+import Analysis.FreeEntropy.UniformConvergence
 
 namespace OAI
 

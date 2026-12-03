@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.AdditiveCechReindex
-import algebraic_geometry.comparison.betti.projective_twist.ReferenceCechMap
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechForget
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechHomotopyEquiv
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeights
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechReindex
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ReferenceCechMap
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechForget
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechHomotopyEquiv
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeights
 
 /-! # Laurent Complex -/
 

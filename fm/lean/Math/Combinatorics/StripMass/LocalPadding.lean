@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ColumnSweep
-import combinatorics.strip_mass.MirrorExterior
+import Combinatorics.StripMass.ColumnSweep
+import Combinatorics.StripMass.MirrorExterior
 
 namespace OAI
 

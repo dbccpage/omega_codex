@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SurfaceCoordinateTranslation
-import geometry.surface_immersion.geometry.CompactTranslationStability
+import Geometry.SurfaceImmersion.Atlas.SurfaceCoordinateTranslation
+import Geometry.SurfaceImmersion.Geometry.CompactTranslationStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.IntegerDerivedMultibar
+import Algebra.Finitistic.Bar.IntegerDerivedMultibar
 import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 

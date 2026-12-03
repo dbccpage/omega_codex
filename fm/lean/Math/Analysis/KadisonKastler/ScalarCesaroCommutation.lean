@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarShiftLimit
-import analysis.kadison_kastler.ScalarL2Multiplication
+import Analysis.KadisonKastler.ScalarShiftLimit
+import Analysis.KadisonKastler.ScalarL2Multiplication
 
 namespace OAI
 

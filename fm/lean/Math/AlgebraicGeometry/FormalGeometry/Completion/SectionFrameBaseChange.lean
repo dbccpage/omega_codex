@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.SectionTriviality
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionTriviality
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Section Frame Base Change -/

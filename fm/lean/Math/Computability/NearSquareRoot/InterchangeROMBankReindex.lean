@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoomSyntax
-import computability.near_square_root.InterchangeBatchIndices
+import Computability.NearSquareRoot.ScheduleRegisterLoomSyntax
+import Computability.NearSquareRoot.InterchangeBatchIndices
 
 /-! # Effective numeric row selections on occupied center blocks -/
 

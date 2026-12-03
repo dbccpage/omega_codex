@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.BCHChartCutoffSmooth
+import Combinatorics.Progressions.Nilpotent.BCHChartCutoffSmooth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.affine.ChartSymbolCoefficients
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartSymbolCoefficients
 
 /-! # Symbol Frame Values -/
 

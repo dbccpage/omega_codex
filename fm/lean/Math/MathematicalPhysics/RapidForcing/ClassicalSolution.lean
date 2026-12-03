@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.CurlDerivatives
-import mathematical_physics.rapid_forcing.JointSmoothness
+import MathematicalPhysics.RapidForcing.CurlDerivatives
+import MathematicalPhysics.RapidForcing.JointSmoothness
 
 namespace OAI
 

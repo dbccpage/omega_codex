@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.TotallyRealData
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
+import RepresentationTheory.Theta.Adelic.TotallyRealData
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
 import Mathlib.Topology.Instances.RealVectorSpace
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Minkowski Coordinates Position -/
 

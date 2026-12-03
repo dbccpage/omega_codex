@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.FrankWolfeRAMRounds
-import optimization.linear_programming.geometry.FrankWolfeRAMSetup
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMRounds
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMSetup
 
 namespace OAI
 namespace Optimization

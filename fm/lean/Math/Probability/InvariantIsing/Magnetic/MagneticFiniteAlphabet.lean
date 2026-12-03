@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFinitePopulationLimit
-import probability.invariant_ising.spectral.FiniteSpectralMeasure
+import Probability.InvariantIsing.Magnetic.MagneticFinitePopulationLimit
+import Probability.InvariantIsing.Spectral.FiniteSpectralMeasure
 
 namespace OAI
 

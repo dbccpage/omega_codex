@@ -1,4 +1,4 @@
-import three_flat.ram.TickControlHeader
+import ThreeFlat.RAM.TickControlHeader
 import Mathlib.Tactic.FinCases
 
 namespace OAI

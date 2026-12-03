@@ -1,4 +1,4 @@
-import analysis.numerical_range.ExteriorProjection
+import Analysis.NumericalRange.ExteriorProjection
 
 namespace OAI
 

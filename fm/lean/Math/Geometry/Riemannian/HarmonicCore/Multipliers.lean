@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.Sobolev
-import geometry.riemannian.harmonic_core.Energy
+import Geometry.Riemannian.HarmonicCore.Sobolev
+import Geometry.Riemannian.HarmonicCore.Energy
 
 namespace OAI
 

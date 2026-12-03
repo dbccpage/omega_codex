@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.EquationFiniteLength
-import algebraic_geometry.divisors.line_bundles.EquationEulerEquiv
+import AlgebraicGeometry.Divisors.LineBundles.EquationFiniteLength
+import AlgebraicGeometry.Divisors.LineBundles.EquationEulerEquiv
 
 /-! # Two Equation Euler Functorial -/
 

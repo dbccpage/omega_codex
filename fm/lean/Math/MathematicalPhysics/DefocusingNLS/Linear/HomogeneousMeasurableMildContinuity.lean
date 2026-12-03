@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMeasurableDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMeasurableDuhamel
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

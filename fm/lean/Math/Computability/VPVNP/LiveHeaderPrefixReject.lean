@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderPrefixRun
-import computability.vpvnp.LiveHeaderPrefixCancel
-import computability.vpvnp.LiveStageLinkInversion
+import Computability.VPVNP.LiveHeaderPrefixRun
+import Computability.VPVNP.LiveHeaderPrefixCancel
+import Computability.VPVNP.LiveStageLinkInversion
 
 /-! # Rejection at a reached stage excludes all accepting live-header paths -/
 

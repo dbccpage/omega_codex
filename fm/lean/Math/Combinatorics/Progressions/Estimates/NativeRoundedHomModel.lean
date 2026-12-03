@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.NativeRoundedBohrModel
+import Combinatorics.Progressions.Fourier.NativeRoundedBohrModel
 
 namespace OAI
 

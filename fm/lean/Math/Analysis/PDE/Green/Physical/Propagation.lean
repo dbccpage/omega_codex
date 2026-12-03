@@ -1,7 +1,7 @@
-import analysis.pde.green.localized.Propagation
-import analysis.pde.green.physical.FluxFaces
-import analysis.pde.green.physical.BoundaryTransfer
-import analysis.pde.green.physical.JointExtension
+import Analysis.PDE.Green.Localized.Propagation
+import Analysis.PDE.Green.Physical.FluxFaces
+import Analysis.PDE.Green.Physical.BoundaryTransfer
+import Analysis.PDE.Green.Physical.JointExtension
 
 /-! Weak propagation on the source's actual moving fibers. All artificial
 boxes, cutoff masses, defining-function extensions, and face cancellations

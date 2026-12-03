@@ -1,4 +1,4 @@
-import geometry.triangular_covering.Tetrahedron
+import Geometry.TriangularCovering.Tetrahedron
 
 namespace OAI
 

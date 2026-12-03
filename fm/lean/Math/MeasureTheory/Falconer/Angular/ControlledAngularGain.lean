@@ -1,8 +1,8 @@
-import measure_theory.falconer.slicing.DyadicSliceSelection
-import measure_theory.falconer.slicing.GaussianPlanarExclusion
-import measure_theory.falconer.slicing.GaussianPlanarChart
-import measure_theory.falconer.slicing.GaussianThreshold
-import measure_theory.falconer.slicing.TransverseFrame
+import MeasureTheory.Falconer.Slicing.DyadicSliceSelection
+import MeasureTheory.Falconer.Slicing.GaussianPlanarExclusion
+import MeasureTheory.Falconer.Slicing.GaussianPlanarChart
+import MeasureTheory.Falconer.Slicing.GaussianThreshold
+import MeasureTheory.Falconer.Slicing.TransverseFrame
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.OffsetVectors
-import combinatorics.crossing.SegmentSides
+import Combinatorics.Crossing.OffsetVectors
+import Combinatorics.Crossing.SegmentSides
 
 namespace OAI
 

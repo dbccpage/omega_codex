@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineHistorySize
+import Combinatorics.MatchingCount.Algorithm.OnlineHistorySize
 
 namespace OAI
 

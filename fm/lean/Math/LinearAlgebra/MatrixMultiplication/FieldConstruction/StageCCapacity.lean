@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_history.Priority
-import linear_algebra.matrix_multiplication.field_parameters.LeafRates
-import linear_algebra.matrix_multiplication.field_parameters.Entropy
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Priority
+import LinearAlgebra.MatrixMultiplication.FieldParameters.LeafRates
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Entropy
 
 namespace OAI
 

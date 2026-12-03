@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.KaehlerClosedDerivatives
-import geometry.prescribed_potential.MatrixWirtinger
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.MatrixWirtinger
 
 namespace OAI
 

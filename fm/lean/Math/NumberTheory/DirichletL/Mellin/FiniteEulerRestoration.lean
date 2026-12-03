@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.PrimeExtraction
+import NumberTheory.DirichletL.Hecke.PrimeExtraction
 
 namespace OAI
 

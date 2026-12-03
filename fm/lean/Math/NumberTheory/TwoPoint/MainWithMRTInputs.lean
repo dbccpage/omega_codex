@@ -1,5 +1,5 @@
-import number_theory.two_point.PartiallyDischargedMain
-import number_theory.two_point.circuits.BravermanDepth22Theorem
+import NumberTheory.TwoPoint.PartiallyDischargedMain
+import NumberTheory.TwoPoint.Circuits.BravermanDepth22Theorem
 
 namespace OAI
 

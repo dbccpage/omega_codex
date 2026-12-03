@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.CloneGap
+import Computability.DirectedFeedback.RankGraph.CloneGap
 
 namespace OAI
 

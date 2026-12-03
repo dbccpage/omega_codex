@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshDemandRows
-import three_flat.diagonal.RefreshStageLayout
+import ThreeFlat.Diagonal.RefreshDemandRows
+import ThreeFlat.Diagonal.RefreshStageLayout
 
 namespace OAI
 /-! # Exact domains of all contiguous refresh scans -/

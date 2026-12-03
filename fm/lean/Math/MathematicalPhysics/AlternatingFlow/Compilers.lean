@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.MixedPrograms
+import MathematicalPhysics.AlternatingFlow.MixedPrograms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedParentIssue
-import hierarchy.DescentOrdinaryMaterialShelf
+import Hierarchy.DescentDatedSignedParentIssue
+import Hierarchy.DescentOrdinaryMaterialShelf
 
 namespace OAI
 /-! Authenticate the signed input record itself from the first two ordinary post-matcher sweeps. -/

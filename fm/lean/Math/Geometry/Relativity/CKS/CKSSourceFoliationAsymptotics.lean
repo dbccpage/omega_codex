@@ -1,7 +1,7 @@
-import geometry.relativity.cks.SourcePhysicalFoliation
-import geometry.relativity.cks.SourceFoliationLeading
-import geometry.relativity.cks.CKSFoliationAsymptotics
-import geometry.relativity.cks.ScaledJetOutput
+import Geometry.Relativity.CKS.SourcePhysicalFoliation
+import Geometry.Relativity.CKS.SourceFoliationLeading
+import Geometry.Relativity.CKS.CKSFoliationAsymptotics
+import Geometry.Relativity.CKS.ScaledJetOutput
 
 namespace OAI
 

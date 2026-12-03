@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedSiteOwnedReadback
-import computability.border_vnp.DiagonalOriginalFramePrefixRun
-import computability.border_vnp.DiagonalOriginalPrefixRegistration
+import Computability.BorderVNP.DiagonalSelectedSiteOwnedReadback
+import Computability.BorderVNP.DiagonalOriginalFramePrefixRun
+import Computability.BorderVNP.DiagonalOriginalPrefixRegistration
 
 /-! # The original report and tally prefix on the chosen signed sites -/
 

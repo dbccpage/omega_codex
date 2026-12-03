@@ -1,4 +1,4 @@
-import analysis.numerical_range.Sharpness
+import Analysis.NumericalRange.Sharpness
 
 namespace OAI
 

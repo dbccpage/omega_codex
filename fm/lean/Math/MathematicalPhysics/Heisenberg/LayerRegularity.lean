@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LatticeRegularity
+import MathematicalPhysics.Heisenberg.LatticeRegularity
 
 namespace OAI
 

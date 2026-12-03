@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.BlockedProductCoupling
-import analysis.irrational_rotation.analysis.ConcreteTagEvent
+import Analysis.IrrationalRotation.Model.BlockedProductCoupling
+import Analysis.IrrationalRotation.Analysis.ConcreteTagEvent
 
 namespace OAI
 

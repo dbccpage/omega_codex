@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.pcp.PreprocessingGuarantees
-import computability.vertex_cover.pcp.PoweringTableSemantics
-import computability.vertex_cover.pcp.AlphabetTableBounds
-import computability.vertex_cover.pcp.RawInitialTables
-import computability.vertex_cover.pcp.FinalConstants
+import Computability.VertexCover.PCP.PreprocessingGuarantees
+import Computability.VertexCover.PCP.PoweringTableSemantics
+import Computability.VertexCover.PCP.AlphabetTableBounds
+import Computability.VertexCover.PCP.RawInitialTables
+import Computability.VertexCover.PCP.FinalConstants
 
 namespace OAI
 

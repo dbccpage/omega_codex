@@ -1,6 +1,6 @@
-import representation_theory.weil.local.FresnelChangeCoordinates
-import representation_theory.weil.local.QuadraticNormReflection
-import representation_theory.weil.local.QuadraticNormSubgroup
+import RepresentationTheory.Weil.Local.FresnelChangeCoordinates
+import RepresentationTheory.Weil.Local.QuadraticNormReflection
+import RepresentationTheory.Weil.Local.QuadraticNormSubgroup
 
 /-! # Gaussian Norm Invariance -/
 

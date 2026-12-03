@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.PushforwardUnitGerms
-import algebraic_geometry.comparison.betti.analytification.StalkUnitNormalization
+import AlgebraicGeometry.Comparison.Betti.Analytification.PushforwardUnitGerms
+import AlgebraicGeometry.Comparison.Betti.Analytification.StalkUnitNormalization
 
 /-! # Stalk -/
 

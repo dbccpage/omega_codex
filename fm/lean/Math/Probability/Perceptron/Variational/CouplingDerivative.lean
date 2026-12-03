@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.EnergyMean
-import probability.perceptron.variational.GaussianAbsoluteEnergyBound
+import Probability.Perceptron.Variational.EnergyMean
+import Probability.Perceptron.Variational.GaussianAbsoluteEnergyBound
 
 namespace OAI
 

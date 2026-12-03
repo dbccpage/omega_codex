@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.LexicographicOrder
+import RingTheory.DirectFiniteness.LexicographicOrder
 
 namespace OAI
 

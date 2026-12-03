@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineCopy
-import combinatorics.independent_sets.machines.MachineDrain
-import combinatorics.independent_sets.machines.MachineLogCounter
+import Combinatorics.IndependentSets.Machines.MachineCopy
+import Combinatorics.IndependentSets.Machines.MachineDrain
+import Combinatorics.IndependentSets.Machines.MachineLogCounter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AlgebraicRational
-import number_theory.padic_hodge.geometric_comparison.FrobeniusCohomology
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicRational
+import NumberTheory.PadicHodge.GeometricComparison.FrobeniusCohomology
 
 /-! # Rational -/
 

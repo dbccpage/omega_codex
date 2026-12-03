@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.EmpiricalResidueProfile
+import NumberTheory.JointDickman.Probability.EmpiricalResidueProfile
 
 namespace OAI
 

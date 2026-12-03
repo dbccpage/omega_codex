@@ -1,7 +1,7 @@
 import Mathlib
-import computability.deterministic_sum.CacheGather
-import computability.deterministic_sum.EvaluationTables
-import computability.deterministic_sum.SparsePolynomials
+import Computability.DeterministicSum.CacheGather
+import Computability.DeterministicSum.EvaluationTables
+import Computability.DeterministicSum.SparsePolynomials
 
 namespace OAI
 

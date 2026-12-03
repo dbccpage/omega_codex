@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.QuantumEventTilt
+import Analysis.CoulombIonization.Fermionic.QuantumEventTilt
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.RawCliqueCompletion
+import Combinatorics.Ramsey.CycleClique.Construction.RawCliqueCompletion
 
 namespace OAI
 

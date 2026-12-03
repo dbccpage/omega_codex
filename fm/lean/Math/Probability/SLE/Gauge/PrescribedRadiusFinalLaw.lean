@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedRadiusTest
+import Probability.SLE.Gauge.PrescribedRadiusTest
 
 namespace OAI
 

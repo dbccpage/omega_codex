@@ -1,4 +1,4 @@
-import analysis.markov_type.JConvexityBasic
+import Analysis.MarkovType.JConvexityBasic
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Tactic.Linarith
 

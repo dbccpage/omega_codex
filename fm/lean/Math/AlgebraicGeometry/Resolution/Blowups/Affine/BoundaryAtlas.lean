@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
 
 /-! # Boundary Atlas -/
 

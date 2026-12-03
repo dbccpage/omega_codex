@@ -1,5 +1,5 @@
-import hierarchy.GridProgrammed
-import hierarchy.GridReceiverHeader
+import Hierarchy.GridProgrammed
+import Hierarchy.GridReceiverHeader
 
 namespace OAI
 /-! # Executing a selected fiber in the tick chosen before its program -/

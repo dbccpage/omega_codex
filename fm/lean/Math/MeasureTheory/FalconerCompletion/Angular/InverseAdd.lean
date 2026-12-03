@@ -1,12 +1,12 @@
 import Mathlib
-import measure_theory.falconer.fourier.KernelFourierIdentity
-import measure_theory.falconer.fourier.MeasureKernelConvolution
-import measure_theory.falconer.Model
-import measure_theory.falconer.shells.ShellFrequencyEnergy
-import measure_theory.falconer.shells.ShellKernels
-import measure_theory.falconer.shells.Shells
-import measure_theory.falconer.shells.SmoothShellPartition
-import measure_theory.falconer_completion.fourier.SignedVariationFinite
+import MeasureTheory.Falconer.Fourier.KernelFourierIdentity
+import MeasureTheory.Falconer.Fourier.MeasureKernelConvolution
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Shells.ShellFrequencyEnergy
+import MeasureTheory.Falconer.Shells.ShellKernels
+import MeasureTheory.Falconer.Shells.Shells
+import MeasureTheory.Falconer.Shells.SmoothShellPartition
+import MeasureTheory.FalconerCompletion.Fourier.SignedVariationFinite
 
 namespace OAI
 

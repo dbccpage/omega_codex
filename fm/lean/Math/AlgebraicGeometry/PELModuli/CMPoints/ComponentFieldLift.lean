@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PointField
-import algebraic_geometry.pel_moduli.cm_points.Descent
+import AlgebraicGeometry.PELModuli.CMPoints.PointField
+import AlgebraicGeometry.PELModuli.CMPoints.Descent
 import Mathlib.AlgebraicGeometry.OpenImmersion
 
 /-! # Component Field Lift -/

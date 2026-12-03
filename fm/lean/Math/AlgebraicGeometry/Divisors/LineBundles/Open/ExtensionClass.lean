@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GradedAbsoluteOpenClass
-import algebraic_geometry.divisors.line_bundles.punctured.Point
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedAbsoluteOpenClass
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.Point
 
 /-! # Extension Class -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.MixedCoordinateModel
-import analysis.circle_domains.topology.OrderedCoordinateExhaustion
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.MixedCoordinateModel
+import Analysis.CircleDomains.Topology.OrderedCoordinateExhaustion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalBlockFamily
-import linear_algebra.spectral_books.ParseSpan
+import LinearAlgebra.SpectralBooks.FormalBlockFamily
+import LinearAlgebra.SpectralBooks.ParseSpan
 
 /-! # Extracting homogeneous components with shared registers
 

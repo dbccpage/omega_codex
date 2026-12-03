@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticTailCoefficient
-import number_theory.cubic_moment.transform.MetaplecticActualInverse
+import NumberTheory.CubicMoment.Transform.MetaplecticTailCoefficient
+import NumberTheory.CubicMoment.Transform.MetaplecticActualInverse
 
 namespace OAI
 

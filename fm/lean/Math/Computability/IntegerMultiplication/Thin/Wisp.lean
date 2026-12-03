@@ -1,5 +1,5 @@
-import computability.integer_multiplication.thin.Exchange
-import computability.integer_multiplication.loom.Arrivals
+import Computability.IntegerMultiplication.Thin.Exchange
+import Computability.IntegerMultiplication.Loom.Arrivals
 
 namespace OAI
 namespace Computability

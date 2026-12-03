@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortOneStageModel
-import computability.vpvnp.RAMParameters
+import Computability.VPVNP.RAMTapeSortOneStageModel
+import Computability.VPVNP.RAMParameters
 
 /-! # Pathwise clock for the physical sorting passes -/
 

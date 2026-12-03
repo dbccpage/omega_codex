@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedTicketGeometry
-import hierarchy.DescentNamedIssuedOrdinal
+import Hierarchy.DescentNamedTicketGeometry
+import Hierarchy.DescentNamedIssuedOrdinal
 
 namespace OAI
 /-! Native extent of the query and candidate lookup pages and the kept-field cast table. -/

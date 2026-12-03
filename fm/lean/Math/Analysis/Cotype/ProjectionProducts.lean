@@ -1,4 +1,4 @@
-import analysis.cotype.CubeNoise
+import Analysis.Cotype.CubeNoise
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Tactic.NoncommRing
 

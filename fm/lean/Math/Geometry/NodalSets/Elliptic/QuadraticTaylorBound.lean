@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.AmplitudeBounds
+import Geometry.NodalSets.Elliptic.AmplitudeBounds
 
 namespace OAI
 

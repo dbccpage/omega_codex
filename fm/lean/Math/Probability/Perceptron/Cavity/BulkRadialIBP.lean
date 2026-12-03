@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkReplicaDominated
-import probability.perceptron.pressure.SphericalPatternRadial
+import Probability.Perceptron.Cavity.BulkReplicaDominated
+import Probability.Perceptron.Pressure.SphericalPatternRadial
 
 namespace OAI
 

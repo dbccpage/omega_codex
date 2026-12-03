@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataPolarization
-import analysis.lipschitz_hilbert.packets.PacketDataAdjoint
-import analysis.lipschitz_hilbert.packets.PacketDataCrossValue
-import analysis.lipschitz_hilbert.trees.SourceLabeledCrossIdentity
+import Analysis.LipschitzHilbert.Packets.PacketDataPolarization
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjoint
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossValue
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCrossIdentity
 
 namespace OAI
 

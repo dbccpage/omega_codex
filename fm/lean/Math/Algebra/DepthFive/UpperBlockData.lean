@@ -1,5 +1,5 @@
-import algebra.depth_five.MatrixPaths
-import algebra.depth_five.UpperGateCounting
+import Algebra.DepthFive.MatrixPaths
+import Algebra.DepthFive.UpperGateCounting
 
 namespace OAI
 

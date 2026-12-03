@@ -1,4 +1,4 @@
-import analysis.triangular.taylor.TaylorPhase
+import Analysis.Triangular.Taylor.TaylorPhase
 
 namespace OAI
 

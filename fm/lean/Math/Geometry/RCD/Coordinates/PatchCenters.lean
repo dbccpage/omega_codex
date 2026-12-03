@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PositiveForms
+import Geometry.RCD.Coordinates.PositiveForms
 
 namespace OAI
 

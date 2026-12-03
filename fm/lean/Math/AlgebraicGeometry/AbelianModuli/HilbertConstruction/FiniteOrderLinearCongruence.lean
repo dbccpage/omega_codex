@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RingPowerLinearization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RingPowerLinearization
 import Mathlib.Algebra.Group.Torsion
 
 /-! # Finite Order Linear Congruence -/

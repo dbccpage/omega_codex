@@ -1,4 +1,4 @@
-import geometry.manifold.ProjectiveSphere
+import Geometry.Manifold.ProjectiveSphere
 
 namespace OAI
 

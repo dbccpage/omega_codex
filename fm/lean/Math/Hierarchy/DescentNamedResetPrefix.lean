@@ -1,9 +1,9 @@
-import hierarchy.DescentResetVenueEnd
-import hierarchy.DescentNamedResetAtlas
-import hierarchy.DescentResetRootsFromVenue
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentResetCanvasIngress
-import hierarchy.DescentStageVenueWireRoom
+import Hierarchy.DescentResetVenueEnd
+import Hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentResetRootsFromVenue
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentResetCanvasIngress
+import Hierarchy.DescentStageVenueWireRoom
 
 namespace OAI
 /-! # Prefix of the original private-root scan at a selected reset -/

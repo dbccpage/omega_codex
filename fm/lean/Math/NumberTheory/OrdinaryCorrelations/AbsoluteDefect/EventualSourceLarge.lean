@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.OneBounded
-import number_theory.ordinary_correlations.absolute_defect.EventualRoughBox
-import number_theory.ordinary_correlations.absolute_defect.CardFourLeIntervalEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.EventualRoughBox
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CardFourLeIntervalEnergy
 
 namespace OAI
 

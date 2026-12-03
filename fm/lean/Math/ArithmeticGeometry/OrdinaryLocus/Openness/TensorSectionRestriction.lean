@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorSectionFrame
-import arithmetic_geometry.ordinary_locus.openness.IntegralLineBundleSections
-import arithmetic_geometry.ordinary_locus.openness.LineBundleProjectionFormula
-import arithmetic_geometry.ordinary_locus.openness.TensorRestriction
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorSectionFrame
+import ArithmeticGeometry.OrdinaryLocus.Openness.IntegralLineBundleSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleProjectionFormula
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
 
 /-! # Tensor Section Restriction -/
 

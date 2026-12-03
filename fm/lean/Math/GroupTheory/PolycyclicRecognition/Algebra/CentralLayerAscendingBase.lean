@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.AscendingBaseLifting
-import group_theory.polycyclic_recognition.algebra.CentralJoinLowerCentral
-import group_theory.polycyclic_recognition.algebra.LowerCentralExhaustion
-import group_theory.polycyclic_recognition.algebra.Nilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingBaseLifting
+import GroupTheory.PolycyclicRecognition.Algebra.CentralJoinLowerCentral
+import GroupTheory.PolycyclicRecognition.Algebra.LowerCentralExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.Nilpotent
 
 namespace OAI
 

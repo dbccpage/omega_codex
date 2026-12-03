@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.immersions.HeightCoefficientClosedBounds
-import geometry.isometric_immersion.caps.CapReciprocalBounds
+import Geometry.IsometricImmersion.Immersions.HeightCoefficientClosedBounds
+import Geometry.IsometricImmersion.Caps.CapReciprocalBounds
 
 namespace OAI
 

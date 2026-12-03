@@ -1,6 +1,6 @@
-import hierarchy.TaggedBlockRecords
-import hierarchy.TaggedOracleCut
-import hierarchy.TaggedRadixSort
+import Hierarchy.TaggedBlockRecords
+import Hierarchy.TaggedOracleCut
+import Hierarchy.TaggedRadixSort
 
 namespace OAI
 /-! # Two-terminal stable sorting with an exposed tag factor

@@ -1,8 +1,8 @@
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.Set.Card
-import combinatorics.progressions.estimates.ControlledProductReconstruction
-import combinatorics.progressions.estimates.ReplicatedLieAction
-import combinatorics.progressions.linear.AdaptedBasisGeometry
+import Combinatorics.Progressions.Estimates.ControlledProductReconstruction
+import Combinatorics.Progressions.Estimates.ReplicatedLieAction
+import Combinatorics.Progressions.Linear.AdaptedBasisGeometry
 
 namespace OAI
 

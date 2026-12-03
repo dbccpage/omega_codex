@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireShortWalkWords
-import hierarchy.TaggedWireStripSeats
-import hierarchy.TaggedWireTurnData
-import hierarchy.TaggedWireChronologicalMatrix
-import hierarchy.ProtocolRAMTurnShelf
+import Hierarchy.TaggedWireShortWalkWords
+import Hierarchy.TaggedWireStripSeats
+import Hierarchy.TaggedWireTurnData
+import Hierarchy.TaggedWireChronologicalMatrix
+import Hierarchy.ProtocolRAMTurnShelf
 
 namespace OAI
 /-! # Native item, role, prefix and boundary fields of each short packet installation -/

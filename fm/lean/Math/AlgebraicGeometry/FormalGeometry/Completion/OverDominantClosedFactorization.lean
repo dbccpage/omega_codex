@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.DominantClosedFactorization
+import AlgebraicGeometry.FormalGeometry.Completion.DominantClosedFactorization
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Over Dominant Closed Factorization -/

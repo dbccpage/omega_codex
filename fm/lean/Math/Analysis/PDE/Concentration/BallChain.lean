@@ -1,6 +1,6 @@
-import analysis.pde.concentration.BallMean
-import analysis.pde.concentration.SmoothExtension
-import analysis.pde.concentration.CompactChain
+import Analysis.PDE.Concentration.BallMean
+import Analysis.PDE.Concentration.SmoothExtension
+import Analysis.PDE.Concentration.CompactChain
 
 namespace OAI.Analysis.PDE.Concentration
 

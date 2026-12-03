@@ -1,4 +1,4 @@
-import analysis.nuclearity.CommutingMatrixPositive
+import Analysis.Nuclearity.CommutingMatrixPositive
 
 namespace OAI
 

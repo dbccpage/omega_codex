@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.FamilyJetNorm
+import Geometry.PrescribedRicci.FamilyJetNorm
 
 namespace OAI
 

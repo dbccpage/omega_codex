@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBinReaddress
-import hierarchy.ProtocolRAMStackSlice
+import Hierarchy.DescentTerminalBinReaddress
+import Hierarchy.ProtocolRAMStackSlice
 
 namespace OAI
 /-! # The paid bin readdressing on the bounded-cost scalar RAM -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledFinalPairReindex
+import NumberTheory.Ostmann.Construction.ScheduledFinalPairReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.SegmentBasic
+import Analysis.TreePotential.SegmentBasic
 
 namespace OAI
 

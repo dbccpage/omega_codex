@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedStencilRun
-import hierarchy.DescentSignedChartAddress
+import Hierarchy.DescentResetSignedStencilRun
+import Hierarchy.DescentSignedChartAddress
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

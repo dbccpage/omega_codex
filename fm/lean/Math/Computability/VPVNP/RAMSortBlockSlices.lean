@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.RAMSerialization
 
 /-!
 # Consecutive record intervals in a sorting exchange

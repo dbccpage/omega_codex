@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalResidueRAMSources
-import computability.border_vnp.RoutingISAOrdinaryCost
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.DiagonalResidueRAMSources
+import Computability.BorderVNP.RoutingISAOrdinaryCost
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-!
 # Installing the second part of the evaluator's scratch frame

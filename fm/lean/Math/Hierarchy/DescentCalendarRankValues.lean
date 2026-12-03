@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarPrivateField
+import Hierarchy.DescentCalendarPrivateField
 
 namespace OAI
 /-! # Normalizing the numeric dimensions of the current and predecessor rosters -/

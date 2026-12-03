@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedScalarDonorOperands
+import Hierarchy.DescentPackedScalarDonorOperands
 
 namespace OAI
 /-! # The scalar population in every occupied or padded previous donor book -/

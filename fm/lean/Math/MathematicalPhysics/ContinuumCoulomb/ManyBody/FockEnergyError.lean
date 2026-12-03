@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FockCoefficientNorm
-import mathematical_physics.continuum_coulomb.many_body.FockTensorCompression
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorNorm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockCoefficientNorm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorNorm
 
 namespace OAI
 

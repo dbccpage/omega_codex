@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticSetSyntax
+import Computability.DegreeRigidity.Computability.ArithmeticSetSyntax
 
 namespace OAI
 

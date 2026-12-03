@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.MatrixCoordinates
-import probability.sk_gap.gaussian.GaussianRegression
+import Probability.SKGap.Matrix.MatrixCoordinates
+import Probability.SKGap.Gaussian.GaussianRegression
 
 namespace OAI
 

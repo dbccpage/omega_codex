@@ -1,4 +1,4 @@
-import dynamics.standard_map.VagueBounds
+import Dynamics.StandardMap.VagueBounds
 
 namespace OAI
 

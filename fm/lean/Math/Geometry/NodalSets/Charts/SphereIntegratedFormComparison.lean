@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.SphereCoefficientFormComparison
-import geometry.nodal_sets.spectral.SphereRayleighQuotient
+import Geometry.NodalSets.Coefficients.SphereCoefficientFormComparison
+import Geometry.NodalSets.Spectral.SphereRayleighQuotient
 
 namespace OAI
 

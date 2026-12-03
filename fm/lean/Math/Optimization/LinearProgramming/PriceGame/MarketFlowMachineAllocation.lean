@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.MarketFlowMachine
-import optimization.linear_programming.price_game.MarketFlowMachineRows
-import optimization.linear_programming.price_game.MarketOutputsMachine
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachine
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineRows
+import Optimization.LinearProgramming.PriceGame.MarketOutputsMachine
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! A finite bit-stack program produces the allocation at every option of every expert,
 including the dummy and experts whose original quantity was zero. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FinitePairings3
-import analysis.commutator.Pairings
+import Analysis.Commutator.FinitePairings3
+import Analysis.Commutator.Pairings
 
 namespace OAI
 

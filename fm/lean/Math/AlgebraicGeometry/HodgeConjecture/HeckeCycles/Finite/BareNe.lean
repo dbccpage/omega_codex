@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FiniteOscillator
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.Schur
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FiniteOscillator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.Schur
 
 /-! # Bare Ne -/
 

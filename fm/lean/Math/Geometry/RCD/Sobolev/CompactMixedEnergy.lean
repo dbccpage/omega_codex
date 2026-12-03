@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CompactEnergyDensity
-import geometry.rcd.sobolev.FiniteEnergyRepresentatives
-import geometry.rcd.sobolev.WeakLaplacianDomain
+import Geometry.RCD.Sobolev.CompactEnergyDensity
+import Geometry.RCD.Sobolev.FiniteEnergyRepresentatives
+import Geometry.RCD.Sobolev.WeakLaplacianDomain
 
 namespace OAI
 

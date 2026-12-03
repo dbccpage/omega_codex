@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedRateNumbers
-import hierarchy.DescentSignedStageRates
-import hierarchy.DescentPrivateDonorActual
+import Hierarchy.DescentSignedRateNumbers
+import Hierarchy.DescentSignedStageRates
+import Hierarchy.DescentPrivateDonorActual
 
 namespace OAI
 /-! # The selected 21-job signed renderer on every ordinary transition -/

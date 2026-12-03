@@ -1,5 +1,5 @@
-import analysis.triangular.signs.DeletedQuotient
-import analysis.triangular.signs.DeletedExponential
+import Analysis.Triangular.Signs.DeletedQuotient
+import Analysis.Triangular.Signs.DeletedExponential
 
 namespace OAI
 

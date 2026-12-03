@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateDonorDiary
-import hierarchy.DescentPrivateDonorPopulation
-import hierarchy.DescentPrivateDonorRates
+import Hierarchy.DescentPrivateDonorDiary
+import Hierarchy.DescentPrivateDonorPopulation
+import Hierarchy.DescentPrivateDonorRates
 
 namespace OAI
 /-! # Summing the instructions actually selected in the ordinary donor history -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.LocalizationRange
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizationRange
 import Mathlib.Algebra.Exact.Basic
 
 /-! # Localization Exactness Of -/

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.FibreTransport
-import geometry.borsuk.support.ChamberPath
-import geometry.borsuk.support.PurityGeometry
+import Geometry.Borsuk.MatrixGeometry.FibreTransport
+import Geometry.Borsuk.Support.ChamberPath
+import Geometry.Borsuk.Support.PurityGeometry
 
 namespace OAI
 

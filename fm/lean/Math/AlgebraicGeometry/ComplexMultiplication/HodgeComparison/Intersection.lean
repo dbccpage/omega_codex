@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalMaximum
-import analysis.differential_forms.manifold.LocalPoincare
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
-import analysis.differential_forms.manifold.PurePullback
-import analysis.differential_forms.manifold.ClassRepresentatives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalMaximum
+import Analysis.DifferentialForms.Manifold.LocalPoincare
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
+import Analysis.DifferentialForms.Manifold.PurePullback
+import Analysis.DifferentialForms.Manifold.ClassRepresentatives
 
 /-! # Intersection -/
 

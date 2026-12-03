@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.obstructions.PatchAdmissibility
-import geometry.isometric_immersion.metrics.FixedMetricRemainder
-import geometry.isometric_immersion.assembly.SupportedPerturbations
+import Geometry.IsometricImmersion.Obstructions.PatchAdmissibility
+import Geometry.IsometricImmersion.Metrics.FixedMetricRemainder
+import Geometry.IsometricImmersion.Assembly.SupportedPerturbations
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.Order.AbsoluteValue.Basic
 import Mathlib.Data.Rat.Floor

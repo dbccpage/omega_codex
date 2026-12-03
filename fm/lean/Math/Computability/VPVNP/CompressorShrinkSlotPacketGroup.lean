@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSourceGroups
+import Computability.VPVNP.CompressorSourceGroups
 
 /-!
 # Packet groups from chronological source walks

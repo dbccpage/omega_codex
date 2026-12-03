@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewFields
+import Computability.BorderVNP.DiagonalExternalSewFields
 
 /-! # Semantic exterior rows in the Boolean fields of the final pack -/
 

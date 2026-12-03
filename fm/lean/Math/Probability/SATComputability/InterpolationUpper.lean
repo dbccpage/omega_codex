@@ -1,5 +1,5 @@
-import probability.sat_computability.InterpolationInputs
-import probability.diluted_spin.DenseUpper
+import Probability.SATComputability.InterpolationInputs
+import Probability.DilutedSpin.DenseUpper
 
 namespace OAI
 

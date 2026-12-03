@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.LatticeMetricGapBudget
+import Combinatorics.Progressions.Lattices.LatticeMetricGapBudget
 
 namespace OAI
 

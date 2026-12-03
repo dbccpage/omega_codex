@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.LoopTranspose
+import Algebra.GroupRing.LoopTranspose
 
 namespace OAI
 

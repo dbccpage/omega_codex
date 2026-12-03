@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarJetPowerTests
+import Probability.SKFluctuations.ScalarJetPowerTests
 
 namespace OAI
 

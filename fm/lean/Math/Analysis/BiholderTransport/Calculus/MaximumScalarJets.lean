@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearClose
-import analysis.biholder_transport.calculus.ScalarFamily
-import analysis.biholder_transport.regularity.MaximumGoodCenters
-import analysis.biholder_transport.convexity.JensenUndoShort
-import analysis.biholder_transport.convexity.JensenPhaseGradient
+import Analysis.BiholderTransport.LinearAlgebra.BilinearClose
+import Analysis.BiholderTransport.Calculus.ScalarFamily
+import Analysis.BiholderTransport.Regularity.MaximumGoodCenters
+import Analysis.BiholderTransport.Convexity.JensenUndoShort
+import Analysis.BiholderTransport.Convexity.JensenPhaseGradient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PureTopCoefficient
-import algebraic_topology.kunneth.FinAlternatingProduct
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PureTopCoefficient
+import AlgebraicTopology.Kunneth.FinAlternatingProduct
 
 /-! # Two Form Wedge -/
 

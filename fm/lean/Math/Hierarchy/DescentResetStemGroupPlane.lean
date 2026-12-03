@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPackedResetFrame
-import hierarchy.DescentResetStemRankRAM
+import Hierarchy.DescentGLPackedResetFrame
+import Hierarchy.DescentResetStemRankRAM
 
 namespace OAI
 /-! # One shared previous-group identifier plane through the selected GL reset -/

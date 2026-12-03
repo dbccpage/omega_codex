@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.chord.AverageProfile
+import Geometry.CAT0Fillings.Chord.AverageProfile
 
 namespace OAI
 

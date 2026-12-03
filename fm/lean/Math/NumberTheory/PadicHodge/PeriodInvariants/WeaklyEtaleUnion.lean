@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FlatRingUnion
-import number_theory.padic_hodge.period_invariants.TensorSequenceLifts
+import NumberTheory.PadicHodge.PeriodInvariants.FlatRingUnion
+import NumberTheory.PadicHodge.PeriodInvariants.TensorSequenceLifts
 import Mathlib.RingTheory.Etale.Weakly
 
 /-! # Weakly Etale Union -/

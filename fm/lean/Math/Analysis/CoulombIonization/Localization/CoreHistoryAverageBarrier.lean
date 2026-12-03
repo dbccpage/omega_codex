@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CutCoreExcess
-import analysis.coulomb_ionization.localization.FormRawLaw
-import analysis.coulomb_ionization.field_analysis.PuncturedGreenBarrier
-import analysis.coulomb_ionization.localization.CoreHistoryCoordinatesBarrier
+import Analysis.CoulombIonization.Variational.CutCoreExcess
+import Analysis.CoulombIonization.Localization.FormRawLaw
+import Analysis.CoulombIonization.FieldAnalysis.PuncturedGreenBarrier
+import Analysis.CoulombIonization.Localization.CoreHistoryCoordinatesBarrier
 
 namespace OAI
 

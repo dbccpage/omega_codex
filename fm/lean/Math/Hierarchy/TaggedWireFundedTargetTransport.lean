@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedAttemptRows
-import hierarchy.TaggedWireEarnedGraphTransport
-import hierarchy.TaggedWireFundedEarnedEnds
+import Hierarchy.TaggedWireFundedAttemptRows
+import Hierarchy.TaggedWireEarnedGraphTransport
+import Hierarchy.TaggedWireFundedEarnedEnds
 
 namespace OAI
 /-! # Positive original acquired rows suffice to identify the clipping ledger -/

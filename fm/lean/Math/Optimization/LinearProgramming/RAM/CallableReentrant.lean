@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallablePrepare
-import optimization.linear_programming.ram.CallableControl
+import Optimization.LinearProgramming.RAM.CallablePrepare
+import Optimization.LinearProgramming.RAM.CallableControl
 
 /-! Load fresh input tapes before each native call, including calls from a loop. -/
 namespace OAI

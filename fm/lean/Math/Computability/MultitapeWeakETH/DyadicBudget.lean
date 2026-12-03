@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.CompressionCounts
-import computability.vpvnp.CompressionBudget
+import Computability.MultitapeWeakETH.CompressionCounts
+import Computability.VPVNP.CompressionBudget
 
 /-! # The savings on a dyadic grid of input volumes
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.MinkowskiSecondBoxBasis
+import Combinatorics.Progressions.Linear.MinkowskiSecondBoxBasis
 
 namespace OAI
 

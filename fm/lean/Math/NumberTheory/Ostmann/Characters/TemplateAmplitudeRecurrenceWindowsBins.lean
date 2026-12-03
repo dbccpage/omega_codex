@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SourceTemplateLeafMask
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSupportPropagationBasic
-import number_theory.ostmann.characters.TemplateOneSidedLeafProfiles
-import number_theory.ostmann.characters.TemplateWords
+import NumberTheory.Ostmann.Characters.SourceTemplateLeafMask
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSupportPropagationBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedLeafProfiles
+import NumberTheory.Ostmann.Characters.TemplateWords
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.cycle.RegularNeighborhoodDetection
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorph
-import algebraic_geometry.cycle_class.geometric.Span
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularNeighborhoodDetection
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorph
+import AlgebraicGeometry.CycleClass.Geometric.Span
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
 
 /-! # Regular Open Immersion -/
 

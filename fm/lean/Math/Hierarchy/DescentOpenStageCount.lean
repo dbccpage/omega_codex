@@ -1,8 +1,8 @@
-import hierarchy.DescentOpenCopyCount
-import hierarchy.DescentOpenGrainWidth
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentGrainCalendar
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentOpenCopyCount
+import Hierarchy.DescentOpenGrainWidth
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentGrainCalendar
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # Actual copy multiplicity of the ordinary and reset stage compiler -/

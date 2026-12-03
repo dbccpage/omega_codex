@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Local
+import NumberTheory.DirichletL.Moments.Local
 
 namespace OAI
 

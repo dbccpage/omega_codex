@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
-import representation_theory.theta.adelic.BallNatural
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
+import RepresentationTheory.Theta.Adelic.BallNatural
 
 /-! # Ball Normalization -/
 

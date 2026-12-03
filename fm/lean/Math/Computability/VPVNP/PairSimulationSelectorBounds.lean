@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationAssembly
+import Computability.VPVNP.PairSimulationAssembly
 
 /-!
 # Binary size of the descriptor scans

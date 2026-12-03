@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryDescribeAdapter
-import computability.vpvnp.RankQueryGramScalarSpace
-import computability.vpvnp.RankQueryRoutineSpace
+import Computability.VPVNP.RankQueryDescribeAdapter
+import Computability.VPVNP.RankQueryGramScalarSpace
+import Computability.VPVNP.RankQueryRoutineSpace
 
 /-! # Independent time and space bounds for the Schur description action -/
 

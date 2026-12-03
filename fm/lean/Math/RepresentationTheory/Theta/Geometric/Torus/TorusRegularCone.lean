@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import representation_theory.theta.geometric.torus.TorusConeProjection
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import RepresentationTheory.Theta.Geometric.Torus.TorusConeProjection
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
 
 /-! # Torus Regular Cone -/
 

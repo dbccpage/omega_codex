@@ -1,4 +1,4 @@
-import measure_theory.self_similar.CodingIntegrals
+import MeasureTheory.SelfSimilar.CodingIntegrals
 
 namespace OAI
 

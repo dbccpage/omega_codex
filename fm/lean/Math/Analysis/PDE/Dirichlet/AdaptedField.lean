@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.QuaternionCoordinates
-import analysis.pde.dirichlet.RigidBoundary
+import Analysis.PDE.Dirichlet.QuaternionCoordinates
+import Analysis.PDE.Dirichlet.RigidBoundary
 
 open scoped Matrix RealInnerProductSpace
 

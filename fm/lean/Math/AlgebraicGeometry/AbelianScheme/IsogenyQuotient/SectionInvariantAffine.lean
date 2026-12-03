@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ModulePullbackCoherence
-import algebraic_geometry.quotients.finite_descent.InvariantAffineEq
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ModulePullbackCoherence
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantAffineEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Section Invariant Affine -/
 

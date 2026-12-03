@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.RelativeIsomorphismOpen
-import algebraic_geometry.hilbert_scheme.presentations.relative.IsomorphismFieldDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.RelativeIsomorphismOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.IsomorphismFieldDescent
 
 /-! # Relative Isomorphism Locus -/
 

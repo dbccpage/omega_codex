@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceSizeSelectionEnergy
-import analysis.lipschitz_hilbert.geometry.SourceSizeSelectionOrder
+import Analysis.LipschitzHilbert.Geometry.SourceSizeSelectionEnergy
+import Analysis.LipschitzHilbert.Geometry.SourceSizeSelectionOrder
 
 namespace OAI
 

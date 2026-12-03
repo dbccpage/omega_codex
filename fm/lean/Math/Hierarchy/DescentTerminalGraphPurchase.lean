@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalCalibratedRowArithmetic
-import hierarchy.DescentTerminalNeighborCount
-import hierarchy.DescentTerminalGraphVolume
-import hierarchy.DescentTerminalBinPack
+import Hierarchy.DescentTerminalCalibratedRowArithmetic
+import Hierarchy.DescentTerminalNeighborCount
+import Hierarchy.DescentTerminalGraphVolume
+import Hierarchy.DescentTerminalBinPack
 
 namespace OAI
 /-! # A single physical row capacity funded by actual total terminal cable width -/

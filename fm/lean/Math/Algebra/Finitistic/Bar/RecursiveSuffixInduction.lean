@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.RecursiveSuffixDifferential
+import Algebra.Finitistic.Bar.RecursiveSuffixDifferential
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

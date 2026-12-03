@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.NormLower
-import analysis.biholder_transport.coordinates.CoordinateTrueLog
-import analysis.biholder_transport.linear_algebra.BranchDividedBaseline
+import Analysis.BiholderTransport.Regularity.NormLower
+import Analysis.BiholderTransport.Coordinates.CoordinateTrueLog
+import Analysis.BiholderTransport.LinearAlgebra.BranchDividedBaseline
 
 namespace OAI
 

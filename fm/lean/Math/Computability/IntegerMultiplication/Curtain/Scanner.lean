@@ -1,5 +1,5 @@
-import computability.integer_multiplication.curtain.Lace
-import computability.integer_multiplication.earth.Climate
+import Computability.IntegerMultiplication.Curtain.Lace
+import Computability.IntegerMultiplication.Earth.Climate
 
 namespace OAI
 namespace Computability

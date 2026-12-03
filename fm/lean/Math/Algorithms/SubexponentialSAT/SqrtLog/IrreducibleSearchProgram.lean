@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchProgramLift
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchProgramNonconstant
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchProgramCompare
-import algorithms.subexponential_sat.SubexpSetupStorage
-import algorithms.subexponential_sat.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchProgramLift
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchProgramNonconstant
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchProgramCompare
+import Algorithms.SubexponentialSAT.SubexpSetupStorage
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
 
 namespace OAI.Algorithms
 

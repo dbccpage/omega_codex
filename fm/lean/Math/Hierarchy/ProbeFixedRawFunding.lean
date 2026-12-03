@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedStripFunds
-import hierarchy.ProbeNativeBatchFunds
+import Hierarchy.ProbeFixedStripFunds
+import Hierarchy.ProbeNativeBatchFunds
 
 namespace OAI
 /-! # A genuine affirmative menu lookup funds the native raw ballot before its mask is applied -/

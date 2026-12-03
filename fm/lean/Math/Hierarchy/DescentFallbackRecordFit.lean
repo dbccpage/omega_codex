@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedBookImage
-import hierarchy.DescentShortBookScan
+import Hierarchy.DescentSharedBookImage
+import Hierarchy.DescentShortBookScan
 
 namespace OAI
 /-! # Numeric address bounds for the measured fallback record -/

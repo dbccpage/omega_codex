@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.Locality
+import RepresentationTheory.VertexAlgebra.Locality
 
 namespace OAI
 

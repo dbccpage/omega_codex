@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BoundaryPolarTrace
-import analysis.kadison_kastler.BoundaryDiagonalMeasurable
-import analysis.kadison_kastler.TraceFieldMeasurable
+import Analysis.KadisonKastler.BoundaryPolarTrace
+import Analysis.KadisonKastler.BoundaryDiagonalMeasurable
+import Analysis.KadisonKastler.TraceFieldMeasurable
 
 namespace OAI
 

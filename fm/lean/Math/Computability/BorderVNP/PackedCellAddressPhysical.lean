@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCellAddressCircuit
-import computability.border_vnp.PackedCellAddressRead
+import Computability.BorderVNP.PackedCellAddressCircuit
+import Computability.BorderVNP.PackedCellAddressRead
 
 /-! # The batched address scan on the actual adaptive network
 

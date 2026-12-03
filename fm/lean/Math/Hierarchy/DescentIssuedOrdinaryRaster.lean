@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryRasterRun
-import hierarchy.DescentPaddedRasterValue
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentOrdinaryRasterRun
+import Hierarchy.DescentPaddedRasterValue
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # Reading both true padded host rasters from the original relative-location and payment rows -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.FrameCoordinates
-import representation_theory.theta.geometric.SchemeFrameTransitions
-import representation_theory.theta.geometric.SchemeSectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.FrameCoordinates
+import RepresentationTheory.Theta.Geometric.SchemeFrameTransitions
+import RepresentationTheory.Theta.Geometric.SchemeSectionNaturality
 
 /-! # Scheme Frame Pullback -/
 

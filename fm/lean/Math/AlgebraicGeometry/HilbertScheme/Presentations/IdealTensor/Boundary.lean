@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.TensorCokernelInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorCokernelInjectivity
 import Mathlib.Algebra.Module.SnakeLemma
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

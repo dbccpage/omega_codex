@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.LetterCover
+import Geometry.HyperbolicGroups.LetterCover
 
 namespace OAI
 

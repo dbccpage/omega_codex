@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalCutoffLipschitz
-import geometry.rcd.sobolev.CompactLipschitzSobolevBound
+import Geometry.RCD.Sobolev.LocalCutoffLipschitz
+import Geometry.RCD.Sobolev.CompactLipschitzSobolevBound
 
 namespace OAI
 

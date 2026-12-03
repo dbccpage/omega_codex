@@ -1,7 +1,7 @@
-import hierarchy.DescentSavedRotationNamed
-import hierarchy.DescentRecordedStencilCell
-import hierarchy.DescentResetPortTotal
-import hierarchy.DescentResetIssuedWords
+import Hierarchy.DescentSavedRotationNamed
+import Hierarchy.DescentRecordedStencilCell
+import Hierarchy.DescentResetPortTotal
+import Hierarchy.DescentResetIssuedWords
 
 namespace OAI
 namespace Hierarchy.DescentSixParty

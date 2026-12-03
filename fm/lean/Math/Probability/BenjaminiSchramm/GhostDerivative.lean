@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostTiltedTransport
+import Probability.BenjaminiSchramm.GhostTiltedTransport
 
 namespace OAI
 

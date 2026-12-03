@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.UniformMetricPathBounds
-import geometry.surface_immersion.geometry.UniformInitialScale
-import geometry.surface_immersion.geometry.UniformStartingFamily
+import Geometry.SurfaceImmersion.Geometry.UniformMetricPathBounds
+import Geometry.SurfaceImmersion.Geometry.UniformInitialScale
+import Geometry.SurfaceImmersion.Geometry.UniformStartingFamily
 
 namespace OAI
 

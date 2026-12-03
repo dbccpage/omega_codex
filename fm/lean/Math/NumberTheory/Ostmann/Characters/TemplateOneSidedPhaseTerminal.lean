@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceAmplitude
-import number_theory.ostmann.characters.TemplateOneSidedPhaseAction
-import number_theory.ostmann.characters.TemplateOneSidedPhaseActual
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceAmplitude
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseAction
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseActual
 
 namespace OAI
 

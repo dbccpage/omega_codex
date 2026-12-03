@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.PhysicalRows
+import NumberTheory.DirichletL.Detector.PhysicalRows
 
 namespace OAI
 

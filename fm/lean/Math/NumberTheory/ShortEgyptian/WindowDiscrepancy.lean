@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.WindowSpectrum
+import NumberTheory.ShortEgyptian.WindowSpectrum
 
 namespace OAI
 

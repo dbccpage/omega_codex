@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.LocalizedAverageScaleBudget
-import combinatorics.progressions.fourier.BohrLocalMomentAlternatives
-import combinatorics.progressions.fourier.BohrMatchingScales
+import Combinatorics.Progressions.Dynamics.LocalizedAverageScaleBudget
+import Combinatorics.Progressions.Fourier.BohrLocalMomentAlternatives
+import Combinatorics.Progressions.Fourier.BohrMatchingScales
 
 namespace OAI
 

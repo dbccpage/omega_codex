@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyAlign
+import Computability.BorderVNP.DiagonalTallyAlign
 
 /-! # Polynomial address room for length-only residue query pointers -/
 

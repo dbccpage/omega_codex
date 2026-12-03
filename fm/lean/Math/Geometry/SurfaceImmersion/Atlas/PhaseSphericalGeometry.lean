@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseBoundaryCurve
-import geometry.surface_immersion.geometry.ConstantNormBoundaryGeometry
+import Geometry.SurfaceImmersion.Atlas.PhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Geometry.ConstantNormBoundaryGeometry
 
 namespace OAI
 

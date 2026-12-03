@@ -1,4 +1,4 @@
-import probability.sle.loewner.ForwardInfinityBounds
+import Probability.SLE.Loewner.ForwardInfinityBounds
 
 namespace OAI
 

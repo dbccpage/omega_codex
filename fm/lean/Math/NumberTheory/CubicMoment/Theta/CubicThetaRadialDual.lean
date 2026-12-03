@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialAverage
-import number_theory.cubic_moment.theta.CubicThetaDualIndex
-import number_theory.cubic_moment.theta.CubicThetaDualScalar
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialAverage
+import NumberTheory.CubicMoment.Theta.CubicThetaDualIndex
+import NumberTheory.CubicMoment.Theta.CubicThetaDualScalar
 
 namespace OAI
 

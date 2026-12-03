@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedTicketSignedHeader
-import hierarchy.DescentDatedPreviousRawPath
-import hierarchy.DescentDatedSortedPathSocket
+import Hierarchy.DescentDatedTicketSignedHeader
+import Hierarchy.DescentDatedPreviousRawPath
+import Hierarchy.DescentDatedSortedPathSocket
 
 namespace OAI
 /-! # The retained signed socket at the very walk selected by the native W decoder -/

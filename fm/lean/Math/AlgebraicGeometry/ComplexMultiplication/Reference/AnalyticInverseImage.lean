@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.DeRhamPresheafPullback
-import algebraic_geometry.cohomology.GlobalSections
+import AlgebraicGeometry.ComplexMultiplication.Reference.DeRhamPresheafPullback
+import AlgebraicGeometry.Cohomology.GlobalSections
 import Mathlib.CategoryTheory.Adjunction.Unique
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor

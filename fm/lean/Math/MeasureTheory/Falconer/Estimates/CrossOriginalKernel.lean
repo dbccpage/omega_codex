@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EnergyOriginalKernel
-import measure_theory.falconer.angular.CapCrossIntegral
+import MeasureTheory.Falconer.Estimates.EnergyOriginalKernel
+import MeasureTheory.Falconer.Angular.CapCrossIntegral
 
 namespace OAI
 

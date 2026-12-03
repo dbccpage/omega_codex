@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalShadowTransfer
-import computability.vpvnp.LiveCompressedPairStartupFootprint
-import computability.vpvnp.CompressorSourceBankFrame
+import Computability.VPVNP.PairTerminalShadowTransfer
+import Computability.VPVNP.LiveCompressedPairStartupFootprint
+import Computability.VPVNP.CompressorSourceBankFrame
 
 /-!
 # The prepared shadow at the terminal handoff

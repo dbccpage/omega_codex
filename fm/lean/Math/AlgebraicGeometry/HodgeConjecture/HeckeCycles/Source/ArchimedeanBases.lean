@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ArchimedeanForms
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalNormalization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ArchimedeanForms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalNormalization
 
 /-! # Archimedean Bases -/
 

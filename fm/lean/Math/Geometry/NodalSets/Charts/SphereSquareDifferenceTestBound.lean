@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereDifferenceCoercivity
-import geometry.nodal_sets.charts.SphereDifferenceTestBound
-import geometry.nodal_sets.charts.SphereInteriorDifferenceL2
-import geometry.nodal_sets.elliptic.RealCompactGradientMultiplier
+import Geometry.NodalSets.Charts.SphereDifferenceCoercivity
+import Geometry.NodalSets.Charts.SphereDifferenceTestBound
+import Geometry.NodalSets.Charts.SphereInteriorDifferenceL2
+import Geometry.NodalSets.Elliptic.RealCompactGradientMultiplier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FlasqueCechTotal
-import algebraic_geometry.comparison.betti.finite.ProductQuasiIso
+import AlgebraicGeometry.Comparison.Betti.FlasqueCechTotal
+import AlgebraicGeometry.Comparison.Betti.Finite.ProductQuasiIso
 
 /-! # Row Sections Product -/
 

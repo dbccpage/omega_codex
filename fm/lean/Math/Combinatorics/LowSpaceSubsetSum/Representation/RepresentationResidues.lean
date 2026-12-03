@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.counting.SurvivalLayout
-import combinatorics.low_space_subset_sum.representation.RepresentationFamilies
-import combinatorics.low_space_subset_sum.streams.ResidueFilters
-import combinatorics.low_space_subset_sum.counting.NestedPrimes
+import Combinatorics.LowSpaceSubsetSum.Counting.SurvivalLayout
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationFamilies
+import Combinatorics.LowSpaceSubsetSum.Streams.ResidueFilters
+import Combinatorics.LowSpaceSubsetSum.Counting.NestedPrimes
 
 namespace OAI
 

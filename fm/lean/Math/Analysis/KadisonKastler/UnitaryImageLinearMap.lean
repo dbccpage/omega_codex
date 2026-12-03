@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.UnitaryBounds
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.BoundaryImprovement
+import Analysis.KadisonKastler.UnitaryBounds
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.BoundaryImprovement
 
 namespace OAI
 

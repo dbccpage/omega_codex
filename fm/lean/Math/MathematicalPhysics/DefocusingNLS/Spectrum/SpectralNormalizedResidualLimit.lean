@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialUniformLimit
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialQuotientLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialUniformLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialQuotientLimit
 
 namespace OAI
 

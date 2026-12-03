@@ -1,5 +1,5 @@
-import analysis.o_infinity.RelativeCompletedComparison
-import analysis.pure_infiniteness.ConnectedUltrapowerLift
+import Analysis.OInfinity.RelativeCompletedComparison
+import Analysis.PureInfiniteness.ConnectedUltrapowerLift
 
 namespace OAI
 

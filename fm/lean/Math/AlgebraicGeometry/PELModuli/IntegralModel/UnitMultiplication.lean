@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
-import algebraic_geometry.pel_moduli.integral_model.relative.PointedLifts
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PointedLifts
 
 /-! # Unit Multiplication -/
 

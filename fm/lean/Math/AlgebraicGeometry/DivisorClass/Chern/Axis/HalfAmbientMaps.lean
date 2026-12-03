@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfChartNaturality
-import algebraic_geometry.divisor_class.chern.axis.ProductBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfChartNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Axis.ProductBoundary
 
 /-! # Half Ambient Maps -/
 

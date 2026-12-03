@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.GraphFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PoincareClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.GraphFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PoincareClasses
 
 /-! # Anti Diagonal -/
 

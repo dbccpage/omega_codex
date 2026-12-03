@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.PrincipalTileRealization
-import set_theory.partition_principle.forcing.GroundIdealProjections
-import set_theory.partition_principle.geometry.GroundCompressionHeightSteps
-import set_theory.partition_principle.geometry.GroundRequestedCompressionTiles
+import SetTheory.PartitionPrinciple.Definability.PrincipalTileRealization
+import SetTheory.PartitionPrinciple.Forcing.GroundIdealProjections
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionHeightSteps
+import SetTheory.PartitionPrinciple.Geometry.GroundRequestedCompressionTiles
 
 namespace OAI
 

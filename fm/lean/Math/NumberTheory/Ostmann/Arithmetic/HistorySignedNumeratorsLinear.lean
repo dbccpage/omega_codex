@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsBasic
 
 namespace OAI
 

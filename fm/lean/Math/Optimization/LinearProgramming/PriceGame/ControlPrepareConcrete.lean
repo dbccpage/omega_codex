@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlPrepareSemantics
-import optimization.linear_programming.price_game.MarketClearMachine
+import Optimization.LinearProgramming.PriceGame.ControlPrepareSemantics
+import Optimization.LinearProgramming.PriceGame.MarketClearMachine
 
 /-! End-to-end numeric preparation on the recursive trial's packed input ABI. -/
 namespace OAI

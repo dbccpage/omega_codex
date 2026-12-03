@@ -1,5 +1,5 @@
-import computability.vpvnp.PolynomialBounds
-import computability.vpvnp.VerifierCircuit
+import Computability.VPVNP.PolynomialBounds
+import Computability.VPVNP.VerifierCircuit
 
 /-!
 # VNP membership from Boolean verification

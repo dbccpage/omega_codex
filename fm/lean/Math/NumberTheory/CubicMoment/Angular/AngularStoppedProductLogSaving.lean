@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedProductTransfer
-import number_theory.cubic_moment.angular.AngularStoppedCenteredBilinear
-import number_theory.cubic_moment.decomposition.StoppedProductPowers
-import number_theory.cubic_moment.decomposition.StoppedProductTransfer
-import number_theory.cubic_moment.decomposition.StoppedCenteredBilinear
+import NumberTheory.CubicMoment.Angular.AngularStoppedProductTransfer
+import NumberTheory.CubicMoment.Angular.AngularStoppedCenteredBilinear
+import NumberTheory.CubicMoment.Decomposition.StoppedProductPowers
+import NumberTheory.CubicMoment.Decomposition.StoppedProductTransfer
+import NumberTheory.CubicMoment.Decomposition.StoppedCenteredBilinear
 
 namespace OAI
 

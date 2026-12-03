@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FacetApproach
-import linear_algebra.spectral_books.SquaredDistance
+import LinearAlgebra.SpectralBooks.FacetApproach
+import LinearAlgebra.SpectralBooks.SquaredDistance
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Tactic
 

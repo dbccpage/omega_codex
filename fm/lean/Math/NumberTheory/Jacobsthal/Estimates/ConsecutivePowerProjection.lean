@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ConsecutivePairStop
+import NumberTheory.Jacobsthal.Paths.ConsecutivePairStop
 
 namespace OAI
 

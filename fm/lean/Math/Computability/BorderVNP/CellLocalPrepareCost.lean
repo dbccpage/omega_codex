@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalSweep
-import computability.border_vnp.CellCQFMeasured
+import Computability.BorderVNP.CellLocalSweep
+import Computability.BorderVNP.CellCQFMeasured
 
 /-! # Actual cost of preparing a block and extracting its short per-factor packet -/
 

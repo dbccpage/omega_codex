@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Ring
-import number_theory.catalan.second_barrier.BarrierCaseTwoLogApprox
-import number_theory.catalan.second_barrier.BarrierCaseTwoLogsX0Group0
-import number_theory.catalan.second_barrier.BarrierCaseTwoTailSums
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoLogApprox
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoLogsX0Group0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoTailSums
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.Composition
+import Combinatorics.Sensitivity.Composition
 
 namespace OAI
 

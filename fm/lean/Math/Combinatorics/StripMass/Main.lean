@@ -1,1 +1,1 @@
-import combinatorics.strip_mass.PhysicalPorts
+import Combinatorics.StripMass.PhysicalPorts

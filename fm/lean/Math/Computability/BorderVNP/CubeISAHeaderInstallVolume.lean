@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAHeaderInstallSetup
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.CubeISAHeaderInstallSetup
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-! # Computing the oriented selector volume with fixed native arithmetic -/
 

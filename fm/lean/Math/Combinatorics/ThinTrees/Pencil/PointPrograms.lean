@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.pencil.FiniteFamilies
-import combinatorics.thin_trees.pencil.Parameters
+import Combinatorics.ThinTrees.Pencil.FiniteFamilies
+import Combinatorics.ThinTrees.Pencil.Parameters
 
 namespace OAI
 

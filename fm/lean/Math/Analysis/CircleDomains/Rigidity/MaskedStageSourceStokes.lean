@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedStageStokes
-import analysis.circle_domains.rigidity.MaskedStageEnergy
+import Analysis.CircleDomains.Rigidity.MaskedStageStokes
+import Analysis.CircleDomains.Rigidity.MaskedStageEnergy
 
 namespace OAI
 

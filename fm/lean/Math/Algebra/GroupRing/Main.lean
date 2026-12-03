@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ConcreteModel
+import Algebra.GroupRing.ConcreteModel
 
 namespace OAI
 

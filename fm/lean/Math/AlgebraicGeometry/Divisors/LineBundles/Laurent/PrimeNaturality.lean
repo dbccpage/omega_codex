@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.laurent.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.FiberGenericPoint
 
 /-! # Prime Naturality -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PivotPrepareRAM
-import optimization.linear_programming.geometry.PivotCorrespondence
-import optimization.linear_programming.geometry.RoundedPass
+import Optimization.LinearProgramming.Geometry.PivotPrepareRAM
+import Optimization.LinearProgramming.Geometry.PivotCorrespondence
+import Optimization.LinearProgramming.Geometry.RoundedPass
 
 /-! One RAM program selects the pivot and writes the rounded row from packed replies. -/
 namespace OAI

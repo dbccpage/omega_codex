@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.GroupDivisionLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.GroupDivisionLocus
 
 /-! # Group Division Locus -/
 

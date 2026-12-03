@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.DensityMeasure
-import geometry.weak_hessian.calculus.RnDerivSmul
+import Geometry.WeakHessian.Transport.DensityMeasure
+import Geometry.WeakHessian.Calculus.RnDerivSmul
 
 namespace OAI
 

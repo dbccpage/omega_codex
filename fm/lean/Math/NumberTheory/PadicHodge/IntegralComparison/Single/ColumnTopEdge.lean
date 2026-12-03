@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.ColumnCycleCoordinates
-import number_theory.padic_hodge.integral_comparison.TopRowEdge
+import NumberTheory.PadicHodge.IntegralComparison.Single.ColumnCycleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TopRowEdge
 import Mathlib.Algebra.Group.Int.Units
 
 /-! # Column Top Edge -/

@@ -1,4 +1,4 @@
-import combinatorics.young_diagram.Capacity
+import Combinatorics.YoungDiagram.Capacity
 
 namespace OAI
 

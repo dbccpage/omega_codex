@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.PackingCertificate
-import combinatorics.ramsey.cycle_clique.construction.RequiredCertificates
+import Combinatorics.Ramsey.CycleClique.Construction.PackingCertificate
+import Combinatorics.Ramsey.CycleClique.Construction.RequiredCertificates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressionSchedule
-import computability.vpvnp.CompressionProcedure
+import Computability.VPVNP.CompressionSchedule
+import Computability.VPVNP.CompressionProcedure
 
 /-!
 # Executing one block of scheduled compression

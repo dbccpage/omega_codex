@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.NormalPredual
-import analysis.commutator.ProjectionNormalStrong
+import Analysis.Commutator.NormalPredual
+import Analysis.Commutator.ProjectionNormalStrong
 
 namespace OAI
 

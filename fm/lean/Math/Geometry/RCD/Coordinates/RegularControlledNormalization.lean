@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.UniformControlledNormalization
-import geometry.rcd.coordinates.InitialHarmonicCoordinates
-import geometry.rcd.coordinates.RegularPointedFlatness
+import Geometry.RCD.Coordinates.UniformControlledNormalization
+import Geometry.RCD.Coordinates.InitialHarmonicCoordinates
+import Geometry.RCD.Coordinates.RegularPointedFlatness
 
 namespace OAI
 

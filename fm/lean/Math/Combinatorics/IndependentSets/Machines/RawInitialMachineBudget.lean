@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.RawInitialTables
-import combinatorics.independent_sets.encoding.GraphTableComplexity
+import Combinatorics.IndependentSets.PCP.RawInitialTables
+import Combinatorics.IndependentSets.Encoding.GraphTableComplexity
 
 namespace OAI
 

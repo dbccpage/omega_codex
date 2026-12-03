@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketGeometryTerminalFeeds
-import computability.border_vnp.FiniteEvaluatorGeometryFields
-import computability.border_vnp.CellPacketGeometryOpaqueRuntime
-import computability.border_vnp.PackedTerminalRetainedEmitter
+import Computability.BorderVNP.CellPacketGeometryTerminalFeeds
+import Computability.BorderVNP.FiniteEvaluatorGeometryFields
+import Computability.BorderVNP.CellPacketGeometryOpaqueRuntime
+import Computability.BorderVNP.PackedTerminalRetainedEmitter
 
 /-! # Field pointer pins on the shared saved-history input and the real placement RAM -/
 

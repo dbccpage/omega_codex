@@ -1,4 +1,4 @@
-import computability.border_vnp.DecisionDeformationFractionField
+import Computability.BorderVNP.DecisionDeformationFractionField
 
 /-!
 # The rational parameter field on a prime component

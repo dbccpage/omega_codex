@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorOnlineBranchCut
-import computability.vpvnp.CompressionState
+import Computability.VPVNP.CompressorOnlineBranchCut
+import Computability.VPVNP.CompressionState
 
 /-! # Complete descriptor paths indexed by the mathematical compression tree
 

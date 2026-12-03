@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorMarkedIntegral
-import analysis.lipschitz_hilbert.trees.SourcePlaneIntegral
+import Analysis.LipschitzHilbert.Packets.SourceSelectorMarkedIntegral
+import Analysis.LipschitzHilbert.Trees.SourcePlaneIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.Contractible
-import algebraic_topology.cohomology.singular.Augmentation
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.Contractible
+import AlgebraicTopology.Cohomology.Singular.Augmentation
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # One Primitives -/
 

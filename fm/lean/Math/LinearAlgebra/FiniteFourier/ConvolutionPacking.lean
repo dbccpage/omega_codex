@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.OpenConvolution
+import LinearAlgebra.FiniteFourier.OpenConvolution
 import Mathlib.RingTheory.PowerBasis
 import Mathlib.RingTheory.AlgebraTower
 

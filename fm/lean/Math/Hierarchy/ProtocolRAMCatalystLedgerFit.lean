@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCatalystBirthOwner
+import Hierarchy.ProtocolRAMCatalystBirthOwner
 
 namespace OAI
 /-! Address bound for the owner scan of the current dated strip attempt. -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CentralErrorSaving
-import number_theory.dirichlet_l.prime_rows.PhysicalDyad
+import NumberTheory.DirichletL.PrimeRows.CentralErrorSaving
+import NumberTheory.DirichletL.PrimeRows.PhysicalDyad
 
 namespace OAI
 

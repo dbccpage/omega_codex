@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SymbolFastMembership
+import Combinatorics.Progressions.Estimates.SymbolFastMembership
 
 namespace OAI
 

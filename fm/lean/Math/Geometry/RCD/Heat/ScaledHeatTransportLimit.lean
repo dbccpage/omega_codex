@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatGlobalCompactness
-import geometry.rcd.heat.ScaledHeatPointwiseComparison
+import Geometry.RCD.Heat.ScaledHeatGlobalCompactness
+import Geometry.RCD.Heat.ScaledHeatPointwiseComparison
 
 namespace OAI
 

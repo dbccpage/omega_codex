@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TruncatedEnvelopingDerivation
+import GroupTheory.PolycyclicRecognition.Algebra.TruncatedEnvelopingDerivation
 import Mathlib.Algebra.Algebra.Bilinear
 import Mathlib.Algebra.Lie.SemiDirect
 

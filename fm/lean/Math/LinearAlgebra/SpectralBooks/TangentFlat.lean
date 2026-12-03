@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.AxisSites
-import linear_algebra.spectral_books.AxisRigidity
-import linear_algebra.spectral_books.ConeFlat
-import linear_algebra.spectral_books.TangentAxes
+import LinearAlgebra.SpectralBooks.AxisSites
+import LinearAlgebra.SpectralBooks.AxisRigidity
+import LinearAlgebra.SpectralBooks.ConeFlat
+import LinearAlgebra.SpectralBooks.TangentAxes
 
 /-!
 # The Euclidean flat forced by the marked-site inequality

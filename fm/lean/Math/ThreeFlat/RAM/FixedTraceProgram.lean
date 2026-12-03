@@ -1,5 +1,5 @@
-import three_flat.ram.TraceAddressReader
-import three_flat.ram.TraceTemplateProgram
+import ThreeFlat.RAM.TraceAddressReader
+import ThreeFlat.RAM.TraceTemplateProgram
 
 namespace OAI
 /-! # A fixed ROM that generates every physical record of a universal trace

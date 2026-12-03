@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.Best
+import Combinatorics.RamseyFive.Decoding.Best
 
 namespace OAI
 

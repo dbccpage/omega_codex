@@ -1,8 +1,8 @@
-import analysis.modular_recovery.ModularCovariance
-import analysis.modular_recovery.CanonicalTomita
-import analysis.operator_algebra.AntiunitaryCPConjugation
-import analysis.nuclearity.NuclearQuotientExpectation
-import analysis.character_criterion.FactorIndependence
+import Analysis.ModularRecovery.ModularCovariance
+import Analysis.ModularRecovery.CanonicalTomita
+import Analysis.OperatorAlgebra.AntiunitaryCPConjugation
+import Analysis.Nuclearity.NuclearQuotientExpectation
+import Analysis.CharacterCriterion.FactorIndependence
 
 namespace OAI
 

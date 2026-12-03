@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseEnumeratedMatrix
-import combinatorics.contingency_tables.transport.UnaryMarkers
-import combinatorics.contingency_tables.dense.DenseCanonicalSemantics
+import Combinatorics.ContingencyTables.Dense.DenseEnumeratedMatrix
+import Combinatorics.ContingencyTables.Transport.UnaryMarkers
+import Combinatorics.ContingencyTables.Dense.DenseCanonicalSemantics
 
 namespace OAI
 

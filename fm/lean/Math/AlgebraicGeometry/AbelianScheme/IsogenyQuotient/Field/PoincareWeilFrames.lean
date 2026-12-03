@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PoincareWeilScalar
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.KernelScalarRatio
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PoincareWeilScalar
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.KernelScalarRatio
 
 /-! # Poincare Weil Frames -/
 

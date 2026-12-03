@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.BalancedChartEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.AmbientNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.HomogeneousTransformations
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartEndomorphismIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.BalancedChartEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.AmbientNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.HomogeneousTransformations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartEndomorphismIdentity
 
 /-! # Balanced Chart Identity -/
 

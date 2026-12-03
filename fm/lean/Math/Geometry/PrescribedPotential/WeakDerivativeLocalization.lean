@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.DerivativeLocalization
-import geometry.prescribed_potential.LiteralWeakHessian
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.DerivativeLocalization
+import Geometry.PrescribedPotential.LiteralWeakHessian
 
 namespace OAI
 

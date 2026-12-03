@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.LatticeDualCoordinates
-import representation_theory.theta.RealPoisson
+import RepresentationTheory.Weil.AdelicSplitting.LatticeDualCoordinates
+import RepresentationTheory.Theta.RealPoisson
 
 /-! # Lattice Poisson -/
 

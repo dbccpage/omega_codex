@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.ContinuousCrossPast
-import probability.ballisticity.crossings.DeterministicCrossBound
+import Probability.Ballisticity.Crossings.ContinuousCrossPast
+import Probability.Ballisticity.Crossings.DeterministicCrossBound
 
 namespace OAI
 

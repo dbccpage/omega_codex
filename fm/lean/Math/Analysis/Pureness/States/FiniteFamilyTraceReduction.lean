@@ -1,7 +1,7 @@
-import analysis.pureness.states.FiniteFamilyMatrixCompletion
-import analysis.pureness.states.FiniteFamilyExtremalCompletion
-import analysis.pureness.states.QuotientFactorTrace
-import analysis.pureness.cuntz.FinOneMatrixTransport
+import Analysis.Pureness.States.FiniteFamilyMatrixCompletion
+import Analysis.Pureness.States.FiniteFamilyExtremalCompletion
+import Analysis.Pureness.States.QuotientFactorTrace
+import Analysis.Pureness.Cuntz.FinOneMatrixTransport
 
 namespace OAI
 noncomputable section

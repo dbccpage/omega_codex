@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.FullHomHomotopyMaps
+import Algebra.AuslanderReiten.HomComplex.FullHomHomotopyMaps
 
 namespace OAI
 

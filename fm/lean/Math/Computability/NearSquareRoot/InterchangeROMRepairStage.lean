@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairApply
-import computability.near_square_root.InterchangeStageRoute
+import Computability.NearSquareRoot.InterchangeROMRepairApply
+import Computability.NearSquareRoot.InterchangeStageRoute
 
 /-! # Grouped rectangle routing for a serialized repair table -/
 

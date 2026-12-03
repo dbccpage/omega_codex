@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SupportMaskComplexMean
-import combinatorics.progressions.sampling.AllocatedFullGridRecenteredCover
+import Combinatorics.Progressions.Geometry.SupportMaskComplexMean
+import Combinatorics.Progressions.Sampling.AllocatedFullGridRecenteredCover
 
 namespace OAI
 

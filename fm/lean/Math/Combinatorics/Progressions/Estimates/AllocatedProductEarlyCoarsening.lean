@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProductSourceCover
+import Combinatorics.Progressions.Estimates.AllocatedProductSourceCover
 
 namespace OAI
 

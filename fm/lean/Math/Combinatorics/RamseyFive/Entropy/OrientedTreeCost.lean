@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.MessageCounting
-import combinatorics.ramsey_five.geometry.OrientedTreePotential
-import combinatorics.ramsey_five.entropy.GuardedNodeCost
+import Combinatorics.RamseyFive.Entropy.MessageCounting
+import Combinatorics.RamseyFive.Geometry.OrientedTreePotential
+import Combinatorics.RamseyFive.Entropy.GuardedNodeCost
 
 namespace OAI
 

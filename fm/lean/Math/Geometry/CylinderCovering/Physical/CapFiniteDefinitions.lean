@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.physical.FiniteDefinitions
-import geometry.cylinder_covering.radial.FinitePairDefinitions
+import Geometry.CylinderCovering.Physical.FiniteDefinitions
+import Geometry.CylinderCovering.Radial.FinitePairDefinitions
 
 namespace OAI
 

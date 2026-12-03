@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ProductGraphPointwise
-import measure_theory.falconer.measures.ProductSchurIntegral
-import measure_theory.falconer.graphs.ProductGraphEnergy
+import MeasureTheory.Falconer.Graphs.ProductGraphPointwise
+import MeasureTheory.Falconer.Measures.ProductSchurIntegral
+import MeasureTheory.Falconer.Graphs.ProductGraphEnergy
 
 namespace OAI
 

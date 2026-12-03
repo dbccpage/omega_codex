@@ -1,5 +1,5 @@
-import hierarchy.DescentPackMass
-import hierarchy.DescentColonySelection
+import Hierarchy.DescentPackMass
+import Hierarchy.DescentColonySelection
 
 namespace OAI
 /-! # Selecting the block addresses used by the physical pairing invoice -/

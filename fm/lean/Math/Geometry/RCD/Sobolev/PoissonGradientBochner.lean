@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.PoissonEnergySubsolution
-import geometry.rcd.sobolev.PoissonGradientBoundedness
-import geometry.rcd.sobolev.PoissonBallEnergy
-import geometry.rcd.sobolev.SubsolutionL1Mean
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.PoissonEnergySubsolution
+import Geometry.RCD.Sobolev.PoissonGradientBoundedness
+import Geometry.RCD.Sobolev.PoissonBallEnergy
+import Geometry.RCD.Sobolev.SubsolutionL1Mean
 
 namespace OAI
 

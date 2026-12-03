@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SplitBlockLieBound
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlockFromLie
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Subgroup
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedIsogenyOrdinary
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SplitBlockLieBound
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlockFromLie
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Subgroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedIsogenyOrdinary
 
 /-! # Ordinary Isogeny Lie Bound -/
 

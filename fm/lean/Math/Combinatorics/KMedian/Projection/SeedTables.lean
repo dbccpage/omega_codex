@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.projection.ProductTable
-import combinatorics.k_median.projection.SeedSound
+import Combinatorics.KMedian.Projection.ProductTable
+import Combinatorics.KMedian.Projection.SeedSound
 
 namespace OAI
 

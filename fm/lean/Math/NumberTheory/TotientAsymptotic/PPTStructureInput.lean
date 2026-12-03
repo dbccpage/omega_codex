@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.BandExtraction
-import number_theory.totient_asymptotic.TupleCoefficient
-import number_theory.totient_asymptotic.PPTErrorEnvelope
+import NumberTheory.TotientAsymptotic.BandExtraction
+import NumberTheory.TotientAsymptotic.TupleCoefficient
+import NumberTheory.TotientAsymptotic.PPTErrorEnvelope
 
 namespace OAI
 

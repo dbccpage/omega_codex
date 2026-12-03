@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameRing
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Site
-import number_theory.padic_hodge.integral_comparison.crystalline.Presentation
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameRing
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Site
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Presentation
 
 /-! # Witt Frame -/
 

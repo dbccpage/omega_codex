@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicFamilyLogarithm
-import arithmetic_geometry.descent.cm_variety.LocalPeriod
-import arithmetic_geometry.descent.cm_variety.FiberChartProjection
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFamilyLogarithm
+import ArithmeticGeometry.Descent.CMVariety.LocalPeriod
+import ArithmeticGeometry.Descent.CMVariety.FiberChartProjection
 
 /-! # Intrinsic Local Periods -/
 

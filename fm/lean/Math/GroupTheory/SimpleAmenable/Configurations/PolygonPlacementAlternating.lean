@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonTrackStabilizer
-import group_theory.simple_amenable.configurations.PolygonPlacementPermutation
+import GroupTheory.SimpleAmenable.Configurations.PolygonTrackStabilizer
+import GroupTheory.SimpleAmenable.Configurations.PolygonPlacementPermutation
 
 namespace OAI
 

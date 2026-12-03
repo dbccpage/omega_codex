@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.GlobalDomainConnected
-import algebraic_geometry.formal_geometry.completion.proper.FlatSections
-import algebraic_geometry.formal_geometry.completion.proper.Normalization
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalDomainConnected
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FlatSections
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.Normalization
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Field Geometric Connectedness -/

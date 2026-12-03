@@ -1,4 +1,4 @@
-import representation_theory.saxl.StaircaseSign
+import RepresentationTheory.Saxl.StaircaseSign
 
 namespace OAI
 

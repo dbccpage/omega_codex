@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.IncreasingConditioningChain
-import number_theory.duke_prime_degree.entropy.FutureLabelBlocks
+import NumberTheory.DukePrimeDegree.Entropy.IncreasingConditioningChain
+import NumberTheory.DukePrimeDegree.Entropy.FutureLabelBlocks
 
 namespace OAI
 

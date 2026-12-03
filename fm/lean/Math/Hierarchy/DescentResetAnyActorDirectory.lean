@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorDirectoryCode
-import hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.DescentResetActorDirectoryCode
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
 
 namespace OAI
 /-! # Total actor compaction on every numerical input image -/

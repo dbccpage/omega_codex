@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.Clipped
-import combinatorics.k_median_recovery.recovery.Pack10
-import combinatorics.k_median_recovery.recovery.FnProdEnum
-import combinatorics.k_median_recovery.encoding.NatWords
+import Combinatorics.KMedianRecovery.Strictness.Clipped
+import Combinatorics.KMedianRecovery.Recovery.Pack10
+import Combinatorics.KMedianRecovery.Recovery.FnProdEnum
+import Combinatorics.KMedianRecovery.Encoding.NatWords
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.logic.Proofs
-import set_theory.partition_consistency.logic.SetLanguage
+import SetTheory.PartitionConsistency.Logic.Proofs
+import SetTheory.PartitionConsistency.Logic.SetLanguage
 
 namespace OAI
 

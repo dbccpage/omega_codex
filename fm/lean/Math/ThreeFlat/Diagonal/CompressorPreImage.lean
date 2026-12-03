@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorDemandImage
+import ThreeFlat.Diagonal.CompressorDemandImage
 
 namespace OAI
 /-! # The exact six-pass image of an old shrinking-stage graph -/

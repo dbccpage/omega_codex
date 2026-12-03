@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.FiniteTransverseDirections
-import analysis.lipschitz_hilbert.geometry.FatRectangleSum
+import Analysis.LipschitzHilbert.Geometry.FiniteTransverseDirections
+import Analysis.LipschitzHilbert.Geometry.FatRectangleSum
 
 namespace OAI
 

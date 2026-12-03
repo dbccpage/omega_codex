@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FilteredLimit
-import measure_theory.falconer.shells.Shells
+import MeasureTheory.Falconer.Estimates.FilteredLimit
+import MeasureTheory.Falconer.Shells.Shells
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

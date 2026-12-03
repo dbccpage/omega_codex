@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.BernsteinProductMaximum
-import geometry.prescribed_potential.BernsteinQuarticAlgebra
+import Geometry.PrescribedPotential.BernsteinProductMaximum
+import Geometry.PrescribedPotential.BernsteinQuarticAlgebra
 
 namespace OAI
 

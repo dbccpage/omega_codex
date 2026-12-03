@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.CoordinateProductTranslations
-import algebraic_geometry.picard.poincare_bundle.TransverseProductEquivariance
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateProductTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseProductEquivariance
 
 /-! # Coordinate Transverse Translations -/
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveChartSections
-import number_theory.pi_exponent.polynomials.FrameCoefficients
+import NumberTheory.PiExponent.Geometry.ProjectiveChartSections
+import NumberTheory.PiExponent.Polynomials.FrameCoefficients
 
 namespace OAI
 

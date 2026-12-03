@@ -1,7 +1,7 @@
-import hierarchy.DescentSortedRoster
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.ProbeStageColumnScan
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentSortedRoster
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Did a walk from a sorted donor return to this receiver? -/

@@ -1,4 +1,4 @@
-import geometry.projection_bodies.Brouwer
+import Geometry.ProjectionBodies.Brouwer
 
 namespace OAI
 

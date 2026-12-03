@@ -1,6 +1,6 @@
-import analysis.planar_packing.FiniteProjection
-import analysis.planar_packing.CanonicalRows
-import analysis.planar_packing.certificate.LEntries
+import Analysis.PlanarPacking.FiniteProjection
+import Analysis.PlanarPacking.CanonicalRows
+import Analysis.PlanarPacking.Certificate.LEntries
 
 namespace OAI
 

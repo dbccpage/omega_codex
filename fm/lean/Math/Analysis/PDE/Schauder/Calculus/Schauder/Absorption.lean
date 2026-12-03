@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Perturbation
+import Analysis.PDE.Schauder.Calculus.Schauder.Perturbation
 
 /-! Absorption by iteration, and a uniform Schauder estimate near the identity matrix. -/
 

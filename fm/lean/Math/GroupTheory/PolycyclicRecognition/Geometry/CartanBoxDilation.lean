@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanWeightDilation
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
-import group_theory.polycyclic_recognition.algebra.NilpotentAutomorphism
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeightDilation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAutomorphism
 
 namespace OAI
 

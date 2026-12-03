@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryRetainedBimodule
-import algebra.finitistic.ordinary.OrdinaryIntegerResolution
-import algebra.finitistic.ordinary.OrdinaryFunctorExtension
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryIntegerResolution
+import Algebra.Finitistic.Ordinary.OrdinaryFunctorExtension
 
 namespace OAI
 noncomputable section

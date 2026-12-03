@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicSiegelRestriction
-import representation_theory.theta.kernel.IntrinsicPlaceProjection
+import RepresentationTheory.Theta.Kernel.IntrinsicSiegelRestriction
+import RepresentationTheory.Theta.Kernel.IntrinsicPlaceProjection
 
 /-! # Intrinsic Local Gaussian Coordinates -/
 

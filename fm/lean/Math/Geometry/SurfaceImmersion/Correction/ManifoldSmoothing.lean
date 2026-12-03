@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothingLocalization
-import geometry.surface_immersion.correction.ManifoldFreeIncrement
+import Geometry.SurfaceImmersion.Correction.SmoothingLocalization
+import Geometry.SurfaceImmersion.Correction.ManifoldFreeIncrement
 
 namespace OAI
 

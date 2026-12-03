@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.HigherPDE
-import probability.sk_value.control.PolynomialGenerator
+import Probability.SKValue.Evolution.HigherPDE
+import Probability.SKValue.Control.PolynomialGenerator
 
 namespace OAI
 

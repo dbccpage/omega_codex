@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.CompatibleJets
+import RepresentationTheory.RestrictedTilting.CompatibleJets
 
 namespace OAI
 

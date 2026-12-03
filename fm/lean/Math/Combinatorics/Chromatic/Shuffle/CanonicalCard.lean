@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CrossDifference
-import combinatorics.chromatic.shuffle.GridShapeTensor
-import combinatorics.chromatic.walls.Mass
+import Combinatorics.Chromatic.Shuffle.CrossDifference
+import Combinatorics.Chromatic.Shuffle.GridShapeTensor
+import Combinatorics.Chromatic.Walls.Mass
 
 namespace OAI
 

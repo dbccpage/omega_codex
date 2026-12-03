@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.VelocityNormalNonvanishing
-import geometry.immersion.closed_surface.NormalJets
+import Geometry.SurfaceImmersion.Primitive.VelocityNormalNonvanishing
+import Geometry.Immersion.ClosedSurface.NormalJets
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

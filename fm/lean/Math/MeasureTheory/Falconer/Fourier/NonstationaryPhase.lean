@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.PhaseIntegration
-import measure_theory.falconer.fourier.SmoothReciprocal
-import measure_theory.falconer.angular.InheritedCircleRegularity
+import MeasureTheory.Falconer.Fourier.PhaseIntegration
+import MeasureTheory.Falconer.Fourier.SmoothReciprocal
+import MeasureTheory.Falconer.Angular.InheritedCircleRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Augmentation
-import number_theory.padic_hodge.period_invariants.TotalEdgeZeroComparison
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Augmentation
+import NumberTheory.PadicHodge.PeriodInvariants.TotalEdgeZeroComparison
 
 /-! # Total -/
 

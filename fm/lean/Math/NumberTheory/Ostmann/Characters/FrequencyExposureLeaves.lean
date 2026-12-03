@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.BinaryExposureLeaves
-import number_theory.ostmann.characters.FrequencyExposure
+import NumberTheory.Ostmann.Characters.BinaryExposureLeaves
+import NumberTheory.Ostmann.Characters.FrequencyExposure
 
 namespace OAI
 

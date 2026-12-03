@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.CovectorAction
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.LinearAlgebra.ExteriorPower.Basic
 import Mathlib.LinearAlgebra.Multilinear.Basis

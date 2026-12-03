@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawRow
-import algorithms.subexponential_sat.SubexpNodeLiftData
-import algorithms.subexponential_sat.subexp.CorrectionScalarCanonical
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawRow
+import Algorithms.SubexponentialSAT.SubexpNodeLiftData
+import Algorithms.SubexponentialSAT.Subexp.CorrectionScalarCanonical
 
 namespace OAI.Algorithms
 

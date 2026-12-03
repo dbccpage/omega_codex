@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedGridSidecar
-import computability.border_vnp.PackedGridPaddingBudget
-import computability.border_vnp.PackedSeedBoxRate
-import computability.border_vnp.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.PackedGridSidecar
+import Computability.BorderVNP.PackedGridPaddingBudget
+import Computability.BorderVNP.PackedSeedBoxRate
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
 
 /-! # Exact fixed-length literal tapes for the actual prewired seed-grid boxes -/
 

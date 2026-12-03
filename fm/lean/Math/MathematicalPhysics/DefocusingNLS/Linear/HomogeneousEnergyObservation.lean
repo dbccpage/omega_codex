@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPotentialEnergy
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPotentialEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedEnergy
 
 namespace OAI
 

@@ -14,14 +14,14 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.cycle.SupportEq
-import algebraic_geometry.complex_point.SmoothCoordinates
-import algebraic_geometry.cycle.ComponentDimension
-import algebraic_geometry.smooth.DimensionFormula
-import algebraic_geometry.smooth.PointwiseDimension
-import algebraic_geometry.foundations.GenericPoint
-import category_theory.concrete_category.Notation
-import algebraic_geometry.cycle.ComponentNormal
+import AlgebraicGeometry.Cycle.SupportEq
+import AlgebraicGeometry.ComplexPoint.SmoothCoordinates
+import AlgebraicGeometry.Cycle.ComponentDimension
+import AlgebraicGeometry.Smooth.DimensionFormula
+import AlgebraicGeometry.Smooth.PointwiseDimension
+import AlgebraicGeometry.Foundations.GenericPoint
+import CategoryTheory.ConcreteCategory.Notation
+import AlgebraicGeometry.Cycle.ComponentNormal
 
 /-! # Component Normal Coordinates -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.UniformSolve
+import Optimization.LinearProgramming.Elimination.UniformSolve
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith
 

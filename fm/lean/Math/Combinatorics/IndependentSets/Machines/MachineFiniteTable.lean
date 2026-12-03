@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Machine
-import combinatorics.independent_sets.pcp.GraphIterationBounds
-import combinatorics.independent_sets.machines.MachineInitialHeaders
+import Combinatorics.IndependentSets.Machines.Machine
+import Combinatorics.IndependentSets.PCP.GraphIterationBounds
+import Combinatorics.IndependentSets.Machines.MachineInitialHeaders
 
 namespace OAI
 

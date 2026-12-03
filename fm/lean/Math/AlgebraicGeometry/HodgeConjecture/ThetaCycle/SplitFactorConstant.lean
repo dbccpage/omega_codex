@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.FrameTransitionDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FrameTransitionDeterminant
 
 /-! # Split Factor Constant -/
 

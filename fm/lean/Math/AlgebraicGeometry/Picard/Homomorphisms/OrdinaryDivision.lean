@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.FiniteGroupMaps
-import algebraic_geometry.picard.homomorphisms.GroupRigidity
-import arithmetic_geometry.ordinary_locus.openness.FiniteEndomorphism
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGroupMaps
+import AlgebraicGeometry.Picard.Homomorphisms.GroupRigidity
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteEndomorphism
 
 /-! # Ordinary Division -/
 

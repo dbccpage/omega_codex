@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.ValueStrip
-import probability.sk_value.evolution.SmoothEvolution
+import Probability.SKValue.Equations.ValueStrip
+import Probability.SKValue.Evolution.SmoothEvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathPolynomialBound
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalCrossing
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathPolynomialBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalCrossing
 
 namespace OAI
 

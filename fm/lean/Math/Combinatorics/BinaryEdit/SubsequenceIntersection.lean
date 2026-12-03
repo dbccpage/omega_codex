@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.LCSCore
+import Combinatorics.BinaryEdit.LCSCore
 
 namespace OAI
 

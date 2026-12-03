@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # The physical ordering of an already dense finite ordinal -/

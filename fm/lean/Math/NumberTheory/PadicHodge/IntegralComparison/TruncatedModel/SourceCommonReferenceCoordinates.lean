@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CommonReferenceIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CommonReferenceIsoCoordinates
 
 /-! # Source Common Reference Coordinates -/
 

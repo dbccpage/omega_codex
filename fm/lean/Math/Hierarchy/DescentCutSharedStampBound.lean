@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSampledBirthRole
+import Hierarchy.DescentDatedSampledBirthRole
 
 namespace OAI
 /-! A common origin stamp bounds every registered role field, including on padded rows. -/

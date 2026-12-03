@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.NormAttainingGrothendieck
-import analysis.nuclear_ultrapower.HilbertUltraproduct
+import Analysis.KadisonSimilarity.Derivation.NormAttainingGrothendieck
+import Analysis.NuclearUltrapower.HilbertUltraproduct
 
 namespace OAI
 

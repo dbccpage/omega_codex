@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStrands
-import linear_algebra.matrix_multiplication.tensor.TensorSidePermutation
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStrands
+import LinearAlgebra.MatrixMultiplication.Tensor.TensorSidePermutation
 
 namespace OAI
 

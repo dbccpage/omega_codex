@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.ComplementaryMass
+import Analysis.LipschitzHilbert.Trees.ComplementaryMass
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Topology.Algebra.Order.Field
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic

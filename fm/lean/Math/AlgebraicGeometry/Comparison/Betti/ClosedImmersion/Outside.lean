@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.closed_immersion.Stalk
-import algebraic_geometry.comparison.betti.closed_immersion.PointRange
-import algebraic_geometry.comparison.betti.closed.ModulePushforwardZero
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.Stalk
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.PointRange
+import AlgebraicGeometry.Comparison.Betti.Closed.ModulePushforwardZero
 
 /-! # Outside -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.TerminalMatrixTransfer
-import probability.sk_gap.terminal.SpinLocalField
+import Probability.SKGap.Terminal.TerminalMatrixTransfer
+import Probability.SKGap.Terminal.SpinLocalField
 
 namespace OAI
 

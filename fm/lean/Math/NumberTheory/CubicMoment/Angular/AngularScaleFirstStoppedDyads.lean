@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedDyads
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedDyads
 
 namespace OAI
 

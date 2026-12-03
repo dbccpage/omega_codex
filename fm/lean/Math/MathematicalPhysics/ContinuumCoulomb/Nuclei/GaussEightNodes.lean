@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.GaussPositionCell
-import mathematical_physics.continuum_coulomb.nuclei.TransportedNodes
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.GaussPositionCell
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedNodes
 
 namespace OAI
 

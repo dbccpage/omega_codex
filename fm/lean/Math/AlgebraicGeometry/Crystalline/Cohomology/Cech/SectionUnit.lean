@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.ZariskiCechIs
-import algebraic_geometry.crystalline.cohomology.SectionHypercohomologyInv
-import number_theory.padic_hodge.geometric_comparison.SheafificationSectionComplexIso
+import AlgebraicGeometry.Crystalline.Cohomology.ZariskiCechIs
+import AlgebraicGeometry.Crystalline.Cohomology.SectionHypercohomologyInv
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationSectionComplexIso
 
 /-! # Section Unit -/
 

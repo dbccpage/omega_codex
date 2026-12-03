@@ -1,8 +1,8 @@
 import Mathlib
-import computability.finite_compiler.Normalization
-import group_theory.boone_higman.TreeCoherence
-import group_theory.simple_overgroups.EffectiveTables
-import group_theory.simple_overgroups.FamilyTables
+import Computability.FiniteCompiler.Normalization
+import GroupTheory.BooneHigman.TreeCoherence
+import GroupTheory.SimpleOvergroups.EffectiveTables
+import GroupTheory.SimpleOvergroups.FamilyTables
 
 namespace OAI
 

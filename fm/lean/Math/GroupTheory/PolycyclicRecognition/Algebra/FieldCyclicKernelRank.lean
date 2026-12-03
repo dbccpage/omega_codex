@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ScalarH2CrossProductNaturality
-import group_theory.polycyclic_recognition.algebra.AbelianCyclicKernelRank
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarH2CrossProductNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianCyclicKernelRank
 
 namespace OAI
 

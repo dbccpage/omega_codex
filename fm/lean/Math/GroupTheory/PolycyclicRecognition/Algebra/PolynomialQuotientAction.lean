@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixStabilizer
-import group_theory.polycyclic_recognition.algebra.QuotientLinearAction
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixStabilizer
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientLinearAction
 
 namespace OAI
 

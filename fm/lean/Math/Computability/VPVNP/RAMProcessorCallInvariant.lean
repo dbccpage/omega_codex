@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorSiteClose
-import computability.vpvnp.RAMProcessorGraphStart
+import Computability.VPVNP.RAMProcessorSiteClose
+import Computability.VPVNP.RAMProcessorGraphStart
 
 /-!
 # Bounds at the physical call boundary

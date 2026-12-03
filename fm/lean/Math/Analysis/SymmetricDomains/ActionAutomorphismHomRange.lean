@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.DivisibleAutomorphismsSubsequence
-import analysis.symmetric_domains.TendstoAmbientLocallyUniformly
+import Analysis.SymmetricDomains.DivisibleAutomorphismsSubsequence
+import Analysis.SymmetricDomains.TendstoAmbientLocallyUniformly
 
 namespace OAI
 

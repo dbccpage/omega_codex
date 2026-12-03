@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedFrameLogBound
-import probability.invariant_ising.magnetic.RestrictedRotationLogMean
-import probability.invariant_ising.magnetic.RestrictedProjectorPartition
-import probability.invariant_ising.cavity.CavityProjectorHaarMean
+import Probability.InvariantIsing.Magnetic.RestrictedFrameLogBound
+import Probability.InvariantIsing.Magnetic.RestrictedRotationLogMean
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorPartition
+import Probability.InvariantIsing.Cavity.CavityProjectorHaarMean
 
 namespace OAI
 

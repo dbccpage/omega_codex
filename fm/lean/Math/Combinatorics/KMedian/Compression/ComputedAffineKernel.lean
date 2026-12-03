@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.compression.AffineKernel
-import combinatorics.k_median.compression.ComputedIntegerKernel
-import combinatorics.k_median.compression.FinsetVectorExtension
+import Combinatorics.KMedian.Compression.AffineKernel
+import Combinatorics.KMedian.Compression.ComputedIntegerKernel
+import Combinatorics.KMedian.Compression.FinsetVectorExtension
 
 namespace OAI
 

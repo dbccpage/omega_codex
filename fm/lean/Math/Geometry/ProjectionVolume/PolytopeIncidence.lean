@@ -1,5 +1,5 @@
-import geometry.projection_volume.PolytopeFacets
-import geometry.projection_volume.CubeFibers
+import Geometry.ProjectionVolume.PolytopeFacets
+import Geometry.ProjectionVolume.CubeFibers
 import Mathlib.Analysis.Convex.Intrinsic
 import Mathlib.Analysis.Convex.Measure
 

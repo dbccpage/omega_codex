@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReplayReportStages
-import computability.border_vnp.DiagonalOriginalReportDelivery
-import computability.border_vnp.DiagonalCandidateReturnedRouteOwner
+import Computability.BorderVNP.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalOriginalReportDelivery
+import Computability.BorderVNP.DiagonalCandidateReturnedRouteOwner
 
 /-! # Reading the original delivery on an assigned native report row -/
 

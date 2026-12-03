@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.ModuloIntervalMeasure
+import Analysis.IrrationalRotation.Analysis.ModuloIntervalMeasure
 
 namespace OAI
 

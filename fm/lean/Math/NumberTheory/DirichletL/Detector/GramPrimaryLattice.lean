@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramGcdSource
-import number_theory.dirichlet_l.detector.LowPuncture
+import NumberTheory.DirichletL.Detector.GramGcdSource
+import NumberTheory.DirichletL.Detector.LowPuncture
 
 namespace OAI
 

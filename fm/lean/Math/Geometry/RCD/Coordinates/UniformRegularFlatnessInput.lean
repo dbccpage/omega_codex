@@ -1,4 +1,4 @@
-import geometry.rcd.metric.VolumeRigidityInput
+import Geometry.RCD.Metric.VolumeRigidityInput
 
 namespace OAI
 

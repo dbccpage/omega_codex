@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ShortOuterLow
-import number_theory.cubic_moment.decomposition.NoStopSupport
-import number_theory.cubic_moment.decomposition.StoppedBinMoment
+import NumberTheory.CubicMoment.Estimates.ShortOuterLow
+import NumberTheory.CubicMoment.Decomposition.NoStopSupport
+import NumberTheory.CubicMoment.Decomposition.StoppedBinMoment
 
 namespace OAI
 

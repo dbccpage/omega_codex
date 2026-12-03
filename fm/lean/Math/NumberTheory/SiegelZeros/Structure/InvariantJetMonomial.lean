@@ -1,8 +1,8 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.differentials.TorusDerivationOverRat
-import number_theory.siegel_zeros.intersection.TorusRectangleJetIdealParametersProjectiveDegreeBound
-import number_theory.siegel_zeros.structure.FinrankDegreePiecePosPrimeVariableNotMem
+import NumberTheory.SiegelZeros.Differentials.TorusDerivationOverRat
+import NumberTheory.SiegelZeros.Intersection.TorusRectangleJetIdealParametersProjectiveDegreeBound
+import NumberTheory.SiegelZeros.Structure.FinrankDegreePiecePosPrimeVariableNotMem
 
 namespace OAI
 

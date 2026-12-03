@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodTorusProjective
-import algebraic_geometry.complex_multiplication.hodge_comparison.QuotientManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodTorusProjective
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.QuotientManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
 
 /-! # Period Torus Manifold Agreement -/
 

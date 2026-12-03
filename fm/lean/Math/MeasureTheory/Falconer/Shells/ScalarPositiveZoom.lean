@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ScalarDensityMassControl
+import MeasureTheory.Falconer.Measures.ScalarDensityMassControl
 
 namespace OAI
 

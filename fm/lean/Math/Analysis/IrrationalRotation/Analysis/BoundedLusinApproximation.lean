@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.IndividualLusin
+import Analysis.IrrationalRotation.Analysis.IndividualLusin
 import Mathlib.Topology.TietzeExtension
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.PolynomialSpectralFunctions
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialSpectralFunctions
 
 /-! # Spectral Functions -/
 

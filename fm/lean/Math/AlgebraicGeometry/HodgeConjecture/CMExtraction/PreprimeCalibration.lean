@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoordinateCalibration
-import algebraic_geometry.hodge_conjecture.cm_extraction.JointDepth
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdmissibleAwayLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoordinateCalibration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.JointDepth
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdmissibleAwayLevel
 
 /-! # Preprime Calibration -/
 

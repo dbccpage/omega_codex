@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.SlotHeight
+import NumberTheory.DirichletL.Energy.SlotHeight
 
 namespace OAI
 

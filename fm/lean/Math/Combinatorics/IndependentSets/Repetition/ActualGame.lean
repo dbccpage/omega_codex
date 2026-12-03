@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.SelectedCompletionGame
-import combinatorics.independent_sets.repetition.LocalSimulation
-import combinatorics.independent_sets.repetition.SelectionSequence
+import Combinatorics.IndependentSets.Repetition.SelectedCompletionGame
+import Combinatorics.IndependentSets.Repetition.LocalSimulation
+import Combinatorics.IndependentSets.Repetition.SelectionSequence
 
 namespace OAI
 

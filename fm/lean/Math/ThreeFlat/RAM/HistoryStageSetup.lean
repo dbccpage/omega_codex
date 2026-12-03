@@ -1,9 +1,9 @@
-import three_flat.ram.HistoryNodeDirectoryRow
-import three_flat.diagonal.ShrinkLayerData
-import three_flat.ram.HistoryStageFormulaChecks
-import three_flat.ram.HistorySelectedInterior
-import three_flat.diagonal.PhysicalNodeArchivePath
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.RAM.HistoryNodeDirectoryRow
+import ThreeFlat.Diagonal.ShrinkLayerData
+import ThreeFlat.RAM.HistoryStageFormulaChecks
+import ThreeFlat.RAM.HistorySelectedInterior
+import ThreeFlat.Diagonal.PhysicalNodeArchivePath
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # The selected chronological node's native stage header and descriptor banks -/

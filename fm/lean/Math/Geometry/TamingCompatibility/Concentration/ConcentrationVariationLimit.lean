@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.UnitTransversePairProduct
-import geometry.taming_compatibility.concentration.ConcentrationVariationBound
+import Geometry.TamingCompatibility.DifferentialForms.UnitTransversePairProduct
+import Geometry.TamingCompatibility.Concentration.ConcentrationVariationBound
 
 namespace OAI
 

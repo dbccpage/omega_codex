@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalOscillator
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.IntrinsicActiveClosure
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OscillatorClosure
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialLinearOscillatorLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.Sl
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalOscillator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.IntrinsicActiveClosure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OscillatorClosure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialLinearOscillatorLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.Sl
 
 /-! # Intrinsic Active Lift -/
 

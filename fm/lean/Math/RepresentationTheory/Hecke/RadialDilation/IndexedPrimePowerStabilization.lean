@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeBareLift
-import representation_theory.hecke.radial_dilation.LocalFiniteFamilyStabilization
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeBareLift
+import RepresentationTheory.Hecke.RadialDilation.LocalFiniteFamilyStabilization
 
 /-! # Indexed Prime Power Stabilization -/
 

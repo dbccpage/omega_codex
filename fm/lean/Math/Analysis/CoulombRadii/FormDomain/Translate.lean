@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.CubeMassMass
+import Analysis.CoulombRadii.FieldAnalysis.CubeMassMass
 
 namespace OAI
 

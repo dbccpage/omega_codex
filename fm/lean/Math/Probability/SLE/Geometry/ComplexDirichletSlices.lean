@@ -1,4 +1,4 @@
-import probability.sle.geometry.ComplexAngularEnergy
+import Probability.SLE.Geometry.ComplexAngularEnergy
 
 namespace OAI
 

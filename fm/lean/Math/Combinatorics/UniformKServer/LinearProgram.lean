@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.OfflineDynamic
-import combinatorics.uniform_k_server.FourierMotzkin
+import Combinatorics.UniformKServer.OfflineDynamic
+import Combinatorics.UniformKServer.FourierMotzkin
 
 namespace OAI
 

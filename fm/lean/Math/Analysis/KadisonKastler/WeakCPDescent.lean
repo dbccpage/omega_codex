@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakCPLimits
-import analysis.kadison_kastler.UCPDescent
+import Analysis.KadisonKastler.WeakCPLimits
+import Analysis.KadisonKastler.UCPDescent
 
 namespace OAI
 

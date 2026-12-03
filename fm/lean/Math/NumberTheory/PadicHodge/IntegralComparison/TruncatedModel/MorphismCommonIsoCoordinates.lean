@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicHomology
-import algebraic_geometry.crystalline.cohomology.cech.PresheafRefined
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PresheafRefined
 
 /-! # Morphism Common Iso Coordinates -/
 

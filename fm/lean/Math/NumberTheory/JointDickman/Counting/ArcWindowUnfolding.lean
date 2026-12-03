@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.PeriodicWindowIntegral
+import NumberTheory.JointDickman.Counting.PeriodicWindowIntegral
 
 namespace OAI
 

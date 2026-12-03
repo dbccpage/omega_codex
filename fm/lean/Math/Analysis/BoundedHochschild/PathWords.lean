@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.FinitePaths
-import analysis.bounded_hochschild.FreeCoefficients
+import Analysis.BoundedHochschild.FinitePaths
+import Analysis.BoundedHochschild.FreeCoefficients
 
 namespace OAI
 

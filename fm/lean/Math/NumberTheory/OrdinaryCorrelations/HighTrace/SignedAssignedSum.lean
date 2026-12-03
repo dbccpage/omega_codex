@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.SourceListSlotBudget
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceListSlotBudget
 
 namespace OAI
 

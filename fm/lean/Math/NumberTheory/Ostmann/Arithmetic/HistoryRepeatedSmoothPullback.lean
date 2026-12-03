@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellFreezingLog
+import NumberTheory.Ostmann.Arithmetic.PrimeCellFreezingLog
 
 namespace OAI
 

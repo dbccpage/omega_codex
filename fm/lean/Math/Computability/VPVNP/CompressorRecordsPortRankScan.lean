@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsPortRankRAM
-import computability.vpvnp.CompressorSlotOwnerRuns
+import Computability.VPVNP.CompressorRecordsPortRankRAM
+import Computability.VPVNP.CompressorSlotOwnerRuns
 
 /-!
 # Filling the absolute-port rank table

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MixedTwoChartMetric
-import algebraic_geometry.complex_multiplication.hodge_comparison.ClosedOneMixedDerivatives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MixedTwoChartMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ClosedOneMixedDerivatives
 
 /-! # Closed Two -/
 

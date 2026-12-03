@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.currents.Basic
-import geometry.integral_fillings.currents.Multilinear
+import Geometry.IntegralFillings.Currents.Basic
+import Geometry.IntegralFillings.Currents.Multilinear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.IntegerEdgeRows
+import NumberTheory.TwoPoint.Bounds.IntegerEdgeRows
 
 namespace OAI
 

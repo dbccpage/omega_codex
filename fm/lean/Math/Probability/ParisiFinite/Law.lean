@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.Field
+import Probability.ParisiFinite.Field
 
 namespace OAI
 

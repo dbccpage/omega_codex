@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RepresentedNormalization
-import topology.coarse_assembly.CycleIndex
+import Topology.CoarseAssembly.RepresentedNormalization
+import Topology.CoarseAssembly.CycleIndex
 
 namespace OAI
 

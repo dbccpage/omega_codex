@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceOriginalRecovery
-import analysis.lipschitz_hilbert.packets.PacketDataOriginalIntegrability
-import analysis.lipschitz_hilbert.trees.SourceBoundaryIntegrability
-import analysis.lipschitz_hilbert.estimates.TopWeightIntegral
+import Analysis.LipschitzHilbert.Trees.SourceOriginalRecovery
+import Analysis.LipschitzHilbert.Packets.PacketDataOriginalIntegrability
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryIntegrability
+import Analysis.LipschitzHilbert.Estimates.TopWeightIntegral
 
 namespace OAI
 

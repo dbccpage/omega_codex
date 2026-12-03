@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedPhysicalReachedCells
-import computability.border_vnp.DiagonalSignedFragmentDescriptorOrder
+import Computability.BorderVNP.DiagonalSignedPhysicalReachedCells
+import Computability.BorderVNP.DiagonalSignedFragmentDescriptorOrder
 
 /-! # Source packet markers and sparse cells on one signed typed return -/
 

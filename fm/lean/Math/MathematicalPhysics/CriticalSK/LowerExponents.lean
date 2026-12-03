@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.FunctionalMeasurability
-import mathematical_physics.critical_sk.MixingMeasurability
+import MathematicalPhysics.CriticalSK.FunctionalMeasurability
+import MathematicalPhysics.CriticalSK.MixingMeasurability
 
 namespace OAI
 

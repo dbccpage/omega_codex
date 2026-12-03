@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentReferenceTermOrderedBasic
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceMaskFactors
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceMaskSourceProducts
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentReferenceTermOrderedBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceMaskFactors
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceMaskSourceProducts
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.PoincarePeriodPairing
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualPoincare
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincarePeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualMaps
 
 /-! # Cross Poincare Period Maps -/
 

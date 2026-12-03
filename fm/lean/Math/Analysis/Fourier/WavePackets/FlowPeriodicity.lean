@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.FlowCoefficients
-import analysis.pde.concentration.packet.PeriodBasis
+import Analysis.Fourier.WavePackets.FlowCoefficients
+import Analysis.PDE.Concentration.Packet.PeriodBasis
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

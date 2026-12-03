@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.LiftedTermLimit
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.TermEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedTermLimit
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.TermEvaluation
 
 /-! # Lifted Section Evaluation -/
 

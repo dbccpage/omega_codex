@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.CodeResidualAvoidance
+import Analysis.CircleDomains.Selection.CodeResidualAvoidance
 
 namespace OAI
 

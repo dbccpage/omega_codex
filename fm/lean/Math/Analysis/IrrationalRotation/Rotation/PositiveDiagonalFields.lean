@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.OrbitInvariance
-import analysis.irrational_rotation.rotation.PositiveDiagonal
-import analysis.irrational_rotation.rotation.ProjectionDiagonalPropagation
+import Analysis.IrrationalRotation.Analysis.OrbitInvariance
+import Analysis.IrrationalRotation.Rotation.PositiveDiagonal
+import Analysis.IrrationalRotation.Rotation.ProjectionDiagonalPropagation
 
 namespace OAI
 

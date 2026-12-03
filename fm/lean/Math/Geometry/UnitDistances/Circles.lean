@@ -1,4 +1,4 @@
-import geometry.unit_distances.Tails
+import Geometry.UnitDistances.Tails
 
 namespace OAI
 

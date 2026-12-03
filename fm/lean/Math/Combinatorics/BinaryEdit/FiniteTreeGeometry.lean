@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.FiniteTreeWords
+import Combinatorics.BinaryEdit.FiniteTreeWords
 
 namespace OAI
 

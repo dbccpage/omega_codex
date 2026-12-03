@@ -1,5 +1,5 @@
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.inverse.KMSAffineRestrictionPresentationLemmas
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Inverse.KMSAffineRestrictionPresentationLemmas
 
 namespace OAI
 

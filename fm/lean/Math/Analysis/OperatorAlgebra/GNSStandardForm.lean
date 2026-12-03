@@ -1,6 +1,6 @@
-import analysis.operator_algebra.GNSCyclicRepresentation
-import analysis.operator_algebra.CyclicSeparatingCompression
-import analysis.modular_theory.CommutantExpectation
+import Analysis.OperatorAlgebra.GNSCyclicRepresentation
+import Analysis.OperatorAlgebra.CyclicSeparatingCompression
+import Analysis.ModularTheory.CommutantExpectation
 
 namespace OAI
 

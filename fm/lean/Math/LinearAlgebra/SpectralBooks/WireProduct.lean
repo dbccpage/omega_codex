@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Tensor
+import LinearAlgebra.SpectralBooks.Tensor
 
 /-! # Matrix multiplication as a product of wires
 

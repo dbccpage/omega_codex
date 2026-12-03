@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.PolycyclicRootIndex
-import group_theory.polycyclic_recognition.geometry.NilpotentRootGenerators
-import group_theory.polycyclic_recognition.algebra.NilpotentPolyZ
+import GroupTheory.PolycyclicRecognition.Geometry.PolycyclicRootIndex
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentRootGenerators
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPolyZ
 import Mathlib.Basic.Countable.Defs
 
 namespace OAI

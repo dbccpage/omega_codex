@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.FreshThermalLaw
+import Probability.Perceptron.Cavity.FreshThermalLaw
 
 namespace OAI
 

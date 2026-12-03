@@ -1,5 +1,5 @@
-import number_theory.prime_packets.ErgodicDecomposition
-import number_theory.prime_packets.RootSubgroups
+import NumberTheory.PrimePackets.ErgodicDecomposition
+import NumberTheory.PrimePackets.RootSubgroups
 
 namespace OAI
 

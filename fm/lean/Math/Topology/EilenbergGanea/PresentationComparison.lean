@@ -1,4 +1,4 @@
-import topology.eilenberg_ganea.SmallHolonomy
+import Topology.EilenbergGanea.SmallHolonomy
 import Mathlib.Topology.Algebra.Star.Unitary
 
 namespace OAI

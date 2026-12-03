@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.DegreeAdjointIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.ClosedDolbeaultOperator
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiOneHilbert
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DegreeAdjointIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ClosedDolbeaultOperator
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiOneHilbert
 
 /-! # Closed Dolbeault One -/
 

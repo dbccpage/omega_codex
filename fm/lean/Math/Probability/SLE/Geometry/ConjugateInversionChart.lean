@@ -1,5 +1,5 @@
-import probability.sle.geometry.ReflectedInvertedUpperConnected
-import probability.sle.geometry.ExteriorJoukowski
+import Probability.SLE.Geometry.ReflectedInvertedUpperConnected
+import Probability.SLE.Geometry.ExteriorJoukowski
 
 namespace OAI
 

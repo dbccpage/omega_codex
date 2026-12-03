@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshCoreHeader
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorWindowPrepared
-import computability.vpvnp.CompressorRecordsCopyIncidence
+import Computability.VPVNP.CompressorRefreshCoreHeader
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorWindowPrepared
+import Computability.VPVNP.CompressorRecordsCopyIncidence
 
 /-!
 # Planner operands of the six native refresh column copies

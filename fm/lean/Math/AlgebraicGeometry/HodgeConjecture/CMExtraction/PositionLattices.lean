@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralBasisLattice
-import representation_theory.theta.adelic.MinkowskiCoordinatesPosition
-import representation_theory.weil.adelic_splitting.FiniteCosets
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralBasisLattice
+import RepresentationTheory.Theta.Adelic.MinkowskiCoordinatesPosition
+import RepresentationTheory.Weil.AdelicSplitting.FiniteCosets
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Position Lattices -/
 

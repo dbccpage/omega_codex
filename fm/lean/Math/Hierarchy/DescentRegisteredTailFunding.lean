@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedTailBooks
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentFundedTailDensity
-import hierarchy.DescentCalibratedIncomingVolume
-import hierarchy.DescentDonorCensusFloor
+import Hierarchy.DescentNamedTailBooks
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentFundedTailDensity
+import Hierarchy.DescentCalibratedIncomingVolume
+import Hierarchy.DescentDonorCensusFloor
 
 namespace OAI
 /-! # Original named tail with the complete prior-register book and the real reserved root addresses -/

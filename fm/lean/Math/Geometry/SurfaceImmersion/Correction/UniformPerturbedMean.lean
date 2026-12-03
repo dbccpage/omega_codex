@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ChartedUniformFiniteMean
-import geometry.surface_immersion.correction.UniformFiniteMean
+import Geometry.SurfaceImmersion.Correction.ChartedUniformFiniteMean
+import Geometry.SurfaceImmersion.Correction.UniformFiniteMean
 
 namespace OAI
 

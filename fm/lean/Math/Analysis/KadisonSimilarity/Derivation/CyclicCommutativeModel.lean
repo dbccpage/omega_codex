@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CyclicSpectralIsometry
-import analysis.kadison_similarity.representation.SpectralBaseTopology
+import Analysis.KadisonSimilarity.Derivation.CyclicSpectralIsometry
+import Analysis.KadisonSimilarity.Representation.SpectralBaseTopology
 
 namespace OAI
 

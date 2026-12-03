@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFullMoment
-import probability.invariant_ising.cavity.CavityRadiusRemoval
+import Probability.InvariantIsing.Cavity.CavityFullMoment
+import Probability.InvariantIsing.Cavity.CavityRadiusRemoval
 
 namespace OAI
 

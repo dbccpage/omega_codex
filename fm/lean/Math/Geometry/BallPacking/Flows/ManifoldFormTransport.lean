@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.flows.AnnularPathGerms
+import Geometry.BallPacking.Flows.AnnularPathGerms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.PivotKernelAllowances
-import combinatorics.progressions.probability.PivotDensitySupport
+import Combinatorics.Progressions.Linear.PivotKernelAllowances
+import Combinatorics.Progressions.Probability.PivotDensitySupport
 
 namespace OAI
 

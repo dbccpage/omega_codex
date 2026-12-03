@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.SectionTrace
-import number_theory.padic_hodge.period_invariants.TraceDualBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SectionTrace
+import NumberTheory.PadicHodge.PeriodInvariants.TraceDualBaseChange
 
 /-! # Fiber Section Trace -/
 

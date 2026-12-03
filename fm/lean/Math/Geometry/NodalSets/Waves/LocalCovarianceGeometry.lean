@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.MetricCoercivity
-import geometry.nodal_sets.elliptic.LocalDirectionBounds
-import geometry.nodal_sets.waves.LatticeLogJets
+import Geometry.NodalSets.Charts.MetricCoercivity
+import Geometry.NodalSets.Elliptic.LocalDirectionBounds
+import Geometry.NodalSets.Waves.LatticeLogJets
 
 namespace OAI
 

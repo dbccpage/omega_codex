@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarLipschitzTail
+import Probability.InvariantIsing.Haar.HaarLipschitzTail
 
 namespace OAI
 

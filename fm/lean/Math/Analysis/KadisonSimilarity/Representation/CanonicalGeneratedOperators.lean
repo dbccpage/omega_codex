@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CanonicalGeneratedModel
-import analysis.kadison_similarity.tracial.GeneratedGNSRecovery
+import Analysis.KadisonSimilarity.Representation.CanonicalGeneratedModel
+import Analysis.KadisonSimilarity.Tracial.GeneratedGNSRecovery
 
 namespace OAI
 

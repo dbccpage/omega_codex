@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedMaterialRoom
+import Hierarchy.DescentDatedMaterialRoom
 
 namespace OAI
 /-! Arbitrary input memories run the same dated ordinary receiving program with the same bounds. -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedDispatch
-import computability.border_vnp.TeamSiteRun
+import Computability.BorderVNP.TeamSiteTimedDispatch
+import Computability.BorderVNP.TeamSiteRun
 
 /-! # Replaying ordinary loop segments inside the trusted-clock processor
 

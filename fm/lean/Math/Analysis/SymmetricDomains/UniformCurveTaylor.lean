@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.CurveUniformConsistency
+import Analysis.SymmetricDomains.CurveUniformConsistency
 
 namespace OAI
 

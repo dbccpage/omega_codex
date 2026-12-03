@@ -1,4 +1,4 @@
-import probability.continuum_transition.ProfileTail
+import Probability.ContinuumTransition.ProfileTail
 
 namespace OAI
 

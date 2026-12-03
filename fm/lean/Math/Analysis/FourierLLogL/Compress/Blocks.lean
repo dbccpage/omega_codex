@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Variational
+import Analysis.FourierLLogL.Compress.Variational
 /-! # Indexed blocks of letters -/
 
 open Function Filter Set

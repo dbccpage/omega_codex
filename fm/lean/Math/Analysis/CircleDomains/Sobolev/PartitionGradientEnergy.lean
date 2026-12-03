@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PartitionGradientBound
+import Analysis.CircleDomains.Sobolev.PartitionGradientBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSlottedConcentration
+import Analysis.LipschitzHilbert.Trees.SourceSlottedConcentration
 
 namespace OAI
 

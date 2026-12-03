@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Max
 import Mathlib.Order.Interval.Finset.Nat
-import number_theory.ostmann.quadratic.RootPopulations
+import NumberTheory.Ostmann.Quadratic.RootPopulations
 
 namespace OAI
 

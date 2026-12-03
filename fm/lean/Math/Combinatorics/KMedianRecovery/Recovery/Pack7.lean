@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.VectorHeight
-import combinatorics.k_median_recovery.machines.LoopInput2
-import combinatorics.k_median_recovery.encoding.OptionEncode
-import combinatorics.k_median_recovery.branching.CopyComputes
+import Combinatorics.KMedianRecovery.Recovery.VectorHeight
+import Combinatorics.KMedianRecovery.Machines.LoopInput2
+import Combinatorics.KMedianRecovery.Encoding.OptionEncode
+import Combinatorics.KMedianRecovery.Branching.CopyComputes
 
 namespace OAI
 

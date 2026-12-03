@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.PackedFrozenPreparedPacket
-import computability.border_vnp.DiagonalLocatedSignedSourceBounds
-import computability.border_vnp.PackedFrozenTapedInstallation
-import computability.border_vnp.PackedLocatedFrozenEmission
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.PackedFrozenPreparedPacket
+import Computability.BorderVNP.DiagonalLocatedSignedSourceBounds
+import Computability.BorderVNP.PackedFrozenTapedInstallation
+import Computability.BorderVNP.PackedLocatedFrozenEmission
 
 /-! # Packet admission for the deployed calendar, original query and signed literal -/
 

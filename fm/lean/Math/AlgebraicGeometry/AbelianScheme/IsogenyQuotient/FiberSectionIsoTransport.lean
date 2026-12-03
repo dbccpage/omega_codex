@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.FiberIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FiberIsomorphisms
 
 /-! # Fiber Section Iso Transport -/
 

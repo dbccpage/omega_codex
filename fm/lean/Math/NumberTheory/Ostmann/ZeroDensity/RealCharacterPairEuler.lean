@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ComplexCharacterTrigonometric
-import number_theory.ostmann.characters.PrimitiveCharacterLifts
+import NumberTheory.Ostmann.ZeroDensity.ComplexCharacterTrigonometric
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterLifts
 
 namespace OAI
 

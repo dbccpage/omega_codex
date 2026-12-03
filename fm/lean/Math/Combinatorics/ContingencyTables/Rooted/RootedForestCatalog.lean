@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCellDataProgram
-import combinatorics.contingency_tables.counting.CompanionCellCatalogProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCellDataProgram
+import Combinatorics.ContingencyTables.Counting.CompanionCellCatalogProgram
 
 namespace OAI
 

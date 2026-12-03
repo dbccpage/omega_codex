@@ -1,9 +1,9 @@
-import optimization.linear_programming.recovery.PrincipalMath
-import optimization.linear_programming.recovery.PrincipalWitnessReady
-import optimization.linear_programming.recovery.GlobalCapacity
-import optimization.linear_programming.recovery.WitnessCall
-import optimization.linear_programming.recovery.PrincipalRegisters
-import optimization.linear_programming.recovery.SlackRAM
+import Optimization.LinearProgramming.Recovery.PrincipalMath
+import Optimization.LinearProgramming.Recovery.PrincipalWitnessReady
+import Optimization.LinearProgramming.Recovery.GlobalCapacity
+import Optimization.LinearProgramming.Recovery.WitnessCall
+import Optimization.LinearProgramming.Recovery.PrincipalRegisters
+import Optimization.LinearProgramming.Recovery.SlackRAM
 
 /-! Execute the full support-deletion scan against fresh native marked-subspace
 calls, solve on its final masks, and retrieve the actual normalized vector while

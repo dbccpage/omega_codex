@@ -1,6 +1,6 @@
-import hierarchy.DescentResetWalshCutoff
-import hierarchy.DescentResetReservationCount
-import hierarchy.DescentGoodPortCoherence
+import Hierarchy.DescentResetWalshCutoff
+import Hierarchy.DescentResetReservationCount
+import Hierarchy.DescentGoodPortCoherence
 
 namespace OAI
 /-! # The actual direct-link reserved width from the old Walsh total and both measured depths -/

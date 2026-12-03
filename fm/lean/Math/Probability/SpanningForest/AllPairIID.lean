@@ -1,5 +1,5 @@
-import probability.spanning_forest.AllPairAllocation
-import probability.spanning_forest.EdgeUniformRule
+import Probability.SpanningForest.AllPairAllocation
+import Probability.SpanningForest.EdgeUniformRule
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpOriginControl
-import algorithms.subexponential_sat.SubexpTaylorCacheMap
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpOriginControl
+import Algorithms.SubexponentialSAT.SubexpTaylorCacheMap
 
 namespace OAI.Algorithms
 

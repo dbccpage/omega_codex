@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Order.Zorn
-import analysis.factor_generation.TraceTopology
+import Analysis.FactorGeneration.TraceTopology
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedParser
-import computability.vpvnp.PairRefreshHookNative
+import Computability.VPVNP.PairRefreshSelectedParser
+import Computability.VPVNP.PairRefreshHookNative
 
 /-! # Exact execution of the chronological refresh parser on the native table -/
 

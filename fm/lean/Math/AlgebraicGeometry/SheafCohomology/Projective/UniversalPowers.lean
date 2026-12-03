@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveCoordinatesApp
-import algebraic_geometry.quotients.finite_descent.TensorPullback
-import algebraic_geometry.quotients.finite_descent.PicardPowersAdd
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCoordinatesApp
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPowersAdd
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Universal Powers -/
 

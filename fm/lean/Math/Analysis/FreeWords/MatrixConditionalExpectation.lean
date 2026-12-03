@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.ScalarAmalgamated
+import Analysis.FreeWords.ScalarAmalgamated
 
 namespace OAI
 

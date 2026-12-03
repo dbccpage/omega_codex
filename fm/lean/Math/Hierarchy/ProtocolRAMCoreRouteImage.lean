@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCorePadded
-import hierarchy.ProtocolRAMCoreRouteHops
-import hierarchy.ProtocolRAMBoughtCataloguePaid
+import Hierarchy.ProtocolRAMCorePadded
+import Hierarchy.ProtocolRAMCoreRouteHops
+import Hierarchy.ProtocolRAMBoughtCataloguePaid
 
 namespace OAI
 /-! # Public edge-ordinal ROM on the very same core and acquired route tape -/

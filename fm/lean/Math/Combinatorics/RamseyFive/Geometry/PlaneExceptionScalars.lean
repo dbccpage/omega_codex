@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.MomentOrder
-import combinatorics.ramsey_five.iteration.CellScoreProcedure
+import Combinatorics.RamseyFive.Geometry.MomentOrder
+import Combinatorics.RamseyFive.Iteration.CellScoreProcedure
 
 namespace OAI
 

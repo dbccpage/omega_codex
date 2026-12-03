@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.InverseJetBounds
-import geometry.rcd.coordinates.JetStep
+import Geometry.RCD.Coordinates.InverseJetBounds
+import Geometry.RCD.Coordinates.JetStep
 
 namespace OAI
 

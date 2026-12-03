@@ -1,4 +1,4 @@
-import linear_algebra.tensor_spectrum.additive.Catalyst
+import LinearAlgebra.TensorSpectrum.Additive.Catalyst
 import Mathlib.Data.Quot
 
 /-!

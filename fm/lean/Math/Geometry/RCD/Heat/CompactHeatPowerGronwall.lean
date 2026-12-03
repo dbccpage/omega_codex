@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatPowerRateBound
-import geometry.rcd.heat.CompactHeatPowerExtension
-import geometry.rcd.harmonic.AffineGrowthOnInterval
-import geometry.rcd.metric.ProbabilityDensityPowerBound
+import Geometry.RCD.Heat.CompactHeatPowerRateBound
+import Geometry.RCD.Heat.CompactHeatPowerExtension
+import Geometry.RCD.Harmonic.AffineGrowthOnInterval
+import Geometry.RCD.Metric.ProbabilityDensityPowerBound
 
 namespace OAI
 

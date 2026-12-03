@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.RoundedCharts
+import Combinatorics.SparsestCut.RoundedCharts
 
 namespace OAI
 

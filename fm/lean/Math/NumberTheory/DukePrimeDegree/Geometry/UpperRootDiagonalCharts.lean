@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.UpperRootMeasureCovariance
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootMeasureCovariance
 
 namespace OAI
 

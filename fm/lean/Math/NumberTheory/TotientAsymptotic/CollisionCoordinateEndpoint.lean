@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalFactorBands
+import NumberTheory.TotientAsymptotic.NormalFactorBands
 
 namespace OAI
 

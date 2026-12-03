@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPublicIdentity
-import hierarchy.DescentTerminalChipBootExtent
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentTerminalPublicIdentity
+import Hierarchy.DescentTerminalChipBootExtent
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # The original physical size of the immutable terminal input image -/

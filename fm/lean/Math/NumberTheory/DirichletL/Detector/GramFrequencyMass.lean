@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.GramWeightedFrequency
-import number_theory.dirichlet_l.detector.GramCanonicalTrivial
-import number_theory.dirichlet_l.detector.GramFrequencySummation
+import NumberTheory.DirichletL.Detector.GramWeightedFrequency
+import NumberTheory.DirichletL.Detector.GramCanonicalTrivial
+import NumberTheory.DirichletL.Detector.GramFrequencySummation
 
 namespace OAI
 

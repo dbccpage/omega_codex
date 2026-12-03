@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PhaseFormMatrix
-import geometry.smooth_yau.smoothness.DistanceSquare
-import geometry.smooth_yau.smoothness.ExistsFinitePatchPartition
-import geometry.smooth_yau.smoothness.LocalIntegrationParts
+import Geometry.SmoothYau.Estimates.PhaseFormMatrix
+import Geometry.SmoothYau.Smoothness.DistanceSquare
+import Geometry.SmoothYau.Smoothness.ExistsFinitePatchPartition
+import Geometry.SmoothYau.Smoothness.LocalIntegrationParts
 
 namespace OAI
 

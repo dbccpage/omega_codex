@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.WeightedBilinearMeasure
+import Geometry.RCD.Coordinates.WeightedBilinearMeasure
 import Mathlib.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
 
 namespace OAI

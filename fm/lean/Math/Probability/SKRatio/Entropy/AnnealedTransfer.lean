@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.gaussian.GaussianEvents
-import probability.sk_ratio.entropy.LogPartition
+import Probability.SKRatio.Gaussian.GaussianEvents
+import Probability.SKRatio.Entropy.LogPartition
 
 namespace OAI
 

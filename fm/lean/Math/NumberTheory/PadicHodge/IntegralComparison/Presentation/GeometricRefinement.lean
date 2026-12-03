@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presentation.FamilyMap
-import number_theory.padic_hodge.integral_comparison.presentation.FamilyRefinement
-import number_theory.padic_hodge.integral_comparison.cech.PresentationSheafAugmentationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.FamilyMap
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.FamilyRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationSheafAugmentationNaturality
 
 /-! # Geometric Refinement -/
 

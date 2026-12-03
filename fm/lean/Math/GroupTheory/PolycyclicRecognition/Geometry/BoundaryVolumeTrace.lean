@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryCompactSandwich
-import group_theory.polycyclic_recognition.geometry.BoundaryHeight
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryCompactSandwich
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryHeight
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 
 namespace OAI

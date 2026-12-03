@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.MacroGroup
-import geometry.hyperbolic_groups.ConeFanGroup
+import Geometry.HyperbolicGroups.MacroGroup
+import Geometry.HyperbolicGroups.ConeFanGroup
 
 namespace OAI
 

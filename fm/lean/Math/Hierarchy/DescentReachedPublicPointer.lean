@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalArgumentPointer
-import hierarchy.DescentPrivateOldDonors
+import Hierarchy.DescentOriginalArgumentPointer
+import Hierarchy.DescentPrivateOldDonors
 
 namespace OAI
 /-! # The reached pointer at a genuine public entry of the chronological operand list -/

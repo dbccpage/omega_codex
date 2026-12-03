@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedBlockCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.TupleKernelPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedBlockCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.TupleKernelPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
 
 /-! # Kernel -/
 

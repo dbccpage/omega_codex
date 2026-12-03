@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommutingFactorization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductRemainderProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommutingFactorization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductRemainderProjection
 
 /-! # Projected Coordinate Splitting -/
 

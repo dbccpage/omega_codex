@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondDiagonal
-import number_theory.dirichlet_l.moments.SourceZeroEnergy
-import number_theory.dirichlet_l.moments.HeckeColumnWindow
+import NumberTheory.DirichletL.Moments.SecondDiagonal
+import NumberTheory.DirichletL.Moments.SourceZeroEnergy
+import NumberTheory.DirichletL.Moments.HeckeColumnWindow
 
 namespace OAI
 

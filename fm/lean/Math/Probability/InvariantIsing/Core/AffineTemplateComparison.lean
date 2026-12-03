@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.OffsetFieldPopulation
-import probability.invariant_ising.fields.PhysicalFieldPopulationLimit
-import probability.invariant_ising.cavity.CavityPrefixAffineFamily
+import Probability.InvariantIsing.Cavity.OffsetFieldPopulation
+import Probability.InvariantIsing.Fields.PhysicalFieldPopulationLimit
+import Probability.InvariantIsing.Cavity.CavityPrefixAffineFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialIdealSheaf
-import algebraic_geometry.resolution.blowups.HomogenizedIntervalTransform
-import algebraic_geometry.resolution.blowups.HomogenizationIdempotence
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.HomogenizedIntervalTransform
+import AlgebraicGeometry.Resolution.Blowups.HomogenizationIdempotence
 
 /-! # Homogenization -/
 

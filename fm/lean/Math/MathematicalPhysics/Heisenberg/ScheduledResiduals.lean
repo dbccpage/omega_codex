@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CutContractions
+import MathematicalPhysics.Heisenberg.CutContractions
 
 namespace OAI
 

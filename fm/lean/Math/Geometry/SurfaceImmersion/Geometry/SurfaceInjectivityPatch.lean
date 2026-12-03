@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ConvexDerivativeInjectivity
-import geometry.surface_immersion.atlas.SurfaceChartTranslationBound
+import Geometry.SurfaceImmersion.Geometry.ConvexDerivativeInjectivity
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartTranslationBound
 
 namespace OAI
 

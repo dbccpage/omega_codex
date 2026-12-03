@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Perm
-import number_theory.catalan.determinants.RealCauchyDeterminant
+import NumberTheory.Catalan.Determinants.RealCauchyDeterminant
 
 namespace OAI
 

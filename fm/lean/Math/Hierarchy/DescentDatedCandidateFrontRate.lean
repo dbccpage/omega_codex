@@ -1,5 +1,5 @@
-import hierarchy.DescentContactDonorFrontRate
-import hierarchy.DescentDatedCandidateFront
+import Hierarchy.DescentContactDonorFrontRate
+import Hierarchy.DescentDatedCandidateFront
 
 namespace OAI
 /-! # Word room for each hardware bank before the mixed receiver sheets -/

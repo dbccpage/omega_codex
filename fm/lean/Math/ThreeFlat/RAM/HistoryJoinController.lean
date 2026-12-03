@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryJoinScan
+import ThreeFlat.RAM.HistoryJoinScan
 
 namespace OAI
 /-! # Chronological execution of ordered child joins

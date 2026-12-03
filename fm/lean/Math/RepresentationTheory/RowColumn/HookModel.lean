@@ -1,4 +1,4 @@
-import representation_theory.row_column.SignedWords
+import RepresentationTheory.RowColumn.SignedWords
 
 namespace OAI
 

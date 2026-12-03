@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.AnnularLowerFrame
+import Analysis.LipschitzHilbert.Packets.AnnularLowerFrame
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.Calculus.Deriv.Support
 

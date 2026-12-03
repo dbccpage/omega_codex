@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.DriftHeatFullDomain
-import geometry.weak_hessian.local_bounds.EnergyGammaPairing
+import Geometry.WeakHessian.HeatFlow.DriftHeatFullDomain
+import Geometry.WeakHessian.LocalBounds.EnergyGammaPairing
 
 namespace OAI
 

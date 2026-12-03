@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.Margins
+import Geometry.CylinderCovering.Angular.Margins
 
 namespace OAI
 

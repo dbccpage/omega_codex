@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Save the original low address words before borrowing those registers. The dynamic
 backup starts immediately past the declared address cap. -/

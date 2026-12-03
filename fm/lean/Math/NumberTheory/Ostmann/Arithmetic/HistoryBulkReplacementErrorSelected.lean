@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementError
 
 namespace OAI
 

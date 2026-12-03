@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.SeparatorRecursion
-import geometry.hyperbolic_groups.SeparatorBudget
+import Geometry.HyperbolicGroups.SeparatorRecursion
+import Geometry.HyperbolicGroups.SeparatorBudget
 
 namespace OAI
 

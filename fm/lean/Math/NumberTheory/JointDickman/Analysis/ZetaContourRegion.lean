@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.ZetaPoleBranch
+import NumberTheory.JointDickman.Analysis.ZetaPoleBranch
 import PrimeNumberTheoremAnd.ZetaBounds
 
 namespace OAI

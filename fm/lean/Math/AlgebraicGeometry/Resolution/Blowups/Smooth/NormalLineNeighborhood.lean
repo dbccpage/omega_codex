@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.FixedNormalBoundaryOpen
-import algebraic_geometry.resolution.blowups.pointed.ModeledCoordinateRetraction
-import algebraic_geometry.resolution.blowups.coordinate.RetractionDimension
-import algebraic_geometry.resolution.blowups.etale.Dimension
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.FixedNormalBoundaryOpen
+import AlgebraicGeometry.Resolution.Blowups.Pointed.ModeledCoordinateRetraction
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.RetractionDimension
+import AlgebraicGeometry.Resolution.Blowups.Etale.Dimension
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Normal Line Neighborhood -/

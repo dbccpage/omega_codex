@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.FirstError
+import Computability.MinUncut.Estimates.FirstError
 
 namespace OAI
 

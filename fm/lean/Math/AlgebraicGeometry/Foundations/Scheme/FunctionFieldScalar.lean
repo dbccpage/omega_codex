@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
-import algebraic_geometry.betti.AffineDimension
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
+import AlgebraicGeometry.Betti.AffineDimension
 
 /-! # Function Field Scalar -/
 

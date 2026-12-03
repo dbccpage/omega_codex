@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.ScaledConvolutionLimits
-import analysis.lipschitz_hilbert.fourier.BoundedVerticalMultiplier
-import analysis.lipschitz_hilbert.fourier.ProductPVVerticalDecay
-import analysis.lipschitz_hilbert.fourier.SignedAnnularSymbol
+import Analysis.LipschitzHilbert.Fourier.ScaledConvolutionLimits
+import Analysis.LipschitzHilbert.Fourier.BoundedVerticalMultiplier
+import Analysis.LipschitzHilbert.Fourier.ProductPVVerticalDecay
+import Analysis.LipschitzHilbert.Fourier.SignedAnnularSymbol
 
 namespace OAI
 

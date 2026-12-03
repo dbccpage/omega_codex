@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.Folding
+import Computability.MinUncut.PCP.Folding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexTotalExactFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexTotalExactFunctor
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.IdealQuotients
+import NumberTheory.DirichletL.QuadraticSieve.IdealQuotients
 
 namespace OAI
 

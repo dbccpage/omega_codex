@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SimplexVolume
+import NumberTheory.TotientAsymptotic.SimplexVolume
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

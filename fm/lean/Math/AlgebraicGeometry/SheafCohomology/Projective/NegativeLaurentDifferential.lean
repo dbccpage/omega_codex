@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupport
-import algebraic_geometry.sheaf_cohomology.projective.LaurentExceptionalWeights
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupport
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentExceptionalWeights
 
 /-! # Negative Laurent Differential -/
 

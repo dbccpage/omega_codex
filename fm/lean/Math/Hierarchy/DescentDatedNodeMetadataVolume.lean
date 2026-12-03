@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedNodeMetadataTariff
+import Hierarchy.DescentDatedNodeMetadataTariff
 
 namespace OAI
 /-! # Bit-level section 4.2 invoice for the funded node-metadata compiler -/

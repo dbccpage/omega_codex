@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.RawIncrement
-import probability.sk_value.equations.ValueStrip
+import Probability.SKValue.Equations.RawIncrement
+import Probability.SKValue.Equations.ValueStrip
 
 namespace OAI
 

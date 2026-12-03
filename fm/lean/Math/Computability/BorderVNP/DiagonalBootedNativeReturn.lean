@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBootedGeometryReturn
+import Computability.BorderVNP.DiagonalBootedGeometryReturn
 
 /-! # The full native startup on the input tape used by the public header decoder -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CoherentGlobalHom
+import AlgebraicGeometry.SurfaceCones.CoherentGlobalHom
 
 namespace OAI
 

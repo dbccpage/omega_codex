@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.finite_type.ClassifyingSpacesFiniteExtensionGeometricFromProducts
-import group_theory.finite_type.StageConstruction
-import group_theory.simple_overgroups.MatrixEffective
+import GroupTheory.FiniteType.ClassifyingSpacesFiniteExtensionGeometricFromProducts
+import GroupTheory.FiniteType.StageConstruction
+import GroupTheory.SimpleOvergroups.MatrixEffective
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.Population
-import linear_algebra.matrix_multiplication.joint_extraction.TypeCounts
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Population
+import LinearAlgebra.MatrixMultiplication.JointExtraction.TypeCounts
 
 namespace OAI
 

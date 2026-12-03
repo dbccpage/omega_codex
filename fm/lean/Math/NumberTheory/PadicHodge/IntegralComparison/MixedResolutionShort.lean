@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.MixedResolutionDimensionShift
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorHomology
-import number_theory.padic_hodge.integral_comparison.contravariant.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.MixedResolutionDimensionShift
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorHomology
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.Resolution
 
 /-! # Mixed Resolution Short -/
 

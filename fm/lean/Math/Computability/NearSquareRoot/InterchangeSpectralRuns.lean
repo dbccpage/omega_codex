@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeSignRuns
-import computability.integer_multiplication.strip.Cars
+import Computability.NearSquareRoot.InterchangeSignRuns
+import Computability.IntegerMultiplication.Strip.Cars
 
 /-!
 # Interchange comparison masks in physical record order

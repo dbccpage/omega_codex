@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteScalarMacro
-import computability.border_vnp.FiniteProcessorWeightEvents
-import computability.border_vnp.RoutingISACompactFrame
-import computability.border_vnp.FiniteCellCopiesScan
+import Computability.BorderVNP.FiniteScalarMacro
+import Computability.BorderVNP.FiniteProcessorWeightEvents
+import Computability.BorderVNP.RoutingISACompactFrame
+import Computability.BorderVNP.FiniteCellCopiesScan
 
 /-! # The scalar-power private call on a real word burst
 

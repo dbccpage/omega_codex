@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceCoordinateSpectrum
-import analysis.lipschitz_hilbert.estimates.PlanarFixedScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceCoordinateSpectrum
+import Analysis.LipschitzHilbert.Estimates.PlanarFixedScaleEnergy
 
 namespace OAI
 

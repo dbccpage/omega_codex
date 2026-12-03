@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalStageBinary
 
 namespace OAI
 /-! # Base cardinality of every admitted successor of a binary shrinking move -/

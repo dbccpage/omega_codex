@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.CanonicalCauchyFreeGroupExactness
-import analysis.pureness.states.RegularizedStateCauchyEmbedding
+import Analysis.Pureness.GroupAlgebra.CanonicalCauchyFreeGroupExactness
+import Analysis.Pureness.States.RegularizedStateCauchyEmbedding
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstInactiveRadicalMass
+import NumberTheory.DirichletL.Moments.FirstInactiveRadicalMass
 
 namespace OAI
 

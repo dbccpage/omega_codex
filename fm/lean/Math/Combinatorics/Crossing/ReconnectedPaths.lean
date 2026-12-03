@@ -1,4 +1,4 @@
-import combinatorics.crossing.ReconnectedWalks
+import Combinatorics.Crossing.ReconnectedWalks
 
 namespace OAI
 

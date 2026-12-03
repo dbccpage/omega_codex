@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CokernelTensorTopCoefficient
-import algebraic_geometry.formal_geometry.completion.EffectiveHilbertDifference
-import algebraic_geometry.formal_geometry.completion.TensorSectionMap
+import AlgebraicGeometry.FormalGeometry.Completion.CokernelTensorTopCoefficient
+import AlgebraicGeometry.FormalGeometry.Completion.EffectiveHilbertDifference
+import AlgebraicGeometry.FormalGeometry.Completion.TensorSectionMap
 
 /-! # Line Bundle Hilbert Coefficients -/
 

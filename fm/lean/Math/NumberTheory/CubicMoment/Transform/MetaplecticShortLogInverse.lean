@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticShortInverse
-import number_theory.cubic_moment.estimates.LogarithmicWeightFamily
+import NumberTheory.CubicMoment.Transform.MetaplecticShortInverse
+import NumberTheory.CubicMoment.Estimates.LogarithmicWeightFamily
 
 namespace OAI
 

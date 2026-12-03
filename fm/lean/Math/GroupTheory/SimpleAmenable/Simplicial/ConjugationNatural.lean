@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.CanonicalShapiro
+import GroupTheory.SimpleAmenable.Simplicial.CanonicalShapiro
 
 namespace OAI
 

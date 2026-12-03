@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Entry
-import combinatorics.k_median_recovery.recovery.LengthPolynomial
-import combinatorics.k_median_recovery.recovery.Removal
+import Combinatorics.KMedianRecovery.Recovery.Entry
+import Combinatorics.KMedianRecovery.Recovery.LengthPolynomial
+import Combinatorics.KMedianRecovery.Recovery.Removal
 
 namespace OAI
 

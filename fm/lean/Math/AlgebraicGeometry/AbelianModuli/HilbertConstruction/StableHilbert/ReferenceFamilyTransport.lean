@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FamilyAffineComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.AffineProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FamilyAffineComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.AffineProjectiveTransport
 
 /-! # Reference Family Transport -/
 

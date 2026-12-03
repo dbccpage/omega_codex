@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.LayerSamplerWitnessScale
+import Combinatorics.Progressions.Sampling.LayerSamplerWitnessScale
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.BlockComplement
-import number_theory.quaternion.arithmetic.PrimeBlockCompactProjection
-import number_theory.quaternion.arithmetic.FiniteProductBlockOpenness
+import NumberTheory.Quaternion.Arithmetic.BlockComplement
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockCompactProjection
+import NumberTheory.Quaternion.Arithmetic.FiniteProductBlockOpenness
 
 /-! # Block Assembly -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.PrimeEuler
-import algebraic_geometry.cycle_class.thom.LocalizedModuleLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.PrimeEuler
+import AlgebraicGeometry.CycleClass.Thom.LocalizedModuleLength
 
 /-! # Prime Euler Length -/
 

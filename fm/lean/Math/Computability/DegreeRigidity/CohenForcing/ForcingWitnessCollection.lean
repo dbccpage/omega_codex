@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SigmaCollection
-import computability.degree_rigidity.syntax.SigmaDefinability
+import Computability.DegreeRigidity.Syntax.SigmaCollection
+import Computability.DegreeRigidity.Syntax.SigmaDefinability
 
 namespace OAI
 

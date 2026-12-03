@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarRecorder
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicLoaderGeometry
-import mathematical_physics.navier_stokes.forced_computation.flow.UnitSpatialClock
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarRecorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicLoaderGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.UnitSpatialClock
 
 namespace OAI
 

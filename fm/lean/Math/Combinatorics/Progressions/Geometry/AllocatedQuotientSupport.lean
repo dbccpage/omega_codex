@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedShortAxis
+import Combinatorics.Progressions.Estimates.AllocatedShortAxis
 
 namespace OAI
 

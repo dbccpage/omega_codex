@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.FiniteSourceFamily
-import combinatorics.binary_edit.FixedLengthBinaryConversion
+import Combinatorics.BinaryEdit.FiniteSourceFamily
+import Combinatorics.BinaryEdit.FixedLengthBinaryConversion
 
 namespace OAI
 

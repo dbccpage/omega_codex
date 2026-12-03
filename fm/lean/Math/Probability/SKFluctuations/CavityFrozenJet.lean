@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.CavityMixedInsertion
+import Probability.SKFluctuations.CavityMixedInsertion
 
 namespace OAI
 

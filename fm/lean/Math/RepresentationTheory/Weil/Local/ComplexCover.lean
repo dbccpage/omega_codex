@@ -1,6 +1,6 @@
-import representation_theory.weil.local.ComplexNormalization
-import representation_theory.weil.local.FourierEquivalence
-import representation_theory.weil.local.RealCover
+import RepresentationTheory.Weil.Local.ComplexNormalization
+import RepresentationTheory.Weil.Local.FourierEquivalence
+import RepresentationTheory.Weil.Local.RealCover
 
 /-! # Complex Cover -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.KernelReconstruction
-import analysis.kadison_kastler.WeakFieldCoefficients
+import Analysis.KadisonKastler.KernelReconstruction
+import Analysis.KadisonKastler.WeakFieldCoefficients
 
 namespace OAI
 

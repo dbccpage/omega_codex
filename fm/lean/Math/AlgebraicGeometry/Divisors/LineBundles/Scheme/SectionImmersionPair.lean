@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.scheme.SectionFixedPair
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairReindex
-import algebraic_geometry.divisors.line_bundles.scheme.SectionClassPullback
-import algebraic_geometry.cycle_class.thom.scheme.ClosedImmersion
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionFixedPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairReindex
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SectionClassPullback
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedImmersion
 
 /-! # Section Immersion Pair -/
 

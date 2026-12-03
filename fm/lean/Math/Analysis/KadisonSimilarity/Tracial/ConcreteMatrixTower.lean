@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.tracial.TracialMatrixTower
-import analysis.kadison_similarity.tracial.FiniteFactorTrace
-import analysis.kadison_similarity.tracial.GNSVectorDensity
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorTrace
+import Analysis.KadisonSimilarity.Tracial.GNSVectorDensity
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

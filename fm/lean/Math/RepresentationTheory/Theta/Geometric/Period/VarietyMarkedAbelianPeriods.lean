@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.MarkedAbelianPeriods
+import ArithmeticGeometry.Descent.CMVariety.MarkedAbelianPeriods
 
 /-! # Variety Marked Abelian Periods -/
 

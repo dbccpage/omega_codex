@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SpectralLogBudget
-import combinatorics.progressions.estimates.EvenMomentChoice
+import Combinatorics.Progressions.Dynamics.SpectralLogBudget
+import Combinatorics.Progressions.Estimates.EvenMomentChoice
 
 namespace OAI
 

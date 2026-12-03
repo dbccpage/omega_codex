@@ -1,10 +1,10 @@
 import Mathlib.Data.Fintype.EquivFin
-import number_theory.siegel_zeros.characters.CharacterDeterminant
-import number_theory.siegel_zeros.determinants.RectangleDeterminant
-import number_theory.siegel_zeros.intersection.IsolatedBezoutFromRegularSelection
-import number_theory.siegel_zeros.local_algebra.HeightFourLength
-import number_theory.siegel_zeros.local_algebra.ResidueDirectionSelection
-import number_theory.siegel_zeros.local_algebra.ScalarExtension
+import NumberTheory.SiegelZeros.Characters.CharacterDeterminant
+import NumberTheory.SiegelZeros.Determinants.RectangleDeterminant
+import NumberTheory.SiegelZeros.Intersection.IsolatedBezoutFromRegularSelection
+import NumberTheory.SiegelZeros.LocalAlgebra.HeightFourLength
+import NumberTheory.SiegelZeros.LocalAlgebra.ResidueDirectionSelection
+import NumberTheory.SiegelZeros.LocalAlgebra.ScalarExtension
 
 namespace OAI
 

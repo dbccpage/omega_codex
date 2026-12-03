@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.RationalApproximation
+import NumberTheory.DirichletL.PrimeRows.RationalApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.GeometricSupportLocalization
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedTorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedTorEuler
 
 /-! # Geometric Tor Coefficient -/
 

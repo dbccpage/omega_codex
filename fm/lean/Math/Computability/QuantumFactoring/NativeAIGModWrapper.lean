@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGDivWrapper
-import computability.quantum_factoring.NativeAIGMod
+import Computability.QuantumFactoring.NativeAIGDivWrapper
+import Computability.QuantumFactoring.NativeAIGMod
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.MaximalStrongSolution
+import MathematicalPhysics.DefocusingNLS.Nonlinear.MaximalStrongSolution
 
 namespace OAI
 

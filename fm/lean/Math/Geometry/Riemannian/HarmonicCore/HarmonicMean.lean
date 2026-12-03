@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.WeakMean
-import geometry.riemannian.harmonic_core.DirichletOperator
+import Geometry.Riemannian.HarmonicCore.WeakMean
+import Geometry.Riemannian.HarmonicCore.DirichletOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.NerveChain
+import Topology.ArtinGroups.Realizations.NerveChain
 
 namespace OAI
 

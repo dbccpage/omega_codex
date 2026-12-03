@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.CompletedRealification
-import geometry.prescribed_potential.DerivativeEllipticGain
-import geometry.prescribed_potential.SobolevFirstGain
-import geometry.prescribed_potential.WeakNonlinearCommutator
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.CompletedRealification
+import Geometry.PrescribedPotential.DerivativeEllipticGain
+import Geometry.PrescribedPotential.SobolevFirstGain
+import Geometry.PrescribedPotential.WeakNonlinearCommutator
 
 namespace OAI
 

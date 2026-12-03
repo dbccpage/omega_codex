@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCells
+import Computability.BorderVNP.FiniteEvaluatorCells
 
 /-! # Shared state after the finite-field cell stage
 

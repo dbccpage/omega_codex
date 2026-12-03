@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedVoteEnd
-import hierarchy.DescentPackedEpochOldAdmit
-import hierarchy.DescentPackedEpochCountReads
+import Hierarchy.DescentSeedVoteEnd
+import Hierarchy.DescentPackedEpochOldAdmit
+import Hierarchy.DescentPackedEpochCountReads
 
 namespace OAI
 /-! # Place the mutable profile verdict words beyond the full purchased input -/

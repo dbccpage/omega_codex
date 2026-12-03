@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.LLLSwapNative
-import optimization.linear_programming.lattice.LLLStateNative
-import optimization.linear_programming.lattice.LoopBudget
-import optimization.linear_programming.lattice.LLLComplexity
+import Optimization.LinearProgramming.Lattice.LLLSwapNative
+import Optimization.LinearProgramming.Lattice.LLLStateNative
+import Optimization.LinearProgramming.Lattice.LoopBudget
+import Optimization.LinearProgramming.Lattice.LLLComplexity
 import Mathlib.Tactic.NormNum.GCD
 import HexLLLMathlib.ReductionInvariant
 import HexMatrixMathlib.Gram

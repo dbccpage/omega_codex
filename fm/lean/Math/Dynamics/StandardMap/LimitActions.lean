@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayActions
+import Dynamics.StandardMap.ArrayActions
 
 namespace OAI
 

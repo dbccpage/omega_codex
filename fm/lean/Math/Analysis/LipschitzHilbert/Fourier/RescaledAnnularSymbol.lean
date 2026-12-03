@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LocalizedSymbolIdentity
+import Analysis.LipschitzHilbert.Fourier.LocalizedSymbolIdentity
 
 namespace OAI
 

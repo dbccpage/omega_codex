@@ -1,4 +1,4 @@
-import analysis.rotation_weights.OrbitBounds
+import Analysis.RotationWeights.OrbitBounds
 
 namespace OAI
 

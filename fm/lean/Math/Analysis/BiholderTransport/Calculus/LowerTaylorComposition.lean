@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.LowerTaylor
+import Analysis.BiholderTransport.LinearAlgebra.LowerTaylor
 
 namespace OAI
 

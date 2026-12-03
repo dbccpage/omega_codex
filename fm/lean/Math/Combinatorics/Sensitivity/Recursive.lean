@@ -1,7 +1,7 @@
-import combinatorics.sensitivity.RecursiveBlocks
-import combinatorics.sensitivity.RecursiveOne
-import combinatorics.sensitivity.RecursiveZero
-import combinatorics.sensitivity.RecursiveJointZero
+import Combinatorics.Sensitivity.RecursiveBlocks
+import Combinatorics.Sensitivity.RecursiveOne
+import Combinatorics.Sensitivity.RecursiveZero
+import Combinatorics.Sensitivity.RecursiveJointZero
 
 namespace OAI
 

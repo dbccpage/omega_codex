@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPositiveFinishInput
+import Computability.BorderVNP.DiagonalPositiveFinishInput
 
 /-! # Eliminating exactly one shared claim from all true native finishing runs -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SchemeUniformizerSupport
-import algebraic_geometry.hodge_conjecture.degree_two.AffineSectionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.SchemeUniformizerSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AffineSectionCoordinates
 
 /-! # Analytic Uniformizer Support -/
 

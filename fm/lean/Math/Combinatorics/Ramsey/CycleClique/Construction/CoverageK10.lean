@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK10
-import combinatorics.ramsey.cycle_clique.construction.CertificateCoverage
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK10
+import Combinatorics.Ramsey.CycleClique.Construction.CertificateCoverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerRootPages
+import Hierarchy.DescentResetPeerRootPages
 
 namespace OAI
 /-! # The public address of a reset root depends on the catalogue dimensions -/

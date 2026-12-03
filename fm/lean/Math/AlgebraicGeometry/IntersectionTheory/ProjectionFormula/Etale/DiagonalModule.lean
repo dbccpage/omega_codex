@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.DiagonalSequence
-import algebraic_geometry.intersection_theory.projection_formula.SurjectiveQuotientBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.DiagonalTensorNaturality
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceDimensionVanishing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.DiagonalSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurjectiveQuotientBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DiagonalTensorNaturality
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceDimensionVanishing
 
 /-! # Diagonal Module -/
 

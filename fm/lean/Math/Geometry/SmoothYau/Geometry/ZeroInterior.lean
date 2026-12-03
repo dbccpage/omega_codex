@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.LocalZeroAcrossLevel
+import Geometry.SmoothYau.Estimates.LocalZeroAcrossLevel
 
 namespace OAI
 

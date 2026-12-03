@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.beams.Finite
+import Geometry.CylinderCovering.Beams.Finite
 
 namespace OAI
 

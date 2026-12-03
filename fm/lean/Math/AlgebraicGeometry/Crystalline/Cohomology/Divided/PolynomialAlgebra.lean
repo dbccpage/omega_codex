@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.Polynomial
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.Polynomial
 import Mathlib.RingTheory.DividedPowerAlgebra.Init
 import Mathlib.RingTheory.DividedPowers.RatAlgebra
 import Mathlib.Algebra.Algebra.Rat

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.LocalCovarianceParameter
-import geometry.surface_immersion.primitive.LocalPeriodicPrimitive
-import geometry.surface_immersion.geometry.IntegratedCovariance
+import Geometry.SurfaceImmersion.Geometry.LocalCovarianceParameter
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicPrimitive
+import Geometry.SurfaceImmersion.Geometry.IntegratedCovariance
 
 namespace OAI
 

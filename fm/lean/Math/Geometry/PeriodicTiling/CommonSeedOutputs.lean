@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.SharedSeedSizeTransport
-import geometry.periodic_tiling.ChannelDigitBlocks
-import geometry.periodic_tiling.ActivationOffsets
+import Geometry.PeriodicTiling.SharedSeedSizeTransport
+import Geometry.PeriodicTiling.ChannelDigitBlocks
+import Geometry.PeriodicTiling.ActivationOffsets
 
 namespace OAI
 

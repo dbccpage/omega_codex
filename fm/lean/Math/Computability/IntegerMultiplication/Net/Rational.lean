@@ -1,6 +1,6 @@
-import computability.integer_multiplication.net.Visitor
-import computability.integer_multiplication.net.Reward
-import computability.integer_multiplication.net.Count
+import Computability.IntegerMultiplication.Net.Visitor
+import Computability.IntegerMultiplication.Net.Reward
+import Computability.IntegerMultiplication.Net.Count
 
 namespace OAI
 namespace Computability

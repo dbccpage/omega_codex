@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialPackets
-import optimization.linear_programming.price_game.TrialExecutionMarketBounds
+import Optimization.LinearProgramming.PriceGame.ControlTrialPackets
+import Optimization.LinearProgramming.PriceGame.TrialExecutionMarketBounds
 
 /-! # Correct market and weight preparation for one suspended trial call -/
 

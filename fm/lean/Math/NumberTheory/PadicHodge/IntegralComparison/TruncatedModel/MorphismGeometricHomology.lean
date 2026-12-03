@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGeometric
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGeometricCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsic
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetReferenceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGeometric
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGeometricCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsic
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetReferenceCoordinates
 
 /-! # Morphism Geometric Homology -/
 

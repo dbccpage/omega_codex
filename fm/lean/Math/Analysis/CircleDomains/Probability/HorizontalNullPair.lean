@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.NullPairFromLevels
+import Analysis.CircleDomains.Probability.NullPairFromLevels
 
 namespace OAI
 

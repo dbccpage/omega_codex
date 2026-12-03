@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.CachedForms
-import optimization.linear_programming.lattice.QueryWire
+import Optimization.LinearProgramming.Compression.CachedForms
+import Optimization.LinearProgramming.Lattice.QueryWire
 
 /-! Public word and coefficient interface of the cached logarithm comparator. -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedIssuedExecution
+import Computability.BorderVNP.DiagonalSelectedIssuedExecution
 
 /-! # The type of an issued execution at the selected residue index -/
 

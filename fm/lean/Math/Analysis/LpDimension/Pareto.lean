@@ -1,4 +1,4 @@
-import analysis.lp_dimension.PowerEstimates
+import Analysis.LpDimension.PowerEstimates
 
 namespace OAI
 

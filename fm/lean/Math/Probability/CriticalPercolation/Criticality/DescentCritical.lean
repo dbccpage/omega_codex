@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.classification.StructuredCoordinates
-import probability.critical_percolation.classification.RestrictedQuotient
-import probability.critical_percolation.classification.AlgebraicDescent
-import probability.critical_percolation.criticality.IntegerBoxes
+import Probability.CriticalPercolation.Classification.StructuredCoordinates
+import Probability.CriticalPercolation.Classification.RestrictedQuotient
+import Probability.CriticalPercolation.Classification.AlgebraicDescent
+import Probability.CriticalPercolation.Criticality.IntegerBoxes
 
 namespace OAI
 

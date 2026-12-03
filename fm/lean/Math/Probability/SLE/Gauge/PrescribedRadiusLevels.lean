@@ -1,5 +1,5 @@
-import probability.sle.gauge.BatchRadiusGaps
-import probability.sle.gauge.GaugeEntrySmallness
+import Probability.SLE.Gauge.BatchRadiusGaps
+import Probability.SLE.Gauge.GaugeEntrySmallness
 
 namespace OAI
 

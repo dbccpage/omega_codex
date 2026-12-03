@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ConditionalNameCovers
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalNameCovers
 
 namespace OAI
 

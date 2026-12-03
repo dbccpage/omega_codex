@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AmplifiedRepeatScaleGrowth
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedRepeatScaleGrowth
 
 namespace OAI
 

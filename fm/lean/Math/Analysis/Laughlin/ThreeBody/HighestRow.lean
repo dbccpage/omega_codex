@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.GramReadout
-import analysis.laughlin.three_body.GramSlice
+import Analysis.Laughlin.Operators.GramReadout
+import Analysis.Laughlin.ThreeBody.GramSlice
 
 namespace OAI
 

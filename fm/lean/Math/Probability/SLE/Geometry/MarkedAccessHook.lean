@@ -1,5 +1,5 @@
-import probability.sle.geometry.CurveJoin
-import probability.sle.gauge.SerpentineExperimentGeometry
+import Probability.SLE.Geometry.CurveJoin
+import Probability.SLE.Gauge.SerpentineExperimentGeometry
 
 namespace OAI
 

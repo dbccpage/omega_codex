@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightEndpointRegularity
-import number_theory.cubic_moment.estimates.PrimeModelHeight
+import NumberTheory.CubicMoment.Estimates.HeightEndpointRegularity
+import NumberTheory.CubicMoment.Estimates.PrimeModelHeight
 
 namespace OAI
 

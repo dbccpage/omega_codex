@@ -1,4 +1,4 @@
-import combinatorics.crossing.BivariateCoefficients
+import Combinatorics.Crossing.BivariateCoefficients
 
 namespace OAI
 

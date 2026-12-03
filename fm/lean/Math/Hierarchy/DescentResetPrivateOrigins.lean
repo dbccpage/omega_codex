@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateCandidateShelf
-import hierarchy.DescentPackedInstalledPrivate
+import Hierarchy.DescentPrivateCandidateShelf
+import Hierarchy.DescentPackedInstalledPrivate
 
 namespace OAI
 /-! # Private endpoint records from the two physically reached fallback panels -/

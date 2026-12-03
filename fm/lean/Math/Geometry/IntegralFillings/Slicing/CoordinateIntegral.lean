@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.integral_fillings.charts.Differentiability
-import geometry.integral_fillings.charts.Jacobian
-import geometry.integral_fillings.slicing.CoordinateChart
-import geometry.integral_fillings.slicing.CoordinateDerivative
+import Geometry.IntegralFillings.Charts.Differentiability
+import Geometry.IntegralFillings.Charts.Jacobian
+import Geometry.IntegralFillings.Slicing.CoordinateChart
+import Geometry.IntegralFillings.Slicing.CoordinateDerivative
 
 namespace OAI
 

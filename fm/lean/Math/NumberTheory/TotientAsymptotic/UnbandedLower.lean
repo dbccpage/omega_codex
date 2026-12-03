@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RegionLower
-import number_theory.totient_asymptotic.TailRenewal
+import NumberTheory.TotientAsymptotic.RegionLower
+import NumberTheory.TotientAsymptotic.TailRenewal
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.FourBraiding
-import combinatorics.chromatic.shuffle.GridQuotient
-import combinatorics.chromatic.graded_algebra.LaurentConstantMultiplication
+import Combinatorics.Chromatic.Shuffle.FourBraiding
+import Combinatorics.Chromatic.Shuffle.GridQuotient
+import Combinatorics.Chromatic.GradedAlgebra.LaurentConstantMultiplication
 
 namespace OAI
 

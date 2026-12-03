@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FurstenbergWeissProjection
-import combinatorics.progressions.linear.SpanKernelGenerators
+import Combinatorics.Progressions.Linear.FurstenbergWeissProjection
+import Combinatorics.Progressions.Linear.SpanKernelGenerators
 
 namespace OAI
 

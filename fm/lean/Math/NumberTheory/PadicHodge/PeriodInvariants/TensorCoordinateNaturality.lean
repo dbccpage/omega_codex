@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.FiniteTensorCoordinates
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteTensorCoordinates
 
 /-! # Tensor Coordinate Naturality -/
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoreCompactness
-import mathematical_physics.defocusing_nls.profile.RadialLimitFreeEquation
-import mathematical_physics.defocusing_nls.profile.RadialTransition
-import mathematical_physics.defocusing_nls.profile.RadialTailDecrease
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoreCompactness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLimitFreeEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTransition
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTailDecrease
 
 namespace OAI
 

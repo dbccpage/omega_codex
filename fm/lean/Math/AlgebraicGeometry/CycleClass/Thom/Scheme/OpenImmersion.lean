@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.ClosedImmersion
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedImmersion
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
 import Mathlib.Topology.LocalAtTarget
 
 /-! # Open Immersion -/

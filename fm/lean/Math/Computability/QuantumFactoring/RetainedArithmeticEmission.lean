@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TableNetsEmission
-import computability.quantum_factoring.TableFavorableEmission
+import Computability.QuantumFactoring.TableNetsEmission
+import Computability.QuantumFactoring.TableFavorableEmission
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.processes.GridSweepPath
+import Probability.BinarySweep.Processes.GridSweepPath
 
 namespace OAI
 

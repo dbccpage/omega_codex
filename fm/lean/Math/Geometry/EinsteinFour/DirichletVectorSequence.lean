@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiSchemeMatrix
+import Geometry.EinsteinFour.JacobiSchemeMatrix
 
 namespace OAI
 

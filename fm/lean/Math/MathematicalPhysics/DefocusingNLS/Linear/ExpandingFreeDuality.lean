@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFourierTest
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalCharacter
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeDuality
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourierTest
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalCharacter
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeDuality
 
 namespace OAI
 

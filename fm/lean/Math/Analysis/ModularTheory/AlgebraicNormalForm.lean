@@ -1,4 +1,4 @@
-import analysis.modular_theory.FiniteAdjoint
+import Analysis.ModularTheory.FiniteAdjoint
 
 namespace OAI
 

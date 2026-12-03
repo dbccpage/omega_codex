@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryImageMass
-import group_theory.polycyclic_recognition.analysis.HaarAveraging
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryImageMass
+import GroupTheory.PolycyclicRecognition.Analysis.HaarAveraging
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateFiniteFreezingDictionaryProducer
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateFiniteFreezingDictionaryProducer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialCellScheduleEquiv
-import number_theory.ostmann.construction.InitialMovingSmallPermutation
+import NumberTheory.Ostmann.Construction.InitialCellScheduleEquiv
+import NumberTheory.Ostmann.Construction.InitialMovingSmallPermutation
 
 namespace OAI
 

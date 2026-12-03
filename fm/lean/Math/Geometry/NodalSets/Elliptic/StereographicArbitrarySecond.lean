@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.StereographicSecondDerivative
+import Geometry.NodalSets.Elliptic.StereographicSecondDerivative
 
 namespace OAI
 

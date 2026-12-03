@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.UniformCutoff
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformCutoff
 
 /-! The cutoff equation only uses the jets at the evaluation point. In particular,
 arbitrary extensions across the flat boundary do not alter it on the halfspace. -/

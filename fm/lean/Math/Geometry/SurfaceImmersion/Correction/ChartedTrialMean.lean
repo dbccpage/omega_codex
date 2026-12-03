@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ChartedTrialAmplitude
+import Geometry.SurfaceImmersion.Atlas.ChartedTrialAmplitude
 
 namespace OAI
 

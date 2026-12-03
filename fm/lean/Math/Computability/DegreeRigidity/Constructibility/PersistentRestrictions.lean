@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.Joins
+import Computability.DegreeRigidity.Computability.Joins
 
 namespace OAI
 

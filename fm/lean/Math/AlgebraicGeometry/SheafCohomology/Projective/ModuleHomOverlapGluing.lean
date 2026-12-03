@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FramedLocalHom
+import AlgebraicGeometry.SheafCohomology.Projective.FramedLocalHom
 
 /-! # Module Hom Overlap Gluing -/
 

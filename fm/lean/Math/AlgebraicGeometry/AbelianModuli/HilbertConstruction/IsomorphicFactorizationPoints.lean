@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactorizationPointCondition
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactorizationIsomorphismParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactorizationPointCondition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactorizationIsomorphismParameter
 
 /-! # Isomorphic Factorization Points -/
 

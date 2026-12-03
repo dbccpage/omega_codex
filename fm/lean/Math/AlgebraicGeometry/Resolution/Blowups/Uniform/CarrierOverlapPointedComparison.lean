@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.TangentCarrierData
-import algebraic_geometry.resolution.blowups.uniform.CarrierOverlapCommonProgram
-import algebraic_geometry.resolution.blowups.open.ComparisonAt
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierData
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CarrierOverlapCommonProgram
+import AlgebraicGeometry.Resolution.Blowups.Open.ComparisonAt
 
 /-! # Carrier Overlap Pointed Comparison -/
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorNativeArc
-import three_flat.ram.MotifRows
+import ThreeFlat.Diagonal.CompressorNativeArc
+import ThreeFlat.RAM.MotifRows
 
 namespace OAI
 /-! # Native old-width reads for the AB and CD demand records

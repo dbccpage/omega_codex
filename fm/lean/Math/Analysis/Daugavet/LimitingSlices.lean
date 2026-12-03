@@ -1,4 +1,4 @@
-import analysis.daugavet.ClosedUnion
+import Analysis.Daugavet.ClosedUnion
 
 namespace OAI
 

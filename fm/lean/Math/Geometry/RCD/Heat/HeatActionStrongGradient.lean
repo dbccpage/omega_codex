@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatStrongGradient
-import geometry.rcd.sobolev.LocalGradientDifferenceRepresentative
-import geometry.rcd.heat.ScaledHeatActionLimit
+import Geometry.RCD.Heat.CompactHeatStrongGradient
+import Geometry.RCD.Sobolev.LocalGradientDifferenceRepresentative
+import Geometry.RCD.Heat.ScaledHeatActionLimit
 
 namespace OAI
 

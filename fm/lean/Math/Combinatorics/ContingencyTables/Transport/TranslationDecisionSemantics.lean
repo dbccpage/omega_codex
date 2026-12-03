@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.TranslationDecisionProgram
+import Combinatorics.ContingencyTables.Machines.TranslationDecisionProgram
 
 namespace OAI
 

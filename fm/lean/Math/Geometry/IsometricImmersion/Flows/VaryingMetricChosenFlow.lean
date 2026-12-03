@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.VaryingMetricLowerCap
+import Geometry.IsometricImmersion.Caps.VaryingMetricLowerCap
 
 namespace OAI
 

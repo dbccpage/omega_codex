@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.AmbientNormalRestriction
-import algebraic_geometry.cycle_class.thom.normal.ParameterRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.AmbientNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.Normal.ParameterRestriction
 
 /-! # Parameter Class -/
 

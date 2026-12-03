@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxNumbering
-import computability.near_square_root.ScheduleGeneratorSyntaxTransition
-import computability.near_square_root.ScheduleGeneratorStackRows
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxNumbering
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxTransition
+import Computability.NearSquareRoot.ScheduleGeneratorStackRows
 
 /-! # Decoding a packed compiler row into its named-stack input -/
 

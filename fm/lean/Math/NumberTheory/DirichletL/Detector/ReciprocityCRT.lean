@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PhysicalCRT
-import number_theory.dirichlet_l.detector.PhasePowers
+import NumberTheory.DirichletL.Detector.PhysicalCRT
+import NumberTheory.DirichletL.Detector.PhasePowers
 
 namespace OAI
 

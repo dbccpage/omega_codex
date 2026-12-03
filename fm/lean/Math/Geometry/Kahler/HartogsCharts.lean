@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsJets
+import Geometry.Kahler.HartogsJets
 
 namespace OAI
 

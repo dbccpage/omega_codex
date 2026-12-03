@@ -1,9 +1,9 @@
-import topology.coarse_assembly.Definitions
+import Topology.CoarseAssembly.Definitions
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import Mathlib.GroupTheory.FreeAbelianGroup
 import Mathlib.GroupTheory.QuotientGroup.Defs
-import topology.coarse_assembly.Conjugation
+import Topology.CoarseAssembly.Conjugation
 
 namespace OAI
 

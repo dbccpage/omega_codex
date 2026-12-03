@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SourcePropertyOpenRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SourcePropertyOpenRecovery
 
 /-! # Property Open Maximality -/
 

@@ -1,6 +1,6 @@
-import geometry.nikodym.Averaging
-import geometry.nikodym.FullStripLp
-import analysis.fourier.wave_packets.Young
+import Geometry.Nikodym.Averaging
+import Geometry.Nikodym.FullStripLp
+import Analysis.Fourier.WavePackets.Young
 
 open OAI.Analysis.Fourier.Wave
 

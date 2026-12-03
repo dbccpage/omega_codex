@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.games.PoweringGlobalEnumeration
-import computability.min_uncut.machines.PoweringMachineVertex
+import Computability.MinUncut.Games.PoweringGlobalEnumeration
+import Computability.MinUncut.Machines.PoweringMachineVertex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.OuterContours
+import Analysis.CircleDomains.Selection.OuterContours
 
 namespace OAI
 

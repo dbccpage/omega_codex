@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.FunctionFields
-import algebraic_geometry.divisors.line_bundles.point.SupportMap
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Finite.FunctionFields
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportMap
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Point Support -/
 

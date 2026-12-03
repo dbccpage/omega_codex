@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingTupleBounds
-import algorithms.subexponential_sat.SubexpTupleRefinement
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingTupleBounds
+import Algorithms.SubexponentialSAT.SubexpTupleRefinement
 
 namespace OAI.Algorithms
 

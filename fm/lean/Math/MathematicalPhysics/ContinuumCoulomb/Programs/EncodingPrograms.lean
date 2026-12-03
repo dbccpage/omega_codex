@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.AmplificationProgram
-import computability.quantum_factoring.BitStackIntegers
+import MathematicalPhysics.ContinuumCoulomb.Programs.AmplificationProgram
+import Computability.QuantumFactoring.BitStackIntegers
 
 namespace OAI
 

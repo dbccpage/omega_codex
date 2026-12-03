@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.geodesics.MidpointSigmaLower
+import Geometry.WeakHessian.Geodesics.MidpointSigmaLower
 
 namespace OAI
 

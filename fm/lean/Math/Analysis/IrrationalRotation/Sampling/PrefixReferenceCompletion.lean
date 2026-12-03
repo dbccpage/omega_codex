@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductPrefixCircle
-import analysis.irrational_rotation.sampling.PrefixReferenceIdentification
+import Analysis.IrrationalRotation.Sampling.ProductPrefixCircle
+import Analysis.IrrationalRotation.Sampling.PrefixReferenceIdentification
 
 namespace OAI
 

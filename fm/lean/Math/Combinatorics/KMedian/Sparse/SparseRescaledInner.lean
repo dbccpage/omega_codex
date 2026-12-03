@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseGridZero
+import Combinatorics.KMedian.Sparse.SparseGridZero
 
 namespace OAI
 

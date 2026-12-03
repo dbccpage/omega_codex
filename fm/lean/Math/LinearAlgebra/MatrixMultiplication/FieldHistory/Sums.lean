@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Populations
-import linear_algebra.matrix_multiplication.field_construction.ComplementSums
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Populations
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ComplementSums
 import Mathlib.Algebra.BigOperators.Ring.List
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.certificates.CertifiedInterval
-import probability.sk_ratio.variational.ScalarInterpolation
+import Probability.SKRatio.Certificates.CertifiedInterval
+import Probability.SKRatio.Variational.ScalarInterpolation
 
 namespace OAI
 

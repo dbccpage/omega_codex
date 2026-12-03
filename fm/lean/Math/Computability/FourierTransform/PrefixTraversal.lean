@@ -1,4 +1,4 @@
-import computability.fourier_transform.TensorIndexing
+import Computability.FourierTransform.TensorIndexing
 
 namespace OAI
 

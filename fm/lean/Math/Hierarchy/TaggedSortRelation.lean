@@ -1,4 +1,4 @@
-import hierarchy.TaggedSortShell
+import Hierarchy.TaggedSortShell
 
 namespace OAI
 /-! # Evaluation of the two-terminal stable tagged sort -/

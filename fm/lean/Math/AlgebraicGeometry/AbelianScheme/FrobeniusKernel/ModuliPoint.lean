@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Integral
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Integral
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.SetTheory.Cardinal.Finite
 

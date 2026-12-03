@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.TraceRefinement
-import number_theory.padic_hodge.integral_comparison.module_cech.PositiveTransitivity
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.TraceRefinement
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PositiveTransitivity
 
 /-! # Positive Refinement Recovery -/
 

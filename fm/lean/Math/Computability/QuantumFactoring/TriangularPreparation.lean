@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TriangularCircuit
-import computability.quantum_factoring.TriangularKernel
+import Computability.QuantumFactoring.TriangularCircuit
+import Computability.QuantumFactoring.TriangularKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.PointParameterData
-import number_theory.padic_hodge.integral_comparison.affine.EtaleCoordinateRestriction
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PointParameterData
+import NumberTheory.PadicHodge.IntegralComparison.Affine.EtaleCoordinateRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamTrace
 
 /-! # Parameter Open Etale -/
 

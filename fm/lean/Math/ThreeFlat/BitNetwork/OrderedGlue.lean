@@ -1,4 +1,4 @@
-import three_flat.BitNetwork
+import ThreeFlat.BitNetwork
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 

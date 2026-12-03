@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.ArchimedeanDiscrete
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
-import representation_theory.theta.geometric.LatticeRestrictionAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.ArchimedeanDiscrete
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
+import RepresentationTheory.Theta.Geometric.LatticeRestrictionAction
 
 /-! # Rational Congruence -/
 

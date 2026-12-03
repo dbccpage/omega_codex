@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteTraceComplete
-import analysis.kadison_kastler.TraceLimits
+import Analysis.KadisonKastler.ConcreteTraceComplete
+import Analysis.KadisonKastler.TraceLimits
 
 namespace OAI
 

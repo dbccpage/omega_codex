@@ -1,5 +1,5 @@
-import number_theory.catalan.finite_matrices.FixedGaussianPivots
-import number_theory.catalan.finite_matrices.FixedGaussianUnscaled
+import NumberTheory.Catalan.FiniteMatrices.FixedGaussianPivots
+import NumberTheory.Catalan.FiniteMatrices.FixedGaussianUnscaled
 
 namespace OAI
 

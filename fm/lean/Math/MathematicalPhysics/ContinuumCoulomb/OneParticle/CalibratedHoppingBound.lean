@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedHubbard
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedHubbard
 
 namespace OAI
 

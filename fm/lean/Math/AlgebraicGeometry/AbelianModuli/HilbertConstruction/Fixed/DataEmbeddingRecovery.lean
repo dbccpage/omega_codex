@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed.LevelDataRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterPullbackCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Fixed.LevelDataRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterPullbackCompatibility
 
 /-! # Data Embedding Recovery -/
 

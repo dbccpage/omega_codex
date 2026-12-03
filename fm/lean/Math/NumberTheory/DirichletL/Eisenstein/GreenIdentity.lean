@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.GreenIntegrals
+import NumberTheory.DirichletL.QuadraticSieve.GreenIntegrals
 
 namespace OAI
 

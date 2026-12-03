@@ -1,5 +1,5 @@
-import hierarchy.ProbeRetainedLive
-import hierarchy.ProtocolRAMPurchaseLiveCount
+import Hierarchy.ProbeRetainedLive
+import Hierarchy.ProtocolRAMPurchaseLiveCount
 
 namespace OAI
 /-! # Exact correspondence between active replay records and the bought typed paths -/

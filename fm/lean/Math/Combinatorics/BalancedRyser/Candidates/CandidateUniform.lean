@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateProbabilityAssembly
+import Combinatorics.BalancedRyser.Candidates.CandidateProbabilityAssembly
 
 namespace OAI
 

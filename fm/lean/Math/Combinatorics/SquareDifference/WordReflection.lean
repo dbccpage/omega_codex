@@ -1,4 +1,4 @@
-import combinatorics.square_difference.MarkedTuples
+import Combinatorics.SquareDifference.MarkedTuples
 
 namespace OAI
 

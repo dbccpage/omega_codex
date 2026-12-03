@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.ConstantPointsIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
-import algebraic_geometry.abelian_scheme.isogeny_quotient.EtaleDetection
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.ConstantPointsIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.EtaleDetection
 import Mathlib.CategoryTheory.EquivalenceRelation
 import Mathlib.Topology.LocallyConstant.Algebra
 

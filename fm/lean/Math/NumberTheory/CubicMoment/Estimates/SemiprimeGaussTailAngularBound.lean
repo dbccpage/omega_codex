@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularHecke
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularMiddle
-import number_theory.cubic_moment.estimates.SemiprimeHeightBlock
-import number_theory.cubic_moment.estimates.TailPrimeHeightRanges
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularHecke
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularMiddle
+import NumberTheory.CubicMoment.Estimates.SemiprimeHeightBlock
+import NumberTheory.CubicMoment.Estimates.TailPrimeHeightRanges
 
 namespace OAI
 

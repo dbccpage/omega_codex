@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedMaterialExtent
-import hierarchy.DescentMaterialReceptionROM
-import hierarchy.DescentOrdinaryMaterialScan
-import hierarchy.DescentOverlapBooks
+import Hierarchy.DescentDatedMaterialExtent
+import Hierarchy.DescentMaterialReceptionROM
+import Hierarchy.DescentOrdinaryMaterialScan
+import Hierarchy.DescentOverlapBooks
 
 namespace OAI
 /-! # Public instruction and address parameters of the ordinary material program -/

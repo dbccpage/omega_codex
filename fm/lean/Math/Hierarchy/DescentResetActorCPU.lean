@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedZip
-import hierarchy.ProbeStageColumnScan
-import hierarchy.DescentColonies
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentColonies
 
 namespace OAI
 /-! # Packed native presence bits for all three normalized reset site forms -/

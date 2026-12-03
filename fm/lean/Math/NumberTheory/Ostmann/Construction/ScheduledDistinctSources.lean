@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ReverseAtomSources
-import number_theory.ostmann.construction.ExpandedScheduleCoordinates
+import NumberTheory.Ostmann.Construction.ReverseAtomSources
+import NumberTheory.Ostmann.Construction.ExpandedScheduleCoordinates
 
 namespace OAI
 

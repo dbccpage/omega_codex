@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.SquareSamplingAccuracy
+import Combinatorics.Progressions.Sampling.SquareSamplingAccuracy
 
 namespace OAI
 

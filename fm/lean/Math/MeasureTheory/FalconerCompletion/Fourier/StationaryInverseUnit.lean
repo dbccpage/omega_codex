@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.sphere.AngularDerivative
+import MeasureTheory.FalconerCompletion.Sphere.AngularDerivative
 
 namespace OAI
 

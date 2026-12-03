@@ -1,4 +1,4 @@
-import algebra.determinantal.BranchConductor
+import Algebra.Determinantal.BranchConductor
 
 namespace OAI
 

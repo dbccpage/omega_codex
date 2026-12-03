@@ -1,7 +1,7 @@
-import combinatorics.progressions.lattices.ImageLatticeSubgroup
-import combinatorics.progressions.linear.ImageDefiningMatrix
-import combinatorics.progressions.nilpotent.BCHUniformQuotientCharts
-import combinatorics.progressions.nilpotent.SquarefreeBracketHeight
+import Combinatorics.Progressions.Lattices.ImageLatticeSubgroup
+import Combinatorics.Progressions.Linear.ImageDefiningMatrix
+import Combinatorics.Progressions.Nilpotent.BCHUniformQuotientCharts
+import Combinatorics.Progressions.Nilpotent.SquarefreeBracketHeight
 
 namespace OAI
 

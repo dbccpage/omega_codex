@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.HomogenizedCoefficientChoices
-import algebraic_geometry.resolution.blowups.CanonicalGlobalCoefficientBound
-import algebraic_geometry.resolution.blowups.global_surface.CenterIndependence
+import AlgebraicGeometry.Resolution.Blowups.HomogenizedCoefficientChoices
+import AlgebraicGeometry.Resolution.Blowups.CanonicalGlobalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.CenterIndependence
 
 /-! # Homogenization -/
 

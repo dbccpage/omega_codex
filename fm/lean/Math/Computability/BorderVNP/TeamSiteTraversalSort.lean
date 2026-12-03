@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteRowUnique
-import computability.border_vnp.TeamSiteConsistencyEndpoints
-import computability.border_vnp.TeamSiteEndpointTimes
+import Computability.BorderVNP.TeamSiteRowUnique
+import Computability.BorderVNP.TeamSiteConsistencyEndpoints
+import Computability.BorderVNP.TeamSiteEndpointTimes
 
 /-! # Local sorter checks and the unique decoded history of a team
 

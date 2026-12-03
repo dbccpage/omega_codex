@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothImageArea
-import analysis.circle_domains.transfer.ExteriorImageCircuit
+import Analysis.CircleDomains.Sobolev.SmoothImageArea
+import Analysis.CircleDomains.Transfer.ExteriorImageCircuit
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanConeGroup
-import group_theory.polycyclic_recognition.geometry.CartanActualConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeGroup
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualConjugation
 
 namespace OAI
 

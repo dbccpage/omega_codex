@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ContinuousLpFieldNorm
-import analysis.modular_theory.OriginalRightAction
+import Analysis.OperatorAlgebra.ContinuousLpFieldNorm
+import Analysis.ModularTheory.OriginalRightAction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.compactness.FrozenCR
-import geometry.ball_packing.campanato.TranslatedSquare
+import Geometry.BallPacking.Compactness.FrozenCR
+import Geometry.BallPacking.Campanato.TranslatedSquare
 
 namespace OAI
 

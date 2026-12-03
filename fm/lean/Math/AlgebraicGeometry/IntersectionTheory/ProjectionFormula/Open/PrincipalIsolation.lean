@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.local.TorFinite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.TorFinite
 
 /-! # Principal Isolation -/
 

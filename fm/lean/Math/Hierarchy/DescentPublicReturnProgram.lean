@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalOrdinaryReturn
+import Hierarchy.DescentPhysicalOrdinaryReturn
 
 namespace OAI
 /-! # A numerical description of the returned venue, node headers and argument banks -/

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SurfaceCoordinateTranslation
+import Geometry.SurfaceImmersion.Atlas.SurfaceCoordinateTranslation
 
 namespace OAI
 

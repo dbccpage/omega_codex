@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.GiantCollisionError
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReplacementSelected
-import number_theory.ostmann.arithmetic.HistoryGiantFrequencyCount
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReplacementSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantFrequencyCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.fourth.CoefficientJet
+import Analysis.PDE.Dirichlet.Fourth.CoefficientJet
 
 noncomputable section
 open scoped Matrix.Norms.Elementwise

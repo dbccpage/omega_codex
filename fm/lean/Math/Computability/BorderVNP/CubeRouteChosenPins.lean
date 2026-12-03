@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteProfileInputs
-import computability.border_vnp.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.CubeRouteProfileInputs
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
 
 /-! # The chosen signed profile supplies the cube boot pins
 

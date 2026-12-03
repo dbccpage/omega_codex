@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.AffineSchemeEffectivity
-import algebraic_geometry.picard.poincare_bundle.line.Locality
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.AffineSchemeEffectivity
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Locality
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Global Line Descent -/

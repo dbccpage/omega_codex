@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.RibbonSplitting
+import RingTheory.DirectFiniteness.RibbonSplitting
 
 namespace OAI
 

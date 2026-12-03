@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CorrectedSquareMass
+import NumberTheory.CubicMoment.Estimates.CorrectedSquareMass
 
 namespace OAI
 

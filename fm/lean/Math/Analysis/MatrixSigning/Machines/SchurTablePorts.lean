@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.SchurInputLength
+import Analysis.MatrixSigning.Machines.SchurInputLength
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.OrderedClassLaw
+import Combinatorics.SharpRamsey.Marking.OrderedClassLaw
 
 namespace OAI
 

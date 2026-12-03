@@ -1,4 +1,4 @@
-import hierarchy.DescentActorHeaderGateRun
+import Hierarchy.DescentActorHeaderGateRun
 
 namespace OAI
 /-! Public addresses of the successor actor plane following the reset root tables. -/

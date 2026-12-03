@@ -1,7 +1,7 @@
-import arithmetic_geometry.models.spreading_out.OpenOver
-import arithmetic_geometry.models.spreading_out.DenseChartFactor
-import arithmetic_geometry.models.spreading_out.ClosedProjection
-import arithmetic_geometry.models.spreading_out.RestrictedGraph
+import ArithmeticGeometry.Models.SpreadingOut.OpenOver
+import ArithmeticGeometry.Models.SpreadingOut.DenseChartFactor
+import ArithmeticGeometry.Models.SpreadingOut.ClosedProjection
+import ArithmeticGeometry.Models.SpreadingOut.RestrictedGraph
 
 /-! # Chow Chart -/
 

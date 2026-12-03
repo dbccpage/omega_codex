@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.WordCoordinate
+import Probability.Ballisticity.Geometry.WordCoordinate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.SumFinFunSucc
-import number_theory.ordinary_correlations.absolute_defect.SourceBlockMatrix
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumFinFunSucc
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SourceBlockMatrix
 
 namespace OAI
 

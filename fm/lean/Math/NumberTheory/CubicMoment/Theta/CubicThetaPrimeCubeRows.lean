@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeEulerStep
-import number_theory.cubic_moment.theta.CubicThetaPrimeLocalCases
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEulerStep
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeLocalCases
 
 namespace OAI
 

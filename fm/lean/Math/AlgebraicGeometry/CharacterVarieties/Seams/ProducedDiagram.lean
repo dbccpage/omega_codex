@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.seams.MarkedSurface
-import algebraic_geometry.character_varieties.frames.MarkedFrames
+import AlgebraicGeometry.CharacterVarieties.Seams.MarkedSurface
+import AlgebraicGeometry.CharacterVarieties.Frames.MarkedFrames
 
 namespace OAI
 

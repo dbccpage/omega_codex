@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodLiftDisplacements
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualTranslationTrivialization
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.GlobalGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodLiftDisplacements
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualTranslationTrivialization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.GlobalGluing
 
 /-! # Lifted Gauge Translation -/
 

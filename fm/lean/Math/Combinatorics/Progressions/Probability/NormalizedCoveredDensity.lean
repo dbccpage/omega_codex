@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.NormalizedCoveredChart
+import Combinatorics.Progressions.Geometry.NormalizedCoveredChart
 
 namespace OAI
 

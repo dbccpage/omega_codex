@@ -1,4 +1,4 @@
-import hierarchy.DescentResetActorPanelFromVenue
+import Hierarchy.DescentResetActorPanelFromVenue
 
 namespace OAI
 /-! Original count, roster, hub, and depth words on the same output as the packed actor panel. -/

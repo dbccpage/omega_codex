@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryNormalizedBoundary
+import Computability.BorderVNP.PackedHistoryNormalizedBoundary
 
 /-! # Exact boundary rows at equal congruence depths and rectangles -/
 

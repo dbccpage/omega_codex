@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.AverageHarmonicSource
+import Geometry.RCD.Harmonic.AverageHarmonicSource
 
 namespace OAI
 

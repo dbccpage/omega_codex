@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.IntrinsicPurity
-import algebraic_geometry.complex_multiplication.reference.AbelianInvariantClosed
-import algebraic_geometry.abelian_variety.PureAverage
-import algebraic_geometry.hodge_conjecture.degree_two.PureCovectorsOf
+import AlgebraicGeometry.ComplexMultiplication.Reference.IntrinsicPurity
+import AlgebraicGeometry.ComplexMultiplication.Reference.AbelianInvariantClosed
+import AlgebraicGeometry.AbelianVariety.PureAverage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PureCovectorsOf
 
 /-! # Canonical -/
 

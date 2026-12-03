@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalSignedPhase
-import hierarchy.DescentDatedSignedAny
-import hierarchy.DescentOrdinaryMountedInlet
-import hierarchy.DescentDatedOperandHeaderStep
-import hierarchy.DescentDatedOperandHeaderPair
+import Hierarchy.DescentOriginalSignedPhase
+import Hierarchy.DescentDatedSignedAny
+import Hierarchy.DescentOrdinaryMountedInlet
+import Hierarchy.DescentDatedOperandHeaderStep
+import Hierarchy.DescentDatedOperandHeaderPair
 
 namespace OAI
 /-! The same signed parent fields remain readable through the entire operand header prefix. -/

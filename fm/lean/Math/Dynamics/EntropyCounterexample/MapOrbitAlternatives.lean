@@ -1,9 +1,9 @@
-import dynamics.entropy_counterexample.MapLocalEscape
-import dynamics.entropy_counterexample.MapGlobalEscape
-import dynamics.entropy_counterexample.MapBoundedOrbit
-import dynamics.entropy_counterexample.MapFiniteOrbit
-import dynamics.entropy_counterexample.ConcreteErasure
-import dynamics.entropy_counterexample.MapInfinityAttraction
+import Dynamics.EntropyCounterexample.MapLocalEscape
+import Dynamics.EntropyCounterexample.MapGlobalEscape
+import Dynamics.EntropyCounterexample.MapBoundedOrbit
+import Dynamics.EntropyCounterexample.MapFiniteOrbit
+import Dynamics.EntropyCounterexample.ConcreteErasure
+import Dynamics.EntropyCounterexample.MapInfinityAttraction
 
 namespace OAI
 

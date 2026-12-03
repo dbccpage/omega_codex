@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRoutingOccupiedOffsets
-import computability.border_vnp.PackedRoutingChooserHeader
-import computability.border_vnp.PackedReconstructionClock
+import Computability.BorderVNP.PackedRoutingOccupiedOffsets
+import Computability.BorderVNP.PackedRoutingChooserHeader
+import Computability.BorderVNP.PackedReconstructionClock
 
 /-! # Native private placement and demand publication in one execution
 

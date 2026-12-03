@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TrilinearRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TrilinearRigidity
 
 /-! # Associativity Origin -/
 

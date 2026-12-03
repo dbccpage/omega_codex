@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
-import algebraic_geometry.cycle_class.geometric.ComplexLocallyFiniteFundamental
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteProperMap
-import algebraic_topology.duality.poincare.LocallyFiniteCoefficients
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocallyFiniteFundamental
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteProperMap
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteCoefficients
 
 /-! # Regular Cycle Fundamental Class -/
 

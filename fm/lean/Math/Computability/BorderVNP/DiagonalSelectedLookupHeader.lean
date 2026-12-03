@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalSelectedLookupSites
 
 /-! # The wire extent of a selected lookup -/
 

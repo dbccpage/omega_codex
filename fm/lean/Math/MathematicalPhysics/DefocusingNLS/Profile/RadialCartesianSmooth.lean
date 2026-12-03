@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSquareSmooth
-import mathematical_physics.defocusing_nls.profile.RadialCartesianFirstRegularity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSquareSmooth
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianFirstRegularity
 
 namespace OAI
 

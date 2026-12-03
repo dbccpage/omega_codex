@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.AnalyzingCoefficients
+import Analysis.LipschitzHilbert.Packets.AnalyzingCoefficients
 
 namespace OAI
 

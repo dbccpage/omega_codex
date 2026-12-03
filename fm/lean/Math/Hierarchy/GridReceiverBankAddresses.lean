@@ -1,7 +1,7 @@
-import hierarchy.GridDescription
-import hierarchy.TraceReceiverAge
-import hierarchy.TraceReceiverTasks
-import three_flat.diagonal.TickWorkspace
+import Hierarchy.GridDescription
+import Hierarchy.TraceReceiverAge
+import Hierarchy.TraceReceiverTasks
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # Addresses of the actual selected-root receiver's static memory banks -/

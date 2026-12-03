@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralEndpointMultiplicity
-import mathematical_physics.defocusing_nls.certificates.MatchingPolynomialDegree
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEndpointMultiplicity
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingPolynomialDegree
 
 namespace OAI
 

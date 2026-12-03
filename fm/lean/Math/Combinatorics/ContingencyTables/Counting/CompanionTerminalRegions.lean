@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhysicalTables
-import combinatorics.contingency_tables.counting.CompanionNearMass
+import Combinatorics.ContingencyTables.Counting.CompanionPhysicalTables
+import Combinatorics.ContingencyTables.Counting.CompanionNearMass
 
 namespace OAI
 

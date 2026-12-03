@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import number_theory.ostmann.quadratic.QuadraticCorrelationNormalization
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrelationNormalization
 
 namespace OAI
 

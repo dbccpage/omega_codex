@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.ImageImmersion
-import algebraic_geometry.cycle_class.thom.normal.GysinRestriction
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.ImageImmersion
+import AlgebraicGeometry.CycleClass.Thom.Normal.GysinRestriction
 
 /-! # Divisor Gysin Thom -/
 

@@ -1,5 +1,5 @@
-import geometry.kakeya.quadratic.HausdorffProductEstimate
-import geometry.kakeya.quadratic.HausdorffProductGrid
+import Geometry.Kakeya.Quadratic.HausdorffProductEstimate
+import Geometry.Kakeya.Quadratic.HausdorffProductGrid
 
 open Set _root_.MeasureTheory Metric Filter
 open scoped ENNReal Topology

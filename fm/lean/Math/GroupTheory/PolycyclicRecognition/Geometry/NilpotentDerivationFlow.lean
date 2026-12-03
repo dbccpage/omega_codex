@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealNormedLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.RealNormedLieAlgebra
 import Mathlib.Algebra.Lie.Derivation.Basic
 import Mathlib.RingTheory.Nilpotent.Basic
 

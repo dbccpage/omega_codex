@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.minkowski.IntegralAction
-import number_theory.arithmetic_groups.lattices.LatticeStabilizers
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.IntegralAction
+import NumberTheory.ArithmeticGroups.Lattices.LatticeStabilizers
 
 /-! # Stabilizer -/
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.CardPrimesLe
-import number_theory.ordinary_correlations.high_trace.EarlierTuple
+import NumberTheory.OrdinaryCorrelations.HighTrace.CardPrimesLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.EarlierTuple
 
 namespace OAI
 

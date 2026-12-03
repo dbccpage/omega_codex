@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.WeilIsotropy
-import algebraic_geometry.picard.poincare_bundle.field.DualComplement
-import algebraic_geometry.picard.poincare_bundle.field.QuotientScalarCovers
-import algebraic_geometry.picard.poincare_bundle.scalar.FactorDescent
-import algebraic_geometry.picard.poincare_bundle.DescendedIsogeny
-import algebraic_geometry.picard.poincare_bundle.PositiveMultiple
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.WeilIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Field.DualComplement
+import AlgebraicGeometry.Picard.PoincareBundle.Field.QuotientScalarCovers
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.FactorDescent
+import AlgebraicGeometry.Picard.PoincareBundle.DescendedIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveMultiple
 
 /-! # General Field Hom Descent -/
 

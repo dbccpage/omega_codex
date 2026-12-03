@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialComplex
-import algebraic_geometry.sheaf_cohomology.projective.ExactLinearCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectExact
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialComplex
+import AlgebraicGeometry.SheafCohomology.Projective.ExactLinearCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectExact
 
 /-! # Graded Polynomial Exact -/
 

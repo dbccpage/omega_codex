@@ -1,7 +1,7 @@
-import hierarchy.DescentResetHostPadRegisters
-import hierarchy.DescentDatePortWireRoom
-import hierarchy.DescentDatedVenueFloor
-import hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentResetHostPadRegisters
+import Hierarchy.DescentDatePortWireRoom
+import Hierarchy.DescentDatedVenueFloor
+import Hierarchy.DescentDatedVenueBelow
 
 namespace OAI
 /-! # The original signed stencil, live host census and immutable value survive padding -/

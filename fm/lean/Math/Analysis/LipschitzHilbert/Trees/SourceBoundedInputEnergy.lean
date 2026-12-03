@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceModelDegenerateCases
+import Analysis.LipschitzHilbert.Trees.SourceModelDegenerateCases
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 
 namespace OAI

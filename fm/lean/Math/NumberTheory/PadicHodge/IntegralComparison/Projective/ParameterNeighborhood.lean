@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.DifferentialBasisLocalization
-import number_theory.padic_hodge.integral_comparison.projective.AmbientAdjunction
-import number_theory.padic_hodge.integral_comparison.ParameterLineAdjunction
-import number_theory.padic_hodge.integral_comparison.affine_principal.Sections
+import NumberTheory.PadicHodge.IntegralComparison.DifferentialBasisLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AmbientAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.ParameterLineAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Sections
 
 /-! # Parameter Neighborhood -/
 

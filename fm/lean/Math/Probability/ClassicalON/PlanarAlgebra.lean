@@ -1,4 +1,4 @@
-import probability.classical_on.TorusDouble
+import Probability.ClassicalON.TorusDouble
 
 namespace OAI
 

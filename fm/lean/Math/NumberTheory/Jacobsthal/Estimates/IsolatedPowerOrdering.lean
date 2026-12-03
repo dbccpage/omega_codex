@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.GeometricInverseGeometry
+import NumberTheory.Jacobsthal.Partitions.GeometricInverseGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.MixedDirectional
+import Analysis.PDE.Dirichlet.Rough.MixedDirectional
 
 noncomputable section
 open Set

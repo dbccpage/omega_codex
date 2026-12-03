@@ -1,6 +1,6 @@
-import hierarchy.ProbeApertureCompactor
-import hierarchy.ProbePlacedTerm
-import linear_algebra.spectral_books.RawTiledTables
+import Hierarchy.ProbeApertureCompactor
+import Hierarchy.ProbePlacedTerm
+import LinearAlgebra.SpectralBooks.RawTiledTables
 
 namespace OAI
 /-! # The ordered physical mask circuit packs exactly one signed half-chord -/

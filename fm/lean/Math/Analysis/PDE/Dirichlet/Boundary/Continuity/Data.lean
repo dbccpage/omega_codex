@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.continuity.Initial
-import analysis.pde.dirichlet.boundary.UniformDefining
-import analysis.pde.schauder.calculus.interior.PathData
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Initial
+import Analysis.PDE.Dirichlet.Boundary.UniformDefining
+import Analysis.PDE.Schauder.Calculus.Interior.PathData
 
 noncomputable section
 open Set Module

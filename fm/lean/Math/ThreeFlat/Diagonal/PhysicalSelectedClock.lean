@@ -1,8 +1,8 @@
-import three_flat.diagonal.TickTotalBudget
-import three_flat.diagonal.PhysicalTerminalMass
-import three_flat.ram.TickTerminalRoot
-import three_flat.diagonal.PhysicalVisitRates
-import three_flat.diagonal.TraceSeedResources
+import ThreeFlat.Diagonal.TickTotalBudget
+import ThreeFlat.Diagonal.PhysicalTerminalMass
+import ThreeFlat.RAM.TickTerminalRoot
+import ThreeFlat.Diagonal.PhysicalVisitRates
+import ThreeFlat.Diagonal.TraceSeedResources
 
 namespace OAI
 /-! # Selected work, clock and leaf tariffs of the physical H forest -/

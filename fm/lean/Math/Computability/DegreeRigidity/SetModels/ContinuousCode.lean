@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformPrograms
-import computability.degree_rigidity.representation.GenericTopology
+import Computability.DegreeRigidity.Effective.UniformPrograms
+import Computability.DegreeRigidity.Representation.GenericTopology
 
 namespace OAI
 

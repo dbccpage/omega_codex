@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ConeHeightMultiplier
-import group_theory.polycyclic_recognition.geometry.CartanRayFactorContraction
+import GroupTheory.PolycyclicRecognition.Geometry.ConeHeightMultiplier
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayFactorContraction
 
 namespace OAI
 

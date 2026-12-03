@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.VolumeBracketActionOrbit
+import NumberTheory.ArithmeticGroups.Lattices.VolumeBracketActionOrbit
 
 /-! # Unit Conjugation Equiv -/
 

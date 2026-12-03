@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Analysis.Complex.Circle
 import Mathlib.GroupTheory.QuotientGroup.Defs
-import combinatorics.progressions.polynomial.CRTPolynomialChargeBound
-import combinatorics.progressions.polynomial.PolynomialCoefficientNormalization
-import combinatorics.progressions.polynomial.PolynomialTranslationActionCompatibility
-import combinatorics.progressions.polynomial.RealPolynomialMassBox
+import Combinatorics.Progressions.Polynomial.CRTPolynomialChargeBound
+import Combinatorics.Progressions.Polynomial.PolynomialCoefficientNormalization
+import Combinatorics.Progressions.Polynomial.PolynomialTranslationActionCompatibility
+import Combinatorics.Progressions.Polynomial.RealPolynomialMassBox
 
 namespace OAI
 

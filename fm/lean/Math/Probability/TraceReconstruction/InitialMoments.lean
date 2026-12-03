@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.Patterns
+import Probability.TraceReconstruction.Patterns
 
 namespace OAI
 

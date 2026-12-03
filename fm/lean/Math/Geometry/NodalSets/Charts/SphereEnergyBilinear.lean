@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereEnergyForm
+import Geometry.NodalSets.Charts.SphereEnergyForm
 
 namespace OAI
 

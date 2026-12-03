@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ComplexUniversal
-import algebraic_geometry.abelian_moduli.reference_family.reference.Points
-import representation_theory.theta.geometric.PolarizedCanonicalForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ComplexUniversal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Points
+import RepresentationTheory.Theta.Geometric.PolarizedCanonicalForm
 
 /-! # Test Fiber Iso -/
 

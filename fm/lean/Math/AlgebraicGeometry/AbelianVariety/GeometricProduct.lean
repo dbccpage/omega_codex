@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_variety.InvariantWedge
-import algebraic_geometry.abelian_variety.HodgeCharacters
-import algebraic_topology.kunneth.ClosedManifoldWedge
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicGeometry.AbelianVariety.InvariantWedge
+import AlgebraicGeometry.AbelianVariety.HodgeCharacters
+import AlgebraicTopology.Kunneth.ClosedManifoldWedge
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Geometric Product -/
 

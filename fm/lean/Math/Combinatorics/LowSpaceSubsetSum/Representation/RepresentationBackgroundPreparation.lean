@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.CanonicalBackground
-import combinatorics.low_space_subset_sum.storage.StoredBackgroundBlocks
-import combinatorics.low_space_subset_sum.representation.RepresentationAllocationExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.CanonicalBackground
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredBackgroundBlocks
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationAllocationExecution
 
 namespace OAI
 

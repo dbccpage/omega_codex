@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AllocatedChildCapacity
-import number_theory.dirichlet_l.energy.InputParentCapacity
-import number_theory.dirichlet_l.moments.FirstSecondCapacityDefect
+import NumberTheory.DirichletL.Moments.AllocatedChildCapacity
+import NumberTheory.DirichletL.Energy.InputParentCapacity
+import NumberTheory.DirichletL.Moments.FirstSecondCapacityDefect
 
 namespace OAI
 

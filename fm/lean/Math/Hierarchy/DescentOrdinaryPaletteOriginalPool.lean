@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPalettePosted
-import hierarchy.DescentOperandLaneRead
-import hierarchy.DescentPaddedRasterValue
+import Hierarchy.DescentOrdinaryPalettePosted
+import Hierarchy.DescentOperandLaneRead
+import Hierarchy.DescentPaddedRasterValue
 
 namespace OAI
 /-! The physical candidate pool commutes with the old group shuffle and rectangular host padding. -/

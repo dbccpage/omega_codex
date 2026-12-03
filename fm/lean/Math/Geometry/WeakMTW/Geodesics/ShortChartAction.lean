@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.CostEndpointAction
-import geometry.weak_mtw.geodesics.ShortFlowCoordinates
+import Geometry.WeakMTW.Coordinates.CostEndpointAction
+import Geometry.WeakMTW.Geodesics.ShortFlowCoordinates
 
 namespace OAI
 

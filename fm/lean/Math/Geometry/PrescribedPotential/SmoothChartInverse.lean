@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.ChartParametrix
-import geometry.prescribed_potential.LocalRegularity
-import geometry.prescribed_potential.SmoothDistributions
+import Geometry.PrescribedPotential.ChartParametrix
+import Geometry.PrescribedPotential.LocalRegularity
+import Geometry.PrescribedPotential.SmoothDistributions
 
 namespace OAI
 

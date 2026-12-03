@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientVectorCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientVectorCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientPadic
 
 /-! # Affine Coordinate Compatibility -/
 

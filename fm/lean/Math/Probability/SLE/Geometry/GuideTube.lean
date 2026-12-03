@@ -1,5 +1,5 @@
-import probability.sle.geometry.GuideSplice
-import probability.sle.gauge.ConformalCompactSausage
+import Probability.SLE.Geometry.GuideSplice
+import Probability.SLE.Gauge.ConformalCompactSausage
 
 namespace OAI
 

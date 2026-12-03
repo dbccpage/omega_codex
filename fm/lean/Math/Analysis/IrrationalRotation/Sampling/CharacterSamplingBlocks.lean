@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.CharacterSamplingTrial
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Sampling.CharacterSamplingTrial
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
 
 namespace OAI
 

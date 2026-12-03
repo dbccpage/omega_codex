@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Determinant
+import Analysis.MatrixScaling.Determinant
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Topology.Instances.Matrix
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.CosetCardinality
-import algorithms.subexponential_sat.SubexpDirectSums
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.CosetCardinality
+import Algorithms.SubexponentialSAT.SubexpDirectSums
 
 namespace OAI.Algorithms
 

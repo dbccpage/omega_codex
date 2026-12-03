@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ProjectiveWeightContinuity
+import Analysis.AffineBernstein.ProjectiveWeightContinuity
 
 namespace OAI
 

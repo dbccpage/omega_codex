@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.ParameterPeakMaximizer
-import analysis.symmetric_domains.SemialgebraicBoundaryFiniteNash
-import analysis.symmetric_domains.CriticalAffineBundleNeighborhood
-import analysis.symmetric_domains.RealCriticalMatrix
+import Analysis.SymmetricDomains.ParameterPeakMaximizer
+import Analysis.SymmetricDomains.SemialgebraicBoundaryFiniteNash
+import Analysis.SymmetricDomains.CriticalAffineBundleNeighborhood
+import Analysis.SymmetricDomains.RealCriticalMatrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRegisterSetup
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.CompressorRecordRegisterSetup
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # Chronological trace of the native register setup

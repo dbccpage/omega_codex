@@ -1,8 +1,8 @@
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
-import algebraic_geometry.complex_points.analytic.AffineOpenTransitions
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
-import algebraic_geometry.foundations.scheme.StandardSmoothDimension
-import algebraic_geometry.betti.SmoothDimension
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenTransitions
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
+import AlgebraicGeometry.Foundations.Scheme.StandardSmoothDimension
+import AlgebraicGeometry.Betti.SmoothDimension
 
 /-! # Intrinsic Smooth Scheme Manifold -/
 

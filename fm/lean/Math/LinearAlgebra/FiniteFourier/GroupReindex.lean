@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.FeedbackBorderReindex
-import linear_algebra.finite_fourier.Transform
+import LinearAlgebra.FiniteFourier.FeedbackBorderReindex
+import LinearAlgebra.FiniteFourier.Transform
 import Mathlib.Algebra.Group.Shrink
 
 /-! # Transport of a finite Fourier problem along a group isomorphism -/

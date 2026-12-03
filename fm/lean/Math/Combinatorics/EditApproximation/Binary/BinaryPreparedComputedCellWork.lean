@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedComputedCell
-import combinatorics.edit_approximation.binary.BinaryPreparedCellGroupWork
-import combinatorics.edit_approximation.binary.BinaryGroupSetupWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedComputedCell
+import Combinatorics.EditApproximation.Binary.BinaryPreparedCellGroupWork
+import Combinatorics.EditApproximation.Binary.BinaryGroupSetupWork
 
 namespace OAI
 

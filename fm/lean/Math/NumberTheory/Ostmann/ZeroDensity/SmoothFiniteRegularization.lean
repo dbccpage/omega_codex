@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothContourRegularPart
+import NumberTheory.Ostmann.ZeroDensity.SmoothContourRegularPart
 
 namespace OAI
 

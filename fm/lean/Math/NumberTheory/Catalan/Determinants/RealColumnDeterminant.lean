@@ -5,8 +5,8 @@ import Mathlib.LinearAlgebra.Vandermonde
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import number_theory.catalan.estimates.TwoAdicQuadratic
-import number_theory.catalan.polynomial.CentralCoefficients
+import NumberTheory.Catalan.Estimates.TwoAdicQuadratic
+import NumberTheory.Catalan.Polynomial.CentralCoefficients
 
 namespace OAI
 

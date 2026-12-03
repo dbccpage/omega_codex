@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ZeroForms
-import number_theory.padic_hodge.geometric_comparison.forms.CoordinateLinearity
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ZeroForms
+import NumberTheory.PadicHodge.GeometricComparison.Forms.CoordinateLinearity
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Etale.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Tower

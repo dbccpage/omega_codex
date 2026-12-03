@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TripleEulerProduct
-import number_theory.totient_asymptotic.TripleSieveError
+import NumberTheory.TotientAsymptotic.TripleEulerProduct
+import NumberTheory.TotientAsymptotic.TripleSieveError
 
 namespace OAI
 

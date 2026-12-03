@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FixedColumnWords
-import number_theory.two_point.bounds.PrimeReciprocalLaw
+import NumberTheory.TwoPoint.Bounds.FixedColumnWords
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalLaw
 
 namespace OAI
 

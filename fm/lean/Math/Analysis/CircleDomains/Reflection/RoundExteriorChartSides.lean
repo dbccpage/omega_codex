@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.RoundExteriorBoundaryInjectivity
+import Analysis.CircleDomains.Reflection.RoundExteriorBoundaryInjectivity
 
 namespace OAI
 

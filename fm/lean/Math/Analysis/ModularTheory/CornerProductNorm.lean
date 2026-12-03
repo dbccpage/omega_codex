@@ -1,6 +1,6 @@
-import analysis.modular_theory.CornerGNSActions
-import analysis.modular_theory.TracialCompression
-import analysis.operator_algebra.GNSProductNorm
+import Analysis.ModularTheory.CornerGNSActions
+import Analysis.ModularTheory.TracialCompression
+import Analysis.OperatorAlgebra.GNSProductNorm
 
 namespace OAI
 

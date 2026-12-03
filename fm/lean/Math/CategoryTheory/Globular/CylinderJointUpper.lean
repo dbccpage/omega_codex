@@ -1,4 +1,4 @@
-import category_theory.globular.FrameJoint
+import CategoryTheory.Globular.FrameJoint
 
 namespace OAI
 

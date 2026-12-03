@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.NativeSquarePathRecovery
-import combinatorics.progressions.estimates.RecoveryPrecision
-import combinatorics.progressions.geometry.NativeTopQuotientMetric
-import combinatorics.progressions.sampling.AnchoredObservationPartition
+import Combinatorics.Progressions.Dynamics.NativeSquarePathRecovery
+import Combinatorics.Progressions.Estimates.RecoveryPrecision
+import Combinatorics.Progressions.Geometry.NativeTopQuotientMetric
+import Combinatorics.Progressions.Sampling.AnchoredObservationPartition
 
 namespace OAI
 

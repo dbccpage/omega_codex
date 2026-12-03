@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.OriginalBochner
-import geometry.weak_hessian.heat_flow.SobolevHeatPairing
+import Geometry.WeakHessian.Sobolev.OriginalBochner
+import Geometry.WeakHessian.HeatFlow.SobolevHeatPairing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.mass.CanonicalMassAllVisits
+import Probability.SLE.Mass.CanonicalMassAllVisits
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

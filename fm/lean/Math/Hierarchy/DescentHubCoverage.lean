@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCoarseGroups
-import hierarchy.DescentFineTerminals
+import Hierarchy.DescentResetCoarseGroups
+import Hierarchy.DescentFineTerminals
 
 namespace OAI
 /-! # Every common hub is populated in every surviving block -/

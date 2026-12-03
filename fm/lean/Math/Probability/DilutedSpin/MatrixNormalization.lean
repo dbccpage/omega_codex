@@ -1,5 +1,5 @@
-import probability.diluted_spin.MatrixHistory
-import probability.diluted_spin.TreeMarkLaw
+import Probability.DilutedSpin.MatrixHistory
+import Probability.DilutedSpin.TreeMarkLaw
 
 namespace OAI
 

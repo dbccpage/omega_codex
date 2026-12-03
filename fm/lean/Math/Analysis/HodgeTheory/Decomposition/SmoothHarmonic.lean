@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.WeakGlobalSmooth
-import analysis.hodge_theory.decomposition.SmoothWeakEquation
+import Analysis.HodgeTheory.Decomposition.WeakGlobalSmooth
+import Analysis.HodgeTheory.Decomposition.SmoothWeakEquation
 
 /-! # Smooth Harmonic -/
 

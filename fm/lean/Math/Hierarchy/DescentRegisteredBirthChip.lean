@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedBookedChip
-import hierarchy.DescentDatedIssuedPointerInputs
+import Hierarchy.DescentDatedBookedChip
+import Hierarchy.DescentDatedIssuedPointerInputs
 
 namespace OAI
 /-! The source chip used by the three newborn headers and the original paid depot word. -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ExactFunctorShort
-import number_theory.padic_hodge.integral_comparison.acyclic.ExactFunctorComplex
-import number_theory.padic_hodge.integral_comparison.cochain.HomologyTripleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ExactFunctorShort
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ExactFunctorComplex
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomologyTripleNaturality
 
 /-! # Exact Functor Positive -/
 

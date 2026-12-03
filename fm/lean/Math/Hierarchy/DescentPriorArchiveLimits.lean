@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedNativeStartup
-import hierarchy.DescentPriorResetArchive
-import hierarchy.DescentResetPriorRegisterRoom
-import hierarchy.DescentResetPublicCuts
-import hierarchy.DescentSeedTokenPrice
-import hierarchy.DescentSeedTokenStartup
+import Hierarchy.DescentSeedNativeStartup
+import Hierarchy.DescentPriorResetArchive
+import Hierarchy.DescentResetPriorRegisterRoom
+import Hierarchy.DescentResetPublicCuts
+import Hierarchy.DescentSeedTokenPrice
+import Hierarchy.DescentSeedTokenStartup
 
 namespace OAI
 /-! # The published predecessor checkpoints precede the next date -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraicTatePolynomialAction
-import number_theory.padic_hodge.integral_comparison.polynomial.DegreeGeometry
-import number_theory.padic_hodge.integral_comparison.finite_etale.KernelDegree
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraicTatePolynomialAction
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.DegreeGeometry
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.KernelDegree
 
 /-! # Tate Polynomial Determinant -/
 

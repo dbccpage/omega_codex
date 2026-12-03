@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSunflowerProgram
-import algorithms.subexponential_sat.subexp.UnaryCompare
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.ProgramFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSunflowerProgram
+import Algorithms.SubexponentialSAT.Subexp.UnaryCompare
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.ProgramFrames
 
 namespace OAI.Algorithms
 

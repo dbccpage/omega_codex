@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NonperiodicResidual
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneUnitImpulse
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarDerivativeBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NonperiodicResidual
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneUnitImpulse
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarDerivativeBounds
 
 namespace OAI
 

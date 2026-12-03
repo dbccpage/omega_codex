@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConeQuotientJacobian
-import group_theory.polycyclic_recognition.geometry.ExponentialHaarMultiplier
+import GroupTheory.PolycyclicRecognition.Algebra.ConeQuotientJacobian
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHaarMultiplier
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryAfterSigned
-import hierarchy.DescentDatedOrdinaryVenueModel
-import hierarchy.DescentDatedOrdinaryFinal
-import hierarchy.DescentDatedPrimitiveUpdate
+import Hierarchy.DescentOrdinaryAfterSigned
+import Hierarchy.DescentDatedOrdinaryVenueModel
+import Hierarchy.DescentDatedOrdinaryFinal
+import Hierarchy.DescentDatedPrimitiveUpdate
 
 namespace OAI
 /-! # Use the retained ordinary field and the same four-hop roster on both sides of the resolver -/

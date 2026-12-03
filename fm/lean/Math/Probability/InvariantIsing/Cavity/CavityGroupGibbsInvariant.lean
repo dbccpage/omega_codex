@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityGroupOverlapInvariant
-import probability.invariant_ising.cavity.CavityReplicaCovarianceLaw
-import probability.invariant_ising.cavity.CavityOriginalFactor
-import probability.invariant_ising.spectral.SpectralDiagonalPerturbation
+import Probability.InvariantIsing.Cavity.CavityGroupOverlapInvariant
+import Probability.InvariantIsing.Cavity.CavityReplicaCovarianceLaw
+import Probability.InvariantIsing.Cavity.CavityOriginalFactor
+import Probability.InvariantIsing.Spectral.SpectralDiagonalPerturbation
 
 namespace OAI
 

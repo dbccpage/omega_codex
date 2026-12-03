@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.ProductPrefixDomination
-import analysis.irrational_rotation.analysis.RealTriangularLaw
-import analysis.irrational_rotation.couplings.PrefixHybrid
+import Analysis.IrrationalRotation.Sampling.ProductPrefixDomination
+import Analysis.IrrationalRotation.Analysis.RealTriangularLaw
+import Analysis.IrrationalRotation.Couplings.PrefixHybrid
 
 namespace OAI
 

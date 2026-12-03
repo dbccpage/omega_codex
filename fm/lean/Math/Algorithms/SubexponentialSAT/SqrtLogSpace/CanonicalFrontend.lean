@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.CanonicalInput
-import algorithms.subexponential_sat.SubexpNormalizationCorrectness
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseCountProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CanonicalInput
+import Algorithms.SubexponentialSAT.SubexpNormalizationCorrectness
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseCountProgram
 
 /-! The actual canonical normalizer emits the ordered body consumed by the
 disjoint DFS. Both sides retain the declared ambient variable universe. -/

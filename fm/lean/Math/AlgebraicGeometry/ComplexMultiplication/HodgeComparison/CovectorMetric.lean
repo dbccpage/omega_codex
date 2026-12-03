@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.InverseMetric
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLp
-import algebraic_geometry.complex_multiplication.hodge_comparison.Metric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.InverseMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Metric
 
 /-! # Covector Metric -/
 

@@ -1,12 +1,12 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.RationalCurveFrames
-import geometry.split_tangent.BoxRelationLocus
-import geometry.split_tangent.DenseCompactLeaves
-import geometry.split_tangent.LeafRank
-import geometry.split_tangent.LeafPlaques
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.RationalCurveFrames
+import Geometry.SplitTangent.BoxRelationLocus
+import Geometry.SplitTangent.DenseCompactLeaves
+import Geometry.SplitTangent.LeafRank
+import Geometry.SplitTangent.LeafPlaques
 
 namespace OAI
 

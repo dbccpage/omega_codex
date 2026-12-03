@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.DimensionDropPartitionWeights
-import analysis.jiang_su.matrix_algebras.MatrixDiagonalComposition
-import analysis.jiang_su.dimension_drop.DimensionDropSquareHalfFlip
-import analysis.jiang_su.dimension_drop.SequentialCStarInductiveLimit
-import analysis.jiang_su.tensor_products.FaithfulTensorExtension
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.DimensionDropPartitionWeights
+import Analysis.JiangSu.MatrixAlgebras.MatrixDiagonalComposition
+import Analysis.JiangSu.DimensionDrop.DimensionDropSquareHalfFlip
+import Analysis.JiangSu.DimensionDrop.SequentialCStarInductiveLimit
+import Analysis.JiangSu.TensorProducts.FaithfulTensorExtension
 
 namespace OAI
 

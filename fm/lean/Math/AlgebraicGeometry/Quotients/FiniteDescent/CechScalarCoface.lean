@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.BaseScalar
-import algebraic_geometry.quotients.finite_descent.FormalProducts
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCech
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.FormalProducts
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCech
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Cech Scalar Coface -/

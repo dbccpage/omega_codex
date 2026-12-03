@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedScatterSingleRow
-import computability.border_vnp.CubeISAOwnedRowSetupSingle
+import Computability.BorderVNP.CubeISAOwnedScatterSingleRow
+import Computability.BorderVNP.CubeISAOwnedRowSetupSingle
 
 /-! # Transfer of the outer pair-loop state across an addressed scatter stage -/
 

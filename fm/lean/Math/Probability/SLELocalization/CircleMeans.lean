@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle_localization.CommonClocks
+import Probability.SLELocalization.CommonClocks
 
 namespace OAI
 

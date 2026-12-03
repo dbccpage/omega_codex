@@ -1,4 +1,4 @@
-import dynamics.standard_map.FastBridge
+import Dynamics.StandardMap.FastBridge
 
 namespace OAI
 

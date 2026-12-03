@@ -1,5 +1,5 @@
-import three_flat.diagonal.InitialMetadataScan
-import three_flat.diagonal.ShrinkDescriptorReadback
+import ThreeFlat.Diagonal.InitialMetadataScan
+import ThreeFlat.Diagonal.ShrinkDescriptorReadback
 
 namespace OAI
 /-! # Indexed results of the three sequential metadata arrays -/

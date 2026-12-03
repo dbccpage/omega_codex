@@ -1,4 +1,4 @@
-import computability.random_mean.Complexity
+import Computability.RandomMean.Complexity
 
 namespace OAI
 

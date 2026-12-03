@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntermediateLattices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntermediateLattices
 
 /-! # Bounded Lattice Subgroups -/
 

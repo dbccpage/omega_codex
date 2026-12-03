@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PackedPrograms
-import computability.quantum_factoring.PhaseOracle
+import Computability.QuantumFactoring.PackedPrograms
+import Computability.QuantumFactoring.PhaseOracle
 
 namespace OAI
 

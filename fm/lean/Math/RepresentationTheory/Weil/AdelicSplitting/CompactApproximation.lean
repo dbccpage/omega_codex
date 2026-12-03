@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.FourierCompactDomain
+import RepresentationTheory.Weil.AdelicSplitting.FourierCompactDomain
 
 /-! # Compact Approximation -/
 

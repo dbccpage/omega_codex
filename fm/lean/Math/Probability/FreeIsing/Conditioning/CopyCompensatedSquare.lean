@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.RowComparisonConstruction
-import probability.free_ising.brownian.SpatialPrimitive
-import probability.free_ising.stochastic.StoppedIntegralAssociativity
+import Probability.FreeIsing.Brownian.RowComparisonConstruction
+import Probability.FreeIsing.Brownian.SpatialPrimitive
+import Probability.FreeIsing.Stochastic.StoppedIntegralAssociativity
 
 namespace OAI
 

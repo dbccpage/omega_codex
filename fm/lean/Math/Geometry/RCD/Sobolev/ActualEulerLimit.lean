@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.EulerPairingLimit
-import geometry.rcd.sobolev.EuclideanEulerPairing
-import geometry.rcd.sobolev.CompactTestPairing
+import Geometry.RCD.Sobolev.EulerPairingLimit
+import Geometry.RCD.Sobolev.EuclideanEulerPairing
+import Geometry.RCD.Sobolev.CompactTestPairing
 
 namespace OAI
 

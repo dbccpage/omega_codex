@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.AbelianPeriodMap
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
-import geometry.complex_torus.riemann_projectivity.HolomorphicAlgebraizationGraph
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AbelianPeriodMap
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicAlgebraizationGraph
 
 /-! # Algebraic Period Map -/
 

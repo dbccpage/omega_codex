@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.RelativeFiberIsomorphismNeighborhood
-import algebraic_geometry.hilbert_scheme.presentations.OnOpenBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.RelativeFiberIsomorphismNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.OnOpenBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Relative Isomorphism Open -/

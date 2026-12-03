@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.Kernel
+import RepresentationTheory.Theta.Geometric.Kernel
 
 /-! # Hecke Pushforward -/
 

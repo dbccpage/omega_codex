@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.graphs.CanonicalPathGraph
+import Computability.MinUncut.Graphs.CanonicalPathGraph
 
 namespace OAI
 

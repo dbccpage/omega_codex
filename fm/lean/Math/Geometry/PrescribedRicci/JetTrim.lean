@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.ComplexJetProduct
-import geometry.prescribed_ricci.JetRemainder
+import Geometry.PrescribedRicci.ComplexJetProduct
+import Geometry.PrescribedRicci.JetRemainder
 
 namespace OAI
 

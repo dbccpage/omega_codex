@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ReflectiveColimitPreservation
+import AlgebraicGeometry.Comparison.Betti.ReflectiveColimitPreservation
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Colimits
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits

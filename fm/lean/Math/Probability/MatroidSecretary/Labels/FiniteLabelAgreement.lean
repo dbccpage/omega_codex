@@ -1,5 +1,5 @@
-import probability.matroid_secretary.labels.FiniteLabelTransport
-import probability.matroid_secretary.labels.RelabelingProphet
+import Probability.MatroidSecretary.Labels.FiniteLabelTransport
+import Probability.MatroidSecretary.Labels.RelabelingProphet
 
 namespace OAI
 

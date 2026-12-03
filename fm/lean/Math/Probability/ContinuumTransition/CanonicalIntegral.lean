@@ -1,4 +1,4 @@
-import probability.continuum_transition.CubeCoercivity
+import Probability.ContinuumTransition.CubeCoercivity
 
 namespace OAI
 

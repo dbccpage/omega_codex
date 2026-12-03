@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPressureTransport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPressureTransport
 
 namespace OAI
 

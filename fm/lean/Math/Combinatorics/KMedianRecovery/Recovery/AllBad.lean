@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Produce
-import combinatorics.k_median_recovery.geometry.RealCost
-import combinatorics.k_median_recovery.recovery.Cluster
+import Combinatorics.KMedianRecovery.Recovery.Produce
+import Combinatorics.KMedianRecovery.Geometry.RealCost
+import Combinatorics.KMedianRecovery.Recovery.Cluster
 
 namespace OAI
 

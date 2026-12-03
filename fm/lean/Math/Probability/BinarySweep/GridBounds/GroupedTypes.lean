@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.BlockTypes
+import Probability.BinarySweep.TensorBounds.BlockTypes
 
 namespace OAI
 

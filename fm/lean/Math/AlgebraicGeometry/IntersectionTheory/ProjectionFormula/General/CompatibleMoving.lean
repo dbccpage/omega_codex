@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.CompatibleSupports
-import algebraic_geometry.intersection_theory.projection_formula.component.Principal
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.CompatibleSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowMoving
 
 /-! # Compatible Moving -/
 

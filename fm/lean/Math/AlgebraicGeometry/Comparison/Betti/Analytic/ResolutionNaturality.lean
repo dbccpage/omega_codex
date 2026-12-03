@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.analytic.AugmentationInt
-import algebraic_geometry.comparison.betti.derived.ResolutionNaturality
-import algebraic_geometry.comparison.betti.derived.ConstantPullback
+import AlgebraicGeometry.Comparison.Betti.Analytic.AugmentationInt
+import AlgebraicGeometry.Comparison.Betti.Derived.ResolutionNaturality
+import AlgebraicGeometry.Comparison.Betti.Derived.ConstantPullback
 
 /-! # Resolution Naturality -/
 

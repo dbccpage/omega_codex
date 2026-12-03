@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedSupportedPhysicalSiteFactorization
+import Combinatorics.Progressions.Geometry.AllocatedSupportedPhysicalSiteFactorization
 
 namespace OAI
 

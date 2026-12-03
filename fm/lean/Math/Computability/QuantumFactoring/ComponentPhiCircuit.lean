@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.CanonicalResidueCircuit
-import computability.quantum_factoring.ClosedLevelCircuit
+import Computability.QuantumFactoring.CanonicalResidueCircuit
+import Computability.QuantumFactoring.ClosedLevelCircuit
 
 namespace OAI
 

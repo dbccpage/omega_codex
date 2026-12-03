@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHookPath
-import computability.vpvnp.PairRefreshTraversalQuiet
+import Computability.VPVNP.PairRefreshHookPath
+import Computability.VPVNP.PairRefreshTraversalQuiet
 
 /-!
 # Exact hook at a selected native refresh row

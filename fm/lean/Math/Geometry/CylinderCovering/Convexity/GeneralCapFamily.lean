@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.PairedFamilyDefinitions
-import geometry.cylinder_covering.convexity.GeneralCapCoverage
+import Geometry.CylinderCovering.Convexity.PairedFamilyDefinitions
+import Geometry.CylinderCovering.Convexity.GeneralCapCoverage
 
 namespace OAI
 

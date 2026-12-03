@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.SamplerProductCells
+import Combinatorics.LowSpaceSubsetSum.Storage.SamplerProductCells
 
 namespace OAI
 

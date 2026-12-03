@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.ResolutionExtSquare
+import Algebra.AuslanderReiten.Resolutions.ResolutionExtSquare
 
 namespace OAI
 

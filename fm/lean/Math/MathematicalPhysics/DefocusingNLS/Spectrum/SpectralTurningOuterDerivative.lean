@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningDerivativeSmall
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningFarGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningDerivativeSmall
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningFarGeometry
 
 namespace OAI
 

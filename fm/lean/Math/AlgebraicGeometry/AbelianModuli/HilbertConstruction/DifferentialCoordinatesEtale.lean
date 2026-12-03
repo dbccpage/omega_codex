@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EtaleCotangentCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EtaleCotangentCriterion
 import Mathlib.RingTheory.Kaehler.Polynomial
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.RingHom.Etale

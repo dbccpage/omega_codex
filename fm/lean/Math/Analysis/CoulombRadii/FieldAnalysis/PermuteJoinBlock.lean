@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.Pullback
-import analysis.coulomb_radii.field_analysis.JoinSpins
+import Analysis.CoulombRadii.FormDomain.Pullback
+import Analysis.CoulombRadii.FieldAnalysis.JoinSpins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.LocalSquareRoot
-import number_theory.quaternion.arithmetic.FiniteFieldQuadraticNorm
+import NumberTheory.Quaternion.Arithmetic.LocalSquareRoot
+import NumberTheory.Quaternion.Arithmetic.FiniteFieldQuadraticNorm
 
 /-! # Local Binary Norm -/
 

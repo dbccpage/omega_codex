@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalRefinementBase
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalWholeRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.PresheafEdgeHomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalRefinementBase
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalWholeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PresheafEdgeHomologyCoordinates
 
 /-! # Morphism Global Refinement -/
 

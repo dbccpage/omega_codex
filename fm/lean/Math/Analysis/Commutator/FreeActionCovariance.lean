@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeAction
-import analysis.commutator.FreeSymmetry15
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.FreeAction
+import Analysis.Commutator.FreeSymmetry15
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

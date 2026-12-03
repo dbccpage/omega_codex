@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductScales
-import analysis.irrational_rotation.sampling.SamplingHorizon
-import analysis.irrational_rotation.analysis.LaurentNoncancellation
+import Analysis.IrrationalRotation.Model.ProductScales
+import Analysis.IrrationalRotation.Sampling.SamplingHorizon
+import Analysis.IrrationalRotation.Analysis.LaurentNoncancellation
 
 namespace OAI
 

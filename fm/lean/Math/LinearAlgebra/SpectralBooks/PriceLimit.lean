@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TangentApproximation
-import linear_algebra.spectral_books.Spectrum
+import LinearAlgebra.SpectralBooks.TangentApproximation
+import LinearAlgebra.SpectralBooks.Spectrum
 
 /-!
 # Joint limits of placement prices in a pointed rescaling

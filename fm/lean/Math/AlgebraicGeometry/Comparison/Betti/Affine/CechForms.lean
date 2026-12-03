@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.smooth.AffineAcyclicity
-import algebraic_geometry.sheaf_cohomology.cech.Comparison
+import AlgebraicGeometry.Comparison.Betti.Smooth.AffineAcyclicity
+import AlgebraicGeometry.SheafCohomology.Cech.Comparison
 
 /-! # Cech Forms -/
 

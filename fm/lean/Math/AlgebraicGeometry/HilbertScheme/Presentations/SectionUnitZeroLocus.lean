@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.UnitLocus
-import algebraic_geometry.hilbert_scheme.presentations.SectionZeroLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.UnitLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.SectionZeroLocus
 
 /-! # Section Unit Zero Locus -/
 

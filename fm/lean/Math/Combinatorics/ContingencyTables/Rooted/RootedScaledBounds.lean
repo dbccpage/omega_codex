@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedScaledIdentification
-import combinatorics.contingency_tables.rooted.ForestScaledBounds
+import Combinatorics.ContingencyTables.Rooted.RootedScaledIdentification
+import Combinatorics.ContingencyTables.Rooted.ForestScaledBounds
 
 namespace OAI
 

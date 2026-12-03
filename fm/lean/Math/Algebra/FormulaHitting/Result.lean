@@ -1,6 +1,6 @@
-import algebra.formula_hitting.Hitting
-import algebra.formula_hitting.FormulaBridge
-import algebra.formula_hitting.GeneratorBridge
+import Algebra.FormulaHitting.Hitting
+import Algebra.FormulaHitting.FormulaBridge
+import Algebra.FormulaHitting.GeneratorBridge
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.BrutalRelative
-import algebraic_geometry.comparison.betti.godement.AdditiveImage
-import algebraic_geometry.comparison.betti.godement.Cech
-import algebraic_geometry.comparison.betti.cech.AcyclicShortExact
+import AlgebraicGeometry.Comparison.Betti.BrutalRelative
+import AlgebraicGeometry.Comparison.Betti.Godement.AdditiveImage
+import AlgebraicGeometry.Comparison.Betti.Godement.Cech
+import AlgebraicGeometry.Comparison.Betti.Cech.AcyclicShortExact
 
 /-! # Brutal Cech Acyclicity -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.MatrixSmallPacking
-import analysis.jiang_su.central_sequences.MatrixCompressionCentrality
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.MatrixSmallPacking
+import Analysis.JiangSu.CentralSequences.MatrixCompressionCentrality
 
 namespace OAI
 

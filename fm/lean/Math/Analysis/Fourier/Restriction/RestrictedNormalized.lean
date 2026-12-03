@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.RestrictedBand
-import analysis.fourier.restriction.DyadicAmplitude
-import analysis.fourier.restriction.BandPowers
+import Analysis.Fourier.Restriction.RestrictedBand
+import Analysis.Fourier.Restriction.DyadicAmplitude
+import Analysis.Fourier.Restriction.BandPowers
 
 open OAI.Analysis.Fourier.Wave
 

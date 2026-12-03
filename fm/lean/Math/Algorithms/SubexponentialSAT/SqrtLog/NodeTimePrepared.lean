@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeTimeQuery
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedReadyReferenceQuery
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopeQueryCaps
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimeQuery
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedReadyReferenceQuery
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopeQueryCaps
 
 namespace OAI.Algorithms
 

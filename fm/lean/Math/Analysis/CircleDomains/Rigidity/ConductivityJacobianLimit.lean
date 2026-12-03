@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ConductivityJacobianBoundary
-import analysis.circle_domains.sobolev.PrincipalCircleAreaLimit
+import Analysis.CircleDomains.Rigidity.ConductivityJacobianBoundary
+import Analysis.CircleDomains.Sobolev.PrincipalCircleAreaLimit
 
 namespace OAI
 

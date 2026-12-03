@@ -1,4 +1,4 @@
-import probability.free_ising.stochastic.SimpleIntegralIsometry
+import Probability.FreeIsing.Stochastic.SimpleIntegralIsometry
 
 namespace OAI
 

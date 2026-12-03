@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.EmbeddedDivisorDimension
-import algebraic_geometry.intersection_theory.projection_formula.PointPushforwardSupport
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterCycle
-import algebraic_geometry.intersection_theory.projection_formula.GlobalWeightSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EmbeddedDivisorDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PointPushforwardSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalWeightSupport
 
 /-! # Horizontal Fiber Dimension -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.ScheduledBanks
-import combinatorics.sharp_ramsey.trees.PivotCaps
+import Combinatorics.SharpRamsey.Selection.ScheduledBanks
+import Combinatorics.SharpRamsey.Trees.PivotCaps
 
 namespace OAI
 

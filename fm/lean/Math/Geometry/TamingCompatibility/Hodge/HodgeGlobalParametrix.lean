@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeGaussianSchur
-import geometry.taming_compatibility.hodge.HodgeManifoldKernelExtension
+import Geometry.TamingCompatibility.Hodge.HodgeGaussianSchur
+import Geometry.TamingCompatibility.Hodge.HodgeManifoldKernelExtension
 
 namespace OAI
 

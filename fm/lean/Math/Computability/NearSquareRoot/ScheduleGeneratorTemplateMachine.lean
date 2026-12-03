@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorFamily
-import computability.near_square_root.ScheduleGeneratorInputRun
+import Computability.NearSquareRoot.ScheduleGeneratorFamily
+import Computability.NearSquareRoot.ScheduleGeneratorInputRun
 
 /-! # Running searched templates from the scheduler's unary parameter tape -/
 

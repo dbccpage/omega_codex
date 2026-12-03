@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.PolicyPrefixLowpass
-import measure_theory.falconer.fourier.PolicyJetData
-import measure_theory.falconer.fourier.FourierBandBound
+import MeasureTheory.Falconer.Estimates.PolicyPrefixLowpass
+import MeasureTheory.Falconer.Fourier.PolicyJetData
+import MeasureTheory.Falconer.Fourier.FourierBandBound
 
 namespace OAI
 

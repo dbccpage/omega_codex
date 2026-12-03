@@ -1,4 +1,4 @@
-import geometry.rcd.transport.LocalFeatureSpace
+import Geometry.RCD.Transport.LocalFeatureSpace
 import Mathlib.Analysis.InnerProductSpace.Basic
 
 namespace OAI

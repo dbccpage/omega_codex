@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.ConfigurationDifferences
+import Geometry.PeriodicTiling.ConfigurationDifferences
 
 namespace OAI
 

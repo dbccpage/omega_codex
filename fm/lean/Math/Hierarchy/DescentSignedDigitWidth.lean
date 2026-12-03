@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedStageFormat
+import Hierarchy.DescentSignedStageFormat
 
 namespace OAI
 /-! # Width of each real selector read in an ordinary material row -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.ActionFromGenerator
-import algebraic_geometry.pel_moduli.integral_model.IsogenyFactorizationIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.ActionFromGenerator
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyFactorizationIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Torsion Division -/
 

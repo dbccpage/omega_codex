@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PowerGaugeGluing
+import RepresentationTheory.Theta.Geometric.PowerGaugeGluing
 
 /-! # Canonical Power Iso -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.Nonneg
-import analysis.coulomb_ionization.thomas_fermi.TfPotential
+import Analysis.CoulombIonization.FieldAnalysis.Nonneg
+import Analysis.CoulombIonization.ThomasFermi.TfPotential
 
 namespace OAI
 

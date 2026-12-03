@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedTapeWindow
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedTapeWindow
 
 /-! # Correctness of a bounded tape-window computation
 

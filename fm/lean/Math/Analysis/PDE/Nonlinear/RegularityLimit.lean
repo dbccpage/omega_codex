@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.CompactLimit
-import analysis.pde.schauder.calculus.schauder.UniformEstimate
+import Analysis.PDE.Schauder.Calculus.Schauder.CompactLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformEstimate
 
 /-! Uniform frozen-coefficient estimates give actual C² regularity of a pointwise limit. -/
 

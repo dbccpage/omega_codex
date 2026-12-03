@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.MachineWiringEmission
-import computability.quantum_factoring.CompletionEmission
+import Computability.QuantumFactoring.MachineWiringEmission
+import Computability.QuantumFactoring.CompletionEmission
 
 namespace OAI
 

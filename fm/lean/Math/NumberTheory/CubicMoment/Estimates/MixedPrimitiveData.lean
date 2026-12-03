@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MixedPrimitiveReduction
-import number_theory.cubic_moment.estimates.PublishedPrimitiveHecke
+import NumberTheory.CubicMoment.Estimates.MixedPrimitiveReduction
+import NumberTheory.CubicMoment.Estimates.PublishedPrimitiveHecke
 
 namespace OAI
 

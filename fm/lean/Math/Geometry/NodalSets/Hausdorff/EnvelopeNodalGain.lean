@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.CorrugationOldData
-import geometry.nodal_sets.elliptic.PlacedEnvelopeDomains
-import geometry.nodal_sets.elliptic.SphericalSeed
-import geometry.nodal_sets.hausdorff.PlacedNodalCertificate
+import Geometry.NodalSets.Elliptic.CorrugationOldData
+import Geometry.NodalSets.Elliptic.PlacedEnvelopeDomains
+import Geometry.NodalSets.Elliptic.SphericalSeed
+import Geometry.NodalSets.Hausdorff.PlacedNodalCertificate
 
 namespace OAI
 

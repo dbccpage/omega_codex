@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireNativeReportStock
-import hierarchy.TaggedWireFundedExecution
-import hierarchy.ProbeFixedWirePaidChronology
+import Hierarchy.TaggedWireNativeReportStock
+import Hierarchy.TaggedWireFundedExecution
+import Hierarchy.ProbeFixedWirePaidChronology
 
 namespace OAI
 /-! # The exact row ordering and widths at the terminal state of a signed path -/

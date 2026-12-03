@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.Supported
-import group_theory.simple_amenable.central_covers.BooleanCoordinateGeneration
-import group_theory.simple_amenable.configurations.PointwisePolygonTables
+import GroupTheory.SimpleAmenable.PolygonGeometry.Supported
+import GroupTheory.SimpleAmenable.CentralCovers.BooleanCoordinateGeneration
+import GroupTheory.SimpleAmenable.Configurations.PointwisePolygonTables
 
 namespace OAI
 

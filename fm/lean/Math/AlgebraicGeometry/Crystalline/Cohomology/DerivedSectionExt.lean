@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.GlobalCech
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.DerivedSections
+import AlgebraicGeometry.Crystalline.Cohomology.GlobalCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.DerivedSections
 
 /-! # Derived Section Ext -/
 

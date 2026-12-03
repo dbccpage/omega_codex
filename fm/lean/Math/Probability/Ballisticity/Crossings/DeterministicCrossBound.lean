@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.BoundaryCrossBound
-import probability.ballisticity.estimates.TripleTestPerturbation
+import Probability.Ballisticity.Crossings.BoundaryCrossBound
+import Probability.Ballisticity.Estimates.TripleTestPerturbation
 
 namespace OAI
 

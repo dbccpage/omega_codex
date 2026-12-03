@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatLocalEnergy
+import Geometry.RCD.Heat.HeatLocalEnergy
 
 namespace OAI
 

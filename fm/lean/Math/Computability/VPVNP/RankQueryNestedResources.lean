@@ -1,10 +1,10 @@
-import computability.vpvnp.RankQueryConcreteResources
-import computability.vpvnp.RankCoordinateSelectedMinor
-import computability.vpvnp.RankCoordinatePairReader
-import computability.vpvnp.RankCoordinateDynamic
-import computability.vpvnp.RankCoordinateLabelWord
-import computability.vpvnp.RankCoordinateRootInit
-import computability.vpvnp.RankCoordinateReaderSpace
+import Computability.VPVNP.RankQueryConcreteResources
+import Computability.VPVNP.RankCoordinateSelectedMinor
+import Computability.VPVNP.RankCoordinatePairReader
+import Computability.VPVNP.RankCoordinateDynamic
+import Computability.VPVNP.RankCoordinateLabelWord
+import Computability.VPVNP.RankCoordinateRootInit
+import Computability.VPVNP.RankCoordinateReaderSpace
 
 /-!
 # Bounds for the installed coordinate readers of Appendix D.2

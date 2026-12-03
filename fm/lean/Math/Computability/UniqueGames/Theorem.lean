@@ -1,5 +1,5 @@
-import computability.unique_games.decoding.MatrixGapFromInverseLemmas
-import computability.unique_games.reduction.FromMatrixGap
+import Computability.UniqueGames.Decoding.MatrixGapFromInverseLemmas
+import Computability.UniqueGames.Reduction.FromMatrixGap
 
 namespace OAI
 

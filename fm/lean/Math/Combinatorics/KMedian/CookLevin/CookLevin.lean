@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TableauEndpoints
-import combinatorics.k_median.hardness.Classes
+import Combinatorics.KMedian.CookLevin.TableauEndpoints
+import Combinatorics.KMedian.Hardness.Classes
 
 namespace OAI
 

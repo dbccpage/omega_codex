@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexOrdinalPhase
+import Computability.VPVNP.PairVertexOrdinalPhase
 
 /-! # Occurrence-specific bounds on the physical ordinal report sequence -/
 

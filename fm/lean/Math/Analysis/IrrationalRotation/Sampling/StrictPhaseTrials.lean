@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.StrictPhase
-import analysis.irrational_rotation.sampling.StrictPhaseStability
-import analysis.irrational_rotation.sampling.LargePhaseAssembly
+import Analysis.IrrationalRotation.Model.StrictPhase
+import Analysis.IrrationalRotation.Sampling.StrictPhaseStability
+import Analysis.IrrationalRotation.Sampling.LargePhaseAssembly
 
 namespace OAI
 

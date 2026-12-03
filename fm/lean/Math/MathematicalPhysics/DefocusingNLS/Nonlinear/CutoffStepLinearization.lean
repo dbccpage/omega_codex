@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffNonlinearStep
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileEndpoint
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffNonlinearStep
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileEndpoint
 
 namespace OAI
 

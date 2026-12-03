@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Contraction
-import computability.multitape_weak_eth.FoldedNetwork
+import Computability.MultitapeWeakETH.Contraction
+import Computability.MultitapeWeakETH.FoldedNetwork
 
 /-! # Contraction of the independently weighted copies on one set of sites -/
 

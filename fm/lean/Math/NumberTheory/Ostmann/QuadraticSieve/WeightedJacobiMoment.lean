@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
-import number_theory.ostmann.characters.SquareProductMoment
+import NumberTheory.Ostmann.Characters.SquareProductMoment
 
 namespace OAI
 

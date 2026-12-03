@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.tail.ParallelFreshPre
+import Probability.ThorpRouting.Tail.ParallelFreshPre
 
 namespace OAI
 

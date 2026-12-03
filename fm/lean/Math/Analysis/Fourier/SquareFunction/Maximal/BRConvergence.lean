@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.maximal.BR
-import analysis.fourier.radial.BRConjecture
+import Analysis.Fourier.SquareFunction.Maximal.BR
+import Analysis.Fourier.Radial.BRConjecture
 
 open OAI.Analysis.Fourier.Wave
 

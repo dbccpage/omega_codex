@@ -1,9 +1,9 @@
-import three_flat.diagonal.TickAgeTrace
-import three_flat.ram.TickRejectedRun
-import three_flat.diagonal.TickMountedBudget
-import three_flat.diagonal.TraceStartupAtScale
-import three_flat.ram.SharedTickPrelude
-import three_flat.ram.TickHeaderShift
+import ThreeFlat.Diagonal.TickAgeTrace
+import ThreeFlat.RAM.TickRejectedRun
+import ThreeFlat.Diagonal.TickMountedBudget
+import ThreeFlat.Diagonal.TraceStartupAtScale
+import ThreeFlat.RAM.SharedTickPrelude
+import ThreeFlat.RAM.TickHeaderShift
 
 namespace OAI
 /-! # Tensor of the installed, fixed-size native tick at a dyadic age -/

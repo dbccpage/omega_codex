@@ -1,4 +1,4 @@
-import analysis.pde.concentration.packet.Hessian
+import Analysis.PDE.Concentration.Packet.Hessian
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

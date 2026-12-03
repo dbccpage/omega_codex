@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.MinimizerLevelSliceIsoperimetric
+import Geometry.CubicTorus.Estimates.MinimizerLevelSliceIsoperimetric
 
 namespace OAI
 

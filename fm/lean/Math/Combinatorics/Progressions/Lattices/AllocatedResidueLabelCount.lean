@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Dimension.Constructions
-import combinatorics.progressions.fourier.LatticeCoordinateResidueFourier
+import Combinatorics.Progressions.Fourier.LatticeCoordinateResidueFourier
 
 namespace OAI
 

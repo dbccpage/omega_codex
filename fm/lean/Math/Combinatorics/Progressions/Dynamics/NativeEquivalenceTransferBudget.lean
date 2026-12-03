@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeGlobalErrorSplitting
+import Combinatorics.Progressions.Estimates.NativeGlobalErrorSplitting
 
 namespace OAI
 

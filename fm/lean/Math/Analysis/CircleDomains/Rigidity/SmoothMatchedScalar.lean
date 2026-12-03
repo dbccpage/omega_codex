@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothPullbackFiniteEnergy
-import analysis.circle_domains.topology.ProjectedPlaneFunction
-import analysis.circle_domains.selection.PointDustContourSelection
+import Analysis.CircleDomains.Sobolev.SmoothPullbackFiniteEnergy
+import Analysis.CircleDomains.Topology.ProjectedPlaneFunction
+import Analysis.CircleDomains.Selection.PointDustContourSelection
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

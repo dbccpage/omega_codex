@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombTestCharge
-import analysis.coulomb_ionization.thomas_fermi.CompactDirichletBound
-import analysis.coulomb_ionization.localization.LipschitzMollifier
+import Analysis.CoulombIonization.Variational.CoulombTestCharge
+import Analysis.CoulombIonization.ThomasFermi.CompactDirichletBound
+import Analysis.CoulombIonization.Localization.LipschitzMollifier
 
 namespace OAI
 

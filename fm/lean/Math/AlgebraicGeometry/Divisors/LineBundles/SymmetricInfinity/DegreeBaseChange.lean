@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierDegreeBaseChange
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.IdealRestriction
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Integral
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierDegreeBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.IdealRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Integral
 
 /-! # Degree Base Change -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryRouteRows
-import computability.border_vnp.CoverDeckLookupFrame
-import computability.border_vnp.CoverDeckFrameOperations
+import Computability.BorderVNP.PackedHistoryRouteRows
+import Computability.BorderVNP.CoverDeckLookupFrame
+import Computability.BorderVNP.CoverDeckFrameOperations
 
 /-! # Translating a fixed finite geodesic catalog on public deck coordinates -/
 

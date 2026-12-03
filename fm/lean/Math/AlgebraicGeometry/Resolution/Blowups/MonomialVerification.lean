@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.MonomialTree
-import algebraic_geometry.resolution.blowups.SubsetMonomialTransform
-import algebraic_geometry.resolution.blowups.smooth.SubsetCoordinateBlowup
-import algebraic_geometry.resolution.blowups.smooth.SubsetCenter
-import algebraic_geometry.resolution.blowups.DifferentialOrderLocus
-import algebraic_geometry.resolution.blowups.etale.ClosedOrder
+import AlgebraicGeometry.Resolution.Blowups.MonomialTree
+import AlgebraicGeometry.Resolution.Blowups.SubsetMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SubsetCoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SubsetCenter
+import AlgebraicGeometry.Resolution.Blowups.DifferentialOrderLocus
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedOrder
 
 /-! # Monomial Verification -/
 

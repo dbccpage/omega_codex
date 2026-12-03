@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomTotalTransport
-import number_theory.padic_hodge.integral_comparison.trace.DualityHomology
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomTotalTransport
+import NumberTheory.PadicHodge.IntegralComparison.Trace.DualityHomology
 
 /-! # Serre Total -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
 
 /-! # Integral PEL -/
 

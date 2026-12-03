@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Analysis.Complex.Exponential
-import computability.unique_games.inverse.RowErasureLemmas
+import Computability.UniqueGames.Inverse.RowErasureLemmas
 
 namespace OAI
 

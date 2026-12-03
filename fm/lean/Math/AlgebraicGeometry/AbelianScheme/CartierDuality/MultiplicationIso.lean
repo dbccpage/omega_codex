@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardRankIso
-import algebraic_geometry.abelian_scheme.cartier_duality.IsogenyTorsionRank
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardRankIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IsogenyTorsionRank
 
 /-! # Multiplication Iso -/
 

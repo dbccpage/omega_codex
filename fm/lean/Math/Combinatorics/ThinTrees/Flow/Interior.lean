@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Grid
-import combinatorics.thin_trees.flow.FractionalPackingMargin
+import Combinatorics.ThinTrees.Continuation.Grid
+import Combinatorics.ThinTrees.Flow.FractionalPackingMargin
 
 namespace OAI
 

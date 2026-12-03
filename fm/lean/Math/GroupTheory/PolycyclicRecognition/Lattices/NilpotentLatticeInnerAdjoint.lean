@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeInnerAction
-import group_theory.polycyclic_recognition.geometry.PolynomialInnerAdjoint
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeInnerAction
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialInnerAdjoint
 
 namespace OAI
 

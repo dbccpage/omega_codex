@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.RelationComponents
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoefficientBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.RelationComponents
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoefficientBaseChange
 
 /-! # Relation Presentation -/
 

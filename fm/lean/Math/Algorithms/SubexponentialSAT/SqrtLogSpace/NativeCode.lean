@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeaf
-import algorithms.subexponential_sat.sqrt_log_space.SparseCodeSearch
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeaf
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SparseCodeSearch
 
 /-! Fixed physical stages for the streamed local-code and graph-code searches.
 The retained search state is confined to the lower48 leaf stacks; selected

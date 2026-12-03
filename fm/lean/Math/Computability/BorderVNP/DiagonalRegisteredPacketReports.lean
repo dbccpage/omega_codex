@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRegisteredRoutedEnds
-import computability.border_vnp.DiagonalRoutedSourceReports
+import Computability.BorderVNP.DiagonalRegisteredRoutedEnds
+import Computability.BorderVNP.DiagonalRoutedSourceReports
 
 /-! # The original reported source at its registered owner type -/
 

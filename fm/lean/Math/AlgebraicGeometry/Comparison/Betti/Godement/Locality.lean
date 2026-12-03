@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.godement.Functor
-import algebraic_geometry.comparison.betti.FunctorialCokernel
+import AlgebraicGeometry.Comparison.Betti.Godement.Functor
+import AlgebraicGeometry.Comparison.Betti.FunctorialCokernel
 
 /-! # Locality -/
 

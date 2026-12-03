@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.Interaction
+import Probability.SKRatio.Calculus.Interaction
 
 namespace OAI
 

@@ -4,7 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
-import algebraic_geometry.stratification.AnalytificationIs
+import AlgebraicGeometry.Stratification.AnalytificationIs
 
 /-! # Source Open -/
 

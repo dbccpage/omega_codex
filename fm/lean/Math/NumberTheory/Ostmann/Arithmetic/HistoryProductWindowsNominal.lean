@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindows
-import number_theory.ostmann.construction.InitialCoordinatesTemplateLabels
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindows
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateLabels
 
 namespace OAI
 

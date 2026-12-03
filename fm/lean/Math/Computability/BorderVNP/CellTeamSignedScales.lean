@@ -1,7 +1,7 @@
-import computability.border_vnp.CellTeamOccurrenceClock
-import computability.border_vnp.CellTeamSupplementalClock
-import computability.border_vnp.RoutingISAEvalClock
-import computability.border_vnp.ResidueAdviceBudget
+import Computability.BorderVNP.CellTeamOccurrenceClock
+import Computability.BorderVNP.CellTeamSupplementalClock
+import Computability.BorderVNP.RoutingISAEvalClock
+import Computability.BorderVNP.ResidueAdviceBudget
 
 /-! # Absorbing true cell preparation and original unary occurrences into the team clock -/
 

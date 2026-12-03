@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalTaggedArchivePrefix
-import hierarchy.DescentRegisteredFinalEvent
-import hierarchy.DescentRegisterOriginalCourse
+import Hierarchy.DescentOriginalTaggedArchivePrefix
+import Hierarchy.DescentRegisteredFinalEvent
+import Hierarchy.DescentRegisterOriginalCourse
 
 namespace OAI
 /-! # The complete tagged archive on the true last instruction image -/

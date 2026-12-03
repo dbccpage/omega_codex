@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ObservationInformation
+import NumberTheory.DukePrimeDegree.Entropy.ObservationInformation
 
 namespace OAI
 

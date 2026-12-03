@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveComplementAggregateAmbientPower
+import NumberTheory.Ostmann.QuadraticSieveComplementAggregateAmbientPower
 
 namespace OAI
 

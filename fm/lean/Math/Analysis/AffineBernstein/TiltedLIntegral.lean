@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualSigmaInterpolation
-import analysis.affine_bernstein.TiltedTrace
+import Analysis.AffineBernstein.ActualSigmaInterpolation
+import Analysis.AffineBernstein.TiltedTrace
 
 namespace OAI
 

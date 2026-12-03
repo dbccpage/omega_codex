@@ -1,5 +1,5 @@
-import geometry.projection_volume.SimplexProjection
-import geometry.projection_volume.ProjectionCoefficients
+import Geometry.ProjectionVolume.SimplexProjection
+import Geometry.ProjectionVolume.ProjectionCoefficients
 
 namespace OAI
 

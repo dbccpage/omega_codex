@@ -1,4 +1,4 @@
-import analysis.free_group_factor.InfiniteGeneration
+import Analysis.FreeGroupFactor.InfiniteGeneration
 
 namespace OAI
 

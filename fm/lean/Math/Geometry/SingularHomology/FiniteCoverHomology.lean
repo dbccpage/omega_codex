@@ -1,10 +1,10 @@
-import dynamics.entropy_counterexample.CoordinateGoodCover
-import geometry.singular_homology.SingularSmallChains
-import geometry.singular_homology.SingularCoverChains
-import geometry.singular_homology.HomologyEmpty
-import geometry.singular_homology.FiniteGoodCoverHomology
-import dynamics.entropy_counterexample.SpectralRadius
-import dynamics.entropy_counterexample.FiniteSpectrumBound
+import Dynamics.EntropyCounterexample.CoordinateGoodCover
+import Geometry.SingularHomology.SingularSmallChains
+import Geometry.SingularHomology.SingularCoverChains
+import Geometry.SingularHomology.HomologyEmpty
+import Geometry.SingularHomology.FiniteGoodCoverHomology
+import Dynamics.EntropyCounterexample.SpectralRadius
+import Dynamics.EntropyCounterexample.FiniteSpectrumBound
 
 namespace OAI
 

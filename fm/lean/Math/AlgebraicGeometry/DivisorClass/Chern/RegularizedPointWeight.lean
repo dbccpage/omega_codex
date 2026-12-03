@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.RegularizedLogWeight
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogWeight
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Tactic

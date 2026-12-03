@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.CauchyProjection
-import analysis.crouzeix.CircleCoordinate
-import analysis.crouzeix.SeparateHolomorphic
+import Analysis.Crouzeix.CauchyProjection
+import Analysis.Crouzeix.CircleCoordinate
+import Analysis.Crouzeix.SeparateHolomorphic
 
 namespace OAI
 

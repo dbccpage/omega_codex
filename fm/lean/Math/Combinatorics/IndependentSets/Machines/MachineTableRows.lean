@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.GraphTables
-import combinatorics.independent_sets.machines.MachineCopy
-import combinatorics.independent_sets.machines.MachineAppend
+import Combinatorics.IndependentSets.PCP.GraphTables
+import Combinatorics.IndependentSets.Machines.MachineCopy
+import Combinatorics.IndependentSets.Machines.MachineAppend
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coding.FixedWindowCost
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coding.FixedWindowCost
 
 namespace OAI
 

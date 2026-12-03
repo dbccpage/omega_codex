@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.ReducedLocalCube
-import representation_theory.theta.geometric.TestDifferenceClasses
-import representation_theory.theta.geometric.picard.BaseTwists
+import AlgebraicGeometry.Picard.ThetaConstruction.ReducedLocalCube
+import RepresentationTheory.Theta.Geometric.TestDifferenceClasses
+import RepresentationTheory.Theta.Geometric.Picard.BaseTwists
 
 /-! # Reduced Local Difference Homogeneity -/
 

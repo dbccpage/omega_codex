@@ -1,6 +1,6 @@
-import analysis.pureness.completion.CompletedBlockSeries
-import analysis.pureness.completion.CompletedIncrementApproximation
-import analysis.pureness.divisibility.ExtendedRankBudget
+import Analysis.Pureness.Completion.CompletedBlockSeries
+import Analysis.Pureness.Completion.CompletedIncrementApproximation
+import Analysis.Pureness.Divisibility.ExtendedRankBudget
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

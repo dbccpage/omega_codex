@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientPoint
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientPoint
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointTransport
 
 /-! # Prescribed Z -/
 

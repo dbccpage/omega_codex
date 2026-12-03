@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.RelativeDualAbsoluteExtension
-import algebraic_geometry.complex_multiplication.RelativeNeighborhoodPullback
+import AlgebraicGeometry.ComplexMultiplication.RelativeDualAbsoluteExtension
+import AlgebraicGeometry.ComplexMultiplication.RelativeNeighborhoodPullback
 
 /-! # Relative Absolute Top Pullback -/
 

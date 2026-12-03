@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedTupleSideThreshold
+import Combinatorics.Progressions.Estimates.AllocatedTupleSideThreshold
 
 namespace OAI
 

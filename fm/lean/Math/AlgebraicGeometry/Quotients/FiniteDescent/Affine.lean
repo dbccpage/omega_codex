@@ -1,8 +1,8 @@
-import algebraic_geometry.quotients.finite_descent.AffineBasis
-import algebraic_geometry.quotients.finite_descent.AffineQuotientOf
-import algebraic_geometry.quotients.finite_descent.InvariantOpensEq
-import algebraic_geometry.quotients.finite_descent.InvariantAffineHas
-import algebraic_geometry.quotients.finite_descent.InvariantNeighborhood
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineBasis
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineQuotientOf
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantOpensEq
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantAffineHas
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantNeighborhood
 
 /-! # Affine -/
 

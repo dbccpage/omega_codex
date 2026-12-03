@@ -1,5 +1,5 @@
-import probability.sat_computability.HierarchyEncoding
-import probability.sat_computability.FiniteEnumeration
+import Probability.SATComputability.HierarchyEncoding
+import Probability.SATComputability.FiniteEnumeration
 
 namespace OAI
 

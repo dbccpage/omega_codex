@@ -1,4 +1,4 @@
-import analysis.quasitrace.Basic
+import Analysis.Quasitrace.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import Mathlib.Tactic.Linarith

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.Training
-import combinatorics.ramsey_five.probability.MeasurePublicTable
+import Combinatorics.RamseyFive.Decoding.Training
+import Combinatorics.RamseyFive.Probability.MeasurePublicTable
 
 namespace OAI
 

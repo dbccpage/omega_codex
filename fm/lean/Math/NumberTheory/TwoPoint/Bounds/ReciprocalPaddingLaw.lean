@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingDivisorEncoding
-import number_theory.two_point.bounds.BernoulliTail
+import NumberTheory.TwoPoint.Bounds.PaddingDivisorEncoding
+import NumberTheory.TwoPoint.Bounds.BernoulliTail
 
 namespace OAI
 

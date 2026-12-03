@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Bumps
-import analysis.fourier.restriction.FiniteMoments
+import Analysis.Fourier.Restriction.Bumps
+import Analysis.Fourier.Restriction.FiniteMoments
 
 open OAI.Analysis.Fourier.Wave
 

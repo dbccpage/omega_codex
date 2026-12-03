@@ -1,4 +1,4 @@
-import analysis.numerical_range.UnitaryRealization
+import Analysis.NumericalRange.UnitaryRealization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechLevelCohomology
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechLinearCoordinates
-import number_theory.padic_hodge.integral_comparison.lifted.HomologyTransport
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechLevelCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechLinearCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.HomologyTransport
 
 /-! # Witt Cech Linear Naturality -/
 

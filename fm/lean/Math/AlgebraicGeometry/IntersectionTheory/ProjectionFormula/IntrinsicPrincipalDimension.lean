@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.GeometricWeightedEuler
-import algebraic_geometry.intersection_theory.projection_formula.GeometricSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricWeightedEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricSupportLocalization
 
 /-! # Intrinsic Principal Dimension -/
 

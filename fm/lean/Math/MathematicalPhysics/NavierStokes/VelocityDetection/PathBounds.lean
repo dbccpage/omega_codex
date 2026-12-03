@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.CenterPaths
-import mathematical_physics.navier_stokes.velocity_detection.PulseBounds
+import MathematicalPhysics.NavierStokes.VelocityDetection.CenterPaths
+import MathematicalPhysics.NavierStokes.VelocityDetection.PulseBounds
 
 namespace OAI
 

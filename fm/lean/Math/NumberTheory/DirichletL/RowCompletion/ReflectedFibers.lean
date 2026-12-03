@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.ActiveReindexing
+import NumberTheory.DirichletL.GaussSum.ActiveReindexing
 
 namespace OAI
 

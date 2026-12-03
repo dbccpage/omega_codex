@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.local_algebra.KoszulDualInitial
-import number_theory.pi_exponent.local_algebra.KoszulDualStep
-import number_theory.pi_exponent.local_algebra.RegularSequenceQuotientTail
+import NumberTheory.PiExponent.LocalAlgebra.KoszulDualInitial
+import NumberTheory.PiExponent.LocalAlgebra.KoszulDualStep
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceQuotientTail
 
 namespace OAI
 

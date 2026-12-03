@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationDatumRegularity
-import analysis.coulomb_radii.thomas_fermi.CountTestFlux
+import Analysis.CoulombRadii.Propagation.PropagationDatumRegularity
+import Analysis.CoulombRadii.ThomasFermi.CountTestFlux
 
 namespace OAI
 

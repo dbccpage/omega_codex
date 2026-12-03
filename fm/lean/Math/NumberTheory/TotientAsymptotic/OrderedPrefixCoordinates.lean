@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.OrderedPrefixLower
-import number_theory.totient_asymptotic.StrictPrefixContraction
-import number_theory.totient_asymptotic.StrictContractionCost
+import NumberTheory.TotientAsymptotic.OrderedPrefixLower
+import NumberTheory.TotientAsymptotic.StrictPrefixContraction
+import NumberTheory.TotientAsymptotic.StrictContractionCost
 
 namespace OAI
 

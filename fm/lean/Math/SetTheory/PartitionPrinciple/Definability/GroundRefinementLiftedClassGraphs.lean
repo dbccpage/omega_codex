@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.RenamedPairNameFamilies
+import SetTheory.PartitionPrinciple.Forcing.RenamedPairNameFamilies
 
 namespace OAI
 

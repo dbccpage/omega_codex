@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkSeedFrame
-import computability.border_vnp.PackedInheritedWorkSeedCost
+import Computability.BorderVNP.PackedInheritedWorkSeedFrame
+import Computability.BorderVNP.PackedInheritedWorkSeedCost
 
 /-! # Rectangular gate bound at the width-bearing grouped seed -/
 

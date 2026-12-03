@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ForwardQuadraticEnergy
+import NumberTheory.JointDickman.Counting.ForwardQuadraticEnergy
 
 namespace OAI
 

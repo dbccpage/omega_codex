@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.IntegerEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Quadratic
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.IntegerEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Quadratic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Power Intersection Data -/
 

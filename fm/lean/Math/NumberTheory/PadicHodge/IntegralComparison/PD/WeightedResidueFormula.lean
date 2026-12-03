@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.pd.LogarithmicResidueFormula
+import NumberTheory.PadicHodge.IntegralComparison.PD.LogarithmicResidueFormula
 
 /-! # Weighted Residue Formula -/
 

@@ -1,6 +1,6 @@
-import geometry.relativity.cks.VolumeRegularity
-import geometry.relativity.cks.VolumeCompatibility
-import geometry.relativity.cks.MeasureGlue
+import Geometry.Relativity.CKS.VolumeRegularity
+import Geometry.Relativity.CKS.VolumeCompatibility
+import Geometry.Relativity.CKS.MeasureGlue
 
 namespace OAI
 

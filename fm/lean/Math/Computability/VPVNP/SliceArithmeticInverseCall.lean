@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticPowerMachine
-import computability.vpvnp.SliceArithmeticInverseInit
+import Computability.VPVNP.SliceArithmeticPowerMachine
+import Computability.VPVNP.SliceArithmeticInverseInit
 
 /-!
 # A fixed bit-stack routine for inversion in the advised field

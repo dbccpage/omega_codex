@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarTapeProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumMergedSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumEndpointRelabel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarTapeProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMergedSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEndpointRelabel
 
 namespace OAI
 

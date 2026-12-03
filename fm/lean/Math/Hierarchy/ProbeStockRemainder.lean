@@ -1,5 +1,5 @@
-import hierarchy.ProbeReplacementLedger
-import hierarchy.ProbeIntegerBatch
+import Hierarchy.ProbeReplacementLedger
+import Hierarchy.ProbeIntegerBatch
 
 namespace OAI
 /-! # Quadratic control of simultaneous, integral replacements

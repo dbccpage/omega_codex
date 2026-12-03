@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorFamilies
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorFamilies
 import Mathlib.Logic.Equiv.Basic
 import Mathlib.Logic.Equiv.Set
 import Mathlib.Data.Fintype.EquivFin

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ext.ModuleFunctor
-import number_theory.padic_hodge.integral_comparison.ext.DimensionShift
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.DimensionShift
 
 /-! # Ext Source -/
 

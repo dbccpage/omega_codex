@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.SheafDeRham
-import analysis.differential_forms.manifold.ComplexSheafHomology
-import algebraic_topology.cohomology.singular.StalkExactnessAt
+import Analysis.DifferentialForms.Manifold.SheafDeRham
+import Analysis.DifferentialForms.Manifold.ComplexSheafHomology
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
 
 /-! # Manifold Sheaf Local Primitives -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPointerColumns
-import hierarchy.DescentTerminalPointerFrame
+import Hierarchy.DescentTerminalPointerColumns
+import Hierarchy.DescentTerminalPointerFrame
 
 namespace OAI
 /-! # Host and literal costs of the reached terminal argument family -/

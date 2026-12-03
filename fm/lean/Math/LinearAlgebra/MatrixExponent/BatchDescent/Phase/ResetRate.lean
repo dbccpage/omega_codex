@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.batch_descent.Sweep
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
-import linear_algebra.matrix_exponent.assembly.reset.raw.Local
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
-import linear_algebra.matrix_exponent.batch_descent.trail.One
+import LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Raw.Local
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.One
 
 /-!
 # Quantitative contract for one encoded contraction or reset

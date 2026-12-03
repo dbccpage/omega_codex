@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cascade.CascadeHeat
-import probability.perceptron.variational.ConvexUniform
+import Probability.Perceptron.Cascade.CascadeHeat
+import Probability.Perceptron.Variational.ConvexUniform
 
 namespace OAI
 

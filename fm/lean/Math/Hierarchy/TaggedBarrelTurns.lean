@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterBarrel
-import hierarchy.TaggedWireEquality
+import Hierarchy.TaggedShorterBarrel
+import Hierarchy.TaggedWireEquality
 
 namespace OAI
 /-! # Matching a masked range after two independent barrel shifts -/

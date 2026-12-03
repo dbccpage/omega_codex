@@ -1,4 +1,4 @@
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # Composition of polynomial projections

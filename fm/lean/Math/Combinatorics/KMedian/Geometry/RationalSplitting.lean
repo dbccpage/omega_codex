@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalIntervals
+import Combinatorics.KMedian.Geometry.RationalIntervals
 
 namespace OAI
 

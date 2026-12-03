@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.CapsDefinitions
-import geometry.cylinder_covering.angular.Taylor
+import Geometry.CylinderCovering.Radial.CapsDefinitions
+import Geometry.CylinderCovering.Angular.Taylor
 
 namespace OAI
 

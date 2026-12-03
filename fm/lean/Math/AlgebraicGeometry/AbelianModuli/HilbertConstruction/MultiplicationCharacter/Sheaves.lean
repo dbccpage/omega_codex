@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Projectors
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CharacterEigenmaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.OrthogonalSheafDecomposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Projectors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CharacterEigenmaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrthogonalSheafDecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheaf
 
 /-! # Sheaves -/
 

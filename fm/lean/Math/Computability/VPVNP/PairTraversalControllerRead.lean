@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalControllerFormula
-import computability.vpvnp.PairTraversalControllerInputs
-import computability.vpvnp.PairTraversalControllerOrdinal
+import Computability.VPVNP.PairTraversalControllerFormula
+import Computability.VPVNP.PairTraversalControllerInputs
+import Computability.VPVNP.PairTraversalControllerOrdinal
 
 /-!
 # Readback of the traversal controller's loaded register bank

@@ -1,4 +1,4 @@
-import computability.vpvnp.PermanentGraph
+import Computability.VPVNP.PermanentGraph
 
 /-!
 # Weight of a consistent variable ring

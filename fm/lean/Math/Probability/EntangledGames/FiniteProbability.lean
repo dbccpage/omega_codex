@@ -1,4 +1,4 @@
-import probability.entangled_games.CorrelatedSampling
+import Probability.EntangledGames.CorrelatedSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.directional_walk.EntropyLaws
+import Probability.DirectionalWalk.EntropyLaws
 
 namespace OAI
 

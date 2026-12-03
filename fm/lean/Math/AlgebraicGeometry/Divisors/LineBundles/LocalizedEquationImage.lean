@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.LocalizedEquationExact
-import algebraic_geometry.divisors.line_bundles.EquationEulerEquiv
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedEquationExact
+import AlgebraicGeometry.Divisors.LineBundles.EquationEulerEquiv
 import Mathlib.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.RingTheory.Localization.Module
 

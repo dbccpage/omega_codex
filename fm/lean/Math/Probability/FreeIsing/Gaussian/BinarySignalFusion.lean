@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.BinarySignalDensity
+import Probability.FreeIsing.Gaussian.BinarySignalDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.FieldTables
+import Computability.MultitapeWeakETH.FieldTables
 import Mathlib.LinearAlgebra.Lagrange
 
 /-! # Coherent pin choices and coefficient extraction -/

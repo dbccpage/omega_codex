@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.GoodPhases
+import Geometry.Immersion.ClosedSurface.GoodPhases
 
 namespace OAI
 

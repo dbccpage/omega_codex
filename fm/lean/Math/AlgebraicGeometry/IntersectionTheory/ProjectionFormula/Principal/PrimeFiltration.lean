@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationMultiplicity
 
 /-! # Prime Filtration -/
 

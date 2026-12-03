@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.BraidEndomorphisms
+import Combinatorics.PolynomialVacuum.Algebra.BraidEndomorphisms
 
 namespace OAI
 

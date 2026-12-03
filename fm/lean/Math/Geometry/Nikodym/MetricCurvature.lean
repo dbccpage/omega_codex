@@ -1,4 +1,4 @@
-import geometry.nikodym.SmoothConnection
+import Geometry.Nikodym.SmoothConnection
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

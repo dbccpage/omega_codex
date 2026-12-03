@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedCenteredModelMarginalData
-import combinatorics.progressions.estimates.PreparedShortLateFloorCertifiedBadProduct
+import Combinatorics.Progressions.Estimates.PreparedCenteredModelMarginalData
+import Combinatorics.Progressions.Estimates.PreparedShortLateFloorCertifiedBadProduct
 
 namespace OAI
 

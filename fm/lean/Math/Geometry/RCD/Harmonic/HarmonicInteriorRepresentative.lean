@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicInteriorMean
-import geometry.rcd.sobolev.InteriorBoundedGradientRepresentative
-import geometry.rcd.sobolev.HarmonicGradientInput
+import Geometry.RCD.Harmonic.HarmonicInteriorMean
+import Geometry.RCD.Sobolev.InteriorBoundedGradientRepresentative
+import Geometry.RCD.Sobolev.HarmonicGradientInput
 
 namespace OAI
 

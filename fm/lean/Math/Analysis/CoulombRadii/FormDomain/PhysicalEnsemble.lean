@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.AtomicThinScreening
-import analysis.coulomb_radii.thomas_fermi.PhysicalCount
-import analysis.coulomb_radii.form_domain.PatchErrors
-import analysis.coulomb_radii.random_fields.ExactRecordedCount
+import Analysis.CoulombRadii.RandomFields.AtomicThinScreening
+import Analysis.CoulombRadii.ThomasFermi.PhysicalCount
+import Analysis.CoulombRadii.FormDomain.PatchErrors
+import Analysis.CoulombRadii.RandomFields.ExactRecordedCount
 
 namespace OAI
 

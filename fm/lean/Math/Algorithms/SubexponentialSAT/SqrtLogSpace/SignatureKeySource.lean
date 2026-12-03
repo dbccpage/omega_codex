@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.AttainedSignatureProgram
-import algorithms.subexponential_sat.sqrt_log_space.HeadSignatureLocality
-import algorithms.subexponential_sat.sqrt_log_space.HeadOrder
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatureProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSignatureLocality
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadOrder
 
 /-!
 # Actual full signature keys and the source head labels

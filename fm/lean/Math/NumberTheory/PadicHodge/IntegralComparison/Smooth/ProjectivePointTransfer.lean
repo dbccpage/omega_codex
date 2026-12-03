@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.CanonicalTransfer
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveSectionClassData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.CanonicalTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveSectionClassData
 
 /-! # Projective Point Transfer -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingSignedLookup
+import Computability.BorderVNP.CrossingSignedLookup
 
 /-!
 # Counting the occupied fermion modes in Boolean circuits

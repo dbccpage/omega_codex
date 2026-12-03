@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionFalseCollision
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionFalseFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionFalseCollision
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionFalseFamily
 
 namespace OAI
 

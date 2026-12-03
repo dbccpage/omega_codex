@@ -1,5 +1,5 @@
-import probability.first_passage.GoodSiteEvents
-import probability.first_passage.CrossingEndpointBounds
+import Probability.FirstPassage.GoodSiteEvents
+import Probability.FirstPassage.CrossingEndpointBounds
 
 namespace OAI
 

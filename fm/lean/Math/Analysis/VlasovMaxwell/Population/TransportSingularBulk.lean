@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.SourceVelocityProfile
+import Analysis.VlasovMaxwell.Retarded.SourceVelocityProfile
 
 namespace OAI
 

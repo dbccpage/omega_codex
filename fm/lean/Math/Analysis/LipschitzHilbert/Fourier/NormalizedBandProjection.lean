@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SchwartzVerticalProjection
-import analysis.lipschitz_hilbert.fourier.VerticalConvolutionL2
-import analysis.lipschitz_hilbert.fourier.PlanarSliceFourierDerivative
+import Analysis.LipschitzHilbert.Fourier.SchwartzVerticalProjection
+import Analysis.LipschitzHilbert.Fourier.VerticalConvolutionL2
+import Analysis.LipschitzHilbert.Fourier.PlanarSliceFourierDerivative
 
 namespace OAI
 

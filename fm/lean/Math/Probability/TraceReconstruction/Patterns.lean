@@ -1,5 +1,5 @@
-import probability.trace_reconstruction.Differences
-import probability.trace_reconstruction.InitialDensity
+import Probability.TraceReconstruction.Differences
+import Probability.TraceReconstruction.InitialDensity
 
 namespace OAI
 

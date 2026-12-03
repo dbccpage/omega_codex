@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.IntervalOmegaMoment
-import number_theory.totient_asymptotic.IntervalEulerBound
-import number_theory.totient_asymptotic.IntervalPrimeMass
+import NumberTheory.TotientAsymptotic.IntervalOmegaMoment
+import NumberTheory.TotientAsymptotic.IntervalEulerBound
+import NumberTheory.TotientAsymptotic.IntervalPrimeMass
 
 namespace OAI
 

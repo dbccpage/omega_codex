@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CompactModeCoefficients
-import geometry.immersion.closed_surface.LocalMean
+import Geometry.SurfaceImmersion.Correction.CompactModeCoefficients
+import Geometry.Immersion.ClosedSurface.LocalMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TupleBarInsertion
-import group_theory.polycyclic_recognition.algebra.AbelianMultilinearNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarInsertion
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianMultilinearNaturality
 
 namespace OAI
 

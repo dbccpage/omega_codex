@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.DifferentialNormalForm
-import algebraic_geometry.abelian_moduli.hilbert_construction.GaussianShortComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexEndpointHomotopy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.DifferentialNormalForm
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GaussianShortComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexEndpointHomotopy
 
 /-! # Outgoing Reduction -/
 

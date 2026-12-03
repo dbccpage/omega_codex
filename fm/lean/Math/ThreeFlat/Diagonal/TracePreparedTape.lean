@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBitInput
-import three_flat.ram.PhysicalRawTape
+import ThreeFlat.Diagonal.TraceBitInput
+import ThreeFlat.RAM.PhysicalRawTape
 
 namespace OAI
 /-! # The native H evaluator starts on the physical trace's initialized header -/

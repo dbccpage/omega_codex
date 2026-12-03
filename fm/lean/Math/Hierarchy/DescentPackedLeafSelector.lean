@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedResetImage
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentPackedMaskedData
-import hierarchy.DescentIssuedTreeArrival
+import Hierarchy.DescentPackedResetImage
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentIssuedTreeArrival
 
 namespace OAI
 /-! # Compact root book lookup from scalar geometry fields of the earlier signed slots -/

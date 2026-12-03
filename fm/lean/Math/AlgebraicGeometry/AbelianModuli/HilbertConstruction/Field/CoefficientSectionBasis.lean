@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoefficientSectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionFrameCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ScalarSectionGlobalValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoefficientSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionFrameCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ScalarSectionGlobalValue
 
 /-! # Coefficient Section Basis -/
 

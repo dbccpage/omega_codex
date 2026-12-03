@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelDifferenceTransform
+import Geometry.RCD.Heat.KernelDifferenceTransform
 import Mathlib.Topology.MetricSpace.Contracting
 
 namespace OAI

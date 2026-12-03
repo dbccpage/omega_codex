@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.FormsSheaf
-import algebraic_geometry.crystalline.cohomology.CoefficientSheaf
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.SheafCech
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafResolution
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.WittCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.FormsSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.CoefficientSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.WittCech
 
 /-! # Sheaf Cech -/
 

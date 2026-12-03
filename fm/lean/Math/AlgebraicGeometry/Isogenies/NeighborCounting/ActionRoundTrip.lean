@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELAdapters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELAdapters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
 
 /-! # Action Round Trip -/
 

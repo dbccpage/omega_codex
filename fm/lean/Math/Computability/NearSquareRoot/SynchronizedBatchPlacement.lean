@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedBatchWordSemantics
-import computability.near_square_root.SynchronizedBatchMatching
-import computability.near_square_root.SynchronizedPlacementRelabel
-import computability.near_square_root.SynchronizedPlacedRoutes
+import Computability.NearSquareRoot.SynchronizedBatchWordSemantics
+import Computability.NearSquareRoot.SynchronizedBatchMatching
+import Computability.NearSquareRoot.SynchronizedPlacementRelabel
+import Computability.NearSquareRoot.SynchronizedPlacedRoutes
 
 /-! # Physical endpoints for a typed block instruction
 

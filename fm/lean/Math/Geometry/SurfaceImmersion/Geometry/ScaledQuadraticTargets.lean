@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticTensorBounds
-import geometry.surface_immersion.correction.NormalizedPolynomialMean
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticTensorBounds
+import Geometry.SurfaceImmersion.Correction.NormalizedPolynomialMean
 
 namespace OAI
 

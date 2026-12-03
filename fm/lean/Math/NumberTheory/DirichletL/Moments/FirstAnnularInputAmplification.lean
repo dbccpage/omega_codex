@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstAnnularActiveInput
-import number_theory.dirichlet_l.moments.AmplificationRadicalChoice
+import NumberTheory.DirichletL.Moments.FirstAnnularActiveInput
+import NumberTheory.DirichletL.Moments.AmplificationRadicalChoice
 
 namespace OAI
 

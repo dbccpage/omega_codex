@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianProjection
-import measure_theory.falconer.slicing.GaussianConvolution
+import MeasureTheory.Falconer.Slicing.GaussianProjection
+import MeasureTheory.Falconer.Slicing.GaussianConvolution
 
 namespace OAI
 

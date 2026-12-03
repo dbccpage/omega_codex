@@ -1,4 +1,4 @@
-import analysis.operator_algebra.TracialGNSIntertwiner
+import Analysis.OperatorAlgebra.TracialGNSIntertwiner
 
 namespace OAI
 

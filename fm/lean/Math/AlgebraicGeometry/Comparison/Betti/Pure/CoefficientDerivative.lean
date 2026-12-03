@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.pure.CovectorComplexEquiv
-import algebraic_topology.de_rham.comparison.RadialOne
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorComplexEquiv
+import AlgebraicTopology.DeRham.Comparison.RadialOne
 
 /-! # Coefficient Derivative -/
 

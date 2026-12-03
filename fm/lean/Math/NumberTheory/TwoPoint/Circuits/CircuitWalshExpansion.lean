@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitPolynomialAlgebra
+import NumberTheory.TwoPoint.Circuits.CircuitPolynomialAlgebra
 
 namespace OAI
 

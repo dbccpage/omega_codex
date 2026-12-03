@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldSubsequenceLower
-import probability.invariant_ising.cavity.ConsecutiveGroupProfile
+import Probability.InvariantIsing.Magnetic.MagneticFieldSubsequenceLower
+import Probability.InvariantIsing.Cavity.ConsecutiveGroupProfile
 
 namespace OAI
 

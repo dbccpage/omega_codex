@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBootChargeDomains
+import Computability.BorderVNP.DiagonalBootChargeDomains
 
 /-! # Measured native visits recovered on the original boot family -/
 

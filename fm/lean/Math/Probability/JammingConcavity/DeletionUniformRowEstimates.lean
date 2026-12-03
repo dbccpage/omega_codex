@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.DeletionUniformGapCountFailureBound
+import Probability.JammingConcavity.DeletionUniformGapCountFailureBound
 
 namespace OAI
 

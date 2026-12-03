@@ -1,6 +1,6 @@
-import geometry.rcd.heat.EuclideanRadialKernelDerivative
-import geometry.rcd.harmonic.EuclideanHarmonicL1
-import geometry.rcd.metric.VolumeRigidityInput
+import Geometry.RCD.Heat.EuclideanRadialKernelDerivative
+import Geometry.RCD.Harmonic.EuclideanHarmonicL1
+import Geometry.RCD.Metric.VolumeRigidityInput
 
 namespace OAI
 

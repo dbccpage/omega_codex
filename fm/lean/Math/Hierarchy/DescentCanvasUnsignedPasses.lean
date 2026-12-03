@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFlowPublication
-import hierarchy.DescentPackedRectanglePublication
-import hierarchy.DescentPackedCanvasMasks
+import Hierarchy.DescentPackedFlowPublication
+import Hierarchy.DescentPackedRectanglePublication
+import Hierarchy.DescentPackedCanvasMasks
 
 namespace OAI
 /-! # Fixed clocks for arbitrary old cell contents in a measured reset -/

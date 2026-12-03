@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELPicardDualMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
-import algebraic_geometry.pel_moduli.integral_model.DualFamilyMorphism
-import algebraic_geometry.abelian_scheme.central_action.Quotient
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELPicardDualMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.DualFamilyMorphism
+import AlgebraicGeometry.AbelianScheme.CentralAction.Quotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedComposites
 
 /-! # PEL Multiplication Dual -/
 

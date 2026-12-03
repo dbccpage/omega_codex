@@ -1,6 +1,6 @@
-import hierarchy.DescentRootPageCode
-import hierarchy.DescentFineTerminals
-import hierarchy.DescentBadVolume
+import Hierarchy.DescentRootPageCode
+import Hierarchy.DescentFineTerminals
+import Hierarchy.DescentBadVolume
 
 namespace OAI
 /-! # Group-independent addresses for the intervals of the physical reset bank -/

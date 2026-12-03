@@ -1,4 +1,4 @@
-import analysis.structural_crouzeix.SharedDensity
+import Analysis.StructuralCrouzeix.SharedDensity
 
 namespace OAI
 

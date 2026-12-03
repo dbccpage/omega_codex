@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.SmoothFrozenExtension
+import Analysis.HodgeTheory.Decomposition.SmoothFrozenExtension
 import Mathlib.Analysis.InnerProductSpace.Basic
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoerciveKernelSolver
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoerciveKernelSolver
 
 /-! # Coefficient Extension -/
 

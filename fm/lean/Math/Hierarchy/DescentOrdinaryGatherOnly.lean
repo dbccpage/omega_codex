@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryVectorPhase
+import Hierarchy.DescentOrdinaryVectorPhase
 
 namespace OAI
 /-! # Move the already-issued operand books on an ordinary transition -/

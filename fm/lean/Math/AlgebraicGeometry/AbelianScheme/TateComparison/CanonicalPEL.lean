@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicPoincare
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicPoincare
 
 /-! # Canonical PEL -/
 

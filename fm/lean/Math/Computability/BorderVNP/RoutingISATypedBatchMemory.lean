@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATypedBatchScan
-import computability.border_vnp.RoutingISACallModel
+import Computability.BorderVNP.RoutingISATypedBatchScan
+import Computability.BorderVNP.RoutingISACallModel
 
 /-! # Chronological live memory in the typed packet task scan
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedVenueMovement
-import hierarchy.DescentNamedPrimaryControls
-import hierarchy.DescentNamedIssuedOrdinal
+import Hierarchy.DescentNamedVenueMovement
+import Hierarchy.DescentNamedPrimaryControls
+import Hierarchy.DescentNamedIssuedOrdinal
 
 namespace OAI
 /-! Each argument of a reached node obtains all seven request fields from the same movement, tickets and public registers. -/

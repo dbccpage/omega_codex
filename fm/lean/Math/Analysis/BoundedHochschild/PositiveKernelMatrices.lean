@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.MatrixRepresentation
+import Analysis.WeakInfiniteness.MatrixRepresentation
 import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.MajorTranslationPartnerBudget
-import combinatorics.progressions.estimates.TranslationMajorTwistedCorrelationStepDrop
+import Combinatorics.Progressions.Dynamics.MajorTranslationPartnerBudget
+import Combinatorics.Progressions.Estimates.TranslationMajorTwistedCorrelationStepDrop
 
 namespace OAI
 

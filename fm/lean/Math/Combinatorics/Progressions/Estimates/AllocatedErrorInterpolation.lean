@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedPrescribedRefinedDensity
+import Combinatorics.Progressions.Probability.AllocatedPrescribedRefinedDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.CoordinateChamber
+import Geometry.CubicTorus.Reflection.CoordinateChamber
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.local_algebra.LocalBezout
-import number_theory.pi_exponent.local_algebra.RamifiedPowerLength
-import number_theory.pi_exponent.local_algebra.WeightedBezout
-import number_theory.pi_exponent.polynomials.PolynomialMaximalHeight
-import number_theory.pi_exponent.polynomials.SimplexRationalWeights
+import NumberTheory.PiExponent.LocalAlgebra.LocalBezout
+import NumberTheory.PiExponent.LocalAlgebra.RamifiedPowerLength
+import NumberTheory.PiExponent.LocalAlgebra.WeightedBezout
+import NumberTheory.PiExponent.Polynomials.PolynomialMaximalHeight
+import NumberTheory.PiExponent.Polynomials.SimplexRationalWeights
 
 namespace OAI
 

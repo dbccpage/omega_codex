@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.PDTruncationFunctor
-import number_theory.padic_hodge.integral_comparison.pd.TruncationTransition
+import NumberTheory.PadicHodge.GeometricComparison.PDTruncationFunctor
+import NumberTheory.PadicHodge.IntegralComparison.PD.TruncationTransition
 
 /-! # PD Truncation Level -/
 

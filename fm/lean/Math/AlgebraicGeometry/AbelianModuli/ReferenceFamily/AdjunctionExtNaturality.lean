@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AdjunctionExtOne
+import ArithmeticGeometry.OrdinaryLocus.Openness.AdjunctionExtOne
 
 /-! # Adjunction Ext Naturality -/
 

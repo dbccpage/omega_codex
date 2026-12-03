@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.CMStratumGraphBound
-import algebraic_geometry.pel_moduli.integral_model.presentations.ActionScheme
-import algebraic_geometry.pel_moduli.integral_model.reduced.ActionAmbient
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.CMStratumGraphBound
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.ActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ActionAmbient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 
 /-! # Relative Stratum Action Ambient -/
 

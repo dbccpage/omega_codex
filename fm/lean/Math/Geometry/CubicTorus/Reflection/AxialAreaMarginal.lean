@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.AxisCircleLebesgue
+import Geometry.CubicTorus.Profiles.AxisCircleLebesgue
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ScheduleWidthNonneg
+import Probability.ParisiFinite.ScheduleWidthNonneg
 
 namespace OAI
 

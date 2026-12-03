@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CPCorrection
-import analysis.weak_infiniteness.CentralExactPair
+import Analysis.WeakInfiniteness.CPCorrection
+import Analysis.WeakInfiniteness.CentralExactPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RegularRootInvariance
-import number_theory.duke_prime_degree.dynamics.PrimeSingleBlockHaar
+import NumberTheory.DukePrimeDegree.Geometry.RegularRootInvariance
+import NumberTheory.DukePrimeDegree.Dynamics.PrimeSingleBlockHaar
 
 namespace OAI
 

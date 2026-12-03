@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CharacterRanks
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalIntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CharacterRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalIntegralAction
 
 /-! # Conormal Bilinear -/
 

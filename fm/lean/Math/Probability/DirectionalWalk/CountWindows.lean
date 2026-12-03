@@ -1,4 +1,4 @@
-import probability.directional_walk.MarkedSums
+import Probability.DirectionalWalk.MarkedSums
 
 namespace OAI
 

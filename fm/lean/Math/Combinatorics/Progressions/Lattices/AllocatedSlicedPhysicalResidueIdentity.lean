@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedActiveContainedTupleMap
-import combinatorics.progressions.lattices.AllocatedOriginalSampleResidueMixtureForecast
+import Combinatorics.Progressions.Estimates.AllocatedActiveContainedTupleMap
+import Combinatorics.Progressions.Lattices.AllocatedOriginalSampleResidueMixtureForecast
 
 namespace OAI
 

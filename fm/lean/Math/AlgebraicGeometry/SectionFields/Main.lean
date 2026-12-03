@@ -1,1 +1,1 @@
-import algebraic_geometry.section_fields.EffectiveSystems
+import AlgebraicGeometry.SectionFields.EffectiveSystems

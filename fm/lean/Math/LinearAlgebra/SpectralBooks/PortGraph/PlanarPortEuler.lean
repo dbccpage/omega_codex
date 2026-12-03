@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_face.PlanarFaceCertificate
-import linear_algebra.spectral_books.port_graph.PlanarPortRotation
+import LinearAlgebra.SpectralBooks.PlanarFace.PlanarFaceCertificate
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortRotation
 
 /-!
 # Euler's test on the port graph

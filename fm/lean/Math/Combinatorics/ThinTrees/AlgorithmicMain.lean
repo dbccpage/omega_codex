@@ -1,5 +1,5 @@
-import combinatorics.thin_trees.arithmetic.WordHead
-import combinatorics.thin_trees.encoding.AlgorithmicMain
-import combinatorics.thin_trees.pencil.Realization
-import analysis.matrix_signing.Main
-import combinatorics.thin_trees.Main
+import Combinatorics.ThinTrees.Arithmetic.WordHead
+import Combinatorics.ThinTrees.Encoding.AlgorithmicMain
+import Combinatorics.ThinTrees.Pencil.Realization
+import Analysis.MatrixSigning.Main
+import Combinatorics.ThinTrees.Main

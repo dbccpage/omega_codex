@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverDescendantVisits
-import hierarchy.TraceReceiverDescendantCache
-import hierarchy.GridReceiverIntervalInputs
+import Hierarchy.TraceReceiverDescendantVisits
+import Hierarchy.TraceReceiverDescendantCache
+import Hierarchy.GridReceiverIntervalInputs
 
 namespace OAI
 /-! # Returning the native cache and its own chronological journal from a chosen tick -/

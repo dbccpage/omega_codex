@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanProfileBridgeRestriction
-import group_theory.polycyclic_recognition.geometry.CartanUniformIntrinsicBridge
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileBridgeRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformIntrinsicBridge
 
 namespace OAI
 

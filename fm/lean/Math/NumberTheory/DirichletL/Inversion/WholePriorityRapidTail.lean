@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.SecondRapidTail
-import number_theory.dirichlet_l.descent.SecondCanonicalTail
-import number_theory.dirichlet_l.descent.PrincipalSelectorMass
+import NumberTheory.DirichletL.Descent.SecondRapidTail
+import NumberTheory.DirichletL.Descent.SecondCanonicalTail
+import NumberTheory.DirichletL.Descent.PrincipalSelectorMass
 
 namespace OAI
 

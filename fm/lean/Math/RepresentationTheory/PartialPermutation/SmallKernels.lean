@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.ProjectionEnergy
+import RepresentationTheory.PartialPermutation.ProjectionEnergy
 
 namespace OAI
 

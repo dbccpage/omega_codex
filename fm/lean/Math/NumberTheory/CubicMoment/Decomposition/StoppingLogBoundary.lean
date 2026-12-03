@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GeometricPrimeBins
+import NumberTheory.CubicMoment.Estimates.GeometricPrimeBins
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

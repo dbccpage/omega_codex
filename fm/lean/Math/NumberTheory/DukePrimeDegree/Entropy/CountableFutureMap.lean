@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.CountableFutureSigma
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureSigma
 import Mathlib.Probability.Kernel.MeasurableLIntegral
 
 namespace OAI

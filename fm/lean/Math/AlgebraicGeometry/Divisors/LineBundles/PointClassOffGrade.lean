@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
 
 /-! # Point Class Off Grade -/
 

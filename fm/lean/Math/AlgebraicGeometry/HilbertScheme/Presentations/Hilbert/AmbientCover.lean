@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.AmbientProjections
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.AmbientProjections
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-! # Ambient Cover -/

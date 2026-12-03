@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.TreeExposure
+import Combinatorics.RamseyFive.Trees.TreeExposure
 
 namespace OAI
 

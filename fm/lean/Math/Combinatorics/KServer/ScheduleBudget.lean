@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.AllocationCausality
-import combinatorics.k_server.JointExperiment
+import Combinatorics.KServer.AllocationCausality
+import Combinatorics.KServer.JointExperiment
 
 namespace OAI
 

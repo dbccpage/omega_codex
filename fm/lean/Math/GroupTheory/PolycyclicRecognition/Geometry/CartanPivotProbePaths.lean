@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanLinkedProbePaths
-import group_theory.polycyclic_recognition.geometry.CartanLinkedProbeChains
-import group_theory.polycyclic_recognition.geometry.CartanActualProbeProfiles
-import group_theory.polycyclic_recognition.algebra.WordPivotCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLinkedProbePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLinkedProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualProbeProfiles
+import GroupTheory.PolycyclicRecognition.Algebra.WordPivotCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.AtomlessDiagonalMeasure
-import number_theory.duke_prime_degree.dynamics.UnboundedReturnSection
+import NumberTheory.DukePrimeDegree.Geometry.AtomlessDiagonalMeasure
+import NumberTheory.DukePrimeDegree.Dynamics.UnboundedReturnSection
 import Mathlib.MeasureTheory.Measure.Support
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
 

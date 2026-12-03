@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRowOrder
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRowOrder
 
 namespace OAI
 

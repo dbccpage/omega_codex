@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticFirstSecondMain
-import number_theory.ostmann.quadratic.QuadraticTransformedComparison
-import number_theory.ostmann.quadratic.QuadraticOffDiagonalBound
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstSecondMain
+import NumberTheory.Ostmann.Quadratic.QuadraticTransformedComparison
+import NumberTheory.Ostmann.Quadratic.QuadraticOffDiagonalBound
 
 namespace OAI
 

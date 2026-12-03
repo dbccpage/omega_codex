@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicRegularityAt
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraizationRoot
-import algebraic_geometry.complex_points.analytic.ImmersionNormalForm
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicRegularityAt
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraizationRoot
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionNormalForm
 
 /-! # Algebraic Image Charts -/
 

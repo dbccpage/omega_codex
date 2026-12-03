@@ -1,5 +1,5 @@
-import three_flat.RouteExpanders
-import three_flat.concentrator.GreedyMixing
+import ThreeFlat.RouteExpanders
+import ThreeFlat.Concentrator.GreedyMixing
 import Mathlib.Data.Nat.Log
 
 namespace OAI

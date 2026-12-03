@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big.AffineSectionEvaluation
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusIntrinsicSquare
+import AlgebraicGeometry.Crystalline.Cohomology.Big.AffineSectionEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusIntrinsicSquare
 
 /-! # Polynomial Frobenius Evaluation -/
 

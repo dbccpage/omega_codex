@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RescaledConditional
-import measure_theory.falconer.angular.AllDimensionalAngularProfileSum
+import MeasureTheory.Falconer.Estimates.RescaledConditional
+import MeasureTheory.Falconer.Angular.AllDimensionalAngularProfileSum
 
 namespace OAI
 

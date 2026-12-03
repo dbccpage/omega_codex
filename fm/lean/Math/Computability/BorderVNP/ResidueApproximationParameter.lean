@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueApproximationMixed
+import Computability.BorderVNP.ResidueApproximationMixed
 
 /-! # Passing from `E(t)(x)` to the mixed residue test
 

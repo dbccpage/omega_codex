@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.StrideCopy
-import optimization.linear_programming.primal_dual.OutputSetup
+import Optimization.LinearProgramming.RAM.StrideCopy
+import Optimization.LinearProgramming.PrimalDual.OutputSetup
 import Mathlib.Tactic.Ring
 
 /-! Gather a finite strided source into a dense window above it. The reserved

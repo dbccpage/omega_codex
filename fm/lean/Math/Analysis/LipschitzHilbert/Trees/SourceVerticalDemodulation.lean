@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceBoxReproduction
-import analysis.lipschitz_hilbert.trees.SourceVectorSchwartz
-import analysis.lipschitz_hilbert.packets.PhysicalPlanarPacket
+import Analysis.LipschitzHilbert.Trees.SourceBoxReproduction
+import Analysis.LipschitzHilbert.Trees.SourceVectorSchwartz
+import Analysis.LipschitzHilbert.Packets.PhysicalPlanarPacket
 
 namespace OAI
 

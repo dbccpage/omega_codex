@@ -1,7 +1,7 @@
-import analysis.calculus.quaternion.CofactorDivergence
-import analysis.calculus.quaternion.CurrentOperations
-import analysis.pde.green.BoundedGreen
-import analysis.pde.green.CellCofactor
+import Analysis.Calculus.Quaternion.CofactorDivergence
+import Analysis.Calculus.Quaternion.CurrentOperations
+import Analysis.PDE.Green.BoundedGreen
+import Analysis.PDE.Green.CellCofactor
 
 noncomputable section
 open Set Matrix _root_.MeasureTheory

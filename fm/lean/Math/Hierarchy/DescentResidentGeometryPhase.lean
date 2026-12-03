@@ -1,7 +1,7 @@
-import hierarchy.DescentIssuedOwnerBoard
-import hierarchy.DescentOrdinaryDonorHeaders
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentIssuedOwnerBoard
+import Hierarchy.DescentOrdinaryDonorHeaders
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Uniform owner, rank and hub publication on all native states -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.FpqcPointedLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.FpqcPointedLifts
 import Mathlib.CategoryTheory.HomCongr
 
 /-! # Intrinsic Pointed Descent -/

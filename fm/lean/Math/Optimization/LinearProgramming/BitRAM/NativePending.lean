@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.Ops
-import optimization.linear_programming.bit_ram.PacketWrite
+import Optimization.LinearProgramming.BitRAM.Ops
+import Optimization.LinearProgramming.BitRAM.PacketWrite
 
 /-! The suspended bit instruction's chronological request and program state coexist
 at the actual numerical callback entry. -/

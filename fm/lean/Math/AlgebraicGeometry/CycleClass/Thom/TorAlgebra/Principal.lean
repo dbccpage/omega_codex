@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.BoundedResolution
-import algebraic_geometry.cycle_class.thom.tor_algebra.Flat
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.BoundedResolution
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Flat
 import Mathlib.RingTheory.Regular.Category
 import Mathlib.RingTheory.Regular.IsSMulRegular
 import Mathlib.LinearAlgebra.TensorProduct.Quotient

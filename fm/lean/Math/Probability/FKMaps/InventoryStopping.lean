@@ -1,4 +1,4 @@
-import probability.fk_maps.WordLaw
+import Probability.FKMaps.WordLaw
 
 namespace OAI
 

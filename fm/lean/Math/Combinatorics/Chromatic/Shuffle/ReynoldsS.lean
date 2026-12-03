@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.PackSplit
+import Combinatorics.Chromatic.Shuffle.PackSplit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeProjectiveEquations
-import algebraic_geometry.picard.theta_construction.RelativeZeroCharts
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeProjectiveEquations
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroCharts
 
 /-! # Relative Chart Equations -/
 

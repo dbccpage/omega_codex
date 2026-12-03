@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.RecursiveCylinders
+import CategoryTheory.Thomason.RecursiveCylinders
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.LocalizationIntersection
+import AlgebraicGeometry.StableCoordinate.LocalizationIntersection
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.Coprime.Lemmas
 import Mathlib.Algebra.Polynomial.AlgebraMap

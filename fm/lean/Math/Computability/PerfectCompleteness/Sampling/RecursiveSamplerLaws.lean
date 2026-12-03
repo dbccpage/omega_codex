@@ -1,4 +1,4 @@
-import computability.perfect_completeness.algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
 
 namespace OAI
 

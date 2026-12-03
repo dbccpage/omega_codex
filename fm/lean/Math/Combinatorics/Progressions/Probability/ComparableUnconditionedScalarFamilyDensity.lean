@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ComparableUnconditionedScalarFamily
+import Combinatorics.Progressions.Estimates.ComparableUnconditionedScalarFamily
 
 namespace OAI
 

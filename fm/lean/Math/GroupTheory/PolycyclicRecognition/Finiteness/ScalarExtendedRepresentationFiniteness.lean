@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.MonoidRingOrbitSpan
+import GroupTheory.PolycyclicRecognition.Algebra.MonoidRingOrbitSpan
 import Mathlib.RepresentationTheory.Intertwining
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 

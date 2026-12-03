@@ -1,4 +1,4 @@
-import computability.rational_hitting.QuantumSeries
+import Computability.RationalHitting.QuantumSeries
 
 namespace OAI
 

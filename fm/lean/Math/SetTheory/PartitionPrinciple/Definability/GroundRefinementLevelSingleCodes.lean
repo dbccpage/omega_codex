@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundPreparedPositionCollisions
+import SetTheory.PartitionPrinciple.Geometry.GroundPreparedPositionCollisions
 
 namespace OAI
 

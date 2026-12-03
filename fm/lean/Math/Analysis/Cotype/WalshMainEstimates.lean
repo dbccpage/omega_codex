@@ -1,5 +1,5 @@
-import analysis.cotype.WalshDuality
-import analysis.cotype.Approximation
+import Analysis.Cotype.WalshDuality
+import Analysis.Cotype.Approximation
 
 namespace OAI
 

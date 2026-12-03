@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
-import algorithms.subexponential_sat.SubexpLayoutPorts
-import algorithms.subexponential_sat.subexp.UniversalRowWorkspace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.SubexpLayoutPorts
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowWorkspace
 
 namespace OAI.Algorithms
 

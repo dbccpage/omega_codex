@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedWiredSeedTagModels
-import computability.border_vnp.PackedInheritedWorkBottomPrepSeed
-import computability.border_vnp.DiagonalExtractedBirthPredicate
-import computability.border_vnp.DiagonalBottomChoices
+import Computability.BorderVNP.PackedWiredSeedTagModels
+import Computability.BorderVNP.PackedInheritedWorkBottomPrepSeed
+import Computability.BorderVNP.DiagonalExtractedBirthPredicate
+import Computability.BorderVNP.DiagonalBottomChoices
 
 /-! # The physical original-digit predicate on the actual initial seed state
 

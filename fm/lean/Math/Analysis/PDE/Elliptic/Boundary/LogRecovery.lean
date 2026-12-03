@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.EllipticRecovery
-import analysis.pde.dirichlet.LogSupport
-import analysis.pde.dirichlet.RealOperator
+import Analysis.PDE.Elliptic.Boundary.EllipticRecovery
+import Analysis.PDE.Dirichlet.LogSupport
+import Analysis.PDE.Dirichlet.RealOperator
 
 /-! The normal-normal recovery inequality for the actual Moore determinant. -/
 

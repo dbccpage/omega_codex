@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.IncidenceEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.IncidenceEquivalence
 
 /-! # Graded Representation -/
 

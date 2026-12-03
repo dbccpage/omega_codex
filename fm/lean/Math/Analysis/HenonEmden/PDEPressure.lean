@@ -1,4 +1,4 @@
-import analysis.henon_emden.GlobalLoss
+import Analysis.HenonEmden.GlobalLoss
 
 namespace OAI
 

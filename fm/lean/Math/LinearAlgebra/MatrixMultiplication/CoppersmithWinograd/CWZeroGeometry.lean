@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWOrientedZero
-import linear_algebra.matrix_multiplication.field_construction.ShapeEncoding
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWOrientedZero
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ShapeEncoding
 
 namespace OAI
 

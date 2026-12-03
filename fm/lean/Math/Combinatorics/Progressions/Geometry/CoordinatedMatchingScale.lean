@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.UnbalancedWidthBudget
+import Combinatorics.Progressions.Dynamics.UnbalancedWidthBudget
 
 namespace OAI
 

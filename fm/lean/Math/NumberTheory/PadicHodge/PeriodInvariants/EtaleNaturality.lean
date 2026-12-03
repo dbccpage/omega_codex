@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.EtaleIsoCompatibility
-import number_theory.padic_hodge.period_invariants.EtaleGalois
-import number_theory.padic_hodge.period_invariants.GeometricNaturality
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleIsoCompatibility
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleGalois
+import NumberTheory.PadicHodge.PeriodInvariants.GeometricNaturality
 
 /-! # Etale Naturality -/
 

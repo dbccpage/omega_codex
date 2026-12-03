@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.intervals.JCalc
+import Geometry.Convex.GeneralMahler.Intervals.JCalc
 
 namespace OAI
 /-! Interpolation/range certificate through second derivatives. -/

@@ -1,5 +1,5 @@
-import analysis.laughlin.asymptotics.TruncatedMetricPerturbation
-import analysis.laughlin.fock.MatrixQuadratic
+import Analysis.Laughlin.Asymptotics.TruncatedMetricPerturbation
+import Analysis.Laughlin.Fock.MatrixQuadratic
 
 namespace OAI
 

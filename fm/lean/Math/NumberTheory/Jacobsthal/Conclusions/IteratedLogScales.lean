@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.conclusions.JacobsthalBudgetSeparation
-import number_theory.jacobsthal.conclusions.IteratedLogModel
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalBudgetSeparation
+import NumberTheory.Jacobsthal.Conclusions.IteratedLogModel
 
 namespace OAI
 

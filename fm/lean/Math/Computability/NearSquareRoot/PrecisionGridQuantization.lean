@@ -1,6 +1,6 @@
-import computability.integer_multiplication.grid.Value
-import computability.integer_multiplication.carry.Figure
-import computability.integer_multiplication.code.Padding
+import Computability.IntegerMultiplication.Grid.Value
+import Computability.IntegerMultiplication.Carry.Figure
+import Computability.IntegerMultiplication.Code.Padding
 import Mathlib.Algebra.Order.Round
 
 /-! # Quantizing rational complex coefficients for the signed P192 record format

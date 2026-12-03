@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteChains
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteChains
 
 /-! # Spatial Pushforward -/
 

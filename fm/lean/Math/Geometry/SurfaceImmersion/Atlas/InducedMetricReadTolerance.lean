@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.InducedMetricDifferenceBound
-import geometry.surface_immersion.atlas.IndependentTensorReadTolerance
-import geometry.surface_immersion.geometry.ScaledInitialMap
-import geometry.surface_immersion.atlas.AtlasNormalizationBounds
+import Geometry.SurfaceImmersion.Geometry.InducedMetricDifferenceBound
+import Geometry.SurfaceImmersion.Atlas.IndependentTensorReadTolerance
+import Geometry.SurfaceImmersion.Geometry.ScaledInitialMap
+import Geometry.SurfaceImmersion.Atlas.AtlasNormalizationBounds
 
 namespace OAI
 

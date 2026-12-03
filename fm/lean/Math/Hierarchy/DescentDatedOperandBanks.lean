@@ -1,6 +1,6 @@
-import hierarchy.DescentPreviousOperandLayout
-import hierarchy.DescentDatedOperandRun
-import hierarchy.DescentOperandVectorArena
+import Hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentDatedOperandRun
+import Hierarchy.DescentOperandVectorArena
 
 namespace OAI
 /-! # The succeeding ordinary lookup reads the same printed block/page as its predecessor -/

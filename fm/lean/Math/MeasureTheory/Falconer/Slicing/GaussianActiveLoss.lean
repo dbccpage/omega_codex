@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianActiveFamily
-import measure_theory.falconer.slicing.GaussianPrunedMass
-import measure_theory.falconer.slicing.SliceDirectionDeletion
+import MeasureTheory.Falconer.Slicing.GaussianActiveFamily
+import MeasureTheory.Falconer.Slicing.GaussianPrunedMass
+import MeasureTheory.Falconer.Slicing.SliceDirectionDeletion
 
 namespace OAI
 

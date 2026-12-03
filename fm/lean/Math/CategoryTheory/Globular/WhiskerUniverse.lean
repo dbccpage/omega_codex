@@ -1,4 +1,4 @@
-import category_theory.globular.DiskRealization
+import CategoryTheory.Globular.DiskRealization
 
 namespace OAI
 

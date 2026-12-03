@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.UniformEuclideanInnerTests
-import geometry.rcd.sobolev.PointedBallTestError
-import geometry.rcd.sobolev.VanishingAnnuli
+import Geometry.RCD.Sobolev.UniformEuclideanInnerTests
+import Geometry.RCD.Sobolev.PointedBallTestError
+import Geometry.RCD.Sobolev.VanishingAnnuli
 
 namespace OAI
 

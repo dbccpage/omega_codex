@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ReturnCellEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ReturnCellEntropy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.ScheduledCountInput
-import combinatorics.contingency_tables.sampling.OriginalResidualVector
+import Combinatorics.ContingencyTables.Machines.ScheduledCountInput
+import Combinatorics.ContingencyTables.Sampling.OriginalResidualVector
 
 namespace OAI
 

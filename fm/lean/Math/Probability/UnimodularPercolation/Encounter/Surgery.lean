@@ -1,8 +1,8 @@
 import Mathlib
-import probability.unimodular_percolation.Main
-import probability.unimodular_percolation.criticality.FiniteChanges
-import probability.unimodular_percolation.encounter.Counts
-import probability.unimodular_percolation.encounter.TreeBranches
+import Probability.UnimodularPercolation.Main
+import Probability.UnimodularPercolation.Criticality.FiniteChanges
+import Probability.UnimodularPercolation.Encounter.Counts
+import Probability.UnimodularPercolation.Encounter.TreeBranches
 
 namespace OAI
 

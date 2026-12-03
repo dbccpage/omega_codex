@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorHeader
-import computability.near_square_root.KernelComputableTemplateSearch
-import computability.near_square_root.KernelPassComputablePacked
-import computability.integer_multiplication.Interface
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorHeader
+import Computability.NearSquareRoot.KernelComputableTemplateSearch
+import Computability.NearSquareRoot.KernelPassComputablePacked
+import Computability.IntegerMultiplication.Interface
 
 /-! # Emit the interior gate's header while its record stream is parked -/
 

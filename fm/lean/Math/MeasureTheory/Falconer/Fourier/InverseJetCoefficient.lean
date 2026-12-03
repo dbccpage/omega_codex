@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.InverseClassIntegration
-import measure_theory.falconer.shells.NormalizedShellCoefficients
+import MeasureTheory.Falconer.Fourier.InverseClassIntegration
+import MeasureTheory.Falconer.Shells.NormalizedShellCoefficients
 
 namespace OAI
 

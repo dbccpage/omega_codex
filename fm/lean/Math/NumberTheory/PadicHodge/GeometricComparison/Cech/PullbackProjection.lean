@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech.CechPullback
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechPullback
 
 /-! # Pullback Projection -/
 

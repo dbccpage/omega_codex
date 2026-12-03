@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.DescriptorMasks
-import measure_theory.falconer.estimates.MixedMaskBounds
-import measure_theory.falconer.measures.MaskSupport
+import MeasureTheory.Falconer.Estimates.DescriptorMasks
+import MeasureTheory.Falconer.Estimates.MixedMaskBounds
+import MeasureTheory.Falconer.Measures.MaskSupport
 
 namespace OAI
 

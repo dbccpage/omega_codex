@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
-import algebraic_geometry.abelian_moduli.hilbert_construction.CoordinatesOnOpenSubschemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackCoherence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoordinatesOnOpenSubschemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackCoherence
 
 /-! # Section Local Frames -/
 

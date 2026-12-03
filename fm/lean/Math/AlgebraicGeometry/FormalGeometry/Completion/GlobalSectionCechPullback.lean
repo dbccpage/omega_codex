@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.RestrictedPullback
-import algebraic_geometry.quotients.finite_descent.CechBaseChangeFactors
-import algebraic_geometry.quotients.finite_descent.OrderedCechSquare
+import AlgebraicGeometry.Quotients.FiniteDescent.RestrictedPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseChangeFactors
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechSquare
 
 /-! # Global Section Cech Pullback -/
 

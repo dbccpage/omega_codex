@@ -1,5 +1,5 @@
-import hierarchy.DescentContactDonorShape
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentContactDonorShape
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # The one acquired contact sender and old-halo calendar has word-sized addresses -/

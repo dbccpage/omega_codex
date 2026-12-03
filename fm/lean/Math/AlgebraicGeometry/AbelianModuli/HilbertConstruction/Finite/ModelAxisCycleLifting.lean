@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.TwoAxis
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomotopyBoundaryDetection
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.TwoAxis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomotopyBoundaryDetection
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 
 /-! # Model Axis Cycle Lifting -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.TensorSection
-import algebraic_geometry.quotients.finite_descent.SectionBase
-import algebraic_geometry.quotients.finite_descent.ProperProduct
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperProduct
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Affine Section Of -/

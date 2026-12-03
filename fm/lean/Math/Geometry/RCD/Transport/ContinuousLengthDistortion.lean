@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ReducedDistanceLimit
+import Geometry.RCD.Transport.ReducedDistanceLimit
 
 namespace OAI
 

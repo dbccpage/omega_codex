@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.TwoSiteSplitProduct
-import number_theory.joint_dickman.probability.AmplificationSecondMoment
+import NumberTheory.JointDickman.Probability.TwoSiteSplitProduct
+import NumberTheory.JointDickman.Probability.AmplificationSecondMoment
 
 namespace OAI
 

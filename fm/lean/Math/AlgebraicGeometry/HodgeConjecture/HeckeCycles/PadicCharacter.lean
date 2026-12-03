@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.LocalCharacter
-import representation_theory.hecke.radial_dilation.LocalCharacterConductor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.LocalCharacter
+import RepresentationTheory.Hecke.RadialDilation.LocalCharacterConductor
 
 /-! # Padic Character -/
 

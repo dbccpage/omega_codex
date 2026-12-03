@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PullbackSectionOpenExact
-import algebraic_geometry.seshadri.geometry.AmpleFromCover
-import algebraic_geometry.seshadri.divisors.MixedSectionOpen
-import algebraic_geometry.seshadri.blowup.BlowupAffineSections
+import AlgebraicGeometry.Seshadri.Sheaves.PullbackSectionOpenExact
+import AlgebraicGeometry.Seshadri.Geometry.AmpleFromCover
+import AlgebraicGeometry.Seshadri.Divisors.MixedSectionOpen
+import AlgebraicGeometry.Seshadri.Blowup.BlowupAffineSections
 
 namespace OAI
 

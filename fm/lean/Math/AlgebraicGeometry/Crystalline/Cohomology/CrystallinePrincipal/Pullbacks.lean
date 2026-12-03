@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Factorization
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Factorization
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
 /-! # Pullbacks -/

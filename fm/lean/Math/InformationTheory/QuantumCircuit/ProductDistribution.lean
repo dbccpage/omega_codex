@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.CommonAxes
-import information_theory.quantum_circuit.ProductState
+import InformationTheory.QuantumCircuit.CommonAxes
+import InformationTheory.QuantumCircuit.ProductState
 
 namespace OAI
 

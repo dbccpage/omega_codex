@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.ProductFrames
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesTransverseTransport
-import algebraic_geometry.picard.poincare_bundle.biextension.Compatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ProductFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesTransverseTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.Compatibility
 
 /-! # Transverse Character Ratio -/
 

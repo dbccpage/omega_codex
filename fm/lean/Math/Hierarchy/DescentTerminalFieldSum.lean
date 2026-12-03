@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPhysicalFieldCount
-import hierarchy.DescentTerminalCohortRate
+import Hierarchy.DescentTerminalPhysicalFieldCount
+import Hierarchy.DescentTerminalCohortRate
 
 namespace OAI
 /-! # The nine physical terminal channel widths on the calibrated calendar -/

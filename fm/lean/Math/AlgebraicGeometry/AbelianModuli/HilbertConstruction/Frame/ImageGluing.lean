@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleFrameLocal
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleFrameLocal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenMapGluing
 
 /-! # Image Gluing -/
 

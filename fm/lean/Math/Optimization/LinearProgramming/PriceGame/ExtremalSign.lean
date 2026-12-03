@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlEndpoint
-import optimization.linear_programming.price_game.ControlDispatchMachine
+import Optimization.LinearProgramming.PriceGame.ControlEndpoint
+import Optimization.LinearProgramming.PriceGame.ControlDispatchMachine
 
 /-! # The anchored hidden-sign oracle algorithm (Theorem 1.3). -/
 

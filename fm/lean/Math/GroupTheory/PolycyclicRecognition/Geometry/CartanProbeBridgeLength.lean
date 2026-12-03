@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanNLogMetric
-import group_theory.polycyclic_recognition.geometry.CartanPivotCoordinateBound
-import group_theory.polycyclic_recognition.analysis.ProbePivotBridge
-import group_theory.polycyclic_recognition.analysis.SequenceLogMetric
-import group_theory.polycyclic_recognition.geometry.CartanFactorCharts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNLogMetric
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPivotCoordinateBound
+import GroupTheory.PolycyclicRecognition.Analysis.ProbePivotBridge
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceLogMetric
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorCharts
 
 namespace OAI
 

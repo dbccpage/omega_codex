@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossNonvanishing
-import algebraic_geometry.hodge_conjecture.degree_two.WhitneyCrossHomotopySupport
-import algebraic_geometry.hodge_conjecture.degree_two.RationalSmallDescent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossNonvanishing
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.WhitneyCrossHomotopySupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RationalSmallDescent
 
 /-! # Relative Product Equivalence -/
 

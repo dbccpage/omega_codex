@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkSelectedScanCost
-import computability.border_vnp.PackedInheritedWorkPrep
+import Computability.BorderVNP.PackedInheritedWorkSelectedScanCost
+import Computability.BorderVNP.PackedInheritedWorkPrep
 
 /-! # Charging the actual grouped exterior directories and inherited subdivision gates -/
 

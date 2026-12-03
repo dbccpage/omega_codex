@@ -1,4 +1,4 @@
-import computability.depth_three.TapeMultiply
+import Computability.DepthThree.TapeMultiply
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
 

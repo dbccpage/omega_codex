@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.WeakTwoIntegral
+import Analysis.LipschitzHilbert.Estimates.WeakTwoIntegral
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 

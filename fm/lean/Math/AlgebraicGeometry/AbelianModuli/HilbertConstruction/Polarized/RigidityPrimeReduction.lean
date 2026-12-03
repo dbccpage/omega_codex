@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.AutomorphismIdentityDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.PrimeOrderCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.OrderPrimeReduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.AutomorphismIdentityDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.PrimeOrderCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.OrderPrimeReduction
 
 /-! # Rigidity Prime Reduction -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SwappedBoundaryMean
-import analysis.kadison_kastler.NestedMeanEquivariance
+import Analysis.KadisonKastler.SwappedBoundaryMean
+import Analysis.KadisonKastler.NestedMeanEquivariance
 
 namespace OAI
 

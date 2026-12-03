@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceUltraproductAWEmbedding
+import Analysis.Pureness.Quasitrace.QuasitraceUltraproductAWEmbedding
 
 namespace OAI
 noncomputable section

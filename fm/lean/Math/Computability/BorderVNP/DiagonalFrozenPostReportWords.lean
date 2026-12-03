@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.DiagonalJointVisitCalls
-import computability.border_vnp.FragmentRowsSparseLaunch
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalJointVisitCalls
+import Computability.BorderVNP.FragmentRowsSparseLaunch
 
 /-! # The signed control words read on each actual frozen report return -/
 

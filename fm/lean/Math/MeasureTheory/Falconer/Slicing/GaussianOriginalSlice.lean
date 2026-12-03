@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianControlledLedger
-import measure_theory.falconer.slicing.GaussianSelectActive
+import MeasureTheory.Falconer.Slicing.GaussianControlledLedger
+import MeasureTheory.Falconer.Slicing.GaussianSelectActive
 
 namespace OAI
 

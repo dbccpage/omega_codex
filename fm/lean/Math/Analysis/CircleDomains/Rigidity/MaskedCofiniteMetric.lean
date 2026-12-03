@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedCircleMetric
-import analysis.circle_domains.transfer.CoreGeometry
+import Analysis.CircleDomains.Rigidity.MaskedCircleMetric
+import Analysis.CircleDomains.Transfer.CoreGeometry
 
 namespace OAI
 

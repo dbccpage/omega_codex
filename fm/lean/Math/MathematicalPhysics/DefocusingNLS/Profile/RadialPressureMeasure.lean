@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialWeakTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeakTesting
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 

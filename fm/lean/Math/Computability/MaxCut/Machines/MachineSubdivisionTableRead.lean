@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.encoding.GameEncodingSize
-import computability.max_cut.machines.RuntimeSpace
-import computability.max_cut.machines.MachineSubdivisionEmission
+import Computability.MaxCut.Encoding.GameEncodingSize
+import Computability.MaxCut.Machines.RuntimeSpace
+import Computability.MaxCut.Machines.MachineSubdivisionEmission
 
 namespace OAI
 

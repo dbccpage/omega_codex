@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.amplification.AmplifierGuard
+import Combinatorics.KMedian.Amplification.AmplifierGuard
 
 namespace OAI
 

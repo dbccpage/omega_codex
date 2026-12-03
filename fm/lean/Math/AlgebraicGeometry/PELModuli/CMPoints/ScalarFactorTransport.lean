@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Factorization
-import algebraic_geometry.pel_moduli.cm_points.TorsionFactorIso
+import AlgebraicGeometry.PELModuli.CMPoints.Factorization
+import AlgebraicGeometry.PELModuli.CMPoints.TorsionFactorIso
 
 /-! # Scalar Factor Transport -/
 

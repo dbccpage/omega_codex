@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointRegularizedField
-import probability.sle.multipoint.MultipointBrownianCoefficient
+import Probability.SLE.Multipoint.MultipointRegularizedField
+import Probability.SLE.Multipoint.MultipointBrownianCoefficient
 
 namespace OAI
 

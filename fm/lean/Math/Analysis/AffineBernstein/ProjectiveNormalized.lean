@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ProjectiveHemisphere
+import Analysis.AffineBernstein.ProjectiveHemisphere
 
 namespace OAI
 

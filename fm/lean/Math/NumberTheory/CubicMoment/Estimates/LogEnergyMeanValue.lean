@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogCoefficientEnergy
-import number_theory.cubic_moment.estimates.StructuredHeightMass
+import NumberTheory.CubicMoment.Estimates.LogCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.StructuredHeightMass
 
 namespace OAI
 

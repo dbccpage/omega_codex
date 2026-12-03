@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.PolynomialFiltration
-import linear_algebra.matrix_exponent.integral.upper.PolynomialWeightFamily
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.PolynomialFiltration
+import LinearAlgebra.MatrixExponent.Integral.Upper.PolynomialWeightFamily
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

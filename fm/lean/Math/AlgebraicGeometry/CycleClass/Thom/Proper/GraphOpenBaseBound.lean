@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.proper.GraphLocalBound
+import AlgebraicGeometry.CycleClass.Thom.Proper.GraphLocalBound
 import Mathlib.Topology.Maps.Basic
 
 /-! # Graph Open Base Bound -/

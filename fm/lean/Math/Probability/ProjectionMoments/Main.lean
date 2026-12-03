@@ -1,4 +1,4 @@
-import probability.projection_moments.SphereWeights
+import Probability.ProjectionMoments.SphereWeights
 
 namespace OAI
 

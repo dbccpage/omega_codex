@@ -1,5 +1,5 @@
-import hierarchy.DescentIncomingHosts
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentIncomingHosts
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # Exact public host addresses for a dyadically rounded original schedule -/

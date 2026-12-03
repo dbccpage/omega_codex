@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CauchyParameterCoefficients
+import AlgebraicGeometry.Comparison.Betti.CauchyParameterCoefficients
 
 /-! # Cauchy Polynomials -/
 

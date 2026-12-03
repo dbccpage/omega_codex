@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.CharacterScalingSq
-import representation_theory.weil.adelic_splitting.PhaseFourier
-import representation_theory.weil.adelic_splitting.RapidFunctions
+import RepresentationTheory.Weil.AdelicSplitting.CharacterScalingSq
+import RepresentationTheory.Weil.AdelicSplitting.PhaseFourier
+import RepresentationTheory.Weil.AdelicSplitting.RapidFunctions
 
 /-! # Archimedean Phase Plancherel -/
 

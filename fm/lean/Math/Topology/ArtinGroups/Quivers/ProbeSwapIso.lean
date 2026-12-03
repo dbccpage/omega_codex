@@ -1,10 +1,10 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.functors.ComplexInitial
-import topology.artin_groups.functors.ComplexPureLayer
-import topology.artin_groups.harmonic.FinsuppMapDomainFiber
-import topology.artin_groups.complexes.PacketPermExterior
-import topology.artin_groups.quivers.ProbeVertex
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Functors.ComplexInitial
+import Topology.ArtinGroups.Functors.ComplexPureLayer
+import Topology.ArtinGroups.Harmonic.FinsuppMapDomainFiber
+import Topology.ArtinGroups.Complexes.PacketPermExterior
+import Topology.ArtinGroups.Quivers.ProbeVertex
 
 namespace OAI
 

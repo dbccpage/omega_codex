@@ -1,4 +1,4 @@
-import computability.depth_three.FiniteProbability
+import Computability.DepthThree.FiniteProbability
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Tactic.NormNum
 

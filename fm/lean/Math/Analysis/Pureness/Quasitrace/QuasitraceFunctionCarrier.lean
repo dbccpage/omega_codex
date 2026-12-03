@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.ComplexQuasitraceBounds
+import Analysis.Pureness.Quasitrace.ComplexQuasitraceBounds
 import Mathlib.Analysis.Convex.Function
 
 namespace OAI

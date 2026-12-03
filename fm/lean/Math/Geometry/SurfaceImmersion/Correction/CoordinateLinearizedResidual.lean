@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CoordinatePolynomialRealization
+import Geometry.SurfaceImmersion.Correction.CoordinatePolynomialRealization
 
 namespace OAI
 

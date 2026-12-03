@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CutCoreNumber
-import analysis.coulomb_ionization.form_domain.BlockEnergetics
+import Analysis.CoulombIonization.Variational.CutCoreNumber
+import Analysis.CoulombIonization.FormDomain.BlockEnergetics
 
 namespace OAI
 

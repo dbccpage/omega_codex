@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ArchimedeanBase
-import representation_theory.weil.unitary_splitting.QuadraticNorm
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanBase
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticNorm
 
 /-! # Archimedean Norm Coordinates -/
 

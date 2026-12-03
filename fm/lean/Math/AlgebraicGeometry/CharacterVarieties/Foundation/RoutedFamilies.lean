@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.PatchCycles
+import AlgebraicGeometry.CharacterVarieties.Foundation.PatchCycles
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.functor.SingleEdge
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleEdge
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Homology Coefficient -/
 

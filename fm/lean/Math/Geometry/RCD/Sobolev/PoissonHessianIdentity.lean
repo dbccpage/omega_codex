@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalPoissonHessianPairing
+import Geometry.RCD.Sobolev.LocalPoissonHessianPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.WeilNaturalityCover
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizationWeilCompatibility
+import AlgebraicGeometry.AbelianScheme.TateComparison.WeilNaturalityCover
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizationWeilCompatibility
 
 /-! # Polarization Weil Naturality -/
 

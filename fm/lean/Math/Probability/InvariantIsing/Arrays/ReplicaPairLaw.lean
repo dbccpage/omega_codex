@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralGGGeometry
-import probability.ising_perceptron.OrderedQuantile
+import Probability.InvariantIsing.Spectral.SpectralGGGeometry
+import Probability.IsingPerceptron.OrderedQuantile
 
 namespace OAI
 

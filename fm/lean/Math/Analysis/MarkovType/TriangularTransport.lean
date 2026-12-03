@@ -1,5 +1,5 @@
-import analysis.markov_type.TriangularBasic
-import analysis.markov_type.FiniteMatching
+import Analysis.MarkovType.TriangularBasic
+import Analysis.MarkovType.FiniteMatching
 import Mathlib.Data.Fin.Rev
 import Mathlib.Tactic.NormNum
 

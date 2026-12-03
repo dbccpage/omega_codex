@@ -1,5 +1,5 @@
-import analysis.pde.green.BoundedGreen
-import linear_algebra.moore.OuterPencil
+import Analysis.PDE.Green.BoundedGreen
+import LinearAlgebra.Moore.OuterPencil
 
 /-! The determinant-segment energy comparison, with the cofactor estimate
 derived from actual zero-boundary integration by parts. -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginRank
-import hierarchy.DescentRetainedPhysicalTarget
-import hierarchy.DescentPhysicalBankPrimitive
+import Hierarchy.DescentResetOriginRank
+import Hierarchy.DescentRetainedPhysicalTarget
+import Hierarchy.DescentPhysicalBankPrimitive
 
 namespace OAI
 /-! # Predecessor coordinates on every primary row of the actual reset -/

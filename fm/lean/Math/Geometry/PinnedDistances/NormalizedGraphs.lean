@@ -1,4 +1,4 @@
-import geometry.pinned_distances.LimitObstruction
+import Geometry.PinnedDistances.LimitObstruction
 
 namespace OAI
 

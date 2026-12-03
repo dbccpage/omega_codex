@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.boundary.InverseOperator
-import analysis.pde.dirichlet.ClassicalLinearIdentification
-import analysis.pde.dirichlet.periodic.MooreBarrier
-import analysis.pde.weak.PeriodicDirichletSublevel
+import Analysis.PDE.Dirichlet.Boundary.InverseOperator
+import Analysis.PDE.Dirichlet.ClassicalLinearIdentification
+import Analysis.PDE.Dirichlet.Periodic.MooreBarrier
+import Analysis.PDE.Weak.PeriodicDirichletSublevel
 
 noncomputable section
 open Set Module Filter

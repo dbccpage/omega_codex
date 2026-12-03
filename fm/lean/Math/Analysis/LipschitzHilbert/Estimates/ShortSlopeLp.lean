@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ShortL2Operator
+import Analysis.LipschitzHilbert.Estimates.ShortL2Operator
 
 namespace OAI
 

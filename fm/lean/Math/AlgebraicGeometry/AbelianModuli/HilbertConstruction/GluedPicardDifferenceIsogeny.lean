@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GluedPicardDifferenceMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.MorphismPropertyOpenDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.RepresentedDifferenceDualData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GluedPicardDifferenceMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.MorphismPropertyOpenDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RepresentedDifferenceDualData
 
 /-! # Glued Picard Difference Isogeny -/
 

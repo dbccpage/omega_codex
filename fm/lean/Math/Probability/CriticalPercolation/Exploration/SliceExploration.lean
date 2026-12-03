@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.CutEdges
-import probability.critical_percolation.graph_geometry.OpenGraphIso
-import probability.critical_percolation.product_measure.LevelCutProbability
-import probability.critical_percolation.product_measure.LevelContactMeasurability
+import Probability.CriticalPercolation.GraphGeometry.CutEdges
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
+import Probability.CriticalPercolation.ProductMeasure.LevelCutProbability
+import Probability.CriticalPercolation.ProductMeasure.LevelContactMeasurability
 
 namespace OAI
 

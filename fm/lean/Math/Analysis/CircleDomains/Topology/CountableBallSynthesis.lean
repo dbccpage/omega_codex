@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteBallSynthesis
-import analysis.circle_domains.sobolev.MonotoneL2Limit
+import Analysis.CircleDomains.Topology.FiniteBallSynthesis
+import Analysis.CircleDomains.Sobolev.MonotoneL2Limit
 
 namespace OAI
 

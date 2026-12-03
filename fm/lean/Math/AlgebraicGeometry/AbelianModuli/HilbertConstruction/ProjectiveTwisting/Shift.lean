@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Addition
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorInverse
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.AssociatorGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorInverse
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.AssociatorGluing
 
 /-! # Shift -/
 

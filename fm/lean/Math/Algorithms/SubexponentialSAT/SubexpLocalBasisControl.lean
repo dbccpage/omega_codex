@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLocalBasisState
-import algorithms.subexponential_sat.subexp.LocalBasisBatchProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLocalBasisState
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchProgram
 
 namespace OAI.Algorithms
 

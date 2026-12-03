@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.BinaryPriorSupport
-import number_theory.ostmann.characters.TemplateWords
+import NumberTheory.Ostmann.Characters.BinaryPriorSupport
+import NumberTheory.Ostmann.Characters.TemplateWords
 
 namespace OAI
 

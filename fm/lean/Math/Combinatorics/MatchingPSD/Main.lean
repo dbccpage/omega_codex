@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.NumericalBounds
+import Combinatorics.MatchingPSD.NumericalBounds
 
 namespace OAI
 

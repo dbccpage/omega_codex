@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Grid
-import number_theory.dirichlet_l.descent.DivisorExtraction
+import NumberTheory.DirichletL.Descent.Grid
+import NumberTheory.DirichletL.Descent.DivisorExtraction
 
 namespace OAI
 

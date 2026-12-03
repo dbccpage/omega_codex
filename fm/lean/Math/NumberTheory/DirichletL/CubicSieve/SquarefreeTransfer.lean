@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.LogarithmicSectors
+import NumberTheory.DirichletL.QuadraticSieve.LogarithmicSectors
 
 namespace OAI
 

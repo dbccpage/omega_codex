@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.RealMarkedModels
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.RealMarkedModels
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.FullCornerPreparation
-import analysis.kadison_kastler.FullMatrixInjectivity
-import analysis.kadison_kastler.CommonMatrixPreparation
-import analysis.kadison_kastler.TypeIIIProjectionComparison
-import analysis.kadison_kastler.ProperInfiniteProjectionCopies
+import Analysis.KadisonKastler.FullCornerPreparation
+import Analysis.KadisonKastler.FullMatrixInjectivity
+import Analysis.KadisonKastler.CommonMatrixPreparation
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.ProperInfiniteProjectionCopies
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.FormalBoxes
-import geometry.split_tangent.RationalTrivialization
-import geometry.split_tangent.TwistedCurveTensor
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.FormalBoxes
+import Geometry.SplitTangent.RationalTrivialization
+import Geometry.SplitTangent.TwistedCurveTensor
 
 namespace OAI
 

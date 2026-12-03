@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CommonGeneratedTwist
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorEquivalence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CommonGeneratedTwist
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorEquivalence
 
 /-! # Coherent Line Generators -/
 

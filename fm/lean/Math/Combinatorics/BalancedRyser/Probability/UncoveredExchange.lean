@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.deletion.Deletion
-import combinatorics.balanced_ryser.incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Deletion.Deletion
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
 
 namespace OAI
 

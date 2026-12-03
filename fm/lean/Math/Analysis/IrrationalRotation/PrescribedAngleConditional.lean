@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ContinuousCounterexample
-import analysis.irrational_rotation.rotation.CircleParametersExistence
-import analysis.irrational_rotation.rotation.CircleMeasurableObstruction
-import analysis.irrational_rotation.analysis.ContinuousCounterexampleAssembly
+import Analysis.IrrationalRotation.Model.ContinuousCounterexample
+import Analysis.IrrationalRotation.Rotation.CircleParametersExistence
+import Analysis.IrrationalRotation.Rotation.CircleMeasurableObstruction
+import Analysis.IrrationalRotation.Analysis.ContinuousCounterexampleAssembly
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula
 
 namespace OAI

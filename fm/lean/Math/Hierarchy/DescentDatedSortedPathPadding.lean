@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSortedPathSocket
-import hierarchy.DescentPhysicalRosterPrefix
+import Hierarchy.DescentDatedSortedPathSocket
+import Hierarchy.DescentPhysicalRosterPrefix
 
 namespace OAI
 /-! # Both physical donor coordinates survive padding the old host rack -/

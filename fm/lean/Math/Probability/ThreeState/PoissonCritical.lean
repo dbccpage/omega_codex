@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.PoissonBounds
+import Probability.ThreeState.PoissonBounds
 
 namespace OAI
 

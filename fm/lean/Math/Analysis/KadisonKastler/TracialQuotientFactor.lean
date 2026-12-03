@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialQuotientRepresentation
-import analysis.kadison_kastler.TraceLimits
+import Analysis.KadisonKastler.TracialQuotientRepresentation
+import Analysis.KadisonKastler.TraceLimits
 
 namespace OAI
 

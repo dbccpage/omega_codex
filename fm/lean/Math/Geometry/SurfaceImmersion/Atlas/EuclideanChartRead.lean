@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.EuclideanRestoration
-import geometry.surface_immersion.atlas.VectorChartRead
+import Geometry.SurfaceImmersion.Geometry.EuclideanRestoration
+import Geometry.SurfaceImmersion.Atlas.VectorChartRead
 
 namespace OAI
 

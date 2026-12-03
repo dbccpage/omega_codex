@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMCatalystArchiveBoot
-import hierarchy.ProtocolRAMCoreRouteMount
-import hierarchy.ProtocolRAMCalendarEconomicStart
-import hierarchy.ProtocolRAMCalendarEconomicTail
-import hierarchy.ProtocolRAMPacked
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMCatalystArchiveBoot
+import Hierarchy.ProtocolRAMCoreRouteMount
+import Hierarchy.ProtocolRAMCalendarEconomicStart
+import Hierarchy.ProtocolRAMCalendarEconomicTail
+import Hierarchy.ProtocolRAMPacked
 
 namespace OAI
 /-! # One original permutation header for routing, economic controls and the reserve ledger -/

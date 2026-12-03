@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.VerticalResidual
-import mathematical_physics.continuum_coulomb.one_particle.PlanarCutoffTail
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarCutoffTail
 
 namespace OAI
 

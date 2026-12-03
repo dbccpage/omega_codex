@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualWeightedLog
-import analysis.affine_bernstein.TubeMetricPositivity
-import analysis.affine_bernstein.TubeCompactIntegral
+import Analysis.AffineBernstein.ActualWeightedLog
+import Analysis.AffineBernstein.TubeMetricPositivity
+import Analysis.AffineBernstein.TubeCompactIntegral
 
 namespace OAI
 

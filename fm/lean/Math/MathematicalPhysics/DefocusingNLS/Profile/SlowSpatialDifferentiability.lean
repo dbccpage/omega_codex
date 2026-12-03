@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowKernelDomination
+import MathematicalPhysics.DefocusingNLS.Profile.SlowKernelDomination
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.CharacterSamplingLp
-import analysis.irrational_rotation.sampling.CharacterSamplingRealization
+import Analysis.IrrationalRotation.Sampling.CharacterSamplingLp
+import Analysis.IrrationalRotation.Sampling.CharacterSamplingRealization
 
 namespace OAI
 

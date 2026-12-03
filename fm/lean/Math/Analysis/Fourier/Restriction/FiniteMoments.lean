@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Amplitude
+import Analysis.Fourier.Restriction.Amplitude
 
 open scoped BigOperators
 noncomputable section

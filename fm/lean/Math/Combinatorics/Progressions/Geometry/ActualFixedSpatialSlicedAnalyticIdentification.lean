@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedFixedPathSlicedNativeAmbientComparison
-import combinatorics.progressions.sampling.ActualFixedSpatialSlicedForecastSourceLaw
+import Combinatorics.Progressions.Dynamics.AllocatedFixedPathSlicedNativeAmbientComparison
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialSlicedForecastSourceLaw
 
 namespace OAI
 

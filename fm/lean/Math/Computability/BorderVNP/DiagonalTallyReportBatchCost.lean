@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportBatch
+import Computability.BorderVNP.DiagonalTallyReportBatch
 
 /-! # Sparse total native charge over the owning team's true cells -/
 

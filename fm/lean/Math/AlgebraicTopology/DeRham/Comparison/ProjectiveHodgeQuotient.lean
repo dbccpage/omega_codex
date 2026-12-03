@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ManifoldHodgeQuotient
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicTopology.DeRham.Comparison.ManifoldHodgeQuotient
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Projective Hodge Quotient -/
 

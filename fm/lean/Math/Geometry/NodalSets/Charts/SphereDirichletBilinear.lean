@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereEnergyBilinear
-import geometry.nodal_sets.spectral.SphereRayleighQuotient
+import Geometry.NodalSets.Charts.SphereEnergyBilinear
+import Geometry.NodalSets.Spectral.SphereRayleighQuotient
 
 namespace OAI
 

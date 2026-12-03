@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.foulkes_sixth.PlethDual
-import representation_theory.foulkes_sixth.Vanishing
-import representation_theory.foulkes_sixth.Rows
+import RepresentationTheory.FoulkesSixth.PlethDual
+import RepresentationTheory.FoulkesSixth.Vanishing
+import RepresentationTheory.FoulkesSixth.Rows
 
 namespace OAI
 

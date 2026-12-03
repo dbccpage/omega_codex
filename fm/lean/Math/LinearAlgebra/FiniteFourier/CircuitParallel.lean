@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.CircuitComposition
-import linear_algebra.finite_fourier.CircuitReindex
-import linear_algebra.finite_fourier.CircuitLinearity
+import LinearAlgebra.FiniteFourier.CircuitComposition
+import LinearAlgebra.FiniteFourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.CircuitLinearity
 
 /-! # Parallel copies of binary linear circuits -/
 

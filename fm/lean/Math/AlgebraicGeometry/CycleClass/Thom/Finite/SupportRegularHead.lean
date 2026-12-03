@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.finite.RegularPrimeEquation
-import algebraic_geometry.cycle_class.thom.EqualCodimensionStalkPrimes
+import AlgebraicGeometry.CycleClass.Thom.Finite.RegularPrimeEquation
+import AlgebraicGeometry.CycleClass.Thom.EqualCodimensionStalkPrimes
 
 /-! # Support Regular Head -/
 

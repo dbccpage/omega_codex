@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentWeightFinite
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Existence
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentWeightFinite
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Existence
 
 /-! # Negative Laurent Count -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedNativeCells
-import hierarchy.DescentPackedCensusPorts
-import hierarchy.DescentSeedWorld
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentSeedNativeCells
+import Hierarchy.DescentPackedCensusPorts
+import Hierarchy.DescentSeedWorld
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Initial packed census words from the fixed original physical graph -/

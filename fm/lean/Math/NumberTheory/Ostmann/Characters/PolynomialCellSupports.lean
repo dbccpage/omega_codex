@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialCellVariation
+import NumberTheory.Ostmann.Characters.PolynomialCellVariation
 
 namespace OAI
 

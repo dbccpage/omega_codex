@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramRecords
-import algorithms.subexponential_sat.sqrt_log.LeafOuterNativeReferences
-import algorithms.subexponential_sat.sqrt_log.LeafProgramMass
-import algorithms.subexponential_sat.sqrt_log.LeafProgramMarked
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCandidate
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CanonicalWordProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramRecords
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterNativeReferences
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramMass
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramMarked
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCandidate
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CanonicalWordProgram
 
 /-! The actual marked-clause collector generalized to the frozen 40/896 leaf
 bank. Its parser and adder are the original measured finite programs. All

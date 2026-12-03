@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetSteps
-import computability.border_vnp.CellProfileCost
+import Computability.BorderVNP.CellGadgetSteps
+import Computability.BorderVNP.CellProfileCost
 
 /-! # Actual private work of the factor, range and count-row scans
 

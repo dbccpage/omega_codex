@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.AxisCutCommutation
-import group_theory.simple_amenable.polygon_geometry.AxisAnchorFamily
+import GroupTheory.SimpleAmenable.CentralCovers.AxisCutCommutation
+import GroupTheory.SimpleAmenable.PolygonGeometry.AxisAnchorFamily
 
 namespace OAI
 

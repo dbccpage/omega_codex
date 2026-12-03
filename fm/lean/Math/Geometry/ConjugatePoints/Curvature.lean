@@ -1,5 +1,5 @@
-import geometry.conjugate_points.Index
-import geometry.conjugate_points.CompactMetric
+import Geometry.ConjugatePoints.Index
+import Geometry.ConjugatePoints.CompactMetric
 
 namespace OAI
 

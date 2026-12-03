@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationFieldRead
-import computability.vpvnp.PairSimulationMapLookup
+import Computability.VPVNP.PairSimulationFieldRead
+import Computability.VPVNP.PairSimulationMapLookup
 
 /-!
 # Reading and decoding one selector inside a vertex call

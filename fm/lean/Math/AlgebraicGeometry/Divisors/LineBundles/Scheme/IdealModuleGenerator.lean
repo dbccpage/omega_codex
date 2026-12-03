@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.IdealModule
-import algebraic_geometry.divisors.line_bundles.RegularPrincipalGenerator
-import algebraic_geometry.divisors.line_bundles.module.SectionHom
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealModule
+import AlgebraicGeometry.Divisors.LineBundles.RegularPrincipalGenerator
+import AlgebraicGeometry.Divisors.LineBundles.Module.SectionHom
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 
 /-! # Ideal Module Generator -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentNextSignedTables
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentNextSignedTables
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! Shared format pages and the full block-by-signed-socket successor publication. -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.PairTerminalPackedPrefix
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.PairTerminalPackedPrefix
 
 /-!
 # Selected refresh data in the physical DFS memory

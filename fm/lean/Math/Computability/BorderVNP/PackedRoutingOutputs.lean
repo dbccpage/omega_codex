@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSuppliedOffsets
-import computability.border_vnp.PackedCableTriples
-import computability.border_vnp.GeometryOutputPrefix
+import Computability.BorderVNP.PackedSuppliedOffsets
+import Computability.BorderVNP.PackedCableTriples
+import Computability.BorderVNP.GeometryOutputPrefix
 
 /-! # The packed geometry result array consumed by routing
 

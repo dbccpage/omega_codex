@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MajorArcGlobalMean
-import number_theory.two_point.fourier.MajorArcGlobalRate
-import number_theory.two_point.fourier.MajorArcPrefixCutoff
+import NumberTheory.TwoPoint.Fourier.MajorArcGlobalMean
+import NumberTheory.TwoPoint.Fourier.MajorArcGlobalRate
+import NumberTheory.TwoPoint.Fourier.MajorArcPrefixCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalTerminalMass
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.PhysicalTerminalMass
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # Port widths of the terminal word layout of a physical program -/

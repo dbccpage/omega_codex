@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.CyclicLattices
+import AlgebraicGeometry.Seshadri.Interpolation.CyclicLattices
 
 namespace OAI
 

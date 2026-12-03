@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.BoundaryProfileCoordinates
+import Geometry.SurfaceImmersion.Primitive.BoundaryProfileCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeJobsStage
-import algorithms.subexponential_sat.SubexpActualSourceCorrectness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeJobsStage
+import Algorithms.SubexponentialSAT.SubexpActualSourceCorrectness
 
 namespace OAI.Algorithms
 

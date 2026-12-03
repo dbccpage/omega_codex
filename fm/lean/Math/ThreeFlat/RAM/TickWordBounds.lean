@@ -1,6 +1,6 @@
-import three_flat.ram.TickMemoryLayout
-import three_flat.ram.TickShape
-import three_flat.ram.ContractionLookup
+import ThreeFlat.RAM.TickMemoryLayout
+import ThreeFlat.RAM.TickShape
+import ThreeFlat.RAM.ContractionLookup
 
 namespace OAI
 namespace ThreeFlat.RAM.TickActiveROM

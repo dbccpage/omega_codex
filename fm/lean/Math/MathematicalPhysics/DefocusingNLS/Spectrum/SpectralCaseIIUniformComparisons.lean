@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMixedUniformComparisons
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMixedUniformComparisons
 
 namespace OAI
 

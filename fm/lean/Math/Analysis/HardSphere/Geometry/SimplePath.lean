@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.paths.AdmissiblePair
+import Analysis.HardSphere.Paths.AdmissiblePair
 
 namespace OAI
 

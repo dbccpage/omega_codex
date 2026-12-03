@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExternalEvaluationTerms
-import algebra.auslander_reiten.tensor.ExternalTensorScalarPure
-import algebra.auslander_reiten.tensor.ExternalTensorRegular
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationTerms
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarPure
+import Algebra.AuslanderReiten.Tensor.ExternalTensorRegular
 
 namespace OAI
 

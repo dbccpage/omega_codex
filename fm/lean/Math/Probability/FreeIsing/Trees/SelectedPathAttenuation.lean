@@ -1,7 +1,7 @@
-import probability.free_ising.conditioning.Attenuation
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.trees.ConeSelectedFieldAttenuation
-import probability.free_ising.trees.SelectedPathLocality
+import Probability.FreeIsing.Conditioning.Attenuation
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Trees.ConeSelectedFieldAttenuation
+import Probability.FreeIsing.Trees.SelectedPathLocality
 
 namespace OAI
 

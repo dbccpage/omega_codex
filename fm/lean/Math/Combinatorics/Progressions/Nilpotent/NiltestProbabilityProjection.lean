@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.ExternalFamilyCircleProjection
-import combinatorics.progressions.linear.RationalKernelInvariance
+import Combinatorics.Progressions.Linear.ExternalFamilyCircleProjection
+import Combinatorics.Progressions.Linear.RationalKernelInvariance
 
 namespace OAI
 

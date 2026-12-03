@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphLiftJacobian
+import MeasureTheory.Falconer.Graphs.GraphLiftJacobian
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
 
 namespace OAI

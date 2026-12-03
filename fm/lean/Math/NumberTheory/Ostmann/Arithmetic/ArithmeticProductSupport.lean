@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticSupportRate
-import number_theory.ostmann.characters.TreeProductDisintegration
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSupportRate
+import NumberTheory.Ostmann.Characters.TreeProductDisintegration
 
 namespace OAI
 

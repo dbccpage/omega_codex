@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionFourCommandLarge
-import computability.near_square_root.CRTPositionFourCommandCutoff
-import computability.near_square_root.CRTPositionSmallCommand
+import Computability.NearSquareRoot.CRTPositionFourCommandLarge
+import Computability.NearSquareRoot.CRTPositionFourCommandCutoff
+import Computability.NearSquareRoot.CRTPositionSmallCommand
 
 /-! # One position command for every address width
 

@@ -1,4 +1,4 @@
-import model_theory.choiceless.Flows
+import ModelTheory.Choiceless.Flows
 
 namespace OAI
 

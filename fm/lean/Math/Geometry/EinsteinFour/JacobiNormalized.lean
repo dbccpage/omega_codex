@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiInverse
+import Geometry.EinsteinFour.JacobiInverse
 import Mathlib.Analysis.Calculus.DSlope
 
 namespace OAI

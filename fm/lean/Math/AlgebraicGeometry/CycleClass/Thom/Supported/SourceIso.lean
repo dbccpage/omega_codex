@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedThomRelative
-import algebraic_geometry.cycle_class.thom.closed.SupportResolution
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportIs
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedThomRelative
+import AlgebraicGeometry.CycleClass.Thom.Closed.SupportResolution
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportIs
 
 /-! # Source Iso -/
 

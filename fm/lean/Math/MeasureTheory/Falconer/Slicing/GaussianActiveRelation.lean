@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianPrunedPair
-import measure_theory.falconer.slicing.GaussianActiveLoss
+import MeasureTheory.Falconer.Slicing.GaussianPrunedPair
+import MeasureTheory.Falconer.Slicing.GaussianActiveLoss
 
 namespace OAI
 

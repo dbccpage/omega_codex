@@ -1,4 +1,4 @@
-import computability.superstring.FibreSelect
+import Computability.Superstring.FibreSelect
 
 namespace OAI
 

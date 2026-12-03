@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.prefix_radix.Intervals
+import Analysis.PrefixRadix.Intervals
 
 namespace OAI
 

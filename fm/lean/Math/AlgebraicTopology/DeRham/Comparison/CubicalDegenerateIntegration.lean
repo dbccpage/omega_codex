@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CubicalDegeneracyOperators
-import algebraic_topology.de_rham.comparison.ComplexCubeIntegration
+import AlgebraicTopology.DeRham.Comparison.CubicalDegeneracyOperators
+import AlgebraicTopology.DeRham.Comparison.ComplexCubeIntegration
 
 /-! # Cubical Degenerate Integration -/
 

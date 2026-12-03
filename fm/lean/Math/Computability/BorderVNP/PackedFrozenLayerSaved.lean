@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenLayerTape
-import computability.border_vnp.PackedInheritedHookLive
-import computability.border_vnp.PackedInheritedDenseOrder
+import Computability.BorderVNP.PackedFrozenLayerTape
+import Computability.BorderVNP.PackedInheritedHookLive
+import Computability.BorderVNP.PackedInheritedDenseOrder
 
 /-! # Immutable interval tape on the represented dense saved layout
 

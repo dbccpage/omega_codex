@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingDescent
-import computability.border_vnp.BranchSpecializationConstants
+import Computability.BorderVNP.CrossingDescent
+import Computability.BorderVNP.BranchSpecializationConstants
 
 /-!
 # Joint reduction of the shortening and auxiliary gadget tables

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SurfaceDirectionJet
-import geometry.surface_immersion.geometry.ProjectionSingularDirection
+import Geometry.SurfaceImmersion.Geometry.SurfaceDirectionJet
+import Geometry.SurfaceImmersion.Geometry.ProjectionSingularDirection
 
 namespace OAI
 

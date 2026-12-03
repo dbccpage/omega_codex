@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.KernelLimit
+import Analysis.HyperbolicCones.KernelLimit
 
 namespace OAI
 

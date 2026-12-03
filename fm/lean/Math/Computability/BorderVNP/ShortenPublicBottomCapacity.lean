@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicSubdivisionRows
-import computability.border_vnp.PackedGridBatch
-import computability.border_vnp.PackedGridRepeat
+import Computability.BorderVNP.ShortenPublicSubdivisionRows
+import Computability.BorderVNP.PackedGridBatch
+import Computability.BorderVNP.PackedGridRepeat
 
 /-!
 # Bottom grid rows and the actual site moves at the start of an epoch

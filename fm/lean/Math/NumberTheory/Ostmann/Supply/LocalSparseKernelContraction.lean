@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.SparseKernelLocalBlocks
-import number_theory.ostmann.characters.SparseKernelUnitFactor
-import number_theory.ostmann.characters.SparseKernelScalarRange
-import number_theory.ostmann.characters.SparseScalarNorm
+import NumberTheory.Ostmann.Characters.SparseKernelLocalBlocks
+import NumberTheory.Ostmann.Characters.SparseKernelUnitFactor
+import NumberTheory.Ostmann.Characters.SparseKernelScalarRange
+import NumberTheory.Ostmann.Characters.SparseScalarNorm
 
 namespace OAI
 

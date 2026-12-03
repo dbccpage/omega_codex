@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.rational.ProEtaleCoefficients
-import algebraic_geometry.formal_geometry.completion.Cohomology
+import NumberTheory.PadicHodge.GeometricComparison.Rational.ProEtaleCoefficients
+import AlgebraicGeometry.FormalGeometry.Completion.Cohomology
 
 /-! # Cohomology Linearity -/
 

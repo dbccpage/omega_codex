@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SchwarzschildConnection
+import Geometry.Relativity.CKS.SchwarzschildConnection
 
 namespace OAI
 

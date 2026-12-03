@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideScatterOrder
-import hierarchy.TaggedWideSpillLayout
+import Hierarchy.TaggedWideScatterOrder
+import Hierarchy.TaggedWideSpillLayout
 
 namespace OAI
 /-! # Physical nonoverlap of the three corrected role archives and every subsequent control scatter -/

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.TensorSmoothing
-import geometry.immersion.closed_surface.TensorCoordinates
-import geometry.immersion.closed_surface.ChartModel
+import Geometry.SurfaceImmersion.Correction.TensorSmoothing
+import Geometry.Immersion.ClosedSurface.TensorCoordinates
+import Geometry.Immersion.ClosedSurface.ChartModel
 
 namespace OAI
 

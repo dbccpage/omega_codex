@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.RationalMatrices
-import representation_theory.restricted_tilting.LaurentPolynomialSeparation
+import RepresentationTheory.RestrictedTilting.RationalMatrices
+import RepresentationTheory.RestrictedTilting.LaurentPolynomialSeparation
 
 namespace OAI
 

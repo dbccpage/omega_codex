@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ThinCellNormalized
-import number_theory.cubic_moment.estimates.SmallBBilinearLog
+import NumberTheory.CubicMoment.Estimates.ThinCellNormalized
+import NumberTheory.CubicMoment.Estimates.SmallBBilinearLog
 
 namespace OAI
 

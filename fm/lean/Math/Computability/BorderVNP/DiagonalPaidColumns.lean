@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarNativeReaderExists
-import computability.border_vnp.DiagonalPrimeFieldStretch
+import Computability.BorderVNP.DiagonalCalendarNativeReaderExists
+import Computability.BorderVNP.DiagonalPrimeFieldStretch
 
 /-! # The signed native columns and the border stretch lemma -/
 

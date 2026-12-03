@@ -1,7 +1,7 @@
-import analysis.operator_algebra.DensityQuadraticCompression
-import analysis.operator_algebra.NormalizedExpectationRoots
-import analysis.pure_infiniteness.NormalizedQuadraticEstimate
-import analysis.nuclearity.SpatialCoefficientEstimate
+import Analysis.OperatorAlgebra.DensityQuadraticCompression
+import Analysis.OperatorAlgebra.NormalizedExpectationRoots
+import Analysis.PureInfiniteness.NormalizedQuadraticEstimate
+import Analysis.Nuclearity.SpatialCoefficientEstimate
 
 namespace OAI
 

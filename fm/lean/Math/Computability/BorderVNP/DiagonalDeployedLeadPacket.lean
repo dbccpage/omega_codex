@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedLeadClock
-import computability.border_vnp.DiagonalBootedLeadInput
+import Computability.BorderVNP.DiagonalDeployedLeadClock
+import Computability.BorderVNP.DiagonalBootedLeadInput
 
 /-! # The Fourier reader on the physically installed frozen signed tape -/
 

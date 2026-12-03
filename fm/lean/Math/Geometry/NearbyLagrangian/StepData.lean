@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.CriticalLocus
+import Geometry.NearbyLagrangian.CriticalLocus
 
 namespace OAI
 

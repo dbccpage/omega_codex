@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FieldPointDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.PELKernelTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FieldPointDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELKernelTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
 
 /-! # Fiber Extension -/
 

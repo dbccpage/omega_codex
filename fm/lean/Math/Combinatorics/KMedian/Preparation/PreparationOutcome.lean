@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.Model
-import combinatorics.k_median.preparation.PreparationClientAssignments
-import combinatorics.k_median.probability.Conditioning
+import Combinatorics.KMedian.Model
+import Combinatorics.KMedian.Preparation.PreparationClientAssignments
+import Combinatorics.KMedian.Probability.Conditioning
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachineDecodeLanguage
-import computability.vpvnp.VerifierMachineDecodeCanonical
+import Computability.VPVNP.VerifierMachineDecodeLanguage
+import Computability.VPVNP.VerifierMachineDecodeCanonical
 
 /-!
 # Correctness of the completed row scan

@@ -1,6 +1,6 @@
-import probability.sat_computability.LowerBounds
-import probability.sat_computability.CertificateSearch
-import mathematical_physics.rapid_forcing.BoundsPrograms
+import Probability.SATComputability.LowerBounds
+import Probability.SATComputability.CertificateSearch
+import MathematicalPhysics.RapidForcing.BoundsPrograms
 
 namespace OAI
 

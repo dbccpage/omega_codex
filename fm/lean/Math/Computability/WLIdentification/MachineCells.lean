@@ -1,4 +1,4 @@
-import computability.wl_identification.CellularCircuits
+import Computability.WLIdentification.CellularCircuits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.ClassicalRegularity
+import MathematicalPhysics.SheetFlows.ClassicalRegularity
 
 namespace OAI
 

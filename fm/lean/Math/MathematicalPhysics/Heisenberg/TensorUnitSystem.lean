@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.GibbsLimits
+import MathematicalPhysics.Heisenberg.GibbsLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationStackTable
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.PairSimulationStackTable
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Private bit-stack storage of the virtual validator

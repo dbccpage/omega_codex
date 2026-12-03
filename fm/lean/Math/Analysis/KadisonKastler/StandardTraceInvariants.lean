@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProductBoundaryCocycle
-import analysis.kadison_kastler.CountableTraceGroup
+import Analysis.KadisonKastler.ProductBoundaryCocycle
+import Analysis.KadisonKastler.CountableTraceGroup
 
 namespace OAI
 

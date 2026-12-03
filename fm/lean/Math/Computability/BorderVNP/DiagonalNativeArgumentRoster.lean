@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCellRoster
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.DiagonalNativeCellRoster
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
 
 /-! # Dispatch owner readback on the complete native signed argument stage -/
 

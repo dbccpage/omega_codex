@@ -1,4 +1,4 @@
-import hierarchy.DescentBaseDepth
+import Hierarchy.DescentBaseDepth
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

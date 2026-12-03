@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.intervals.JCalc
-import geometry.convex.general_mahler.scalar.Stable
+import Geometry.Convex.GeneralMahler.Intervals.JCalc
+import Geometry.Convex.GeneralMahler.Scalar.Stable
 
 namespace OAI
 /-! Finite-real-variable towers in t coordinate. -/

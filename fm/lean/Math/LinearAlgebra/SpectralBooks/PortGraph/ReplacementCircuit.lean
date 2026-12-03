@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.uniform_decorations.GridRoundCircuit
-import linear_algebra.spectral_books.port_graph.CheckedRoleHeader
+import LinearAlgebra.SpectralBooks.UniformDecorations.GridRoundCircuit
+import LinearAlgebra.SpectralBooks.PortGraph.CheckedRoleHeader
 
 /-! # One arithmetic circuit for every output of a replacement round -/
 

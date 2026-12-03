@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
-import geometry.nodal_sets.waves.GaussianBoxBound
+import Geometry.NodalSets.Waves.GaussianBoxBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.IntegrationDerivedNormalization
-import algebraic_geometry.comparison.betti.IntegratedSingularExt
+import AlgebraicGeometry.Comparison.Betti.IntegrationDerivedNormalization
+import AlgebraicGeometry.Comparison.Betti.IntegratedSingularExt
 
 /-! # Integrated Singular Derived Class -/
 

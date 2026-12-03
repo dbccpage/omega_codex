@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.SchemeTangents
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeManifold
+import RepresentationTheory.Theta.Geometric.SchemeTangents
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeManifold
 
 /-! # Tangent Charts -/
 

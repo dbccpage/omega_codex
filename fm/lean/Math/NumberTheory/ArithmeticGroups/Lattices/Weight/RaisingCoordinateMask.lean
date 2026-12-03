@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingSplitFlow
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
-import number_theory.arithmetic_groups.lattices.OperatorWeightMatrix
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingSplitFlow
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.OperatorWeightMatrix
 import Mathlib.LinearAlgebra.Projection
 
 /-! # Raising Coordinate Mask -/

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeLocalSetup
-import algorithms.subexponential_sat.SubexpNodeIndexMaster
-import algorithms.subexponential_sat.SubexpNodeWideLoop
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeLocalSetup
+import Algorithms.SubexponentialSAT.SubexpNodeIndexMaster
+import Algorithms.SubexponentialSAT.SubexpNodeWideLoop
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

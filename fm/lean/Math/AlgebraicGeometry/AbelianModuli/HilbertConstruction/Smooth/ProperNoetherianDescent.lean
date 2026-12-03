@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.NoetherianSchemeDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.SeparatedFiniteCoefficientDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FiniteCoefficientDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.NoetherianSchemeDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SeparatedFiniteCoefficientDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FiniteCoefficientDescent
 
 /-! # Proper Noetherian Descent -/
 

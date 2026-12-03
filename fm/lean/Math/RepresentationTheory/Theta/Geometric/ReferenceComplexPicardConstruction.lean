@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ComplexPicardConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ComplexPicardConstruction
 
 /-! # Reference Complex Picard Construction -/
 

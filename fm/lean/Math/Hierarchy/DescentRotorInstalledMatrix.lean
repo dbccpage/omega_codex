@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorInstalledColumn
+import Hierarchy.DescentRotorInstalledColumn
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

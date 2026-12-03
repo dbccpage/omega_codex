@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATypedBatchRow
+import Computability.BorderVNP.RoutingISATypedBatchRow
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Running every prepared typed cell of the current team -/

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.WorkingLengthWord
-import linear_algebra.finite_fourier.WorkingShortWord
-import linear_algebra.finite_fourier.working_group.WorkingAxisWord
+import LinearAlgebra.FiniteFourier.WorkingLengthWord
+import LinearAlgebra.FiniteFourier.WorkingShortWord
+import LinearAlgebra.FiniteFourier.WorkingGroup.WorkingAxisWord
 
 /-! # Two-scale Fourier words for a group of small axes
 

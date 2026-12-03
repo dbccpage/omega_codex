@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.EndpointCandidates
-import analysis.matrix_signing.optimization.NearestEndpoint
-import analysis.matrix_signing.realization.FilterRealization
-import analysis.matrix_signing.realization.FaceArrayRealization
+import Analysis.MatrixSigning.Potential.EndpointCandidates
+import Analysis.MatrixSigning.Optimization.NearestEndpoint
+import Analysis.MatrixSigning.Realization.FilterRealization
+import Analysis.MatrixSigning.Realization.FaceArrayRealization
 
 namespace OAI
 

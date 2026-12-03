@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.KilledObservable
+import Analysis.HardSphere.Geometry.KilledObservable
 
 namespace OAI
 

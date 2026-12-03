@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.LearningPackedTests
-import optimization.linear_programming.price_game.LearningGenerationCost
-import optimization.linear_programming.price_game.LearningFoldMachine
+import Optimization.LinearProgramming.PriceGame.LearningPackedTests
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
+import Optimization.LinearProgramming.PriceGame.LearningFoldMachine
 
 /-! # A polynomial binary program for extracting comparisons from trial logs -/
 

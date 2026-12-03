@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.CompactFiniteTestControl
+import Probability.InvariantIsing.Spectral.CompactFiniteTestControl
 
 namespace OAI
 

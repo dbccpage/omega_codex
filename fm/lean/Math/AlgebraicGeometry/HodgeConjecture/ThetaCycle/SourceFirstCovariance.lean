@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceHalfDetAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallProjectiveCotangent
-import algebraic_geometry.hodge_conjecture.theta_cycle.IndexedCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.Projection
-import representation_theory.hecke.radial_dilation.SiegelFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceHalfDetAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallProjectiveCotangent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IndexedCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Projection
+import RepresentationTheory.Hecke.RadialDilation.SiegelFrame
 
 /-! # Source First Covariance -/
 

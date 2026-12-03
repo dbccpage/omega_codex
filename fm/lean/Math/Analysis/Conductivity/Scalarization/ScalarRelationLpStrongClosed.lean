@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.scalarization.ScalarRelationStrongClosed
+import Analysis.Conductivity.Scalarization.ScalarRelationStrongClosed
 
 namespace OAI
 

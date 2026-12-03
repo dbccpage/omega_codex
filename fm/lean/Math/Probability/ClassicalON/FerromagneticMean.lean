@@ -1,4 +1,4 @@
-import probability.classical_on.WeightedLinear
+import Probability.ClassicalON.WeightedLinear
 
 namespace OAI
 

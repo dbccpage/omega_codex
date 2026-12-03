@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.graphs.DemandQueryEffectivity
+import Computability.MinUncut.Graphs.DemandQueryEffectivity
 
 namespace OAI
 

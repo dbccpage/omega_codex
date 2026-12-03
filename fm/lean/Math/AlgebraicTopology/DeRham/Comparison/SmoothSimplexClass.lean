@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.SimplexIntegrationCochain
-import analysis.differential_forms.manifold.ClosedPullback
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicTopology.DeRham.Comparison.SimplexIntegrationCochain
+import Analysis.DifferentialForms.Manifold.ClosedPullback
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Smooth Simplex Class -/
 

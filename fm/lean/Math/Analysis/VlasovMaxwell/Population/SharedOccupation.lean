@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SelectionCounts
+import Analysis.VlasovMaxwell.Population.SelectionCounts
 
 namespace OAI
 

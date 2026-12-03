@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.AlgebraTranscendence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.AlgebraTranscendence
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 

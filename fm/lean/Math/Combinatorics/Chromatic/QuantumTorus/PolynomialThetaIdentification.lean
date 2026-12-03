@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.HomogenizedPolynomialSection
+import Combinatorics.Chromatic.GradedAlgebra.HomogenizedPolynomialSection
 
 namespace OAI
 

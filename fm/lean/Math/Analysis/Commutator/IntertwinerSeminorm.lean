@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.IntertwinerCompression
+import Analysis.Commutator.IntertwinerCompression
 
 namespace OAI
 

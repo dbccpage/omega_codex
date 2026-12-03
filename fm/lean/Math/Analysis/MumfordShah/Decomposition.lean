@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.ExteriorPotential
+import Analysis.MumfordShah.ExteriorPotential
 
 namespace OAI
 

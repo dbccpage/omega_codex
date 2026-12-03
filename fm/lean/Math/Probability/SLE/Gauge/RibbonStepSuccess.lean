@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonGoodPrefix
+import Probability.SLE.Gauge.RibbonGoodPrefix
 
 namespace OAI
 

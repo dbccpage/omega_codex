@@ -1,5 +1,5 @@
-import computability.matching_count.ListNumeric
-import combinatorics.perfect_matching.Main
+import Computability.MatchingCount.ListNumeric
+import Combinatorics.PerfectMatching.Main
 
 namespace OAI
 

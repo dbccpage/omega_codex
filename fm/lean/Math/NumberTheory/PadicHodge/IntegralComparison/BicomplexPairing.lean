@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatBoundary
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatBoundary
 import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-! # Bicomplex Pairing -/

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceNodeBankLayout
-import hierarchy.TraceReceiverAge
-import three_flat.diagonal.TickScratchRegion
+import ThreeFlat.Diagonal.TraceNodeBankLayout
+import Hierarchy.TraceReceiverAge
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 /-! # The receiver's S41 controls, S42 header, S43 charge array and S44 node array -/

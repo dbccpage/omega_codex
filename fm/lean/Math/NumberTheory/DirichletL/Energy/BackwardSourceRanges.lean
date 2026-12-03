@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.WidthRanges
-import number_theory.dirichlet_l.energy.StageReserveBounded
+import NumberTheory.DirichletL.Energy.WidthRanges
+import NumberTheory.DirichletL.Energy.StageReserveBounded
 
 namespace OAI
 

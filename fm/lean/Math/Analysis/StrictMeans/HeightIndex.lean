@@ -1,4 +1,4 @@
-import analysis.strict_means.IndexConservation
+import Analysis.StrictMeans.IndexConservation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SeparatedTupleVolume
+import GroupTheory.PolycyclicRecognition.Analysis.SeparatedTupleVolume
 import Mathlib.Topology.Compactness.LocallyCompact
 
 namespace OAI

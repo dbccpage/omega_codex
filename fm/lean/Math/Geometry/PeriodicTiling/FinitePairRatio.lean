@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.FinitePairCounting
+import Geometry.PeriodicTiling.FinitePairCounting
 import Mathlib.Algebra.Order.Field.Rat
 import Mathlib.Algebra.Order.Field.Power
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.diffuse.SupportLimit
-import analysis.finite_factor.diffuse.TracePowers
+import Analysis.FiniteFactor.Diffuse.SupportLimit
+import Analysis.FiniteFactor.Diffuse.TracePowers
 
 namespace OAI
 

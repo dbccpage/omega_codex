@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedPrintedOperands
-import hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeFixedPrintedOperands
+import Hierarchy.ProbeFixedFailureWords
 
 namespace OAI
 /-! # Record and catalogue words used by a paid strip's physical geometry decoder -/

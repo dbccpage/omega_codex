@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.pd.FormsCoefficientMap
-import number_theory.padic_hodge.integral_comparison.BigCrystallineSite
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsCoefficientMap
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineSite
 
 /-! # Form Data -/
 

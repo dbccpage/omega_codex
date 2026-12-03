@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineCommutatorDerivative
+import Analysis.LipschitzHilbert.Fourier.LineCommutatorDerivative
 
 namespace OAI
 

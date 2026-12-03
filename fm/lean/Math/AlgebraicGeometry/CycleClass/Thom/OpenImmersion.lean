@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.GraphOpenImmersion
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
+import AlgebraicGeometry.CycleClass.Thom.GraphOpenImmersion
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
 
 /-! # Open Immersion -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPositionLeaf
-import hierarchy.DescentTerminalEmitterInputFrames
+import Hierarchy.DescentTerminalPositionLeaf
+import Hierarchy.DescentTerminalEmitterInputFrames
 
 namespace OAI
 /-! # Early paid position-gather reaches the scalar fold through the actual native emitter -/

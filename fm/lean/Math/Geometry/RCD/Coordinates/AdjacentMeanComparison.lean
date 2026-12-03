@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ExactNormalizationComparison
-import geometry.rcd.metric.UniformVolumeRatio
+import Geometry.RCD.Coordinates.ExactNormalizationComparison
+import Geometry.RCD.Metric.UniformVolumeRatio
 
 namespace OAI
 

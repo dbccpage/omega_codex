@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.MatrixWhitening
-import probability.sk_gap.localization.BilinearUnion
-import probability.sk_gap.localization.GramUniformRobust
+import Probability.SKGap.Matrix.MatrixWhitening
+import Probability.SKGap.Localization.BilinearUnion
+import Probability.SKGap.Localization.GramUniformRobust
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreEigenoperator
-import analysis.kadison_kastler.RegularSpatialField
+import Analysis.KadisonKastler.RegularCoreEigenoperator
+import Analysis.KadisonKastler.RegularSpatialField
 
 namespace OAI
 

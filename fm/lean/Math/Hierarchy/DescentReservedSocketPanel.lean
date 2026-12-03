@@ -1,5 +1,5 @@
-import hierarchy.DescentReservedSocketTranslation
-import hierarchy.DescentResetContactShapePayload
+import Hierarchy.DescentReservedSocketTranslation
+import Hierarchy.DescentResetContactShapePayload
 
 namespace OAI
 /-! # Reading a structural contact from a prior signed donor, including empty reserved sockets -/

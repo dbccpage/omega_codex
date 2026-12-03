@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ParameterPointTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ParameterPointTransport
 
 /-! # Subgroup From Parameter -/
 

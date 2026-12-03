@@ -1,4 +1,4 @@
-import geometry.nikodym.EndpointLength
+import Geometry.Nikodym.EndpointLength
 
 noncomputable section
 open Set Metric _root_.MeasureTheory

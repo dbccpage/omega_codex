@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentRegisteredMatcherBanks
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentDatedOrdinaryHeld
-import hierarchy.DescentDatedTicketPreparationTotal
-import hierarchy.DescentDatedSignedAny
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentRegisteredMatcherBanks
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedOrdinaryHeld
+import Hierarchy.DescentDatedTicketPreparationTotal
+import Hierarchy.DescentDatedSignedAny
 
 namespace OAI
 /-! Total execution and range preservation of the actual registered ordinary instruction. -/

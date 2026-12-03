@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GroupAmple
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseRationalEnd
-import algebraic_geometry.abelian_scheme.tate_comparison.Cohomology
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
+import AlgebraicGeometry.AbelianScheme.TateComparison.GroupAmple
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseRationalEnd
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
 
 /-! # Albanese Projectivity -/
 

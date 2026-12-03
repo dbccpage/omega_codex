@@ -1,6 +1,6 @@
-import computability.vpvnp.GreedyBasis
-import computability.vpvnp.RankMinors
-import computability.vpvnp.RankPolynomial
+import Computability.VPVNP.GreedyBasis
+import Computability.VPVNP.RankMinors
+import Computability.VPVNP.RankPolynomial
 
 /-!
 # Recovering rank from a weighted determinant

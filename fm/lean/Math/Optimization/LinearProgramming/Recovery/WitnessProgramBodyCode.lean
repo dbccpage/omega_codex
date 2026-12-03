@@ -1,8 +1,8 @@
-import optimization.linear_programming.recovery.MaskedProgramCode
-import optimization.linear_programming.recovery.WitnessSolveCode
-import optimization.linear_programming.recovery.WitnessTableCore
-import optimization.linear_programming.recovery.PublishOdd
-import optimization.linear_programming.ram.CallableOddLeaf
+import Optimization.LinearProgramming.Recovery.MaskedProgramCode
+import Optimization.LinearProgramming.Recovery.WitnessSolveCode
+import Optimization.LinearProgramming.Recovery.WitnessTableCore
+import Optimization.LinearProgramming.Recovery.PublishOdd
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
 
 /-! Shared fixed code for constructing, solving, and publishing a normalized witness. -/
 

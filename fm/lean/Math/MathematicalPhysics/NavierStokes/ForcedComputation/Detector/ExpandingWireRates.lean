@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingAmplitude
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingCenterVelocity
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingStageTimes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingAmplitude
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingCenterVelocity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingStageTimes
 
 namespace OAI
 

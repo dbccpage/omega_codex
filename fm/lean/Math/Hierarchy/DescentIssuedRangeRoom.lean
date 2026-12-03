@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedBranchMachine
-import hierarchy.DescentRegisteredRangeRoom
-import hierarchy.DescentIssuedPrefixPitch
-import hierarchy.DescentIssuedLastReset
-import hierarchy.DescentCalendarRangeReturn
+import Hierarchy.DescentNamedBranchMachine
+import Hierarchy.DescentRegisteredRangeRoom
+import Hierarchy.DescentIssuedPrefixPitch
+import Hierarchy.DescentIssuedLastReset
+import Hierarchy.DescentCalendarRangeReturn
 
 namespace OAI
 /-! # The physical operand geometry on every reached cut of the named register calendar -/

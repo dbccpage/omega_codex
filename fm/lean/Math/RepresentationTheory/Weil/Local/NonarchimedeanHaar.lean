@@ -1,5 +1,5 @@
-import representation_theory.weil.local.CompactApproximation
-import representation_theory.weil.local.Limits
+import RepresentationTheory.Weil.Local.CompactApproximation
+import RepresentationTheory.Weil.Local.Limits
 
 /-! # Nonarchimedean Haar -/
 

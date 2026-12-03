@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstModeColumns
-import number_theory.dirichlet_l.descent.FirstPass
+import NumberTheory.DirichletL.Descent.FirstModeColumns
+import NumberTheory.DirichletL.Descent.FirstPass
 
 namespace OAI
 

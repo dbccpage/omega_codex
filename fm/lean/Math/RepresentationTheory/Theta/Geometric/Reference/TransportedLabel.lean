@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.TransportedFieldMarking
-import representation_theory.theta.geometric.reference.IsoLabels
+import RepresentationTheory.Theta.Geometric.Reference.TransportedFieldMarking
+import RepresentationTheory.Theta.Geometric.Reference.IsoLabels
 
 /-! # Transported Label -/
 

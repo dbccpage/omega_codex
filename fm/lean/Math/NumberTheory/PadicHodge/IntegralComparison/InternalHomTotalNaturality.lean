@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomCechTotal
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalNaturality
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
 
 /-! # Internal Hom Total Naturality -/
 

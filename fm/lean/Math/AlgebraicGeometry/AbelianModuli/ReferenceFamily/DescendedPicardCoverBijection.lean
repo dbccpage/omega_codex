@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CartesianPoints
-import algebraic_geometry.abelian_moduli.reference_family.fixed.PicardUniversal
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousParameterRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Fixed.PicardUniversal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousParameterRecovery
 
 /-! # Descended Picard Cover Bijection -/
 

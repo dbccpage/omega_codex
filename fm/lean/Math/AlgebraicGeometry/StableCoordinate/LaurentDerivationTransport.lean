@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.LaurentPresentation
-import algebraic_geometry.stable_coordinate.LocalizationLND
-import algebraic_geometry.stable_coordinate.GradedRelationSanity
+import AlgebraicGeometry.StableCoordinate.LaurentPresentation
+import AlgebraicGeometry.StableCoordinate.LocalizationLND
+import AlgebraicGeometry.StableCoordinate.GradedRelationSanity
 
 namespace OAI
 

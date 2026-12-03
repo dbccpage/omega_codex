@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.QuadraticSieveDivisorDyadicBasic
+import NumberTheory.Ostmann.QuadraticSieveDivisorDyadicBasic
 
 namespace OAI
 

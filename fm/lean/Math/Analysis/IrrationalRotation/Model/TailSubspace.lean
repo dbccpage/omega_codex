@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.FieldWeightedShift
+import Analysis.IrrationalRotation.Model.FieldWeightedShift
 
 namespace OAI
 

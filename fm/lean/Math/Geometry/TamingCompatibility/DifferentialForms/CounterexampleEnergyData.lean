@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.GeometricQuadraticMass
-import geometry.taming_compatibility.hodge.HodgeCorrectionLimit
+import Geometry.TamingCompatibility.Functional.GeometricQuadraticMass
+import Geometry.TamingCompatibility.Hodge.HodgeCorrectionLimit
 
 namespace OAI
 

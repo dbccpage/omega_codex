@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.UniformRetainedEnergy
+import NumberTheory.DirichletL.Moments.UniformRetainedEnergy
 
 namespace OAI
 

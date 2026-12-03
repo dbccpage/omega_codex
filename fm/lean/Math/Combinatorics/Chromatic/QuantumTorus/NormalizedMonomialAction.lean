@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.MonomialConjugation
+import Combinatorics.Chromatic.QuantumTorus.MonomialConjugation
 
 namespace OAI
 

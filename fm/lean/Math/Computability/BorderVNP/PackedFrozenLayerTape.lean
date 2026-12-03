@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNineWords
-import computability.border_vnp.PackedFrozenTapeSections
-import computability.border_vnp.PackedInheritedLayerActive
+import Computability.BorderVNP.PackedFrozenNineWords
+import Computability.BorderVNP.PackedFrozenTapeSections
+import Computability.BorderVNP.PackedInheritedLayerActive
 
 /-! # Complete immutable tie records on a physical shortening branch
 

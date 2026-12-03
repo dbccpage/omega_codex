@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.TotalCoefficientCoordinates
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Finite.TotalCoefficientCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.CoefficientTotal
 
 /-! # Total Coordinates -/
 

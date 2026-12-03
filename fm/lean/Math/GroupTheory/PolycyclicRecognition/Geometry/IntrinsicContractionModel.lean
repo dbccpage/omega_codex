@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalHeightContractionModel
-import group_theory.polycyclic_recognition.geometry.IntrinsicSmoothCoordinates
-import group_theory.polycyclic_recognition.geometry.ExponentialHomExt
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeightContractionModel
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicSmoothCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHomExt
 
 namespace OAI
 

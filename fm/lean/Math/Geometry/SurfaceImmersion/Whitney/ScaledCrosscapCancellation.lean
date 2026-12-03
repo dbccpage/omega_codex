@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SupportedCrosscapCancellation
+import Geometry.SurfaceImmersion.Whitney.SupportedCrosscapCancellation
 
 namespace OAI
 

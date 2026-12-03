@@ -1,6 +1,6 @@
-import topology.coarse_assembly.FiniteTailIndependence
-import topology.coarse_assembly.ControlledRipsCycles
-import topology.coarse_assembly.CountableHilbertSum
+import Topology.CoarseAssembly.FiniteTailIndependence
+import Topology.CoarseAssembly.ControlledRipsCycles
+import Topology.CoarseAssembly.CountableHilbertSum
 
 namespace OAI
 

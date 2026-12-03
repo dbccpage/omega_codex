@@ -1,7 +1,7 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.probability.TailGraph
-import combinatorics.balanced_ryser.probability.TailProductBounds
-import combinatorics.balanced_ryser.probability.TailWeights
+import Combinatorics.BalancedRyser.Probability.TailGraph
+import Combinatorics.BalancedRyser.Probability.TailProductBounds
+import Combinatorics.BalancedRyser.Probability.TailWeights
 
 namespace OAI
 

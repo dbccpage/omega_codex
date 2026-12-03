@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BoundedPrefixEnvelope
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedPrefixEnvelope
 
 namespace OAI
 

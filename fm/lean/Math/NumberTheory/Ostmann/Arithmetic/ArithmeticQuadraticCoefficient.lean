@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.FullQuadraticCoefficient
-import number_theory.ostmann.quadratic_sieve.WeightedJacobiMoment
+import NumberTheory.Ostmann.QuadraticCenter.FullQuadraticCoefficient
+import NumberTheory.Ostmann.QuadraticSieve.WeightedJacobiMoment
 
 namespace OAI
 

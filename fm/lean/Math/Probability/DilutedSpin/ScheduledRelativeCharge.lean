@@ -1,4 +1,4 @@
-import probability.diluted_spin.ScheduledRegularFrame
+import Probability.DilutedSpin.ScheduledRegularFrame
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedCellGap
-import number_theory.ostmann.arithmetic.MovingTargetTotal
+import NumberTheory.Ostmann.Construction.SelectedCellGap
+import NumberTheory.Ostmann.Arithmetic.MovingTargetTotal
 
 namespace OAI
 

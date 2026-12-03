@@ -1,4 +1,4 @@
-import computability.matching_count.CutAlgebra
+import Computability.MatchingCount.CutAlgebra
 
 namespace OAI
 

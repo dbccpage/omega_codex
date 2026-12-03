@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Iff
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Iff
 
 /-! # Generic Fiber -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Reciprocal
-import number_theory.dirichlet_l.hecke.MellinIdentity
+import NumberTheory.DirichletL.Hecke.Reciprocal
+import NumberTheory.DirichletL.Hecke.MellinIdentity
 
 namespace OAI
 

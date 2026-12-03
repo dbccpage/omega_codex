@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.DegreeMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.DegreeMatrices
 
 /-! # Degree Matrices -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalComponentSeparation
+import Geometry.RCD.Transport.OptimalComponentSeparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentBaseReservations
-import hierarchy.DescentColonies
+import Hierarchy.DescentBaseReservations
+import Hierarchy.DescentColonies
 import Mathlib.Data.Nat.Log
 
 namespace OAI

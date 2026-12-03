@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.positive.TranslationCoordinates
-import number_theory.arithmetic_groups.lattices.positive.DerivativeFactorization
-import number_theory.arithmetic_groups.lattices.TranslatedChartDerivative
+import NumberTheory.ArithmeticGroups.Lattices.Positive.TranslationCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivativeFactorization
+import NumberTheory.ArithmeticGroups.Lattices.TranslatedChartDerivative
 
 /-! # Translation Derivative -/
 

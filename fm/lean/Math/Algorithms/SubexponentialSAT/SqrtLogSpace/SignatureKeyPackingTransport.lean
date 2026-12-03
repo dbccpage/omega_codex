@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputPackingTransport
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedMatrixNatural
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputPackingTransport
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedMatrixNatural
 
 /-! Exact incidence-index transport for the canonical native source factory.
 The ordinary full-label equality bridge is independent of this transport. -/

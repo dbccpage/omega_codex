@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ConductorBounds
+import Combinatorics.SquareDifference.ConductorBounds
 
 namespace OAI
 

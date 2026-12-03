@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.TensorProduct.Prod
-import combinatorics.progressions.linear.SquareBasisGeometry
+import Combinatorics.Progressions.Linear.SquareBasisGeometry
 
 namespace OAI
 

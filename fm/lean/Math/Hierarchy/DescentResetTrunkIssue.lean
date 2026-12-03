@@ -1,6 +1,6 @@
-import hierarchy.DescentResetFieldAssembler
-import hierarchy.DescentPackedColumnSum
-import hierarchy.DescentPackedSumWords
+import Hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentPackedColumnSum
+import Hierarchy.DescentPackedSumWords
 
 namespace OAI
 /-! # One shared native bank tallies incoming reset stems for the trunk at each receiver -/

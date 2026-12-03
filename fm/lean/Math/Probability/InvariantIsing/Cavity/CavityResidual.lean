@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityRootIntegration
+import Probability.InvariantIsing.Cavity.CavityRootIntegration
 
 namespace OAI
 

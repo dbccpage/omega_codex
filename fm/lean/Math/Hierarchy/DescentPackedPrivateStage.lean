@@ -1,8 +1,8 @@
-import hierarchy.DescentPrivatePanelFrame
-import hierarchy.DescentPackedDonorTables
-import hierarchy.DescentPackedDonorSpace
-import hierarchy.DescentIssuedPanelRegister
-import hierarchy.DescentPackedRawDonor
+import Hierarchy.DescentPrivatePanelFrame
+import Hierarchy.DescentPackedDonorTables
+import Hierarchy.DescentPackedDonorSpace
+import Hierarchy.DescentIssuedPanelRegister
+import Hierarchy.DescentPackedRawDonor
 
 namespace OAI
 /-! # Accumulating the eleven emitted cable roles in their original physical words -/

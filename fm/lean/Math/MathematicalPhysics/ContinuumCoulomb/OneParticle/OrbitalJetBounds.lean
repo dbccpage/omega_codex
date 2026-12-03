@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.GaussianJetBounds
-import mathematical_physics.continuum_coulomb.one_particle.PlanarModeJets
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFieldBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GaussianJetBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarModeJets
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFieldBounds
 
 namespace OAI
 

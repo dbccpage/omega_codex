@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ConeSectionData
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjectiveHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ConeSectionData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjectiveHomotopy
 
 /-! # Typed Section Pullback -/
 

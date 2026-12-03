@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.probability.PolynomialProbability
-import computability.directed_feedback.probability.Enlargement
+import Computability.DirectedFeedback.Probability.PolynomialProbability
+import Computability.DirectedFeedback.Probability.Enlargement
 
 namespace OAI
 

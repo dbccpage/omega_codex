@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcGeometric
+import NumberTheory.TwoPoint.Fourier.MinorArcGeometric
 import Mathlib.Tactic
 
 namespace OAI

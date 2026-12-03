@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CompactLattice
-import number_theory.arithmetic_groups.Data
+import RepresentationTheory.Theta.Geometric.CompactLattice
+import NumberTheory.ArithmeticGroups.Data
 
 /-! # Data -/
 

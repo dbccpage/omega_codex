@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.locking.FourBlockTent
-import probability.sk_barriers.locking.TentAtomMass
+import Probability.SKBarriers.Locking.FourBlockTent
+import Probability.SKBarriers.Locking.TentAtomMass
 
 namespace OAI
 

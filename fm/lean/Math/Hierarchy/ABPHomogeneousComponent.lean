@@ -1,7 +1,7 @@
-import hierarchy.ABPLinearCombination
-import hierarchy.ABPScale
-import hierarchy.ABPDegree
-import hierarchy.Interpolation
+import Hierarchy.ABPLinearCombination
+import Hierarchy.ABPScale
+import Hierarchy.ABPDegree
+import Hierarchy.Interpolation
 
 namespace OAI
 /-! # Extracting a homogeneous component of an algebraic branching program -/

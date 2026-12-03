@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.couplings.ConditionalConvolution
+import Analysis.IrrationalRotation.Couplings.ConditionalConvolution
 
 namespace OAI
 

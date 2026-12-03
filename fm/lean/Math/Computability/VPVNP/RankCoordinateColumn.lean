@@ -1,4 +1,4 @@
-import computability.vpvnp.RankCoordinateDimension
+import Computability.VPVNP.RankCoordinateDimension
 
 /-!
 # Selecting Cramer columns by scanning the original matrix

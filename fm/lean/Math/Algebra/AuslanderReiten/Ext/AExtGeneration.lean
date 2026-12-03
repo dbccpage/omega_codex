@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.AExtActions
-import algebra.auslander_reiten.ext.TTensorGeneration
-import algebra.auslander_reiten.bar.ModuleBarTensorGeneration
+import Algebra.AuslanderReiten.Ext.AExtActions
+import Algebra.AuslanderReiten.Ext.TTensorGeneration
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorGeneration
 
 namespace OAI
 

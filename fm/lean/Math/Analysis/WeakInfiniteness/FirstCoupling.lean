@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.SelectedCoupling
-import analysis.weak_infiniteness.SquareZero
+import Analysis.WeakInfiniteness.SelectedCoupling
+import Analysis.WeakInfiniteness.SquareZero
 
 namespace OAI
 

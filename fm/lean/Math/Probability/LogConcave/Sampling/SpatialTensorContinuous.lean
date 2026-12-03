@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ScoreAugmented
-import probability.log_concave.jet_estimates.SplitBundle
+import Probability.LogConcave.Sampling.ScoreAugmented
+import Probability.LogConcave.JetEstimates.SplitBundle
 
 namespace OAI
 

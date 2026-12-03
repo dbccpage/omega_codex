@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.MarkingClassification
+import Combinatorics.SharpRamsey.Marking.MarkingClassification
 
 namespace OAI
 

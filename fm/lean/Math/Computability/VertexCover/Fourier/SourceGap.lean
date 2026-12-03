@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.fourier.SourceSoundness
-import computability.vertex_cover.fourier.SourceHonest
-import computability.vertex_cover.fourier.SourceBounds
-import computability.vertex_cover.pcp.SourceParameters
+import Computability.VertexCover.Fourier.SourceSoundness
+import Computability.VertexCover.Fourier.SourceHonest
+import Computability.VertexCover.Fourier.SourceBounds
+import Computability.VertexCover.PCP.SourceParameters
 
 namespace OAI
 

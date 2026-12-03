@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedGeometry
-import hierarchy.DescentAtomSchedule
+import Hierarchy.DescentNamedGeometry
+import Hierarchy.DescentAtomSchedule
 
 namespace OAI
 /-! # Public arithmetic fields of coalesced ordinary host records -/

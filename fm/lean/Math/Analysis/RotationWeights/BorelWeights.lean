@@ -1,4 +1,4 @@
-import analysis.rotation_weights.FunctionalCalculus
+import Analysis.RotationWeights.FunctionalCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentContactOutputIssued
+import Hierarchy.DescentContactOutputIssued
 
 namespace OAI
 /-! # The emitted contact instruction count from the physical signed donor and socket dimensions -/

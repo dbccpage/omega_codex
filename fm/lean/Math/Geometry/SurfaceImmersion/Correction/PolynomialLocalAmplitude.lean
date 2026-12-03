@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialAmplitudeBounds
-import geometry.immersion.closed_surface.LocalMean
+import Geometry.SurfaceImmersion.Correction.PolynomialAmplitudeBounds
+import Geometry.Immersion.ClosedSurface.LocalMean
 
 namespace OAI
 

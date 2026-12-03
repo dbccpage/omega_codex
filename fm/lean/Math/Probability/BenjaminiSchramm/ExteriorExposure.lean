@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.KernelExterior
+import Probability.BenjaminiSchramm.KernelExterior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.AtomicEncoding
-import computability.degree_rigidity.set_models.NameExtension
+import Computability.DegreeRigidity.Syntax.AtomicEncoding
+import Computability.DegreeRigidity.SetModels.NameExtension
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.CategoryTheory.Abelian.Exact
-import algebra.finitistic.dimension.PDBarTensorComparison
-import algebra.finitistic.dimension.PDDerivedBarConsumer
+import Algebra.Finitistic.Dimension.PDBarTensorComparison
+import Algebra.Finitistic.Dimension.PDDerivedBarConsumer
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 namespace OAI

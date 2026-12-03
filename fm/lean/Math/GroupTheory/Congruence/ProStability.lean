@@ -1,5 +1,5 @@
-import combinatorics.coboundary.Realization
-import group_theory.congruence.Stabilization
+import Combinatorics.Coboundary.Realization
+import GroupTheory.Congruence.Stabilization
 
 namespace OAI
 

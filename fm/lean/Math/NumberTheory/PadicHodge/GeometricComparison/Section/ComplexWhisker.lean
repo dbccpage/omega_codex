@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
 
 /-! # Complex Whisker -/
 

@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.PreprocessingRegularLoopWordsLemmas
+import Computability.UniqueGames.PCP.PreprocessingRegularLoopWordsLemmas
 
 namespace OAI
 

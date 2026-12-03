@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphRowClipping
-import analysis.kadison_kastler.HilbertColumns
+import Analysis.KadisonKastler.GraphRowClipping
+import Analysis.KadisonKastler.HilbertColumns
 
 namespace OAI
 

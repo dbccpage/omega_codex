@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.binary.BooleanEmbedding
+import Combinatorics.KMedian.Binary.BooleanEmbedding
 
 namespace OAI
 

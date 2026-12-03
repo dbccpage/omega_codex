@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.OneEndedCollarSplicing
-import analysis.circle_domains.selection.FragmentReindexing
+import Analysis.CircleDomains.Topology.OneEndedCollarSplicing
+import Analysis.CircleDomains.Selection.FragmentReindexing
 
 namespace OAI
 

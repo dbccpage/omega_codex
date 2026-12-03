@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterHighZeros
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterHighZeros
 
 namespace OAI
 

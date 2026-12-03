@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliProduct
-import mathematical_physics.continuum_coulomb.quantum.QuantumEntryParity
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliProduct
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEntryParity
 
 namespace OAI
 

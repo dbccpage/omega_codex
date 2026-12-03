@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.GoodRescaledFlowLegs
+import GroupTheory.PolycyclicRecognition.Geometry.GoodRescaledFlowLegs
 
 namespace OAI
 

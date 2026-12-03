@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.BaseChangeReducedPresentation
-import algebraic_geometry.hilbert_scheme.presentations.ResidueLinearExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.BaseChangeReducedPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.ResidueLinearExtension
 
 /-! # Relation Base Change Criterion -/
 

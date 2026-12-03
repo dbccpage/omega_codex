@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.GoodProfileFlow
-import group_theory.polycyclic_recognition.analysis.GoodProfileSampling
-import group_theory.polycyclic_recognition.geometry.CompactFlowNeighborhood
+import GroupTheory.PolycyclicRecognition.Geometry.GoodProfileFlow
+import GroupTheory.PolycyclicRecognition.Analysis.GoodProfileSampling
+import GroupTheory.PolycyclicRecognition.Geometry.CompactFlowNeighborhood
 
 namespace OAI
 

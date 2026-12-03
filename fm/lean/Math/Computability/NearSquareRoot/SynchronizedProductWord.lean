@@ -1,9 +1,9 @@
-import computability.near_square_root.SynchronizedRecovery
-import computability.near_square_root.PrecisionDigitBounds
-import computability.near_square_root.PrecisionRecovery
-import computability.near_square_root.PrecisionCarry
-import computability.near_square_root.PrecisionGridQuantization
-import computability.near_square_root.CRTIsomorphism
+import Computability.NearSquareRoot.SynchronizedRecovery
+import Computability.NearSquareRoot.PrecisionDigitBounds
+import Computability.NearSquareRoot.PrecisionRecovery
+import Computability.NearSquareRoot.PrecisionCarry
+import Computability.NearSquareRoot.PrecisionGridQuantization
+import Computability.NearSquareRoot.CRTIsomorphism
 
 /-! # The fixed-point arithmetic and the binary product
 

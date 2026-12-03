@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTBalanced
+import Computability.NearSquareRoot.CRTBalanced
 
 /-! # Validity flags during padded CRT routing
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.FlatLogEuler
-import analysis.affine_bernstein.NewtonBasisFurther
-import analysis.affine_bernstein.RoundContractions
+import Analysis.AffineBernstein.FlatLogEuler
+import Analysis.AffineBernstein.NewtonBasisFurther
+import Analysis.AffineBernstein.RoundContractions
 
 namespace OAI
 

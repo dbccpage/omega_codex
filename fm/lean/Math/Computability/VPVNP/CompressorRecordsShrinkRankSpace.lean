@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBundleRankedInput
-import computability.vpvnp.CompressorRecordsShrinkFrame
+import Computability.VPVNP.CompressorBundleRankedInput
+import Computability.VPVNP.CompressorRecordsShrinkFrame
 
 /-!
 # The rectangular work area for ranking old arcs

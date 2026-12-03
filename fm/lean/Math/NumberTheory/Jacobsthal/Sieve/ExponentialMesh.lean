@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Exponential
-import number_theory.jacobsthal.primes.PrimeGridGeometry
+import NumberTheory.Jacobsthal.Primes.PrimeGridGeometry
 
 namespace OAI
 

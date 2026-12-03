@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousTopCommutator
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchwartzCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousTopCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchwartzCommutator
 
 namespace OAI
 

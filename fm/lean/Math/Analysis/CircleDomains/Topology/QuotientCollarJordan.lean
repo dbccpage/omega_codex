@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.SaturatedFrontier
-import analysis.circle_domains.topology.JordanDiskImages
-import analysis.circle_domains.uniformization.MobiusConformal
+import Analysis.CircleDomains.Topology.SaturatedFrontier
+import Analysis.CircleDomains.Topology.JordanDiskImages
+import Analysis.CircleDomains.Uniformization.MobiusConformal
 
 namespace OAI
 

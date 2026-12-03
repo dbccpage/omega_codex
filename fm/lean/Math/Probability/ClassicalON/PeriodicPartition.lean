@@ -1,4 +1,4 @@
-import probability.classical_on.PeriodicODE
+import Probability.ClassicalON.PeriodicODE
 
 namespace OAI
 

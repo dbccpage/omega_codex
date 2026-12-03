@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.GlobalHistoryPairBound
-import number_theory.ostmann.characters.DyadicCharacterBudget
+import NumberTheory.Ostmann.Arithmetic.GlobalHistoryPairBound
+import NumberTheory.Ostmann.Characters.DyadicCharacterBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceSmallMultiplierBasic
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceSmallMultiplierSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceSmallMultiplierBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceSmallMultiplierSource
 
 namespace OAI
 

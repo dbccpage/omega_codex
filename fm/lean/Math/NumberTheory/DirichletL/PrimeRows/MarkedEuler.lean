@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.MarkedEuler
-import number_theory.dirichlet_l.detector.HighRowsLocal
+import NumberTheory.DirichletL.Detector.MarkedEuler
+import NumberTheory.DirichletL.Detector.HighRowsLocal
 
 namespace OAI
 

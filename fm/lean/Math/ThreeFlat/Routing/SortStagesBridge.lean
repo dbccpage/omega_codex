@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMSortReplay
-import computability.vpvnp.RAMSortCorrect
-import computability.vpvnp.RAMSortPerm
-import linear_algebra.spectral_books.Batcher
+import Computability.VPVNP.RAMSortReplay
+import Computability.VPVNP.RAMSortCorrect
+import Computability.VPVNP.RAMSortPerm
+import LinearAlgebra.SpectralBooks.Batcher
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.Sort
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCommutatorCoefficient
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCommutatorCoefficient
 
 namespace OAI
 

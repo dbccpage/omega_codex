@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.DualNorming
-import linear_algebra.spectral_books.DualHull
+import LinearAlgebra.SpectralBooks.DualNorming
+import LinearAlgebra.SpectralBooks.DualHull
 import Mathlib.Analysis.Convex.Combination
 import Mathlib.Analysis.Convex.Mul
 import Mathlib.Analysis.Normed.Module.Convex

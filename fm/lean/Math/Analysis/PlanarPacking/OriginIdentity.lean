@@ -1,5 +1,5 @@
-import analysis.planar_packing.ExactJets
-import analysis.planar_packing.LatticePoisson
+import Analysis.PlanarPacking.ExactJets
+import Analysis.PlanarPacking.LatticePoisson
 
 namespace OAI
 

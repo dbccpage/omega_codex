@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedListTensor
+import LinearAlgebra.FiniteFourier.BatchedListTensor
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Projection
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.StretchProducts
-import linear_algebra.spectral_books.StretchPriceUpper
+import LinearAlgebra.SpectralBooks.StretchProducts
+import LinearAlgebra.SpectralBooks.StretchPriceUpper
 
 /-! # Diagonals and private vectors at a collapsed placement
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.TotalComplexDegreeZero
-import algebraic_geometry.comparison.betti.TotalComplexEdge
-import algebraic_geometry.comparison.betti.TotalAdditiveFunctor
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatComparison
+import AlgebraicGeometry.Comparison.Betti.TotalComplexDegreeZero
+import AlgebraicGeometry.Comparison.Betti.TotalComplexEdge
+import AlgebraicGeometry.Comparison.Betti.TotalAdditiveFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatComparison
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 

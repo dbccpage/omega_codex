@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.LineModule
-import algebraic_geometry.abelian_moduli.reference_family.ModuleKernelSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.LineModule
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleKernelSections
 
 /-! # Line Sections -/
 

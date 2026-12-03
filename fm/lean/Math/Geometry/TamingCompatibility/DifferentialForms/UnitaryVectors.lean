@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.FormEquiv
-import geometry.taming_compatibility.charts.UnitaryFrames
+import Geometry.TamingCompatibility.DifferentialForms.FormEquiv
+import Geometry.TamingCompatibility.Charts.UnitaryFrames
 
 namespace OAI
 

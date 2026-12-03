@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedRows
-import hierarchy.TaggedWideOrdinalComparison
+import Hierarchy.TaggedWideDatedRows
+import Hierarchy.TaggedWideOrdinalComparison
 
 namespace OAI
 /-! # The chronological and terminal ordinal comparisons within each chord -/

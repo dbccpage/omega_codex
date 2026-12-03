@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.PencilPoints
-import analysis.quantum.dimension_ten.QuadraticBounds
+import Analysis.Quantum.DimensionTen.PencilPoints
+import Analysis.Quantum.DimensionTen.QuadraticBounds
 
 namespace OAI
 

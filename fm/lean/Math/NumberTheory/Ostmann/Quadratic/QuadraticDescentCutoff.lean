@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticRoughIteration
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughIteration
 
 namespace OAI
 

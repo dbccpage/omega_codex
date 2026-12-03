@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.SimplexIntegrationCochain
-import algebraic_topology.de_rham.comparison.SmoothSimplexSheafAugmentation
-import analysis.differential_forms.manifold.IntrinsicOpenDeRham
-import analysis.differential_forms.manifold.CechDeRham
+import AlgebraicTopology.DeRham.Comparison.SimplexIntegrationCochain
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexSheafAugmentation
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenDeRham
+import Analysis.DifferentialForms.Manifold.CechDeRham
 
 /-! # Manifold Open Integration -/
 

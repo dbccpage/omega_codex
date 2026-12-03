@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.AmbientReindex
-import number_theory.padic_hodge.integral_comparison.principal.Tail
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.AmbientReindex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.Tail
 
 /-! # Presheaf Reindex -/
 

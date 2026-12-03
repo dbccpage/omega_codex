@@ -1,11 +1,11 @@
-import three_flat.diagonal.FoldPhysicalClock
-import three_flat.diagonal.TraceSelectedArenas
-import three_flat.diagonal.TraceMountedTemplate
-import three_flat.ram.TracePrototypeBoot
-import three_flat.ram.HistorySelectedFamily
-import three_flat.ram.TraceMountedParameters
-import three_flat.ram.TickLedgerTerminal
-import three_flat.ram.TraceSuffixAperture
+import ThreeFlat.Diagonal.FoldPhysicalClock
+import ThreeFlat.Diagonal.TraceSelectedArenas
+import ThreeFlat.Diagonal.TraceMountedTemplate
+import ThreeFlat.RAM.TracePrototypeBoot
+import ThreeFlat.RAM.HistorySelectedFamily
+import ThreeFlat.RAM.TraceMountedParameters
+import ThreeFlat.RAM.TickLedgerTerminal
+import ThreeFlat.RAM.TraceSuffixAperture
 
 namespace OAI
 /-! # The H suffix read from physical pins at an advanced S12 seed -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredRectangle
-import hierarchy.DescentMeasuredBaseGeometry
-import hierarchy.DescentRealizedBasisPrice
+import Hierarchy.DescentMeasuredRectangle
+import Hierarchy.DescentMeasuredBaseGeometry
+import Hierarchy.DescentRealizedBasisPrice
 
 namespace OAI
 /-! # Authentic neighbor slots and bounded row positions for adaptive reset loads -/

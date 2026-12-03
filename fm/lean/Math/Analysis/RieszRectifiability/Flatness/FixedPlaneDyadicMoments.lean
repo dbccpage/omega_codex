@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.DyadicApproximateFits
-import analysis.riesz_rectifiability.foundations.DyadicDistanceSteps
-import analysis.riesz_rectifiability.foundations.DyadicDistanceSum
-import analysis.riesz_rectifiability.flatness.PlaneMomentTransfer
+import Analysis.RieszRectifiability.Foundations.DyadicApproximateFits
+import Analysis.RieszRectifiability.Foundations.DyadicDistanceSteps
+import Analysis.RieszRectifiability.Foundations.DyadicDistanceSum
+import Analysis.RieszRectifiability.Flatness.PlaneMomentTransfer
 
 namespace OAI
 

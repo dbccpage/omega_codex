@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.FrameSubopens
-import number_theory.pi_exponent.approximation.TensorPure
+import NumberTheory.PiExponent.Approximation.FrameSubopens
+import NumberTheory.PiExponent.Approximation.TensorPure
 
 namespace OAI
 

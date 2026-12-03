@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Homogenize
-import combinatorics.balanced_ryser.incidence.RedeiPolynomial
+import Combinatorics.BalancedRyser.Incidence.RedeiPolynomial
 
 namespace OAI
 

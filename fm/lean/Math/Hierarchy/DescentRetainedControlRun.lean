@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedControlLayout
-import hierarchy.DescentRetainedControlWord
-import hierarchy.DescentDatedNodeMetadata
-import hierarchy.DescentPrimitiveBirthDigits
+import Hierarchy.DescentRetainedControlLayout
+import Hierarchy.DescentRetainedControlWord
+import Hierarchy.DescentDatedNodeMetadata
+import Hierarchy.DescentPrimitiveBirthDigits
 
 namespace OAI
 /-! # One printed home-selector per target and one pitch change per short register -/

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.MachinePartialStep
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.MachinePartialStep
 import Mathlib.Computability.TuringMachine.PostTuringMachine
 import Mathlib.Data.List.OfFn
 

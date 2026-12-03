@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageLeafResources
-import three_flat.ram.HistoryStageGuardFee
+import ThreeFlat.RAM.HistoryStageLeafResources
+import ThreeFlat.RAM.HistoryStageGuardFee
 
 namespace OAI
 /-! # Resource bound for the complete list of selected family procedures -/

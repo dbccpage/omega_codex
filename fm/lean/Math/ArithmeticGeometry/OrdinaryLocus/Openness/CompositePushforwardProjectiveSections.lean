@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveFilteredSections
-import algebraic_geometry.sheaf_cohomology.projective.ClosedTwistSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveFilteredSections
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedTwistSections
 
 /-! # Composite Pushforward Projective Sections -/
 

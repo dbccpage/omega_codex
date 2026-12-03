@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittAcyclicTerms
-import number_theory.padic_hodge.integral_comparison.bounded.FiniteFreeFreeAcyclicity
-import number_theory.padic_hodge.integral_comparison.bounded.FreeYonedaAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittAcyclicTerms
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.FiniteFreeFreeAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.FreeYonedaAcyclicity
 
 /-! # Witt Free Acyclicity -/
 

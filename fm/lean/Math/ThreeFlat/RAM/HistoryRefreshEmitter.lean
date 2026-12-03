@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryRefreshIncidence
-import three_flat.ram.HistoryRefreshKernel
+import ThreeFlat.RAM.HistoryRefreshIncidence
+import ThreeFlat.RAM.HistoryRefreshKernel
 
 namespace OAI
 /-! # Execution of the single-party refresh root in the selected history machine -/

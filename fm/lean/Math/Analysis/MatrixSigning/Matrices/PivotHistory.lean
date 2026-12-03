@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.FinPivotPSD
-import analysis.matrix_signing.machines.NestedSchur
-import analysis.matrix_signing.machines.SchurBounds
+import Analysis.MatrixSigning.Matrices.FinPivotPSD
+import Analysis.MatrixSigning.Machines.NestedSchur
+import Analysis.MatrixSigning.Machines.SchurBounds
 
 namespace OAI
 

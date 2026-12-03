@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_moments.MixedMoments
-import analysis.mutually_unbiased.fourier.Dichotomy
+import Analysis.MutuallyUnbiased.MixedMoments.MixedMoments
+import Analysis.MutuallyUnbiased.Fourier.Dichotomy
 
 namespace OAI
 

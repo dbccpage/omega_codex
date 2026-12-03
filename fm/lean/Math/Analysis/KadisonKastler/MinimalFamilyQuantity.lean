@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MinimalRowDynamics
+import Analysis.KadisonKastler.MinimalRowDynamics
 
 namespace OAI
 

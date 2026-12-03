@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPointBankStream
-import algorithms.subexponential_sat.DensePolynomialPrograms
-import algorithms.subexponential_sat.SubexpSelectedConversions
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPointBankStream
+import Algorithms.SubexponentialSAT.DensePolynomialPrograms
+import Algorithms.SubexponentialSAT.SubexpSelectedConversions
 
 namespace OAI.Algorithms
 

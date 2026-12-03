@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchDegreeRational
+import Computability.BorderVNP.BranchDegreeRational
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.Algebra.Polynomial.Div
 

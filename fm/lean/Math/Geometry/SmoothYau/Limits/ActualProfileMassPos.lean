@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ActualProfileCycleGain
+import Geometry.SmoothYau.Geometry.ActualProfileCycleGain
 
 namespace OAI
 

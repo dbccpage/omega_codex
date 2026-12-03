@@ -1,4 +1,4 @@
-import analysis.lp_dimension.RampLaws
+import Analysis.LpDimension.RampLaws
 
 namespace OAI
 

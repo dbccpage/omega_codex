@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MultiplicationStructureComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MultiplicationStructureComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationBaseChange
 
 /-! # Translation Squares -/
 

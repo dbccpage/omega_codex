@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricGraphJets
+import Analysis.AffineBernstein.ParametricGraphJets
 
 namespace OAI
 

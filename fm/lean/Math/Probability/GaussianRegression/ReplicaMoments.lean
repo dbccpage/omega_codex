@@ -1,5 +1,5 @@
-import probability.gaussian_regression.AffineTubes
-import probability.gaussian_regression.Gram
+import Probability.GaussianRegression.AffineTubes
+import Probability.GaussianRegression.Gram
 
 namespace OAI
 

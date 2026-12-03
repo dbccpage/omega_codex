@@ -1,4 +1,4 @@
-import probability.first_passage.MainTheorem
+import Probability.FirstPassage.MainTheorem
 
 namespace OAI
 

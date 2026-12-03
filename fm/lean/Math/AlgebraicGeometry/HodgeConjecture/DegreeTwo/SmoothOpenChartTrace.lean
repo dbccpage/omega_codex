@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothPartialChartTrace
-import algebraic_geometry.hodge_conjecture.degree_two.OpenExtensionComposition
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothPartialChartTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenExtensionComposition
 
 /-! # Smooth Open Chart Trace -/
 

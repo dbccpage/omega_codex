@@ -1,5 +1,5 @@
-import probability.sle.loewner.ScaleTraceLaw
-import probability.sle.geometry.RandomRestartEvents
+import Probability.SLE.Loewner.ScaleTraceLaw
+import Probability.SLE.Geometry.RandomRestartEvents
 
 namespace OAI
 

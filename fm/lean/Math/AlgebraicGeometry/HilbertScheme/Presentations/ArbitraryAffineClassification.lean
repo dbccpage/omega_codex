@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ParameterNeighborhood
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ParameterOpenCoverGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ParameterNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ParameterOpenCoverGluing
 
 /-! # Arbitrary Affine Classification -/
 

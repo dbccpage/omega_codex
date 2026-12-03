@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.HomDimensionDual
+import Topology.ArtinGroups.Complexes.HomDimensionDual
 
 namespace OAI
 

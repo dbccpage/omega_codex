@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.RescaledProfileTestContinuity
+import Probability.SKFluctuations.RescaledProfileTestContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryInitialImage
+import ThreeFlat.RAM.HistoryInitialImage
 
 namespace OAI
 /-! # Five selected directory words determine the native leaf seed -/

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.hardness.LiteralSlotGraphEnumeration
+import Computability.BinPacking.Hardness.LiteralSlotGraphEnumeration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.GlobalTopBoxes
-import analysis.lipschitz_hilbert.estimates.WeightedMomentIndex
+import Analysis.LipschitzHilbert.Estimates.GlobalTopBoxes
+import Analysis.LipschitzHilbert.Estimates.WeightedMomentIndex
 
 namespace OAI
 

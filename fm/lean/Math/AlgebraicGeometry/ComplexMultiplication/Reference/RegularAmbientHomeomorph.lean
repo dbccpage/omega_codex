@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.RegularFlatteningChart
-import algebraic_geometry.complex_multiplication.CMFlatteningCenteredTransport
-import algebraic_geometry.complex_multiplication.FlatteningNormalCoclassComparison
-import algebraic_geometry.cycle_class.geometric.RegularThom
+import AlgebraicGeometry.ComplexMultiplication.Reference.RegularFlatteningChart
+import AlgebraicGeometry.ComplexMultiplication.CMFlatteningCenteredTransport
+import AlgebraicGeometry.ComplexMultiplication.FlatteningNormalCoclassComparison
+import AlgebraicGeometry.CycleClass.Geometric.RegularThom
 
 /-! # Regular Ambient Homeomorph -/
 

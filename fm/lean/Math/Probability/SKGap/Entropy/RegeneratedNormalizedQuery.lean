@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.IntegrableResidualRecipeSq
-import probability.sk_gap.localization.RegeneratedAnswer
+import Probability.SKGap.Localization.IntegrableResidualRecipeSq
+import Probability.SKGap.Localization.RegeneratedAnswer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
-import geometry.surface_immersion.correction.SmoothingTailBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingTailBounds
 
 namespace OAI
 

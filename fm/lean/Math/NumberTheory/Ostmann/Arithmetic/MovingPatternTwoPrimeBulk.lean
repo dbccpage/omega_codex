@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeBulkInsertion
-import number_theory.ostmann.arithmetic.MovingPatternTwoPrimeBulkIdentity
+import NumberTheory.Ostmann.Construction.PrimeBulkInsertion
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTwoPrimeBulkIdentity
 
 namespace OAI
 

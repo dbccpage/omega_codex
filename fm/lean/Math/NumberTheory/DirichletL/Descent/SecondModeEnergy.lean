@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondModeCanonical
-import number_theory.dirichlet_l.descent.SecondPhysicalRows
+import NumberTheory.DirichletL.Descent.SecondModeCanonical
+import NumberTheory.DirichletL.Descent.SecondPhysicalRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.Basic
+import NumberTheory.JointDickman.Basic
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.Algebra.BigOperators.Associated
 import Mathlib.Algebra.BigOperators.Ring.Finset

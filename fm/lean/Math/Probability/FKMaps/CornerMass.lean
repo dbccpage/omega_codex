@@ -1,5 +1,5 @@
-import probability.fk_maps.NodeOrder
-import probability.fk_maps.RootedLaw
+import Probability.FKMaps.NodeOrder
+import Probability.FKMaps.RootedLaw
 
 namespace OAI
 

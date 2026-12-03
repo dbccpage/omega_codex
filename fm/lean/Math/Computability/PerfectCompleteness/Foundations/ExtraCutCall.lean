@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Fin
-import computability.perfect_completeness.sampling.NumberedUniformCut
+import Computability.PerfectCompleteness.Sampling.NumberedUniformCut
 
 namespace OAI
 

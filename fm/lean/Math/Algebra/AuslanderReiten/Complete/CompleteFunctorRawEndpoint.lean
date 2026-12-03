@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.CompleteTailEndpoint
-import algebra.auslander_reiten.cones.CochainCokernel
+import Algebra.AuslanderReiten.Complete.CompleteTailEndpoint
+import Algebra.AuslanderReiten.Cones.CochainCokernel
 
 namespace OAI
 

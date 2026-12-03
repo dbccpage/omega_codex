@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.FrameBilinearExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.FrameBilinearExt
 
 /-! # Frame Semilinear Ext -/
 

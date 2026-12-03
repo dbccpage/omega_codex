@@ -1,7 +1,7 @@
-import computability.vpvnp.CursorRAMFields
-import computability.vpvnp.CursorPadding
-import computability.vpvnp.IncidentPathFiniteness
-import computability.vpvnp.NetworkMonomials
+import Computability.VPVNP.CursorRAMFields
+import Computability.VPVNP.CursorPadding
+import Computability.VPVNP.IncidentPathFiniteness
+import Computability.VPVNP.NetworkMonomials
 
 /-!
 # Local path counts at cursor zero

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.Contraction
+import Analysis.LaughlinGap.Contraction
 
 namespace OAI
 

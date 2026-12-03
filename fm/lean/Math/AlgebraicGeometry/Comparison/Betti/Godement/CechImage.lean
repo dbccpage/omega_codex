@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.PushforwardBicomplex
-import algebraic_geometry.comparison.betti.godement.AdditiveImage
-import algebraic_geometry.comparison.betti.cech.Column
+import AlgebraicGeometry.Comparison.Betti.Godement.PushforwardBicomplex
+import AlgebraicGeometry.Comparison.Betti.Godement.AdditiveImage
+import AlgebraicGeometry.Comparison.Betti.Cech.Column
 
 /-! # Cech Image -/
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.PostfixBounds
-import computability.perfect_completeness.machines.TransitionTemplate
-import computability.perfect_completeness.machines.VerifierCircuit
+import Computability.PerfectCompleteness.Machines.PostfixBounds
+import Computability.PerfectCompleteness.Machines.TransitionTemplate
+import Computability.PerfectCompleteness.Machines.VerifierCircuit
 
 namespace OAI
 

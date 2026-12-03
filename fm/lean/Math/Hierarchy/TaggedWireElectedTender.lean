@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireElectionRows
-import hierarchy.TaggedWireStripTender
+import Hierarchy.TaggedWireElectionRows
+import Hierarchy.TaggedWireStripTender
 
 namespace OAI
 /-! # A physically routed packet or the unique empty route at every original candidate -/

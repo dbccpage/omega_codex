@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofMangoldt
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofMangoldt
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

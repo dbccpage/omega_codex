@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.InteriorVelocityPath
+import Geometry.SurfaceImmersion.Primitive.InteriorVelocityPath
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.ProductPointScalar
-import number_theory.padic_hodge.integral_comparison.affine.PointFrameDimension
-import number_theory.padic_hodge.integral_comparison.affine.LineFrameNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ProductPointScalar
+import NumberTheory.PadicHodge.IntegralComparison.Affine.PointFrameDimension
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LineFrameNormalization
 
 /-! # Frame Scalar -/
 

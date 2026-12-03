@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ScaledLower
-import geometry.taming_compatibility.charts.InverseCutoff
+import Geometry.TamingCompatibility.DifferentialForms.ScaledLower
+import Geometry.TamingCompatibility.Charts.InverseCutoff
 
 namespace OAI
 

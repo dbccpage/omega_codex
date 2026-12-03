@@ -1,4 +1,4 @@
-import topology.coarse_assembly.UnitaryIndex
+import Topology.CoarseAssembly.UnitaryIndex
 import Mathlib.LinearAlgebra.Isomorphisms
 
 namespace OAI

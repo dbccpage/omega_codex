@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.tracial.ConstantMomentLimit
-import analysis.kadison_similarity.tracial.ConjugateMomentCriterion
-import analysis.kadison_similarity.free_product.ScalarFreeMonotone
-import analysis.kadison_similarity.tracial.PopaConjugatePosition
-import analysis.kadison_similarity.tracial.SourceUltrapowerInclusion
+import Analysis.KadisonSimilarity.Tracial.ConstantMomentLimit
+import Analysis.KadisonSimilarity.Tracial.ConjugateMomentCriterion
+import Analysis.KadisonSimilarity.FreeProduct.ScalarFreeMonotone
+import Analysis.KadisonSimilarity.Tracial.PopaConjugatePosition
+import Analysis.KadisonSimilarity.Tracial.SourceUltrapowerInclusion
 
 namespace OAI
 

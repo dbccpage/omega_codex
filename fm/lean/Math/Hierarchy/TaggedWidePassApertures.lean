@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOriginalParts
-import hierarchy.TaggedWidePassiveGate
+import Hierarchy.TaggedWideOriginalParts
+import Hierarchy.TaggedWidePassiveGate
 
 namespace OAI
 /-! # Two actual original-row states in the fixed passive routing component -/

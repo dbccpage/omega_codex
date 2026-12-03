@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchChooserInput
-import hierarchy.DescentPackedMatchMachineSize
+import Hierarchy.DescentPackedMatchChooserInput
+import Hierarchy.DescentPackedMatchMachineSize
 
 namespace OAI
 /-! # The text and cheap instructions of the complete chooser and matcher -/

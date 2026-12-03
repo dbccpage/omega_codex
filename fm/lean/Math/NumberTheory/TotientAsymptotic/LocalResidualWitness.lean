@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTPrefixGrouping
+import NumberTheory.TotientAsymptotic.PPTPrefixGrouping
 
 namespace OAI
 

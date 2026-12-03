@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullPrimeFactorization
-import number_theory.cubic_moment.estimates.PrimeErrorPointwise
-import number_theory.cubic_moment.estimates.PrimeExclusionSavingPowers
+import NumberTheory.CubicMoment.Estimates.FullPrimeFactorization
+import NumberTheory.CubicMoment.Estimates.PrimeErrorPointwise
+import NumberTheory.CubicMoment.Estimates.PrimeExclusionSavingPowers
 
 namespace OAI
 

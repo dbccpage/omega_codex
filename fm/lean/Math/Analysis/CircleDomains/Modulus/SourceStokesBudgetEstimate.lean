@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.AssignedCollarExclusion
-import analysis.circle_domains.sobolev.CircleGradientSize
-import analysis.circle_domains.modulus.BandBudgetNorm
+import Analysis.CircleDomains.Topology.AssignedCollarExclusion
+import Analysis.CircleDomains.Sobolev.CircleGradientSize
+import Analysis.CircleDomains.Modulus.BandBudgetNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemKeyReindex
+import Hierarchy.DescentResetStemKeyReindex
 
 namespace OAI
 /-! # Padded lookup into the physically issued predecessor directory -/

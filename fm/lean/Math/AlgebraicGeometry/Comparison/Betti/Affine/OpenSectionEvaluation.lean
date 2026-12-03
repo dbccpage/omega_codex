@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.AffineIsoEvaluation
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.Comparison.Betti.Open.AffineIsoEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 
 /-! # Open Section Evaluation -/
 

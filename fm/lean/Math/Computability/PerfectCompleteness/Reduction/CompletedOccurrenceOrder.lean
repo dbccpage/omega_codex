@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.sampling.CompletedSignedLaw
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Sampling.CompletedSignedLaw
 
 namespace OAI
 

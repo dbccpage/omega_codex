@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WordPictureAppend
-import geometry.hyperbolic_groups.IndexedWordPicture
+import Geometry.HyperbolicGroups.WordPictureAppend
+import Geometry.HyperbolicGroups.IndexedWordPicture
 
 namespace OAI
 

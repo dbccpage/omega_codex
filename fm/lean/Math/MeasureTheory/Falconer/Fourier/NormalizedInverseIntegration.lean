@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.ScaledInverseIntegration
-import measure_theory.falconer.geometry.NormalizedSpatialFactors
+import MeasureTheory.Falconer.Fourier.ScaledInverseIntegration
+import MeasureTheory.Falconer.Geometry.NormalizedSpatialFactors
 
 namespace OAI
 

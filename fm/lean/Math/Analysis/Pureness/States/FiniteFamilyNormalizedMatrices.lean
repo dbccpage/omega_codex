@@ -1,6 +1,6 @@
-import analysis.pureness.states.FiniteFamilyBaseCarrier
-import analysis.pureness.quasitrace.PositiveQuasitraceScaling
-import analysis.pureness.states.ScalarMatrixEmbedding
+import Analysis.Pureness.States.FiniteFamilyBaseCarrier
+import Analysis.Pureness.Quasitrace.PositiveQuasitraceScaling
+import Analysis.Pureness.States.ScalarMatrixEmbedding
 
 namespace OAI
 noncomputable section

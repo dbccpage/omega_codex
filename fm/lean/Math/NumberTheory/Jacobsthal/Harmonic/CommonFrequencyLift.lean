@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.PrimitiveThreeQuarters
-import number_theory.jacobsthal.partitions.UnitReductionFibres
+import NumberTheory.Jacobsthal.Estimates.PrimitiveThreeQuarters
+import NumberTheory.Jacobsthal.Partitions.UnitReductionFibres
 
 namespace OAI
 

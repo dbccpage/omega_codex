@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitRoundDialogue
+import Optimization.LinearProgramming.Lattice.BitRoundDialogue
 
 /-! Sizes of the physical word-dialogue frames, including both nested integer
 tables and the two actual answer bits. -/

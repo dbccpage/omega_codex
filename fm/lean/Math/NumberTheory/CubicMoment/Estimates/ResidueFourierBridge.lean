@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimitiveResidueFourier
-import number_theory.cubic_moment.estimates.ResidueGaussianPoisson
+import NumberTheory.CubicMoment.Estimates.PrimitiveResidueFourier
+import NumberTheory.CubicMoment.Estimates.ResidueGaussianPoisson
 
 namespace OAI
 

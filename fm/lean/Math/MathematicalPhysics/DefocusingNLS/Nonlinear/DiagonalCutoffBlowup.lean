@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalCutoffStableOrbit
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStableBlowup
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalCutoffStableOrbit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStableBlowup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleSubgroups
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleSubgroups
 
 /-! # Etale Group Functor -/
 

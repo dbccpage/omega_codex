@@ -1,7 +1,7 @@
-import hierarchy.DescentScalarRoleCounts
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentScalarRoleCounts
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentSharedCableSerial
 
 namespace OAI
 /-! # The mounted ordinary scalar population and requested-address controls -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.OrderDimension
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.OrderDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalOrder
 
 /-! # Every Stalk Order -/
 

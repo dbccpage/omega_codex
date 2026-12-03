@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ActualAngularNearDropping
+import MeasureTheory.Falconer.Angular.ActualAngularNearDropping
 
 namespace OAI
 

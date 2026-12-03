@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PolyhedralDecayBound
-import number_theory.arithmetic_groups.lattices.ExponentialNormIntegrability
+import NumberTheory.ArithmeticGroups.Lattices.PolyhedralDecayBound
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialNormIntegrability
 
 /-! # Polyhedral Exponential Integrability -/
 

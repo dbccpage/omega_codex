@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.TensorFiniteDimension
-import group_theory.polycyclic_recognition.algebra.RationalCoefficientSequence
-import group_theory.polycyclic_recognition.finiteness.SequentialProjectiveTelescope
+import GroupTheory.PolycyclicRecognition.Algebra.TensorFiniteDimension
+import GroupTheory.PolycyclicRecognition.Algebra.RationalCoefficientSequence
+import GroupTheory.PolycyclicRecognition.Finiteness.SequentialProjectiveTelescope
 
 namespace OAI
 

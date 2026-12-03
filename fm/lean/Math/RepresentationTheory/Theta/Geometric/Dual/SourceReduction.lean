@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.MapFirstJet
-import representation_theory.theta.geometric.dual.BaseChangeReduction
+import RepresentationTheory.Theta.Geometric.Intrinsic.MapFirstJet
+import RepresentationTheory.Theta.Geometric.Dual.BaseChangeReduction
 
 /-! # Source Reduction -/
 

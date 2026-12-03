@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarLpProjection
+import Analysis.OperatorAlgebra.ScalarLpProjection
 
 namespace OAI
 

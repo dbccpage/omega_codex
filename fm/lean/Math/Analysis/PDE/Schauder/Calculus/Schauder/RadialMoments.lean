@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.FarField
+import Analysis.PDE.Schauder.Calculus.Schauder.FarField
 
 /-! Radial second moments and the symmetry behind Newtonian kernel cancellation. -/
 

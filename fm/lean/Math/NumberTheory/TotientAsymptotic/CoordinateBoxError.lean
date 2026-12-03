@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateCubeSize
-import number_theory.totient_asymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.CoordinateCubeSize
+import NumberTheory.TotientAsymptotic.UniformPrefactor
 
 namespace OAI
 

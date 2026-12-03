@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedReportWriter
-import computability.border_vnp.PrivatePlacementImage
-import computability.border_vnp.PackedCellAddressOutputs
-import computability.border_vnp.DiagonalExternalSewAncestry
+import Computability.BorderVNP.PackedReportWriter
+import Computability.BorderVNP.PrivatePlacementImage
+import Computability.BorderVNP.PackedCellAddressOutputs
+import Computability.BorderVNP.DiagonalExternalSewAncestry
 
 /-! # Physical geometry operands for the bottom-bundle sidecar scanner
 

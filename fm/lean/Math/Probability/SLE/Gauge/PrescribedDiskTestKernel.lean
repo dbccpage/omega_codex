@@ -1,10 +1,10 @@
-import probability.sle.geometry.NormalizedRadiusCell
-import probability.sle.geometry.NormalizedDiskDensity
-import probability.sle.loewner.RawDiskAngleTail
-import probability.sle.geometry.StoppedMarkedStateMeasurability
-import probability.sle.geometry.FiniteDensityAtRadiusState
-import probability.sle.gauge.PrescribedCanonicalTests
-import probability.sle.geometry.RestartWeightedKernel
+import Probability.SLE.Geometry.NormalizedRadiusCell
+import Probability.SLE.Geometry.NormalizedDiskDensity
+import Probability.SLE.Loewner.RawDiskAngleTail
+import Probability.SLE.Geometry.StoppedMarkedStateMeasurability
+import Probability.SLE.Geometry.FiniteDensityAtRadiusState
+import Probability.SLE.Gauge.PrescribedCanonicalTests
+import Probability.SLE.Geometry.RestartWeightedKernel
 
 namespace OAI
 

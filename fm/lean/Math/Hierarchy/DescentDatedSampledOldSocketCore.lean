@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedTicketOriginRows
-import hierarchy.DescentDatedSortedOperandAdapter
-import hierarchy.DescentDatedSortedPathSocket
-import hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentDatedTicketOriginRows
+import Hierarchy.DescentDatedSortedOperandAdapter
+import Hierarchy.DescentDatedSortedPathSocket
+import Hierarchy.DescentDatedOperandPages
 
 namespace OAI
 /-! # The retained socket selected by a sampled signed header, path and anchor -/

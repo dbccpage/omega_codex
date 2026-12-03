@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.GOESubmatrix
-import probability.sk_gap.localization.TanhCubic
+import Probability.SKGap.Matrix.GOESubmatrix
+import Probability.SKGap.Localization.TanhCubic
 
 namespace OAI
 

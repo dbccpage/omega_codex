@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Mills
+import Probability.GaussianPropeller.Mills
 
 namespace OAI
 

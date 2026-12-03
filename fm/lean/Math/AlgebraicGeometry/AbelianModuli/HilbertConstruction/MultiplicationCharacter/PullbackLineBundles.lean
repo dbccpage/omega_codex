@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.PullbackIdentification
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.CharacterLineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.PullbackIdentification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.CharacterLineBundles
 
 /-! # Pullback Line Bundles -/
 

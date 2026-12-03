@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.UniformNonflatTangents
-import analysis.riesz_rectifiability.foundations.AnnularBoundedTangents
+import Analysis.RieszRectifiability.Flatness.UniformNonflatTangents
+import Analysis.RieszRectifiability.Foundations.AnnularBoundedTangents
 
 namespace OAI
 

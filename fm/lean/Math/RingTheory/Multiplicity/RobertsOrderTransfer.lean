@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusScalarError
-import ring_theory.multiplicity.ScalarExtensionComplexCompare
+import RingTheory.Multiplicity.FrobeniusScalarError
+import RingTheory.Multiplicity.ScalarExtensionComplexCompare
 
 namespace OAI
 

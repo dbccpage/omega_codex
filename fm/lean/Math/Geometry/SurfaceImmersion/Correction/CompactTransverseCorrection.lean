@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PrescribedTransverseDerivative
+import Geometry.SurfaceImmersion.Geometry.PrescribedTransverseDerivative
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

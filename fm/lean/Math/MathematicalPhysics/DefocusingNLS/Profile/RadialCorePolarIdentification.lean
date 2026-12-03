@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialCorePolarEquation
-import mathematical_physics.defocusing_nls.profile.RadialCoreFreeIntegral
-import mathematical_physics.defocusing_nls.profile.RadialFreeUniqueness
-import mathematical_physics.defocusing_nls.profile.RadialPhaseConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCorePolarEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoreFreeIntegral
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhaseConvergence
 
 namespace OAI
 

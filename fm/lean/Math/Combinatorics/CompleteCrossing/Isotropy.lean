@@ -1,5 +1,5 @@
-import combinatorics.complete_crossing.PairSums
-import combinatorics.complete_crossing.Support
+import Combinatorics.CompleteCrossing.PairSums
+import Combinatorics.CompleteCrossing.Support
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPlacementPrice
-import hierarchy.DescentChosenRouterNames
+import Hierarchy.DescentResetPlacementPrice
+import Hierarchy.DescentChosenRouterNames
 
 namespace OAI
 /-! # Integer tests for the exceptional base keys of the chosen reset -/

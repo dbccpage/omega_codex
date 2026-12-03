@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothFunctor
-import algebraic_topology.cohomology.singular.ManifoldSmoothModels
-import algebraic_topology.cohomology.singular.SmoothConvexComparison
-import algebraic_topology.cohomology.singular.ChartBalls
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothFunctor
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothModels
+import AlgebraicTopology.Cohomology.Singular.SmoothConvexComparison
+import AlgebraicTopology.Cohomology.Singular.ChartBalls
 import Mathlib.Geometry.Manifold.Diffeomorph
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Algebra.Homology.QuasiIso

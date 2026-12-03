@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.WeightedMonotoneBound
+import NumberTheory.Jacobsthal.Estimates.WeightedMonotoneBound
 
 namespace OAI
 

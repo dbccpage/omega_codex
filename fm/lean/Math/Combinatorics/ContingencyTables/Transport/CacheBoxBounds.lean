@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseTabulationScalarBounds
-import combinatorics.contingency_tables.sampling.ProfileMatrixEntryRuntime
+import Combinatorics.ContingencyTables.Dense.DenseTabulationScalarBounds
+import Combinatorics.ContingencyTables.Sampling.ProfileMatrixEntryRuntime
 
 namespace OAI
 

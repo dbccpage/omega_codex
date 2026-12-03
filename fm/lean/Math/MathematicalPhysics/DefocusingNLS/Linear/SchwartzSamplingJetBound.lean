@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingBound
-import mathematical_physics.defocusing_nls.linear.HomogeneousSymbolBound
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSymbolBound
 
 namespace OAI
 

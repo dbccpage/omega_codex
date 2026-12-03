@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.BigEtaleCoherence
-import number_theory.padic_hodge.period_invariants.ConstantRestrictionCoherence
-import number_theory.padic_hodge.period_invariants.CohomologyCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.BigEtaleCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantRestrictionCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.CohomologyCoherence
 
 /-! # Etale Iso Compatibility -/
 

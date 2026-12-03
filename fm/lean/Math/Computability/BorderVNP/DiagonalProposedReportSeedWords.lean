@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSourceReportSparseLaunch
-import computability.border_vnp.DiagonalTallyAllocatedInputsTape
+import Computability.BorderVNP.DiagonalSourceReportSparseLaunch
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsTape
 
 namespace OAI
 namespace Computability

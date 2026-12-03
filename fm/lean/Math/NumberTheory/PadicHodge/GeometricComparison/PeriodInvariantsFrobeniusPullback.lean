@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.PeriodInvariantsFrobeniusEvaluation
-import number_theory.padic_hodge.geometric_comparison.crystalline.TrivialTwistPullback
-import number_theory.padic_hodge.geometric_comparison.PrimeFieldSchemeFrobenius
-import number_theory.padic_hodge.geometric_comparison.WittFrobenius
-import number_theory.padic_hodge.period_invariants.CrystallinePullback
+import NumberTheory.PadicHodge.GeometricComparison.PeriodInvariantsFrobeniusEvaluation
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.TrivialTwistPullback
+import NumberTheory.PadicHodge.GeometricComparison.PrimeFieldSchemeFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.WittFrobenius
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallinePullback
 
 /-! # Period Invariants Frobenius Pullback -/
 

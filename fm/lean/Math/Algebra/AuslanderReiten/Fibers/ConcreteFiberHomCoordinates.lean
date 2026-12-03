@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.fibers.ConcreteFiberHomotopy
-import algebra.auslander_reiten.coordinates.MappedBiproductHom
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberHomotopy
+import Algebra.AuslanderReiten.Coordinates.MappedBiproductHom
 
 namespace OAI
 

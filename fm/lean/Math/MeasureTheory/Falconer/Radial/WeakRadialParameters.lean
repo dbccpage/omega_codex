@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.WeakRadialLocalBudget
+import MeasureTheory.Falconer.Radial.WeakRadialLocalBudget
 
 namespace OAI
 

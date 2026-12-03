@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.SmoothMooreSolver
-import analysis.pde.dirichlet.periodic.CoefficientMooreSmooth
+import Analysis.PDE.Dirichlet.SmoothMooreSolver
+import Analysis.PDE.Dirichlet.Periodic.CoefficientMooreSmooth
 
 open Set Module InnerProductSpace
 open scoped ContDiff Topology Matrix.Norms.Elementwise ComplexOrder

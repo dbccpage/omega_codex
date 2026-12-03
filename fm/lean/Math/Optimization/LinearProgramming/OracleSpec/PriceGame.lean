@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.Machine
+import Optimization.LinearProgramming.OracleSpec.Machine
 
 /-! Theorem 1.3 of *A strongly polynomial algorithm for linear programming*.
 `true` denotes the positive hidden sign and `false` the negative sign. -/

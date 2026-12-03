@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.dynamics.ProbabilityFlowIntegral
-import probability.log_concave.sampling.MeasureSmoothLipschitz
+import Probability.LogConcave.Dynamics.ProbabilityFlowIntegral
+import Probability.LogConcave.Sampling.MeasureSmoothLipschitz
 
 namespace OAI
 

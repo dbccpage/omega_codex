@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.MeshQuiverAlgebra
-import topology.artin_groups.harmonic.UnfoldedInclusionRange
-import topology.artin_groups.harmonic.SphericalFoldedMatrix
+import Topology.ArtinGroups.ParabolicIntersections.MeshQuiverAlgebra
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusionRange
+import Topology.ArtinGroups.Harmonic.SphericalFoldedMatrix
 
 namespace OAI
 

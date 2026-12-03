@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPlacementAddress
-import computability.near_square_root.SynchronizedFiberWord
+import Computability.NearSquareRoot.SynchronizedPlacementAddress
+import Computability.NearSquareRoot.SynchronizedFiberWord
 
 /-! # Tables on physical cells of a borrowing batch -/
 

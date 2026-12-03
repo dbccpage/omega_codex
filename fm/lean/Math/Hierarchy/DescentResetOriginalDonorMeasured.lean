@@ -1,5 +1,5 @@
-import hierarchy.DescentContactOutputMeasured
-import hierarchy.DescentResetOriginalDonorMemory
+import Hierarchy.DescentContactOutputMeasured
+import Hierarchy.DescentResetOriginalDonorMemory
 
 namespace OAI
 /-! Values issued by the original signed donor panels for every measured physical socket. -/

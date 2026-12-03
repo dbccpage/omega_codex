@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.tail.Base
+import Geometry.Convex.GeneralMahler.Scalar.Tail.Base
 
 namespace OAI
 /-! §07 tail profile identities using normalized log towers. -/

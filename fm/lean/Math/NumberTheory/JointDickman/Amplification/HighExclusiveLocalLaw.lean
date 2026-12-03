@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ProductLogCells
+import NumberTheory.JointDickman.Amplification.ProductLogCells
 
 namespace OAI
 

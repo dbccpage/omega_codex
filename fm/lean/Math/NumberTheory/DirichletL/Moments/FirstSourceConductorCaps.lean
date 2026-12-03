@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedFamily
-import number_theory.dirichlet_l.moments.AmplificationRadicalFamily
-import number_theory.dirichlet_l.moments.SecondRadicalBudget
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedFamily
+import NumberTheory.DirichletL.Moments.AmplificationRadicalFamily
+import NumberTheory.DirichletL.Moments.SecondRadicalBudget
 
 namespace OAI
 

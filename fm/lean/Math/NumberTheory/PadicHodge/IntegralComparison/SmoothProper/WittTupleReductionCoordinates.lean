@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittTupleReduction
-import number_theory.padic_hodge.integral_comparison.ProductCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittTupleReduction
+import NumberTheory.PadicHodge.IntegralComparison.ProductCoordinates
 
 /-! # Witt Tuple Reduction Coordinates -/
 

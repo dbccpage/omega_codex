@@ -1,7 +1,7 @@
-import hierarchy.DegreeBorder
-import hierarchy.GraphContractions
-import computability.border_vnp.ModelBaseChange
-import computability.vpvnp.Classes
+import Hierarchy.DegreeBorder
+import Hierarchy.GraphContractions
+import Computability.BorderVNP.ModelBaseChange
+import Computability.VPVNP.Classes
 
 namespace OAI
 /-! # Degree-component border bounds for arithmetic circuits -/

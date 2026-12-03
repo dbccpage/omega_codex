@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentTorsionSubgroup
-import group_theory.polycyclic_recognition.algebra.CharacteristicKernelQuotient
-import group_theory.polycyclic_recognition.algebra.AbelianQuotientFiniteDimension
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentTorsionSubgroup
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicKernelQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianQuotientFiniteDimension
 
 namespace OAI
 

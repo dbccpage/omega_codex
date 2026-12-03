@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.RationalFiberFiniteMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FiniteClosedFibers
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.FiberClosedSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.RationalFiberFiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FiniteClosedFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.FiberClosedSupport
 
 /-! # Ample Pullback Finiteness -/
 

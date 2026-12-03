@@ -1,6 +1,6 @@
-import algebraic_topology.products.CupCohomology
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import algebraic_geometry.betti.Scheme
+import AlgebraicTopology.Products.CupCohomology
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Cup Pullback -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.OnlineUniform
+import Combinatorics.MatchingCount.Machines.OnlineUniform
 
 namespace OAI
 

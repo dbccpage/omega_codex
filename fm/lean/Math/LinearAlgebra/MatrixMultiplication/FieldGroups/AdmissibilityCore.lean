@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.joint_extraction.ScalarOrbitAdmissibility
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.JointExtraction.ScalarOrbitAdmissibility
 
 namespace OAI
 

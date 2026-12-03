@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedHubFlag
-import hierarchy.DescentPhysicalTrunkSibling
-import hierarchy.DescentPhysicalResetRankProgram
-import hierarchy.DescentResetTrunkOperandPrefix
+import Hierarchy.DescentRetainedHubFlag
+import Hierarchy.DescentPhysicalTrunkSibling
+import Hierarchy.DescentPhysicalResetRankProgram
+import Hierarchy.DescentResetTrunkOperandPrefix
 
 namespace OAI
 /-! # Retained operands use the chronological arrival shelf at the actual relay -/

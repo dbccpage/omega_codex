@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateConjugation
 
 namespace OAI
 

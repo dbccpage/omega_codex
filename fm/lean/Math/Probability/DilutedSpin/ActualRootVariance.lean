@@ -1,4 +1,4 @@
-import probability.diluted_spin.RegularDepth
+import Probability.DilutedSpin.RegularDepth
 
 namespace OAI
 

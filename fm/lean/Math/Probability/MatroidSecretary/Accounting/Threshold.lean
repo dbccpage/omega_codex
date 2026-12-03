@@ -1,4 +1,4 @@
-import probability.matroid_secretary.accounting.Contracts
+import Probability.MatroidSecretary.Accounting.Contracts
 
 namespace OAI
 

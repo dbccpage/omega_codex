@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
 import Mathlib.Topology.Algebra.Group.Basic
 
 /-! # Centered Flattening Normal Pair -/

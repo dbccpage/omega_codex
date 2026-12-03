@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.PerimeterAdmissiblePartitionPiece
+import Geometry.Perimeter.Regularity.PerimeterAdmissiblePartitionPiece
 
 namespace OAI
 

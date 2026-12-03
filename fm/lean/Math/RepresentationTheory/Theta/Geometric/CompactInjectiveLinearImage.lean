@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.InjectiveAnalyticImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.InjectiveAnalyticImage
 
 /-! # Compact Injective Linear Image -/
 

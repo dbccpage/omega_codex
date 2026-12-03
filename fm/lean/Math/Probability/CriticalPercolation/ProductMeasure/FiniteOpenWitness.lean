@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ContinuousExpectWeights
-import probability.critical_percolation.graph_geometry.HitEvent
+import Probability.CriticalPercolation.ProductMeasure.ContinuousExpectWeights
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
 
 namespace OAI
 

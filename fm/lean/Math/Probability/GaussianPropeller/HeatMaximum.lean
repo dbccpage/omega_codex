@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.QuantileCalculus
+import Probability.GaussianPropeller.QuantileCalculus
 
 namespace OAI
 

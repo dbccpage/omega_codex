@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IndexedCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.InverseSiegelAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IndexedCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.InverseSiegelAction
 
 /-! # Approximation Covariance -/
 

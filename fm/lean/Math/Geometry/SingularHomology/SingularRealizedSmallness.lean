@@ -1,6 +1,6 @@
-import geometry.singular_homology.SingularSmallChainSupport
-import geometry.singular_homology.SimplexSingularCompatibility
-import geometry.singular_homology.IteratedSubdivisionMesh
+import Geometry.SingularHomology.SingularSmallChainSupport
+import Geometry.SingularHomology.SimplexSingularCompatibility
+import Geometry.SingularHomology.IteratedSubdivisionMesh
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetIOPipelineRoute
-import computability.near_square_root.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineRoute
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
 
 /-!
 # Running an active digit machine beside parked controller tapes

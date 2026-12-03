@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedHeatMixedGram
-import geometry.rcd.heat.BoundedHeatSobolevData
-import geometry.rcd.harmonic.QuadraticUniformBounds
+import Geometry.RCD.Heat.BoundedHeatMixedGram
+import Geometry.RCD.Heat.BoundedHeatSobolevData
+import Geometry.RCD.Harmonic.QuadraticUniformBounds
 
 namespace OAI
 

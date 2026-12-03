@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffContinuousLinearization
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
-import mathematical_physics.defocusing_nls.profile.RadialCartesianEquation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffContinuousLinearization
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianEquation
 
 namespace OAI
 

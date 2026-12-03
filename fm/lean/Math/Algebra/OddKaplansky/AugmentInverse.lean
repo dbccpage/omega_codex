@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.FiniteInverse
+import Algebra.OddKaplansky.FiniteInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LocalizedCutoffNorms
-import geometry.rcd.harmonic.UpperLevelCaccioppoli
-import geometry.rcd.sobolev.InhomogeneousSobolev
+import Geometry.RCD.Sobolev.LocalizedCutoffNorms
+import Geometry.RCD.Harmonic.UpperLevelCaccioppoli
+import Geometry.RCD.Sobolev.InhomogeneousSobolev
 
 namespace OAI
 

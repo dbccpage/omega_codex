@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionAffineCover
-import algebraic_geometry.formal_geometry.completion.pro_etale.OpenCover
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionAffineCover
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.OpenCover
 
 /-! # Extension Compact Cover -/
 

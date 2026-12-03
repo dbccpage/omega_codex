@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ResolvedHypercohomologyEquiv
-import number_theory.padic_hodge.geometric_comparison.PackagedResolved
+import NumberTheory.PadicHodge.GeometricComparison.ResolvedHypercohomologyEquiv
+import NumberTheory.PadicHodge.GeometricComparison.PackagedResolved
 
 /-! # Resolved Normalization -/
 

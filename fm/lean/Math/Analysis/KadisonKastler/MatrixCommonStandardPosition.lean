@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonBasicConstruction
-import analysis.kadison_kastler.ConjugateMatrixStages
+import Analysis.KadisonKastler.CommonBasicConstruction
+import Analysis.KadisonKastler.ConjugateMatrixStages
 
 namespace OAI
 

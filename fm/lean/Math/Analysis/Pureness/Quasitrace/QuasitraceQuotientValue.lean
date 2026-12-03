@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceComplexLimits
-import analysis.pureness.quasitrace.QuasitraceConstantEmbedding
+import Analysis.Pureness.Quasitrace.QuasitraceComplexLimits
+import Analysis.Pureness.Quasitrace.QuasitraceConstantEmbedding
 
 namespace OAI
 noncomputable section

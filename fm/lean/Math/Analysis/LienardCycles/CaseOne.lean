@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CycleIsolation
+import Analysis.LienardCycles.CycleIsolation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BaseChangeNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BaseChangeNaturality
 import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-! # Functor -/

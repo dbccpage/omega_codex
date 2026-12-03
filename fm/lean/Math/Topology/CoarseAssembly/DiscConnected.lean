@@ -1,4 +1,4 @@
-import topology.coarse_assembly.Lattice
+import Topology.CoarseAssembly.Lattice
 import Mathlib.Tactic.NormNum
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 

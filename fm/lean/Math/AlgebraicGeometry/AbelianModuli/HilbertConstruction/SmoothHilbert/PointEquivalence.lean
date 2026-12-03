@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.Parameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.Parameter
 
 /-! # Point Equivalence -/
 

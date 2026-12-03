@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinTail
-import probability.sk_ratio.variational.ScalarCoherent
+import Probability.SKRatio.Quantization.BinTail
+import Probability.SKRatio.Variational.ScalarCoherent
 
 namespace OAI
 

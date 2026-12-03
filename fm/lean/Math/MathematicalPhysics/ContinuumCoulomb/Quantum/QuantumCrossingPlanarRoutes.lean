@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPhysicalCells
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarListData
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarRouteRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPhysicalCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarListData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarRouteRealization
 
 namespace OAI
 

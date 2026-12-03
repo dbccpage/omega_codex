@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceNodeCompactCode
-import three_flat.diagonal.TraceNodeHeaderFields
-import hierarchy.TraceParentScanner
+import ThreeFlat.Diagonal.TraceNodeCompactCode
+import ThreeFlat.Diagonal.TraceNodeHeaderFields
+import Hierarchy.TraceParentScanner
 
 namespace OAI
 /-! # Uniform native compaction of the physical directory into the node-publisher tape -/

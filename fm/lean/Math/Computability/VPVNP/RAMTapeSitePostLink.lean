@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSitePostPorts
-import computability.vpvnp.RAMTapeSiteProcessorPortsInjective
+import Computability.VPVNP.RAMTapeSitePostPorts
+import Computability.VPVNP.RAMTapeSiteProcessorPortsInjective
 
 /-!
 # Preserving the physical post-pass inputs through the call controller

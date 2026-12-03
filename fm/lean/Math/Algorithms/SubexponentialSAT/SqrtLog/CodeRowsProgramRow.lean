@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramLocal
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramWrite
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramLocal
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramWrite
 
 namespace OAI.Algorithms
 

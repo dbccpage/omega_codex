@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PrimeFrequencyExposure
-import number_theory.ostmann.characters.TemplateResidueExposure
+import NumberTheory.Ostmann.Characters.PrimeFrequencyExposure
+import NumberTheory.Ostmann.Characters.TemplateResidueExposure
 
 namespace OAI
 

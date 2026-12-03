@@ -1,8 +1,8 @@
-import computability.near_square_root.FixedCandidateBoxCutoff
-import computability.near_square_root.FixedLayerWalshTemplate
-import computability.near_square_root.InterchangeTemplateSelect
-import computability.near_square_root.FixedCandidateCRTBudgetNative
-import computability.integer_multiplication.net.Contract
+import Computability.NearSquareRoot.FixedCandidateBoxCutoff
+import Computability.NearSquareRoot.FixedLayerWalshTemplate
+import Computability.NearSquareRoot.InterchangeTemplateSelect
+import Computability.NearSquareRoot.FixedCandidateCRTBudgetNative
+import Computability.IntegerMultiplication.Net.Contract
 
 /-! # Joint computed Fourier, interchange and reserve parameters -/
 

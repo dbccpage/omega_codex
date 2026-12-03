@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.PreparedBadProductInputBudget
-import combinatorics.progressions.estimates.PreparedEnlargedModularAllocation
-import combinatorics.progressions.geometry.PreparedSpatialWitnessWidth
-import combinatorics.progressions.linear.AllocatedPhysicalCertifiedRankWitnessLaw
+import Combinatorics.Progressions.Dynamics.PreparedBadProductInputBudget
+import Combinatorics.Progressions.Estimates.PreparedEnlargedModularAllocation
+import Combinatorics.Progressions.Geometry.PreparedSpatialWitnessWidth
+import Combinatorics.Progressions.Linear.AllocatedPhysicalCertifiedRankWitnessLaw
 
 namespace OAI
 

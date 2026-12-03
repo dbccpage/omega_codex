@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactKernel
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactKernel
 import Mathlib.Analysis.Complex.Exponential
 
 /-! # Compact Fourier -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.projective.NegativeWeightResidue
-import algebraic_geometry.comparison.betti.NegativeAnalyticMonomial
-import algebraic_geometry.sheaf_cohomology.projective.LaurentExceptionalWeights
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechTopSupport
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativeWeightResidue
+import AlgebraicGeometry.Comparison.Betti.NegativeAnalyticMonomial
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentExceptionalWeights
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechTopSupport
 
 /-! # Negative Top Coefficients -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.PatchFailureMass
-import analysis.coulomb_ionization.thomas_fermi.CoulombLipschitzDuality
+import Analysis.CoulombIonization.RadialBounds.PatchFailureMass
+import Analysis.CoulombIonization.ThomasFermi.CoulombLipschitzDuality
 
 namespace OAI
 

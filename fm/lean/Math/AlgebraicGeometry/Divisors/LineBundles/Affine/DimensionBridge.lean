@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Transcendence
-import algebraic_geometry.foundations.scheme.TranscendenceDimension
-import algebraic_geometry.foundations.scheme.OpenFunctionField
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Transcendence
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDimension
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 
 /-! # Dimension Bridge -/
 

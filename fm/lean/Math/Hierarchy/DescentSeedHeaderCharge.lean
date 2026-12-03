@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentInitialPackage
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentInitialPackage
 
 namespace OAI
 /-! # True size of the grouped seed census and its shared saturation bank -/

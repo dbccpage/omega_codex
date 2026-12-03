@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.ComplexHarmonics
+import Geometry.HarmonicGrowth.ComplexHarmonics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.HermitianEigenvalueRoots
+import Probability.InvariantIsing.Spectral.HermitianEigenvalueRoots
 
 namespace OAI
 

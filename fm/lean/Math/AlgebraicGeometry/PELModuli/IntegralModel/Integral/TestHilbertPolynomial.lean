@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.ConnectedAffineHilbertPolynomial
-import algebraic_geometry.pel_moduli.integral_model.HilbertPolynomialAgreement
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientFiberPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.ConnectedAffineHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.HilbertPolynomialAgreement
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientFiberPolynomial
 
 /-! # Test Hilbert Polynomial -/
 

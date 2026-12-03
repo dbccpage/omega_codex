@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoom
-import computability.integer_multiplication.code.Zip
+import Computability.NearSquareRoot.ScheduleRegisterLoom
+import Computability.IntegerMultiplication.Code.Zip
 
 /-!
 # Resource bounds for the P192 two-forest zipper

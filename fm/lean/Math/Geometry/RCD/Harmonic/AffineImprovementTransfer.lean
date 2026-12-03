@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicAffineImprovement
-import geometry.rcd.coordinates.MeasuredCoordinateInput
-import geometry.rcd.harmonic.ColumnRepresentatives
+import Geometry.RCD.Harmonic.HarmonicAffineImprovement
+import Geometry.RCD.Coordinates.MeasuredCoordinateInput
+import Geometry.RCD.Harmonic.ColumnRepresentatives
 
 namespace OAI
 

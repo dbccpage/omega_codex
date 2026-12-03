@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ParametrizedSupportPaths
-import group_theory.polycyclic_recognition.analysis.SwitchEndpoints
+import GroupTheory.PolycyclicRecognition.Analysis.ParametrizedSupportPaths
+import GroupTheory.PolycyclicRecognition.Analysis.SwitchEndpoints
 
 namespace OAI
 

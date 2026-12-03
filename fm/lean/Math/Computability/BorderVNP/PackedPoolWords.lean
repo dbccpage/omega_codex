@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedPoolCircuit
+import Computability.BorderVNP.PackedPoolCircuit
 
 /-! # The public bin directory for one simultaneous replacement
 

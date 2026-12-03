@@ -3,7 +3,7 @@ import Mathlib.Analysis.Calculus.ContDiff.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
 import Mathlib.Topology.Separation.Hausdorff
-import algebraic_geometry.plane_curves.AnalyticScaling
+import AlgebraicGeometry.PlaneCurves.AnalyticScaling
 
 namespace OAI
 

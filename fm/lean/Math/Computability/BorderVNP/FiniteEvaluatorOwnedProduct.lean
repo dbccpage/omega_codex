@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorOwnedFactors
-import computability.border_vnp.FiniteEvaluatorCubeTripleBoot
+import Computability.BorderVNP.FiniteEvaluatorOwnedFactors
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleBoot
 
 /-! # All-team field value at the received routing words
 

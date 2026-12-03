@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.RationalParameterInterval
+import NumberTheory.Jacobsthal.Partitions.RationalParameterInterval
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineWindowGoodKernelBound
+import Combinatorics.Progressions.Lattices.AffineWindowGoodKernelBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePackets
+import Computability.BorderVNP.CubePackets
 import Mathlib.Algebra.Order.Floor.Ring
 
 /-!

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.OrdinaryInverseSpecial
+import Probability.ParisiFinite.OrdinaryInverseSpecial
 
 namespace OAI
 

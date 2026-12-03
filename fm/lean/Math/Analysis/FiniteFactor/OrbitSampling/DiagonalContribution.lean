@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.SelfSummability
+import Analysis.FiniteFactor.OrbitSampling.SelfSummability
 
 namespace OAI
 

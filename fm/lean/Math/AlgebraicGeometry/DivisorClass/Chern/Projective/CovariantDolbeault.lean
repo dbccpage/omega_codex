@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.CovariantDolbeaultAlternation
-import algebraic_geometry.divisor_class.chern.projective.ConnectionCurvature
-import algebraic_geometry.divisor_class.chern.complex.LinearDolbeaultPullback
-import algebraic_geometry.divisor_class.chern.holomorphic_line.Dolbeault
+import AlgebraicGeometry.DivisorClass.Chern.CovariantDolbeaultAlternation
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ConnectionCurvature
+import AlgebraicGeometry.DivisorClass.Chern.Complex.LinearDolbeaultPullback
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.Dolbeault
 
 /-! # Covariant Dolbeault -/
 

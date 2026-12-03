@@ -1,6 +1,6 @@
 import Mathlib
-import computability.deterministic_sum.WordArithmetic
-import computability.deterministic_sum.PrunedTree
+import Computability.DeterministicSum.WordArithmetic
+import Computability.DeterministicSum.PrunedTree
 
 namespace OAI
 

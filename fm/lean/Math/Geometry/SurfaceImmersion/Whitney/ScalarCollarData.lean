@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
-import geometry.surface_immersion.geometry.BlendedDensityCompact
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Geometry.BlendedDensityCompact
 
 namespace OAI
 

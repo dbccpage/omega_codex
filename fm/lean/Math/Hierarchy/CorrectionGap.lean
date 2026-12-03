@@ -1,7 +1,7 @@
-import hierarchy.CorrectionRetained
-import hierarchy.CorrectionBatch
-import hierarchy.CorrectionPrice
-import hierarchy.CorrectionBenchmark
+import Hierarchy.CorrectionRetained
+import Hierarchy.CorrectionBatch
+import Hierarchy.CorrectionPrice
+import Hierarchy.CorrectionBenchmark
 
 namespace OAI
 /-! # Sparse correction on the physical unit catalyst frame -/

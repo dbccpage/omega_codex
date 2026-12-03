@@ -1,4 +1,4 @@
-import analysis.hot_spots.Cauchy
+import Analysis.HotSpots.Cauchy
 
 namespace OAI
 

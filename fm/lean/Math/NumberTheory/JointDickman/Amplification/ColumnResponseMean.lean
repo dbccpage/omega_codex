@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SiteTestRestriction
+import NumberTheory.JointDickman.Probability.SiteTestRestriction
 
 namespace OAI
 

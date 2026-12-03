@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeConjugate
-import computability.near_square_root.PhysicalWalshNodeSwapWord
+import Computability.NearSquareRoot.PhysicalWalshNodeConjugate
+import Computability.NearSquareRoot.PhysicalWalshNodeSwapWord
 
 /-! # Whole-slot interchanges on the physical record ordinal -/
 

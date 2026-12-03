@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ResponseAnnihilators
+import Combinatorics.HadwigerCounterexample.ResponseAnnihilators
 
 namespace OAI
 

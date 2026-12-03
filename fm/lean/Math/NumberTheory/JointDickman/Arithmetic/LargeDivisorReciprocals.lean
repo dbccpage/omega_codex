@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DeletedPrimeFactors
+import NumberTheory.JointDickman.Arithmetic.DeletedPrimeFactors
 
 namespace OAI
 

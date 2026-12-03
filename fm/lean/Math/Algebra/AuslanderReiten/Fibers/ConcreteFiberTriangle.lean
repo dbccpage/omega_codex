@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.fibers.ConcreteFiberHomotopy
-import algebra.auslander_reiten.homology.TriangleMiddleTransport
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberHomotopy
+import Algebra.AuslanderReiten.Homology.TriangleMiddleTransport
 
 namespace OAI
 

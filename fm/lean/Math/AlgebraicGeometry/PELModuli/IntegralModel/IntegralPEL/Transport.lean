@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.ActionBaseChangeComparison
-import algebraic_geometry.pel_moduli.integral_model.integral.LieRankRestriction
-import algebraic_geometry.pel_moduli.integral_model.RosatiRestriction
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionBaseChangeComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieRankRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Transport -/
 

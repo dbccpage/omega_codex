@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PositiveOrbitContraction
+import Analysis.KadisonKastler.PositiveOrbitContraction
 
 namespace OAI
 

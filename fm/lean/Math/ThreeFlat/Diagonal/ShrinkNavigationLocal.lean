@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkNavigationExecution
-import three_flat.ram.AdmissionSandwich
+import ThreeFlat.Diagonal.ShrinkNavigationExecution
+import ThreeFlat.RAM.AdmissionSandwich
 
 namespace OAI
 /-! # The conditional histogram branch of the actual native shrinking stage -/

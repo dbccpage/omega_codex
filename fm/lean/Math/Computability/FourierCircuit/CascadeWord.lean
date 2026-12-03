@@ -1,4 +1,4 @@
-import computability.fourier_circuit.StreamSeries
+import Computability.FourierCircuit.StreamSeries
 
 namespace OAI
 

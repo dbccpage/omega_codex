@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPriorOperandRate
-import hierarchy.DescentDatedOperandProgram
+import Hierarchy.DescentDatedPriorOperandRate
+import Hierarchy.DescentDatedOperandProgram
 
 namespace OAI
 /-! # Uniform cost of the literal all-slot shape and clock in each ordinary date -/

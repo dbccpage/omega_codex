@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.NetworkCapacityProgram
+import Combinatorics.ContingencyTables.Machines.NetworkCapacityProgram
 
 namespace OAI
 

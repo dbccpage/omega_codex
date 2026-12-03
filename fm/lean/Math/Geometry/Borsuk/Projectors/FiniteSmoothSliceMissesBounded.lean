@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.projectors.FiniteSmoothSliceMisses
+import Geometry.Borsuk.Projectors.FiniteSmoothSliceMisses
 
 namespace OAI
 

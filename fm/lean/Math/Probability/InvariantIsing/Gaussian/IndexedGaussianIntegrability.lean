@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.IndexedGaussianMaximum
-import probability.invariant_ising.gaussian.GaussianCoordinateNorm
+import Probability.InvariantIsing.Gaussian.IndexedGaussianMaximum
+import Probability.InvariantIsing.Gaussian.GaussianCoordinateNorm
 
 namespace OAI
 

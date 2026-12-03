@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
-import algebraic_geometry.hilbert_scheme.presentations.RegularQuotientCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.RegularQuotientCech
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Form Quotient -/

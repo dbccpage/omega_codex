@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChipBooks
+import Hierarchy.DescentTerminalChipBooks
 
 namespace OAI
 /-! # Materializing both fixed data views and the shared tables of the scalar chip -/

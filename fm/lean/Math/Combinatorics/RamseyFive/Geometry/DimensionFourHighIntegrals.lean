@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.probability.DimensionFourLowIntegrals
-import combinatorics.ramsey_five.geometry.HighPeelExceptions
-import combinatorics.ramsey_five.geometry.UniformHighTail
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Probability.DimensionFourLowIntegrals
+import Combinatorics.RamseyFive.Geometry.HighPeelExceptions
+import Combinatorics.RamseyFive.Geometry.UniformHighTail
 
 namespace OAI
 

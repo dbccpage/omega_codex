@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordTransferUniformCoefficient
+import NumberTheory.Ostmann.Construction.WordTransferUniformCoefficient
 
 namespace OAI
 

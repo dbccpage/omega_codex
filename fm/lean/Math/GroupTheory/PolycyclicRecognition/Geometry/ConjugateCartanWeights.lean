@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ComplexifiedCartan
-import group_theory.polycyclic_recognition.geometry.ComplexRotationTorus
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexifiedCartan
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexRotationTorus
 
 namespace OAI
 

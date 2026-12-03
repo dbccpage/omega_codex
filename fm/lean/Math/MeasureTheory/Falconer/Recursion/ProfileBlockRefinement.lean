@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ActualRegularizedClasses
+import MeasureTheory.Falconer.Estimates.ActualRegularizedClasses
 
 namespace OAI
 

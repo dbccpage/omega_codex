@@ -1,4 +1,4 @@
-import combinatorics.crossing.MiddleSpokeMeeting
+import Combinatorics.Crossing.MiddleSpokeMeeting
 
 namespace OAI
 

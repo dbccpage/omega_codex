@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.MobiusNormalization
+import Analysis.CircleDomains.Modulus.MobiusNormalization
 
 namespace OAI
 

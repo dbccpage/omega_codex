@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.Supports
-import algebraic_geometry.intersection_theory.projection_formula.tor.Flat
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Flat
 
 /-! # Support -/
 

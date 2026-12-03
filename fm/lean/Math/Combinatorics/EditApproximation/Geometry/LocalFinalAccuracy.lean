@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.LocalSeedSchedule
-import combinatorics.edit_approximation.refinement.PhysicalLocalValueLaw
-import combinatorics.edit_approximation.refinement.PhysicalConditionalAccuracy
+import Combinatorics.EditApproximation.Geometry.LocalSeedSchedule
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalValueLaw
+import Combinatorics.EditApproximation.Refinement.PhysicalConditionalAccuracy
 
 namespace OAI
 

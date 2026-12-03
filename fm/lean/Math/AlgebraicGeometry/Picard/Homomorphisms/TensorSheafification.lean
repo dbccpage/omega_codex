@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.BilinearSheafification
+import AlgebraicGeometry.Picard.Homomorphisms.BilinearSheafification
 
 /-! # Tensor Sheafification -/
 

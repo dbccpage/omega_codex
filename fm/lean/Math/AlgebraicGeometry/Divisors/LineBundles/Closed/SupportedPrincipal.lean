@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.CycleChow
-import algebraic_geometry.divisors.line_bundles.closed.PrincipalPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleChow
+import AlgebraicGeometry.Divisors.LineBundles.Closed.PrincipalPushforward
 
 /-! # Supported Principal -/
 

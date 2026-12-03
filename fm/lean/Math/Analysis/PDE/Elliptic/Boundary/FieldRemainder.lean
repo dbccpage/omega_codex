@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.FieldBounds
-import analysis.pde.elliptic.HessianNorm
-import analysis.pde.elliptic.boundary.Correction
+import Analysis.PDE.Elliptic.Boundary.FieldBounds
+import Analysis.PDE.Elliptic.HessianNorm
+import Analysis.PDE.Elliptic.Boundary.Correction
 
 /-! The prescribed nonzero boundary data contribute a fixed smooth forcing
 term; they are subtracted explicitly from the differentiated equation. -/

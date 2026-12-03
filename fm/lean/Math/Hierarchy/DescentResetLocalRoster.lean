@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRosterFunctions
-import hierarchy.DescentParallelBase
-import hierarchy.DescentResetCableSlots
+import Hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentParallelBase
+import Hierarchy.DescentResetCableSlots
 
 namespace OAI
 /-! # Sparse disjoint slots for the actual positive parents at a receiver -/

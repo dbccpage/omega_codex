@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricExt
-import algebraic_geometry.abelian_scheme.tate_comparison.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELBaseChange
 
 /-! # Geometric Pullback Ext -/
 

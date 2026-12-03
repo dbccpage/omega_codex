@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ResolventCutRegularization
+import Analysis.KadisonKastler.ResolventCutRegularization
 
 namespace OAI
 

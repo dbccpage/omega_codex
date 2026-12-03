@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DyadicDimension
-import analysis.commutator.ProjectionDimensionTopology
+import Analysis.Commutator.DyadicDimension
+import Analysis.Commutator.ProjectionDimensionTopology
 
 namespace OAI
 

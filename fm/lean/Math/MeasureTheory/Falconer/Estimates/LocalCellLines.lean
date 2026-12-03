@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.LocalPacketRegularity
-import measure_theory.falconer.incidence.VariableBaselineIncidence
-import measure_theory.falconer.graphs.GraphBallCover
+import MeasureTheory.Falconer.Estimates.LocalPacketRegularity
+import MeasureTheory.Falconer.Incidence.VariableBaselineIncidence
+import MeasureTheory.Falconer.Graphs.GraphBallCover
 
 namespace OAI
 

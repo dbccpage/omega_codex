@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.periodic.HolderContinuity
-import analysis.pde.schauder.calculus.parameter.FDerivative
-import analysis.pde.schauder.calculus.HolderFDeriv
-import analysis.pde.schauder.calculus.HolderTranspose
+import Analysis.PDE.Schauder.Calculus.Periodic.HolderContinuity
+import Analysis.PDE.Schauder.Calculus.Parameter.FDerivative
+import Analysis.PDE.Schauder.Calculus.HolderFDeriv
+import Analysis.PDE.Schauder.Calculus.HolderTranspose
 
 open Set Filter Metric Module
 open scoped Topology ContDiff

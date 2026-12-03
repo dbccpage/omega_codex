@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.simplex.MetricNormalizationDefinitions
-import geometry.cylinder_covering.simplex.Projection
-import geometry.cylinder_covering.convexity.CylinderSimilarity
-import geometry.cylinder_covering.convexity.RegularSimplexSimilarity
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Simplex.MetricNormalizationDefinitions
+import Geometry.CylinderCovering.Simplex.Projection
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
+import Geometry.CylinderCovering.Convexity.RegularSimplexSimilarity
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryFragmentImage
-import hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentOrdinaryFragmentImage
+import Hierarchy.DescentPackedMaskedData
 
 namespace OAI
 /-! Complete physical successor operands, including zero lanes in the last panel. -/

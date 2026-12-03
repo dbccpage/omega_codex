@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Derivation
 import Mathlib.RingTheory.Derivation.Lie
-import combinatorics.progressions.geometry.WeightedSupportDropRename
+import Combinatorics.Progressions.Geometry.WeightedSupportDropRename
 
 namespace OAI
 

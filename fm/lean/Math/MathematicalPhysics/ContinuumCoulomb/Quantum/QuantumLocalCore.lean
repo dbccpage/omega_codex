@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliReal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliReal
 
 namespace OAI
 

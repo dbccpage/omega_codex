@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Footprint
+import Combinatorics.ListHadwiger.Footprint
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DihedralCompressionMoments
-import analysis.commutator.DihedralHaar
-import analysis.commutator.SubfactorExpectation
+import Analysis.Commutator.DihedralCompressionMoments
+import Analysis.Commutator.DihedralHaar
+import Analysis.Commutator.SubfactorExpectation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SingularSheafSectionCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.LocallyConstantCoefficientExact
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularSheafSectionCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LocallyConstantCoefficientExact
 
 /-! # Integer Sheaf Coefficient -/
 

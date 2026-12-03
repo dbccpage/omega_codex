@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.PrimeProductDetector
-import number_theory.cubic_moment.estimates.PrimeTupleFiber
-import number_theory.cubic_moment.estimates.RoughPrimeTuples
+import NumberTheory.CubicMoment.Decomposition.PrimeProductDetector
+import NumberTheory.CubicMoment.Estimates.PrimeTupleFiber
+import NumberTheory.CubicMoment.Estimates.RoughPrimeTuples
 
 namespace OAI
 

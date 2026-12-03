@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.CountSquare
+import NumberTheory.Ostmann.Preliminaries.CountSquare
 
 namespace OAI
 

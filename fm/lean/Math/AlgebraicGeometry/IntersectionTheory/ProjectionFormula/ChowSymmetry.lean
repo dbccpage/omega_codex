@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.Symmetry
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Symmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
 
 /-! # Chow Symmetry -/
 

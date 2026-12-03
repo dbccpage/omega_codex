@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedSectionCycle
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.FiniteParent
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedSectionCycle
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.FiniteParent
 
 /-! # Section Germ -/
 

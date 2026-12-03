@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.HoleBlocks
+import Combinatorics.MatchingCount.Graphs.HoleBlocks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.depth_three.RestrictionPathData
-import computability.depth_three.RestrictionCountSplit
-import computability.depth_three.RestrictionMarkerCNF
+import Computability.DepthThree.RestrictionPathData
+import Computability.DepthThree.RestrictionCountSplit
+import Computability.DepthThree.RestrictionMarkerCNF
 
 namespace OAI
 

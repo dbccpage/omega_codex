@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicPositionMatrices
-import representation_theory.theta.kernel.IntrinsicInversePullback
+import RepresentationTheory.Theta.Kernel.IntrinsicPositionMatrices
+import RepresentationTheory.Theta.Kernel.IntrinsicInversePullback
 
 /-! # Intrinsic Imaginary Comparison -/
 

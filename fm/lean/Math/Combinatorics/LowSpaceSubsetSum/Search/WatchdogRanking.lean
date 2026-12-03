@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.Watchdog
+import Combinatorics.LowSpaceSubsetSum.Search.Watchdog
 
 namespace OAI
 

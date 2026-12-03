@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalCompareBranch
-import analysis.matrix_signing.arithmetic.RationalCompareParser
+import Analysis.MatrixSigning.Arithmetic.RationalCompareBranch
+import Analysis.MatrixSigning.Arithmetic.RationalCompareParser
 
 namespace OAI
 

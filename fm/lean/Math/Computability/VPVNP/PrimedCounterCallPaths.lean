@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterCall
-import computability.vpvnp.PrimedInputRAMFlowComplete
+import Computability.VPVNP.PrimedCounterCall
+import Computability.VPVNP.PrimedInputRAMFlowComplete
 
 /-!
 # Reading back a native call of the scheduled pair counter

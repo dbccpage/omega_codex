@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.PoissonBoundary
+import Analysis.DirectCrouzeix.PoissonBoundary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OriginalQuadraticTerm
-import number_theory.ostmann.characters.PeriodicLinearPhase
+import NumberTheory.Ostmann.Construction.OriginalQuadraticTerm
+import NumberTheory.Ostmann.Characters.PeriodicLinearPhase
 
 namespace OAI
 

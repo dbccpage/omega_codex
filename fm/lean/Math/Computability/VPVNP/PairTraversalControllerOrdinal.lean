@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationRouteWord
-import computability.vpvnp.PairTraversalStageSize
-import computability.vpvnp.CompressorDescriptorBranchSpace
+import Computability.VPVNP.PairSimulationRouteWord
+import Computability.VPVNP.PairTraversalStageSize
+import Computability.VPVNP.CompressorDescriptorBranchSpace
 
 /-!
 # The persistent traversal controller ordinal

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.UniformConstituentEnergy
-import number_theory.ostmann.construction.RoundedEnergyCutoffs
+import NumberTheory.Ostmann.Construction.UniformConstituentEnergy
+import NumberTheory.Ostmann.Construction.RoundedEnergyCutoffs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRowTransfer
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRowTransfer
 
 namespace OAI
 

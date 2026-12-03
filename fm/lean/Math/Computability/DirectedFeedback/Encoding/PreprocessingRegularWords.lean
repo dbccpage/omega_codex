@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.DummySelectSteps
-import computability.directed_feedback.machines.MachineDummyRows
+import Computability.DirectedFeedback.Machines.DummySelectSteps
+import Computability.DirectedFeedback.Machines.MachineDummyRows
 
 namespace OAI
 

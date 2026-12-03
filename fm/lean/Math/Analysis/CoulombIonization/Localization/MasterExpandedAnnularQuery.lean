@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PosteriorAnnularQueryBarrier
+import Analysis.CoulombIonization.Localization.PosteriorAnnularQueryBarrier
 
 namespace OAI
 

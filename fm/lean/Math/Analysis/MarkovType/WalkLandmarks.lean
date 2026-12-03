@@ -1,6 +1,6 @@
-import analysis.markov_type.PeriodicArcs
-import analysis.markov_type.WordAction
-import analysis.markov_type.WalkParameters
+import Analysis.MarkovType.PeriodicArcs
+import Analysis.MarkovType.WordAction
+import Analysis.MarkovType.WalkParameters
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Sigma

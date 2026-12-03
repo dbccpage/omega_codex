@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPrimarySpans
-import hierarchy.DescentRetainedPrivateKeyRaster
+import Hierarchy.DescentCalendarPrimarySpans
+import Hierarchy.DescentRetainedPrivateKeyRaster
 
 namespace OAI
 /-! Reached retained-node coordinates completed to a private-key raster. -/

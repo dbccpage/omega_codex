@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.GenericTopology
-import computability.degree_rigidity.representation.GenericIdentity
-import computability.degree_rigidity.representation.PairGenericSelection
+import Computability.DegreeRigidity.Representation.GenericTopology
+import Computability.DegreeRigidity.Representation.GenericIdentity
+import Computability.DegreeRigidity.Representation.PairGenericSelection
 import Mathlib.Topology.Baire.BaireMeasurable
 
 namespace OAI

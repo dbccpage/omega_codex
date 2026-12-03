@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
 
 namespace OAI
 

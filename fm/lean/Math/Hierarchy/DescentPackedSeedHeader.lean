@@ -1,10 +1,10 @@
-import hierarchy.DescentSeedSiteIndex
-import hierarchy.DescentSeedHeaderCharge
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentTerminalSeedSelectors
-import hierarchy.DescentPackedBallotHeader
+import Hierarchy.DescentSeedSiteIndex
+import Hierarchy.DescentSeedHeaderCharge
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentTerminalSeedSelectors
+import Hierarchy.DescentPackedBallotHeader
 
 namespace OAI
 /-! # Read the accepted seed choice from its packed census slot -/

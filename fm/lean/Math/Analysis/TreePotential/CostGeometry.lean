@@ -1,4 +1,4 @@
-import analysis.tree_potential.Leakage
+import Analysis.TreePotential.Leakage
 
 namespace OAI
 

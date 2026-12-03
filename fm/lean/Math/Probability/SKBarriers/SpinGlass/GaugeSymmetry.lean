@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.LogPartition
+import Probability.SKBarriers.SpinGlass.LogPartition
 
 namespace OAI
 

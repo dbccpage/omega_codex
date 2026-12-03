@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.ArbitraryClassification
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.PolynomialTransformation
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.ProjectivePresentation
-import algebraic_geometry.hilbert_scheme.presentations.UnrealizableRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.ArbitraryClassification
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.PolynomialTransformation
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.ProjectivePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.UnrealizableRepresentation
 
 /-! # Polynomial Representation -/
 

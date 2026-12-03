@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierTransform
-import number_theory.cubic_moment.estimates.CubicWhittakerMellin
-import number_theory.cubic_moment.estimates.GaussianMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierTransform
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerMellin
+import NumberTheory.CubicMoment.Estimates.GaussianMellin
 
 namespace OAI
 

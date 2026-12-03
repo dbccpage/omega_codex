@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.DyadicStrips
-import probability.sle.NestedMeans
+import Probability.SLE.DyadicStrips
+import Probability.SLE.NestedMeans
 
 namespace OAI
 

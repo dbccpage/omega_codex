@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ProbeTileSelector
-import group_theory.polycyclic_recognition.analysis.ConeProbeIntrinsicTiles
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeTileSelector
+import GroupTheory.PolycyclicRecognition.Analysis.ConeProbeIntrinsicTiles
 import Mathlib.MeasureTheory.Group.Arithmetic
 
 namespace OAI

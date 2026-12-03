@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalTypedHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameGlobalSource
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafFrameGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.GlobalFrame
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalTypedHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameGlobalSource
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafFrameGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.GlobalFrame
 
 /-! # Frame Global Source Homology -/
 

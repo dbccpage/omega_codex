@@ -1,10 +1,10 @@
-import algebraic_geometry.complex_multiplication.GlobalSections
-import algebraic_geometry.complex_multiplication.coefficient.Singular
-import algebraic_topology.singular.CohomologyTo
-import algebraic_topology.singular.SheafCochainResolution
-import algebraic_topology.sheaf.FlasqueExtendNat
-import algebraic_geometry.complex_point.ProjectiveParacompact
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.GlobalSections
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.Singular
+import AlgebraicTopology.Singular.CohomologyTo
+import AlgebraicTopology.Singular.SheafCochainResolution
+import AlgebraicTopology.Sheaf.FlasqueExtendNat
+import AlgebraicGeometry.ComplexPoint.ProjectiveParacompact
+import Algebra.Homology.Notation
 
 /-! # Sheaf Comparison -/
 

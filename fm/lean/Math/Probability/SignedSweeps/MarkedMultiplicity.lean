@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PairExtension
-import probability.signed_sweeps.MarkedSector
+import Probability.SignedSweeps.PairExtension
+import Probability.SignedSweeps.MarkedSector
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FilteredLocalIteration
-import algebraic_geometry.comparison.betti.TopFilteredLocalPrimitive
+import AlgebraicGeometry.Comparison.Betti.FilteredLocalIteration
+import AlgebraicGeometry.Comparison.Betti.TopFilteredLocalPrimitive
 
 /-! # Local Poincare -/
 

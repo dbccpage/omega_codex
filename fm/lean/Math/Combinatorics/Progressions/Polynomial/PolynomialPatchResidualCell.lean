@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.TriangularIntegerLift
+import Combinatorics.Progressions.Lattices.TriangularIntegerLift
 
 namespace OAI
 

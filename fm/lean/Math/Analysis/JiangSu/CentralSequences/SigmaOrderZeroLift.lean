@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.OrderZeroContractiveCut
-import analysis.jiang_su.central_sequences.CentralSequenceSigmaIdeal
-import analysis.jiang_su.nuclearity.MatrixKrausLift
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.OrderZeroContractiveCut
+import Analysis.JiangSu.CentralSequences.CentralSequenceSigmaIdeal
+import Analysis.JiangSu.Nuclearity.MatrixKrausLift
 
 namespace OAI
 

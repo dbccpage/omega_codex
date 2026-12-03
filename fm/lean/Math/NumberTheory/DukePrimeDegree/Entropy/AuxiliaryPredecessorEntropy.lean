@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.PredecessorEntropyLimit
-import number_theory.duke_prime_degree.entropy.WholeFutureChain
-import number_theory.duke_prime_degree.entropy.ConditionalSigmaOrder
-import number_theory.duke_prime_degree.entropy.CountableShannonInformation
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorEntropyLimit
+import NumberTheory.DukePrimeDegree.Entropy.WholeFutureChain
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalSigmaOrder
+import NumberTheory.DukePrimeDegree.Entropy.CountableShannonInformation
 
 namespace OAI
 

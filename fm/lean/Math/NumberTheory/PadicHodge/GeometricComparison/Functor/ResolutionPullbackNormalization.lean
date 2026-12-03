@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionPullbackInteger
-import number_theory.padic_hodge.geometric_comparison.TotalFinite
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionPullbackInteger
+import NumberTheory.PadicHodge.GeometricComparison.TotalFinite
 
 /-! # Resolution Pullback Normalization -/
 

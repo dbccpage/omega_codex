@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorExpansionCompatibility
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorExpansionCompatibility
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 namespace OAI

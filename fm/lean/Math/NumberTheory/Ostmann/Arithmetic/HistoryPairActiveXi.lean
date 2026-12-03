@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryActiveCoordinates
-import number_theory.ostmann.arithmetic.HistoryPairSmoothXi
+import NumberTheory.Ostmann.Arithmetic.HistoryActiveCoordinates
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSmoothXi
 
 namespace OAI
 

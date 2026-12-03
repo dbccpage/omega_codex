@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.EndpointRowScale
+import NumberTheory.JointDickman.Amplification.EndpointRowScale
 
 namespace OAI
 

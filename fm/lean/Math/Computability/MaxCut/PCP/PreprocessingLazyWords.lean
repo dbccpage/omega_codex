@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.GraphGap
+import Computability.MaxCut.PCP.GraphGap
 
 namespace OAI
 

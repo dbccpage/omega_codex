@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularBoundary
-import analysis.lipschitz_hilbert.trees.SourceSimultaneousCount
+import Analysis.LipschitzHilbert.Phase.AngularBoundary
+import Analysis.LipschitzHilbert.Trees.SourceSimultaneousCount
 
 namespace OAI
 

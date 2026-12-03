@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.GluingBaseChange
-import arithmetic_geometry.models.ModelFiniteness
+import ArithmeticGeometry.Models.GluingBaseChange
+import ArithmeticGeometry.Models.ModelFiniteness
 
 /-! # Gluing Finiteness -/
 

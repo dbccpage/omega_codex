@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetEmit
-import computability.border_vnp.CellDirectoryInputSize
+import Computability.BorderVNP.CellGadgetEmit
+import Computability.BorderVNP.CellDirectoryInputSize
 
 /-! # Inputs and compact output lengths of individual reported subtotal rows -/
 

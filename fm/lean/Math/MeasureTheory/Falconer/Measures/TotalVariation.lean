@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.MaskLoss
+import MeasureTheory.Falconer.Estimates.MaskLoss
 import Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure
 
 namespace OAI

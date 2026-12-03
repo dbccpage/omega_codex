@@ -1,9 +1,9 @@
-import representation_theory.theta.geometric.ProductFiberMaps
-import representation_theory.theta.geometric.AbelianDifferenceBundle
-import representation_theory.theta.geometric.PoincareFormulaPullback
-import representation_theory.theta.geometric.FiberAmpleness
-import representation_theory.theta.geometric.LineBundleFieldTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import RepresentationTheory.Theta.Geometric.ProductFiberMaps
+import RepresentationTheory.Theta.Geometric.AbelianDifferenceBundle
+import RepresentationTheory.Theta.Geometric.PoincareFormulaPullback
+import RepresentationTheory.Theta.Geometric.FiberAmpleness
+import RepresentationTheory.Theta.Geometric.LineBundleFieldTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 
 /-! # Quotient Difference Fibers -/
 

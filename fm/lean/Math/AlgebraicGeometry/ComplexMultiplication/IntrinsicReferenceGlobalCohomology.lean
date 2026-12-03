@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.SingularSheafBridge
-import algebraic_geometry.complex_multiplication.SingularDualMap
-import algebraic_topology.cohomology.singular.LocallyZeroCochains
-import algebraic_topology.singular.GlobalRestriction
+import AlgebraicGeometry.ComplexMultiplication.SingularSheafBridge
+import AlgebraicGeometry.ComplexMultiplication.SingularDualMap
+import AlgebraicTopology.Cohomology.Singular.LocallyZeroCochains
+import AlgebraicTopology.Singular.GlobalRestriction
 
 /-! # Intrinsic Reference Global Cohomology -/
 

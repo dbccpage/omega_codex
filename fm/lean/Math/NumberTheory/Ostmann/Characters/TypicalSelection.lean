@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.UniformFinite
+import NumberTheory.Ostmann.Characters.UniformFinite
 
 namespace OAI
 

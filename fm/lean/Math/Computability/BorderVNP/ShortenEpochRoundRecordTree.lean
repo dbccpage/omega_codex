@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochRoundFlatSites
+import Computability.BorderVNP.ShortenEpochRoundFlatSites
 
 /-!
 # Per-tile public and expanded record bounds on an actual epoch

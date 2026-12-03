@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.TranslationMajorTwistedCorrelationStepDropPolynomial
+import Combinatorics.Progressions.Polynomial.TranslationMajorTwistedCorrelationStepDropPolynomial
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ConstantDet
-import analysis.affine_bernstein.DirectionalJacobi
-import analysis.affine_bernstein.HessianTraceIntegral
+import Analysis.AffineBernstein.ConstantDet
+import Analysis.AffineBernstein.DirectionalJacobi
+import Analysis.AffineBernstein.HessianTraceIntegral
 
 namespace OAI
 

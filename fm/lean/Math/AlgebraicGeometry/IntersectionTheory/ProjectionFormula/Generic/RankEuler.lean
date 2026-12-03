@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ResolutionEuler
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResolutionEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Localization.FractionRing

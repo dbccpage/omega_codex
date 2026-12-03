@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalPlain
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementPlainDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalPlain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementPlainDefs
 
 namespace OAI
 

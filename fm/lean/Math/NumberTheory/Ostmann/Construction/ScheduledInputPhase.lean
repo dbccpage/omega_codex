@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.EnumeratedSchedulePhase
-import number_theory.ostmann.arithmetic.PrimeTupleResidueRow
+import NumberTheory.Ostmann.Construction.EnumeratedSchedulePhase
+import NumberTheory.Ostmann.Arithmetic.PrimeTupleResidueRow
 
 namespace OAI
 

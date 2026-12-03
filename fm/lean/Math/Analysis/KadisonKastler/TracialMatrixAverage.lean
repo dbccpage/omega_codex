@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixStateAveraging
-import analysis.kadison_kastler.MatrixOrbitAverage
-import analysis.factor_generation.GroupTrace
+import Analysis.KadisonKastler.MatrixStateAveraging
+import Analysis.KadisonKastler.MatrixOrbitAverage
+import Analysis.FactorGeneration.GroupTrace
 
 namespace OAI
 

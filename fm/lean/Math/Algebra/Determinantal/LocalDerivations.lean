@@ -1,4 +1,4 @@
-import algebra.determinantal.Monogenic
+import Algebra.Determinantal.Monogenic
 
 namespace OAI
 

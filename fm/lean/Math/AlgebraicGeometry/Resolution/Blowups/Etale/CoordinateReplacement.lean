@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ReplacementCoordinateUnramified
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
-import algebraic_geometry.resolution.blowups.smooth.CoordinateFrame
+import AlgebraicGeometry.Resolution.Blowups.ReplacementCoordinateUnramified
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateFrame
 
 /-! # Coordinate Replacement -/
 

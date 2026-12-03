@@ -1,8 +1,8 @@
-import probability.benjamini_schramm.GhostPivotalUnion
-import probability.benjamini_schramm.GhostPivotalIncidence
-import probability.benjamini_schramm.FiniteClusterSums
-import probability.benjamini_schramm.GhostDoubleConnection
-import probability.benjamini_schramm.GhostDerivative
+import Probability.BenjaminiSchramm.GhostPivotalUnion
+import Probability.BenjaminiSchramm.GhostPivotalIncidence
+import Probability.BenjaminiSchramm.FiniteClusterSums
+import Probability.BenjaminiSchramm.GhostDoubleConnection
+import Probability.BenjaminiSchramm.GhostDerivative
 
 namespace OAI
 

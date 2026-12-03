@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentSourceWords
-import computability.border_vnp.FragmentRowsPublishedStream
+import Computability.BorderVNP.DiagonalExternalFragmentSourceWords
+import Computability.BorderVNP.FragmentRowsPublishedStream
 
 /-! # All sparse source reads of the actual native fragment emitter -/
 

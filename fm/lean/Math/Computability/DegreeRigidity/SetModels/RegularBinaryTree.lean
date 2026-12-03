@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalRegularSplitter
+import Computability.DegreeRigidity.SetModels.InternalRegularSplitter
 import Mathlib.Data.List.Induction
 
 namespace OAI

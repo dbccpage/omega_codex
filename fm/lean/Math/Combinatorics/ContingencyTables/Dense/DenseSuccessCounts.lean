@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseIntegerLaw
+import Combinatorics.ContingencyTables.Dense.DenseIntegerLaw
 
 namespace OAI
 

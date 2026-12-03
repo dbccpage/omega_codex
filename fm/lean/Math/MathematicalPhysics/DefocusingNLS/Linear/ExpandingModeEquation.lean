@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingModeDuhamel
-import mathematical_physics.defocusing_nls.linear.ExpandingPotentialContinuity
-import mathematical_physics.defocusing_nls.linear.SchrodingerGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingModeDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPotentialContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerGenerator
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

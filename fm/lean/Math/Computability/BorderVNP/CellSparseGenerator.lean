@@ -1,4 +1,4 @@
-import computability.border_vnp.CellBytecode
+import Computability.BorderVNP.CellBytecode
 import Mathlib.Data.Nat.Bits
 
 /-! # Private bounded-loop generators for sparse cell records

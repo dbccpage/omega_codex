@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorStagingSerializeRowsTable
-import computability.near_square_root.ScheduleGeneratorStagingSerializeRowsHeader
+import Computability.NearSquareRoot.ScheduleGeneratorStagingSerializeRowsTable
+import Computability.NearSquareRoot.ScheduleGeneratorStagingSerializeRowsHeader
 
 /-! # Computable physical transition rows for the staged operand serializer -/
 

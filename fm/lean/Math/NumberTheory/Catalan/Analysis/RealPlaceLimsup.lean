@@ -1,6 +1,6 @@
 import Mathlib.Data.EReal.Basic
 import Mathlib.Order.LiminfLimsup
-import number_theory.catalan.determinants.RealDeterminantUpper
+import NumberTheory.Catalan.Determinants.RealDeterminantUpper
 
 namespace OAI
 

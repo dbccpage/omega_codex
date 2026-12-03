@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PatchDirectionalBounds
+import Geometry.RCD.Coordinates.PatchDirectionalBounds
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 namespace OAI

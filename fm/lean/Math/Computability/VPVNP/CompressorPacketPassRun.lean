@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorPassRunIntervals
-import computability.vpvnp.CompressorGroupBoundary
-import computability.vpvnp.CompressorSelectorGroupPost
-import computability.vpvnp.CompressorSelectorSitePacket
-import computability.vpvnp.CompressorDefaultSelection
+import Computability.VPVNP.CompressorPassRunIntervals
+import Computability.VPVNP.CompressorGroupBoundary
+import Computability.VPVNP.CompressorSelectorGroupPost
+import Computability.VPVNP.CompressorSelectorSitePacket
+import Computability.VPVNP.CompressorDefaultSelection
 
 /-! # Realizing one mathematical pass from its actual packet groups
 

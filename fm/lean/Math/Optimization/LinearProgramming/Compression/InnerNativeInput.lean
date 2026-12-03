@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.MetadataInput
-import optimization.linear_programming.bit_ram.NativeInstall
-import optimization.linear_programming.oracle_spec.PriceEncoding
+import Optimization.LinearProgramming.Compression.MetadataInput
+import Optimization.LinearProgramming.BitRAM.NativeInstall
+import Optimization.LinearProgramming.OracleSpec.PriceEncoding
 
 /-! The native minor program receives only arithmetic registers. This block writes its
 true four-field bit input and fills the initial stack, preserving the numerical sign cache. -/

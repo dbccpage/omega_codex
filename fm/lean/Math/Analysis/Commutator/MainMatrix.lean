@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.Definitions
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.Definitions
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

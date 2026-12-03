@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Loop
-import computability.integer_multiplication.Goal
+import Computability.IntegerMultiplication.Code.Loop
+import Computability.IntegerMultiplication.Goal
 
 /-! # Reading one bounded CRT control field
 

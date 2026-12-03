@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.HalfFlipGenerators
-import analysis.jiang_su.absorption.ConnectedUnitaryLift
+import Analysis.WeakInfiniteness.HalfFlipGenerators
+import Analysis.JiangSu.Absorption.ConnectedUnitaryLift
 
 namespace OAI
 

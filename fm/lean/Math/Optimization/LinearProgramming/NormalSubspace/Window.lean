@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.ram.CallableScopedRun
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallableScopedRun
 
 /-! Install a finite inner register bank underneath the outer bit-machine frame. Only
 callee addresses are trimmed; all scalar values and the caller's odd cells are retained. -/

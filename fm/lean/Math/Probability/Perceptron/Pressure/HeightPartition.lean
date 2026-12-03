@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.GridGap
+import Probability.Perceptron.Variational.GridGap
 
 namespace OAI
 

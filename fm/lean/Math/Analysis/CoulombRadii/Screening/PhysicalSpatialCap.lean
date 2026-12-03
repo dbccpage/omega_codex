@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PosteriorSpatialCap
+import Analysis.CoulombRadii.RandomFields.PosteriorSpatialCap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianAngle
-import probability.sk_barriers.parisi.CDFHeatPrefix
-import probability.sk_barriers.gaussian.C1Taylor
+import Probability.SKBarriers.Gaussian.GaussianAngle
+import Probability.SKBarriers.Parisi.CDFHeatPrefix
+import Probability.SKBarriers.Gaussian.C1Taylor
 
 namespace OAI
 

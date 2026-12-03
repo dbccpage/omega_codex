@@ -1,4 +1,4 @@
-import computability.wl_identification.CellularPresentation
+import Computability.WLIdentification.CellularPresentation
 
 namespace OAI
 

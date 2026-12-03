@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.StarkZeros
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkZeros
 
 namespace OAI
 

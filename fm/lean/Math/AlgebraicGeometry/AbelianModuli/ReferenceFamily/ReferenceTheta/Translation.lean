@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationFactor
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.reference.AlgebraicModel
-import representation_theory.theta.geometric.dual.LatticeTranslation
-import representation_theory.theta.geometric.TranslationAlgebraization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationFactor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AlgebraicModel
+import RepresentationTheory.Theta.Geometric.Dual.LatticeTranslation
+import RepresentationTheory.Theta.Geometric.TranslationAlgebraization
 
 /-! # Translation -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkSlotBoundary
-import computability.vpvnp.CompressorShrinkSlotWindow
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorShrinkLevelSpace
+import Computability.VPVNP.CompressorShrinkSlotBoundary
+import Computability.VPVNP.CompressorShrinkSlotWindow
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorShrinkLevelSpace
 
 /-!
 # Physical address and calendar bounds for shrinking slot packets

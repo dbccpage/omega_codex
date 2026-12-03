@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.WeylAtomicRoots
-import number_theory.duke_prime_degree.geometry.RootTranslateBox
+import NumberTheory.DukePrimeDegree.Dynamics.WeylAtomicRoots
+import NumberTheory.DukePrimeDegree.Geometry.RootTranslateBox
 
 namespace OAI
 

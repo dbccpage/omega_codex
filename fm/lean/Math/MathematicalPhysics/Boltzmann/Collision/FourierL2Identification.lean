@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.L2PairingBound
-import mathematical_physics.boltzmann.branching.SpacetimeFourierCoordinates
+import MathematicalPhysics.Boltzmann.Branching.L2PairingBound
+import MathematicalPhysics.Boltzmann.Branching.SpacetimeFourierCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarBootStart
-import hierarchy.ProbeStageCheap
-import hierarchy.ProtocolRAMCatalystArchiveReturn
+import Hierarchy.ProtocolRAMCalendarBootStart
+import Hierarchy.ProbeStageCheap
+import Hierarchy.ProtocolRAMCatalystArchiveReturn
 
 namespace OAI
 /-! # Booting the chronological reserve controller and returning its physical flag -/

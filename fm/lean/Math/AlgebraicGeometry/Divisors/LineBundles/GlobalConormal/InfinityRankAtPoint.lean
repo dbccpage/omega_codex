@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.RestrictedChart
-import algebraic_geometry.divisors.line_bundles.global_conormal.FreeInfinityCharts
-import algebraic_geometry.divisors.line_bundles.global_conormal.TopDegree
-import algebraic_geometry.divisors.line_bundles.cartier.IdealRestrictionBaseChange
-import algebraic_geometry.divisors.line_bundles.affine_bundle.FiberRankOpen
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.RestrictedChart
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.FreeInfinityCharts
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.TopDegree
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealRestrictionBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.FiberRankOpen
 
 /-! # Infinity Rank At Point -/
 

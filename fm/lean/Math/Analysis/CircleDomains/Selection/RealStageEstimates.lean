@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.RealTransferStage
-import analysis.circle_domains.sobolev.TransportedRealEnergy
+import Analysis.CircleDomains.Transfer.RealTransferStage
+import Analysis.CircleDomains.Sobolev.TransportedRealEnergy
 
 namespace OAI
 

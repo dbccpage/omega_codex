@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.ConditionalMain
-import analysis.lipschitz_hilbert.fourier.BandToFullProof
+import Analysis.LipschitzHilbert.ConditionalMain
+import Analysis.LipschitzHilbert.Fourier.BandToFullProof
 
 namespace OAI
 

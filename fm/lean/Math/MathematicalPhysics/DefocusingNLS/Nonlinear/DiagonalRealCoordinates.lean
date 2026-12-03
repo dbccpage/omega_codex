@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteSymmetryBackward
-import mathematical_physics.defocusing_nls.nonlinear.FiniteInvariantInverse
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteSymmetryBackward
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteInvariantInverse
 
 namespace OAI
 

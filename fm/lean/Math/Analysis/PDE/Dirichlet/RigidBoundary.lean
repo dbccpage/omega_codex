@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.Taylor
+import Analysis.PDE.Dirichlet.Boundary.Taylor
 
 /-! Quadratic boundary vanishing of the adapted affine tangential field. -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProductCentralizerSmallProjections
-import analysis.kadison_kastler.MinimalProjectionEquivalence
+import Analysis.KadisonKastler.ProductCentralizerSmallProjections
+import Analysis.KadisonKastler.MinimalProjectionEquivalence
 
 namespace OAI
 

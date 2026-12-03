@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.Slice
+import Probability.LogConcave.JetEstimates.Slice
 
 namespace OAI
 

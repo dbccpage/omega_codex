@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.information.GamesAdapter
-import computability.vertex_cover.information.Tensorization
+import Computability.VertexCover.Information.GamesAdapter
+import Computability.VertexCover.Information.Tensorization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.operators.PositiveFockLift
+import Analysis.Laughlin.Operators.PositiveFockLift
 
 namespace OAI
 

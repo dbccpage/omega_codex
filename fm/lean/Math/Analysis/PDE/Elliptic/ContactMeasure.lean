@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.Contact
+import Analysis.PDE.Elliptic.Contact
 import Mathlib.Analysis.Calculus.Gradient.Basic
 import Mathlib.MeasureTheory.Function.Jacobian
 

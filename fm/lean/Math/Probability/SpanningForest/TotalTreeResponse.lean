@@ -1,4 +1,4 @@
-import probability.spanning_forest.GraphTreeResponse
+import Probability.SpanningForest.GraphTreeResponse
 
 namespace OAI
 

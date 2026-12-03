@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.convexity.CompactSpectralBounds
+import Geometry.CylinderCovering.Convexity.CompactSpectralBounds
 
 namespace OAI
 

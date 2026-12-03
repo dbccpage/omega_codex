@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PositiveShiftProductData
+import Combinatorics.Progressions.Estimates.PositiveShiftProductData
 
 namespace OAI
 

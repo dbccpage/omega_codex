@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.Torus
-import analysis.laughlin.tensor.PolynomialRealization
+import Analysis.Laughlin.Spin.Torus
+import Analysis.Laughlin.Tensor.PolynomialRealization
 
 namespace OAI
 

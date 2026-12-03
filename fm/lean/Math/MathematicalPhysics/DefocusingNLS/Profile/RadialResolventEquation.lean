@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialGreenResolvent
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenResolvent
 
 namespace OAI
 

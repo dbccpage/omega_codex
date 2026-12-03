@@ -1,6 +1,6 @@
-import analysis.mahler.SourceFluxCoordinates
-import analysis.mahler.SphereDensityBridge
-import analysis.mahler.SphereRadius
+import Analysis.Mahler.SourceFluxCoordinates
+import Analysis.Mahler.SphereDensityBridge
+import Analysis.Mahler.SphereRadius
 
 namespace OAI
 

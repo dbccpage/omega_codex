@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableIntervalPass
-import computability.border_vnp.CubePhysicalPaddingRank
+import Computability.BorderVNP.RoutingISATableIntervalPass
+import Computability.BorderVNP.CubePhysicalPaddingRank
 
 /-! # Directed label-pair intervals in the physical cable directory
 

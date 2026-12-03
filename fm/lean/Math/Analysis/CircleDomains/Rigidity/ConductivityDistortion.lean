@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.QuasiconformalSobolev
+import Analysis.CircleDomains.Sobolev.QuasiconformalSobolev
 
 namespace OAI
 

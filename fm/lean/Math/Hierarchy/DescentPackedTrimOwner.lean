@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorTrimCode
-import hierarchy.DescentOrdinarySiteDecoder
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentDonorTrimCode
+import Hierarchy.DescentOrdinarySiteDecoder
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Coalesced ordinary cable endpoints in short position-relative coordinates -/

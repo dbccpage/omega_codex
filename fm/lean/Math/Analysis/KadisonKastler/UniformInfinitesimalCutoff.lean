@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.InfinitesimalSequence
+import Analysis.KadisonKastler.InfinitesimalSequence
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCech
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionRowRestriction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ZariskiSectionQuasiIso
-import number_theory.padic_hodge.geometric_comparison.module.SheafCoproducts
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionRowRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ZariskiSectionQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafCoproducts
 
 /-! # Padic Diagonal Cech Comparison -/
 

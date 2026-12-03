@@ -1,5 +1,5 @@
-import probability.trace_reconstruction.Energy
-import probability.trace_reconstruction.Metadata
+import Probability.TraceReconstruction.Energy
+import Probability.TraceReconstruction.Metadata
 
 namespace OAI
 

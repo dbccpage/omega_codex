@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.SwapReweight
-import linear_algebra.spectral_books.CopyLabelTensor
+import LinearAlgebra.FiniteFourier.SwapReweight
+import LinearAlgebra.SpectralBooks.CopyLabelTensor
 
 /-! # Coordinates of the two successive label copies on a weighted swap -/
 

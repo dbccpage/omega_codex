@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingGiantPolynomial
-import number_theory.ostmann.arithmetic.ArithmeticLineComparison
+import NumberTheory.Ostmann.Arithmetic.MovingGiantPolynomial
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineComparison
 
 namespace OAI
 

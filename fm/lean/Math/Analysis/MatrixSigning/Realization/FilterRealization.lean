@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.realization.StoredPSDRealization
+import Analysis.MatrixSigning.Realization.StoredPSDRealization
 
 namespace OAI
 

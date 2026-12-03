@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TrivialModuleTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.TensorComparisonReduction
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ComparisonPullbackCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TrivialModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.TensorComparisonReduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ComparisonPullbackCongruence
 
 /-! # Tensor Base Change -/
 

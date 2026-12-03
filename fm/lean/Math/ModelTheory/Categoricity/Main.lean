@@ -1,4 +1,4 @@
-import model_theory.categoricity.AEC
+import ModelTheory.Categoricity.AEC
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ambient.InverseMatrixBounds
-import number_theory.arithmetic_groups.lattices.OperatorQRDiagonalTranslation
-import number_theory.arithmetic_groups.lattices.QRChamberFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.InverseMatrixBounds
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRDiagonalTranslation
+import NumberTheory.ArithmeticGroups.Lattices.QRChamberFiniteVolume
 
 /-! # Siegel QR Bounds -/
 

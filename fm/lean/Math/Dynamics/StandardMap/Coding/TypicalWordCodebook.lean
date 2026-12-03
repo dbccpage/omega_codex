@@ -1,7 +1,7 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.bernoulli.ErgodicL1
-import dynamics.standard_map.coupling.ConditionalRefinementInformation
-import dynamics.standard_map.coupling.FiniteProductVariance
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Bernoulli.ErgodicL1
+import Dynamics.StandardMap.Coupling.ConditionalRefinementInformation
+import Dynamics.StandardMap.Coupling.FiniteProductVariance
 
 namespace OAI
 

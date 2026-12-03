@@ -1,6 +1,6 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartEnergyIntegral
+import Geometry.TamingCompatibility.Charts.ChartEnergyIntegral
 
 namespace OAI
 

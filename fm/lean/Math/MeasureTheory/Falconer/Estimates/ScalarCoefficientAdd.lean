@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ScalarPluennecke
-import measure_theory.falconer.geometry.ScalarRuzsaCovering
-import measure_theory.falconer.geometry.ScalarCoverCount
+import MeasureTheory.Falconer.Estimates.ScalarPluennecke
+import MeasureTheory.Falconer.Geometry.ScalarRuzsaCovering
+import MeasureTheory.Falconer.Geometry.ScalarCoverCount
 
 namespace OAI
 

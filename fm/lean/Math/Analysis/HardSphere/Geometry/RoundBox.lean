@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.StarOffsets
+import Analysis.HardSphere.Geometry.StarOffsets
 
 namespace OAI
 

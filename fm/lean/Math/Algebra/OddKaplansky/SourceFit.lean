@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.GraphNumerics
+import Algebra.OddKaplansky.GraphNumerics
 
 namespace OAI
 

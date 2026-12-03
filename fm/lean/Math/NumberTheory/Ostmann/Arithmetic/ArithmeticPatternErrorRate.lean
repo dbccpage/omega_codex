@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticPatternPriorRate
-import number_theory.ostmann.construction.FinalHistoryCount
+import NumberTheory.Ostmann.Arithmetic.ArithmeticPatternPriorRate
+import NumberTheory.Ostmann.Construction.FinalHistoryCount
 
 namespace OAI
 

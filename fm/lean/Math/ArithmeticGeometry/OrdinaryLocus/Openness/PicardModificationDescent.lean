@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardPullback
-import algebraic_geometry.quotients.finite_descent.ProperModification
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperModification
 
 /-! # Picard Modification Descent -/
 

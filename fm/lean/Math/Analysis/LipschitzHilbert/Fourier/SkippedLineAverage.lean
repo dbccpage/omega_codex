@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineWeightAverage
+import Analysis.LipschitzHilbert.Fourier.LineWeightAverage
 
 namespace OAI
 

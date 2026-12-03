@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRoutingTraffic
+import Computability.BorderVNP.PackedRoutingTraffic
 
 /-! # The sparse chooser decodes its actual frame after the two placement passes -/
 

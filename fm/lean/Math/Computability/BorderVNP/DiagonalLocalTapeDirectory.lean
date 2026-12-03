@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeReportBindings
+import Computability.BorderVNP.DiagonalNativeReportBindings
 
 /-! # The native private tape in a single returned directory -/
 

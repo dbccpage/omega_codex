@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedChosenLayout
-import hierarchy.DescentSeedGuardRoom
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentOpenSplitStageCount
+import Hierarchy.DescentSeedChosenLayout
+import Hierarchy.DescentSeedGuardRoom
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentOpenSplitStageCount
 
 namespace OAI
 /-! # The incoming ordinary and reset readers retain the density of the actual two original pitches -/

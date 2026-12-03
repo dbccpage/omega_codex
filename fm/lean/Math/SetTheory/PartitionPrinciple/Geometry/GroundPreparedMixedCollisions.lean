@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundNiceRefinementIndexActionLaws
-import set_theory.partition_principle.forcing.GroundPreparedCertificateActionPackages
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceRefinementIndexActionLaws
+import SetTheory.PartitionPrinciple.Forcing.GroundPreparedCertificateActionPackages
 
 namespace OAI
 

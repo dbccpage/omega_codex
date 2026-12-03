@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.regression.Precision
+import Probability.Subsphere.Regression.Precision
 
 namespace OAI
 

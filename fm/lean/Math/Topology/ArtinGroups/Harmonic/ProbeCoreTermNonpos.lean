@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.PacketWord
-import topology.artin_groups.harmonic.ProbeActionLevelExterior
-import topology.artin_groups.complexes.GeneratorVectorPos
+import Topology.ArtinGroups.Harmonic.PacketWord
+import Topology.ArtinGroups.Harmonic.ProbeActionLevelExterior
+import Topology.ArtinGroups.Complexes.GeneratorVectorPos
 
 namespace OAI
 

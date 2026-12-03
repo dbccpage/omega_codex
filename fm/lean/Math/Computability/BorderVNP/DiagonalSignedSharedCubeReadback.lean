@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedWriterReceipt
-import computability.border_vnp.FiniteEvaluatorSharedCubeSource
+import Computability.BorderVNP.DiagonalSignedWriterReceipt
+import Computability.BorderVNP.FiniteEvaluatorSharedCubeSource
 
 /-! # The signed finite-field operands at the selected header writer -/
 

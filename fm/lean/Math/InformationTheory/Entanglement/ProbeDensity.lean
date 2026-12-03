@@ -1,6 +1,6 @@
-import information_theory.entanglement.ConditionalUpdate
-import information_theory.entanglement.MatrixFamilyDensity
-import information_theory.entanglement.ProbePOVM
+import InformationTheory.Entanglement.ConditionalUpdate
+import InformationTheory.Entanglement.MatrixFamilyDensity
+import InformationTheory.Entanglement.ProbePOVM
 
 namespace OAI
 

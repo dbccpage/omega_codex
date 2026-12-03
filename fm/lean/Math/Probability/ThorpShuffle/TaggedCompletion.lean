@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.TaggedDeviation
+import Probability.ThorpShuffle.TaggedDeviation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ModelProjectiveEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.EmbeddingIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ModelProjectiveEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.EmbeddingIso
 
 /-! # Prescribed Closed Family Compatibility -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.CompanionSequence
-import algebraic_geometry.resolution.blowups.global.Sequence
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionSequence
+import AlgebraicGeometry.Resolution.Blowups.Global.Sequence
 
 /-! # Companion -/
 

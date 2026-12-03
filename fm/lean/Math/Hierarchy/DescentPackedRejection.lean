@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSumScoresCheap
-import hierarchy.DescentPackedScore
+import Hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.DescentPackedScore
 
 namespace OAI
 /-! # Saturating each packed validity lookup before accumulating failing rows -/

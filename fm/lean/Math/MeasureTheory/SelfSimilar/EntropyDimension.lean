@@ -1,4 +1,4 @@
-import measure_theory.self_similar.LocalMass
+import MeasureTheory.SelfSimilar.LocalMass
 
 namespace OAI
 

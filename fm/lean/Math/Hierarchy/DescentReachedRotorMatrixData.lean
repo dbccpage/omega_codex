@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicRelayPacket
-import hierarchy.DescentPreparedRotorInputs
+import Hierarchy.DescentPublicRelayPacket
+import Hierarchy.DescentPreparedRotorInputs
 
 namespace OAI
 /-! # The full physical matrix read by a public rotor operand -/

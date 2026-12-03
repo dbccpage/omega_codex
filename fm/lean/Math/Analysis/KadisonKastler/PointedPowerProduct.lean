@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PointedPowerMoments
-import analysis.kadison_kastler.PointedProductLift
-import analysis.kadison_kastler.PointedOperationsAssembly
+import Analysis.KadisonKastler.PointedPowerMoments
+import Analysis.KadisonKastler.PointedProductLift
+import Analysis.KadisonKastler.PointedOperationsAssembly
 
 namespace OAI
 

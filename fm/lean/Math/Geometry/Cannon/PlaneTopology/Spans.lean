@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.FaceClosuresCover
-import geometry.cannon.plane_topology.NoncutCycleFreeRegion
-import geometry.cannon.boundary.UnitCircle
+import Geometry.Cannon.PlaneTopology.FaceClosuresCover
+import Geometry.Cannon.PlaneTopology.NoncutCycleFreeRegion
+import Geometry.Cannon.Boundary.UnitCircle
 
 namespace OAI
 

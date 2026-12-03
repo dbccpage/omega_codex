@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordCostBudget
-import number_theory.totient_asymptotic.ComparisonExponentSaving
+import NumberTheory.TotientAsymptotic.FordCostBudget
+import NumberTheory.TotientAsymptotic.ComparisonExponentSaving
 
 namespace OAI
 

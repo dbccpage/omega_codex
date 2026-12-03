@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.PictureCotreeColor
-import geometry.hyperbolic_groups.PictureOutsideColor
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.PictureCotreeColor
+import Geometry.HyperbolicGroups.PictureOutsideColor
 
 namespace OAI
 

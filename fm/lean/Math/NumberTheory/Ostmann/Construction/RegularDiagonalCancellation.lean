@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RegularResidueNorm
-import number_theory.ostmann.arithmetic.CRTLineAverage
+import NumberTheory.Ostmann.Construction.RegularResidueNorm
+import NumberTheory.Ostmann.Arithmetic.CRTLineAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanDiagonalNeighborLabels
-import group_theory.polycyclic_recognition.analysis.FiniteModeProfileChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDiagonalNeighborLabels
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteModeProfileChains
 
 namespace OAI
 

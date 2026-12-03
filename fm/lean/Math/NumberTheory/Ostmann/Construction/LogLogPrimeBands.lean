@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SourcePriors
-import number_theory.ostmann.reuse.Mertens
+import NumberTheory.Ostmann.Construction.SourcePriors
+import NumberTheory.Ostmann.Reuse.Mertens
 
 namespace OAI
 

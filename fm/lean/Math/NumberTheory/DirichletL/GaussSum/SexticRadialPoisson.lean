@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.poisson.EisensteinLattice
+import NumberTheory.DirichletL.Poisson.EisensteinLattice
 
 namespace OAI
 

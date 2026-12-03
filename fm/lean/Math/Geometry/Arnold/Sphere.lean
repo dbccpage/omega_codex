@@ -1,4 +1,4 @@
-import geometry.arnold.ThreePoints
+import Geometry.Arnold.ThreePoints
 
 namespace OAI
 

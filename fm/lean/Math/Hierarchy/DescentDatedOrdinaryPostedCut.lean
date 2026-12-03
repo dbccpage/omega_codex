@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryAdvance
-import hierarchy.DescentDatedOrdinaryRangeExit
+import Hierarchy.DescentRegisteredOrdinaryAdvance
+import Hierarchy.DescentDatedOrdinaryRangeExit
 
 namespace OAI
 /-! The actual branch and the numerical post-write snapshot at a selected ordinary ticket. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DerivedZeroNaturality
-import algebraic_geometry.cycle_class.thom.tor_algebra.FirstShift
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DerivedZeroNaturality
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FirstShift
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 
 /-! # One First -/

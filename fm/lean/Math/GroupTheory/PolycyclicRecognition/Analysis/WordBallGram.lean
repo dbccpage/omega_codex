@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.PolynomialHarmonicFunctions
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialHarmonicFunctions
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.LinearAlgebra.Matrix.AbsoluteValue
 import Mathlib.Algebra.Order.Star.Real

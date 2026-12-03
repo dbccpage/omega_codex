@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.ProjectiveCoordinates
+import AlgebraicGeometry.Albanese.Construction.ProjectiveCoordinates
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.Ring
 

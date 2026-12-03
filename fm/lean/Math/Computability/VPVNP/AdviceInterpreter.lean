@@ -1,6 +1,6 @@
-import computability.vpvnp.AdviceBitLookup
-import computability.vpvnp.AdviceCircuitProgram
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.AdviceBitLookup
+import Computability.VPVNP.AdviceCircuitProgram
+import Computability.VPVNP.StructuredStackLoop
 
 /-!
 # A fixed bit-stack interpreter for Boolean circuit advice

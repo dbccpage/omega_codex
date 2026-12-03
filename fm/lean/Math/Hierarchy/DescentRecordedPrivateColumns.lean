@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateOperandBankRead
-import hierarchy.DescentResetRecordedPrimary
+import Hierarchy.DescentPrivateOperandBankRead
+import Hierarchy.DescentResetRecordedPrimary
 
 namespace OAI
 /-! The private gate ROM reads the same four physical scalars as the public gate ROM. -/

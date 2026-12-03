@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshCompileSwapPadded
-import computability.near_square_root.PhysicalWalshCompileElementaryRaw
-import computability.near_square_root.PhysicalWalshCompileGrade
-import computability.near_square_root.PhysicalWalshCompileRectSquare
-import computability.near_square_root.PhysicalWalshSwapPrefixCommand
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapPadded
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryRaw
+import Computability.NearSquareRoot.PhysicalWalshCompileGrade
+import Computability.NearSquareRoot.PhysicalWalshCompileRectSquare
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefixCommand
 
 /-! # An effective upper-field rectangle on a compact Walsh lane
 

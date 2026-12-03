@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.TripleDiagonalCup
-import algebraic_geometry.cycle_class.thom.relative.ExteriorAssociativity
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.TripleDiagonalCup
+import AlgebraicGeometry.CycleClass.Thom.Relative.ExteriorAssociativity
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Supported Cup Degrees -/
 

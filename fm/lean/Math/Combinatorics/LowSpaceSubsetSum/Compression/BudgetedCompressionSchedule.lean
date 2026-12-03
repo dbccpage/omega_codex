@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.BudgetedPreparedCompressionPass
-import combinatorics.low_space_subset_sum.search.BudgetedResidueLoop
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedPreparedCompressionPass
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedResidueLoop
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianOriginalSlice
-import measure_theory.falconer.slicing.GaussianScaleBudget
+import MeasureTheory.Falconer.Slicing.GaussianOriginalSlice
+import MeasureTheory.Falconer.Slicing.GaussianScaleBudget
 
 namespace OAI
 

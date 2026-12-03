@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.MemberGeometry
-import number_theory.dirichlet_l.reflection.MemberBudgetUniformDegree
+import NumberTheory.DirichletL.Reflection.MemberGeometry
+import NumberTheory.DirichletL.Reflection.MemberBudgetUniformDegree
 
 namespace OAI
 

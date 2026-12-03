@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.OpenMapMaxSphere
-import geometry.cannon.topology.PlaneBox
+import Geometry.Cannon.Conformal.OpenMapMaxSphere
+import Geometry.Cannon.Topology.PlaneBox
 
 namespace OAI
 

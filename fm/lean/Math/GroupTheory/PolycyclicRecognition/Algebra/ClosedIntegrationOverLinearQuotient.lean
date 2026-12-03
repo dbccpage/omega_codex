@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ClosedNilpotentLinearKernel
-import group_theory.polycyclic_recognition.algebra.ClosedEmbeddingSplitKernel
-import group_theory.polycyclic_recognition.analysis.KernelHaarTransport
+import GroupTheory.PolycyclicRecognition.Algebra.ClosedNilpotentLinearKernel
+import GroupTheory.PolycyclicRecognition.Algebra.ClosedEmbeddingSplitKernel
+import GroupTheory.PolycyclicRecognition.Analysis.KernelHaarTransport
 
 namespace OAI
 

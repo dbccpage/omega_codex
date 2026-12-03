@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.BranchCost2
-import analysis.biholder_transport.contact.CoordinateSupportGradient
-import analysis.biholder_transport.calculus.ShortGradientLimit
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
+import Analysis.BiholderTransport.Contact.CoordinateSupportGradient
+import Analysis.BiholderTransport.Calculus.ShortGradientLimit
 
 namespace OAI
 

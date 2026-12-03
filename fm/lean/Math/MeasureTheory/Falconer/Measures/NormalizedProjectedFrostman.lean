@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.SimultaneousProjectedFrostman
-import measure_theory.falconer.slicing.SliceNormalization
+import MeasureTheory.Falconer.Measures.SimultaneousProjectedFrostman
+import MeasureTheory.Falconer.Slicing.SliceNormalization
 
 namespace OAI
 

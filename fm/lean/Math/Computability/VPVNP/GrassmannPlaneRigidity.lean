@@ -1,6 +1,6 @@
-import computability.vpvnp.GrassmannFrameRigidity
-import computability.vpvnp.GrassmannFrameDimensions
-import computability.vpvnp.GrassmannMoveSquare
+import Computability.VPVNP.GrassmannFrameRigidity
+import Computability.VPVNP.GrassmannFrameDimensions
+import Computability.VPVNP.GrassmannMoveSquare
 
 /-!
 # Equality rigidity for two completed block spans

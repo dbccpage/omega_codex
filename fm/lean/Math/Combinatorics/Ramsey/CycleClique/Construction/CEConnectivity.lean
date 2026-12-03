@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.GlobalLongest
+import Combinatorics.Ramsey.CycleClique.Construction.GlobalLongest
 
 namespace OAI
 

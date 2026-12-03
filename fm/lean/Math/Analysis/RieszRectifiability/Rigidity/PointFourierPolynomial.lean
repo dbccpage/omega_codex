@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SchwartzPairingSeparation
-import analysis.riesz_rectifiability.rigidity.PointSupportedJetRepresentation
-import analysis.riesz_rectifiability.rigidity.JetMomentPolynomial
+import Analysis.RieszRectifiability.Kernel.SchwartzPairingSeparation
+import Analysis.RieszRectifiability.Rigidity.PointSupportedJetRepresentation
+import Analysis.RieszRectifiability.Rigidity.JetMomentPolynomial
 
 namespace OAI
 

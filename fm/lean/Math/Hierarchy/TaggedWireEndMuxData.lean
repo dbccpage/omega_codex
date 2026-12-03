@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePublicSlab
-import hierarchy.ProbeReportSockets
+import Hierarchy.TaggedWirePublicSlab
+import Hierarchy.ProbeReportSockets
 
 namespace OAI
 /-! # Selecting the chronological, private or paid output of an original role -/

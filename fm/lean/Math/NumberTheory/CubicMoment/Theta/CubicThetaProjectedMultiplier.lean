@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedCoefficient
 
 namespace OAI
 

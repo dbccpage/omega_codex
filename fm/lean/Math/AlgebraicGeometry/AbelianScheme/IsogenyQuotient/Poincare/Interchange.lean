@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangeParameterFactors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InterchangeParameter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.GroupInterchange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberInterchangePullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangeParameterFactors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InterchangeParameter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.GroupInterchange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberInterchangePullback
 
 /-! # Interchange -/
 

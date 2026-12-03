@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceSelectorBlockPredictor
-import analysis.lipschitz_hilbert.trees.SourceReverseSnapshot
+import Analysis.LipschitzHilbert.Phase.SourceSelectorBlockPredictor
+import Analysis.LipschitzHilbert.Trees.SourceReverseSnapshot
 
 namespace OAI
 

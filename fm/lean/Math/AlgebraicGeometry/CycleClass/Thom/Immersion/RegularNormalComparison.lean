@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.RegularNormalStage
-import algebraic_geometry.hodge_conjecture.degree_two.NormalRetractionCup
-import algebraic_geometry.hodge_conjecture.degree_two.NormalRetractionSplit
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.RegularNormalStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalRetractionCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalRetractionSplit
 
 /-! # Regular Normal Comparison -/
 

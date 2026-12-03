@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CanonicalArtanh
-import probability.free_ising.ising.ContinuousCopyDensity
+import Probability.FreeIsing.Ising.CanonicalArtanh
+import Probability.FreeIsing.Ising.ContinuousCopyDensity
 
 namespace OAI
 

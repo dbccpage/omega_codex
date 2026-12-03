@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPrivateOccurrences
-import hierarchy.DescentTerminalPointerFrame
+import Hierarchy.DescentTerminalPrivateOccurrences
+import Hierarchy.DescentTerminalPointerFrame
 
 namespace OAI
 /-! # Writing the true number of distinct surviving private operands of each scalar site -/

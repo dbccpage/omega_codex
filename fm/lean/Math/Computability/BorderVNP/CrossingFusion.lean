@@ -1,4 +1,4 @@
-import computability.vpvnp.ShiftedCrossing
+import Computability.VPVNP.ShiftedCrossing
 
 /-!
 # Successively crossing a state wire with fresh equality wires

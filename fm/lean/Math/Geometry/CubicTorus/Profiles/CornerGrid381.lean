@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.CornerGrid269
+import Geometry.CubicTorus.Profiles.CornerGrid269
 
 namespace OAI
 

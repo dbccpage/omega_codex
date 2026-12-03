@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceBucketInitial
+import ThreeFlat.Diagonal.TraceBucketInitial
 
 namespace OAI
 /-! # The local history generator's four words for each bucket row -/

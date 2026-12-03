@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnTileViews
-import computability.border_vnp.PackedFrozenLayerCost
+import Computability.BorderVNP.PackedSewnTileViews
+import Computability.BorderVNP.PackedFrozenLayerCost
 
 /-! # The physical tile-fragment frame fits the sparse public circuit budget -/
 

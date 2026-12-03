@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Terms
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.ExactSequences
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Terms
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.ExactSequences
 
 /-! # Term Maps -/
 

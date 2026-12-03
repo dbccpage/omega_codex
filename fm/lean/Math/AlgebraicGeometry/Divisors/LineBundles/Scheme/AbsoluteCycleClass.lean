@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportedCycleClass
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExtensionNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportedCycleClass
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExtensionNaturality
 
 /-! # Absolute Cycle Class -/
 

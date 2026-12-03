@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalizedRationalPencil
-import algebraic_geometry.intersection_theory.projection_formula.normalization.PositiveDivisor
-import algebraic_geometry.intersection_theory.projection_formula.RationalParameterCharts
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalizedRationalPencil
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.PositiveDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RationalParameterCharts
 
 /-! # Pencil Fiber Comparison -/
 

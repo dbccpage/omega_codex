@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.BundleAtlasBounds
-import geometry.surface_immersion.correction.SmoothingTailBounds
+import Geometry.SurfaceImmersion.Atlas.BundleAtlasBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingTailBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.rcd_heat.HeatFisherSqrt
-import analysis.rcd_heat.InnerPath
-import analysis.rcd_heat.SqrtPairSlope
+import Analysis.RCDHeat.HeatFisherSqrt
+import Analysis.RCDHeat.InnerPath
+import Analysis.RCDHeat.SqrtPairSlope
 
 namespace OAI
 

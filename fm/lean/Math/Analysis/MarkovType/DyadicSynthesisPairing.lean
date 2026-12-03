@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteMartingalePairing
-import analysis.markov_type.FiniteMartingaleConditional
-import analysis.markov_type.FiniteDyadicMartingale
+import Analysis.MarkovType.FiniteMartingalePairing
+import Analysis.MarkovType.FiniteMartingaleConditional
+import Analysis.MarkovType.FiniteDyadicMartingale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.LowBasis
+import Analysis.Quantum.DimensionTen.LowBasis
 
 namespace OAI
 

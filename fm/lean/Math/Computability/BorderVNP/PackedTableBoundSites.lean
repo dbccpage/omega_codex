@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTableBoundGrid
-import computability.border_vnp.PackedBankRoundSites
-import computability.border_vnp.PackedBankSortedCell
+import Computability.BorderVNP.PackedTableBoundGrid
+import Computability.BorderVNP.PackedBankRoundSites
+import Computability.BorderVNP.PackedBankSortedCell
 
 /-! # A fixed table bound across actual paid rounds and final merged cell directories -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.AbelianRefinement
-import algebraic_geometry.divisor_class.chern.cech.GlobalCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Cech.AbelianRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Cech.GlobalCoordinates
 
 /-! # Refinement Global -/
 

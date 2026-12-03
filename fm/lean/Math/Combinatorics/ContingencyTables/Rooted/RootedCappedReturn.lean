@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedTraceWords
-import combinatorics.contingency_tables.counting.CompanionCappedReturn
+import Combinatorics.ContingencyTables.Rooted.RootedTraceWords
+import Combinatorics.ContingencyTables.Counting.CompanionCappedReturn
 
 namespace OAI
 

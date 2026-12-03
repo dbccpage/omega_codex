@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxRadius
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxRadius
 
 namespace OAI
 

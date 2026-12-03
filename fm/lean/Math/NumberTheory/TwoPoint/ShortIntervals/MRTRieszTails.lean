@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTRieszPole
-import number_theory.two_point.short_intervals.MRTZetaGrowth
-import number_theory.two_point.fourier.ModFiveVerticalTails
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszPole
+import NumberTheory.TwoPoint.ShortIntervals.MRTZetaGrowth
+import NumberTheory.TwoPoint.Fourier.ModFiveVerticalTails
 
 namespace OAI
 

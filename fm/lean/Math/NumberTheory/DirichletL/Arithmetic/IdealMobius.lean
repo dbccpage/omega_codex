@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.CrossSeparation
+import NumberTheory.DirichletL.QuadraticSieve.CrossSeparation
 
 namespace OAI
 

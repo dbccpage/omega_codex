@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredOperandFields
-import hierarchy.DescentTicketFragment
-import hierarchy.DescentPriorOperandColumns
-import hierarchy.DescentPackedOperandFields
-import hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentRegisteredOperandFields
+import Hierarchy.DescentTicketFragment
+import Hierarchy.DescentPriorOperandColumns
+import Hierarchy.DescentPackedOperandFields
+import Hierarchy.DescentOperandStateCodec
 
 namespace OAI
 /-! # Measured retained operand headers at the next ten-column resolver -/

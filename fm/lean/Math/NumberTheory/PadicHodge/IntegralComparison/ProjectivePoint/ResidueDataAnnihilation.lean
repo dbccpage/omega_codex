@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueClassCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.ResidueClassAnnihilation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueClassCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ResidueClassAnnihilation
 
 /-! # Residue Data Annihilation -/
 

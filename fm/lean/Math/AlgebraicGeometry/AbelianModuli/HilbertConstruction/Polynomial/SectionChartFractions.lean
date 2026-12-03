@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedPolynomialSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedPolynomialSectionMap
 
 /-! # Section Chart Fractions -/
 

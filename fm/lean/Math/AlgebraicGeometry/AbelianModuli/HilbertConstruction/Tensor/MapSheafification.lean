@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Bifunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Bifunctor
 
 /-! # Map Sheafification -/
 

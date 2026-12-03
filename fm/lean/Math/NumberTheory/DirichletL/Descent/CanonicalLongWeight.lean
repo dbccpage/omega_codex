@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalLongNormalization
-import number_theory.dirichlet_l.descent.TripleMass
+import NumberTheory.DirichletL.Descent.CanonicalLongNormalization
+import NumberTheory.DirichletL.Descent.TripleMass
 
 namespace OAI
 

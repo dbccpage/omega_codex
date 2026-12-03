@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.RandomBoundedDerivative
-import probability.invariant_ising.arrays.TensorObservableAverageLaw
+import Probability.InvariantIsing.Pressure.RandomBoundedDerivative
+import Probability.InvariantIsing.Arrays.TensorObservableAverageLaw
 
 namespace OAI
 

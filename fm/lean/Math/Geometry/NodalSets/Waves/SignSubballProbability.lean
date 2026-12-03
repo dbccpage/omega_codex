@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SignEventMarkov
-import geometry.nodal_sets.elliptic.StrictSignSubballs
+import Geometry.NodalSets.Elliptic.SignEventMarkov
+import Geometry.NodalSets.Elliptic.StrictSignSubballs
 
 namespace OAI
 

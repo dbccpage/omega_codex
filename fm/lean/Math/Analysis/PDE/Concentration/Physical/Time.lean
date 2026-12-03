@@ -1,4 +1,4 @@
-import analysis.pde.concentration.physical.Positivity
+import Analysis.PDE.Concentration.Physical.Positivity
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

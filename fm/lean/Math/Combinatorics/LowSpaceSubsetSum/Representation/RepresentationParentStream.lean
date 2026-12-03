@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationStreams
-import combinatorics.low_space_subset_sum.streams.RecordedJoin
-import combinatorics.low_space_subset_sum.counting.MaskRestriction
-import combinatorics.low_space_subset_sum.streams.WeightEncoding
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStreams
+import Combinatorics.LowSpaceSubsetSum.Streams.RecordedJoin
+import Combinatorics.LowSpaceSubsetSum.Counting.MaskRestriction
+import Combinatorics.LowSpaceSubsetSum.Streams.WeightEncoding
 
 namespace OAI
 

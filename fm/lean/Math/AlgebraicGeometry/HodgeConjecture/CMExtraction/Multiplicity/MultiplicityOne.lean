@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneBall
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneTrace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneBall
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneTrace
 
 /-! # Multiplicity One -/
 

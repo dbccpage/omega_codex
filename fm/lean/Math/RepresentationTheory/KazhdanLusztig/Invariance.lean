@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.SimultaneousInvariance
+import RepresentationTheory.KazhdanLusztig.SimultaneousInvariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.BaseDerivation
-import algebraic_geometry.crystalline.cohomology.pd.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseDerivation
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRham
 
 /-! # Base Forms -/
 

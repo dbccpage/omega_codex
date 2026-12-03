@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.BesselMellinTransform
+import NumberTheory.DirichletL.Eisenstein.BesselMellinTransform
 
 namespace OAI
 

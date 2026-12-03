@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFlatReplay
-import computability.border_vnp.PackedHistoryOuter
+import Computability.BorderVNP.DiagonalFlatReplay
+import Computability.BorderVNP.PackedHistoryOuter
 
 /-! # Independent private assignments on the public outer tree of site epochs -/
 

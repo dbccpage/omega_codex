@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorReplicaAverage
-import probability.invariant_ising.arrays.TensorArrayLaw
+import Probability.InvariantIsing.Fields.PriorReplicaAverage
+import Probability.InvariantIsing.Arrays.TensorArrayLaw
 
 namespace OAI
 

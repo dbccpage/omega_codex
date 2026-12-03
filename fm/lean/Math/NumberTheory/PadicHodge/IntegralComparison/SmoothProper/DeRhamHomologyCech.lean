@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamHomologyUnit
-import number_theory.padic_hodge.integral_comparison.projective.HomologyCechFiniteness
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamCechUnit
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamHomologyUnit
+import NumberTheory.PadicHodge.IntegralComparison.Projective.HomologyCechFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamCechUnit
 
 /-! # De Rham Homology Cech -/
 

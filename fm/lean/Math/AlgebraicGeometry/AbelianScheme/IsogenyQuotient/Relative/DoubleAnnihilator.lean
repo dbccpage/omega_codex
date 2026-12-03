@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.Annihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.AnnihilatorComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeFlip
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.Annihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.AnnihilatorComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeFlip
 
 /-! # Double Annihilator -/
 

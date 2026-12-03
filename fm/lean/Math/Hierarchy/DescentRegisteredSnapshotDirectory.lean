@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedSnapshotRanks
-import hierarchy.DescentRegisteredPrefixRooms
+import Hierarchy.DescentIssuedSnapshotRanks
+import Hierarchy.DescentRegisteredPrefixRooms
 
 namespace OAI
 /-! # Public snapshot addresses selected by the physical reset and their count-capture frame -/

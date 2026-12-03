@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativePackedProduct
-import computability.border_vnp.DiagonalNativeBudgetValue
-import computability.border_vnp.RoutingISATypedHistoryBounds
-import computability.border_vnp.RoutingISANativeTags
+import Computability.BorderVNP.DiagonalNativePackedProduct
+import Computability.BorderVNP.DiagonalNativeBudgetValue
+import Computability.BorderVNP.RoutingISATypedHistoryBounds
+import Computability.BorderVNP.RoutingISANativeTags
 
 /-! # Charged resource bounds of the signed evaluator's real phases -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothContours
+import Analysis.CircleDomains.Sobolev.SmoothContours
 import Mathlib.Analysis.Calculus.Implicit
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import Mathlib.LinearAlgebra.Dual.Lemmas

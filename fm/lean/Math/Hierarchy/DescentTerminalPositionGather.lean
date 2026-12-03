@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPositionPages
-import hierarchy.DescentTerminalSpanRead
+import Hierarchy.DescentTerminalPositionPages
+import Hierarchy.DescentTerminalSpanRead
 
 namespace OAI
 /-! # Native common-position address generation for the immutable site-book decoder -/

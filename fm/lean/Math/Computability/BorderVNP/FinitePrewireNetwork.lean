@@ -1,6 +1,6 @@
-import computability.border_vnp.FinitePrewireGeometry
-import computability.border_vnp.FinitePrewireOuter
-import computability.border_vnp.PackedGridBatch
+import Computability.BorderVNP.FinitePrewireGeometry
+import Computability.BorderVNP.FinitePrewireOuter
+import Computability.BorderVNP.PackedGridBatch
 
 /-! # Prewiring the terminals of any trivalent finite-field input network -/
 

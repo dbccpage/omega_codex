@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.affine.QuotientKernel
+import AlgebraicGeometry.Resolution.Blowups.Affine.QuotientKernel
 
 /-! # Product Restriction -/
 

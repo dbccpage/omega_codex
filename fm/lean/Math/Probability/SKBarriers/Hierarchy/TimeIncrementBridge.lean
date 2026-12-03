@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFChainAverage
-import probability.sk_barriers.hierarchy.TimeChainPressureAlgebra
-import probability.sk_barriers.hierarchy.IncrementListAnalytic
-import probability.sk_barriers.replicas.TripleScheduleScale
+import Probability.SKBarriers.Parisi.CDFChainAverage
+import Probability.SKBarriers.Hierarchy.TimeChainPressureAlgebra
+import Probability.SKBarriers.Hierarchy.IncrementListAnalytic
+import Probability.SKBarriers.Replicas.TripleScheduleScale
 
 namespace OAI
 

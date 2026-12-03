@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.FactorialContradictionDecay
+import NumberTheory.Ostmann.Characters.FactorialContradictionDecay
 
 namespace OAI
 

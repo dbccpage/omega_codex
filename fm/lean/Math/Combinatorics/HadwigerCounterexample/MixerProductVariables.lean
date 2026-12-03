@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RandomBinaryMixing
+import Combinatorics.HadwigerCounterexample.RandomBinaryMixing
 
 namespace OAI
 

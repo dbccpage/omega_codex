@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.PrimitiveRootClosure
-import combinatorics.chromatic.shuffle.InputProduct
+import Combinatorics.Chromatic.Shuffle.PrimitiveRootClosure
+import Combinatorics.Chromatic.Shuffle.InputProduct
 
 namespace OAI
 

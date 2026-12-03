@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMRouteSettlement
-import hierarchy.ProbeCatalystProvision
+import Hierarchy.ProtocolRAMRouteSettlement
+import Hierarchy.ProbeCatalystProvision
 
 namespace OAI
 /-! # Cumulative native catalyst debits at the terminal site/axis banks -/

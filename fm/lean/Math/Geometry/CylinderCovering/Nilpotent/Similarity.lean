@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.nilpotent.SimilarityDefinitions
+import Geometry.CylinderCovering.Nilpotent.SimilarityDefinitions
 
 namespace OAI
 

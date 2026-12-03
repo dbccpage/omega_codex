@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierSheafPairing
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PairedKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierSheafPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PairedKernels
 
 /-! # Opposite Sheaf Pairing -/
 

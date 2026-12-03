@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.JensenFormula
-import number_theory.ostmann.zero_density.ZetaDiskBounds
-import number_theory.ostmann.zero_density.FiniteAnalyticZeroFactors
+import NumberTheory.Ostmann.ZeroDensity.ZetaDiskBounds
+import NumberTheory.Ostmann.ZeroDensity.FiniteAnalyticZeroFactors
 
 namespace OAI
 

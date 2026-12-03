@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianProductUpperTailLipschitz
-import probability.sk_gap.gaussian.GaussianProductPower
+import Probability.SKGap.Gaussian.GaussianProductUpperTailLipschitz
+import Probability.SKGap.Gaussian.GaussianProductPower
 
 namespace OAI
 

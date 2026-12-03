@@ -18,8 +18,8 @@ This file has been modified.
 
 import Mathlib.Algebra.Homology.Homotopy
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.linear_algebra.quotient.Basic
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.linear_algebra.dual.Defs
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.LinearAlgebra.Quotient.Basic
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.LinearAlgebra.Dual.Defs
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

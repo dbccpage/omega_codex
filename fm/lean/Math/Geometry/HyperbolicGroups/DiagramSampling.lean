@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.RankSampling
-import geometry.hyperbolic_groups.OriginalLinearFilling
-import geometry.hyperbolic_groups.GlobalClosedPicture
+import Geometry.HyperbolicGroups.RankSampling
+import Geometry.HyperbolicGroups.OriginalLinearFilling
+import Geometry.HyperbolicGroups.GlobalClosedPicture
 
 namespace OAI
 

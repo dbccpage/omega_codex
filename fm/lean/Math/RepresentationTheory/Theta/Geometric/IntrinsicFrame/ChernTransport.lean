@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.Chern
-import representation_theory.theta.geometric.intrinsic_frame.ChernCancel
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.Chern
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.ChernCancel
 
 /-! # Chern Transport -/
 

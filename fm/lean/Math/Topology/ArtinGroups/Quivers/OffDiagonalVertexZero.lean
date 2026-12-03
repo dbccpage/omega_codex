@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.InitialProjective
-import topology.artin_groups.complexes.HomStep
-import topology.artin_groups.complexes.HomPath
+import Topology.ArtinGroups.Complexes.InitialProjective
+import Topology.ArtinGroups.Complexes.HomStep
+import Topology.ArtinGroups.Complexes.HomPath
 
 namespace OAI
 

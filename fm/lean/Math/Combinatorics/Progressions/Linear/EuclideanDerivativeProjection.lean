@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.EuclideanDerivativeLattice
+import Combinatorics.Progressions.Lattices.EuclideanDerivativeLattice
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.BettiGroupAction
-import number_theory.padic_hodge.integral_comparison.smooth.RelativeDimensionUnique
-import number_theory.padic_hodge.geometric_comparison.affine.BaseChangeCover
-import number_theory.padic_hodge.integral_comparison.integral.CoverScalarIso
-import number_theory.padic_hodge.integral_comparison.intrinsic.ScalarPositiveProduct
-import number_theory.padic_hodge.integral_comparison.affine.CoverPositiveTopCup
+import NumberTheory.PadicHodge.GeometricComparison.BettiGroupAction
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RelativeDimensionUnique
+import NumberTheory.PadicHodge.GeometricComparison.Affine.BaseChangeCover
+import NumberTheory.PadicHodge.IntegralComparison.Integral.CoverScalarIso
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ScalarPositiveProduct
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoverPositiveTopCup
 
 /-! # Field Positive Top Product -/
 

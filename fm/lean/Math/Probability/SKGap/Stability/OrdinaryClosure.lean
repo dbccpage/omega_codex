@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sk_gap.localization.RecipeError
-import probability.sk_gap.matrix.PrimitiveTrace
-import probability.sk_gap.localization.RecipeIncrement
-import probability.sk_gap.localization.RecipeBound
-import probability.sk_gap.matrix.RecipeTraceBudget
-import probability.sk_gap.matrix.RecipeNodeTrace
+import Probability.SKGap.Localization.RecipeError
+import Probability.SKGap.Matrix.PrimitiveTrace
+import Probability.SKGap.Localization.RecipeIncrement
+import Probability.SKGap.Localization.RecipeBound
+import Probability.SKGap.Matrix.RecipeTraceBudget
+import Probability.SKGap.Matrix.RecipeNodeTrace
 
 namespace OAI
 

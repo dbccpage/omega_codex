@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.InitialBlockPiece
-import analysis.circle_domains.selection.PrependOldBlockJump
-import analysis.circle_domains.selection.SinglePieceBlock
-import analysis.circle_domains.selection.ReanchorBlockCode
+import Analysis.CircleDomains.Selection.InitialBlockPiece
+import Analysis.CircleDomains.Selection.PrependOldBlockJump
+import Analysis.CircleDomains.Selection.SinglePieceBlock
+import Analysis.CircleDomains.Selection.ReanchorBlockCode
 
 namespace OAI
 

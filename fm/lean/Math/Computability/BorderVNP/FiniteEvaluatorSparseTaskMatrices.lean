@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorReportMatrices
-import computability.border_vnp.FiniteEvaluatorSparseTaskReturns
+import Computability.BorderVNP.FiniteEvaluatorReportMatrices
+import Computability.BorderVNP.FiniteEvaluatorSparseTaskReturns
 
 /-! # The genuine report choices of the complete sparse preparation
 

@@ -1,5 +1,5 @@
-import three_flat.ram.TickIntervalScan
-import three_flat.diagonal.HistoryBucketRows
+import ThreeFlat.RAM.TickIntervalScan
+import ThreeFlat.Diagonal.HistoryBucketRows
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

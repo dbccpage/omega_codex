@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.ActionPoints
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Freeness
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.ActionPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Freeness
 
 /-! # Joint Monicity -/
 

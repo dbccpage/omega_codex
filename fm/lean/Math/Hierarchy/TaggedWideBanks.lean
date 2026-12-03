@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideSockets
-import hierarchy.TaggedShorterAmplified
-import hierarchy.TaggedBatchSlices
-import hierarchy.TaggedShorterAssembly
-import hierarchy.TaggedMenuFit
+import Hierarchy.TaggedWideSockets
+import Hierarchy.TaggedShorterAmplified
+import Hierarchy.TaggedBatchSlices
+import Hierarchy.TaggedShorterAssembly
+import Hierarchy.TaggedMenuFit
 
 namespace OAI
 /-! # Installing amplified shorter batches in the wide-width induction -/

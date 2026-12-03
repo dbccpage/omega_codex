@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.AxisCechChart
-import algebraic_geometry.quotients.finite_descent.FieldPoint
+import RepresentationTheory.Theta.Geometric.Local.AxisCechChart
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldPoint
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-! # Closed Point Scalars -/

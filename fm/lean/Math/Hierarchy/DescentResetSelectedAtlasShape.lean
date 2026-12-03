@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSelectedRootRooms
-import hierarchy.DescentResetAtlasTraffic
-import hierarchy.DescentResetRootControlScale
-import hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentResetSelectedRootRooms
+import Hierarchy.DescentResetAtlasTraffic
+import Hierarchy.DescentResetRootControlScale
+import Hierarchy.DescentNamedResetAtlas
 
 namespace OAI
 /-! # The signed pages and normalized root tables fit at the actual selected pitch -/

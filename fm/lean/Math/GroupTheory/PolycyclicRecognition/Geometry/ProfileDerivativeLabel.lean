@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.analysis.LinearSupportSymmetries
+import GroupTheory.PolycyclicRecognition.Analysis.LinearSupportSymmetries
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import group_theory.polycyclic_recognition.algebra.FiniteInvariantOrbit
-import group_theory.polycyclic_recognition.algebra.TemplateSymmetries
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteInvariantOrbit
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateSymmetries
 
 namespace OAI
 

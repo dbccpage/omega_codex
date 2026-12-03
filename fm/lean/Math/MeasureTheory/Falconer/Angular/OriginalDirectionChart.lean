@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CapNet
+import MeasureTheory.Falconer.Angular.CapNet
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

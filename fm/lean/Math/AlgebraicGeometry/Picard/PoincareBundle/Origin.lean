@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.DualMaps
+import AlgebraicGeometry.Picard.PoincareBundle.DualMaps
 
 /-! # Origin -/
 

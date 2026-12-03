@@ -1,5 +1,5 @@
-import probability.gamma_passage.TiltMoment
-import probability.gamma_passage.ScalingLaw
+import Probability.GammaPassage.TiltMoment
+import Probability.GammaPassage.ScalingLaw
 import Mathlib.Probability.Independence.Integration
 import Mathlib.MeasureTheory.Constructions.Pi
 

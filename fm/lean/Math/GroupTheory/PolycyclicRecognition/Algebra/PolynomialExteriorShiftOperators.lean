@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteCommutingOperatorAlgebra
-import group_theory.polycyclic_recognition.algebra.PolynomialOperatorDetector
-import group_theory.polycyclic_recognition.algebra.FiniteShiftProductAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteCommutingOperatorAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialOperatorDetector
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteShiftProductAlgebra
 
 namespace OAI
 

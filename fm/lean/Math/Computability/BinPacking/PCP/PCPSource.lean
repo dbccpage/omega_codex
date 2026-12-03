@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.FinalCNFRowPlan
+import Computability.BinPacking.Computation.FinalCNFRowPlan
 
 namespace OAI
 

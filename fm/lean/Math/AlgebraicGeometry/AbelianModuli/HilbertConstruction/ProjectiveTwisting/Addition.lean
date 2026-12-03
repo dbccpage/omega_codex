@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
 
 /-! # Addition -/
 

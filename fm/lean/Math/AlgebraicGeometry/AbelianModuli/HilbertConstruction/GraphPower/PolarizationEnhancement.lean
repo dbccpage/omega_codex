@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PolarizationEnhancementData
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.Isomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Families
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Functor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PolarizationEnhancementData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.Isomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Functor
 
 /-! # Polarization Enhancement -/
 

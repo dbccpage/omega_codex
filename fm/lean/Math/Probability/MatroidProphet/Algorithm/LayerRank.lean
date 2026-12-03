@@ -1,6 +1,6 @@
-import probability.matroid_prophet.algorithm.Selection
-import probability.matroid_prophet.Groups
-import probability.matroid_prophet.PathRankCost
+import Probability.MatroidProphet.Algorithm.Selection
+import Probability.MatroidProphet.Groups
+import Probability.MatroidProphet.PathRankCost
 
 namespace OAI
 

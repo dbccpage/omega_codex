@@ -1,8 +1,8 @@
-import three_flat.routing.SpillCompaction
-import three_flat.routing.OptionalSite
-import three_flat.routing.BlankNormalize
-import three_flat.FlipPins
-import three_flat.bit_network.UsedHidden
+import ThreeFlat.Routing.SpillCompaction
+import ThreeFlat.Routing.OptionalSite
+import ThreeFlat.Routing.BlankNormalize
+import ThreeFlat.FlipPins
+import ThreeFlat.BitNetwork.UsedHidden
 
 namespace OAI
 /-! # Gluing switchable tests to a sparse compactor

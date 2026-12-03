@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnaryEmbedding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnaryEmbedding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseBinaryWeight
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryWeight
 
 namespace OAI
 

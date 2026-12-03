@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.SelectedDensityAmbientProductFourier
+import Combinatorics.Progressions.Fourier.SelectedDensityAmbientProductFourier
 
 namespace OAI
 

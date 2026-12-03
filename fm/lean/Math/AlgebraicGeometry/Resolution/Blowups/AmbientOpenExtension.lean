@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ResolutionGeometry
+import AlgebraicGeometry.Resolution.Blowups.ResolutionGeometry
 
 /-! # Ambient Open Extension -/
 

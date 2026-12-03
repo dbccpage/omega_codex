@@ -1,7 +1,7 @@
-import hierarchy.GraphClassification
-import hierarchy.PathWitness
-import hierarchy.BinaryTreeCutwidth
-import hierarchy.BinaryTreeWitnessSize
+import Hierarchy.GraphClassification
+import Hierarchy.PathWitness
+import Hierarchy.BinaryTreeCutwidth
+import Hierarchy.BinaryTreeWitnessSize
 
 namespace OAI
 /-! # The path and complete binary tree witnesses from the graph classification -/

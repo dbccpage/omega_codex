@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CollarVelocityPeriod
-import geometry.surface_immersion.primitive.VelocityPlane
+import Geometry.SurfaceImmersion.Whitney.CollarVelocityPeriod
+import Geometry.SurfaceImmersion.Primitive.VelocityPlane
 
 namespace OAI
 

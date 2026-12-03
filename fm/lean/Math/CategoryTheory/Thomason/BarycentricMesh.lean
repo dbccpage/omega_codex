@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.Polyhedra
+import CategoryTheory.Thomason.Polyhedra
 
 namespace OAI
 

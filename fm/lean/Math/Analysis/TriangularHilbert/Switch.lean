@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.IntegratedDissipation
+import Analysis.TriangularHilbert.IntegratedDissipation
 
 namespace OAI
 

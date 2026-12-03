@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MajorArcResidues
+import NumberTheory.TwoPoint.Fourier.MajorArcResidues
 
 namespace OAI
 

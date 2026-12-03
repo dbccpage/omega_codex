@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.KernelEmbedding
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ProperSubfunctorFinite
-import algebraic_geometry.picard.homomorphisms.FiniteGroupMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.KernelEmbedding
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProperSubfunctorFinite
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGroupMaps
 
 /-! # Source Kernel -/
 

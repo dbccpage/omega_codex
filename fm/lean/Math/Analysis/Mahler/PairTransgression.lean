@@ -1,5 +1,5 @@
-import analysis.mahler.WedgeOne
-import analysis.mahler.HomogeneousDensityVariation
+import Analysis.Mahler.WedgeOne
+import Analysis.Mahler.HomogeneousDensityVariation
 
 namespace OAI
 

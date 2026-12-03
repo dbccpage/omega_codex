@@ -1,5 +1,5 @@
-import analysis.brenier.Flux
-import analysis.brenier.Laplacian
+import Analysis.Brenier.Flux
+import Analysis.Brenier.Laplacian
 
 namespace OAI
 

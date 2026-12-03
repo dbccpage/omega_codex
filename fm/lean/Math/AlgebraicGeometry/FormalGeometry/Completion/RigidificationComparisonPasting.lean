@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameScalar
-import algebraic_geometry.formal_geometry.completion.PullbackSquarePasting
-import algebraic_geometry.formal_geometry.completion.PullbackStructureComparison
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameScalar
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackSquarePasting
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackStructureComparison
 
 /-! # Rigidification Comparison Pasting -/
 

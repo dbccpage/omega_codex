@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedOuterSiteFieldRows
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedOuterSiteFieldRows
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Field factors on each actual routed subdivision
 

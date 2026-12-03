@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.IntervalDomainCells
+import Combinatorics.LowSpaceSubsetSum.Storage.IntervalDomainCells
 
 namespace OAI
 

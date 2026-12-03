@@ -1,5 +1,5 @@
-import probability.sle.geometry.ReflectedRealSeparation
-import probability.sle.loewner.SlitPhysicalClock
+import Probability.SLE.Geometry.ReflectedRealSeparation
+import Probability.SLE.Loewner.SlitPhysicalClock
 
 namespace OAI
 

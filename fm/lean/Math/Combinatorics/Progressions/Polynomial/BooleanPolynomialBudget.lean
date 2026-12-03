@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BooleanMinorDimension
+import Combinatorics.Progressions.Estimates.BooleanMinorDimension
 
 namespace OAI
 

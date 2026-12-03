@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternFinite
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFinite
 
 namespace OAI
 

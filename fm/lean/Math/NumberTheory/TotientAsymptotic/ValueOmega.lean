@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PreimageOmega
-import number_theory.totient_asymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.PreimageOmega
+import NumberTheory.TotientAsymptotic.BandComparison
 
 namespace OAI
 

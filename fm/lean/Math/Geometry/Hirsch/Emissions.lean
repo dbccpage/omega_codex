@@ -1,4 +1,4 @@
-import geometry.hirsch.PathSlack
+import Geometry.Hirsch.PathSlack
 
 noncomputable section
 

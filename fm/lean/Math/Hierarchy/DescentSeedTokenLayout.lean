@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNarrowTokens
-import hierarchy.DescentSeedTokenColumns
+import Hierarchy.DescentSeedNarrowTokens
+import Hierarchy.DescentSeedTokenColumns
 
 namespace OAI
 /-! # The address range and output banks of the seed token transposition -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CappedCoulombMass
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CappedCoulombMass
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

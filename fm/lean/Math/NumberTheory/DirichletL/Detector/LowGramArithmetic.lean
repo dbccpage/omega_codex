@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowGramProfile
-import number_theory.dirichlet_l.detector.LowPeriod
+import NumberTheory.DirichletL.Detector.LowGramProfile
+import NumberTheory.DirichletL.Detector.LowPeriod
 
 namespace OAI
 

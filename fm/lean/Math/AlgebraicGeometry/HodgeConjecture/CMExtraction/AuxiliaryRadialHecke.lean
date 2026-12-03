@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveLocalHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveLocalHecke
 
 /-! # Auxiliary Radial Hecke -/
 

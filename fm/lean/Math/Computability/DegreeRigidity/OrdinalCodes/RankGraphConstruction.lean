@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.RankRecursion
-import computability.degree_rigidity.syntax.CheckGraphConstruction
+import Computability.DegreeRigidity.OrdinalCodes.RankRecursion
+import Computability.DegreeRigidity.Syntax.CheckGraphConstruction
 
 namespace OAI
 

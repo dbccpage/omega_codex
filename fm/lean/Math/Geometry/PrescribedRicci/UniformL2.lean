@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.UniformSchwartz
+import Geometry.PrescribedRicci.UniformSchwartz
 
 namespace OAI
 

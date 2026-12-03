@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ChartFirstMatrix
-import analysis.biholder_transport.convexity.JensenAt
+import Analysis.BiholderTransport.LinearAlgebra.ChartFirstMatrix
+import Analysis.BiholderTransport.Convexity.JensenAt
 
 namespace OAI
 

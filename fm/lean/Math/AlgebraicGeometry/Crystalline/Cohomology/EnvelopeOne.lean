@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.EnvelopeDerivationsDP
-import algebraic_geometry.crystalline.cohomology.pd.OneForms
+import AlgebraicGeometry.Crystalline.Cohomology.EnvelopeDerivationsDP
+import AlgebraicGeometry.Crystalline.Cohomology.PD.OneForms
 import Mathlib.RingTheory.TensorProduct.Basic
 
 /-! # Envelope One -/

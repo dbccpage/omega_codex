@@ -1,4 +1,4 @@
-import analysis.numerical_range.CircleIntegrals
+import Analysis.NumericalRange.CircleIntegrals
 
 namespace OAI
 

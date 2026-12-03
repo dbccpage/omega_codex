@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.BandCoreRanks
-import combinatorics.ramsey_five.marking.MarkingEndpoints
+import Combinatorics.RamseyFive.Entropy.BandCoreRanks
+import Combinatorics.RamseyFive.Marking.MarkingEndpoints
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.projection_moments.BorelRules
-import probability.memory_precision.AmbientGram
-import probability.memory_precision.KernelModel
+import Probability.GaussianRegression.Main
+import Probability.ProjectionMoments.BorelRules
+import Probability.MemoryPrecision.AmbientGram
+import Probability.MemoryPrecision.KernelModel
 
 namespace OAI
 

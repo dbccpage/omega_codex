@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Unnormalize
+import Analysis.PDE.Schauder.Calculus.Schauder.Unnormalize
 
 /-! Quantitative return from a boundary-preserving linear coordinate change.
 The constant stays linear in the supplied Hölder bound. -/

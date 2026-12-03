@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSeedPins
-import hierarchy.DescentNamedEpochs
-import hierarchy.DescentNativePinSpine
+import Hierarchy.DescentNamedSeedPins
+import Hierarchy.DescentNamedEpochs
+import Hierarchy.DescentNativePinSpine
 
 namespace OAI
 /-! # Exterior readback from the named seed actually consumed by the first match -/

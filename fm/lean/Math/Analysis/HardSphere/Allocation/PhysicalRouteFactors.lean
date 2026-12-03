@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalRouteGeometry
-import analysis.hard_sphere.bridges.PhysicalEndpoint
+import Analysis.HardSphere.Allocation.PhysicalRouteGeometry
+import Analysis.HardSphere.Bridges.PhysicalEndpoint
 
 namespace OAI
 

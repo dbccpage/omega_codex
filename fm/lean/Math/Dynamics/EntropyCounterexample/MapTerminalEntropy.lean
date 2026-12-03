@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.MapInfinity
-import dynamics.entropy_counterexample.RawInvariantSets
-import dynamics.entropy_counterexample.SaturationEntropy
-import dynamics.entropy_counterexample.EntropyLocalization
+import Dynamics.EntropyCounterexample.MapInfinity
+import Dynamics.EntropyCounterexample.RawInvariantSets
+import Dynamics.EntropyCounterexample.SaturationEntropy
+import Dynamics.EntropyCounterexample.EntropyLocalization
 
 namespace OAI
 

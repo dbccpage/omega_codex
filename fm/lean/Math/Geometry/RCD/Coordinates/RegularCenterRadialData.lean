@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularProjectionEnvironment
-import geometry.rcd.coordinates.RadialMatrixEstimates
+import Geometry.RCD.Coordinates.RegularProjectionEnvironment
+import Geometry.RCD.Coordinates.RadialMatrixEstimates
 
 namespace OAI
 

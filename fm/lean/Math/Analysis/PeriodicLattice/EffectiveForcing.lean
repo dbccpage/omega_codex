@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.EffectivePotentials
+import Analysis.PeriodicLattice.EffectivePotentials
 
 namespace OAI
 

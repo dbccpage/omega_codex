@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.construction.PhysicalAmplification
+import NumberTheory.Ostmann.Construction.PhysicalAmplification
 
 namespace OAI
 

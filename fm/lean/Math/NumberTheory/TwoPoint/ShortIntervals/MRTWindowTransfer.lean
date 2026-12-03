@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTWindowAveraging
-import number_theory.two_point.short_intervals.MRTWindowKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTWindowAveraging
+import NumberTheory.TwoPoint.ShortIntervals.MRTWindowKernel
 
 namespace OAI
 

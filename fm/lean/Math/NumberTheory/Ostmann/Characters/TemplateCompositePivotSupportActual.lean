@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSupportBasic
-import number_theory.ostmann.characters.TemplateCompositePivotSupportSampled
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSupportBasic
+import NumberTheory.Ostmann.Characters.TemplateCompositePivotSupportSampled
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.MeasuredSortCells
-import combinatorics.low_space_subset_sum.representation.RepresentationRecordSort
-import combinatorics.low_space_subset_sum.representation.RepresentationKeyCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredSortCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationRecordSort
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationKeyCells
 
 namespace OAI
 

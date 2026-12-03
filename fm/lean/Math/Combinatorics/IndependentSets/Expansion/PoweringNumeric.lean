@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringTest
-import combinatorics.independent_sets.pcp.ClauseVerifier
-import combinatorics.independent_sets.expansion.PoweringWitness
+import Combinatorics.IndependentSets.Expansion.PoweringTest
+import Combinatorics.IndependentSets.PCP.ClauseVerifier
+import Combinatorics.IndependentSets.Expansion.PoweringWitness
 
 namespace OAI
 

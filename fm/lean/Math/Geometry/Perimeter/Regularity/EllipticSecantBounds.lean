@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticSecant
+import Geometry.Perimeter.Regularity.EllipticSecant
 
 namespace OAI
 

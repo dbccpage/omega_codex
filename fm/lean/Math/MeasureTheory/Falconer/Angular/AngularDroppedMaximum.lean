@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ActualProductEnergyFinite
-import measure_theory.falconer.angular.ActualAngularDropping
+import MeasureTheory.Falconer.Graphs.ActualProductEnergyFinite
+import MeasureTheory.Falconer.Angular.ActualAngularDropping
 
 namespace OAI
 

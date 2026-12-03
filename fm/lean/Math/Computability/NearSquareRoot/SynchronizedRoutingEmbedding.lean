@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedRoutingTable
+import Computability.NearSquareRoot.SynchronizedRoutingTable
 
 /-! # Completing the active pairs specified by an injective address placement -/
 

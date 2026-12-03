@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CharZeroPicardImage
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.FlatKernelCartierRepresentation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CharZeroPicardImage
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.FlatKernelCartierRepresentation
 
 /-! # Zero Canonical Picard Image -/
 

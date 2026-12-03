@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.HorosphereIsolatingFlow
+import NumberTheory.DukePrimeDegree.Dynamics.HorosphereIsolatingFlow
 
 namespace OAI
 

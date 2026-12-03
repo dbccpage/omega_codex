@@ -1,5 +1,5 @@
-import combinatorics.crossing.SpokeEndpointSeparation
-import combinatorics.crossing.FiniteScaledRadius
+import Combinatorics.Crossing.SpokeEndpointSeparation
+import Combinatorics.Crossing.FiniteScaledRadius
 
 namespace OAI
 

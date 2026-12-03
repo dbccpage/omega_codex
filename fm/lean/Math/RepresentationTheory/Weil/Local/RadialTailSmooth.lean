@@ -1,4 +1,4 @@
-import representation_theory.weil.local.RadialTailCutoffBound
+import RepresentationTheory.Weil.Local.RadialTailCutoffBound
 
 /-! # Radial Tail Smooth -/
 

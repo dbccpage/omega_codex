@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CompletionFair
+import Combinatorics.KMedianRecovery.Branching.CompletionFair
 
 namespace OAI
 

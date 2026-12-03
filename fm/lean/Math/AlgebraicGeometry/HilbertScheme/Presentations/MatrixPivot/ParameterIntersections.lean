@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.Data
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.Data
 
 /-! # Parameter Intersections -/
 

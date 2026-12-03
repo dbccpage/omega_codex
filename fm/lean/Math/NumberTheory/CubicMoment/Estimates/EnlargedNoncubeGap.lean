@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NoncubePowerBounds
+import NumberTheory.CubicMoment.Estimates.NoncubePowerBounds
 
 namespace OAI
 

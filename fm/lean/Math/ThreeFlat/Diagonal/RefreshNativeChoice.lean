@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshDemandFits
-import three_flat.diagonal.RefreshChoiceFits
+import ThreeFlat.Diagonal.RefreshDemandFits
+import ThreeFlat.Diagonal.RefreshChoiceFits
 
 namespace OAI
 /-! # Values and schedule of the two native refresh selector expressions -/

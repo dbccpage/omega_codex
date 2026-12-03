@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.shell.Domination
+import Analysis.Fourier.BochnerRiesz.Shell.Domination
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ResidualSourcePrime
-import algebraic_geometry.cycle_class.thom.SurjectiveMinimalSupport
+import AlgebraicGeometry.CycleClass.Thom.ResidualSourcePrime
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveMinimalSupport
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Residual Minimal Source Prime -/

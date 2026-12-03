@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.OpenCoefficientTreeLift
-import algebraic_geometry.resolution.blowups.affine.CurveFramedOpen
+import AlgebraicGeometry.Resolution.Blowups.OpenCoefficientTreeLift
+import AlgebraicGeometry.Resolution.Blowups.Affine.CurveFramedOpen
 
 /-! # Curve Coefficient -/
 

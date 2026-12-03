@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.IntegerResidues
-import number_theory.ordinary_correlations.high_trace.CoordinateEquiv
-import number_theory.ordinary_correlations.high_trace.SpecSegment
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoordinateEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecSegment
 
 namespace OAI
 

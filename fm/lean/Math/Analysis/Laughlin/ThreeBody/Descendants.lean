@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.HighestEigen
+import Analysis.Laughlin.ThreeBody.HighestEigen
 
 namespace OAI
 

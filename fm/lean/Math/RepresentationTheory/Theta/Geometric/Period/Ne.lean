@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientBoostBall
-import representation_theory.theta.geometric.Descent
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
+import RepresentationTheory.Theta.Geometric.Descent
 
 /-! # Ne -/
 

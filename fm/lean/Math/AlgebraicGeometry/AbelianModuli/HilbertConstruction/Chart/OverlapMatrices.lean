@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.CoordinatePermutations
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.FrameDeterminants
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ChartTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.CoordinatePermutations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.FrameDeterminants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ChartTransitions
 
 /-! # Overlap Matrices -/
 

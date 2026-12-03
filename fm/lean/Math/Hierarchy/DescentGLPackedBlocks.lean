@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPackedSequence
-import hierarchy.DescentPackedRegroup
+import Hierarchy.DescentGLPackedSequence
+import Hierarchy.DescentPackedRegroup
 
 namespace OAI
 /-! # Reinterpret the real packed GL output as adjacent post-reset census vectors -/

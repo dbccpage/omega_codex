@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Isotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Isotropy
 
 /-! # Kernel Base Change -/
 

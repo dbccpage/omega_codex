@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.ProjectionSubdivision
+import Analysis.FreeWords.ProjectionSubdivision
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePrefixDirectory
-import hierarchy.ProbeFixedWidePrefixRoom
-import hierarchy.ProbeFixedWidePrefixProgram
+import Hierarchy.ProbeFixedWidePrefixDirectory
+import Hierarchy.ProbeFixedWidePrefixRoom
+import Hierarchy.ProbeFixedWidePrefixProgram
 
 namespace OAI
 /-! # The authenticated fixed settlement continued through all original prefix reporters -/

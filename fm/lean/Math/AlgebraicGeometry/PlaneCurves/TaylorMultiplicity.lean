@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.MvPolynomial.Ideal
-import algebraic_geometry.plane_curves.AffineMultiplicity
-import algebraic_geometry.plane_curves.PolynomialJets
+import AlgebraicGeometry.PlaneCurves.AffineMultiplicity
+import AlgebraicGeometry.PlaneCurves.PolynomialJets
 
 namespace OAI
 

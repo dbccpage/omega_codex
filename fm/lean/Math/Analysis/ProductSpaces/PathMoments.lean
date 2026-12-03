@@ -1,4 +1,4 @@
-import analysis.product_spaces.TreeObstruction
+import Analysis.ProductSpaces.TreeObstruction
 
 namespace OAI
 

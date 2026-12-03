@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricFrameDiagonal
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricFrameDiagonal
 
 /-! # Bundle Second Frame Formula -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchRecordsDecode
-import computability.border_vnp.ParseBatchRecordsValid
+import Computability.BorderVNP.ParseBatchRecordsDecode
+import Computability.BorderVNP.ParseBatchRecordsValid
 import Mathlib.Data.Multiset.Sort
 
 /-! # Comparing padded query records and counting each ordered parse once -/

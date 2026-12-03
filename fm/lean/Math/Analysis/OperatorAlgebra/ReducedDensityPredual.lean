@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.FiniteDensityPowersStormer
-import analysis.operator_algebra.FinitePredualConjugation
+import Analysis.PureInfiniteness.FiniteDensityPowersStormer
+import Analysis.OperatorAlgebra.FinitePredualConjugation
 
 namespace OAI
 

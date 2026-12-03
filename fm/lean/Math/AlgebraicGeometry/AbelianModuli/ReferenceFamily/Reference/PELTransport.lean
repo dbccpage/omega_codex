@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.LevelTransport
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardPolarizationComparison
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELObject
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.LevelTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardPolarizationComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELObject
 
 /-! # PEL Transport -/
 

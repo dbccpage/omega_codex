@@ -1,4 +1,4 @@
-import probability.first_passage.BKPathMeasurability
+import Probability.FirstPassage.BKPathMeasurability
 
 namespace OAI
 

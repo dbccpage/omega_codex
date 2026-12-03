@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.Portion
-import geometry.cannon.planar_graphs.RegionBoundaryHitsOpen
+import Geometry.Cannon.PlaneTopology.Portion
+import Geometry.Cannon.PlanarGraphs.RegionBoundaryHitsOpen
 
 namespace OAI
 

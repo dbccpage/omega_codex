@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CovariantInsertion
-import analysis.hodge_theory.decomposition.KoszulSmooth
+import Analysis.HodgeTheory.Decomposition.CovariantInsertion
+import Analysis.HodgeTheory.Decomposition.KoszulSmooth
 
 /-! # Metric Covariant Insertion -/
 

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LocalScalarExtensionModel
+import NumberTheory.Quaternion.Arithmetic.LocalScalarExtensionModel
 import Mathlib.Algebra.Algebra.Pi
 
 /-! # Scalar Extension Product -/

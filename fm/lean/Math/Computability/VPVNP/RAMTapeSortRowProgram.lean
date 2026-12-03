@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortRowModel
-import computability.vpvnp.RAMTapeSortRecordCode
+import Computability.VPVNP.RAMTapeSortRowModel
+import Computability.VPVNP.RAMTapeSortRecordCode
 
 /-!
 # The fixed finite stack control for one sorting row

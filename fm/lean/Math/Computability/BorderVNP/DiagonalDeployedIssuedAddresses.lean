@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalDeployedFrozenBoots
+import Computability.BorderVNP.DiagonalDeployedFrozenBoots
 
 /-! # Native reference addresses on the installed signed task -/
 

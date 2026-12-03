@@ -1,4 +1,4 @@
-import dynamics.standard_map.LimitBalance
+import Dynamics.StandardMap.LimitBalance
 
 namespace OAI
 

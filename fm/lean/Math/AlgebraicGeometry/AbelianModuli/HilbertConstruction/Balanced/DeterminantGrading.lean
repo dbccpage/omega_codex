@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.DegreeDecomposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubalgebraInternalDecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.DegreeDecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubalgebraInternalDecomposition
 import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-! # Determinant Grading -/

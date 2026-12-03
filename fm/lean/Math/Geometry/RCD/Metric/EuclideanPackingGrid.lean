@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ApproximatePacking
+import Geometry.RCD.Metric.ApproximatePacking
 
 namespace OAI
 

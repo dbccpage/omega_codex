@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpOrderedRawBackendBounds
-import algorithms.subexponential_sat.SubexpOrderedRawAssembly
-import algorithms.subexponential_sat.SubexpOrderedRawInitialState
-import algorithms.subexponential_sat.SubexpOrderedRawMeasuredBound
-import algorithms.subexponential_sat.SubexpRawIDRuntime
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpOrderedRawBackendBounds
+import Algorithms.SubexponentialSAT.SubexpOrderedRawAssembly
+import Algorithms.SubexponentialSAT.SubexpOrderedRawInitialState
+import Algorithms.SubexponentialSAT.SubexpOrderedRawMeasuredBound
+import Algorithms.SubexponentialSAT.SubexpRawIDRuntime
 
 namespace OAI.Algorithms
 

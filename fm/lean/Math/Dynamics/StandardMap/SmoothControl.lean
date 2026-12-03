@@ -1,4 +1,4 @@
-import dynamics.standard_map.SmoothCap
+import Dynamics.StandardMap.SmoothCap
 
 namespace OAI
 

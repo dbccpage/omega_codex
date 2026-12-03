@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsReductionAdapter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsModelLabels
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsReductionAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsModelLabels
 
 /-! # CM Points -/
 

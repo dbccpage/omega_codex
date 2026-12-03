@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PrimalityCorrectness
-import computability.quantum_factoring.SplitCandidate
-import computability.quantum_factoring.FavorableSplit
+import Computability.QuantumFactoring.PrimalityCorrectness
+import Computability.QuantumFactoring.SplitCandidate
+import Computability.QuantumFactoring.FavorableSplit
 
 namespace OAI
 

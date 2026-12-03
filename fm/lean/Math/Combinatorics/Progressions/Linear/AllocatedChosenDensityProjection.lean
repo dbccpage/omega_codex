@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProjectedChosenComparison
+import Combinatorics.Progressions.Estimates.AllocatedProjectedChosenComparison
 
 namespace OAI
 

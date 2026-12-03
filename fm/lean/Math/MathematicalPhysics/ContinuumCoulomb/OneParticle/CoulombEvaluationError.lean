@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombRawEvaluation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombRawEvaluation
 
 namespace OAI
 

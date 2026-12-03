@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricPELRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexIsogenyDetermination
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricTargetDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricPELRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexIsogenyDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricTargetDetermination
 
 /-! # Geometric Composite Determination -/
 

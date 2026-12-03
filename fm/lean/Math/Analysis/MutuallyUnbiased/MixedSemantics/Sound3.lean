@@ -1,11 +1,11 @@
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Values3
-import analysis.mutually_unbiased.mixed_semantics.SoundPriority
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup11
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup12
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup13
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup14
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup15
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Values3
+import Analysis.MutuallyUnbiased.MixedSemantics.SoundPriority
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup11
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup12
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup13
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup14
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup15
 
 namespace OAI
 

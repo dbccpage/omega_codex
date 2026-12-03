@@ -1,6 +1,6 @@
-import hierarchy.DescentPacketFactorShape
-import hierarchy.DescentRetainedTargetPlacementTariff
-import hierarchy.DescentRetainedControlTariff
+import Hierarchy.DescentPacketFactorShape
+import Hierarchy.DescentRetainedTargetPlacementTariff
+import Hierarchy.DescentRetainedControlTariff
 
 namespace OAI
 /-! # Actual packed scan rows and clipped tables in retained placement and donor routing -/

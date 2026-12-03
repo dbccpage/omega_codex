@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.TerminalJordanForward
-import analysis.circle_domains.rigidity.MaskedStageCollar
-import analysis.circle_domains.rigidity.MaskedTerminalLabel
-import analysis.circle_domains.topology.FiniteTerminalDisks
-import analysis.circle_domains.rigidity.MaskedStageSourceStokes
+import Analysis.CircleDomains.Topology.TerminalJordanForward
+import Analysis.CircleDomains.Rigidity.MaskedStageCollar
+import Analysis.CircleDomains.Rigidity.MaskedTerminalLabel
+import Analysis.CircleDomains.Topology.FiniteTerminalDisks
+import Analysis.CircleDomains.Rigidity.MaskedStageSourceStokes
 
 namespace OAI
 

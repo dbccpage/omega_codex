@@ -1,7 +1,7 @@
-import analysis.laughlin.asymptotics.ScalarBudget
-import analysis.laughlin.four_body.Estimate
-import analysis.laughlin.operators.SevenSquareAverage
-import analysis.laughlin.three_body.FockBudget
+import Analysis.Laughlin.Asymptotics.ScalarBudget
+import Analysis.Laughlin.FourBody.Estimate
+import Analysis.Laughlin.Operators.SevenSquareAverage
+import Analysis.Laughlin.ThreeBody.FockBudget
 
 namespace OAI
 

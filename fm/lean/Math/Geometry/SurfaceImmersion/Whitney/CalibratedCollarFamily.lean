@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmallCollarAngle
+import Geometry.SurfaceImmersion.Whitney.SmallCollarAngle
 
 namespace OAI
 

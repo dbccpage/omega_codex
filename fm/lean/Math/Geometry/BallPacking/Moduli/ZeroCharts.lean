@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.fredholm.ProjectionTimeGrid
+import Geometry.BallPacking.Fredholm.ProjectionTimeGrid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.modular_theory.FourierCompression
+import Analysis.ModularTheory.FourierCompression
 
 namespace OAI
 

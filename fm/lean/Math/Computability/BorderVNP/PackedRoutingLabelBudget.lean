@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedRoutingIncidence
-import computability.border_vnp.CubeGroupChargeRoom
-import computability.border_vnp.CubeLabelProducerVolumes
-import computability.border_vnp.DiagonalExternalSewVolume
+import Computability.BorderVNP.PackedRoutingIncidence
+import Computability.BorderVNP.CubeGroupChargeRoom
+import Computability.BorderVNP.CubeLabelProducerVolumes
+import Computability.BorderVNP.DiagonalExternalSewVolume
 
 /-! # The label-selection budget on the actual compact demand array
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.LaurentPresentation
-import algebraic_geometry.stable_coordinate.ModificationPieces
+import AlgebraicGeometry.StableCoordinate.LaurentPresentation
+import AlgebraicGeometry.StableCoordinate.ModificationPieces
 
 namespace OAI
 

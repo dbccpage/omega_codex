@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.functors.Path2
+import Topology.ArtinGroups.Functors.Path2
 
 namespace OAI
 

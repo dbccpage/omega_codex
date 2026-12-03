@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.IntegerFrontierCrossing
-import probability.benjamini_schramm.SubcriticalUpperSecondMoment
+import Probability.BenjaminiSchramm.IntegerFrontierCrossing
+import Probability.BenjaminiSchramm.SubcriticalUpperSecondMoment
 
 namespace OAI
 

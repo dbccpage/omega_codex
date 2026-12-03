@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ConnectedLieCentralizer
-import number_theory.arithmetic_groups.lattices.ExponentialNormal
-import number_theory.arithmetic_groups.lattices.SemisimpleCenter
+import NumberTheory.ArithmeticGroups.Lattices.ConnectedLieCentralizer
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialNormal
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleCenter
 
 /-! # Adjoint Kernel Center -/
 

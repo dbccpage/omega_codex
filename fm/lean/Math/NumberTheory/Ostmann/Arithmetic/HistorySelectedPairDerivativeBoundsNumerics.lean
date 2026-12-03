@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBoundsBasic
 
 namespace OAI
 

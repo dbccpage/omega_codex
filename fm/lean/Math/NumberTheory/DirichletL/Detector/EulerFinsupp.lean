@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.IdealFactorization
+import NumberTheory.DirichletL.Detector.IdealFactorization
 import Mathlib.Analysis.Normed.Group.Tannery
 
 namespace OAI

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.FreeCoreMismatch
-import mathematical_physics.boltzmann.collision.AxialBandMeasure
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreMismatch
+import MathematicalPhysics.Boltzmann.Collision.AxialBandMeasure
 
 namespace OAI
 

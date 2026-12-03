@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.linear.FluxTransport
+import Analysis.PDE.Dirichlet.Linear.FluxTransport
 
 open Set Filter InnerProductSpace
 open scoped ContDiff Topology

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingErrorRate
+import NumberTheory.JointDickman.Counting.CountingErrorRate
 
 namespace OAI
 

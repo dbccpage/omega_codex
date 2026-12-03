@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilVariational
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicComplexForm
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilVariational
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicComplexForm
 
 namespace OAI
 

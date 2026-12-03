@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedInputRAMOpcodeDispatch
-import computability.vpvnp.PrimedInputRAMOpcodeAct
-import computability.vpvnp.PrimedInputRAMOpcodeLoad
-import computability.vpvnp.PrimedInputRAMFlowComplete
+import Computability.VPVNP.PrimedInputRAMOpcodeDispatch
+import Computability.VPVNP.PrimedInputRAMOpcodeAct
+import Computability.VPVNP.PrimedInputRAMOpcodeLoad
+import Computability.VPVNP.PrimedInputRAMFlowComplete
 
 /-!
 # Native data calls for the primed input passes

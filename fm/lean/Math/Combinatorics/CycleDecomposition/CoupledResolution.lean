@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.BatchResolution
+import Combinatorics.CycleDecomposition.BatchResolution
 
 namespace OAI
 

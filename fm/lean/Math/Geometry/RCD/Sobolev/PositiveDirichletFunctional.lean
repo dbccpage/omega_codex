@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PositiveSourceMeasure
-import geometry.rcd.sobolev.DirichletMaximum
+import Geometry.RCD.Metric.PositiveSourceMeasure
+import Geometry.RCD.Sobolev.DirichletMaximum
 
 namespace OAI
 

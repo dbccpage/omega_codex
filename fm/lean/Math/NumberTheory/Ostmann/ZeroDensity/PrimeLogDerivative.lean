@@ -1,5 +1,5 @@
 import Mathlib.Tactic.LinearCombination
-import number_theory.ostmann.zero_density.PrimePowerRemainder
+import NumberTheory.Ostmann.ZeroDensity.PrimePowerRemainder
 
 namespace OAI
 

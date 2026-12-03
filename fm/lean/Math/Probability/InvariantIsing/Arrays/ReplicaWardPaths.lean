@@ -1,7 +1,7 @@
-import probability.invariant_ising.arrays.OverlapTestSeparation
-import probability.invariant_ising.arrays.ReplicaProductSymbols
-import probability.invariant_ising.arrays.ReplicaProductRoots
-import probability.invariant_ising.arrays.PathSymbolAEUniqueness
+import Probability.InvariantIsing.Arrays.OverlapTestSeparation
+import Probability.InvariantIsing.Arrays.ReplicaProductSymbols
+import Probability.InvariantIsing.Arrays.ReplicaProductRoots
+import Probability.InvariantIsing.Arrays.PathSymbolAEUniqueness
 
 namespace OAI
 

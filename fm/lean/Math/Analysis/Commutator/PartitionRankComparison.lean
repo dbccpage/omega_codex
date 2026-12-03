@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.EqualPartitionSums
+import Analysis.Commutator.EqualPartitionSums
 
 namespace OAI
 

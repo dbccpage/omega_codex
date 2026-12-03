@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeNumericLadder
-import combinatorics.matching_count.tapes.TreeErasurePrimitives
+import Combinatorics.MatchingCount.Sampling.TreeNumericLadder
+import Combinatorics.MatchingCount.Tapes.TreeErasurePrimitives
 
 namespace OAI
 

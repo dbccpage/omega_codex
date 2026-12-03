@@ -1,5 +1,5 @@
-import geometry.einstein_four.CoordinateChangeCalculus
-import geometry.einstein_four.CoordinateConnectionUniqueness
+import Geometry.EinsteinFour.CoordinateChangeCalculus
+import Geometry.EinsteinFour.CoordinateConnectionUniqueness
 
 namespace OAI
 

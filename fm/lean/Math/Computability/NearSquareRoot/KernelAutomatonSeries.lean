@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelAutomatonEquiv
+import Computability.NearSquareRoot.KernelAutomatonEquiv
 
 /-! # Rational transfer matrices for finite column alphabets -/
 

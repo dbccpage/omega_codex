@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.Segment
-import analysis.pde.schauder.calculus.schauder.DifferenceCalculus
+import Analysis.PDE.Nonlinear.Segment
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceCalculus
 
 /-! Exact linear equation of the actual finite difference of a C² Moore solution. -/
 

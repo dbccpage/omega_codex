@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.local.SupportCup
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSupportRelative
+import AlgebraicGeometry.CycleClass.Thom.Local.SupportCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSupportRelative
 
 /-! # Normal Stage -/
 

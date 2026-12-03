@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DualExistence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.StandardWeilIsotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SharedDualMapComparison
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilPolarizationDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DualExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.StandardWeilIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SharedDualMapComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilPolarizationDescent
 
 /-! # Polarization Existence -/
 

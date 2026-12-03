@@ -1,4 +1,4 @@
-import computability.mean_payoff.Allocation
+import Computability.MeanPayoff.Allocation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalHilbertGrading
+import Combinatorics.Chromatic.Shuffle.GlobalHilbertGrading
 
 namespace OAI
 

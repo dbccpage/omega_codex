@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.TensorHighLift
-import algebra.auslander_reiten.evaluation.TensorBetaEvaluation
+import Algebra.AuslanderReiten.Coordinates.TensorHighLift
+import Algebra.AuslanderReiten.Evaluation.TensorBetaEvaluation
 
 namespace OAI
 

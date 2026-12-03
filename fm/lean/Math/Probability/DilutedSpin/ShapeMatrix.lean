@@ -1,5 +1,5 @@
-import probability.diluted_spin.MatrixRoot
-import probability.diluted_spin.ProfileHistory
+import Probability.DilutedSpin.MatrixRoot
+import Probability.DilutedSpin.ProfileHistory
 
 namespace OAI
 

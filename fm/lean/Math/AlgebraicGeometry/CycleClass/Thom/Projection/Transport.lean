@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.supported.Transport
+import AlgebraicGeometry.CycleClass.Thom.Supported.Transport
 
 /-! # Transport -/
 

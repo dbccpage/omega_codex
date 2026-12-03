@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevJacobianLocality
+import Analysis.CircleDomains.Sobolev.SobolevJacobianLocality
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

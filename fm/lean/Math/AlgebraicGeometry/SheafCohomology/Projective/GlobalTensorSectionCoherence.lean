@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameSections
-import algebraic_geometry.sheaf_cohomology.projective.TensorComultiplication
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.TensorComultiplication
 
 /-! # Global Tensor Section Coherence -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Reduction
-import algebraic_geometry.isogenies.neighbor_counting.TargetReduction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryQuotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Reduction
+import AlgebraicGeometry.Isogenies.NeighborCounting.TargetReduction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryQuotients
 
 /-! # Quotients -/
 

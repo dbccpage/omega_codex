@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.FiniteCovectorPerturbation
-import combinatorics.chromatic.walls.IncomingRayElement
+import Combinatorics.Chromatic.GradedAlgebra.FiniteCovectorPerturbation
+import Combinatorics.Chromatic.Walls.IncomingRayElement
 
 namespace OAI
 

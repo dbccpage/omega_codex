@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.HeatChain
+import Probability.SphericalField.Control.HeatChain
 
 namespace OAI
 

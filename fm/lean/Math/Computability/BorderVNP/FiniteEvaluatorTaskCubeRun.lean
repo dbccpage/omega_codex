@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorTaskReadback
-import computability.border_vnp.FiniteEvaluatorProgram
-import computability.border_vnp.RoutingISATypedTaskProgram
-import computability.border_vnp.CellPacketSupplementalBatch
+import Computability.BorderVNP.FiniteEvaluatorTaskReadback
+import Computability.BorderVNP.FiniteEvaluatorProgram
+import Computability.BorderVNP.RoutingISATypedTaskProgram
+import Computability.BorderVNP.CellPacketSupplementalBatch
 
 /-! # Native task preparation retains the owned cube lookup
 

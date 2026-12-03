@@ -1,4 +1,4 @@
-import computability.vpvnp.NetworkHalfIso
+import Computability.VPVNP.NetworkHalfIso
 
 /-!
 # Local factors after relabelling a network

@@ -1,4 +1,4 @@
-import probability.free_ising.ising.OrientedPath
+import Probability.FreeIsing.Ising.OrientedPath
 
 namespace OAI
 

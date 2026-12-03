@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.IndependentResolution
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorCancel
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IndependentResolution
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorCancel
 
 /-! # Independent Change Of Rings -/
 

@@ -1,10 +1,10 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorPowerDistribution
-import algebraic_geometry.seshadri.intersection.MixedIntersection
-import algebraic_geometry.seshadri.geometry.AmpleFromCover
-import algebraic_geometry.seshadri.geometry.AmplePowers
-import algebraic_geometry.seshadri.intersection.SurfacePositiveSquare
-import algebraic_geometry.seshadri.cohomology.SurfaceH2Untwist
+import AlgebraicGeometry.Seshadri.Sheaves.TensorPowerDistribution
+import AlgebraicGeometry.Seshadri.Intersection.MixedIntersection
+import AlgebraicGeometry.Seshadri.Geometry.AmpleFromCover
+import AlgebraicGeometry.Seshadri.Geometry.AmplePowers
+import AlgebraicGeometry.Seshadri.Intersection.SurfacePositiveSquare
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceH2Untwist
 
 namespace OAI
 

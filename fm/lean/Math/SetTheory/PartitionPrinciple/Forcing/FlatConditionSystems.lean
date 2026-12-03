@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageOneOrder
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageOneOrder
 
 namespace OAI
 

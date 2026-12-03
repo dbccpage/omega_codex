@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GlobalFiberPolynomial
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GlobalFiberPolynomial
 import Mathlib.Analysis.Normed.Module.Connected
 
 /-! # Punctured Fiber Polynomial -/

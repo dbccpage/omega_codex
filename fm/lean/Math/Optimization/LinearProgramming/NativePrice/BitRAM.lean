@@ -1,5 +1,5 @@
-import optimization.linear_programming.native_price.Tape
-import optimization.linear_programming.bit_ram.PacketLayout
+import Optimization.LinearProgramming.NativePrice.Tape
+import Optimization.LinearProgramming.BitRAM.PacketLayout
 
 /-! Convert the actual BitRAM exchange-window invariant to a scalar-bit tape. -/
 namespace OAI

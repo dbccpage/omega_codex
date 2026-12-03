@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.Period
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodMatrixFamilies
-import representation_theory.hecke.radial_dilation.FramePositivity
-import representation_theory.hecke.radial_dilation.CoordinateTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.Period
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodMatrixFamilies
+import RepresentationTheory.Hecke.RadialDilation.FramePositivity
+import RepresentationTheory.Hecke.RadialDilation.CoordinateTheta
 
 /-! # Period Family -/
 

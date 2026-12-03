@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.SmallSupportedCapClass
-import algebraic_topology.duality.poincare.CanonicalCapExcisionClass
-import algebraic_topology.duality.poincare.CapMayerVietorisColimit
+import AlgebraicTopology.Duality.Poincare.SmallSupportedCapClass
+import AlgebraicTopology.Duality.Poincare.CanonicalCapExcisionClass
+import AlgebraicTopology.Duality.Poincare.CapMayerVietorisColimit
 
 /-! # Canonical Small Cap Class -/
 

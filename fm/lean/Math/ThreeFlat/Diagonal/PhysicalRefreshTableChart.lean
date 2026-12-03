@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshTableWords
-import three_flat.diagonal.RefreshTableStep
+import ThreeFlat.Diagonal.PhysicalRefreshTableWords
+import ThreeFlat.Diagonal.RefreshTableStep
 
 namespace OAI
 /-! # Installing the selected table's refresh kernel in a numbered source chart -/

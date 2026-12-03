@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.ScalarAction
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.ScalarAction
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
 
 /-! # Multiplication -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.ResolutionExactFunctor
-import algebraic_geometry.crystalline.cohomology.acyclic.PositiveNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.ResolutionExactFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.PositiveNaturality
 
 /-! # Positive Exact Functor -/
 

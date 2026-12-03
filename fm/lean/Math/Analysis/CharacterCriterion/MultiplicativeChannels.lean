@@ -1,4 +1,4 @@
-import analysis.character_criterion.EndpointMultiplicity
+import Analysis.CharacterCriterion.EndpointMultiplicity
 
 namespace OAI
 

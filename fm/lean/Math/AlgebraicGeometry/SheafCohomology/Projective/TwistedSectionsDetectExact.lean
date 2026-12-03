@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectIso
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectIso
 
 /-! # Twisted Sections Detect Exact -/
 

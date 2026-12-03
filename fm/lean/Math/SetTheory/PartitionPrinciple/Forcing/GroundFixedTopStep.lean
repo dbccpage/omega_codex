@@ -1,7 +1,7 @@
-import set_theory.partition_principle.geometry.GroundCompressionHeightSteps
-import set_theory.partition_principle.geometry.GroundFixedTopOrders
-import set_theory.partition_principle.geometry.RectangleFulfillmentAtBound
-import set_theory.partition_principle.transfinite.GroundBatchBirths
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionHeightSteps
+import SetTheory.PartitionPrinciple.Geometry.GroundFixedTopOrders
+import SetTheory.PartitionPrinciple.Geometry.RectangleFulfillmentAtBound
+import SetTheory.PartitionPrinciple.Transfinite.GroundBatchBirths
 
 namespace OAI
 

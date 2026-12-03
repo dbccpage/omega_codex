@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeatPolynomial
-import number_theory.cubic_moment.estimates.ResidueHarmonicPoisson
+import NumberTheory.CubicMoment.Angular.AngularHeatPolynomial
+import NumberTheory.CubicMoment.Estimates.ResidueHarmonicPoisson
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryComparison
-import group_theory.polycyclic_recognition.geometry.BoundaryVolumeAveraging
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryComparison
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryVolumeAveraging
 
 namespace OAI
 

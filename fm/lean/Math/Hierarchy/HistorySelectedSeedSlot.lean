@@ -1,7 +1,7 @@
-import three_flat.ram.HistoryNodeFromSite
-import hierarchy.GridPinReceiverPrefix
-import hierarchy.FactorPinPrefix
-import hierarchy.HistorySelectedPublisher
+import ThreeFlat.RAM.HistoryNodeFromSite
+import Hierarchy.GridPinReceiverPrefix
+import Hierarchy.FactorPinPrefix
+import Hierarchy.HistorySelectedPublisher
 
 namespace OAI
 /-! # Every selected original endpoint has its actual sparse tick address -/

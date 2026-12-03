@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularBinOverlap
+import Analysis.LipschitzHilbert.Phase.AngularBinOverlap
 
 namespace OAI
 

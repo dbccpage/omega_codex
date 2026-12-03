@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CandidateSiteKernel
+import NumberTheory.JointDickman.Probability.CandidateSiteKernel
 import Mathlib.Data.Nat.Dist
 
 namespace OAI

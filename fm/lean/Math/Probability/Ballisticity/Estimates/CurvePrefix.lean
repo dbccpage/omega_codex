@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.coupling.QuenchedPrefixDeterminedFuture
+import Probability.Ballisticity.Coupling.QuenchedPrefixDeterminedFuture
 
 namespace OAI
 

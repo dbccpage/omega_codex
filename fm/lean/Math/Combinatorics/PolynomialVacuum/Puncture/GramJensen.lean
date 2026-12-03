@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.puncture.CorrectionGram
-import combinatorics.polynomial_vacuum.puncture.Simultaneous
-import combinatorics.polynomial_vacuum.puncture.GramAlgebra
+import Combinatorics.PolynomialVacuum.Puncture.CorrectionGram
+import Combinatorics.PolynomialVacuum.Puncture.Simultaneous
+import Combinatorics.PolynomialVacuum.Puncture.GramAlgebra
 
 namespace OAI
 

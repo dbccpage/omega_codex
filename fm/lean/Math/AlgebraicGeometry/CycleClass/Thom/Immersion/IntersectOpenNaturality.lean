@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportOpenNaturality
-import algebraic_geometry.cycle_class.thom.immersion.GoodShift
-import algebraic_geometry.cycle_class.thom.immersion.SupportedRelative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportOpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GoodShift
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedRelative
 
 /-! # Intersect Open Naturality -/
 

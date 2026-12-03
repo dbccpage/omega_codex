@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.FullAnnulusBandCover
-import analysis.coulomb_ionization.thomas_fermi.FullAnnulusNormalization
-import analysis.coulomb_ionization.variational.ContinuousUniversalEvent
+import Analysis.CoulombIonization.RadialBounds.FullAnnulusBandCover
+import Analysis.CoulombIonization.ThomasFermi.FullAnnulusNormalization
+import Analysis.CoulombIonization.Variational.ContinuousUniversalEvent
 
 namespace OAI
 

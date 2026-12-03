@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # Port counts for a chronological stage with one inherited child -/

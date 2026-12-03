@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SequenceCartanProfilePacking
-import group_theory.polycyclic_recognition.algebra.SequenceRecurrentWordImage
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCartanProfilePacking
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceRecurrentWordImage
 
 namespace OAI
 

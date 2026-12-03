@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLEFactorSystem
-import algorithms.subexponential_sat.subexp.ConstructivePacking
-import algorithms.subexponential_sat.ExecCNFCodeTransport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLEFactorSystem
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.ExecCNFCodeTransport
 
 namespace OAI.Algorithms
 

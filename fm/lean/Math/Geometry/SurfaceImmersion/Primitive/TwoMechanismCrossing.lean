@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CompactTurnDichotomy
+import Geometry.SurfaceImmersion.Primitive.CompactTurnDichotomy
 
 namespace OAI
 

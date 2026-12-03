@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.ClosedImmersion
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Module
-import algebraic_geometry.cycle_class.thom.normal.GysinRestriction
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedImmersion
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Module
+import AlgebraicGeometry.CycleClass.Thom.Normal.GysinRestriction
 
 /-! # Gysin -/
 

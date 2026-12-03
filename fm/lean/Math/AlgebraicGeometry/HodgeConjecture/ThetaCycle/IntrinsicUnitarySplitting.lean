@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.GlobalSplittingCharacters
-import representation_theory.theta.adelic.ConstructNormalizedSplittings
-import representation_theory.theta.adelic.SpecialUnitaryTheta
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.GlobalSplittingCharacters
+import RepresentationTheory.Theta.Adelic.ConstructNormalizedSplittings
+import RepresentationTheory.Theta.Adelic.SpecialUnitaryTheta
 
 /-! # Intrinsic Unitary Splitting -/
 

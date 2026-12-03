@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismEquations
-import algebraic_geometry.pel_moduli.integral_model.TorsionFixingBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.RosatiBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.TorsionFixingBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RosatiBaseChange
 
 /-! # Automorphism Fiber Equations -/
 

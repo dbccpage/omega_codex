@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceArchiveSource
-import three_flat.diagonal.PhysicalNodeStoredPath
+import ThreeFlat.Diagonal.TraceArchiveSource
+import ThreeFlat.Diagonal.PhysicalNodeStoredPath
 
 namespace OAI
 /-! # Every selected publication read comes from the finished compressor journal -/

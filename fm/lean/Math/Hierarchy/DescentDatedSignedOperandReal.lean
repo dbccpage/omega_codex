@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedRealParent
-import hierarchy.DescentDatedOrdinaryPeer
+import Hierarchy.DescentDatedSignedRealParent
+import Hierarchy.DescentDatedOrdinaryPeer
 
 namespace OAI
 /-! Direct numerical operand of the physical signed resident, after the true

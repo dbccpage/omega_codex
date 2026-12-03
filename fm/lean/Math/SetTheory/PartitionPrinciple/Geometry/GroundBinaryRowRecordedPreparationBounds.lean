@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundMainFinalSemanticStructuralZF
-import set_theory.partition_principle.forcing.GroundRecordedPreparationSupportInclusions
-import set_theory.partition_principle.transfinite.StageTwoSupportData
+import SetTheory.PartitionPrinciple.Definability.GroundMainFinalSemanticStructuralZF
+import SetTheory.PartitionPrinciple.Forcing.GroundRecordedPreparationSupportInclusions
+import SetTheory.PartitionPrinciple.Transfinite.StageTwoSupportData
 
 namespace OAI
 

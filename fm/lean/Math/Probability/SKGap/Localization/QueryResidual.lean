@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.QueryColumn
+import Probability.SKGap.Localization.QueryColumn
 
 namespace OAI
 

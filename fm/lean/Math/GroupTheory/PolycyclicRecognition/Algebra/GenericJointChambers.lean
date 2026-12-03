@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.GenericFlowChambers
-import group_theory.polycyclic_recognition.geometry.JointFlowRelation
+import GroupTheory.PolycyclicRecognition.Geometry.GenericFlowChambers
+import GroupTheory.PolycyclicRecognition.Geometry.JointFlowRelation
 
 namespace OAI
 

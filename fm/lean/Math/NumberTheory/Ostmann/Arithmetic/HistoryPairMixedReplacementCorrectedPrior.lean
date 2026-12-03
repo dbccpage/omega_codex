@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedDiagonal
-import number_theory.ostmann.construction.GiantCellPriorIdentity
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedDiagonal
+import NumberTheory.Ostmann.Construction.GiantCellPriorIdentity
 
 namespace OAI
 

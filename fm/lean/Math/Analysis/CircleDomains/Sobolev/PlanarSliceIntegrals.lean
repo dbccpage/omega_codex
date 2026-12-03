@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CompactPhysicalFiberCoarea
+import Analysis.CircleDomains.Sobolev.CompactPhysicalFiberCoarea
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TensorMetricRe
-import algebraic_geometry.divisor_class.chern.CovectorTensorProjection
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricRe
+import AlgebraicGeometry.DivisorClass.Chern.CovectorTensorProjection
 
 /-! # Tensor Cutoff Bound -/
 

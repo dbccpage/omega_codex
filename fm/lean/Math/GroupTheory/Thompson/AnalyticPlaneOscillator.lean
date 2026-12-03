@@ -1,4 +1,4 @@
-import group_theory.thompson.AnalyticModel
+import GroupTheory.Thompson.AnalyticModel
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.MeanValue

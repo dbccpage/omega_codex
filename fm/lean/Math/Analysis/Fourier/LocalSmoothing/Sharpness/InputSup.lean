@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.sharpness.RadialUpper
-import analysis.fourier.local_smoothing.sharpness.FocusingLower
+import Analysis.Fourier.LocalSmoothing.Sharpness.RadialUpper
+import Analysis.Fourier.LocalSmoothing.Sharpness.FocusingLower
 
 open OAI.Analysis.Fourier.Wave
 

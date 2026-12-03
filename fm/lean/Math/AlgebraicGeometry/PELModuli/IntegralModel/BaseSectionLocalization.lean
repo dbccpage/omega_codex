@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.GlobalBasicOpenLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalBasicOpenLocalization
 
 /-! # Base Section Localization -/
 

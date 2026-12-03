@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilySections
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectivePullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilySections
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectivePullback
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Family Is -/

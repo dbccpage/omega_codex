@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SimultaneousIncidenceCut
-import algebraic_geometry.intersection_theory.projection_formula.closed.ProductSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SimultaneousIncidenceCut
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ProductSupport
 
 /-! # Pair -/
 

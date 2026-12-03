@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedNormalizedCoefficientBounds
-import combinatorics.progressions.estimates.AllocatedRecoveredPreparedFreeze
+import Combinatorics.Progressions.Estimates.AllocatedNormalizedCoefficientBounds
+import Combinatorics.Progressions.Estimates.AllocatedRecoveredPreparedFreeze
 
 namespace OAI
 

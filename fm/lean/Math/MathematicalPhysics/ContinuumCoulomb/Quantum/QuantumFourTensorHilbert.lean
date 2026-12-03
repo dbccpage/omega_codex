@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFamily
-import mathematical_physics.continuum_coulomb.quantum.QuantumCoerciveInverse
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorForms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCoerciveInverse
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorForms
 
 namespace OAI
 

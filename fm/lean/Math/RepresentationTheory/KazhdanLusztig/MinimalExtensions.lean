@@ -1,5 +1,5 @@
-import representation_theory.kazhdan_lusztig.HilbertSeries
-import representation_theory.kazhdan_lusztig.Comparison
+import RepresentationTheory.KazhdanLusztig.HilbertSeries
+import RepresentationTheory.KazhdanLusztig.Comparison
 
 namespace OAI
 

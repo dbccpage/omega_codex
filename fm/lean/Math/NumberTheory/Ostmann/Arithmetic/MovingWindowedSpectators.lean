@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingWindowCells
-import number_theory.ostmann.zero_density.MovingFullSmoothZero
-import number_theory.ostmann.arithmetic.MovingSpectatorCells
+import NumberTheory.Ostmann.Arithmetic.MovingWindowCells
+import NumberTheory.Ostmann.ZeroDensity.MovingFullSmoothZero
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCells
 
 namespace OAI
 

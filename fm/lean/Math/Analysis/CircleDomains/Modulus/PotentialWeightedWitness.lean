@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PotentialWeightedSobolev
-import analysis.circle_domains.sobolev.WeightedSobolevTransport
-import analysis.circle_domains.topology.SphereChartSmallSets
+import Analysis.CircleDomains.Sobolev.PotentialWeightedSobolev
+import Analysis.CircleDomains.Sobolev.WeightedSobolevTransport
+import Analysis.CircleDomains.Topology.SphereChartSmallSets
 
 namespace OAI
 

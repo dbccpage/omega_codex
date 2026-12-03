@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.C1LocalizedComposition
-import geometry.surface_immersion.correction.SmoothingC1Approximation
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Geometry.C1LocalizedComposition
+import Geometry.SurfaceImmersion.Correction.SmoothingC1Approximation
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
 
 namespace OAI
 

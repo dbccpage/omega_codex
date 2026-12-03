@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.PELKernel
-import representation_theory.theta.geometric.EmbeddingSpan
-import representation_theory.theta.geometric.finite.IntegralModuli
+import RepresentationTheory.Theta.Geometric.Reference.PELKernel
+import RepresentationTheory.Theta.Geometric.EmbeddingSpan
+import RepresentationTheory.Theta.Geometric.Finite.IntegralModuli
 
 /-! # Moduli Orbits -/
 

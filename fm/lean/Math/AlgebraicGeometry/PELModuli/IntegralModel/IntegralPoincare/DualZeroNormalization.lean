@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.CommonZeroOverlap
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.NormalizedIso
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareIsoFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.CommonZeroOverlap
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.NormalizedIso
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareIsoFrames
 
 /-! # Dual Zero Normalization -/
 

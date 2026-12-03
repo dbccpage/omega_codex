@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.EventuallyProductScalarFactorRaw
-import geometry.smooth_yau.estimates.ExistsSphericalScalarProducer
-import geometry.smooth_yau.sphere_metric.ThreeExceptional
+import Geometry.SmoothYau.Estimates.EventuallyProductScalarFactorRaw
+import Geometry.SmoothYau.Estimates.ExistsSphericalScalarProducer
+import Geometry.SmoothYau.SphereMetric.ThreeExceptional
 
 namespace OAI
 

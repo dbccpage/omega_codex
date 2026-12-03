@@ -1,4 +1,4 @@
-import hierarchy.DescentPreparedBankPay
+import Hierarchy.DescentPreparedBankPay
 
 namespace OAI
 /-! # Closing measured fallback populations across the preceding stage's actual grain and width equalities -/

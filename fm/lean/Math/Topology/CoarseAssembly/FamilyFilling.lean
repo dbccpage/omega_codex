@@ -1,6 +1,6 @@
-import topology.coarse_assembly.FilledWalks
-import topology.coarse_assembly.CompactFamilyMap
-import topology.coarse_assembly.RipsFamilyMap
+import Topology.CoarseAssembly.FilledWalks
+import Topology.CoarseAssembly.CompactFamilyMap
+import Topology.CoarseAssembly.RipsFamilyMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedHoppingBound
-import mathematical_physics.continuum_coulomb.programs.PolynomialConstantBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedHoppingBound
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialConstantBounds
 
 namespace OAI
 

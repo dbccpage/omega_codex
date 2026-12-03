@@ -1,5 +1,5 @@
-import hierarchy.DescentPaddedSites
-import hierarchy.DescentColonyScoreCore
+import Hierarchy.DescentPaddedSites
+import Hierarchy.DescentColonyScoreCore
 
 namespace OAI
 /-! # Splitting a product host into repeated scans over a single neighbor table -/

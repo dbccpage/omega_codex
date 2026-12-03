@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.PairCoefficientMeans
+import NumberTheory.Ostmann.Tree.PairCoefficientMeans
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ComponentPairCount
-import probability.free_ising.estimates.PairCorrelation
+import Probability.FreeIsing.Estimates.ComponentPairCount
+import Probability.FreeIsing.Estimates.PairCorrelation
 
 namespace OAI
 

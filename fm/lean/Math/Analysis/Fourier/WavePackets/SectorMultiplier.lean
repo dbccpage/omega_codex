@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PeriodicKernel
-import analysis.fourier.wave_packets.KernelIdentity
+import Analysis.Fourier.WavePackets.PeriodicKernel
+import Analysis.Fourier.WavePackets.KernelIdentity
 
 namespace OAI.Analysis.Fourier.WavePackets
 

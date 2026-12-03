@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.IncomingGlobal
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionComplex
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
+import NumberTheory.PadicHodge.GeometricComparison.IncomingGlobal
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
 
 /-! # Global Section Restriction -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeModes
-import computability.border_vnp.TeamSiteTimedContraction
+import Computability.BorderVNP.DiagonalNativeModes
+import Computability.BorderVNP.TeamSiteTimedContraction
 
 /-! # The two physical broadcast modes in the timed signed diagonal contraction -/
 

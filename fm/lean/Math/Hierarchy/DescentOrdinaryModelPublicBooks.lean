@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedNamedBlock
-import hierarchy.DescentOrdinaryNamedModel
-import hierarchy.DescentQuotientSourceOperand
+import Hierarchy.DescentDatedNamedBlock
+import Hierarchy.DescentOrdinaryNamedModel
+import Hierarchy.DescentQuotientSourceOperand
 
 namespace OAI
 /-! The public book of the actual one-name ordinary normalization. Each occupied

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.MetricGoodPhaseData
-import geometry.surface_immersion.atlas.GoodPhaseC2Stability
-import geometry.surface_immersion.atlas.AtlasPhaseStability
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Atlas.MetricGoodPhaseData
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseC2Stability
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseStability
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

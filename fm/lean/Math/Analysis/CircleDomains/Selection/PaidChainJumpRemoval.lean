@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PositiveTollJumpRemoval
-import analysis.circle_domains.modulus.MixedChainNormalization
+import Analysis.CircleDomains.Selection.PositiveTollJumpRemoval
+import Analysis.CircleDomains.Modulus.MixedChainNormalization
 
 namespace OAI
 

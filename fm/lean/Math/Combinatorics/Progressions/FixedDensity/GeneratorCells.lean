@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.BooleanCutReduction
+import Combinatorics.Progressions.FixedDensity.BooleanCutReduction
 
 namespace OAI
 

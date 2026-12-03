@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Neighborhood
-import measure_theory.kakeya.Maximal
+import Analysis.Fourier.Restriction.Neighborhood
+import MeasureTheory.Kakeya.Maximal
 
 open OAI.Analysis.Fourier.Wave
 

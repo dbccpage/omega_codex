@@ -1,4 +1,4 @@
-import probability.continuum_transition.ModifiedEnergy
+import Probability.ContinuumTransition.ModifiedEnergy
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.TableInterpolation
-import algorithms.subexponential_sat.PolynomialAlgorithm
-import algorithms.subexponential_sat.Algorithm
-import algorithms.subexponential_sat.SubexpPolynomialCost
-import algorithms.subexponential_sat.NilpotentDefect
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.TableInterpolation
+import Algorithms.SubexponentialSAT.PolynomialAlgorithm
+import Algorithms.SubexponentialSAT.Algorithm
+import Algorithms.SubexponentialSAT.SubexpPolynomialCost
+import Algorithms.SubexponentialSAT.NilpotentDefect
 
 namespace OAI.Algorithms
 

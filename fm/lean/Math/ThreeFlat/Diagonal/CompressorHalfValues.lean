@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorNodeHalves
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.CompressorNodeHalves
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # Physical source, polarity, width and prefix at each numbered slot -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarActorTickets
-import hierarchy.DescentDonorWalkRead
+import Hierarchy.DescentScalarActorTickets
+import Hierarchy.DescentDonorWalkRead
 
 namespace OAI
 /-! # The physical ticket accepts exactly the host and the post-merge heap/slot -/

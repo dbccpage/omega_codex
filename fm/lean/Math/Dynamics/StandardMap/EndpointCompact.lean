@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaleEndpoints
+import Dynamics.StandardMap.ScaleEndpoints
 
 namespace OAI
 

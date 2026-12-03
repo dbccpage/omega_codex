@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.StretchProducts
-import linear_algebra.spectral_books.DimensionLaw
+import LinearAlgebra.SpectralBooks.StretchProducts
+import LinearAlgebra.SpectralBooks.DimensionLaw
 
 /-! # Diagonal price as a function of the label count
 

@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.MatrixRankApproximation
+import Analysis.Pureness.Comparison.MatrixRankApproximation
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 namespace OAI

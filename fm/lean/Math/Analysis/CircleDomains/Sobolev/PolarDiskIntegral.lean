@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PolarAnnulusIntegral
+import Analysis.CircleDomains.Sobolev.PolarAnnulusIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

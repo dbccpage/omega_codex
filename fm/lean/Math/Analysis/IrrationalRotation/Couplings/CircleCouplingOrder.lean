@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.CircleCouplingSupport
-import analysis.irrational_rotation.couplings.MixedRadixHybridLaw
+import Analysis.IrrationalRotation.Couplings.CircleCouplingSupport
+import Analysis.IrrationalRotation.Couplings.MixedRadixHybridLaw
 
 namespace OAI
 

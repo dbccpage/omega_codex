@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentFibreReferenceSelection
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentReferenceTermOrdered
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentFibreReferenceSelection
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentReferenceTermOrdered
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingActual
 
 namespace OAI
 

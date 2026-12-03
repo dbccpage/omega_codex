@@ -1,4 +1,4 @@
-import geometry.rcd.metric.DistanceEikonal
+import Geometry.RCD.Metric.DistanceEikonal
 
 namespace OAI
 

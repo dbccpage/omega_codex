@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstTailAbsorption
+import NumberTheory.DirichletL.Descent.FirstTailAbsorption
 
 namespace OAI
 

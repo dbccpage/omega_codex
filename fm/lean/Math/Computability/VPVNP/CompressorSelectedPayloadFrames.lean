@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorSelectedPayloadHistory
-import computability.vpvnp.CompressorShrinkScheduledTail
-import computability.vpvnp.CompressorRefreshCoreBuild
-import computability.vpvnp.CompressorRefreshCopyGroup
-import computability.vpvnp.CompressorRefreshPlacementTrace
+import Computability.VPVNP.CompressorSelectedPayloadHistory
+import Computability.VPVNP.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorRefreshCoreBuild
+import Computability.VPVNP.CompressorRefreshCopyGroup
+import Computability.VPVNP.CompressorRefreshPlacementTrace
 
 /-!
 # Frames of the native groups used by the selected payload history

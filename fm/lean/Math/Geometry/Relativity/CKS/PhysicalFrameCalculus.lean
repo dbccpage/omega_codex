@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CoordinateLeviCivita
+import Geometry.Relativity.CKS.CoordinateLeviCivita
 
 namespace OAI
 

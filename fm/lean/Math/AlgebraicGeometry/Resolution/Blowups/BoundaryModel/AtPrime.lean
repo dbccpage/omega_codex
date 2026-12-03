@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary_model.LogarithmicCoordinates
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.LogarithmicCoordinates
 
 /-! # At Prime -/
 

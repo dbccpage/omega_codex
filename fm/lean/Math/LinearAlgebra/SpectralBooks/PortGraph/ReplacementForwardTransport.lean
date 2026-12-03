@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementSmallIso
-import linear_algebra.spectral_books.port_graph.ReplacementForwardMap
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementSmallIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardMap
 
 /-! # Transport of a forward tree replacement under change of occurrence names
 

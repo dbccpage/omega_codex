@@ -1,5 +1,5 @@
-import combinatorics.perfect_matching.Contraction
-import combinatorics.perfect_matching.Polyhedron
+import Combinatorics.PerfectMatching.Contraction
+import Combinatorics.PerfectMatching.Polyhedron
 
 namespace OAI
 

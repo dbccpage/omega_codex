@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.ExpanderFamily
-import computability.min_uncut.pcp.Overlay
+import Computability.MinUncut.PCP.ExpanderFamily
+import Computability.MinUncut.PCP.Overlay
 
 namespace OAI
 

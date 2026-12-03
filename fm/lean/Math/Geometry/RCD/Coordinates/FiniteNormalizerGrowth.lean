@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.DyadicNormalizedError
+import Geometry.RCD.Coordinates.DyadicNormalizedError
 
 namespace OAI
 

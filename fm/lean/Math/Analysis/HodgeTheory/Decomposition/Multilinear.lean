@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Types
+import Analysis.HodgeTheory.Decomposition.Types
 import Mathlib.LinearAlgebra.Multilinear.FiniteDimensional
 import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 import Mathlib.Analysis.Complex.Polynomial.Basic

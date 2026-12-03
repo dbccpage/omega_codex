@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.ExposureEntropy
+import Probability.ThorpCompatibility.ExposureEntropy
 
 namespace OAI
 

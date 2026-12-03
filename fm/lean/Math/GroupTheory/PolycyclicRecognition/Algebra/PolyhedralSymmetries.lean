@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteLinearSymmetries
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteLinearSymmetries
 import Mathlib.Analysis.Convex.KreinMilman
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Analysis.Normed.Module.FiniteDimension

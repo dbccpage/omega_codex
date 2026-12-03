@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.AddressTupleBody
+import Computability.DirectedFeedback.Games.AddressTupleBody
 
 namespace OAI
 

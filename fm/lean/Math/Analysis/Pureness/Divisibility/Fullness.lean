@@ -1,5 +1,5 @@
-import analysis.pureness.divisibility.FullnessDensity
-import analysis.pureness.divisibility.FullnessPositiveSum
+import Analysis.Pureness.Divisibility.FullnessDensity
+import Analysis.Pureness.Divisibility.FullnessPositiveSum
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

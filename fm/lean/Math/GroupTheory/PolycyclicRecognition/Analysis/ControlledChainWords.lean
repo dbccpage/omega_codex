@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.GeodesicWords
-import group_theory.polycyclic_recognition.algebra.WordExtension
+import GroupTheory.PolycyclicRecognition.Algebra.GeodesicWords
+import GroupTheory.PolycyclicRecognition.Algebra.WordExtension
 
 namespace OAI
 

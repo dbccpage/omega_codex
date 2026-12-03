@@ -1,5 +1,5 @@
-import probability.free_ising.trees.LeafMarginal
-import probability.free_ising.trees.RootedProjectivity
+import Probability.FreeIsing.Trees.LeafMarginal
+import Probability.FreeIsing.Trees.RootedProjectivity
 
 namespace OAI
 

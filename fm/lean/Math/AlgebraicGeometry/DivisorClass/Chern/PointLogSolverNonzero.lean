@@ -1,9 +1,9 @@
-import algebraic_geometry.divisor_class.chern.PointCutoffSectionData
-import algebraic_geometry.divisor_class.chern.PointLogMetricEvaluation
-import algebraic_geometry.divisor_class.chern.holomorphic.ZeroChartKernel
-import algebraic_geometry.divisor_class.chern.holomorphic.CorrectionNonzero
-import algebraic_geometry.divisor_class.chern.SmallPositiveParameter
-import algebraic_geometry.divisor_class.chern.holomorphic.DolbeaultIntegralBound
+import AlgebraicGeometry.DivisorClass.Chern.PointCutoffSectionData
+import AlgebraicGeometry.DivisorClass.Chern.PointLogMetricEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ZeroChartKernel
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CorrectionNonzero
+import AlgebraicGeometry.DivisorClass.Chern.SmallPositiveParameter
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DolbeaultIntegralBound
 
 /-! # Point Log Solver Nonzero -/
 

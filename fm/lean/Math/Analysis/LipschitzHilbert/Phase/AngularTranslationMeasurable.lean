@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularCommonTranslation
-import analysis.lipschitz_hilbert.trees.SourceBoundaryScales
+import Analysis.LipschitzHilbert.Phase.AngularCommonTranslation
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryScales
 
 namespace OAI
 

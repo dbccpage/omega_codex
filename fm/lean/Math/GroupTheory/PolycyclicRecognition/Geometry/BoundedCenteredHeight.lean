@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CenteredHeightError
+import GroupTheory.PolycyclicRecognition.Geometry.CenteredHeightError
 
 namespace OAI
 

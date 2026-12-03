@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNextSignedIssue
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentNextSignedIssue
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # The eighteen shared literal pages for a signed successor window -/

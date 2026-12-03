@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.TruncatedNaturality
+import AlgebraicGeometry.Comparison.Betti.TruncatedNaturality
 
 /-! # Holomorphic Hodge Image -/
 

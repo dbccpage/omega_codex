@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetLayout
+import Computability.NearSquareRoot.CommonAlphabetLayout
 import Mathlib.Tactic.DeriveFintype
 
 /-! # Explicit physical controller for fixed-width alphabet blocks -/

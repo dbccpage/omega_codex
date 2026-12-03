@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileXorRouteParam
-import computability.near_square_root.PhysicalWalshCompileElementaryGraded
-import computability.near_square_root.PhysicalWalshFrontSquare
-import computability.near_square_root.PhysicalWalshCompileDispatchPlans
+import Computability.NearSquareRoot.PhysicalWalshCompileXorRouteParam
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryGraded
+import Computability.NearSquareRoot.PhysicalWalshFrontSquare
+import Computability.NearSquareRoot.PhysicalWalshCompileDispatchPlans
 
 /-! # Named XOR routes at the square-logarithmic cutoff -/
 

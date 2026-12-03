@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkInstanceAt
-import geometry.hyperbolic_groups.RelativeFanLink
+import Geometry.HyperbolicGroups.WalkInstanceAt
+import Geometry.HyperbolicGroups.RelativeFanLink
 
 namespace OAI
 

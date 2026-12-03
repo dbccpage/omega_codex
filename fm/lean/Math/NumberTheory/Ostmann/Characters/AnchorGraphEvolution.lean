@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FinalReassignmentInteraction
+import NumberTheory.Ostmann.Construction.FinalReassignmentInteraction
 
 namespace OAI
 

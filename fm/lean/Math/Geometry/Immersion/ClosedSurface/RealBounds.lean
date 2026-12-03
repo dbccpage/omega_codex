@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.MeanDifferences
-import geometry.immersion.closed_surface.RealModes
+import Geometry.Immersion.ClosedSurface.MeanDifferences
+import Geometry.Immersion.ClosedSurface.RealModes
 
 namespace OAI
 

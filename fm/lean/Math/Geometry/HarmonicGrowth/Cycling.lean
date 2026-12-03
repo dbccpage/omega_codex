@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.StreamData
+import Geometry.HarmonicGrowth.StreamData
 
 namespace OAI
 

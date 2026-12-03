@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.NodalRegularity
+import Combinatorics.StripMass.NodalRegularity
 
 namespace OAI
 

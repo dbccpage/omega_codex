@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.entropy.EntropyContact
-import geometry.weak_hessian.heat_flow.HeatProbability
-import geometry.weak_hessian.entropy.CompressedDensity
+import Geometry.WeakHessian.Entropy.EntropyContact
+import Geometry.WeakHessian.HeatFlow.HeatProbability
+import Geometry.WeakHessian.Entropy.CompressedDensity
 
 namespace OAI
 

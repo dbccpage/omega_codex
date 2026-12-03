@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MajorArcPublishedRate
+import NumberTheory.TwoPoint.Fourier.MajorArcPublishedRate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedLeakage
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedLeakage
 
 namespace OAI
 

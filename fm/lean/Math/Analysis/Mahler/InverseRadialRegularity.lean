@@ -1,4 +1,4 @@
-import analysis.mahler.ConformalRadialRegularity
+import Analysis.Mahler.ConformalRadialRegularity
 
 namespace OAI
 

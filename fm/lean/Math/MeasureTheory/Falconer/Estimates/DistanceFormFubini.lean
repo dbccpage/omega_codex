@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DistanceForm
-import measure_theory.falconer.estimates.InactivePairMass
+import MeasureTheory.Falconer.Estimates.DistanceForm
+import MeasureTheory.Falconer.Estimates.InactivePairMass
 
 namespace OAI
 

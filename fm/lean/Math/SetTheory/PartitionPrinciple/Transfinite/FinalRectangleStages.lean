@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.MainRectangleMeets
+import SetTheory.PartitionPrinciple.Geometry.MainRectangleMeets
 
 namespace OAI
 

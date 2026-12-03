@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.WeakCayleyConjugation
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Theta.Adelic.WeakCayleyConjugation
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 
 /-! # Normalization Conjugation -/
 

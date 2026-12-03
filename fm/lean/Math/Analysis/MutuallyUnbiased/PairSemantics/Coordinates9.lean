@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.certificate.ExponentCode
+import Analysis.MutuallyUnbiased.Certificate.ExponentCode
 
 namespace OAI
 

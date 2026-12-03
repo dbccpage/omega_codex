@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.FixedTopCodes
+import SetTheory.PartitionPrinciple.Definability.FixedTopCodes
 
 namespace OAI
 

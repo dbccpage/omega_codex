@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyPhysical
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorLoopModel
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorDispatchFrame
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorID
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyPhysical
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorLoopModel
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorDispatchFrame
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorID
 
 namespace OAI.Algorithms
 

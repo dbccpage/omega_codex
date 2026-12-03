@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.analysis.SourceCompactSingletons
-import number_theory.jacobsthal.estimates.SourceFirstCrossing
-import number_theory.jacobsthal.partitions.RegularityDefectPartition
-import number_theory.jacobsthal.primes.CrossingPrimeBin
+import NumberTheory.Jacobsthal.Analysis.SourceCompactSingletons
+import NumberTheory.Jacobsthal.Estimates.SourceFirstCrossing
+import NumberTheory.Jacobsthal.Partitions.RegularityDefectPartition
+import NumberTheory.Jacobsthal.Primes.CrossingPrimeBin
 
 namespace OAI
 

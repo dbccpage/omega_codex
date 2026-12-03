@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingPaddingWords
-import combinatorics.independent_sets.machines.MachinePaddingBounds
+import Combinatorics.IndependentSets.Expansion.PreprocessingPaddingWords
+import Combinatorics.IndependentSets.Machines.MachinePaddingBounds
 
 namespace OAI
 

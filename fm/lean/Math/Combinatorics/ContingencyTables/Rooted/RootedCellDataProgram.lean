@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedForestDataProgram
-import combinatorics.contingency_tables.dense.DenseOffsetWidths
+import Combinatorics.ContingencyTables.Rooted.RootedForestDataProgram
+import Combinatorics.ContingencyTables.Dense.DenseOffsetWidths
 
 namespace OAI
 

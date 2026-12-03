@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionJointReads
+import Computability.BorderVNP.TransmissionJointReads
 
 /-! # Compatibility of the joint physical input with each native striped reader -/
 

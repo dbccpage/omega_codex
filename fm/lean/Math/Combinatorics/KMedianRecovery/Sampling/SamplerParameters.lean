@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.LabelSize
-import combinatorics.k_median_recovery.recovery.PolynomialProduct
-import combinatorics.k_median_recovery.sampling.SamplerContext
-import combinatorics.k_median_recovery.encoding.BoundedNatWord
+import Combinatorics.KMedianRecovery.Encoding.LabelSize
+import Combinatorics.KMedianRecovery.Recovery.PolynomialProduct
+import Combinatorics.KMedianRecovery.Sampling.SamplerContext
+import Combinatorics.KMedianRecovery.Encoding.BoundedNatWord
 
 namespace OAI
 

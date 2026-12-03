@@ -1,4 +1,4 @@
-import geometry.einstein_four.Defect
+import Geometry.EinsteinFour.Defect
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 

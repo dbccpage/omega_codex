@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.BinaryTensorWord
-import linear_algebra.finite_fourier.prime_fourier_sectors.FourierSectorGenerators
-import linear_algebra.finite_fourier.SynchronizedKernel
+import LinearAlgebra.FiniteFourier.BinaryTensorWord
+import LinearAlgebra.FiniteFourier.PrimeFourierSectors.FourierSectorGenerators
+import LinearAlgebra.FiniteFourier.SynchronizedKernel
 
 /-! # Synchronized local words for the protected binary shear -/
 

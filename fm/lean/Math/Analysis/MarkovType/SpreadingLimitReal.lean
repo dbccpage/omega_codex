@@ -1,6 +1,6 @@
-import analysis.markov_type.C00FiniteCoordinates
-import analysis.markov_type.SpreadingLimitCauchy
-import analysis.markov_type.SpreadingLimitDiagonal
+import Analysis.MarkovType.C00FiniteCoordinates
+import Analysis.MarkovType.SpreadingLimitCauchy
+import Analysis.MarkovType.SpreadingLimitDiagonal
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Basic.Countable.Basic
 import Mathlib.Tactic.Positivity

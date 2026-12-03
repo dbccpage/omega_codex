@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.BoundedMeasurableField
-import analysis.kadison_similarity.representation.FiberCommutant
+import Analysis.KadisonSimilarity.Representation.BoundedMeasurableField
+import Analysis.KadisonSimilarity.Representation.FiberCommutant
 
 namespace OAI
 

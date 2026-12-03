@@ -1,4 +1,4 @@
-import analysis.nodal_length.Subharmonic
+import Analysis.NodalLength.Subharmonic
 
 namespace OAI
 

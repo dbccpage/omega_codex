@@ -1,5 +1,5 @@
-import computability.integer_multiplication.moira.Sage
-import computability.integer_multiplication.moira.Crest
+import Computability.IntegerMultiplication.Moira.Sage
+import Computability.IntegerMultiplication.Moira.Crest
 
 namespace OAI
 namespace Computability

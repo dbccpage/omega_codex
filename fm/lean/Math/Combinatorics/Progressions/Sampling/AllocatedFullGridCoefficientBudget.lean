@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCommonCover
-import combinatorics.progressions.lattices.AllocatedNormalizedProductResidueCover
+import Combinatorics.Progressions.Estimates.AllocatedCommonCover
+import Combinatorics.Progressions.Lattices.AllocatedNormalizedProductResidueCover
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.CommutingExponentialSubgroup
-import number_theory.arithmetic_groups.lattices.OrthogonalSymmetricExponential
+import NumberTheory.ArithmeticGroups.Lattices.CommutingExponentialSubgroup
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalSymmetricExponential
 
 /-! # Commuting Exponential Homeomorph -/
 

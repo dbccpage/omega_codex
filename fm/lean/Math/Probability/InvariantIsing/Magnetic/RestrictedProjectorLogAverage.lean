@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedCanonicalLogIntegrability
-import probability.invariant_ising.cavity.CavityProjectorJointLaw
-import probability.invariant_ising.cavity.CavityCompressionFactorBound
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalLogIntegrability
+import Probability.InvariantIsing.Cavity.CavityProjectorJointLaw
+import Probability.InvariantIsing.Cavity.CavityCompressionFactorBound
 
 namespace OAI
 

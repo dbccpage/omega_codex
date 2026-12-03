@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPlacedTables
+import Computability.NearSquareRoot.SynchronizedPlacedTables
 import Mathlib.Data.Matrix.PEquiv
 import Mathlib.Logic.Equiv.Fintype
 

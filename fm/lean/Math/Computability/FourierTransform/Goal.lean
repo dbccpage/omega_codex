@@ -1,5 +1,5 @@
-import computability.fourier_transform.RAM
-import computability.fourier_circuit.Core
+import Computability.FourierTransform.RAM
+import Computability.FourierCircuit.Core
 
 namespace OAI
 

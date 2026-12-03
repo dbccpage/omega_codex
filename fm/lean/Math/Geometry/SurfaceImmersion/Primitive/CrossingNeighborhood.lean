@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.SupportedCrossingAdjustment
+import Geometry.SurfaceImmersion.Primitive.SupportedCrossingAdjustment
 
 namespace OAI
 

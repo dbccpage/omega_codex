@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBoughtCatalogue
-import hierarchy.ProtocolRAMBoughtLocations
-import hierarchy.ProtocolRAMCataloguePruning
+import Hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMBoughtLocations
+import Hierarchy.ProtocolRAMCataloguePruning
 
 namespace OAI
 /-! # Each paid chronological catalogue row names its unique acquired chain -/

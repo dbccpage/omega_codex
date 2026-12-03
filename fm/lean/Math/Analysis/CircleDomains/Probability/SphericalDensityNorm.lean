@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.SphericalWeightedLength
+import Analysis.CircleDomains.Modulus.SphericalWeightedLength
 
 namespace OAI
 

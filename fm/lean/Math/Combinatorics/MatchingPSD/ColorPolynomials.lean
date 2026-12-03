@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.PartialColorings
+import Combinatorics.MatchingPSD.PartialColorings
 
 namespace OAI
 

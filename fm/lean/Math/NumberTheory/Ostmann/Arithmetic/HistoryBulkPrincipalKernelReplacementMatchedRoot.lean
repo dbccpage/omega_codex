@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalKernelReplacementMatchedSelected
-import number_theory.ostmann.arithmetic.HistorySelectedRootFlagErrorNumerics
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalKernelReplacementMatchedSelected
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedRootFlagErrorNumerics
 
 namespace OAI
 

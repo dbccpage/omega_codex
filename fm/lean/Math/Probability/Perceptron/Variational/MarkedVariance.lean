@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.CompactTripleGG
+import Probability.Perceptron.Variational.CompactTripleGG
 
 namespace OAI
 

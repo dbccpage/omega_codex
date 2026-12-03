@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.DyadicFourierToeplitz
-import linear_algebra.finite_fourier.DyadicToeplitzWord
+import LinearAlgebra.FiniteFourier.DyadicFourierToeplitz
+import LinearAlgebra.FiniteFourier.DyadicToeplitzWord
 import Mathlib.Data.Nat.Log
 
 /-! # Protected Fourier words of arbitrary order

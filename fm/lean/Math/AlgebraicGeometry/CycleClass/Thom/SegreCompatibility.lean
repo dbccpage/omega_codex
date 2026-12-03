@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.SegreCoordinates
-import algebraic_geometry.cycle_class.thom.ProjectiveCoordinates
-import algebraic_geometry.foundations.scheme.ProjectivePointInjective
+import AlgebraicGeometry.CycleClass.Thom.SegreCoordinates
+import AlgebraicGeometry.CycleClass.Thom.ProjectiveCoordinates
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointInjective
 
 /-! # Segre Compatibility -/
 

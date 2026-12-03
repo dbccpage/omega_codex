@@ -1,8 +1,8 @@
-import hierarchy.DescentStageVenueSources
-import hierarchy.DescentStageVenueBookLayout
-import hierarchy.DescentDatedStageVenue
-import hierarchy.DescentVenueActorMask
-import hierarchy.DescentScalarHaloPortROM
+import Hierarchy.DescentStageVenueSources
+import Hierarchy.DescentStageVenueBookLayout
+import Hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentVenueActorMask
+import Hierarchy.DescentScalarHaloPortROM
 
 namespace OAI
 /-! # Compiling the successor stage input on the same memory as its measured banks -/

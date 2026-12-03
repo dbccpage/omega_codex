@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.AbelianInvariantMean
-import analysis.kadison_kastler.PureStateExtension
+import Analysis.KadisonKastler.AbelianInvariantMean
+import Analysis.KadisonKastler.PureStateExtension
 
 namespace OAI
 

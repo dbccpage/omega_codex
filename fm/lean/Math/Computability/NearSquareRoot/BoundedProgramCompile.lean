@@ -1,7 +1,7 @@
-import computability.near_square_root.BoundedProgram
-import computability.near_square_root.ScheduleSchoolSegments
-import computability.near_square_root.ScheduleSchoolRelease
-import computability.integer_multiplication.prog.Compile
+import Computability.NearSquareRoot.BoundedProgram
+import Computability.NearSquareRoot.ScheduleSchoolSegments
+import Computability.NearSquareRoot.ScheduleSchoolRelease
+import Computability.IntegerMultiplication.Prog.Compile
 import Batteries.Tactic.OpenPrivate
 
 /-!

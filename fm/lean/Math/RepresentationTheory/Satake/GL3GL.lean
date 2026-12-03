@@ -1,5 +1,5 @@
-import representation_theory.satake.Reduction
-import representation_theory.satake.GL3TorusIwasawa
+import RepresentationTheory.Satake.Reduction
+import RepresentationTheory.Satake.GL3TorusIwasawa
 
 /-! # GL 3 GL -/
 

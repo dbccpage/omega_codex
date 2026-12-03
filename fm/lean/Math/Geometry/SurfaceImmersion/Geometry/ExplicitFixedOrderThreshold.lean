@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialPowerThreshold
+import Geometry.SurfaceImmersion.Correction.PolynomialPowerThreshold
 
 namespace OAI
 

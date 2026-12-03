@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.ProjectiveTransformBasic
+import Combinatorics.Ryser.Geometry.ProjectiveTransformBasic
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Image
 import Mathlib.Basic.Real.Basic

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PeriodicFiniteMetricIdentity
+import Geometry.SurfaceImmersion.Primitive.PeriodicFiniteMetricIdentity
 
 namespace OAI
 

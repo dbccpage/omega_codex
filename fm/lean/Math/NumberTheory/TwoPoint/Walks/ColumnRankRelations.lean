@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.HighRankMinor
-import number_theory.two_point.bounds.FormalDepartures
-import number_theory.two_point.walks.WordRelations
-import number_theory.two_point.bounds.RandomPrimeRank
+import NumberTheory.TwoPoint.Walks.HighRankMinor
+import NumberTheory.TwoPoint.Bounds.FormalDepartures
+import NumberTheory.TwoPoint.Walks.WordRelations
+import NumberTheory.TwoPoint.Bounds.RandomPrimeRank
 
 namespace OAI
 

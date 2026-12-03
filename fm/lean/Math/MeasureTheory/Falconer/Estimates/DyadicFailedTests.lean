@@ -1,7 +1,7 @@
-import measure_theory.falconer.angular.DyadicPerpendicular
-import measure_theory.falconer.angular.DyadicLongitudinal
-import measure_theory.falconer.angular.CapPairSymmetry
-import measure_theory.falconer.graphs.DyadicGraph
+import MeasureTheory.Falconer.Angular.DyadicPerpendicular
+import MeasureTheory.Falconer.Angular.DyadicLongitudinal
+import MeasureTheory.Falconer.Angular.CapPairSymmetry
+import MeasureTheory.Falconer.Graphs.DyadicGraph
 
 namespace OAI
 

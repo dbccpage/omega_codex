@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarCheckedOperation
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalCalendarRoutedNominalPost
+import Computability.BorderVNP.DiagonalCalendarCheckedOperation
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarRoutedNominalPost
 
 /-! # The paid requests of the original reported route -/
 

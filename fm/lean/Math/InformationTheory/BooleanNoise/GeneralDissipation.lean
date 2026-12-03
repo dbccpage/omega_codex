@@ -1,8 +1,8 @@
-import information_theory.boolean_noise.Basic
-import information_theory.boolean_noise.JensenGaps
-import information_theory.boolean_noise.CubeVariance
-import information_theory.boolean_noise.InverseScalars
-import information_theory.boolean_noise.KRegularity
+import InformationTheory.BooleanNoise.Basic
+import InformationTheory.BooleanNoise.JensenGaps
+import InformationTheory.BooleanNoise.CubeVariance
+import InformationTheory.BooleanNoise.InverseScalars
+import InformationTheory.BooleanNoise.KRegularity
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.Convex.Function

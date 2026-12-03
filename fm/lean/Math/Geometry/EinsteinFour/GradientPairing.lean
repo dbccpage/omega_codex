@@ -1,6 +1,6 @@
-import geometry.einstein_four.GradientOperator
-import geometry.einstein_four.GradientProjection
-import geometry.einstein_four.TensorPairing
+import Geometry.EinsteinFour.GradientOperator
+import Geometry.EinsteinFour.GradientProjection
+import Geometry.EinsteinFour.TensorPairing
 
 namespace OAI
 

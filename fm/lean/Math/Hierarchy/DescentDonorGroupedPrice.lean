@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedDonorTables
+import Hierarchy.DescentPackedDonorTables
 
 namespace OAI
 /-! # Invoice for donor words already grouped by their source publisher -/

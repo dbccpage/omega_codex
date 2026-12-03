@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalSubgroupFiltration
-import group_theory.polycyclic_recognition.algebra.MaximalAbelianNormal
+import GroupTheory.PolycyclicRecognition.Algebra.RationalSubgroupFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.MaximalAbelianNormal
 
 namespace OAI
 

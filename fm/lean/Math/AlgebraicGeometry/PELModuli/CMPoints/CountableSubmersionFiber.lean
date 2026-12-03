@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.CountableRankChart
-import geometry.complex_torus.riemann_projectivity.SubmersionCoordinatesExists
+import AlgebraicGeometry.PELModuli.CMPoints.CountableRankChart
+import Geometry.ComplexTorus.RiemannProjectivity.SubmersionCoordinatesExists
 
 /-! # Countable Submersion Fiber -/
 

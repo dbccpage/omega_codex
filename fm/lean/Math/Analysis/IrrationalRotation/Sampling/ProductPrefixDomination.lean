@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductPrefixDomination
-import analysis.irrational_rotation.sampling.PrefixDomination
-import analysis.irrational_rotation.couplings.ProductCoupling
-import analysis.irrational_rotation.product.ProductCoordinateSplit
+import Analysis.IrrationalRotation.Model.ProductPrefixDomination
+import Analysis.IrrationalRotation.Sampling.PrefixDomination
+import Analysis.IrrationalRotation.Couplings.ProductCoupling
+import Analysis.IrrationalRotation.Product.ProductCoordinateSplit
 
 namespace OAI
 

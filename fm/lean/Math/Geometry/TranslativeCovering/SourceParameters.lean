@@ -1,4 +1,4 @@
-import geometry.translative_covering.CoveringGrowth
+import Geometry.TranslativeCovering.CoveringGrowth
 
 namespace OAI
 

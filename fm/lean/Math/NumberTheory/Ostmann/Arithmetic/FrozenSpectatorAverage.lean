@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.FrozenSpectatorDiagram
-import number_theory.ostmann.arithmetic.FrozenMovingSamples
-import number_theory.ostmann.arithmetic.MovingFieldUnitAverage
-import number_theory.ostmann.arithmetic.MovingBulkPageBound
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorDiagram
+import NumberTheory.Ostmann.Arithmetic.FrozenMovingSamples
+import NumberTheory.Ostmann.Arithmetic.MovingFieldUnitAverage
+import NumberTheory.Ostmann.Arithmetic.MovingBulkPageBound
 
 namespace OAI
 

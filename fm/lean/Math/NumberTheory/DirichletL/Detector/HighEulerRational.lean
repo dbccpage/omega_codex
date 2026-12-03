@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighEulerLocal
-import number_theory.dirichlet_l.hecke.IdealBridge
+import NumberTheory.DirichletL.Detector.HighEulerLocal
+import NumberTheory.DirichletL.Hecke.IdealBridge
 
 namespace OAI
 

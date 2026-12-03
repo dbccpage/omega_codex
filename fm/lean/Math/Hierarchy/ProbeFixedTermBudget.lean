@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedTerminalCash
-import hierarchy.ProtocolRAMCalendarPaidLedger
+import Hierarchy.ProbeFixedTerminalCash
+import Hierarchy.ProtocolRAMCalendarPaidLedger
 
 namespace OAI
 /-! # TermBudget for the charged physical rows of the selected public format -/

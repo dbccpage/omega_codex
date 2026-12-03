@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MonoidalTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MonoidalTensorComparison
 
 /-! # Concrete Module Tensor Associativity -/
 

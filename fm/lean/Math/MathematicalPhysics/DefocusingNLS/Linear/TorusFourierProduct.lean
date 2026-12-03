@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.TorusFourierTranslation
-import mathematical_physics.defocusing_nls.linear.TorusL2Coefficient
+import MathematicalPhysics.DefocusingNLS.Linear.TorusFourierTranslation
+import MathematicalPhysics.DefocusingNLS.Linear.TorusL2Coefficient
 
 namespace OAI
 

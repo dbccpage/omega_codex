@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedReport
-import hierarchy.TaggedWireWideGoodsChange
+import Hierarchy.TaggedWireFundedReport
+import Hierarchy.TaggedWireWideGoodsChange
 
 namespace OAI
 /-! # Terminal goods in the original funded report and in the live role scan -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.RationalFieldLaw
+import Probability.InvariantIsing.Fields.RationalFieldLaw
 
 namespace OAI
 

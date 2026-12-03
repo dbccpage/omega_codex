@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.AntiChartH1
-import geometry.taming_compatibility.differential_forms.GeometricFrameTest
+import Geometry.TamingCompatibility.Elliptic.AntiChartH1
+import Geometry.TamingCompatibility.DifferentialForms.GeometricFrameTest
 
 namespace OAI
 

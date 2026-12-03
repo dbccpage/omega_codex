@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcEncoding
+import Combinatorics.PolynomialVacuum.Cylinder.ArcEncoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.concentration.lattice.EnergyCell
+import Analysis.PDE.Concentration.Lattice.EnergyCell
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ContinuousFamilyEventuallyTest
-import geometry.smooth_yau.geometry.ChartPairRankTransfer
-import geometry.smooth_yau.geometry.ChartTensorNeighborhoodInst1
-import geometry.smooth_yau.geometry.FixedMetricDiagonal
-import geometry.smooth_yau.smoothness.CompactSmoothJetMap
-import geometry.smooth_yau.spectrum.PinnedMetricContinuousSmoothFamily
-import geometry.smooth_yau.sphere_metric.ThreeCutoffControlBounds
+import Geometry.SmoothYau.Estimates.ContinuousFamilyEventuallyTest
+import Geometry.SmoothYau.Geometry.ChartPairRankTransfer
+import Geometry.SmoothYau.Geometry.ChartTensorNeighborhoodInst1
+import Geometry.SmoothYau.Geometry.FixedMetricDiagonal
+import Geometry.SmoothYau.Smoothness.CompactSmoothJetMap
+import Geometry.SmoothYau.Spectrum.PinnedMetricContinuousSmoothFamily
+import Geometry.SmoothYau.SphereMetric.ThreeCutoffControlBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.hausdorff.LatticeCoordinateNodalCertificate
-import geometry.nodal_sets.waves.PlacedFirstJetProbability
+import Geometry.NodalSets.Hausdorff.LatticeCoordinateNodalCertificate
+import Geometry.NodalSets.Waves.PlacedFirstJetProbability
 
 namespace OAI
 

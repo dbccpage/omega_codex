@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.LiftVolumeCover
+import GroupTheory.PolycyclicRecognition.Analysis.LiftVolumeCover
 
 namespace OAI
 

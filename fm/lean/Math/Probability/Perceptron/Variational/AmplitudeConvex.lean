@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.sphere.SphereLimit
+import Probability.Perceptron.Sphere.SphereLimit
 
 namespace OAI
 

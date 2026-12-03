@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.NSpinTensorGaussianLaw
-import probability.invariant_ising.arrays.TensorCascadeReplicaAverage
-import probability.ising_perceptron.OrderedQuantile
+import Probability.InvariantIsing.Arrays.NSpinTensorGaussianLaw
+import Probability.InvariantIsing.Arrays.TensorCascadeReplicaAverage
+import Probability.IsingPerceptron.OrderedQuantile
 
 namespace OAI
 

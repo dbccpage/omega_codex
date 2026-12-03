@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.LocalDistanceCollision
-import measure_theory.falconer.recursion.SuffixDistanceTaylor
-import measure_theory.falconer.geometry.PositiveDistanceBins
+import MeasureTheory.Falconer.Graphs.LocalDistanceCollision
+import MeasureTheory.Falconer.Recursion.SuffixDistanceTaylor
+import MeasureTheory.Falconer.Geometry.PositiveDistanceBins
 
 namespace OAI
 

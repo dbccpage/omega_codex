@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.OutsideCandidateProduct
-import number_theory.joint_dickman.amplification.ReciprocalTail
+import NumberTheory.JointDickman.Amplification.OutsideCandidateProduct
+import NumberTheory.JointDickman.Amplification.ReciprocalTail
 
 namespace OAI
 

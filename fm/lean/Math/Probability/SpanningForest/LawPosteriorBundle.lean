@@ -1,3 +1,3 @@
-import probability.spanning_forest.LawLimits
-import probability.spanning_forest.IntrinsicRelabel
-import probability.spanning_forest.IntrinsicPosteriorDrift
+import Probability.SpanningForest.LawLimits
+import Probability.SpanningForest.IntrinsicRelabel
+import Probability.SpanningForest.IntrinsicPosteriorDrift

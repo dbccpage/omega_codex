@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.LineRigidityEq
+import AlgebraicGeometry.Quotients.FiniteDescent.LineRigidityEq
 
 /-! # Line Rigidification At -/
 

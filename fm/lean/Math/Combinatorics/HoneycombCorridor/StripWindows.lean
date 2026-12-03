@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.StripDecay
+import Combinatorics.HoneycombCorridor.StripDecay
 
 namespace OAI
 

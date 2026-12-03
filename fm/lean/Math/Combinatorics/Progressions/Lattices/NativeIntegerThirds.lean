@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PositiveDegreeCyclicDifference
+import Combinatorics.Progressions.Polynomial.PositiveDegreeCyclicDifference
 
 namespace OAI
 

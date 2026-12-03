@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ContractedHomogeneousQuotient
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Localization
+import AlgebraicGeometry.HilbertScheme.Presentations.ContractedHomogeneousQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Localization
 
 /-! # Contracted Ideal Saturation -/
 

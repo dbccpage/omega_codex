@@ -1,4 +1,4 @@
-import three_flat.ram.TickProcedureContracts
+import ThreeFlat.RAM.TickProcedureContracts
 
 namespace OAI
 /-! # A deterministic prefix and suffix around the shared histogram check -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeLineData
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeLineData
 
 /-! # Fiberwise Multiplication -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.NormalFormula
+import Analysis.PDE.Weak.Boundary.NormalFormula
 
 /-! The missing diagonal Hessian derivative is recovered from the actual
 divergence equation and the tangential derivatives of the H¹ gradient. -/

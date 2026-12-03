@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.SplitPrimeAfterExclusion
-import number_theory.ostmann.quadratic_sieve.SmallKernelCharacters
+import NumberTheory.Ostmann.QuadraticCenter.SplitPrimeAfterExclusion
+import NumberTheory.Ostmann.QuadraticSieve.SmallKernelCharacters
 
 namespace OAI
 

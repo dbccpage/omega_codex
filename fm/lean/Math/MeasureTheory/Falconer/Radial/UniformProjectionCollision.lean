@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.ProfileProjectionCollision
-import measure_theory.falconer.radial.SuffixProjectionWidths
+import MeasureTheory.Falconer.Radial.ProfileProjectionCollision
+import MeasureTheory.Falconer.Radial.SuffixProjectionWidths
 
 namespace OAI
 

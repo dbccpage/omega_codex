@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionWalshWidth
-import computability.near_square_root.PrecisionGrid
+import Computability.NearSquareRoot.PrecisionWalshWidth
+import Computability.NearSquareRoot.PrecisionGrid
 
 /-! # Guarded budgets down the logarithmic recursive depth -/
 

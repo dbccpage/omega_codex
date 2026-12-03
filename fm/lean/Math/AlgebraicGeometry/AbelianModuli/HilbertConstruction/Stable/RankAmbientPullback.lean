@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.PolynomialRankScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.PolynomialRankScheme
 
 /-! # Rank Ambient Pullback -/
 

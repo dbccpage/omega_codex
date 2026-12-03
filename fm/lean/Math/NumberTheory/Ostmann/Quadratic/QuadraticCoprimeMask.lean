@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-import number_theory.ostmann.quadratic.QuadraticPairPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticPairPoisson
 
 namespace OAI
 

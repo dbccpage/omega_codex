@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.StalkPrimeSupport
-import algebraic_geometry.divisors.line_bundles.StalkRationalOrder
+import AlgebraicGeometry.Divisors.LineBundles.StalkPrimeSupport
+import AlgebraicGeometry.Divisors.LineBundles.StalkRationalOrder
 
 /-! # Stalk Prime Support Order -/
 

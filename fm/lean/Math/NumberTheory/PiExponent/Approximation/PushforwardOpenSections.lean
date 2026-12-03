@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CechH1Transfer
-import number_theory.pi_exponent.geometry.ProjectiveChartSections
+import NumberTheory.PiExponent.Cohomology.CechH1Transfer
+import NumberTheory.PiExponent.Geometry.ProjectiveChartSections
 
 namespace OAI
 

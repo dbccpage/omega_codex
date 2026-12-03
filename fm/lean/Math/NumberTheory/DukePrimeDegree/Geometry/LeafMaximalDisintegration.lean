@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafMaximal
+import NumberTheory.DukePrimeDegree.Geometry.LeafMaximal
 
 namespace OAI
 

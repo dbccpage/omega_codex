@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryOriginRasterTariff
-import hierarchy.DescentOrdinaryResolvingWordTariff
-import hierarchy.DescentOrdinaryArgumentWidths
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentOrdinaryOriginRasterTariff
+import Hierarchy.DescentOrdinaryResolvingWordTariff
+import Hierarchy.DescentOrdinaryArgumentWidths
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # The native grain, eight conditioned ticket fields and seven-column resolver at the funded pitch -/

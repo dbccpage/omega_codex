@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.ConeQuotientAugmentation
-import number_theory.pi_exponent.local_algebra.KoszulBounded
+import NumberTheory.PiExponent.LocalAlgebra.ConeQuotientAugmentation
+import NumberTheory.PiExponent.LocalAlgebra.KoszulBounded
 
 namespace OAI
 

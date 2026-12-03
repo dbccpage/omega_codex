@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionOperator
 
 /-! # Weighted Adjoint -/
 

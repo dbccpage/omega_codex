@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.TransverseNeutralPullback
-import algebraic_geometry.picard.poincare_bundle.MultiplicationFixedMap
-import algebraic_geometry.picard.poincare_bundle.pulled.KernelFrames
-import algebraic_geometry.picard.poincare_bundle.FiberwiseInterchange
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseNeutralPullback
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationFixedMap
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.KernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseInterchange
 
 /-! # Transverse Frames -/
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.SmoothRawTrace
-import probability.sle.loewner.ReverseHeightUpper
+import Probability.SLE.Loewner.SmoothRawTrace
+import Probability.SLE.Loewner.ReverseHeightUpper
 
 namespace OAI
 

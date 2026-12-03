@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.CharacterUniformEndpoint
-import number_theory.ostmann.characters.CharacterConstructedCounts
-import number_theory.ostmann.characters.CharacterConstructedRanges
-import number_theory.ostmann.characters.CharacterConstructedTargetCutoff
+import NumberTheory.Ostmann.Characters.CharacterUniformEndpoint
+import NumberTheory.Ostmann.Characters.CharacterConstructedCounts
+import NumberTheory.Ostmann.Characters.CharacterConstructedRanges
+import NumberTheory.Ostmann.Characters.CharacterConstructedTargetCutoff
 
 namespace OAI
 

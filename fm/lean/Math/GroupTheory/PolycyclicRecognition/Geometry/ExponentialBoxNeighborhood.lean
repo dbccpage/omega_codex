@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCompact
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCompact
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

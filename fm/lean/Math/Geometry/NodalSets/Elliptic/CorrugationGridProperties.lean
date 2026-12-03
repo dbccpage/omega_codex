@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.CorrugationGridFrames
-import geometry.nodal_sets.elliptic.CorrugationGridNonvanishing
+import Geometry.NodalSets.Charts.CorrugationGridFrames
+import Geometry.NodalSets.Elliptic.CorrugationGridNonvanishing
 
 namespace OAI
 

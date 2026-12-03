@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.BallPointBound
-import algebraic_geometry.divisor_class.chern.RegularizedPointWeight
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BallPointBound
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedPointWeight
 
 /-! # Weighted Ball Bound -/
 

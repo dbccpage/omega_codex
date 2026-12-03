@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.ParabolicInterpolation
-import analysis.ancient_flat.regularity.HolderProducts
-import analysis.ancient_flat.evolution.TraceFour
+import Analysis.AncientFlat.Regularity.ParabolicInterpolation
+import Analysis.AncientFlat.Regularity.HolderProducts
+import Analysis.AncientFlat.Evolution.TraceFour
 
 namespace OAI
 noncomputable section

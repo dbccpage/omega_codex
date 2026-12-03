@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.ParameterBounds
+import Combinatorics.ParityLifts.ParameterBounds
 
 namespace OAI
 

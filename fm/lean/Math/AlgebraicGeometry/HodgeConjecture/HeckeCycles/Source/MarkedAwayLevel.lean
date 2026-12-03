@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELLevel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledLocal
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PrincipalOpen
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledLocal
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PrincipalOpen
 
 /-! # Marked Away Level -/
 

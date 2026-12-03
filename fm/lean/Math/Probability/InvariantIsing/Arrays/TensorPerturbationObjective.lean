@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.FullPerturbationMinima
+import Probability.InvariantIsing.Arrays.FullPerturbationMinima
 
 namespace OAI
 

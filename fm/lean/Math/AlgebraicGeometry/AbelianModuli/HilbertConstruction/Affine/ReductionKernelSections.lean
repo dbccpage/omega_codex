@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ReductionLayer
-import algebraic_geometry.abelian_moduli.hilbert_construction.NilpotentModuleLayer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ReductionLayer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NilpotentModuleLayer
 
 /-! # Reduction Kernel Sections -/
 

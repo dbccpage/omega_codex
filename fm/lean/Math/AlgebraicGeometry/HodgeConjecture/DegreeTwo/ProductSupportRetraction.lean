@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCochainHomotopy
-import algebraic_geometry.cycle_class.geometric.NormalProductPair
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.NormalProductPair
 
 /-! # Product Support Retraction -/
 

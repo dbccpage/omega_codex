@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkResidentInterval
-import computability.vpvnp.CompressorRecordsShrinkBuild
+import Computability.VPVNP.CompressorShrinkResidentInterval
+import Computability.VPVNP.CompressorRecordsShrinkBuild
 
 /-! # Reading the old shrinking tables after later writes
 

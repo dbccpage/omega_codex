@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.SphericalFoldedMatrix
-import topology.artin_groups.harmonic.IntegralRowReflect
+import Topology.ArtinGroups.Harmonic.SphericalFoldedMatrix
+import Topology.ArtinGroups.Harmonic.IntegralRowReflect
 
 namespace OAI
 

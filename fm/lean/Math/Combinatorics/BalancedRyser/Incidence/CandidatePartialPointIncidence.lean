@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.incidence.PartialIncidence
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Incidence.PartialIncidence
 
 namespace OAI
 

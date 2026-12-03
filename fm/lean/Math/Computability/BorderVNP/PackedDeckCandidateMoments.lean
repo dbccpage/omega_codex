@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckCandidateWord
-import computability.border_vnp.PackedDeckCandidateMath
+import Computability.BorderVNP.PackedDeckCandidateWord
+import Computability.BorderVNP.PackedDeckCandidateMath
 import Mathlib.Data.Fin.VecNotation
 
 /-! # Shared moment computations for the initial finite list of candidates -/

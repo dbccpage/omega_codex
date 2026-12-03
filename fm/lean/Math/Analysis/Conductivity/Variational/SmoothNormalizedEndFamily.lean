@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CompactParametricBounds
-import analysis.conductivity.fourier.CompactifiedFourierTail
+import Analysis.Conductivity.Variational.CompactParametricBounds
+import Analysis.Conductivity.Fourier.CompactifiedFourierTail
 
 namespace OAI
 

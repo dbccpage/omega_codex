@@ -1,6 +1,6 @@
-import analysis.laughlin.asymptotics.UpperSpinCurve
-import analysis.laughlin.polynomial.PolynomialMatrixODE
-import analysis.laughlin.spin.TotalSl2Matrix
+import Analysis.Laughlin.Asymptotics.UpperSpinCurve
+import Analysis.Laughlin.Polynomial.PolynomialMatrixODE
+import Analysis.Laughlin.Spin.TotalSl2Matrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleTraceRefinement
-import number_theory.padic_hodge.integral_comparison.module_cech.PositiveTransitivity
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleTraceRefinement
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PositiveTransitivity
 
 /-! # Module Trace Cover Naturality -/
 

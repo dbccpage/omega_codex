@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.TimeRescaling
-import analysis.ancient_flat.evolution.DilationDerivatives
+import Analysis.AncientFlat.Evolution.TimeRescaling
+import Analysis.AncientFlat.Evolution.DilationDerivatives
 
 namespace OAI
 noncomputable section

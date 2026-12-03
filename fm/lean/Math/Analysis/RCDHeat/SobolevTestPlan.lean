@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.CompressionIntegral
-import analysis.rcd_heat.TestPlanContinuous
+import Analysis.RCDHeat.CompressionIntegral
+import Analysis.RCDHeat.TestPlanContinuous
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.SectionGluing
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SectionGluing
 import Mathlib.Algebra.Category.ModuleCat.Limits
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 

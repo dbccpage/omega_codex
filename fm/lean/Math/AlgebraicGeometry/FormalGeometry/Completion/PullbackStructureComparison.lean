@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.PullbackSectionComposition
-import algebraic_geometry.quotients.finite_descent.PullbackSectionCongr
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackSectionComposition
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionCongr
 
 /-! # Pullback Structure Comparison -/
 

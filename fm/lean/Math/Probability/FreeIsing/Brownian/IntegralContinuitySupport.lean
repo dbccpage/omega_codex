@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.IntegralProcess
+import Probability.FreeIsing.Brownian.IntegralProcess
 
 namespace OAI
 

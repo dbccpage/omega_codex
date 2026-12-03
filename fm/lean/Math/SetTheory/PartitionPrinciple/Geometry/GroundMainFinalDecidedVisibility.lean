@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalRowSupport
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalRowSupport
 
 namespace OAI
 

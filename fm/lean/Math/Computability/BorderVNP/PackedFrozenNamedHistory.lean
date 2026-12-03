@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNamedSteps
-import computability.border_vnp.PackedFrozenNamedRead
+import Computability.BorderVNP.PackedFrozenNamedSteps
+import Computability.BorderVNP.PackedFrozenNamedRead
 
 /-! # Transporting complete native reads onto the scheduled histogram pins -/
 

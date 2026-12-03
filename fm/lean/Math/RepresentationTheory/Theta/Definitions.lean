@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.WeightedTheta
-import algebraic_geometry.complex_multiplication.SymplecticThetaCompletion
+import AlgebraicGeometry.ComplexMultiplication.WeightedTheta
+import AlgebraicGeometry.ComplexMultiplication.SymplecticThetaCompletion
 
 /-! # Definitions -/
 

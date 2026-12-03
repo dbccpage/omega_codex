@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.frames.ExteriorComplex
+import GroupTheory.PeriodicGroups.Frames.ExteriorComplex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SmoothNaturalHomotopy
-import algebraic_topology.cohomology.singular.ManifoldSmoothSubdivision
+import AlgebraicGeometry.CycleClass.Geometric.SmoothNaturalHomotopy
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSubdivision
 
 /-! # Smooth Subdivision Homotopy -/
 

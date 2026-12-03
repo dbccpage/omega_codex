@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeHostScatterVisit
-import computability.border_vnp.CubeHostScatterSetup
-import computability.border_vnp.CubeHostScatterReadback
-import computability.border_vnp.TransmissionCost
-import computability.border_vnp.RoutingISADeterministic
+import Computability.BorderVNP.CubeHostScatterVisit
+import Computability.BorderVNP.CubeHostScatterSetup
+import Computability.BorderVNP.CubeHostScatterReadback
+import Computability.BorderVNP.TransmissionCost
+import Computability.BorderVNP.RoutingISADeterministic
 
 /-! # Running the physical host-cable scatter across the whole compressed directory
 

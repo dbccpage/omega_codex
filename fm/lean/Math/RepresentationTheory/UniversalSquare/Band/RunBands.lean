@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.PairRun
-import representation_theory.universal_square.balance.EmptyPacking
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.PairRun
+import RepresentationTheory.UniversalSquare.Balance.EmptyPacking
 
 namespace OAI
 

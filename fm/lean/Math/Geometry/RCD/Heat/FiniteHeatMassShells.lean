@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatMassTail
-import geometry.rcd.heat.ActualHeatMass
+import Geometry.RCD.Heat.HeatMassTail
+import Geometry.RCD.Heat.ActualHeatMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularPacketFubini
-import analysis.kadison_kastler.RegularConvolutionCoefficients
+import Analysis.KadisonKastler.RegularPacketFubini
+import Analysis.KadisonKastler.RegularConvolutionCoefficients
 
 namespace OAI
 

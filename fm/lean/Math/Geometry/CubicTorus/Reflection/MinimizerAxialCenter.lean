@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.NodalBalanceValue
+import Geometry.CubicTorus.Estimates.NodalBalanceValue
 
 namespace OAI
 

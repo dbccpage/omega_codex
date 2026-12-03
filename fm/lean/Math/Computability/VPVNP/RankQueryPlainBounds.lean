@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryPlainRoot
-import computability.vpvnp.RankQueryDescribeBounds
+import Computability.VPVNP.RankQueryPlainRoot
+import Computability.VPVNP.RankQueryDescribeBounds
 
 /-!
 # Local resource bounds of the ordinary determinant entry routine

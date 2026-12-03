@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverAdmission
-import hierarchy.GridReceiverNodeRegistration
+import Hierarchy.TraceReceiverAdmission
+import Hierarchy.GridReceiverNodeRegistration
 
 namespace OAI
 /-! # The native archive and its selected node registration on one receiver execution -/

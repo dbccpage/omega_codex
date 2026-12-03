@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPaidRows
-import three_flat.ram.PhysicalInputPhases
+import Hierarchy.DescentTerminalPaidRows
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Native cutoff words for the single paid pool of terminal bits -/

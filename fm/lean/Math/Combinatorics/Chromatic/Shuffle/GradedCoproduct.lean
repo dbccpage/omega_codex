@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.NormalizedTensorSymbol
-import combinatorics.chromatic.shuffle.PrimitiveSpace
+import Combinatorics.Chromatic.Shuffle.NormalizedTensorSymbol
+import Combinatorics.Chromatic.Shuffle.PrimitiveSpace
 
 namespace OAI
 

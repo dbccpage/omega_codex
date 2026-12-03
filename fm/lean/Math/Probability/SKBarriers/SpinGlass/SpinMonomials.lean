@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.GaugeSymmetry
-import probability.sk_barriers.hierarchy.HierarchyJointMoment
+import Probability.SKBarriers.SpinGlass.GaugeSymmetry
+import Probability.SKBarriers.Hierarchy.HierarchyJointMoment
 
 namespace OAI
 

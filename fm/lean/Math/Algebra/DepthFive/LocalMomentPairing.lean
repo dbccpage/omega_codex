@@ -1,5 +1,5 @@
-import algebra.depth_five.SecondMomentNormalization
-import algebra.depth_five.FactorialGeometricValue
+import Algebra.DepthFive.SecondMomentNormalization
+import Algebra.DepthFive.FactorialGeometricValue
 
 namespace OAI
 

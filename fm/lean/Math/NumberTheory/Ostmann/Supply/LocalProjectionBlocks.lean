@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ProjectionCrossBound
-import number_theory.ostmann.supply.UniformProjection
+import NumberTheory.Ostmann.Supply.ProjectionCrossBound
+import NumberTheory.Ostmann.Supply.UniformProjection
 
 namespace OAI
 

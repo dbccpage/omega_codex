@@ -1,4 +1,4 @@
-import information_theory.entanglement.FidelityTools
+import InformationTheory.Entanglement.FidelityTools
 
 namespace OAI
 

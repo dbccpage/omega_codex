@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
-import group_theory.polycyclic_recognition.analysis.CoordinateChartSampling
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateChartSampling
 
 namespace OAI
 

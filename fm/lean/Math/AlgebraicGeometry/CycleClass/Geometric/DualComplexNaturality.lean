@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.DualComplexUniversalCoefficient
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.DualComplexUniversalCoefficient
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Dual Complex Naturality -/
 

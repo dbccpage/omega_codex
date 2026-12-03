@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.DirectionPlacement
+import Combinatorics.Ryser.Construction.DirectionPlacement
 import Mathlib.Data.Fintype.Card
 
 namespace OAI

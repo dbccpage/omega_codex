@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothPolynomialFamilyImage
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothPolynomialFamilyImage
 import Mathlib.Topology.Instances.Matrix
 
 namespace OAI

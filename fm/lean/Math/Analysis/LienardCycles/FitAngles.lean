@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.HyperbolicCoordinate
+import Analysis.LienardCycles.HyperbolicCoordinate
 
 namespace OAI
 

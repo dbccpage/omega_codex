@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedPrefixPitch
+import Hierarchy.DescentNamedPrefixPitch
 
 namespace OAI
 /-! # A fixed public purchase for the seed, both ordinary banks, and every reset bank -/

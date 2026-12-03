@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.compactness.MarkedCurves
+import Geometry.BallPacking.Compactness.MarkedCurves
 
 namespace OAI
 

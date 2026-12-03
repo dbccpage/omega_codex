@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.FanNullSet
-import mathematical_physics.boltzmann.collision.AnalyticTools
-import mathematical_physics.boltzmann.collision.MityaginPublished
+import MathematicalPhysics.Boltzmann.Branching.FanNullSet
+import MathematicalPhysics.Boltzmann.Collision.AnalyticTools
+import MathematicalPhysics.Boltzmann.Collision.MityaginPublished
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas

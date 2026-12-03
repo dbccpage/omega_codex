@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.rough.packet.Transport
-import analysis.calculus.smooth_extension.periodic.Infinity
-import analysis.pde.concentration.packet.LocalRegularity
+import Analysis.Fourier.WavePackets.Rough.Packet.Transport
+import Analysis.Calculus.SmoothExtension.Periodic.Infinity
+import Analysis.PDE.Concentration.Packet.LocalRegularity
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

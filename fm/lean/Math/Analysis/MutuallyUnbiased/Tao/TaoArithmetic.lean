@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.cubic.CubicRoots
-import analysis.mutually_unbiased.certificate.IntegerMerge
+import Analysis.MutuallyUnbiased.Cubic.CubicRoots
+import Analysis.MutuallyUnbiased.Certificate.IntegerMerge
 
 namespace OAI
 

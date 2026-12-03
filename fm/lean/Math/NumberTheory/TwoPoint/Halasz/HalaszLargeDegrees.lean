@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszSelectedWeights
-import number_theory.two_point.halasz.HalaszDegreeSaving
+import NumberTheory.TwoPoint.Halasz.HalaszSelectedWeights
+import NumberTheory.TwoPoint.Halasz.HalaszDegreeSaving
 
 namespace OAI
 

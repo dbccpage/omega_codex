@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CutBounds
+import NumberTheory.JointDickman.Amplification.CutBounds
 import Mathlib.Algebra.Order.BigOperators.Expect
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalNormalityMass
-import number_theory.totient_asymptotic.LocalPrimeSupport
-import number_theory.totient_asymptotic.GeometricPrefixMass
+import NumberTheory.TotientAsymptotic.LocalNormalityMass
+import NumberTheory.TotientAsymptotic.LocalPrimeSupport
+import NumberTheory.TotientAsymptotic.GeometricPrefixMass
 
 namespace OAI
 

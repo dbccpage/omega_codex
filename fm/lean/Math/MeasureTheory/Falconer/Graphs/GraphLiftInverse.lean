@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphLiftJacobian
+import MeasureTheory.Falconer.Graphs.GraphLiftJacobian
 
 namespace OAI
 

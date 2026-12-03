@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.fermion.WickFinite
-import linear_algebra.spectral_books.fermion.WickNormalMatrix
-import linear_algebra.spectral_books.fermion.WickPoles
-import linear_algebra.spectral_books.fermion.WickPairing
+import LinearAlgebra.SpectralBooks.Fermion.WickFinite
+import LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
+import LinearAlgebra.SpectralBooks.Fermion.WickPoles
+import LinearAlgebra.SpectralBooks.Fermion.WickPairing
 
 /-! # Summation of the cleared matching coefficients -/
 

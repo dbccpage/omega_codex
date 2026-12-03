@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.coverage.UniformCoverage
+import Probability.SKBarriers.Coverage.UniformCoverage
 
 namespace OAI
 

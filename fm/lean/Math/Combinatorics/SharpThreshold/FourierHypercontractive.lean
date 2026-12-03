@@ -1,8 +1,8 @@
-import combinatorics.sharp_threshold.FourierOption
-import combinatorics.sharp_threshold.FourierOptionExpectation
-import combinatorics.sharp_threshold.FourierReindex
-import combinatorics.sharp_threshold.TwoPoint
-import combinatorics.sharp_threshold.HypercontractiveTensor
+import Combinatorics.SharpThreshold.FourierOption
+import Combinatorics.SharpThreshold.FourierOptionExpectation
+import Combinatorics.SharpThreshold.FourierReindex
+import Combinatorics.SharpThreshold.TwoPoint
+import Combinatorics.SharpThreshold.HypercontractiveTensor
 
 namespace OAI
 

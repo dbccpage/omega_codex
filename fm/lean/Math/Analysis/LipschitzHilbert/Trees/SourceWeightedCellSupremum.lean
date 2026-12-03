@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceBoxSupremumEnergy
-import analysis.lipschitz_hilbert.trees.SourcePlanarPolynomial
-import analysis.lipschitz_hilbert.trees.SourceCellPolynomial
+import Analysis.LipschitzHilbert.Trees.SourceBoxSupremumEnergy
+import Analysis.LipschitzHilbert.Trees.SourcePlanarPolynomial
+import Analysis.LipschitzHilbert.Trees.SourceCellPolynomial
 
 namespace OAI
 

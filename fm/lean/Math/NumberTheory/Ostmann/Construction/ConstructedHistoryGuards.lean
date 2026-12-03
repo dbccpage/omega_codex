@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IndexedHistoryReconstruction
-import number_theory.ostmann.construction.FullHistoryGuards
+import NumberTheory.Ostmann.Arithmetic.IndexedHistoryReconstruction
+import NumberTheory.Ostmann.Construction.FullHistoryGuards
 
 namespace OAI
 

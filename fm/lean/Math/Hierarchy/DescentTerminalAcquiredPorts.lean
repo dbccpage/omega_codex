@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPreflightPortFrames
+import Hierarchy.DescentTerminalPreflightPortFrames
 
 namespace OAI
 /-! # The terminal scatter controls from the two predecessor width writers -/

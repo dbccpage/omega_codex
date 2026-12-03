@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedCommonDegreeGenerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameCoordinatePolynomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedCommonDegreeGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameCoordinatePolynomials
 
 /-! # Common Degree Generators -/
 

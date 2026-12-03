@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.SigmaTransform
+import Analysis.AffineBernstein.SigmaTransform
 
 namespace OAI
 

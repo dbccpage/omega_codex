@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.CoordinateJacobian
-import number_theory.padic_hodge.integral_comparison.projective.ComplementSign
+import NumberTheory.PadicHodge.IntegralComparison.Projective.CoordinateJacobian
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ComplementSign
 
 /-! # Differential Transition -/
 

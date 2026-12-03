@@ -1,4 +1,4 @@
-import analysis.nodal_length.LocalLength
+import Analysis.NodalLength.LocalLength
 
 namespace OAI
 

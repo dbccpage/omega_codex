@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.CharacterBound
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
-import algebraic_geometry.complex_points.analytic.FiniteTypeAffineTopology
+import AlgebraicGeometry.CycleClass.Thom.Integral.CharacterBound
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeAffineTopology
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 
 /-! # Affine Compactness -/

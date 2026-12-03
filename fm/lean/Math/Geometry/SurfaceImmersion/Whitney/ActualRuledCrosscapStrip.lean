@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ActualRuledRectangle
-import geometry.surface_immersion.whitney.CrosscapArcGermRestriction
+import Geometry.SurfaceImmersion.Whitney.ActualRuledRectangle
+import Geometry.SurfaceImmersion.Whitney.CrosscapArcGermRestriction
 
 namespace OAI
 

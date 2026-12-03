@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.ComponentIndependence
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ComponentIndependence
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
 
 /-! # Center Overlap -/
 

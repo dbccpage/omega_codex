@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Machine
+import Computability.MultitapeWeakETH.Machine
 
 /-! # Freezing complete machine configurations at the physical deadline -/
 

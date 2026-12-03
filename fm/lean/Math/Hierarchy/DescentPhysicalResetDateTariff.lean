@@ -1,10 +1,10 @@
-import hierarchy.DescentPhysicalResetDate
-import hierarchy.DescentPhysicalTrunkCost
-import hierarchy.DescentContactOutputPrice
-import hierarchy.DescentPrivateMaskPeriodPrice
-import hierarchy.DescentResetReceivedTariff
-import hierarchy.DescentFundedCensusInvoice
-import hierarchy.DescentDatedNodeMetadataTariff
+import Hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentPhysicalTrunkCost
+import Hierarchy.DescentContactOutputPrice
+import Hierarchy.DescentPrivateMaskPeriodPrice
+import Hierarchy.DescentResetReceivedTariff
+import Hierarchy.DescentFundedCensusInvoice
+import Hierarchy.DescentDatedNodeMetadataTariff
 
 namespace OAI
 /-! The word-width invoice of the dated processor, including each installed instruction. -/

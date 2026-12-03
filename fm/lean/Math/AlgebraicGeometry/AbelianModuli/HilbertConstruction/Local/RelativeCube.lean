@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProductTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.CubeAxisClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FieldCube
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProductTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.CubeAxisClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FieldCube
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Relative Cube -/
 

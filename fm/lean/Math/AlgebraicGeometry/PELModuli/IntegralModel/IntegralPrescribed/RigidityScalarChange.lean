@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.RigidityBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.RigidityBaseChange
 
 /-! # Rigidity Scalar Change -/
 

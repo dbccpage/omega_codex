@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactWindow
-import hierarchy.ProbeStageEndpointInput
+import Hierarchy.ProbeStageCompactWindow
+import Hierarchy.ProbeStageEndpointInput
 
 namespace OAI
 /-! # Both endpoint scatters read the same frozen directory and update the same actual mask bank -/

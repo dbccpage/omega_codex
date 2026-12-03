@@ -1,7 +1,7 @@
 import Mathlib
-import computability.directed_feedback.games.CanonicalAddress
-import computability.directed_feedback.machines.MachineSingleOrbitCodec
-import computability.directed_feedback.machines.OutputSize
+import Computability.DirectedFeedback.Games.CanonicalAddress
+import Computability.DirectedFeedback.Machines.MachineSingleOrbitCodec
+import Computability.DirectedFeedback.Machines.OutputSize
 
 namespace OAI
 

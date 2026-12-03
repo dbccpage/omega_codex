@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.NormalHeadCount
-import number_theory.totient_asymptotic.MassUpper
-import number_theory.totient_asymptotic.PrefixSize
-import number_theory.totient_asymptotic.GoodTuples
+import NumberTheory.TotientAsymptotic.NormalHeadCount
+import NumberTheory.TotientAsymptotic.MassUpper
+import NumberTheory.TotientAsymptotic.PrefixSize
+import NumberTheory.TotientAsymptotic.GoodTuples
 
 namespace OAI
 

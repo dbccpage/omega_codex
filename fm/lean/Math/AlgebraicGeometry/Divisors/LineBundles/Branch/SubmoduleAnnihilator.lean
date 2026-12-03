@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.MinimalBranchRadical
+import AlgebraicGeometry.Divisors.LineBundles.MinimalBranchRadical
 
 /-! # Submodule Annihilator -/
 

@@ -1,4 +1,4 @@
-import analysis.cotype.Damping
+import Analysis.Cotype.Damping
 
 namespace OAI
 

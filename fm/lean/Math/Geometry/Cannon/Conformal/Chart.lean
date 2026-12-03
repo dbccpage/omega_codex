@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.SphereTile
-import geometry.cannon.conformal.Round
+import Geometry.Cannon.Conformal.SphereTile
+import Geometry.Cannon.Conformal.Round
 
 namespace OAI
 

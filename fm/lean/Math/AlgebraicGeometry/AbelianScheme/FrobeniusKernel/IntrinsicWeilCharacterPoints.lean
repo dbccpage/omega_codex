@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SheafPairingCharacterPoints
-import algebraic_geometry.abelian_scheme.cartier_duality.WeilPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SheafPairingCharacterPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.WeilPairing
 
 /-! # Intrinsic Weil Character Points -/
 

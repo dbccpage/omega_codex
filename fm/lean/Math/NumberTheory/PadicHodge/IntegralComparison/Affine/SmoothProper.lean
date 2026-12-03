@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.SmoothProperVanishing
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.Affine.SmoothProperVanishing
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DegreeZero
 
 /-! # Smooth Proper -/
 

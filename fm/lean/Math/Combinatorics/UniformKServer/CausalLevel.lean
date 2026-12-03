@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelMap
-import combinatorics.uniform_k_server.CausalTier
-import combinatorics.uniform_k_server.CausalHeavy
+import Combinatorics.UniformKServer.LevelMap
+import Combinatorics.UniformKServer.CausalTier
+import Combinatorics.UniformKServer.CausalHeavy
 
 namespace OAI
 

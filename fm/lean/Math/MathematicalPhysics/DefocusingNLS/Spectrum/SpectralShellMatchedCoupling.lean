@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCouplingEstimate
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationPotential
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCouplingEstimate
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationPotential
 
 namespace OAI
 

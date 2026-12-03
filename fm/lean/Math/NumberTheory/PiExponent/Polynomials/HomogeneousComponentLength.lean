@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.LocalizedFiltrationLength
-import number_theory.pi_exponent.polynomials.HomogeneousPrimeFiltration
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedFiltrationLength
+import NumberTheory.PiExponent.Polynomials.HomogeneousPrimeFiltration
 
 namespace OAI
 

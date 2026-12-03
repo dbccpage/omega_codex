@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingPairSampling
-import number_theory.two_point.bounds.PaddingPrimeOscillation
+import NumberTheory.TwoPoint.Bounds.PaddingPairSampling
+import NumberTheory.TwoPoint.Bounds.PaddingPrimeOscillation
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

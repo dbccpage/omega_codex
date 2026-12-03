@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteSpinTest
-import probability.invariant_ising.magnetic.RestrictedDepthTestEvaluation
+import Probability.InvariantIsing.Cavity.CavityFiniteSpinTest
+import Probability.InvariantIsing.Magnetic.RestrictedDepthTestEvaluation
 
 namespace OAI
 

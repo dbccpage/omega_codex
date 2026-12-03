@@ -1,4 +1,4 @@
-import computability.border_vnp.PrivatePlacementPass
+import Computability.BorderVNP.PrivatePlacementPass
 
 /-! # Running counts and output slots in the private placement pass -/
 

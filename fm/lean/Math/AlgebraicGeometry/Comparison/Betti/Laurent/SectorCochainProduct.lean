@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.HomogeneousSectorSingle
-import algebraic_geometry.comparison.betti.SupportedCochains
+import AlgebraicGeometry.Comparison.Betti.HomogeneousSectorSingle
+import AlgebraicGeometry.Comparison.Betti.SupportedCochains
 
 /-! # Sector Cochain Product -/
 

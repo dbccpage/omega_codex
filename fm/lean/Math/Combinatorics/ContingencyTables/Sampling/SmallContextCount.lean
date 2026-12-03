@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallContextFibres
+import Combinatorics.ContingencyTables.Sampling.SmallContextFibres
 
 namespace OAI
 

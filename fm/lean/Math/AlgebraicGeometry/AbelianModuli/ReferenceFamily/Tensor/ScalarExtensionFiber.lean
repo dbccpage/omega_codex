@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.PushoutQuotientReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PushoutQuotientReduction
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Scalar Extension Fiber -/

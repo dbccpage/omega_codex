@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedFlattenedPointers
-import hierarchy.DescentReachedPublicPointer
-import hierarchy.DescentSeedFirstCable
-import hierarchy.DescentOriginalRetainedSeed
-import hierarchy.DescentSeedOperandStamp
+import Hierarchy.DescentSeedFlattenedPointers
+import Hierarchy.DescentReachedPublicPointer
+import Hierarchy.DescentSeedFirstCable
+import Hierarchy.DescentOriginalRetainedSeed
+import Hierarchy.DescentSeedOperandStamp
 
 namespace OAI
 /-! # Initial operand pointers at the original unrenamed seed graph -/

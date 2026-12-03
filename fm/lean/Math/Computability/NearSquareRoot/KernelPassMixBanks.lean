@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelPassMixBankLayout
-import computability.near_square_root.ShortWordCall
-import computability.near_square_root.BoundedProgram
-import computability.integer_multiplication.code.Dup
+import Computability.NearSquareRoot.KernelPassMixBankLayout
+import Computability.NearSquareRoot.ShortWordCall
+import Computability.NearSquareRoot.BoundedProgram
+import Computability.IntegerMultiplication.Code.Dup
 
 /-! # Physical lifting of fixed record maps to full row banks
 

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentLoop
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentLoop
 
 /-! The actual specialized callback dispatches one stored original factor ID.
 The general dispatch theorem fixes its physical payload, flags and exact frame;

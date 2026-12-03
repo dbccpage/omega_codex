@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialGradientBridge
-import geometry.taming_compatibility.functional.RadialParameterJets
+import Geometry.TamingCompatibility.DifferentialForms.RadialGradientBridge
+import Geometry.TamingCompatibility.Functional.RadialParameterJets
 
 namespace OAI
 

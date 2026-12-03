@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.HomotopyImage
-import number_theory.padic_hodge.geometric_comparison.cech.TotalHomotopyOne
-import number_theory.padic_hodge.geometric_comparison.cech.TotalMapFunctor
+import NumberTheory.PadicHodge.GeometricComparison.HomotopyImage
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalHomotopyOne
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalMapFunctor
 
 /-! # Homotopy Image Zero -/
 

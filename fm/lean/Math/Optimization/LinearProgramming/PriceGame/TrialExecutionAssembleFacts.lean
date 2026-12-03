@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialExecutionAssemble
-import optimization.linear_programming.price_game.TrialExecutionStep
-import optimization.linear_programming.price_game.MomentScoreBound
+import Optimization.LinearProgramming.PriceGame.TrialExecutionAssemble
+import Optimization.LinearProgramming.PriceGame.TrialExecutionStep
+import Optimization.LinearProgramming.PriceGame.MomentScoreBound
 
 /-! Section 6 reads the actual maximizing allocation, its baseline and its feedback
 from the receipts produced by the two groups of scheduled calls. -/

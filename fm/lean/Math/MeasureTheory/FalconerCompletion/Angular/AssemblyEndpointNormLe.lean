@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.estimates.AssemblyEndpointSmooth
-import measure_theory.falconer_completion.recursion.RecursiveUnit
-import measure_theory.falconer_completion.recursion.TensorCapCompact
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Estimates.AssemblyEndpointSmooth
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveUnit
+import MeasureTheory.FalconerCompletion.Recursion.TensorCapCompact
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FinitePivotSchedule
+import NumberTheory.Ostmann.Construction.FinitePivotSchedule
 
 namespace OAI
 

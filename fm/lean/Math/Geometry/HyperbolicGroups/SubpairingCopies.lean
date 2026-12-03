@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureContact
-import geometry.hyperbolic_groups.SubpairingTree
+import Geometry.HyperbolicGroups.PictureContact
+import Geometry.HyperbolicGroups.SubpairingTree
 
 namespace OAI
 

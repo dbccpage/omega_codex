@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundSingleAttachment
+import SetTheory.PartitionPrinciple.Geometry.GroundSingleAttachment
 
 namespace OAI
 

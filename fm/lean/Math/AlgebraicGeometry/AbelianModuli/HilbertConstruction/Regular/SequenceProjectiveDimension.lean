@@ -5,12 +5,12 @@ Authors: Nailin Guan
 This file has been modified.
 -/
 import Mathlib.Algebra.Category.Grp.Zero
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ModuleExt
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.ProjectiveDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ModuleExt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.ProjectiveDimension
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 import Mathlib.RingTheory.LocalRing.Module
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.RegularCategory
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.RegularCategory
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceBasic
 
 /-! # Sequence Projective Dimension -/
 

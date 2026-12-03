@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalIssuedCountChannel
-import hierarchy.DescentTerminalPrivateSourceChannels
-import hierarchy.DescentTerminalIssuedWidths
+import Hierarchy.DescentTerminalIssuedCountChannel
+import Hierarchy.DescentTerminalPrivateSourceChannels
+import Hierarchy.DescentTerminalIssuedWidths
 
 namespace OAI
 /-! # Issuing private counts and widths into the same reached memory -/

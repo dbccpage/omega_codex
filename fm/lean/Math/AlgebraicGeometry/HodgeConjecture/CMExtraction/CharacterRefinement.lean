@@ -1,5 +1,5 @@
-import linear_algebra.endomorphisms.Commuting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.HeckeCharacters
+import LinearAlgebra.Endomorphisms.Commuting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.HeckeCharacters
 
 /-! # Character Refinement -/
 

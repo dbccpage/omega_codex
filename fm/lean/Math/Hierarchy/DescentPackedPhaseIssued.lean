@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedStageRun
-import hierarchy.DescentPackedPhaseResident
+import Hierarchy.DescentPackedStageRun
+import Hierarchy.DescentPackedPhaseResident
 
 namespace OAI
 /-! # A measured stage entered from the public chronology and true predecessor records -/

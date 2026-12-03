@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.ScalarSmoothing
+import Combinatorics.MatchingPSD.ScalarSmoothing
 
 namespace OAI
 

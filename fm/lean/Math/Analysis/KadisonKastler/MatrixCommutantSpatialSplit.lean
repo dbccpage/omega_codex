@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.AbelianDerivationAveraging
-import analysis.kadison_kastler.MatrixAveraging
+import Analysis.KadisonKastler.AbelianDerivationAveraging
+import Analysis.KadisonKastler.MatrixAveraging
 
 namespace OAI
 

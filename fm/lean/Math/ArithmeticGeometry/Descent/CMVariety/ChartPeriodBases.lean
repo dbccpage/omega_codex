@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
-import arithmetic_geometry.descent.cm_variety.PeriodBases
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
+import ArithmeticGeometry.Descent.CMVariety.PeriodBases
 
 /-! # Chart Period Bases -/
 

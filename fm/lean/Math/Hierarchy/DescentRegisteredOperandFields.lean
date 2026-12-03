@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandStateBanks
-import hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentOperandStateBanks
+import Hierarchy.DescentPackedNodeDigit
 
 namespace OAI
 /-! # The stored header indices and outgoing role word of an ordinary operand -/

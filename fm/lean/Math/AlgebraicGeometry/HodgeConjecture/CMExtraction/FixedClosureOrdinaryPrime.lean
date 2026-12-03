@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.FixedClosurePointPrime
-import algebraic_geometry.pel_moduli.cm_points.ReductionOrdinary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FixedClosurePointPrime
+import AlgebraicGeometry.PELModuli.CMPoints.ReductionOrdinary
 
 /-! # Fixed Closure Ordinary Prime -/
 

@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.moments.SecondRadicalBlock
-import number_theory.dirichlet_l.moments.SourceAbsoluteEnvelope
-import number_theory.dirichlet_l.moments.WholeDivisorShell
-import number_theory.dirichlet_l.moments.SecondMaskedWindow
-import number_theory.dirichlet_l.moments.SecondRadicalColumns
-import number_theory.dirichlet_l.moments.SecondWindowBudget
+import NumberTheory.DirichletL.Moments.SecondRadicalBlock
+import NumberTheory.DirichletL.Moments.SourceAbsoluteEnvelope
+import NumberTheory.DirichletL.Moments.WholeDivisorShell
+import NumberTheory.DirichletL.Moments.SecondMaskedWindow
+import NumberTheory.DirichletL.Moments.SecondRadicalColumns
+import NumberTheory.DirichletL.Moments.SecondWindowBudget
 
 namespace OAI
 

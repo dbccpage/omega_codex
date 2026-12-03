@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.LiteralNormalizer
-import probability.sk_value.control.Regularity
-import probability.sk_value.ground_state.RoundingSpin
+import Probability.SKValue.Equations.LiteralNormalizer
+import Probability.SKValue.Control.Regularity
+import Probability.SKValue.GroundState.RoundingSpin
 
 namespace OAI
 

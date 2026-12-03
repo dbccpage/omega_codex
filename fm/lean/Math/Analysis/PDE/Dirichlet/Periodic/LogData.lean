@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.Data
-import analysis.pde.dirichlet.LogData
+import Analysis.PDE.Dirichlet.Periodic.Data
+import Analysis.PDE.Dirichlet.LogData
 
 open Set Module
 noncomputable section

@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.Amplifier
-import number_theory.ostmann.quadratic_center.WeightedPoisson
-import number_theory.ostmann.SchwartzCutoff
+import NumberTheory.Ostmann.QuadraticCenter.Amplifier
+import NumberTheory.Ostmann.QuadraticCenter.WeightedPoisson
+import NumberTheory.Ostmann.SchwartzCutoff
 
 namespace OAI
 

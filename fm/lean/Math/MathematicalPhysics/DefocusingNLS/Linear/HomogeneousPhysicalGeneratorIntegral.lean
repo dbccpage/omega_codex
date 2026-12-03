@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalKernelDerivative
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeakGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalKernelDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeakGenerator
 
 namespace OAI
 

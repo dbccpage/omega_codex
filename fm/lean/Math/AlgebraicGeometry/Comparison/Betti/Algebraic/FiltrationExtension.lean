@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.NonnegativeExtensionNaturality
-import algebraic_geometry.comparison.betti.analytic.De
-import number_theory.padic_hodge.geometric_comparison.FilteredComplexAdapter
+import AlgebraicGeometry.Comparison.Betti.NonnegativeExtensionNaturality
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
+import NumberTheory.PadicHodge.GeometricComparison.FilteredComplexAdapter
 
 /-! # Filtration Extension -/
 

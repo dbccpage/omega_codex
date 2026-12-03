@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceLocal
+import Computability.BorderVNP.FiniteDiagonalUnitTraceLocal
 
 /-! # Accepted unit traces from the assembled physical input
 

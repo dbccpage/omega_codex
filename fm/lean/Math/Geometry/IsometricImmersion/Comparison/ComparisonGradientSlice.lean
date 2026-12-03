@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.estimates.MovingSourceBounds
-import geometry.isometric_immersion.energy.MovingEnergyGradient
+import Geometry.IsometricImmersion.Estimates.MovingSourceBounds
+import Geometry.IsometricImmersion.Energy.MovingEnergyGradient
 
 namespace OAI
 

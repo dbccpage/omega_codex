@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanStationaryTemplatePaths
-import group_theory.polycyclic_recognition.geometry.CartanCoordinatePacking
-import group_theory.polycyclic_recognition.analysis.CoordinateStationaryPaths
-import group_theory.polycyclic_recognition.analysis.NormalizedEndpointMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.CartanStationaryTemplatePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoordinatePacking
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateStationaryPaths
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedEndpointMeasure
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

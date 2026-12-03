@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderLayout
-import optimization.linear_programming.geometry.BorderStream
-import optimization.linear_programming.geometry.UniformGramLayout
+import Optimization.LinearProgramming.Geometry.BorderLayout
+import Optimization.LinearProgramming.Geometry.BorderStream
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
 
 /-! Initialization of the shared row-selector list and the two address-table cursors. -/
 namespace OAI

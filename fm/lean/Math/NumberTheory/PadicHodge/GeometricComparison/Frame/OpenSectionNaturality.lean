@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.ExtSectionNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded.GlobalSectionRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Frame.ExtSectionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.GlobalSectionRestriction
 
 /-! # Open Section Naturality -/
 

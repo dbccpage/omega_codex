@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.InsertedWord
-import geometry.harmonic_growth.Profiles
+import Geometry.HarmonicGrowth.InsertedWord
+import Geometry.HarmonicGrowth.Profiles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.TagSmallPrimeData
+import NumberTheory.Jacobsthal.Primes.TagSmallPrimeData
 
 namespace OAI
 

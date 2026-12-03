@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.OpenCone
-import algebraic_geometry.divisors.line_bundles.graph_normal.InverseChow
-import algebraic_geometry.divisors.line_bundles.open.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenCone
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.InverseChow
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowPointClass
 
 /-! # Open Normal Preimage -/
 

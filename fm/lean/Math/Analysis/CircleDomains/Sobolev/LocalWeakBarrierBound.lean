@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WeakBarrierMeasurability
+import Analysis.CircleDomains.Sobolev.WeakBarrierMeasurability
 
 namespace OAI
 

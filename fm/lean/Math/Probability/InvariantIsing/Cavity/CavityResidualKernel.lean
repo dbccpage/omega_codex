@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityResidualFinite
-import probability.invariant_ising.cavity.CavityQuadraticReplica
+import Probability.InvariantIsing.Cavity.CavityResidualFinite
+import Probability.InvariantIsing.Cavity.CavityQuadraticReplica
 
 namespace OAI
 

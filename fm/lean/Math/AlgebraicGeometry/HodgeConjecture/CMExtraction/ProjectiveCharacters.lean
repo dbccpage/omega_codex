@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.DegreeZero
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectiveInvariants
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DegreeZero
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectiveInvariants
 
 /-! # Projective Characters -/
 

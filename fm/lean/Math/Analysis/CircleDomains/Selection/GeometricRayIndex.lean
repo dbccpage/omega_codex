@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FarRaySides
+import Analysis.CircleDomains.Selection.FarRaySides
 import Mathlib.Data.Int.ConditionallyCompleteOrder
 
 namespace OAI

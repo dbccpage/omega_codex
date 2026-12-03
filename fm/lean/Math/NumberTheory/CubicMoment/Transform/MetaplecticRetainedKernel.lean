@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticRetainedMean
-import number_theory.cubic_moment.transform.MetaplecticCriticalKernel
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedMean
+import NumberTheory.CubicMoment.Transform.MetaplecticCriticalKernel
 
 namespace OAI
 

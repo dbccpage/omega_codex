@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedOrdinaryDateBill
-import hierarchy.DescentDatedOrdinaryProgram
+import Hierarchy.DescentPackedOrdinaryDateBill
+import Hierarchy.DescentDatedOrdinaryProgram
 
 namespace OAI
 /-! # Clock of the date-only matching program on its genuine incoming world -/

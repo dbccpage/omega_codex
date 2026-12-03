@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
-import algebraic_geometry.foundations.scheme.DehomogenizationC
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
+import AlgebraicGeometry.Foundations.Scheme.DehomogenizationC
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Charts -/

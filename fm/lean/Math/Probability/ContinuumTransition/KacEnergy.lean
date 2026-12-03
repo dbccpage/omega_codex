@@ -1,4 +1,4 @@
-import probability.continuum_transition.LowerRows
+import Probability.ContinuumTransition.LowerRows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarRestrictedGibbs
-import probability.invariant_ising.cavity.CavityFiniteRestrictedComparison
-import probability.invariant_ising.cavity.CavityProductDisorder
+import Probability.InvariantIsing.Cavity.CavityHaarRestrictedGibbs
+import Probability.InvariantIsing.Cavity.CavityFiniteRestrictedComparison
+import Probability.InvariantIsing.Cavity.CavityProductDisorder
 
 namespace OAI
 

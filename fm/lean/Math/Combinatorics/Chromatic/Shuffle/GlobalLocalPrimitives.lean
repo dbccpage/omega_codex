@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.PrimitiveOperators
-import combinatorics.chromatic.shuffle.OriginalDegree
-import combinatorics.chromatic.shuffle.GlobalTensorDetection
-import combinatorics.chromatic.walls.UnitalGradeComparison
+import Combinatorics.Chromatic.Shuffle.PrimitiveOperators
+import Combinatorics.Chromatic.Shuffle.OriginalDegree
+import Combinatorics.Chromatic.Shuffle.GlobalTensorDetection
+import Combinatorics.Chromatic.Walls.UnitalGradeComparison
 
 namespace OAI
 

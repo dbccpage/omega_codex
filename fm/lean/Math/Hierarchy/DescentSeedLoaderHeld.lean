@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSeedRoster
-import hierarchy.DescentSeedInitialHeldImage
-import hierarchy.DescentSeedVenueTokenPhase
-import hierarchy.DescentSeedCompleteHostNumber
+import Hierarchy.DescentDatedSeedRoster
+import Hierarchy.DescentSeedInitialHeldImage
+import Hierarchy.DescentSeedVenueTokenPhase
+import Hierarchy.DescentSeedCompleteHostNumber
 
 namespace OAI
 /-! # The count and ordered venue of the actual initial loader image -/

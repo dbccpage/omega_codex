@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CutLevelConditionalMean
-import probability.free_ising.estimates.BoundedAverageConcentration
+import Probability.FreeIsing.Conditioning.CutLevelConditionalMean
+import Probability.FreeIsing.Estimates.BoundedAverageConcentration
 
 namespace OAI
 

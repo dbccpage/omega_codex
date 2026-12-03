@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.FiniteArcs
-import combinatorics.polynomial_vacuum.cylinder.StripArcs
+import Combinatorics.PolynomialVacuum.Cylinder.FiniteArcs
+import Combinatorics.PolynomialVacuum.Cylinder.StripArcs
 
 namespace OAI
 

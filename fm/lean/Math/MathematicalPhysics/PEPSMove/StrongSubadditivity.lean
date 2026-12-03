@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.PartialTrace
+import MathematicalPhysics.PEPSMove.PartialTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicPeriodGraph
-import algebraic_geometry.hodge_conjecture.theta_cycle.IndexedCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicPeriodGraph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IndexedCovariance
 
 /-! # Source Intrinsic Frame Determinant -/
 

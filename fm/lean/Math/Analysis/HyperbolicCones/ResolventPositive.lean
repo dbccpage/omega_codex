@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.ResolventFormula
-import analysis.hyperbolic_cones.RankQuadratics
+import Analysis.HyperbolicCones.ResolventFormula
+import Analysis.HyperbolicCones.RankQuadratics
 
 namespace OAI
 

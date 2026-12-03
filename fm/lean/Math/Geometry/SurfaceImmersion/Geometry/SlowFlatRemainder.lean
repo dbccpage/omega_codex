@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.AxisFlatBounds
-import geometry.surface_immersion.whitney.SlowCollarCutoff
+import Geometry.SurfaceImmersion.Geometry.AxisFlatBounds
+import Geometry.SurfaceImmersion.Whitney.SlowCollarCutoff
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.ModelGlobalFunctions
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.FiniteCechModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LocalPointedCechCover
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ResidueCechConstants
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.ModelGlobalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.FiniteCechModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LocalPointedCechCover
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ResidueCechConstants
 
 /-! # Local Global Functions -/
 

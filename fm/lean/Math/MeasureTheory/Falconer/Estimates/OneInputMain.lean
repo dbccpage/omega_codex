@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.TwoInputsMain
-import measure_theory.falconer.radial.RadialDischarge
+import MeasureTheory.Falconer.Estimates.TwoInputsMain
+import MeasureTheory.Falconer.Radial.RadialDischarge
 
 namespace OAI
 

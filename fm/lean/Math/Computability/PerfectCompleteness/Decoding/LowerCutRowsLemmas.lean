@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.LowerCutScalar
-import computability.perfect_completeness.foundations.WholeArrayInteriorExteriorLemmas
-import computability.perfect_completeness.foundations.WholeCutGrouping
+import Computability.PerfectCompleteness.Decoding.LowerCutScalar
+import Computability.PerfectCompleteness.Foundations.WholeArrayInteriorExteriorLemmas
+import Computability.PerfectCompleteness.Foundations.WholeCutGrouping
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteQuadraticLift
-import representation_theory.hecke.radial_dilation.FiniteFourierVacuum
+import RepresentationTheory.Hecke.RadialDilation.FiniteQuadraticLift
+import RepresentationTheory.Hecke.RadialDilation.FiniteFourierVacuum
 
 /-! # Finite Integral Quadratic -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedRetainedReportUse
-import computability.border_vnp.CubePhysicalGridReportSlots
-import computability.border_vnp.DiagonalTallyReportChoices
-import computability.border_vnp.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.PackedRetainedReportUse
+import Computability.BorderVNP.CubePhysicalGridReportSlots
+import Computability.BorderVNP.DiagonalTallyReportChoices
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
 
 /-! # Original power positions on an unverified local report tape -/
 

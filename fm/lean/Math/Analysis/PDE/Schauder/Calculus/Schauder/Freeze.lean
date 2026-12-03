@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Affine
-import analysis.pde.schauder.calculus.schauder.LocalBootstrap
+import Analysis.PDE.Schauder.Calculus.Schauder.Affine
+import Analysis.PDE.Schauder.Calculus.Schauder.LocalBootstrap
 
 /-! Small supported coefficient fields obtained by actual freezing and dilation. -/
 

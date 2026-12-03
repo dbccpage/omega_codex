@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorBlockMetadataShrinkReadback
-import computability.vpvnp.CompressorRefreshPlacementPacket
-import computability.vpvnp.PairNodeChildStage
-import computability.vpvnp.PairTraversalControllerInputs
+import Computability.VPVNP.CompressorBlockMetadataShrinkReadback
+import Computability.VPVNP.CompressorRefreshPlacementPacket
+import Computability.VPVNP.PairNodeChildStage
+import Computability.VPVNP.PairTraversalControllerInputs
 
 /-!
 # The child decoder's directory in the published DFS level

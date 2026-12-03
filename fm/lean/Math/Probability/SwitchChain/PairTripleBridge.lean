@@ -1,5 +1,5 @@
-import probability.switch_chain.TripleProjectionBridge
-import probability.switch_chain.OrthogonalPairResampling
+import Probability.SwitchChain.TripleProjectionBridge
+import Probability.SwitchChain.OrthogonalPairResampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.GroupedRewrite
+import ThreeFlat.Diagonal.GroupedRewrite
 
 namespace OAI
 /-! # A compressor history step with a common, term-dependent placement

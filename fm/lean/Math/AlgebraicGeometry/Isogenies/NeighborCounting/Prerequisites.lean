@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDuality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDuality
 
 /-! # Prerequisites -/
 

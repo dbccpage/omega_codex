@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ChartFlatBaseChange
-import algebraic_geometry.resolution.blowups.blowup.BaseOpen
-import algebraic_geometry.resolution.blowups.blowup.Cover
+import AlgebraicGeometry.Resolution.Blowups.ChartFlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Blowup.BaseOpen
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Cover
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Flat Base Change -/

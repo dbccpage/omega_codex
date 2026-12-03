@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularStrongContinuity
+import Analysis.KadisonKastler.ModularStrongContinuity
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unique
 
 namespace OAI

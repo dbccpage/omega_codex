@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideObservationCore
-import hierarchy.ProtocolRAMMachine
-import hierarchy.ProtocolRAMControl
-import hierarchy.ProtocolRAMVerdicts
+import Hierarchy.TaggedWideObservationCore
+import Hierarchy.ProtocolRAMMachine
+import Hierarchy.ProtocolRAMControl
+import Hierarchy.ProtocolRAMVerdicts
 
 namespace OAI
 /-! # Summing the native history, all observed words and the tagged control sockets -/

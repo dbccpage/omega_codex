@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.PrimeHashCollision
+import Combinatorics.LowSpaceSubsetSum.Counting.PrimeHashCollision
 
 namespace OAI
 

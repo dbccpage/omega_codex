@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.EntropyScalars
+import InformationTheory.BooleanNoise.EntropyScalars
 import Mathlib.Analysis.PSeries
 
 namespace OAI

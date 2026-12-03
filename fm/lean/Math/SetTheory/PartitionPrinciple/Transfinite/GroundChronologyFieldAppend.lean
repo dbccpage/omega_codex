@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundFixedTopOrders
-import set_theory.partition_principle.transfinite.GroundCompressionBirthData
-import set_theory.partition_principle.transfinite.GroundSerializedChronologyTimeEquality
+import SetTheory.PartitionPrinciple.Geometry.GroundFixedTopOrders
+import SetTheory.PartitionPrinciple.Transfinite.GroundCompressionBirthData
+import SetTheory.PartitionPrinciple.Transfinite.GroundSerializedChronologyTimeEquality
 
 namespace OAI
 

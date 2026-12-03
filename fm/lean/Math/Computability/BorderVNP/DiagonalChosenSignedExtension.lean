@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedStartupExtension
-import computability.border_vnp.CubeISALocalRowPinnedBoot
-import computability.border_vnp.TransmissionChosenArena
+import Computability.BorderVNP.RoutingISASignedStartupExtension
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.TransmissionChosenArena
 
 /-! # Actual boot operands shared by the cube and signed residue reader -/
 

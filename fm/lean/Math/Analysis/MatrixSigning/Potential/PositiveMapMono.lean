@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.Lagrangian
-import analysis.matrix_signing.matrices.RealTraceSum
-import analysis.matrix_signing.potential.SchurBlock
-import analysis.matrix_signing.matrices.OperatorNorm
+import Analysis.MatrixSigning.Potential.Lagrangian
+import Analysis.MatrixSigning.Matrices.RealTraceSum
+import Analysis.MatrixSigning.Potential.SchurBlock
+import Analysis.MatrixSigning.Matrices.OperatorNorm
 
 namespace OAI
 

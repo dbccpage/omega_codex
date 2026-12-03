@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.adaptive.ModifiedStageEquiv
+import Probability.ThorpRouting.Adaptive.ModifiedStageEquiv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonRegisters
-import computability.integer_multiplication.code.Product
+import Computability.NearSquareRoot.CommonRegisters
+import Computability.IntegerMultiplication.Code.Product
 import Lean
 
 /-! # Register bounds for concrete command witnesses

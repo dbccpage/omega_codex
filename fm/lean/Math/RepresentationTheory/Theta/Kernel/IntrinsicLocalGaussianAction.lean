@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicLocalGaussianValues
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalGaussianValues
 
 /-! # Intrinsic Local Gaussian Action -/
 

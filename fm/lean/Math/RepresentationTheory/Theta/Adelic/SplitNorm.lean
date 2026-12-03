@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.SpecialUnitary
-import representation_theory.weil.adelic_splitting.Normalization
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
+import RepresentationTheory.Weil.AdelicSplitting.Normalization
 
 /-! # Split Norm -/
 

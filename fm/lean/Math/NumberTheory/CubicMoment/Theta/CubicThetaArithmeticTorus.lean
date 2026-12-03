@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalCoefficient
-import number_theory.cubic_moment.theta.CubicThetaArithmeticRemainder
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticRemainder
 
 namespace OAI
 

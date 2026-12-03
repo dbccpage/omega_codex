@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.NormalRepresentationLinks
-import analysis.commutator.StandardTrace
-import analysis.commutator.FullCentralSupportLinks
+import Analysis.Commutator.NormalRepresentationLinks
+import Analysis.Commutator.StandardTrace
+import Analysis.Commutator.FullCentralSupportLinks
 
 namespace OAI
 

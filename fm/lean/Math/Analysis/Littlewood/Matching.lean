@@ -1,4 +1,4 @@
-import analysis.littlewood.Nibble
+import Analysis.Littlewood.Nibble
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.PolygonTarget
-import geometry.hyperbolic_groups.WordPicture
-import geometry.hyperbolic_groups.PolygonBoundaryList
-import geometry.hyperbolic_groups.PolygonDiskProducer
-import geometry.hyperbolic_groups.CellularFilling
+import Geometry.HyperbolicGroups.PolygonTarget
+import Geometry.HyperbolicGroups.WordPicture
+import Geometry.HyperbolicGroups.PolygonBoundaryList
+import Geometry.HyperbolicGroups.PolygonDiskProducer
+import Geometry.HyperbolicGroups.CellularFilling
 
 namespace OAI
 

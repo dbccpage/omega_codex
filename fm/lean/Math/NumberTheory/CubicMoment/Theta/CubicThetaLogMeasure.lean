@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaLogHeight
+import NumberTheory.CubicMoment.Theta.CubicThetaLogHeight
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

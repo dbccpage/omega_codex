@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMFlowRun
+import Computability.VPVNP.PrimedInputRAMFlowRun
 
 /-!
 # Register and public-word placement for the pair counter

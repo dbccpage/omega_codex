@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.EqualitySoftening
-import combinatorics.contingency_tables.transport.BalancedEnumeration
+import Combinatorics.ContingencyTables.Transport.EqualitySoftening
+import Combinatorics.ContingencyTables.Transport.BalancedEnumeration
 
 namespace OAI
 

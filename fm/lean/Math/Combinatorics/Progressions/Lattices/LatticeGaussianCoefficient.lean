@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UniformIntegralSeries
-import combinatorics.progressions.fourier.MonomialCharacterMean
+import Combinatorics.Progressions.Estimates.UniformIntegralSeries
+import Combinatorics.Progressions.Fourier.MonomialCharacterMean
 
 namespace OAI
 

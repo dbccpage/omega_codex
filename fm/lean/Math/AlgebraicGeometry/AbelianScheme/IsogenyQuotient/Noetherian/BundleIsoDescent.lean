@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.FppfSheafExistence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.BundleNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BundleNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.FppfSheafExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.BundleNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BundleNormalization
 
 /-! # Bundle Iso Descent -/
 

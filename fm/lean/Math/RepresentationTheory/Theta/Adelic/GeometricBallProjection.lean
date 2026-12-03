@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.CompactDefinitePlace
-import representation_theory.theta.adelic.BallGroupComparison
-import representation_theory.theta.adelic.GeometricGroup
+import RepresentationTheory.Theta.Adelic.CompactDefinitePlace
+import RepresentationTheory.Theta.Adelic.BallGroupComparison
+import RepresentationTheory.Theta.Adelic.GeometricGroup
 import Mathlib.Topology.Homeomorph.Lemmas
 
 /-! # Geometric Ball Projection -/

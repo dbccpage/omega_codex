@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperFoliation
+import Analysis.BernoulliCone.UpperFoliation
 
 namespace OAI
 

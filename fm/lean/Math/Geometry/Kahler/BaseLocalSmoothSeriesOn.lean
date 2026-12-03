@@ -1,4 +1,4 @@
-import geometry.kahler.BasePotentialSmooth
+import Geometry.Kahler.BasePotentialSmooth
 
 namespace OAI
 

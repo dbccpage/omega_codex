@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryRawOptimizer
-import combinatorics.edit_approximation.binary.UnreducedStorage
+import Combinatorics.EditApproximation.Binary.BinaryRawOptimizer
+import Combinatorics.EditApproximation.Binary.UnreducedStorage
 
 namespace OAI
 

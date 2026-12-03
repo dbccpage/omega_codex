@@ -1,5 +1,5 @@
-import geometry.rcd.heat.BochnerHeatSmallness
-import geometry.rcd.heat.DyadicMeanStability
+import Geometry.RCD.Heat.BochnerHeatSmallness
+import Geometry.RCD.Heat.DyadicMeanStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SignScalePacking
+import Geometry.NodalSets.Elliptic.SignScalePacking
 
 namespace OAI
 

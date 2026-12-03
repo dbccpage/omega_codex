@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.HighShellStationaryScale
+import MeasureTheory.Falconer.Shells.HighShellStationaryScale
 
 namespace OAI
 

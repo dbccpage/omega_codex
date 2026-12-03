@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.Bundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FiberComparison
 
 /-! # Fibers -/
 

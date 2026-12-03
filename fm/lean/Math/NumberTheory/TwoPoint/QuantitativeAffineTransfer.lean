@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.AffineTransfer
-import number_theory.two_point.Statements
+import NumberTheory.TwoPoint.Bounds.AffineTransfer
+import NumberTheory.TwoPoint.Statements
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

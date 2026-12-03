@@ -1,5 +1,5 @@
-import probability.sle.geometry.HolomorphicAcrossReal
-import probability.sle.geometry.HalfPlaneBoundaryExtension
+import Probability.SLE.Geometry.HolomorphicAcrossReal
+import Probability.SLE.Geometry.HalfPlaneBoundaryExtension
 import Mathlib.Topology.Piecewise
 
 namespace OAI

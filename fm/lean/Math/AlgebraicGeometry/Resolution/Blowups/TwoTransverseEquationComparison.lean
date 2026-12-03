@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.TwoEquationUnitComparison
-import algebraic_geometry.resolution.blowups.relative.HomogenizationBaseChange
+import AlgebraicGeometry.Resolution.Blowups.TwoEquationUnitComparison
+import AlgebraicGeometry.Resolution.Blowups.Relative.HomogenizationBaseChange
 
 /-! # Two Transverse Equation Comparison -/
 

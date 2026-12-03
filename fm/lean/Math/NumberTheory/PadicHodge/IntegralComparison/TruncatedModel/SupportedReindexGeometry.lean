@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedReindexData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedReindexData
 
 /-! # Supported Reindex Geometry -/
 

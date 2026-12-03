@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.HomCoefficientFunctor
-import number_theory.padic_hodge.integral_comparison.finite.DualFrame
+import NumberTheory.PadicHodge.IntegralComparison.HomCoefficientFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Finite.DualFrame
 
 /-! # Hom Presheaf Dual Frame -/
 

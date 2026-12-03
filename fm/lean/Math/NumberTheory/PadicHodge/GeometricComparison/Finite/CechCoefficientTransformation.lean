@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
 
 /-! # Cech Coefficient Transformation -/
 

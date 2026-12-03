@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedFullFinalPermutation
-import number_theory.ostmann.construction.ScheduledFullMatchingGraph
-import number_theory.ostmann.construction.ScheduledFinalPrimeRanges
+import NumberTheory.Ostmann.Construction.SelectedFullFinalPermutation
+import NumberTheory.Ostmann.Construction.ScheduledFullMatchingGraph
+import NumberTheory.Ostmann.Construction.ScheduledFinalPrimeRanges
 
 namespace OAI
 

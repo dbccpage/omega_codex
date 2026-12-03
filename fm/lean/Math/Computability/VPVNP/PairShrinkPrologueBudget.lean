@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkChildDemandBudget
-import computability.vpvnp.PairShrinkHiddenSeedBudget
-import computability.vpvnp.CompressorSlotState
-import computability.vpvnp.CompressorLevelCounts
+import Computability.VPVNP.PairShrinkChildDemandBudget
+import Computability.VPVNP.PairShrinkHiddenSeedBudget
+import Computability.VPVNP.CompressorSlotState
+import Computability.VPVNP.CompressorLevelCounts
 
 /-!
 # Child and hidden arguments of the selected shrinking prologue

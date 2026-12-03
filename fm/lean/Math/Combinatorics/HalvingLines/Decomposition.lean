@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Greedy
+import Combinatorics.HalvingLines.Greedy
 
 namespace OAI
 

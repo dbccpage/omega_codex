@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProductCutoffLipschitz
-import combinatorics.progressions.probability.ScalarCubeDensityBudget
+import Combinatorics.Progressions.Estimates.ProductCutoffLipschitz
+import Combinatorics.Progressions.Probability.ScalarCubeDensityBudget
 
 namespace OAI
 

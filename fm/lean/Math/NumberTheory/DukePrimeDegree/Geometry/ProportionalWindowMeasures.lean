@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NormalizedIntersections
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedIntersections
 
 namespace OAI
 

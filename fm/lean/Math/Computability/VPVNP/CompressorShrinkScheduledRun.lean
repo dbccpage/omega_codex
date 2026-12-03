@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkCurrentBranch
-import computability.vpvnp.CompressorShrinkScheduledGeometry
-import computability.vpvnp.CompressorShrinkScheduledFinish
-import computability.vpvnp.CompressorShrinkOutputHeaders
-import computability.vpvnp.CompressorShrinkOutputCharges
+import Computability.VPVNP.CompressorShrinkCurrentBranch
+import Computability.VPVNP.CompressorShrinkScheduledGeometry
+import Computability.VPVNP.CompressorShrinkScheduledFinish
+import Computability.VPVNP.CompressorShrinkOutputHeaders
+import Computability.VPVNP.CompressorShrinkOutputCharges
 
 /-! # Running every shrinking visit from the common native selection state
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinSampleDuality
+import NumberTheory.JointDickman.Analysis.MellinSampleDuality
 import Mathlib.NumberTheory.Harmonic.Bounds
 
 namespace OAI

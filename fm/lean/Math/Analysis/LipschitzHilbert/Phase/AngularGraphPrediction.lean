@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularCountBridge
-import analysis.lipschitz_hilbert.phase.GraphPhaseAverage
+import Analysis.LipschitzHilbert.Phase.AngularCountBridge
+import Analysis.LipschitzHilbert.Phase.GraphPhaseAverage
 
 namespace OAI
 

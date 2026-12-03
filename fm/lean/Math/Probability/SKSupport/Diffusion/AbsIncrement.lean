@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.control.ExpectedControlPayoff
-import probability.sk_support.foundations.IntegralIoiMulExpSq
+import Probability.SKSupport.Control.ExpectedControlPayoff
+import Probability.SKSupport.Foundations.IntegralIoiMulExpSq
 
 namespace OAI
 

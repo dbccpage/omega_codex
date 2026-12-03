@@ -1,10 +1,10 @@
 import Mathlib
-import computability.finite_compiler.Effectivity
-import computability.finite_compiler.Selectors
-import group_theory.boone_higman.TreeCoherence
-import group_theory.simple_overgroups.ArrayNames
-import group_theory.simple_overgroups.CanonicalNames
-import group_theory.simple_overgroups.TruncatedAlgebra
+import Computability.FiniteCompiler.Effectivity
+import Computability.FiniteCompiler.Selectors
+import GroupTheory.BooneHigman.TreeCoherence
+import GroupTheory.SimpleOvergroups.ArrayNames
+import GroupTheory.SimpleOvergroups.CanonicalNames
+import GroupTheory.SimpleOvergroups.TruncatedAlgebra
 
 namespace OAI
 

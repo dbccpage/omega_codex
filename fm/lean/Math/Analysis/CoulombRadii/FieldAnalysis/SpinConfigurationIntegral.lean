@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.Add
-import analysis.coulomb_radii.packets.OrbitalKernel
-import analysis.coulomb_radii.localization.TruncatedCoulomb
+import Analysis.CoulombRadii.FormDomain.Add
+import Analysis.CoulombRadii.Packets.OrbitalKernel
+import Analysis.CoulombRadii.Localization.TruncatedCoulomb
 
 namespace OAI
 

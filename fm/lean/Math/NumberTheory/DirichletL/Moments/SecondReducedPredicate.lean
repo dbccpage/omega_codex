@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondRadicalColumns
-import number_theory.dirichlet_l.moments.SecondFamilyTransport
-import number_theory.dirichlet_l.moments.FixedRowMask
+import NumberTheory.DirichletL.Moments.SecondRadicalColumns
+import NumberTheory.DirichletL.Moments.SecondFamilyTransport
+import NumberTheory.DirichletL.Moments.FixedRowMask
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ManifoldOpenIntegration
-import algebraic_geometry.complex_multiplication.SheafAnyHomology
+import AlgebraicTopology.DeRham.Comparison.ManifoldOpenIntegration
+import AlgebraicGeometry.ComplexMultiplication.SheafAnyHomology
 
 /-! # Smooth Integration Global Values -/
 

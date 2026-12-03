@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryErrorDecay
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryErrorDecay
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRecipeRows
-import hierarchy.DescentTerminalScanFacts
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalRecipeRows
+import Hierarchy.DescentTerminalScanFacts
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # A single bounded remainder lookup per common position in the terminal plane -/

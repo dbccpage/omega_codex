@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabelsBasic
-import number_theory.ostmann.characters.TemplateCharacterTransport
-import number_theory.ostmann.characters.TemplateHistory
-import number_theory.ostmann.characters.TemplatePhaseProduct
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsBasic
+import NumberTheory.Ostmann.Characters.TemplateCharacterTransport
+import NumberTheory.Ostmann.Characters.TemplateHistory
+import NumberTheory.Ostmann.Characters.TemplatePhaseProduct
 
 namespace OAI
 

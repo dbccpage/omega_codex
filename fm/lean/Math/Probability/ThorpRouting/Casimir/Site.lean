@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.TailShapes
+import Probability.ThorpRouting.Casimir.TailShapes
 
 namespace OAI
 

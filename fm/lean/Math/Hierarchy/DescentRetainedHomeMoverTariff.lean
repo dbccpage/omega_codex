@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedHomeMover
-import hierarchy.DescentRetainedControlTariff
-import hierarchy.DescentRetainedTargetPlacementTariff
+import Hierarchy.DescentRetainedHomeMover
+import Hierarchy.DescentRetainedControlTariff
+import Hierarchy.DescentRetainedTargetPlacementTariff
 
 namespace OAI
 /-! # Full retained primitive invoice with the measured home control included -/

@@ -1,4 +1,4 @@
-import geometry.translative_covering.CrossSlots
+import Geometry.TranslativeCovering.CrossSlots
 
 namespace OAI
 

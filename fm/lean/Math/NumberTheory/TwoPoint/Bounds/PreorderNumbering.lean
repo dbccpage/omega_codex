@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.LabeledForest
+import NumberTheory.TwoPoint.Bounds.LabeledForest
 import Mathlib.Data.List.Basic
 
 namespace OAI

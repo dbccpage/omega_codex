@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatMeasureProbability
+import Geometry.RCD.Heat.HeatMeasureProbability
 
 namespace OAI
 

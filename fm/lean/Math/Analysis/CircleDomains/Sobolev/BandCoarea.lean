@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.CoareaLevels
-import analysis.circle_domains.probability.BandMeasure
-import analysis.circle_domains.uniformization.Conformal
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Sobolev.CoareaLevels
+import Analysis.CircleDomains.Probability.BandMeasure
+import Analysis.CircleDomains.Uniformization.Conformal
+import Analysis.CircleDomains.Topology.SphereLevels
 
 namespace OAI
 

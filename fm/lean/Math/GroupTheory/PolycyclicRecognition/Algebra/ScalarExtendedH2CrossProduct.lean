@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ScalarExtendedRepresentationFiniteness
-import group_theory.polycyclic_recognition.algebra.AbelianH2ExteriorProduct
+import GroupTheory.PolycyclicRecognition.Finiteness.ScalarExtendedRepresentationFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianH2ExteriorProduct
 
 namespace OAI
 

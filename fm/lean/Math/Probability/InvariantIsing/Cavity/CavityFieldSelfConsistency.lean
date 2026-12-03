@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRoundedSelfConsistency
-import probability.invariant_ising.cavity.CavityFieldPath
-import probability.invariant_ising.fields.FieldMagnetizationFiber
+import Probability.InvariantIsing.Cavity.CavityRoundedSelfConsistency
+import Probability.InvariantIsing.Cavity.CavityFieldPath
+import Probability.InvariantIsing.Fields.FieldMagnetizationFiber
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.IndexedOrdinaryCech
-import number_theory.padic_hodge.integral_comparison.etale.SectionCoordinatesRestriction
-import number_theory.padic_hodge.integral_comparison.integral.IntrinsicFormNormalization
-import number_theory.padic_hodge.integral_comparison.affine_principal.Diagram
+import NumberTheory.PadicHodge.IntegralComparison.IndexedOrdinaryCech
+import NumberTheory.PadicHodge.IntegralComparison.Etale.SectionCoordinatesRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Integral.IntrinsicFormNormalization
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Diagram
 
 /-! # De Rham Section Unit -/
 

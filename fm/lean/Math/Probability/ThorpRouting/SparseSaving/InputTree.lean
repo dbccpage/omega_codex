@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.sparse_saving.HeightDecay
+import Probability.ThorpRouting.SparseSaving.HeightDecay
 
 namespace OAI
 

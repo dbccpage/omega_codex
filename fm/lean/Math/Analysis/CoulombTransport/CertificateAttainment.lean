@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.DualCertificate
-import analysis.coulomb_transport.OptimalLocalization
-import analysis.coulomb_transport.Calibration
+import Analysis.CoulombTransport.DualCertificate
+import Analysis.CoulombTransport.OptimalLocalization
+import Analysis.CoulombTransport.Calibration
 
 namespace OAI
 

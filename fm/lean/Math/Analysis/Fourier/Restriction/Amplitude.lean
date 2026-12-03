@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Truncation
+import Analysis.Fourier.Restriction.Truncation
 
 open _root_.MeasureTheory Set Filter
 open scoped ENNReal BigOperators Topology

@@ -1,5 +1,5 @@
-import representation_theory.weil.local.NonarchimedeanDiagonalLevi
-import representation_theory.weil.local.SquareDeterminantLift
+import RepresentationTheory.Weil.Local.NonarchimedeanDiagonalLevi
+import RepresentationTheory.Weil.Local.SquareDeterminantLift
 
 /-! # Nonarchimedean Levi -/
 

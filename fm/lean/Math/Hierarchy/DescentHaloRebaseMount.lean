@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloRebaseRAM
-import hierarchy.DescentHaloRosterInput
+import Hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentHaloRosterInput
 
 namespace OAI
 /-! # Mount a genuine common board for reciprocal donor rank lookups -/

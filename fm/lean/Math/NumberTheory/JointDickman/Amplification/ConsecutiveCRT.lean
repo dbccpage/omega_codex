@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CRTMean
-import number_theory.joint_dickman.arithmetic.ConsecutivePrimeHits
+import NumberTheory.JointDickman.Amplification.CRTMean
+import NumberTheory.JointDickman.Arithmetic.ConsecutivePrimeHits
 
 namespace OAI
 

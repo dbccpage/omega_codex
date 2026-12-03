@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSmallInverse
-import mathematical_physics.defocusing_nls.profile.RadialPowerSlope
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSmallInverse
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPowerSlope
 
 namespace OAI
 

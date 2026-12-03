@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryDonorDateCode
-import hierarchy.DescentNativePhaseInvoice
-import hierarchy.DescentDateCodeTariff
+import Hierarchy.DescentOrdinaryDonorDateCode
+import Hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentDateCodeTariff
 
 namespace OAI
 /-! # Exact word tariff of the loaded ordinary date, including its final private meter -/

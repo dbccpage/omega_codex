@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSimpleLimitNoSplitting
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactJordanLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSimpleLimitNoSplitting
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactJordanLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.CoreAlgebra
-import geometry.weak_hessian.heat_flow.HeatAverage
-import geometry.weak_hessian.local_bounds.AverageWeighted
+import Geometry.WeakHessian.LocalBounds.CoreAlgebra
+import Geometry.WeakHessian.HeatFlow.HeatAverage
+import Geometry.WeakHessian.LocalBounds.AverageWeighted
 
 namespace OAI
 

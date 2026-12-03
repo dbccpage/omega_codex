@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.PullbackOver
-import algebraic_geometry.comparison.betti.OverPost
+import AlgebraicGeometry.Comparison.Betti.Module.PullbackOver
+import AlgebraicGeometry.Comparison.Betti.OverPost
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 
 /-! # Pullback Local Frames -/

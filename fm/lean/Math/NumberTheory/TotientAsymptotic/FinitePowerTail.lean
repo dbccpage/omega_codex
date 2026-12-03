@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FiniteDyadicHarmonic
+import NumberTheory.TotientAsymptotic.FiniteDyadicHarmonic
 import Mathlib.Analysis.SumIntegralComparisons
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

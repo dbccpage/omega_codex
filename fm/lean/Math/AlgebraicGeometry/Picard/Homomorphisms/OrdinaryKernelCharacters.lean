@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.homomorphisms.FrobeniusCharacters
-import algebraic_geometry.picard.homomorphisms.KernelTransport
-import algebraic_geometry.picard.homomorphisms.OrdinaryDualCount
-import algebraic_geometry.picard.homomorphisms.KernelCoordinateRank
-import algebraic_geometry.picard.homomorphisms.KernelCharacterTorsion
-import algebraic_geometry.picard.homomorphisms.ElementaryCharacters
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusCharacters
+import AlgebraicGeometry.Picard.Homomorphisms.KernelTransport
+import AlgebraicGeometry.Picard.Homomorphisms.OrdinaryDualCount
+import AlgebraicGeometry.Picard.Homomorphisms.KernelCoordinateRank
+import AlgebraicGeometry.Picard.Homomorphisms.KernelCharacterTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.ElementaryCharacters
 
 /-! # Ordinary Kernel Characters -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
-import geometry.surface_immersion.correction.AtlasFreeOscillation
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasFreeOscillation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenDensePath
-import computability.border_vnp.ShortenDenseSiteHistory
-import computability.border_vnp.ShortenSiteProgram
+import Computability.BorderVNP.ShortenDensePath
+import Computability.BorderVNP.ShortenDenseSiteHistory
+import Computability.BorderVNP.ShortenSiteProgram
 
 /-!
 # Initial site routes and terminal catalogs for publicly sorted epochs

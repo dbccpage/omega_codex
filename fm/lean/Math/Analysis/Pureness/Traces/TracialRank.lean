@@ -1,4 +1,4 @@
-import analysis.pureness.traces.TracialStates
+import Analysis.Pureness.Traces.TracialStates
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import Mathlib.Topology.Order.MonotoneConvergence

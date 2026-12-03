@@ -1,6 +1,6 @@
-import dynamics.smooth_obstruction.PairBounds
-import dynamics.smooth_obstruction.Models
-import dynamics.smooth_obstruction.SymbolCores
+import Dynamics.SmoothObstruction.PairBounds
+import Dynamics.SmoothObstruction.Models
+import Dynamics.SmoothObstruction.SymbolCores
 
 namespace OAI
 

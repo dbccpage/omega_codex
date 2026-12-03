@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ConvergenceLength
-import algebraic_geometry.intersection_theory.projection_formula.tensor.EulerIndex
-import algebraic_geometry.intersection_theory.projection_formula.SpectralSequenceEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ConvergenceLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.EulerIndex
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpectralSequenceEuler
 
 /-! # Convergence Euler -/
 

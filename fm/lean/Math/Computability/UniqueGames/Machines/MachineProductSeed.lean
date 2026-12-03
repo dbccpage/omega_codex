@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineInitialHeaders
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineInitialHeaders
 
 namespace OAI
 

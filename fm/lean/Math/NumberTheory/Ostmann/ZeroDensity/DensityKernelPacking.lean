@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.preliminaries.SeparatedSetSquares
+import NumberTheory.Ostmann.Preliminaries.SeparatedSetSquares
 
 namespace OAI
 

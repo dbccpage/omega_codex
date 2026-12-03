@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.RestrictedTensorSymmetry
-import algebraic_geometry.picard.poincare_bundle.EquivariantLineContraction
+import AlgebraicGeometry.Picard.PoincareBundle.RestrictedTensorSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.EquivariantLineContraction
 
 /-! # Restricted Bilinear Equivariance -/
 

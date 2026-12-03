@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFieldOperator
-import mathematical_physics.defocusing_nls.spectrum.SpectralSubunitCoefficients
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFieldOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSubunitCoefficients
 
 namespace OAI
 

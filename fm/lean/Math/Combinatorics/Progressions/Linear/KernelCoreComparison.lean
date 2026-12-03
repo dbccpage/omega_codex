@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.ConditioningShellError
-import combinatorics.progressions.estimates.CorePairingSplit
-import combinatorics.progressions.estimates.FiniteLowLevelSeries
-import combinatorics.progressions.geometry.SupportPairingAggregation
+import Combinatorics.Progressions.Estimates.ConditioningShellError
+import Combinatorics.Progressions.Estimates.CorePairingSplit
+import Combinatorics.Progressions.Estimates.FiniteLowLevelSeries
+import Combinatorics.Progressions.Geometry.SupportPairingAggregation
 
 namespace OAI
 

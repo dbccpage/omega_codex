@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorCandidateCode
+import ThreeFlat.Diagonal.CompressorCandidateCode
 
 namespace OAI
 /-! # Identification of the native slot list with the local incidence enumeration -/

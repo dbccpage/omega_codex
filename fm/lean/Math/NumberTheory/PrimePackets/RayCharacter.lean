@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.PrincipalUnits
+import NumberTheory.PrimePackets.PrincipalUnits
 
 namespace OAI
 

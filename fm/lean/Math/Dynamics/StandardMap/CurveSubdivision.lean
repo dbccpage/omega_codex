@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveCharts
+import Dynamics.StandardMap.CurveCharts
 
 namespace OAI
 

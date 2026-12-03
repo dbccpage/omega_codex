@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.Charts
+import Dynamics.SmoothObstruction.Charts
 
 namespace OAI
 

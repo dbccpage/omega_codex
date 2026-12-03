@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.RadialShapeTest
+import Analysis.BernoulliCone.RadialShapeTest
 
 namespace OAI
 

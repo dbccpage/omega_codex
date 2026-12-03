@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeRawRegular
-import geometry.taming_compatibility.elliptic.RealSobolevLift
+import Geometry.TamingCompatibility.Hodge.HodgeRawRegular
+import Geometry.TamingCompatibility.Elliptic.RealSobolevLift
 
 namespace OAI
 

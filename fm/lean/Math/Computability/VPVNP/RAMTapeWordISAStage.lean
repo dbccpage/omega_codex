@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordISA
-import computability.vpvnp.RAMTapeWordISAClear
+import Computability.VPVNP.RAMTapeWordISA
+import Computability.VPVNP.RAMTapeWordISAClear
 
 /-!
 # Register-level execution of the binary word instructions

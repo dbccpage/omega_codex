@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.BiWeight
+import Geometry.Convex.GeneralMahler.BiWeight
 
 namespace OAI
 /-! ℒ evaluation; linearity and spectral form. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.ExposureContexts
+import Combinatorics.SharpRamsey.Exposure.ExposureContexts
 
 namespace OAI
 

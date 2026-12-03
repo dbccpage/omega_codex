@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CellMassAggregation
+import NumberTheory.CubicMoment.Estimates.CellMassAggregation
 
 namespace OAI
 

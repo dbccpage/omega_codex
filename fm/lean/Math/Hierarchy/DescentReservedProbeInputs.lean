@@ -1,7 +1,7 @@
-import hierarchy.DescentRotorInstalledMatrix
-import hierarchy.DescentIssuedGoodHeaders
-import hierarchy.DescentRecordedReservationRead
-import hierarchy.DescentFallbackGLWindow
+import Hierarchy.DescentRotorInstalledMatrix
+import Hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentRecordedReservationRead
+import Hierarchy.DescentFallbackGLWindow
 
 namespace OAI
 /-! # The ticket digit and measured pair span from the same gathered predecessor rotor window -/

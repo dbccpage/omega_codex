@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertContractionFactor
+import Analysis.KadisonKastler.HilbertContractionFactor
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

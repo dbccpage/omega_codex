@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Barriers
+import Analysis.PDE.Dirichlet.Barriers
 
 open Set
 open scoped ComplexOrder

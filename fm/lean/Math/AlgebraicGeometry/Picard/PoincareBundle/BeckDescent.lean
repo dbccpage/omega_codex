@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Descent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Descent
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
 

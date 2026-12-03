@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.NormalFirstVariation
+import Geometry.CubicTorus.Regularity.NormalFirstVariation
 
 namespace OAI
 

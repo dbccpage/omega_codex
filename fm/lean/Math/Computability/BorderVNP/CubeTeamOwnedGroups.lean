@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamRowDispatch
-import computability.border_vnp.CubeISAOwnedProgram
-import computability.border_vnp.CubeISALocalRowCode
+import Computability.BorderVNP.CubeTeamRowDispatch
+import Computability.BorderVNP.CubeISAOwnedProgram
+import Computability.BorderVNP.CubeISALocalRowCode
 
 /-! # The concrete owned-group program in the signed evaluator
 

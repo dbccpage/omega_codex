@@ -1,4 +1,4 @@
-import hierarchy.DescentBitHistory
+import Hierarchy.DescentBitHistory
 
 namespace OAI
 /-! # Bit-addressed atom histories whose operand counts are stable under rerouting -/

@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreWalks
+import Hierarchy.ProbeCoreWalks
 
 namespace OAI
 /-! # Distinct ends of every payload and signed comparison commodity -/

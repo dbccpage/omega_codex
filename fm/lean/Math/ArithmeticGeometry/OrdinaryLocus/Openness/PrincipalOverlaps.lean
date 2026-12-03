@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FiniteCoverCocycles
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteCoverCocycles
 import Mathlib.RingTheory.Localization.BaseChange
 
 /-! # Principal Overlaps -/

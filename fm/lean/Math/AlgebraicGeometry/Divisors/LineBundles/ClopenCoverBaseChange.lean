@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.relative.BaseChangeMap
-import algebraic_geometry.divisors.line_bundles.PullbackRange
+import AlgebraicGeometry.Divisors.LineBundles.Relative.BaseChangeMap
+import AlgebraicGeometry.Divisors.LineBundles.PullbackRange
 
 /-! # Clopen Cover Base Change -/
 

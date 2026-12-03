@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.MatrixAverageTrace
+import Analysis.FreeWords.MatrixAverageTrace
 
 namespace OAI
 

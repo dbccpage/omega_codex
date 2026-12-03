@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCoefficientBounds
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetCurves
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCoefficientBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetCurves
 
 namespace OAI
 

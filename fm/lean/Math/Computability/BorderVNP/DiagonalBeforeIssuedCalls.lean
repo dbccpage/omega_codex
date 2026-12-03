@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalIssuedDispatch
-import computability.border_vnp.DiagonalSupportedIssuedFacts
-import computability.border_vnp.DiagonalSupportedIssuedSource
+import Computability.BorderVNP.DiagonalIssuedDispatch
+import Computability.BorderVNP.DiagonalSupportedIssuedFacts
+import Computability.BorderVNP.DiagonalSupportedIssuedSource
 
 /-! # The physical owner and cell facts kept with a pre-continuation sparse source -/
 

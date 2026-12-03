@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPlacedHistogram
+import Hierarchy.DescentTerminalPlacedHistogram
 
 namespace OAI
 /-! # Place a source-indexed exterior shelf at the emitter's physically bought address -/

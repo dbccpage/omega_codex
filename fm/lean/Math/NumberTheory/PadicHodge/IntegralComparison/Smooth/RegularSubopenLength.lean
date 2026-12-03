@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSequenceLength
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSubopen
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSequenceLength
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSubopen
 
 /-! # Regular Subopen Length -/
 

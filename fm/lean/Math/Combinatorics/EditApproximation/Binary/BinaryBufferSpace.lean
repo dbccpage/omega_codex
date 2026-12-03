@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryGatheredValues
-import combinatorics.edit_approximation.binary.BinaryLoopSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGatheredValues
+import Combinatorics.EditApproximation.Binary.BinaryLoopSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

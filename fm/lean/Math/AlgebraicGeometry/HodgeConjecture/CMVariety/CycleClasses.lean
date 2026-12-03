@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.CycleOrthogonality
-import algebraic_geometry.hodge_conjecture.cm_variety.CyclePushPairing
-import algebraic_geometry.complex_multiplication.CMKnownResults
+import AlgebraicGeometry.HodgeConjecture.CMVariety.CycleOrthogonality
+import AlgebraicGeometry.HodgeConjecture.CMVariety.CyclePushPairing
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
 
 /-! # Cycle Classes -/
 

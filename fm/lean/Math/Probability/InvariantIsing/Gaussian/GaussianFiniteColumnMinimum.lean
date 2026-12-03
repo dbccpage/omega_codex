@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.BilinearGaussianMinmaxMean
-import probability.invariant_ising.core.UnitInnerMaximum
+import Probability.InvariantIsing.Gaussian.BilinearGaussianMinmaxMean
+import Probability.InvariantIsing.Core.UnitInnerMaximum
 
 namespace OAI
 

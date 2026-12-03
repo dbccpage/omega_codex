@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedFiniteForwardDegreeModelAttachment
+import Combinatorics.Progressions.Polynomial.PreparedFiniteForwardDegreeModelAttachment
 
 namespace OAI
 

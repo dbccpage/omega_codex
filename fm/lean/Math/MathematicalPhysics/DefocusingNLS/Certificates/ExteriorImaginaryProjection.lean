@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorImaginaryDegree
-import mathematical_physics.defocusing_nls.certificates.ExteriorPolynomialInequalities
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorImaginaryDegree
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorPolynomialInequalities
 
 namespace OAI
 

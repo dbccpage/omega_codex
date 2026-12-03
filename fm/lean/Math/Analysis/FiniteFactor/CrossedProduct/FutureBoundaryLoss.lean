@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.FutureBoundary
-import analysis.finite_factor.crossed_product.FutureBudget
+import Analysis.FiniteFactor.CrossedProduct.FutureBoundary
+import Analysis.FiniteFactor.CrossedProduct.FutureBudget
 
 namespace OAI
 

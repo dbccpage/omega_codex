@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeAddressLogControl
+import Computability.VPVNP.RAMTapeAddressLogControl
 
 /-!
 # Scanning a value during an addressed load

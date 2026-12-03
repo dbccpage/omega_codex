@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplication
 
 /-! # Fiberwise -/
 

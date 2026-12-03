@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenRun
-import hierarchy.DescentWideSeedRoles
+import Hierarchy.DescentSeedTokenRun
+import Hierarchy.DescentWideSeedRoles
 
 namespace OAI
 /-! # Seed token readbacks on the original selected branch, with occupied hubs and empty padding -/

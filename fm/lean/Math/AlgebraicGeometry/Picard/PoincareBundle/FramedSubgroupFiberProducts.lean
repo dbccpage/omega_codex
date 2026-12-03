@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FramedSubgroupInducingProduct
-import algebraic_geometry.picard.poincare_bundle.FramedTensorContraction
+import AlgebraicGeometry.Picard.PoincareBundle.FramedSubgroupInducingProduct
+import AlgebraicGeometry.Picard.PoincareBundle.FramedTensorContraction
 
 /-! # Framed Subgroup Fiber Products -/
 

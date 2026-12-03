@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenOriginalGeometryData
-import computability.border_vnp.DiagonalCalendarNormalizedIssuedDirectory
+import Computability.BorderVNP.PackedFrozenOriginalGeometryData
+import Computability.BorderVNP.DiagonalCalendarNormalizedIssuedDirectory
 
 /-! # Encoded operands of the calendar's directory of original inputs -/
 

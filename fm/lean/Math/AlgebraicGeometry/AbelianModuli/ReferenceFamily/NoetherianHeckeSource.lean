@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.StableIsotropicSubgroupParameter
-import algebraic_geometry.abelian_moduli.reference_family.integral.SubgroupStability
-import algebraic_geometry.abelian_moduli.reference_family.TorsionEtaleAt
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.RelativePEL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.Descent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StableIsotropicSubgroupParameter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.SubgroupStability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionEtaleAt
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.RelativePEL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.Descent
 
 /-! # Noetherian Hecke Source -/
 

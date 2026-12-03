@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.NonstationaryPower
+import MeasureTheory.Falconer.Estimates.NonstationaryPower
 
 namespace OAI
 

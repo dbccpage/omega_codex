@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.DerivedComparisonNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.DerivedComparisonNaturality
 
 /-! # Cohomology Naturality -/
 

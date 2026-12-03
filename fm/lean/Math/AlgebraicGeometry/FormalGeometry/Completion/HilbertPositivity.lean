@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.projective.Numerics
-import algebraic_geometry.formal_geometry.completion.projective.SectionFiniteness
-import algebraic_geometry.formal_geometry.completion.PolynomialPositivity
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectZero
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Numerics
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.SectionFiniteness
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialPositivity
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectZero
 
 /-! # Hilbert Positivity -/
 

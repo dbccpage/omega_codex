@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TranslatedLocalAverage
-import combinatorics.progressions.fourier.BohrTorusApproximation
+import Combinatorics.Progressions.Estimates.TranslatedLocalAverage
+import Combinatorics.Progressions.Fourier.BohrTorusApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterUnitValues
-import algebraic_geometry.abelian_scheme.cartier_duality.LaurentNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterUnitValues
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LaurentNaturality
 
 /-! # Unit Value Detection -/
 

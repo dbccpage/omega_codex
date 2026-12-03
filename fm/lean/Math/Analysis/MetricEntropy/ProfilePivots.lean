@@ -1,6 +1,6 @@
-import analysis.metric_entropy.CommonIndex
-import analysis.metric_entropy.GreedyPivots
-import analysis.metric_entropy.PartitionGraph
+import Analysis.MetricEntropy.CommonIndex
+import Analysis.MetricEntropy.GreedyPivots
+import Analysis.MetricEntropy.PartitionGraph
 
 namespace OAI
 

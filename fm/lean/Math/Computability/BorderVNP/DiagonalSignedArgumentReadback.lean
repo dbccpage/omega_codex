@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeOwnerBank
-import computability.border_vnp.DiagonalNativeArgumentRoster
-import computability.border_vnp.DiagonalProducedRoster
-import computability.border_vnp.DiagonalSignedLookupReports
+import Computability.BorderVNP.DiagonalNativeOwnerBank
+import Computability.BorderVNP.DiagonalNativeArgumentRoster
+import Computability.BorderVNP.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalSignedLookupReports
 
 namespace OAI
 namespace Computability

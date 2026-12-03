@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.PolynomialCoordinates
+import ArithmeticGeometry.Models.SpreadingOut.PolynomialCoordinates
 
 /-! # Root Scalar Extension -/
 

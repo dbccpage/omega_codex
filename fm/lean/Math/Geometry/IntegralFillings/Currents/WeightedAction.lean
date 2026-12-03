@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.currents.BorelAction
+import Geometry.IntegralFillings.Currents.BorelAction
 
 namespace OAI
 

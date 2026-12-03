@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalSeedTables
-import combinatorics.edit_approximation.geometry.SeedFactorSchedule
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedTables
+import Combinatorics.EditApproximation.Geometry.SeedFactorSchedule
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

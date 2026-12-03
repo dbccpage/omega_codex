@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonDenominatorMultiples
-import combinatorics.progressions.polynomial.AffinePhaseBias
+import Combinatorics.Progressions.Estimates.CommonDenominatorMultiples
+import Combinatorics.Progressions.Polynomial.AffinePhaseBias
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainCoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.ext.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ModuleFunctor
 import Mathlib.Algebra.Homology.TotalComplex
 
 /-! # Bicomplex -/

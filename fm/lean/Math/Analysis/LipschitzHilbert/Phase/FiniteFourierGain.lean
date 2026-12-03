@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.BoundedDuality
-import analysis.lipschitz_hilbert.fourier.SimpleFourierPairing
-import analysis.lipschitz_hilbert.fourier.FourierHomogeneity
+import Analysis.LipschitzHilbert.Estimates.BoundedDuality
+import Analysis.LipschitzHilbert.Fourier.SimpleFourierPairing
+import Analysis.LipschitzHilbert.Fourier.FourierHomogeneity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentArgumentPageWordTariff
-import hierarchy.DescentOrdinaryPaletteBirthBook
+import Hierarchy.DescentArgumentPageWordTariff
+import Hierarchy.DescentOrdinaryPaletteBirthBook
 
 namespace OAI
 /-! # Word cost of printing the original six-party coefficient dictionary -/

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FredholmModule
+import Topology.CoarseAssembly.FredholmModule
 import Mathlib.Algebra.Star.StarProjection
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.NoncommRing

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruenceSections
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruenceSections
 
 /-! # Congruent Affine Neighborhood -/
 

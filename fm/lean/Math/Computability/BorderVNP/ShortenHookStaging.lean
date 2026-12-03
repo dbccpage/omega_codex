@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenSeedDescriptorBank
-import computability.border_vnp.ShortenStaticRowsAccess
+import Computability.BorderVNP.ShortenSeedDescriptorBank
+import Computability.BorderVNP.ShortenStaticRowsAccess
 
 /-!
 # Staging a cut hook separately at its two physical ends

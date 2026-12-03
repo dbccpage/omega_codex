@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotSquareExpansion
-import number_theory.ostmann.construction.TransferFrequencyRange
+import NumberTheory.Ostmann.Characters.PivotSquareExpansion
+import NumberTheory.Ostmann.Construction.TransferFrequencyRange
 
 namespace OAI
 

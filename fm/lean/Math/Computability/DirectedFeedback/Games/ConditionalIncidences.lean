@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.KernelCardinality
+import Computability.DirectedFeedback.Games.KernelCardinality
 
 namespace OAI
 

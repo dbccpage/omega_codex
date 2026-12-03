@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.CompactMatrixMasks
-import probability.sk_ratio.variational.FormAlgebra
+import Probability.SKRatio.Matrices.CompactMatrixMasks
+import Probability.SKRatio.Variational.FormAlgebra
 
 namespace OAI
 

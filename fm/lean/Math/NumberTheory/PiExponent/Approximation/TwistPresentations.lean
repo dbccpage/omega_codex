@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.FiniteGlobalPresentation
-import number_theory.pi_exponent.local_algebra.SerreDimensionShift
+import NumberTheory.PiExponent.LocalAlgebra.FiniteGlobalPresentation
+import NumberTheory.PiExponent.LocalAlgebra.SerreDimensionShift
 
 namespace OAI
 

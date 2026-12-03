@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarRawTraceFacts
-import computability.border_vnp.DiagonalCandidateReturnedScanTerm
-import computability.border_vnp.DiagonalCalendarRawPublication
-import computability.border_vnp.DiagonalCandidateFieldReturn
-import computability.border_vnp.CellPacketGeometryProfileReturn
+import Computability.BorderVNP.DiagonalCalendarRawTraceFacts
+import Computability.BorderVNP.DiagonalCandidateReturnedScanTerm
+import Computability.BorderVNP.DiagonalCalendarRawPublication
+import Computability.BorderVNP.DiagonalCandidateFieldReturn
+import Computability.BorderVNP.CellPacketGeometryProfileReturn
 
 /-! # Selecting the same native candidate at every admitted calendar pin -/
 

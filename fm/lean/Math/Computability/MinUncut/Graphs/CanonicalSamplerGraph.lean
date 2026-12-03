@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.LiteralLocalTemplates
-import computability.min_uncut.estimates.ReversePrefixProgram
-import computability.min_uncut.encoding.RawGraphEncoding
+import Computability.MinUncut.Estimates.LiteralLocalTemplates
+import Computability.MinUncut.Estimates.ReversePrefixProgram
+import Computability.MinUncut.Encoding.RawGraphEncoding
 
 namespace OAI
 

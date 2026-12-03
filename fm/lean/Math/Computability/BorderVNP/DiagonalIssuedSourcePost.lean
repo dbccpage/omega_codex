@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointScheduledPost
-import computability.border_vnp.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalJointScheduledPost
+import Computability.BorderVNP.DiagonalBootLookupOwnership
 
 /-! # The joint raw prefix's issued argument, complete post and retained reader -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.SignedRightJacobiNonsquare
-import number_theory.ostmann.dirichlet.SplitPrimeMassManuscript
+import NumberTheory.Ostmann.Arithmetic.SignedRightJacobiNonsquare
+import NumberTheory.Ostmann.Dirichlet.SplitPrimeMassManuscript
 
 namespace OAI
 

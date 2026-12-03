@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.KaplanskyNet
-import analysis.commutator.NormalGNSContinuity
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.KaplanskyNet
+import Analysis.Commutator.NormalGNSContinuity
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

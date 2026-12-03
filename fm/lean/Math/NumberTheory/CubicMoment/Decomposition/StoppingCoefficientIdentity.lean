@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeStoppingCollection
-import number_theory.cubic_moment.estimates.PrimeFactorPairs
+import NumberTheory.CubicMoment.Estimates.PrimeStoppingCollection
+import NumberTheory.CubicMoment.Estimates.PrimeFactorPairs
 
 namespace OAI
 

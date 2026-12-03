@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle_localization.SobolevMeans
-import probability.sle.ClippedCoordinates
+import Probability.SLELocalization.SobolevMeans
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

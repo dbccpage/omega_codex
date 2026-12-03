@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageExecute
-import computability.near_square_root.InterchangeROMStageVerifyTrajectory
-import computability.near_square_root.InterchangeROMStageTableEffective
+import Computability.NearSquareRoot.InterchangeROMStageExecute
+import Computability.NearSquareRoot.InterchangeROMStageVerifyTrajectory
+import Computability.NearSquareRoot.InterchangeROMStageTableEffective
 
 /-! # Joining the six sparse movements and five matrix scans on one live deck -/
 

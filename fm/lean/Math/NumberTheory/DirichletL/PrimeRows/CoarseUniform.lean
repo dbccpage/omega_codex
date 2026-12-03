@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.FirstWGrowth
-import number_theory.dirichlet_l.prime_rows.Conductor
-import number_theory.dirichlet_l.hecke.DyadicScale
+import NumberTheory.DirichletL.PrimeRows.FirstWGrowth
+import NumberTheory.DirichletL.PrimeRows.Conductor
+import NumberTheory.DirichletL.Hecke.DyadicScale
 
 namespace OAI
 

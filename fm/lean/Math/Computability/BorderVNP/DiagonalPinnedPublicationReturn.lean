@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalParsedProfileReturn
-import computability.border_vnp.RoutingISASignedPrepRange
+import Computability.BorderVNP.DiagonalParsedProfileReturn
+import Computability.BorderVNP.RoutingISASignedPrepRange
 
 /-! # The geometry and directory prefix tested by signed declaration guards -/
 

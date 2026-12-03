@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.AnnularPartitionIdentities
+import Analysis.LipschitzHilbert.Fourier.AnnularPartitionIdentities
 import Mathlib.Data.Int.Interval
 
 namespace OAI

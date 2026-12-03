@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.processor.LocalReceive
-import linear_algebra.matrix_exponent.processor.PinIndexRead
+import LinearAlgebra.MatrixExponent.Processor.LocalReceive
+import LinearAlgebra.MatrixExponent.Processor.PinIndexRead
 
 /-!
 # Local slot numbers at a fixed cut

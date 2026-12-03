@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCubeStartupWorkspace
-import computability.border_vnp.CubeTeamOwnedGeometryWords
+import Computability.BorderVNP.DiagonalCubeStartupWorkspace
+import Computability.BorderVNP.CubeTeamOwnedGeometryWords
 
 /-! # Actual optimizer scores and compact directory words at the joint schedule -/
 

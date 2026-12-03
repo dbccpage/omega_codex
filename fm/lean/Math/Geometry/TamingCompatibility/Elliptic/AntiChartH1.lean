@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.DirectionH1
-import geometry.taming_compatibility.hodge.ClosureLinear
+import Geometry.TamingCompatibility.Elliptic.DirectionH1
+import Geometry.TamingCompatibility.Hodge.ClosureLinear
 
 namespace OAI
 

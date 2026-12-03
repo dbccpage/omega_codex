@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimeTruncation
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeTruncation
 
 namespace OAI
 

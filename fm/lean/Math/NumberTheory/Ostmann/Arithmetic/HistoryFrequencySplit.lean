@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkProducts
-import number_theory.ostmann.arithmetic.HistoryFrequencyResidues
-import number_theory.ostmann.characters.TemplateFrequencyConstraint
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkProducts
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyResidues
+import NumberTheory.Ostmann.Characters.TemplateFrequencyConstraint
 
 namespace OAI
 

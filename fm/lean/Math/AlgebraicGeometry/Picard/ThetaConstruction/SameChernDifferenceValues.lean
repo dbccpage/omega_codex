@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicTranslationKernel
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicTranslationKernel
 
 /-! # Same Chern Difference Values -/
 

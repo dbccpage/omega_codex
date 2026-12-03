@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.CubeLabels
+import NumberTheory.DirichletL.CubicSieve.CubeLabels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.QuasicoherentPushforward
-import algebraic_geometry.sheaf_cohomology.projective.CoherentBinaryBiproduct
+import AlgebraicGeometry.PELModuli.IntegralModel.QuasicoherentPushforward
+import AlgebraicGeometry.SheafCohomology.Projective.CoherentBinaryBiproduct
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
 /-! # Coherent Comparison -/

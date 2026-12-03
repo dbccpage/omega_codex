@@ -1,6 +1,6 @@
-import group_theory.boone_higman.AffineModules
-import group_theory.boone_higman.SteinbergPresentation
-import group_theory.boone_higman.GroupInput
+import GroupTheory.BooneHigman.AffineModules
+import GroupTheory.BooneHigman.SteinbergPresentation
+import GroupTheory.BooneHigman.GroupInput
 
 namespace OAI
 

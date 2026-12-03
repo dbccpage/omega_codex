@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedPair
-import number_theory.ostmann.arithmetic.MovingReducedModulusFactor
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedPair
+import NumberTheory.Ostmann.Arithmetic.MovingReducedModulusFactor
 
 namespace OAI
 

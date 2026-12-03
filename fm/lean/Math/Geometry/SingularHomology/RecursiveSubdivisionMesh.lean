@@ -1,4 +1,4 @@
-import geometry.singular_homology.SimplexSubdivisionMesh
+import Geometry.SingularHomology.SimplexSubdivisionMesh
 
 namespace OAI
 

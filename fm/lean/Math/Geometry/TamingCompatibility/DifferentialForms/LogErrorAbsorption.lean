@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CompactUniformBound
+import Geometry.TamingCompatibility.Functional.CompactUniformBound
 
 namespace OAI
 

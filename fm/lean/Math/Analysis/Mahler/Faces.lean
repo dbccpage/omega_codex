@@ -1,4 +1,4 @@
-import analysis.mahler.EqualityMedians
+import Analysis.Mahler.EqualityMedians
 
 namespace OAI
 

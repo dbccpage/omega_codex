@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.SmoothApproxLip
+import Geometry.CubicTorus.Regularity.SmoothApproxLip
 
 namespace OAI
 

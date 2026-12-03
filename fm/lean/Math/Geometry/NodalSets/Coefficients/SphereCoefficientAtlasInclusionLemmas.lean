@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.SphereCoefficientNormConvergence
+import Geometry.NodalSets.Coefficients.SphereCoefficientNormConvergence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.RowClosure
-import number_theory.dirichlet_l.hecke.LocalRamification
-import number_theory.dirichlet_l.hecke.ExceptionalRows
+import NumberTheory.DirichletL.Hecke.RowClosure
+import NumberTheory.DirichletL.Hecke.LocalRamification
+import NumberTheory.DirichletL.Hecke.ExceptionalRows
 
 namespace OAI
 

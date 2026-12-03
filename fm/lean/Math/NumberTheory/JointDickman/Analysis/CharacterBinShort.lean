@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.PrincipalBinRestriction
+import NumberTheory.JointDickman.Amplification.PrincipalBinRestriction
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 

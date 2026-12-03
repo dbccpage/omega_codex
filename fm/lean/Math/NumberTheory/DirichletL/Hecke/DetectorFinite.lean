@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorTail
-import number_theory.dirichlet_l.hecke.DetectorPartition
+import NumberTheory.DirichletL.Hecke.DetectorTail
+import NumberTheory.DirichletL.Hecke.DetectorPartition
 
 namespace OAI
 

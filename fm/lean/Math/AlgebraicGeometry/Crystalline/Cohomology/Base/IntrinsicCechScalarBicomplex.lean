@@ -1,11 +1,11 @@
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicPresheafScalarComplex
-import algebraic_geometry.crystalline.cohomology.base.EtaleSubchartCoordinates
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
-import algebraic_geometry.crystalline.cohomology.cech.OpenBaseChangeNaturality
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
-import number_theory.padic_hodge.geometric_comparison.cech.TermwiseIso
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicPresheafScalarComplex
+import AlgebraicGeometry.Crystalline.Cohomology.Base.EtaleSubchartCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.OpenBaseChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermwiseIso
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 
 /-! # Intrinsic Cech Scalar Bicomplex -/

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialAngularDensity
-import mathematical_physics.defocusing_nls.profile.RadialScalarBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularDensity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarBoundary
 
 namespace OAI
 

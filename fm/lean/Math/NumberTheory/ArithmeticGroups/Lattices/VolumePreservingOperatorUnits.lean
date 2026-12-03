@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.bracket.OrbitMinimum
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.OrbitMinimum
 import Mathlib.Topology.Algebra.Group.Units
 
 /-! # Volume Preserving Operator Units -/

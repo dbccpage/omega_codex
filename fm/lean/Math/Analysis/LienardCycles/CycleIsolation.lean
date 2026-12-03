@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.OvalMatching
+import Analysis.LienardCycles.OvalMatching
 
 namespace OAI
 

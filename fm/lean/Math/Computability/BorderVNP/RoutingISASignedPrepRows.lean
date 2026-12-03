@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISASignedPrepOwnedReports
+import Computability.BorderVNP.RoutingISASignedPrepOwnedReports
 
 /-! # Elimination of the extra shared-row index -/
 

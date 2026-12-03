@@ -1,7 +1,7 @@
-import computability.unique_games.decoding.IncidenceGap
-import computability.unique_games.pcp.Clone100
-import computability.unique_games.pcp.TableGapReductionLemmas
-import computability.unique_games.reduction.ActualGame
+import Computability.UniqueGames.Decoding.IncidenceGap
+import Computability.UniqueGames.PCP.Clone100
+import Computability.UniqueGames.PCP.TableGapReductionLemmas
+import Computability.UniqueGames.Reduction.ActualGame
 
 namespace OAI
 

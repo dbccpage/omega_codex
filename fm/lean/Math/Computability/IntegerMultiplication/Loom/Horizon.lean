@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Image
-import computability.integer_multiplication.net.Launch
+import Computability.IntegerMultiplication.Loom.Image
+import Computability.IntegerMultiplication.Net.Launch
 
 namespace OAI
 namespace Computability

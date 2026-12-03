@@ -1,4 +1,4 @@
-import probability.critical_z3.Subunit
+import Probability.CriticalZ3.Subunit
 
 namespace OAI
 

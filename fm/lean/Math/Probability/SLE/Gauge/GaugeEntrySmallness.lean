@@ -1,5 +1,5 @@
-import probability.sle.MomentGauge
-import probability.sle.LoewnerCharts
+import Probability.SLE.MomentGauge
+import Probability.SLE.LoewnerCharts
 
 namespace OAI
 

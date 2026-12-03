@@ -1,9 +1,9 @@
-import geometry.rcd.heat.CanonicalStrictPositivity
-import geometry.rcd.heat.CanonicalGaussianUpper
-import geometry.rcd.heat.BoundedHeatVolumePower
-import geometry.rcd.heat.SmallNoiseLogScale
-import geometry.rcd.heat.GaussianLogUpper
-import geometry.rcd.heat.GaussianActionSlack
+import Geometry.RCD.Heat.CanonicalStrictPositivity
+import Geometry.RCD.Heat.CanonicalGaussianUpper
+import Geometry.RCD.Heat.BoundedHeatVolumePower
+import Geometry.RCD.Heat.SmallNoiseLogScale
+import Geometry.RCD.Heat.GaussianLogUpper
+import Geometry.RCD.Heat.GaussianActionSlack
 
 namespace OAI
 

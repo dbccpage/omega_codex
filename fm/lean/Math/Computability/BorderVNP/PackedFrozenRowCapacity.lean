@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenBirthFields
-import computability.border_vnp.PackedInheritedHookQuery
-import computability.border_vnp.PackedSubdivisionGateRows
-import computability.border_vnp.ShortenPublicPaddedCapacity
+import Computability.BorderVNP.PackedFrozenBirthFields
+import Computability.BorderVNP.PackedInheritedHookQuery
+import Computability.BorderVNP.PackedSubdivisionGateRows
+import Computability.BorderVNP.ShortenPublicPaddedCapacity
 
 /-! # Physical row counts of the immutable public tape
 

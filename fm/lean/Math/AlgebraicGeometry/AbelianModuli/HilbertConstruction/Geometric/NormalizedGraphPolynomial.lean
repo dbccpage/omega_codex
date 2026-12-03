@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphPolynomial
 
 /-! # Normalized Graph Polynomial -/
 

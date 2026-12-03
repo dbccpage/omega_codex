@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedNativeReset
-import hierarchy.DescentPackedCensusInvoice
-import hierarchy.DescentResetCutoffTable
+import Hierarchy.DescentIssuedNativeReset
+import Hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentResetCutoffTable
 
 namespace OAI
 /-! # Paid field widths of the reset’s original measured data -/

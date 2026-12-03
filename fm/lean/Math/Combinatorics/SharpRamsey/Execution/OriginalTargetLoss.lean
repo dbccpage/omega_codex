@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.OriginalTreeLoss
-import combinatorics.sharp_ramsey.execution.ExecutedGoodTarget
+import Combinatorics.SharpRamsey.Trees.OriginalTreeLoss
+import Combinatorics.SharpRamsey.Execution.ExecutedGoodTarget
 
 namespace OAI
 

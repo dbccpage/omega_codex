@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.HomogenizedTransport
-import algebraic_geometry.resolution.blowups.global.CompanionTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.HomogenizedTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionTransform
 
 /-! # Whole Prefix Companion Transport -/
 

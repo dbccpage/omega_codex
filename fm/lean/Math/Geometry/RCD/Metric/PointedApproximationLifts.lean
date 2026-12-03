@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedFunctionCompactness
+import Geometry.RCD.Metric.PointedFunctionCompactness
 
 namespace OAI
 

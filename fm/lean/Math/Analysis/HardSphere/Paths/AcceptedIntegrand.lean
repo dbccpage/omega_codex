@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.paths.LiftedSkeleton
+import Analysis.HardSphere.Paths.LiftedSkeleton
 
 namespace OAI
 

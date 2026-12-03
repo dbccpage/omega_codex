@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualBlockGeometry
+import Analysis.LipschitzHilbert.Trees.SourceResidualBlockGeometry
 
 namespace OAI
 

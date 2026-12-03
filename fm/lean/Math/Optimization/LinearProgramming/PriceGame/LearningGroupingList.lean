@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
 import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic
 

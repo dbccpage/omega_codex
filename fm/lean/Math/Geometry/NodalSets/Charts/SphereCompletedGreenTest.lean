@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereWeightedChartL2
-import geometry.nodal_sets.spectral.SphereWeakResolvent
+import Geometry.NodalSets.Charts.SphereWeightedChartL2
+import Geometry.NodalSets.Spectral.SphereWeakResolvent
 
 namespace OAI
 

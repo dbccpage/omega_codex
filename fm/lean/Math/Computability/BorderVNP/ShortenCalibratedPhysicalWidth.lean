@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenCompiledPhysicalSource
-import computability.border_vnp.ShortenCompiledAt
+import Computability.BorderVNP.ShortenCompiledPhysicalSource
+import Computability.BorderVNP.ShortenCompiledAt
 
 /-!
 # Compiled physical sample traces at an externally supplied word width

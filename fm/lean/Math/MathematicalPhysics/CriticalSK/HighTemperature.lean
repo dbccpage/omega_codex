@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.GapMixing
-import mathematical_physics.critical_sk.Mixing
+import MathematicalPhysics.CriticalSK.GapMixing
+import MathematicalPhysics.CriticalSK.Mixing
 
 namespace OAI
 

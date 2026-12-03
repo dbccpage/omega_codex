@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.SourcePrograms
-import mathematical_physics.continuum_coulomb.many_body.MediatorIteration
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourcePrograms
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorIteration
 
 namespace OAI
 

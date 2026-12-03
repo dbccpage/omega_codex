@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedRetainedHeaderFrame
-import hierarchy.DescentDatedOperandPhysicalRead
-import hierarchy.DescentOrdinaryRegisteredRows
+import Hierarchy.DescentDatedRetainedHeaderFrame
+import Hierarchy.DescentDatedOperandPhysicalRead
+import Hierarchy.DescentOrdinaryRegisteredRows
 
 namespace OAI
 /-! The raw and sorted four-hop row numbers read by the ordinary operand resolver. -/

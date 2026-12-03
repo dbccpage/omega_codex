@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.PictureEuler
+import Geometry.HyperbolicGroups.PictureEuler
 
 /-!
 # Local certificates for the face permutation of a planar map

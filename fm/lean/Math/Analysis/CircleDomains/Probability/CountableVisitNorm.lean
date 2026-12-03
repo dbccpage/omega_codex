@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CodePathLaws
+import Analysis.CircleDomains.Probability.CodePathLaws
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 

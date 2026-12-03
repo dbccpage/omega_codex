@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.FordUnbandedMass
-import number_theory.totient_asymptotic.CollisionAlgebra
-import number_theory.totient_asymptotic.FordCofactorStep
-import number_theory.totient_asymptotic.ThirdPrimeSize
+import NumberTheory.TotientAsymptotic.FordUnbandedMass
+import NumberTheory.TotientAsymptotic.CollisionAlgebra
+import NumberTheory.TotientAsymptotic.FordCofactorStep
+import NumberTheory.TotientAsymptotic.ThirdPrimeSize
 
 namespace OAI
 

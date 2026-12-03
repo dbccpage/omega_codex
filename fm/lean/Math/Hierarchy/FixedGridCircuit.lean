@@ -1,6 +1,6 @@
-import hierarchy.FixedCutFamilyForcing
-import hierarchy.CircuitSlotBorder
-import hierarchy.GridCircuitTransfer
+import Hierarchy.FixedCutFamilyForcing
+import Hierarchy.CircuitSlotBorder
+import Hierarchy.GridCircuitTransfer
 
 namespace OAI
 /-! # Fixed square grids have unbounded border-circuit exponents -/

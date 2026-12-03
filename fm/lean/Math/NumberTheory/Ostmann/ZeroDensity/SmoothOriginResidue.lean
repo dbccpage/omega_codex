@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.SmoothLocalContour
-import number_theory.ostmann.zero_density.CharacterTrivialZero
-import number_theory.ostmann.zero_density.PublishedSmoothExplicitFormula
+import NumberTheory.Ostmann.ZeroDensity.SmoothLocalContour
+import NumberTheory.Ostmann.ZeroDensity.CharacterTrivialZero
+import NumberTheory.Ostmann.ZeroDensity.PublishedSmoothExplicitFormula
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticNashRefinement
+import Analysis.SymmetricDomains.AnalyticNashRefinement
 
 namespace OAI
 

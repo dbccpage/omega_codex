@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundEligibleCaps
+import SetTheory.PartitionPrinciple.Geometry.GroundEligibleCaps
 
 namespace OAI
 

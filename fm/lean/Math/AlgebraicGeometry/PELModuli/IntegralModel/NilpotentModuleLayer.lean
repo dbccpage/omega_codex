@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.QuotientUnitKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.QuotientUnitKernel
 
 /-! # Nilpotent Module Layer -/
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.geometry.InteriorSchauder
+import Analysis.AncientFlat.Geometry.InteriorSchauder
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SublinearRayIdentification
+import GroupTheory.PolycyclicRecognition.Analysis.SublinearRayIdentification
 
 namespace OAI
 

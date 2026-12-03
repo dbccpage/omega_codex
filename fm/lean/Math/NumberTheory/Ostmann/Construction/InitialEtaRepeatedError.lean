@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.InitialEtaRepeatedCutoff
-import number_theory.ostmann.construction.InitialEtaRepeatedEstimate
-import number_theory.ostmann.construction.RepeatedErrorScale
-import number_theory.ostmann.construction.RepeatedPriorBounds
+import NumberTheory.Ostmann.Construction.InitialEtaRepeatedCutoff
+import NumberTheory.Ostmann.Construction.InitialEtaRepeatedEstimate
+import NumberTheory.Ostmann.Construction.RepeatedErrorScale
+import NumberTheory.Ostmann.Construction.RepeatedPriorBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.Scales
-import number_theory.ostmann.construction.GiantWindowScale
+import NumberTheory.Ostmann.Conclusion.Scales
+import NumberTheory.Ostmann.Construction.GiantWindowScale
 
 namespace OAI
 

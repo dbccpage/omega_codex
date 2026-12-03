@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.EuclideanConstantEnergyRigidity
-import geometry.rcd.metric.EuclideanInteriorSmoothExtension
+import Geometry.RCD.Sobolev.EuclideanConstantEnergyRigidity
+import Geometry.RCD.Metric.EuclideanInteriorSmoothExtension
 
 namespace OAI
 

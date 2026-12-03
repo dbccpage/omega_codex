@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.AnalyzingCoefficients
-import analysis.lipschitz_hilbert.packets.PacketPolarization
+import Analysis.LipschitzHilbert.Packets.AnalyzingCoefficients
+import Analysis.LipschitzHilbert.Packets.PacketPolarization
 
 namespace OAI
 

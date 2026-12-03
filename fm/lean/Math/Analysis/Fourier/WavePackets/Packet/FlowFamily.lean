@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.FlowFields
-import analysis.fourier.wave_packets.dirichlet.ParameterFamily
+import Analysis.Fourier.WavePackets.Packet.FlowFields
+import Analysis.Fourier.WavePackets.Dirichlet.ParameterFamily
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

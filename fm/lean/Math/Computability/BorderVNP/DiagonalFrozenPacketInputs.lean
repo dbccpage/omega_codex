@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedTerminalSignedSelectedRange
-import computability.border_vnp.PackedFrozenSeedInitial
-import computability.border_vnp.DiagonalJointSchedule
-import computability.border_vnp.PackedFrozenNativePort
+import Computability.BorderVNP.PackedTerminalSignedSelectedRange
+import Computability.BorderVNP.PackedFrozenSeedInitial
+import Computability.BorderVNP.DiagonalJointSchedule
+import Computability.BorderVNP.PackedFrozenNativePort
 
 /-! # Inputs of the signed packet at its selected physical degree and team count -/
 

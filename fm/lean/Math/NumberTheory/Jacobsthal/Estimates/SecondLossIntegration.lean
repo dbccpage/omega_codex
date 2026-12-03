@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.SecondLossKernel
+import NumberTheory.Jacobsthal.Probability.SecondLossKernel
 
 namespace OAI
 

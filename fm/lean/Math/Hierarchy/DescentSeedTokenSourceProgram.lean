@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenSourceLayout
-import hierarchy.DescentWideSeedRoleCode
+import Hierarchy.DescentSeedTokenSourceLayout
+import Hierarchy.DescentWideSeedRoleCode
 
 namespace OAI
 /-! # Scheduled primitive-role source code and its physical tariff -/

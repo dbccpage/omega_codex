@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.footprints.QuadraticPhysicalFootprintsDefinitions
-import geometry.cylinder_covering.footprints.Footprints
-import geometry.cylinder_covering.footprints.Certificates
-import geometry.cylinder_covering.physical.PhysicalFootprints
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Footprints.QuadraticPhysicalFootprintsDefinitions
+import Geometry.CylinderCovering.Footprints.Footprints
+import Geometry.CylinderCovering.Footprints.Certificates
+import Geometry.CylinderCovering.Physical.PhysicalFootprints
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

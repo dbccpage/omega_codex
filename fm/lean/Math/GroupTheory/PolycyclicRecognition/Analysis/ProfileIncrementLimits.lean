@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ProfileFlowConvergence
-import group_theory.polycyclic_recognition.analysis.SupportedProfileConstraints
+import GroupTheory.PolycyclicRecognition.Geometry.ProfileFlowConvergence
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedProfileConstraints
 
 namespace OAI
 

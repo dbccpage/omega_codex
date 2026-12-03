@@ -1,7 +1,7 @@
-import hierarchy.TaggedLocalDestinationData
-import hierarchy.TaggedAlignBlock
-import hierarchy.TaggedRadixStages
-import hierarchy.TaggedSortedBlock
+import Hierarchy.TaggedLocalDestinationData
+import Hierarchy.TaggedAlignBlock
+import Hierarchy.TaggedRadixStages
+import Hierarchy.TaggedSortedBlock
 
 namespace OAI
 /-! # The physical alignment circuit realizes the deterministic destinations -/

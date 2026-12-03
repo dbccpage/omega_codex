@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.GenericFreeSections
-import algebraic_geometry.pel_moduli.integral_model.affine.ModuleBasisIso
-import algebraic_geometry.pel_moduli.integral_model.RestrictFreeSections
-import algebraic_geometry.pel_moduli.integral_model.RestrictFiniteType
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericFreeSections
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ModuleBasisIso
+import AlgebraicGeometry.PELModuli.IntegralModel.RestrictFreeSections
+import AlgebraicGeometry.PELModuli.IntegralModel.RestrictFiniteType
 
 /-! # Generic Module Trivialization -/
 

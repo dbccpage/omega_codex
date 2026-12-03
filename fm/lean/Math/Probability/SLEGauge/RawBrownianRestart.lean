@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.BrownianRestart
-import probability.sle_gauge.SurvivalLocalization
-import probability.sle_gauge.LoewnerScaling
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.BrownianRestart
+import Probability.SLEGauge.SurvivalLocalization
+import Probability.SLEGauge.LoewnerScaling
 
 namespace OAI
 

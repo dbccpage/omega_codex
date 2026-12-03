@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelSelectorStream
-import computability.near_square_root.KernelPass
+import Computability.NearSquareRoot.KernelSelectorStream
+import Computability.NearSquareRoot.KernelPass
 
 /-!
 # Tape execution of the address-dependent coefficient lookup in a scale pass

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RescaledHigherJets
-import geometry.nodal_sets.waves.ExponentialWaveBounds
-import geometry.nodal_sets.waves.NormalizedWaveRatio
+import Geometry.NodalSets.Elliptic.RescaledHigherJets
+import Geometry.NodalSets.Waves.ExponentialWaveBounds
+import Geometry.NodalSets.Waves.NormalizedWaveRatio
 
 namespace OAI
 

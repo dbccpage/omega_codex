@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseSuccessor
-import hierarchy.ProtocolRAMPurchaseDFS
-import hierarchy.ProbeStageChains
+import Hierarchy.ProtocolRAMPurchaseSuccessor
+import Hierarchy.ProtocolRAMPurchaseDFS
+import Hierarchy.ProbeStageChains
 
 namespace OAI
 /-! # The global native purchase scan leaves few tiles in each actual CT group -/

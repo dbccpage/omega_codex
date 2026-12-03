@@ -1,6 +1,6 @@
 import Mathlib.Tactic.NormNum
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.machines.BinaryDualCoordinates
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Machines.BinaryDualCoordinates
 
 namespace OAI
 

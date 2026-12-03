@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ComplexNormalizedStokes
-import analysis.differential_forms.manifold.DeRham
+import AlgebraicTopology.DeRham.Comparison.ComplexNormalizedStokes
+import Analysis.DifferentialForms.Manifold.DeRham
 
 /-! # Normalized Map -/
 

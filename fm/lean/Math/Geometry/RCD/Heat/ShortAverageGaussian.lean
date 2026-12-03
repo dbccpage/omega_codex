@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianScaleAbsorption
-import geometry.rcd.heat.AveragedHeatSource
+import Geometry.RCD.Heat.GaussianScaleAbsorption
+import Geometry.RCD.Heat.AveragedHeatSource
 
 namespace OAI
 

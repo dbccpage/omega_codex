@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.FiberCoreMap
+import GroupTheory.FiniteType.FiberCoreMap
 
 namespace OAI
 

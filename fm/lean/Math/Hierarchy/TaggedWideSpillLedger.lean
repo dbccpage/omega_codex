@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCompileFieldCost
-import hierarchy.TaggedWideDatedExpressions
-import hierarchy.TaggedWideDatedSocketWork
+import Hierarchy.TaggedWideCompileFieldCost
+import Hierarchy.TaggedWideDatedExpressions
+import Hierarchy.TaggedWideDatedSocketWork
 
 namespace OAI
 /-! # All signed-to-clipped and spill-only date scans on the same original native bank -/

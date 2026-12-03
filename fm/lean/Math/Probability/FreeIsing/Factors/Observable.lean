@@ -1,6 +1,6 @@
-import probability.free_ising.spins.Moments
-import probability.free_ising.trees.Koopman
-import probability.free_ising.trees.RootCorrelation
+import Probability.FreeIsing.Spins.Moments
+import Probability.FreeIsing.Trees.Koopman
+import Probability.FreeIsing.Trees.RootCorrelation
 
 namespace OAI
 

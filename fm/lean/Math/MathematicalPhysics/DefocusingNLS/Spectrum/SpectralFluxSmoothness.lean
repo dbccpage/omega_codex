@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxSystem
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxSystem
 import Mathlib.Analysis.ODE.PicardLindelof
 
 namespace OAI

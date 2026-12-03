@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.MaximumPolePositive
-import analysis.biholder_transport.regularity.ModifiedOuterNeighborhood
+import Analysis.BiholderTransport.LinearAlgebra.MaximumPolePositive
+import Analysis.BiholderTransport.Regularity.ModifiedOuterNeighborhood
 
 namespace OAI
 

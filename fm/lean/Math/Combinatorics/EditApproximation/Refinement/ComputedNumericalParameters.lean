@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.LocalOnlineMassBound
-import combinatorics.edit_approximation.refinement.ComputedEarlierInputBudget
-import combinatorics.edit_approximation.numerics.NumericalWork
+import Combinatorics.EditApproximation.Geometry.LocalOnlineMassBound
+import Combinatorics.EditApproximation.Refinement.ComputedEarlierInputBudget
+import Combinatorics.EditApproximation.Numerics.NumericalWork
 
 namespace OAI
 

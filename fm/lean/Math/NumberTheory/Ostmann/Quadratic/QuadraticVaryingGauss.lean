@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticWeightedGaussBound
-import number_theory.ostmann.quadratic.QuadraticVaryingBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticWeightedGaussBound
+import NumberTheory.Ostmann.Quadratic.QuadraticVaryingBilinear
 
 namespace OAI
 

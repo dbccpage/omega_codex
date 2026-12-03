@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryHeadSourceFacts
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteQueryPlan
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryHeadSourceFacts
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteQueryPlan
 
 /-! Actual addressed factor lookup and reindexed source packing have the
 same factor slot. The physical selected factor lists are complete color

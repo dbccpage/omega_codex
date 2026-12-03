@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.ChernLuMaximum
-import geometry.prescribed_potential.MetricInverseTrace
-import geometry.prescribed_potential.PathFrameBounds
-import geometry.prescribed_potential.PathPotentialBound
-import geometry.prescribed_potential.PathRicci
+import Geometry.PrescribedPotential.ChernLuMaximum
+import Geometry.PrescribedPotential.MetricInverseTrace
+import Geometry.PrescribedPotential.PathFrameBounds
+import Geometry.PrescribedPotential.PathPotentialBound
+import Geometry.PrescribedPotential.PathRicci
 
 namespace OAI
 

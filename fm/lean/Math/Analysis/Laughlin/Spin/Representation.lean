@@ -1,5 +1,5 @@
-import analysis.laughlin.polynomial.SymmetricTensorRange
-import analysis.laughlin.spin.Haar
+import Analysis.Laughlin.Polynomial.SymmetricTensorRange
+import Analysis.Laughlin.Spin.Haar
 
 namespace OAI
 

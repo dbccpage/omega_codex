@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.EmbeddedCechDifferential
-import algebraic_geometry.hilbert_scheme.presentations.cech.DimensionShift
+import AlgebraicGeometry.HilbertScheme.Presentations.EmbeddedCechDifferential
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.DimensionShift
 
 /-! # Embedded Cech Exactness -/
 

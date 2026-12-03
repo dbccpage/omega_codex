@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallRepairCodeProgram
+import Combinatorics.ContingencyTables.Sampling.SmallRepairCodeProgram
 
 namespace OAI
 

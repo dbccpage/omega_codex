@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.HistoryMarginals
+import MathematicalPhysics.Heisenberg.HistoryMarginals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetFits
-import hierarchy.DescentScheduledPaddedReady
+import Hierarchy.DescentRegisteredResetFits
+import Hierarchy.DescentScheduledPaddedReady
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.RegisterTimeline

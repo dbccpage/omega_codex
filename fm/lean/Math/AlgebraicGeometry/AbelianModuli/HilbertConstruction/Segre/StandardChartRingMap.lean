@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.StandardGradedMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.MapRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.StandardGradedMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.MapRecognition
 
 /-! # Standard Chart Ring Map -/
 

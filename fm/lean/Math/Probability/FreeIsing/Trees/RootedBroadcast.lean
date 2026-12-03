@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FairSpin
-import probability.free_ising.trees.Parents
+import Probability.FreeIsing.Estimates.FairSpin
+import Probability.FreeIsing.Trees.Parents
 
 namespace OAI
 

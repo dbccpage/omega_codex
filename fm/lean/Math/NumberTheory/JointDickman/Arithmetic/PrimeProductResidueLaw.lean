@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductResidueInterval
-import number_theory.joint_dickman.arithmetic.PrimeProductLocalLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeProductResidueInterval
+import NumberTheory.JointDickman.Arithmetic.PrimeProductLocalLaw
 
 namespace OAI
 

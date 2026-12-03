@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.CoreApplyHolder
-import analysis.ancient_flat.regularity.HolderProducts
+import Analysis.AncientFlat.Regularity.CoreApplyHolder
+import Analysis.AncientFlat.Regularity.HolderProducts
 
 namespace OAI
 noncomputable section

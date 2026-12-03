@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ExponentialWeight
+import Analysis.IrrationalRotation.Model.ExponentialWeight
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Topology.Piecewise
 

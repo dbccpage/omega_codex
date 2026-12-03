@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankJoint
-import computability.border_vnp.PackedCellAddressCircuit
+import Computability.BorderVNP.PackedBankJoint
+import Computability.BorderVNP.PackedCellAddressCircuit
 
 /-! # Physical site and cable addresses of the seed packet operands
 

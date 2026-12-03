@@ -1,11 +1,11 @@
-import three_flat.diagonal.TraceIterationLimits
-import three_flat.diagonal.NavigationRecordedArrayBounds
-import three_flat.diagonal.TraceStageConstants
-import hierarchy.TraceShrinkArchivePass
-import hierarchy.TraceRefreshArchivePass
-import three_flat.diagonal.NavigationArchiveVisit
-import three_flat.diagonal.NavigationQuotaImage
-import three_flat.diagonal.PhysicalProgramRecords
+import ThreeFlat.Diagonal.TraceIterationLimits
+import ThreeFlat.Diagonal.NavigationRecordedArrayBounds
+import ThreeFlat.Diagonal.TraceStageConstants
+import Hierarchy.TraceShrinkArchivePass
+import Hierarchy.TraceRefreshArchivePass
+import ThreeFlat.Diagonal.NavigationArchiveVisit
+import ThreeFlat.Diagonal.NavigationQuotaImage
+import ThreeFlat.Diagonal.PhysicalProgramRecords
 
 namespace OAI
 /-! # Site and wire reconstruction along a width-parametric native chronology

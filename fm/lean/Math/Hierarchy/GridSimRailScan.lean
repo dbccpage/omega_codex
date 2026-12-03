@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalPinsNat
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Native publication of the selected cell and touch of every simulated rail

@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.PartitionIsometry
-import topology.coarse_assembly.BlockOperators
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.PartitionIsometry
+import Topology.CoarseAssembly.BlockOperators
 
 namespace OAI
 

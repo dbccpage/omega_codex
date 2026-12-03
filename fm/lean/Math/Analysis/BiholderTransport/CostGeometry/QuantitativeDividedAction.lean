@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.JetPullback
-import analysis.biholder_transport.regularity.PrefixAction
-import analysis.biholder_transport.calculus.CompactParameterJets
+import Analysis.BiholderTransport.Calculus.JetPullback
+import Analysis.BiholderTransport.Regularity.PrefixAction
+import Analysis.BiholderTransport.Calculus.CompactParameterJets
 
 namespace OAI
 

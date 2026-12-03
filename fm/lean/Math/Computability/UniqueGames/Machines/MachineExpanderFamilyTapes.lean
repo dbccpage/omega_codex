@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineExpanderTableProgramLemmas
+import Computability.UniqueGames.Machines.MachineExpanderTableProgramLemmas
 
 namespace OAI
 

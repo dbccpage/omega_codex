@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.DensityEdgeSafeTriangle
+import Combinatorics.TriangleRemoval.Asymptotics.DensityEdgeSafeTriangle
 
 namespace OAI
 

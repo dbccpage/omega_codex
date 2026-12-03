@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.moments.MomentContraction
-import analysis.mutually_unbiased.pair_semantics.Coordinates
-import analysis.mutually_unbiased.pair_semantics.Nodes7
-import analysis.mutually_unbiased.pair_semantics.Values7
+import Analysis.MutuallyUnbiased.Moments.MomentContraction
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes7
+import Analysis.MutuallyUnbiased.PairSemantics.Values7
 
 namespace OAI
 

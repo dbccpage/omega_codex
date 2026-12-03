@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.BlowupEveryPoint
-import algebraic_geometry.resolution.blowups.boundary.OpenChartRestriction
+import AlgebraicGeometry.Resolution.Blowups.Boundary.BlowupEveryPoint
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartRestriction
 
 /-! # Boundary Blowup Every Point -/
 

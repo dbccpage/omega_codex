@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.Lattices
-import algebraic_geometry.abelian_scheme.central_action.PolarizedKernels
-import algebraic_geometry.abelian_scheme.central_action.GenericModuli
+import AlgebraicGeometry.AbelianScheme.CentralAction.Lattices
+import AlgebraicGeometry.AbelianScheme.CentralAction.PolarizedKernels
+import AlgebraicGeometry.AbelianScheme.CentralAction.GenericModuli
 
 /-! # Scalar Kernels -/
 

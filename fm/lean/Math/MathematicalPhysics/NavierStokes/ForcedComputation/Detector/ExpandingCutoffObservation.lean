@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingMovingCutoff
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingMovingCutoff
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingObservation
 
 namespace OAI
 

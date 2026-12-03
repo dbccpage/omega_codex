@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Schedule
-import combinatorics.thin_trees.continuation.Start
+import Combinatorics.ThinTrees.Continuation.Schedule
+import Combinatorics.ThinTrees.Continuation.Start
 
 namespace OAI
 

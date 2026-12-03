@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialLocalization
+import Analysis.LipschitzHilbert.Estimates.PolynomialLocalization
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

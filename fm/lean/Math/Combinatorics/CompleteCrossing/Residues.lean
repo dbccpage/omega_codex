@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Hill
+import Combinatorics.CompleteCrossing.Hill
 import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Nat.ModEq
 import Mathlib.Data.Nat.Prime.Basic

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CyclicKernelGrowth
-import group_theory.polycyclic_recognition.algebra.GromovInput
-import group_theory.polycyclic_recognition.analysis.WordBallEscape
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicKernelGrowth
+import GroupTheory.PolycyclicRecognition.Algebra.GromovInput
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallEscape
 
 namespace OAI
 

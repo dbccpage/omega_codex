@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateModularTransport
-import analysis.kadison_kastler.ModularStateAction
+import Analysis.KadisonKastler.StateModularTransport
+import Analysis.KadisonKastler.ModularStateAction
 
 namespace OAI
 

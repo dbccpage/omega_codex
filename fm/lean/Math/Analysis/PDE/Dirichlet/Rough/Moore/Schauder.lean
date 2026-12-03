@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.moore.Approximation
-import analysis.pde.dirichlet.periodic.MooreBarrierBound
+import Analysis.PDE.Dirichlet.Rough.Moore.Approximation
+import Analysis.PDE.Dirichlet.Periodic.MooreBarrierBound
 
 open Set Module Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder BoundedContinuousFunction

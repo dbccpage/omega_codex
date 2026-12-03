@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SquareZero
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SquareZero
 import Mathlib.AlgebraicGeometry.Stalk
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 

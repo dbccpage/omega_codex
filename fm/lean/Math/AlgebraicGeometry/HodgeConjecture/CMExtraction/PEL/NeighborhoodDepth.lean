@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdelicContainment
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicContainment
 
 /-! # Neighborhood Depth -/
 

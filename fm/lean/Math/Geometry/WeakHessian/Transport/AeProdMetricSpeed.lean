@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.RestrictCurve
+import Geometry.WeakHessian.Transport.RestrictCurve
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import number_theory.ostmann.tree.RationalTreeLeaves
+import NumberTheory.Ostmann.Tree.RationalTreeLeaves
 
 namespace OAI
 

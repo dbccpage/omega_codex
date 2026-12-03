@@ -1,4 +1,4 @@
-import computability.fourier_transform.PolynomialBounds
+import Computability.FourierTransform.PolynomialBounds
 
 namespace OAI
 

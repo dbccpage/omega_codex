@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FamilyOperationParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FamilyOperationParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterLoci
 
 /-! # Family Powers -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.complex_bounds.CW75ReorderedFinite
+import LinearAlgebra.MatrixMultiplication.ComplexBounds.CW75ReorderedFinite
 
 namespace OAI
 

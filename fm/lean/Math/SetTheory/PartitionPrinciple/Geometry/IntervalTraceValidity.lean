@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.IntervalSequenceFormulas
+import SetTheory.PartitionPrinciple.Definability.IntervalSequenceFormulas
 
 namespace OAI
 

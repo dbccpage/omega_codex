@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.affine.IntrinsicCoefficientHom
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineMap
-import number_theory.padic_hodge.integral_comparison.intrinsic.CoefficientPurity
-import number_theory.padic_hodge.integral_comparison.affine.CoefficientRestriction
-import number_theory.padic_hodge.integral_comparison.affine.HomSectionsEquiv
-import number_theory.padic_hodge.integral_comparison.SurjectiveScalarHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.IntrinsicCoefficientHom
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineMap
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.CoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoefficientRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomSectionsEquiv
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveScalarHom
 
 /-! # Coefficient Point Evaluation -/
 

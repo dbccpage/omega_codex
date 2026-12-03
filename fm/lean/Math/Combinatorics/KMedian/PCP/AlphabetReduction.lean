@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.Queries
+import Combinatorics.KMedian.PCP.Queries
 
 namespace OAI
 

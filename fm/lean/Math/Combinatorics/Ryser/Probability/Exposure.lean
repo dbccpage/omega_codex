@@ -1,5 +1,5 @@
-import combinatorics.ryser.probability.Product
-import combinatorics.ryser.probability.RareAnchor
+import Combinatorics.Ryser.Probability.Product
+import Combinatorics.Ryser.Probability.RareAnchor
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

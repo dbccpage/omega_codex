@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.WeightedConservation
-import geometry.weak_hessian.transport.EntropyCoupling
+import Geometry.WeakHessian.LocalBounds.WeightedConservation
+import Geometry.WeakHessian.Transport.EntropyCoupling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.PrimeLocalizationUnitUniqueness
+import AlgebraicGeometry.HilbertScheme.Presentations.PrimeLocalizationUnitUniqueness
 
 /-! # Prime Localization Unit Exponent -/
 

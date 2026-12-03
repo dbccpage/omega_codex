@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleAnalyticFactorization
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleAnalyticFactorization
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 namespace OAI

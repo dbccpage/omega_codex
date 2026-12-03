@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.FrankWolfeRAMBits
-import optimization.linear_programming.geometry.FrankWolfeRAMIndexFrame
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMBits
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMIndexFrame
 
 namespace OAI
 namespace Optimization

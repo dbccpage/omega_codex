@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.DyadicValueBounds
+import NumberTheory.TotientAsymptotic.DyadicValueBounds
 
 namespace OAI
 

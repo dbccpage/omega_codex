@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedSmoothUnramified
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaSmoothExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Product
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedSmoothUnramified
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaSmoothExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Product
 
 /-! # Unramified Extension -/
 

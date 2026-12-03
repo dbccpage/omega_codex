@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.EligibleEnergy
-import number_theory.dirichlet_l.moments.RadialEligibleEnergy
-import number_theory.dirichlet_l.moments.InductionEnergy
+import NumberTheory.DirichletL.Moments.EligibleEnergy
+import NumberTheory.DirichletL.Moments.RadialEligibleEnergy
+import NumberTheory.DirichletL.Moments.InductionEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.IntegratedTruncatedControl
-import analysis.coulomb_ionization.variational.ShortRangePotential
+import Analysis.CoulombIonization.Variational.IntegratedTruncatedControl
+import Analysis.CoulombIonization.Variational.ShortRangePotential
 
 namespace OAI
 

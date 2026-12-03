@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FiniteSectorPartition
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteSectorPartition
 
 namespace OAI
 

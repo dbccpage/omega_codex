@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticCancellation
-import geometry.surface_immersion.correction.PolynomialSolveFactors
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveFactors
 
 namespace OAI
 

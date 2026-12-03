@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPriorHeaderWords
+import Hierarchy.DescentDatedPriorHeaderWords
 
 namespace OAI
 /-! A single measured prior adjacency gives all of the original signed

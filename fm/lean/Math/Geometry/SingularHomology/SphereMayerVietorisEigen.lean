@@ -1,7 +1,7 @@
-import geometry.singular_homology.SmallCoverMayerVietoris
-import dynamics.entropy_counterexample.SphereOverlapDoubling
-import dynamics.entropy_counterexample.SphereSquareEquator
-import geometry.singular_homology.CircleHomologySupport
+import Geometry.SingularHomology.SmallCoverMayerVietoris
+import Dynamics.EntropyCounterexample.SphereOverlapDoubling
+import Dynamics.EntropyCounterexample.SphereSquareEquator
+import Geometry.SingularHomology.CircleHomologySupport
 
 namespace OAI
 

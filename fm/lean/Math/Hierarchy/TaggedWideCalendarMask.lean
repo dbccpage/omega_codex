@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideStoredPadding
-import hierarchy.TaggedWideLeafBanks
-import hierarchy.TaggedWideLeafWorkspace
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedWideStoredPadding
+import Hierarchy.TaggedWideLeafBanks
+import Hierarchy.TaggedWideLeafWorkspace
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # One zero-suffix circuit at each physical positive-stack input bit -/

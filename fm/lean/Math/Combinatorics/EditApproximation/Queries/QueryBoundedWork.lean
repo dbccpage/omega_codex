@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QuerySourceWidths
-import combinatorics.edit_approximation.queries.QueryRestrictionCost
+import Combinatorics.EditApproximation.Queries.QuerySourceWidths
+import Combinatorics.EditApproximation.Queries.QueryRestrictionCost
 
 namespace OAI
 

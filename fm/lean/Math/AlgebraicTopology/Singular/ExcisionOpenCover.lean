@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.CoverSmallQuasiIso
-import algebraic_topology.singular.SubdivisionAffineRelativeMesh
-import algebraic_topology.singular.SubdivisionAffineSupport
+import AlgebraicTopology.Singular.CoverSmallQuasiIso
+import AlgebraicTopology.Singular.SubdivisionAffineRelativeMesh
+import AlgebraicTopology.Singular.SubdivisionAffineSupport
 
 /-! # Excision Open Cover -/
 

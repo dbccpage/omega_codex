@@ -1,6 +1,6 @@
-import hierarchy.DescentStencilLaneRoom
-import hierarchy.DescentResetStencilCalendar
-import hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentStencilLaneRoom
+import Hierarchy.DescentResetStencilCalendar
+import Hierarchy.DescentNamedResetAtlas
 
 namespace OAI
 /-! The public endpoint pitch also certifies the two signed stencil operand sizes in the

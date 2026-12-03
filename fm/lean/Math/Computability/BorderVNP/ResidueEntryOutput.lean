@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryInput
-import computability.border_vnp.ResidueEntryFieldGridGuard
+import Computability.BorderVNP.ResidueEntryInput
+import Computability.BorderVNP.ResidueEntryFieldGridGuard
 
 /-! # Output wiring of the variable residue-entry verifier
 

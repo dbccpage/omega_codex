@@ -1,5 +1,5 @@
-import geometry.ruled_covering.Main
-import geometry.cylinder_covering.ruled.ZeroDiagonalDefinitions
+import Geometry.RuledCovering.Main
+import Geometry.CylinderCovering.Ruled.ZeroDiagonalDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.potentials.GradientCoordinates
+import Geometry.WeakMTW.Potentials.GradientCoordinates
 
 namespace OAI
 

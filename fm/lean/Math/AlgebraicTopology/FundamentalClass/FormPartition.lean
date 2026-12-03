@@ -1,5 +1,5 @@
-import algebraic_topology.fundamental_class.TopEvaluation
-import analysis.differential_forms.manifold.FunctionMultiplication
+import AlgebraicTopology.FundamentalClass.TopEvaluation
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
 
 /-! # Form Partition -/
 

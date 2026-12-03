@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensitySeparatedCount
-import number_theory.ostmann.zero_density.DensityZeroBins
+import NumberTheory.Ostmann.ZeroDensity.DensitySeparatedCount
+import NumberTheory.Ostmann.ZeroDensity.DensityZeroBins
 
 namespace OAI
 

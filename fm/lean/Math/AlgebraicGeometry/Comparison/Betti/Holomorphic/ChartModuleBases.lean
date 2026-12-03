@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.ChartIso
-import algebraic_geometry.comparison.betti.holomorphic.IntrinsicCoefficientAction
-import algebraic_geometry.comparison.betti.SemilinearBasisTransport
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartIso
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.IntrinsicCoefficientAction
+import AlgebraicGeometry.Comparison.Betti.SemilinearBasisTransport
 
 /-! # Chart Module Bases -/
 

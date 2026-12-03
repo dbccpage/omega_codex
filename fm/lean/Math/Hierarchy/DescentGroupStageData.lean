@@ -1,7 +1,7 @@
-import hierarchy.DescentStageMeasures
-import hierarchy.DescentCommonGroups
-import hierarchy.DescentSixPartyGadget
-import hierarchy.DescentHostDegree
+import Hierarchy.DescentStageMeasures
+import Hierarchy.DescentCommonGroups
+import Hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentHostDegree
 
 namespace OAI
 /-! # Physical coordinates and prices of a grouped compiler stage -/

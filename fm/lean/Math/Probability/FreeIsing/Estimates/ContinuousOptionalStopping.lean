@@ -1,5 +1,5 @@
 import Mathlib
-import probability.free_ising.estimates.RoundedStoppingTimes
+import Probability.FreeIsing.Estimates.RoundedStoppingTimes
 
 namespace OAI
 

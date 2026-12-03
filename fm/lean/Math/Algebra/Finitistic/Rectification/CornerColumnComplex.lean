@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.VertexColumnComplex
-import algebra.finitistic.rectification.TensorComplex
+import Algebra.Finitistic.Rectification.VertexColumnComplex
+import Algebra.Finitistic.Rectification.TensorComplex
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSobolevLocalization
-import mathematical_physics.defocusing_nls.linear.LocalizationWeightComparison
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSobolevLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.LocalizationWeightComparison
 
 namespace OAI
 

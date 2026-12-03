@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.Resolution
-import algebraic_geometry.comparison.betti.ComplexHypercohomologyForget
-import algebraic_geometry.comparison.betti.sheaf.ResolutionTotal
+import AlgebraicGeometry.Comparison.Betti.Godement.Resolution
+import AlgebraicGeometry.Comparison.Betti.ComplexHypercohomologyForget
+import AlgebraicGeometry.Comparison.Betti.Sheaf.ResolutionTotal
 
 /-! # Bicomplex -/
 

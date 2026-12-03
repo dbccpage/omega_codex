@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordTuple
-import combinatorics.low_space_subset_sum.counting.SamplerAttempts
+import Combinatorics.LowSpaceSubsetSum.Word.WordTuple
+import Combinatorics.LowSpaceSubsetSum.Counting.SamplerAttempts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPerturbationReaction
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPerturbationReaction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PositiveDensityInverse
+import Geometry.SurfaceImmersion.Geometry.PositiveDensityInverse
 
 namespace OAI
 

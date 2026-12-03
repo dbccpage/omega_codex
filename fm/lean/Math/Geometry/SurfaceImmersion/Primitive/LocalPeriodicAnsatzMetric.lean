@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.LocalPeriodicPolynomialExpansion
-import geometry.surface_immersion.primitive.LocalPeriodicFiniteAnsatz
-import geometry.surface_immersion.geometry.FiniteSeriesAlgebra
+import Geometry.SurfaceImmersion.Correction.LocalPeriodicPolynomialExpansion
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicFiniteAnsatz
+import Geometry.SurfaceImmersion.Geometry.FiniteSeriesAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.SiteFourierHaarMean
-import combinatorics.progressions.geometry.GeometricRetainedCommonCover
+import Combinatorics.Progressions.Fourier.SiteFourierHaarMean
+import Combinatorics.Progressions.Geometry.GeometricRetainedCommonCover
 
 namespace OAI
 

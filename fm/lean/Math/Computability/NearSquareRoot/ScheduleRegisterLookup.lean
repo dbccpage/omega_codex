@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.near_square_root.ScheduleRegisterConstructors
-import computability.integer_multiplication.code.FoldLeft
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.NearSquareRoot.ScheduleRegisterConstructors
+import Computability.IntegerMultiplication.Code.FoldLeft
 
 /-! # Finite transition tables on a single data register
 

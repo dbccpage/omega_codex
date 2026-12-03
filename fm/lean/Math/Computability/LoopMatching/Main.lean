@@ -1,6 +1,6 @@
-import computability.loop_matching.MachineMain
-import computability.loop_matching.ExpandCount
-import computability.loop_matching.SparseBoundary
+import Computability.LoopMatching.MachineMain
+import Computability.LoopMatching.ExpandCount
+import Computability.LoopMatching.SparseBoundary
 
 namespace OAI
 

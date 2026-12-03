@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Algebra.Pi
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
-import algebraic_geometry.plane_curves.AssociatedBundles
-import algebraic_geometry.plane_curves.CubicMap
-import algebraic_geometry.plane_curves.CubicRelations
-import algebraic_geometry.plane_curves.ProjectiveTopology
+import AlgebraicGeometry.PlaneCurves.AssociatedBundles
+import AlgebraicGeometry.PlaneCurves.CubicMap
+import AlgebraicGeometry.PlaneCurves.CubicRelations
+import AlgebraicGeometry.PlaneCurves.ProjectiveTopology
 
 namespace OAI
 

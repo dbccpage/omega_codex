@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SmoothSpatialCostBudget
-import combinatorics.progressions.probability.SmoothSelectedSpatialLaw
+import Combinatorics.Progressions.Geometry.SmoothSpatialCostBudget
+import Combinatorics.Progressions.Probability.SmoothSelectedSpatialLaw
 
 namespace OAI
 

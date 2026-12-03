@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine.OrderedInjective
-import number_theory.padic_hodge.integral_comparison.principal.InjectiveIntegerRows
-import number_theory.padic_hodge.integral_comparison.principal.SupportedCover
-import number_theory.padic_hodge.integral_comparison.presheaf.CoverCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrderedInjective
+import NumberTheory.PadicHodge.IntegralComparison.Principal.InjectiveIntegerRows
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SupportedCover
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CoverCoefficients
 
 /-! # Single Supported Cover -/
 

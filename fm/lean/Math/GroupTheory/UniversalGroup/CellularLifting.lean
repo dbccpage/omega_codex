@@ -1,4 +1,4 @@
-import group_theory.universal_group.CompactCells
+import GroupTheory.UniversalGroup.CompactCells
 
 namespace OAI
 

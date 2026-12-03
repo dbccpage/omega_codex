@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PairPrimeCosts
-import number_theory.two_point.bounds.MultiplicativePrimeProducts
+import NumberTheory.TwoPoint.Bounds.PairPrimeCosts
+import NumberTheory.TwoPoint.Bounds.MultiplicativePrimeProducts
 
 namespace OAI
 

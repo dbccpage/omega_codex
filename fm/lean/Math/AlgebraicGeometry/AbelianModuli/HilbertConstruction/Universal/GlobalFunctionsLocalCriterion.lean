@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsLocalRingCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.GlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsLocalRingCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.GlobalFunctions
 
 /-! # Global Functions Local Criterion -/
 

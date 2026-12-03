@@ -1,6 +1,6 @@
-import computability.border_vnp.CellEmitRange
-import computability.border_vnp.CellEmitWord
-import computability.border_vnp.CellSerializedLength
+import Computability.BorderVNP.CellEmitRange
+import Computability.BorderVNP.CellEmitWord
+import Computability.BorderVNP.CellSerializedLength
 
 /-! # Concatenating static record bodies into a compact command sequence -/
 

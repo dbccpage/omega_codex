@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInheritedSources
-import three_flat.ram.HistoryStageNumericTape
+import ThreeFlat.RAM.HistoryInheritedSources
+import ThreeFlat.RAM.HistoryStageNumericTape
 
 namespace OAI
 /-! # Real cached gate rows and arities in the chosen rewrite's stage order -/

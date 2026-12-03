@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.L2MeasureInclusion
+import Analysis.CoulombRadii.FormDomain.L2MeasureInclusion
 
 namespace OAI
 

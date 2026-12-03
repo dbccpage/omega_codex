@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.StructureCohomologyFieldBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FieldFiberCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.StructureCohomologyFieldBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FieldFiberCohomology
 
 /-! # Field Cohomology Bound -/
 

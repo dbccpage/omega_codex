@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ExtremalConjugationEntries
-import number_theory.duke_prime_degree.geometry.RemainingRootHolonomy
+import NumberTheory.DukePrimeDegree.Geometry.ExtremalConjugationEntries
+import NumberTheory.DukePrimeDegree.Geometry.RemainingRootHolonomy
 
 namespace OAI
 

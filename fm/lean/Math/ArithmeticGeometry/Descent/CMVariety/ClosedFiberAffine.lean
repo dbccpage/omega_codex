@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.FiberChartProjection
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothClosedImmersion
+import ArithmeticGeometry.Descent.CMVariety.FiberChartProjection
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothClosedImmersion
 
 /-! # Closed Fiber Affine -/
 

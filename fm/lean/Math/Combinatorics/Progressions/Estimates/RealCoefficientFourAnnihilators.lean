@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RealFourAnnihilatorKernel
+import Combinatorics.Progressions.Linear.RealFourAnnihilatorKernel
 
 namespace OAI
 

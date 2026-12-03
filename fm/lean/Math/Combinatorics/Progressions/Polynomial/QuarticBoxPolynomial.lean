@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.QuarticBoxStepDrop
+import Combinatorics.Progressions.Geometry.QuarticBoxStepDrop
 
 namespace OAI
 

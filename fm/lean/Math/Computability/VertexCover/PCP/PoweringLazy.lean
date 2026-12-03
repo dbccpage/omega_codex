@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.SpectralReturn
-import computability.vertex_cover.pcp.LazySmoothing
+import Computability.VertexCover.PCP.SpectralReturn
+import Computability.VertexCover.PCP.LazySmoothing
 
 namespace OAI
 

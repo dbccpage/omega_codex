@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPaddingLayout
-import computability.border_vnp.CubeScatterHostPins
-import computability.border_vnp.CubePairDirectory
+import Computability.BorderVNP.CubeScatterPaddingLayout
+import Computability.BorderVNP.CubeScatterHostPins
+import Computability.BorderVNP.CubePairDirectory
 
 /-! # The native suffix checks test every physical padding pin
 

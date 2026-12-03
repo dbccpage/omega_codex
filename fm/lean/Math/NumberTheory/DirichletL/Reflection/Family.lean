@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Independent
+import NumberTheory.DirichletL.Reflection.Independent
 
 namespace OAI
 

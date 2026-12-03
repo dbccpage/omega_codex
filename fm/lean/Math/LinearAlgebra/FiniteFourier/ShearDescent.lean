@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.LayerSynchronization
-import linear_algebra.finite_fourier.ScalarDescent
-import linear_algebra.finite_fourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.ScalarDescent
+import LinearAlgebra.FiniteFourier.CircuitParallel
 
 /-! # Base change for the shear layers of a grid word -/
 

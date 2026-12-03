@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.MostowskiCollapse
-import computability.degree_rigidity.syntax.FormulaIsomorphism
+import Computability.DegreeRigidity.SetModels.MostowskiCollapse
+import Computability.DegreeRigidity.Syntax.FormulaIsomorphism
 
 namespace OAI
 

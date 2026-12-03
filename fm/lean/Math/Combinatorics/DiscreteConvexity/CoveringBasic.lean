@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.Basic
+import Combinatorics.DiscreteConvexity.Basic
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Powerset

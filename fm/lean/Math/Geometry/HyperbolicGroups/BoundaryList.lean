@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.IndexedFace
-import geometry.hyperbolic_groups.PermErasePair
+import Geometry.HyperbolicGroups.IndexedFace
+import Geometry.HyperbolicGroups.PermErasePair
 
 namespace OAI
 

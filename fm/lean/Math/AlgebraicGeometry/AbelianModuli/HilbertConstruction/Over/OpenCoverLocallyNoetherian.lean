@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyOpenCover
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Open Cover Locally Noetherian -/

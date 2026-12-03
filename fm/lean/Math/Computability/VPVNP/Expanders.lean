@@ -1,7 +1,7 @@
-import computability.vpvnp.ExpanderOrders
-import computability.vpvnp.SparseGrassmannFamily
-import computability.vpvnp.GrassmannInequality
-import computability.vpvnp.WalkDenominators
+import Computability.VPVNP.ExpanderOrders
+import Computability.VPVNP.SparseGrassmannFamily
+import Computability.VPVNP.GrassmannInequality
+import Computability.VPVNP.WalkDenominators
 
 /-!
 # Expanders from uniform exclusion of a Euclidean cube

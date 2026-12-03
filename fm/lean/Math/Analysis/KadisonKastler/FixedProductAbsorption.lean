@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedTwoRatioProduct
-import analysis.kadison_kastler.PublishedPointedOperations
+import Analysis.KadisonKastler.PublishedTwoRatioProduct
+import Analysis.KadisonKastler.PublishedPointedOperations
 
 namespace OAI
 

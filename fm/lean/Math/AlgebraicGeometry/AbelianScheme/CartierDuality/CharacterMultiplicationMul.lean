@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupSheaf
 
 /-! # Character Multiplication Mul -/
 

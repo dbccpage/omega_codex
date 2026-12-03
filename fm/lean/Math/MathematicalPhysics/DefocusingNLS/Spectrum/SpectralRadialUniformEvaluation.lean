@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialRepresentative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialRepresentative
 import Mathlib.Topology.UniformSpace.UniformApproximation
 
 namespace OAI

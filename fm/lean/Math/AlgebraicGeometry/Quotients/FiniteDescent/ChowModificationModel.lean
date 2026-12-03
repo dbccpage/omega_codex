@@ -1,9 +1,9 @@
-import algebraic_geometry.quotients.finite_descent.AffineCompactificationOf
-import algebraic_geometry.quotients.finite_descent.AffineCover
-import algebraic_geometry.quotients.finite_descent.ProperProduct
-import algebraic_geometry.quotients.finite_descent.GraphClosureIs
-import algebraic_geometry.quotients.finite_descent.PullbackEmbeddingOf
-import algebraic_geometry.quotients.finite_descent.ChowEmbeddingClosed
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCompactificationOf
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCover
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperProduct
+import AlgebraicGeometry.Quotients.FiniteDescent.GraphClosureIs
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackEmbeddingOf
+import AlgebraicGeometry.Quotients.FiniteDescent.ChowEmbeddingClosed
 
 /-! # Chow Modification Model -/
 

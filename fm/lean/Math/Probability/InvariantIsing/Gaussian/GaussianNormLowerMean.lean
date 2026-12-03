@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianCoordinateNorm
+import Probability.InvariantIsing.Gaussian.GaussianCoordinateNorm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.CharacterFamilyLine
-import algebraic_geometry.picard.poincare_bundle.DescentComponentIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.GlobalPullbackFrame
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterFamilyLine
+import AlgebraicGeometry.Picard.PoincareBundle.DescentComponentIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalPullbackFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Character Family Frames -/
 

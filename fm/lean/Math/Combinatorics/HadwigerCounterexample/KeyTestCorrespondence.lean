@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ScriptGramCorrespondence
+import Combinatorics.HadwigerCounterexample.ScriptGramCorrespondence
 
 namespace OAI
 

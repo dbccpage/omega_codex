@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.square.L2
-import analysis.fourier.wave.Multiplier
+import Analysis.Fourier.SquareFunction.Square.L2
+import Analysis.Fourier.Wave.Multiplier
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallBVarianceRemainder
-import number_theory.cubic_moment.estimates.ThinAnnulusCount
-import number_theory.cubic_moment.estimates.SchwartzLattice
+import NumberTheory.CubicMoment.Estimates.SmallBVarianceRemainder
+import NumberTheory.CubicMoment.Estimates.ThinAnnulusCount
+import NumberTheory.CubicMoment.Estimates.SchwartzLattice
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentPeerRankFits
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentResetTrunkIssue
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.DescentPeerRankFits
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentResetTrunkIssue
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProtocolRAMRowChoiceFits
 
 namespace OAI
 /-! # Build the one trunk descriptor per original host from the written neighbor list -/

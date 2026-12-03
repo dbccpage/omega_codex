@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.CasimirOperatorPowBound
-import measure_theory.falconer_completion.estimates.ComplexIteratedDerivTsupport2
+import MeasureTheory.FalconerCompletion.Estimates.CasimirOperatorPowBound
+import MeasureTheory.FalconerCompletion.Estimates.ComplexIteratedDerivTsupport2
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFJointLoss
-import probability.sk_barriers.locking.NarrowCoefficientBound
+import Probability.SKBarriers.Parisi.CDFJointLoss
+import Probability.SKBarriers.Locking.NarrowCoefficientBound
 
 namespace OAI
 

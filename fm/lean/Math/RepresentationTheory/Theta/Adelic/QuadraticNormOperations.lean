@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.QuadraticNormChart
-import representation_theory.theta.adelic.SpecialUnitary
-import representation_theory.weil.local.SquareBall
+import RepresentationTheory.Theta.Adelic.QuadraticNormChart
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
+import RepresentationTheory.Weil.Local.SquareBall
 
 /-! # Quadratic Norm Operations -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.JointCalculus
+import MathematicalPhysics.NavierStokes.VelocityDetection.JointCalculus
 
 namespace OAI
 

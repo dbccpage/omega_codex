@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityGaussianReplica
+import Probability.Perceptron.Cavity.CavityGaussianReplica
 
 namespace OAI
 

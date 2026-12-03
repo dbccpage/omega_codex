@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.UnitBoxAverage
+import Analysis.Conductivity.Geometry.UnitBoxAverage
 
 namespace OAI
 

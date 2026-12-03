@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkCDReadBounds
-import computability.vpvnp.PairShrinkDescriptorReads
-import computability.vpvnp.PairShrinkPartyABReads
-import computability.vpvnp.PairSimulationMapHandlerAction
+import Computability.VPVNP.PairShrinkCDReadBounds
+import Computability.VPVNP.PairShrinkDescriptorReads
+import Computability.VPVNP.PairShrinkPartyABReads
+import Computability.VPVNP.PairSimulationMapHandlerAction
 
 /-!
 # External reads of the six-register shrink map writer

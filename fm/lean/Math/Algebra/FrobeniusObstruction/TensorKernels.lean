@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.TensorCohomology
-import algebra.frobenius_obstruction.CycleTransfer
+import Algebra.FrobeniusObstruction.TensorCohomology
+import Algebra.FrobeniusObstruction.CycleTransfer
 
 namespace OAI
 

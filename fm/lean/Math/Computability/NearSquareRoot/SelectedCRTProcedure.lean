@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTBatchEffectiveNamed
-import computability.near_square_root.FixedCandidateCRTProcedureProfile
-import computability.near_square_root.FixedCandidateNativeFiles
+import Computability.NearSquareRoot.FixedCandidateCRTBatchEffectiveNamed
+import Computability.NearSquareRoot.FixedCandidateCRTProcedureProfile
+import Computability.NearSquareRoot.FixedCandidateNativeFiles
 
 /-! # The two effective CRT procedures for the joint multiplication selector -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSideSites
-import hierarchy.ProtocolRAMTurnRead
+import Hierarchy.TaggedWireSideSites
+import Hierarchy.ProtocolRAMTurnRead
 
 namespace OAI
 /-! # The two native role-bank reads select the actual signed spine references -/

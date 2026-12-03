@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BilateralBlockWords
-import analysis.kadison_kastler.BilateralL2Transport
-import analysis.kadison_kastler.UnitaryCoordinateFunctions
+import Analysis.KadisonKastler.BilateralBlockWords
+import Analysis.KadisonKastler.BilateralL2Transport
+import Analysis.KadisonKastler.UnitaryCoordinateFunctions
 
 namespace OAI
 

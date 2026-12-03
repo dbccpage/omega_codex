@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Hecke
-import representation_theory.theta.geometric.intrinsic.Hecke
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Hecke
+import RepresentationTheory.Theta.Geometric.Intrinsic.Hecke
 
 /-! # Coset Shift -/
 

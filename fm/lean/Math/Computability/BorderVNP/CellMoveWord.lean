@@ -1,4 +1,4 @@
-import computability.border_vnp.CellFragmentWords
+import Computability.BorderVNP.CellFragmentWords
 
 /-! # Order-preserving transfer of a generator word -/
 

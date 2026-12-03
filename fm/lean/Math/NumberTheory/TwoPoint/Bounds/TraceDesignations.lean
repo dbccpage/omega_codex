@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.LitConsistency
+import NumberTheory.TwoPoint.Bounds.LitConsistency
 
 namespace OAI
 

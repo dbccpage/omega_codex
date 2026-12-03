@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.slices.BorelAction
-import geometry.cat0_fillings.reconstruction.AtomGraphs
-import geometry.cat0_fillings.reconstruction.BorelAtoms
+import Geometry.CAT0Fillings.Slices.BorelAction
+import Geometry.CAT0Fillings.Reconstruction.AtomGraphs
+import Geometry.CAT0Fillings.Reconstruction.BorelAtoms
 
 namespace OAI
 

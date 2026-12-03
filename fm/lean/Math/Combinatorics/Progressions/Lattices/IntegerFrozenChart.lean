@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.BufferedSampledCurrentGradePhase
+import Combinatorics.Progressions.Polynomial.BufferedSampledCurrentGradePhase
 
 namespace OAI
 

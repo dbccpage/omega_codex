@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ArithmeticSplitWeights
-import number_theory.joint_dickman.arithmetic.DivisorProductMean
+import NumberTheory.JointDickman.Probability.ArithmeticSplitWeights
+import NumberTheory.JointDickman.Arithmetic.DivisorProductMean
 
 namespace OAI
 

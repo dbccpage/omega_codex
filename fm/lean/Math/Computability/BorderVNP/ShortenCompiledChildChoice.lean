@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCompiledSampleChoice
-import computability.border_vnp.ShortenEpochChoosePlaced
-import computability.border_vnp.ShortenPlacedMeasurements
+import Computability.BorderVNP.ShortenCompiledSampleChoice
+import Computability.BorderVNP.ShortenEpochChoosePlaced
+import Computability.BorderVNP.ShortenPlacedMeasurements
 
 /-! # The compiled samples at the measured child midpoint radius -/
 

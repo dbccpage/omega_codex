@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementRightIso
-import linear_algebra.spectral_books.port_graph.ReplacementRoundMap
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementRightIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundMap
 
 /-! # The right inverse on accepted finite map representatives -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedSpectrum
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalFamily
 
 namespace OAI
 

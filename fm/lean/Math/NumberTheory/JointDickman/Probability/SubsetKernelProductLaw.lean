@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.RemainderKernelEstimate
-import number_theory.joint_dickman.amplification.SignedPairPushforward
+import NumberTheory.JointDickman.Probability.RemainderKernelEstimate
+import NumberTheory.JointDickman.Amplification.SignedPairPushforward
 
 namespace OAI
 

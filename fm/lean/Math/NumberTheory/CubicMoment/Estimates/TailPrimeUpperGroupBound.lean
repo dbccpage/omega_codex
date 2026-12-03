@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.TailPrimeHighGroup
-import number_theory.cubic_moment.estimates.TailPrimeMiddleGroup
-import number_theory.cubic_moment.estimates.TailPrimeHeightRanges
-import number_theory.cubic_moment.estimates.PrimeBoxRange
+import NumberTheory.CubicMoment.Estimates.TailPrimeHighGroup
+import NumberTheory.CubicMoment.Estimates.TailPrimeMiddleGroup
+import NumberTheory.CubicMoment.Estimates.TailPrimeHeightRanges
+import NumberTheory.CubicMoment.Estimates.PrimeBoxRange
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.FlatBlockCalculus
-import analysis.affine_bernstein.NewtonBasis
-import analysis.affine_bernstein.TubeChartConstruction
-import analysis.affine_bernstein.TubeWeightAlgebra
+import Analysis.AffineBernstein.FlatBlockCalculus
+import Analysis.AffineBernstein.NewtonBasis
+import Analysis.AffineBernstein.TubeChartConstruction
+import Analysis.AffineBernstein.TubeWeightAlgebra
 
 namespace OAI
 

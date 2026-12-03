@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedFixedPathRecoveredJointGridComparison
+import Combinatorics.Progressions.Sampling.AllocatedFixedPathRecoveredJointGridComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.cyclic_series.Length
+import GroupTheory.CyclicSeries.Length
 import Mathlib.GroupTheory.Index
 
 namespace OAI

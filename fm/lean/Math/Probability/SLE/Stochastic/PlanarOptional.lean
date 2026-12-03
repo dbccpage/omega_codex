@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarCompensated
+import Probability.SLE.Stochastic.PlanarCompensated
 
 namespace OAI
 

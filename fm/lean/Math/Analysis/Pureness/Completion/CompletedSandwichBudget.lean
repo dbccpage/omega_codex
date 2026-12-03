@@ -1,6 +1,6 @@
-import analysis.pureness.completion.CompletedMainConstruction
-import analysis.pureness.completion.CompletedSourceLowerBound
-import analysis.pureness.divisibility.RankBudget
+import Analysis.Pureness.Completion.CompletedMainConstruction
+import Analysis.Pureness.Completion.CompletedSourceLowerBound
+import Analysis.Pureness.Divisibility.RankBudget
 
 namespace OAI
 noncomputable section

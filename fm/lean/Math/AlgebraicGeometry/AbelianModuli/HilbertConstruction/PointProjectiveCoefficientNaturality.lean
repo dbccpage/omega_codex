@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointPolynomialCoefficientNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.CoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointPolynomialCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.CoefficientNaturality
 
 /-! # Point Projective Coefficient Naturality -/
 

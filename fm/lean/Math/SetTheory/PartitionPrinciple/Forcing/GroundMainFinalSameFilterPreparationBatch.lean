@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralFilterLifts
-import set_theory.partition_principle.transfinite.GroundMainFinalPrefixPreparationBatches
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralFilterLifts
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainFinalPrefixPreparationBatches
 
 namespace OAI
 

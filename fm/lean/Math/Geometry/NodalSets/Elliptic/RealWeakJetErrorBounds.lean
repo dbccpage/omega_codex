@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealWeakJetProductBound
+import Geometry.NodalSets.Elliptic.RealWeakJetProductBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellReportRowSource
-import computability.border_vnp.CellLocalSweepWidth
-import computability.border_vnp.CellCQFMeasured
+import Computability.BorderVNP.CellReportRowSource
+import Computability.BorderVNP.CellLocalSweepWidth
+import Computability.BorderVNP.CellCQFMeasured
 
 /-! # Binary sizes of the local procedures used by one indexed subtotal row -/
 

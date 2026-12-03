@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedResetAtlas
-import hierarchy.DescentResetAtlasRoom
-import hierarchy.DescentResetMiddleCalendar
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentPhysicalResetBooks
+import Hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentResetAtlasRoom
+import Hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentPhysicalResetBooks
 
 namespace OAI
 /-! Word bounds and the final address of the literal root tables on the dated reset. -/

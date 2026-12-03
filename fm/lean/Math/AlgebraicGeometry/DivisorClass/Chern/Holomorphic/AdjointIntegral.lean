@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointPointPairs
-import algebraic_geometry.divisor_class.chern.holomorphic.FormCompletion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointPointPairs
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormCompletion
 
 /-! # Adjoint Integral -/
 

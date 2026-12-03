@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.AffineRows
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.Compression.AffineRows
+import Optimization.LinearProgramming.RAM.Basic
 import Mathlib.Data.Nat.Log
 
 /-! Bit lengths of individual products and partial affine sums in a scalar RAM. -/

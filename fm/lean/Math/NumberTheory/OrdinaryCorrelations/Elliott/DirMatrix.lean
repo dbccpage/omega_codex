@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.elliott.NormThreshold
+import NumberTheory.OrdinaryCorrelations.Elliott.NormThreshold
 
 namespace OAI
 

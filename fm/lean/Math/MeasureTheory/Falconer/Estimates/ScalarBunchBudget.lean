@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarBunchMargins
+import MeasureTheory.Falconer.Estimates.ScalarBunchMargins
 
 namespace OAI
 

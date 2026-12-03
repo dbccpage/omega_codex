@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorExpectation
-import combinatorics.low_space_subset_sum.separators.SeparatorCheck
-import combinatorics.low_space_subset_sum.separators.SeparatorCharge
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorExpectation
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorCheck
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorCharge
 
 namespace OAI
 

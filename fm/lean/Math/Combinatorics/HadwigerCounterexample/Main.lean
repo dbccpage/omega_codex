@@ -1,7 +1,7 @@
-import combinatorics.hadwiger_counterexample.ParameterExistence
-import combinatorics.hadwiger_counterexample.FinalContradiction
-import combinatorics.hadwiger_counterexample.ExponentialGraphTransfer
-import combinatorics.hadwiger_matching.Main
+import Combinatorics.HadwigerCounterexample.ParameterExistence
+import Combinatorics.HadwigerCounterexample.FinalContradiction
+import Combinatorics.HadwigerCounterexample.ExponentialGraphTransfer
+import Combinatorics.HadwigerMatching.Main
 
 namespace OAI
 

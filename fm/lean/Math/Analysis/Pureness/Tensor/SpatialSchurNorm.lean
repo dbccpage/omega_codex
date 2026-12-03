@@ -1,5 +1,5 @@
-import analysis.pureness.operators.DenseSchurNorm
-import analysis.pureness.tensor.SpatialHilbertBasisDensity
+import Analysis.Pureness.Operators.DenseSchurNorm
+import Analysis.Pureness.Tensor.SpatialHilbertBasisDensity
 
 namespace OAI
 noncomputable section

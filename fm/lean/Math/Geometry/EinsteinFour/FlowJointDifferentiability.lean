@@ -1,4 +1,4 @@
-import geometry.einstein_four.FlowLocalDifferentiability
+import Geometry.EinsteinFour.FlowLocalDifferentiability
 import Mathlib.Analysis.Calculus.FDeriv.Partial
 
 namespace OAI

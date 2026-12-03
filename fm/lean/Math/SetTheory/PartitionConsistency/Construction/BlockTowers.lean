@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.construction.CellReorder
-import set_theory.partition_consistency.construction.SaturatedMonoids
+import SetTheory.PartitionConsistency.Construction.CellReorder
+import SetTheory.PartitionConsistency.Construction.SaturatedMonoids
 
 namespace OAI
 

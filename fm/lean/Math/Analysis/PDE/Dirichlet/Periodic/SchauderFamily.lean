@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.Pointwise
-import analysis.pde.dirichlet.InteriorPointwise
-import analysis.pde.dirichlet.PointwiseSchauderAbsorption
+import Analysis.PDE.Dirichlet.Boundary.Pointwise
+import Analysis.PDE.Dirichlet.InteriorPointwise
+import Analysis.PDE.Dirichlet.PointwiseSchauderAbsorption
 
 open Set Metric Module InnerProductSpace
 noncomputable section

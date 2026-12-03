@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZFamily
-import mathematical_physics.continuum_coulomb.quantum.QuantumCircuitTwoLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCircuitTwoLocal
 
 namespace OAI
 

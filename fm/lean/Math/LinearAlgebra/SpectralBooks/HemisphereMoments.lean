@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.IntervalMoments
-import linear_algebra.spectral_books.SphereProjections
+import LinearAlgebra.SpectralBooks.IntervalMoments
+import LinearAlgebra.SpectralBooks.SphereProjections
 
 /-! # Recovery of a sphere measure from even moments on hemispheres
 

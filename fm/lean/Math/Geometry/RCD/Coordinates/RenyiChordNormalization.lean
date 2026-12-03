@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RenyiScalarNormalization
-import geometry.rcd.transport.ReducedChord
+import Geometry.RCD.Coordinates.RenyiScalarNormalization
+import Geometry.RCD.Transport.ReducedChord
 
 namespace OAI
 

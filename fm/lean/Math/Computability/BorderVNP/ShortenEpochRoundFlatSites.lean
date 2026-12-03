@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochRoundClosure
+import Computability.BorderVNP.ShortenEpochRoundClosure
 
 /-!
 # Flattening the external ports of an actual output at sites

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.RingFormula
-import linear_algebra.spectral_books.DualExponent
-import linear_algebra.spectral_books.RectangularCircuitModel
-import linear_algebra.spectral_books.SquareRankModel
+import LinearAlgebra.MatrixExponent.Integral.RingFormula
+import LinearAlgebra.SpectralBooks.DualExponent
+import LinearAlgebra.SpectralBooks.RectangularCircuitModel
+import LinearAlgebra.SpectralBooks.SquareRankModel
 
 namespace OAI
 namespace LinearAlgebra

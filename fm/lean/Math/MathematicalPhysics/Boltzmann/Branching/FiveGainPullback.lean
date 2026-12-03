@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.FiveGainRank
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.branching.PullbackCoordinates
-import mathematical_physics.boltzmann.branching.RescaledParameterSlab
-import mathematical_physics.boltzmann.branching.UpperTimeDeletion
-import mathematical_physics.boltzmann.collision.AnalyticRankAlmostEverywhere
-import mathematical_physics.boltzmann.jets.CoreJointParameterDensity
+import MathematicalPhysics.Boltzmann.Branching.FiveGainRank
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Branching.PullbackCoordinates
+import MathematicalPhysics.Boltzmann.Branching.RescaledParameterSlab
+import MathematicalPhysics.Boltzmann.Branching.UpperTimeDeletion
+import MathematicalPhysics.Boltzmann.Collision.AnalyticRankAlmostEverywhere
+import MathematicalPhysics.Boltzmann.Jets.CoreJointParameterDensity
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.Prod
 

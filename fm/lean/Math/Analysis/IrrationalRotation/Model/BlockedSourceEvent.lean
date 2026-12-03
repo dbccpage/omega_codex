@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.BlockedProductCoupling
-import analysis.irrational_rotation.model.ProductScales
-import analysis.irrational_rotation.model.ProductCocycle
-import analysis.irrational_rotation.model.SourceCouplingMarginals
+import Analysis.IrrationalRotation.Model.BlockedProductCoupling
+import Analysis.IrrationalRotation.Model.ProductScales
+import Analysis.IrrationalRotation.Model.ProductCocycle
+import Analysis.IrrationalRotation.Model.SourceCouplingMarginals
 
 namespace OAI
 

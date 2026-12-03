@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ExhaustionOrientation
-import group_theory.polycyclic_recognition.finiteness.HomologyClassExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.ExhaustionOrientation
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyClassExhaustion
 
 namespace OAI
 

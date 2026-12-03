@@ -1,4 +1,4 @@
-import hierarchy.DescentFixedExceptionalRouter
+import Hierarchy.DescentFixedExceptionalRouter
 
 namespace OAI
 /-! # Each physical equality comparison in the exceptional router has a paid input bit -/

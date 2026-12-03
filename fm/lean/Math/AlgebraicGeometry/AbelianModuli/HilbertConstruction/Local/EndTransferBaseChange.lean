@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.LineBundleEndTransfer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.LineBundleEndTransfer
 
 /-! # End Transfer Base Change -/
 

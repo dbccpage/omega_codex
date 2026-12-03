@@ -1,4 +1,4 @@
-import analysis.henon_emden.CutoffTaylor
+import Analysis.HenonEmden.CutoffTaylor
 
 namespace OAI
 

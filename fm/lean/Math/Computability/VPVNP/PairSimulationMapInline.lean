@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapConstants
-import computability.vpvnp.PairSimulationInlinePrefix
+import Computability.VPVNP.PairSimulationMapConstants
+import Computability.VPVNP.PairSimulationInlinePrefix
 
 /-!
 # A reusable motif map on the eleven public input words

@@ -1,4 +1,4 @@
-import three_flat.ExpanderBasic
+import ThreeFlat.ExpanderBasic
 
 namespace OAI
 /-! # Relabeling expander vertices and the uniform initial kernel -/

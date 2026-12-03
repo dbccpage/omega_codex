@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedCoefficientIntegerMarginal
-import combinatorics.progressions.lattices.CoefficientDeckResidueMask
+import Combinatorics.Progressions.Lattices.AllocatedCoefficientIntegerMarginal
+import Combinatorics.Progressions.Lattices.CoefficientDeckResidueMask
 
 namespace OAI
 

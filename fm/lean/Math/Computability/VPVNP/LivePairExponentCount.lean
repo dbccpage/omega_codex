@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveExponentPaths
-import computability.vpvnp.LiveGroupContraction
+import Computability.VPVNP.LiveExponentPaths
+import Computability.VPVNP.LiveGroupContraction
 
 /-!
 # Native exponent paths in the first-half group count

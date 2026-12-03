@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPrefixLayout
-import hierarchy.ProtocolRAMPaidWidthPrefixFrame
+import Hierarchy.ProtocolRAMCalendarPrefixLayout
+import Hierarchy.ProtocolRAMPaidWidthPrefixFrame
 
 namespace OAI
 /-! # Sequential native replay of cumulative widths into protected per-date banks -/

@@ -1,4 +1,4 @@
-import analysis.free_entropy.WickSeries
+import Analysis.FreeEntropy.WickSeries
 
 namespace OAI
 

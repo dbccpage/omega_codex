@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinCascade
+import Probability.InvariantIsing.Arrays.NSpinCascade
 
 namespace OAI
 

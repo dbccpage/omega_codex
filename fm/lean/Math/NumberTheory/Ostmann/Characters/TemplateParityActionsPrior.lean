@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateParityActionsPermutation
-import number_theory.ostmann.characters.WordSelection
+import NumberTheory.Ostmann.Characters.TemplateParityActionsPermutation
+import NumberTheory.Ostmann.Characters.WordSelection
 
 namespace OAI
 

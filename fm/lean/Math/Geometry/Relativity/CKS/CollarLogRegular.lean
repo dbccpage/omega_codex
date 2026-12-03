@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarLogSlices
+import Geometry.Relativity.CKS.CollarLogSlices
 
 namespace OAI
 

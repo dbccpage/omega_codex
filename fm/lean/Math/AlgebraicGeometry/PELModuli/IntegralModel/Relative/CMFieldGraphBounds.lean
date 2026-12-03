@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PolarizedAutomorphismGraphBounds
-import algebraic_geometry.pel_moduli.integral_model.FieldGraphBaseChange
-import algebraic_geometry.pel_moduli.integral_model.RosatiRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PolarizedAutomorphismGraphBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldGraphBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiRestriction
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # CM Field Graph Bounds -/

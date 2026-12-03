@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.component.CenterOverlap
+import AlgebraicGeometry.Resolution.Blowups.Component.CenterOverlap
 
 /-! # Center Choice -/
 

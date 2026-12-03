@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.SupportRange
-import algebraic_geometry.cycle_class.thom.open.PrimeRegularRange
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.SupportRange
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeRegularRange
 
 /-! # Prime Regular -/
 

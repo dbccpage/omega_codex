@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RegularCoarseCells
+import MeasureTheory.Falconer.Estimates.RegularCoarseCells
 
 namespace OAI
 

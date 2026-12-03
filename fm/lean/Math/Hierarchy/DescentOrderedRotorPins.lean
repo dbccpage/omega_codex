@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedRotorItems
-import hierarchy.DescentTrivalentRotor
-import hierarchy.DescentRotorSliceRecords
+import Hierarchy.DescentOrderedRotorItems
+import Hierarchy.DescentTrivalentRotor
+import Hierarchy.DescentRotorSliceRecords
 
 namespace OAI
 /-! # Configured physical rotor coefficients at sorted original occurrence slots -/

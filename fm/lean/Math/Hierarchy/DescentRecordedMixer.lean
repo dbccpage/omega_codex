@@ -1,6 +1,6 @@
-import hierarchy.DescentRecipeClosedReset
-import hierarchy.DescentResetNativeBasis
-import hierarchy.DescentPackedResetRectangle
+import Hierarchy.DescentRecipeClosedReset
+import Hierarchy.DescentResetNativeBasis
+import Hierarchy.DescentPackedResetRectangle
 
 namespace OAI
 /-! # The measured basis of the selected reset on the original packed input words -/

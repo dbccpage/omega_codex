@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilyData
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilySelection
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilyData
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilySelection
 
 namespace OAI
 

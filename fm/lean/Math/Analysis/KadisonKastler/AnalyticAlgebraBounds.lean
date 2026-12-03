@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProbabilityMatrixDistance
-import analysis.kadison_kastler.PoissonProductEstimates
-import analysis.kadison_kastler.HardyPoissonProducts
+import Analysis.KadisonKastler.ProbabilityMatrixDistance
+import Analysis.KadisonKastler.PoissonProductEstimates
+import Analysis.KadisonKastler.HardyPoissonProducts
 
 namespace OAI
 

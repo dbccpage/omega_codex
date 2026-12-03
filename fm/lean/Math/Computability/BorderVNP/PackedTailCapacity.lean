@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedPotential
-import computability.border_vnp.PackedDeliveries
+import Computability.BorderVNP.PackedPotential
+import Computability.BorderVNP.PackedDeliveries
 
 /-!
 # Literal capacity for the private site descriptions

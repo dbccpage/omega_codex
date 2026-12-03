@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarClusterGain
-import measure_theory.falconer.estimates.ScalarBunchTree
+import MeasureTheory.Falconer.Estimates.ScalarClusterGain
+import MeasureTheory.Falconer.Estimates.ScalarBunchTree
 
 namespace OAI
 

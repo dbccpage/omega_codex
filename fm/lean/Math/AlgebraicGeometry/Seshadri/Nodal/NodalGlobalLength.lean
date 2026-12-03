@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.GlobalIntersectionLength
-import algebraic_geometry.seshadri.nodal.SchemeNodalIntersection
+import AlgebraicGeometry.Seshadri.Intersection.GlobalIntersectionLength
+import AlgebraicGeometry.Seshadri.Nodal.SchemeNodalIntersection
 
 namespace OAI
 

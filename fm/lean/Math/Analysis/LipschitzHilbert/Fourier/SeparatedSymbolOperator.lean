@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.NormalizedSymbolFamily
-import analysis.lipschitz_hilbert.estimates.FrozenSlopeMultiplier
+import Analysis.LipschitzHilbert.Fourier.NormalizedSymbolFamily
+import Analysis.LipschitzHilbert.Estimates.FrozenSlopeMultiplier
 
 namespace OAI
 

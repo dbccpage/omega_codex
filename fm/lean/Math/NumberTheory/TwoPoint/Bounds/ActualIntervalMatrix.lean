@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.ActualPrimeWordComparison
-import number_theory.two_point.bounds.ActualBlockTrace
-import number_theory.two_point.bounds.PrimeAlphabetSize
-import number_theory.two_point.bounds.TraceIntervalError
+import NumberTheory.TwoPoint.Bounds.ActualPrimeWordComparison
+import NumberTheory.TwoPoint.Bounds.ActualBlockTrace
+import NumberTheory.TwoPoint.Bounds.PrimeAlphabetSize
+import NumberTheory.TwoPoint.Bounds.TraceIntervalError
 
 namespace OAI
 

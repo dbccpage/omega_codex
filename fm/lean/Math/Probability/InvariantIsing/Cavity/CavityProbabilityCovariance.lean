@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGibbsMeasureCovariance
-import probability.invariant_ising.cavity.CavityRotationProbability
+import Probability.InvariantIsing.Cavity.CavityGibbsMeasureCovariance
+import Probability.InvariantIsing.Cavity.CavityRotationProbability
 
 namespace OAI
 

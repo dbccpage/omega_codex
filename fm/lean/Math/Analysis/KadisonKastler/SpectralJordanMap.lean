@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ProjectionJordanMap
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.Jordan
-import analysis.factor_generation.SpectralApproximation
+import Analysis.KadisonKastler.ProjectionJordanMap
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.Jordan
+import Analysis.FactorGeneration.SpectralApproximation
 
 namespace OAI
 

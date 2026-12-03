@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledBenesPrefix
-import computability.near_square_root.CRTControlledBenesRead
-import computability.near_square_root.CRTControlledMask
+import Computability.NearSquareRoot.CRTControlledBenesPrefix
+import Computability.NearSquareRoot.CRTControlledBenesRead
+import Computability.NearSquareRoot.CRTControlledMask
 
 /-! # Compiled Beneš switches in the packed XOR stage
 

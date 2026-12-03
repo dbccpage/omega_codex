@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.interpolation.Bounds
+import Analysis.Fourier.LocalSmoothing.Interpolation.Bounds
 
 open OAI.Analysis.Fourier.Wave
 

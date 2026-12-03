@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinaryDeRhamIs
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryDeRhamIs
 
 /-! # Ordinary De Rham Diagram -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.SquashedPencils
-import measure_theory.falconer.estimates.ScaleThinning
-import measure_theory.falconer.geometry.ProjectionCube
+import MeasureTheory.Falconer.Incidence.SquashedPencils
+import MeasureTheory.Falconer.Estimates.ScaleThinning
+import MeasureTheory.Falconer.Geometry.ProjectionCube
 
 namespace OAI
 

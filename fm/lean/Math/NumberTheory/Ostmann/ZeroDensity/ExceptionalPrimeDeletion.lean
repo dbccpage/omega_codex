@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PrimitiveCharacterReduction
-import number_theory.ostmann.characters.SparseBandMass
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterReduction
+import NumberTheory.Ostmann.Characters.SparseBandMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetSteps
-import computability.border_vnp.CellCompactFields
+import Computability.BorderVNP.CellGadgetSteps
+import Computability.BorderVNP.CellCompactFields
 
 /-! # Static syntax of a repeated-box sweep
 

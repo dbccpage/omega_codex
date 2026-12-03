@@ -1,5 +1,5 @@
-import analysis.ancient_flat.kernel.ClassicalBase
-import analysis.ancient_flat.evolution.WeakToStrong
+import Analysis.AncientFlat.Kernel.ClassicalBase
+import Analysis.AncientFlat.Evolution.WeakToStrong
 
 namespace OAI
 noncomputable section

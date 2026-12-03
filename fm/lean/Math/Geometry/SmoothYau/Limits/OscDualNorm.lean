@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.GlobalPrepDualNorm
-import geometry.smooth_yau.smoothness.SmDualNorm
+import Geometry.SmoothYau.Smoothness.GlobalPrepDualNorm
+import Geometry.SmoothYau.Smoothness.SmDualNorm
 
 namespace OAI
 

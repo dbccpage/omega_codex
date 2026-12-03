@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRowOwner
+import Hierarchy.DescentTerminalRowOwner
 
 namespace OAI
 /-! # Protected addresses through the entire common-position row publication -/

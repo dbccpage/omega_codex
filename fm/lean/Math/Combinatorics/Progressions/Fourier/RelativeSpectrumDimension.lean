@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.WeightedRudin
-import combinatorics.progressions.probability.MassConvolution
+import Combinatorics.Progressions.Estimates.WeightedRudin
+import Combinatorics.Progressions.Probability.MassConvolution
 
 namespace OAI
 

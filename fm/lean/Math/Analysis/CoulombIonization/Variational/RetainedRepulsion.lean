@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SmearRepulsion
-import analysis.coulomb_ionization.radial_bounds.CoulombSelfBound
+import Analysis.CoulombIonization.Variational.SmearRepulsion
+import Analysis.CoulombIonization.RadialBounds.CoulombSelfBound
 
 namespace OAI
 

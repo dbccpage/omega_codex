@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.ReindexHomOperator
-import topology.artin_groups.complexes.HomSpaceMul
+import Topology.ArtinGroups.Complexes.ReindexHomOperator
+import Topology.ArtinGroups.Complexes.HomSpaceMul
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.IntegerGeneratorPullback
-import algebraic_geometry.formal_geometry.completion.pro_etale.PullbackForgetAdjunction
+import AlgebraicGeometry.FormalGeometry.Completion.IntegerGeneratorPullback
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.PullbackForgetAdjunction
 
 /-! # Integer Generator Inverse Image -/
 

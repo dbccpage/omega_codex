@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevTraceChain
+import Analysis.Conductivity.Sobolev.SobolevTraceChain
 
 namespace OAI
 

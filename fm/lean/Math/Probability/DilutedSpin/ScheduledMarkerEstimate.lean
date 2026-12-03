@@ -1,4 +1,4 @@
-import probability.diluted_spin.PhysicalMarkerControl
+import Probability.DilutedSpin.PhysicalMarkerControl
 
 namespace OAI
 

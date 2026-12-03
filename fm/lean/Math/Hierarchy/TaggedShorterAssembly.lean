@@ -1,5 +1,5 @@
-import hierarchy.CatalystSubstitutionFamily
-import hierarchy.TaggedWidthInduction
+import Hierarchy.CatalystSubstitutionFamily
+import Hierarchy.TaggedWidthInduction
 
 namespace OAI
 /-! # Installing the physical calls of one shorter-address format -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.RationalRegularityLocal
-import algebraic_geometry.quotients.finite_descent.SmoothStalk
+import AlgebraicGeometry.Quotients.FiniteDescent.RationalRegularityLocal
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothStalk
 import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-! # Normal Sections In -/

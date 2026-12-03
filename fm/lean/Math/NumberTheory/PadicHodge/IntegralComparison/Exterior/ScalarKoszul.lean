@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite.KoszulCone
-import number_theory.padic_hodge.integral_comparison.exterior.PowerVanishing
-import number_theory.padic_hodge.integral_comparison.NonpositiveConeExtension
-import number_theory.padic_hodge.integral_comparison.RegularSequenceKoszul
+import NumberTheory.PadicHodge.IntegralComparison.Finite.KoszulCone
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.PowerVanishing
+import NumberTheory.PadicHodge.IntegralComparison.NonpositiveConeExtension
+import NumberTheory.PadicHodge.IntegralComparison.RegularSequenceKoszul
 
 /-! # Scalar Koszul -/
 

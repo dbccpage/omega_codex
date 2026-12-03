@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Abel
-import computability.perfect_completeness.algebra.TensorAffineHeavyWitness
-import computability.perfect_completeness.decoding.DecoderContraction
-import computability.perfect_completeness.machines.OwnInputHeavyBounds
+import Computability.PerfectCompleteness.Algebra.TensorAffineHeavyWitness
+import Computability.PerfectCompleteness.Decoding.DecoderContraction
+import Computability.PerfectCompleteness.Machines.OwnInputHeavyBounds
 
 namespace OAI
 

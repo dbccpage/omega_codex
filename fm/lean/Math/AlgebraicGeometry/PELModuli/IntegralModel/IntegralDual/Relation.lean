@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.TransportCocycle
-import algebraic_geometry.pel_moduli.integral_model.affine.OrbitEffectiveDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.TransportCocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.OrbitEffectiveDescent
 
 /-! # Relation -/
 

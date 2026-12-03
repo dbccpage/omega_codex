@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMap
-import combinatorics.k_median.sparse.SparseAffineMoments
-import combinatorics.k_median.sparse.SparseCardinalFixed
+import Combinatorics.KMedian.Sparse.SparseMap
+import Combinatorics.KMedian.Sparse.SparseAffineMoments
+import Combinatorics.KMedian.Sparse.SparseCardinalFixed
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.certificates.Jet37
-import mathematical_physics.transonic.exterior.Weight
+import MathematicalPhysics.Transonic.Certificates.Jet37
+import MathematicalPhysics.Transonic.Exterior.Weight
 
 namespace OAI
 

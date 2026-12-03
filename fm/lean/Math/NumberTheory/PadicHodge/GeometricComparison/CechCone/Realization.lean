@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalAugmentationNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalAugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientComposition
 
 /-! # Realization -/
 

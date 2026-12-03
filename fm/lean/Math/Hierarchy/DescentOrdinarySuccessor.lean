@@ -1,7 +1,7 @@
-import hierarchy.DescentHubOccupancy
-import hierarchy.DescentSubroundNormalize
-import hierarchy.DescentNewLoad
-import hierarchy.DescentMeasuredHistory
+import Hierarchy.DescentHubOccupancy
+import Hierarchy.DescentSubroundNormalize
+import Hierarchy.DescentNewLoad
+import Hierarchy.DescentMeasuredHistory
 
 namespace OAI
 /-! # Re-entering the genuine shrinker after a native occupied-color update -/

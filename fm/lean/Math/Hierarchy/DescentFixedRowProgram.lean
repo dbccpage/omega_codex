@@ -1,4 +1,4 @@
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Issuing a different fixed row expression at each position of a bounded output -/

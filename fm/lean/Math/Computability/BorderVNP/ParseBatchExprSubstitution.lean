@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchWordArithmetic
+import Computability.BorderVNP.ParseBatchWordArithmetic
 
 /-! # Connecting fixed-width Boolean expressions -/
 

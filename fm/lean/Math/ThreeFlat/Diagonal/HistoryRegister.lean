@@ -1,4 +1,4 @@
-import three_flat.diagonal.ChunkScan
+import ThreeFlat.Diagonal.ChunkScan
 import Mathlib.Data.Matrix.Block
 import Mathlib.Algebra.BigOperators.Option
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.CommonRangeSource
-import combinatorics.edit_approximation.refinement.PhysicalLocalProgramLaw
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.CommonRangeSource
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalProgramLaw
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

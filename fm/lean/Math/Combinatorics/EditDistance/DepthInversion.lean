@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.LowerParameters
+import Combinatorics.EditDistance.LowerParameters
 
 namespace OAI
 

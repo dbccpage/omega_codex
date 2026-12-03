@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryJoinScan
+import ThreeFlat.RAM.HistoryJoinScan
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.Abel
 

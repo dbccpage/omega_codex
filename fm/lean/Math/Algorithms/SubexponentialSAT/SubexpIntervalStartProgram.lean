@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpIntervalFinishProgram
-import algorithms.subexponential_sat.SaturatingSubtractionProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpIntervalFinishProgram
+import Algorithms.SubexponentialSAT.SaturatingSubtractionProgram
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingInternalErrorRate
-import number_theory.ostmann.arithmetic.MovingPatternSignedSum
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.MovingInternalErrorRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSignedSum
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

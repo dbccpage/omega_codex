@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.MassPotential
+import Probability.GaussianInformation.Kernel.MassPotential
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

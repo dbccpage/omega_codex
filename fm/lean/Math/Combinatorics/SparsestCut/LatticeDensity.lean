@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.ProductSlice
+import Combinatorics.SparsestCut.ProductSlice
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_surface.TangentGluing
-import algebraic_geometry.resolution.blowups.global_surface.Tangent
-import algebraic_geometry.resolution.blowups.MinimalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.TangentGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.Tangent
+import AlgebraicGeometry.Resolution.Blowups.MinimalCoefficientBound
 
 /-! # Center -/
 

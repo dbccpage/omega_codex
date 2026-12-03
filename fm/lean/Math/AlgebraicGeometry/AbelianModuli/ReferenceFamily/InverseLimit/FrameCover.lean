@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.Units
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.Units
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Frame Cover -/
 

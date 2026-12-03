@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.CompletionCounting
+import NumberTheory.Ostmann.Supply.CompletionCounting
 
 namespace OAI
 

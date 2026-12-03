@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.Basic
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.PrimalDual.Basic
+import Optimization.LinearProgramming.Specification
 
 /-! Convert feasibility machine output to checked data, and serialize all three kinds
 of optimization answer in the public RAM layout. -/

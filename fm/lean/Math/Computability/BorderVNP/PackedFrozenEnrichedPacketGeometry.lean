@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSignedPacketGeometry
-import computability.border_vnp.PackedTerminalSignedHosts
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.PackedFrozenSignedPacketGeometry
+import Computability.BorderVNP.PackedTerminalSignedHosts
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
 
 /-! # The issued signed field representation on the enriched terminal network -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTranscript
+import Computability.VPVNP.RAMTranscript
 
 /-!
 # Locality of the distributed RAM validator

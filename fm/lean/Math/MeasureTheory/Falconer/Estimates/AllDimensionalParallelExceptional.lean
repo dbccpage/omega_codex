@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ParallelScaleMean
-import measure_theory.falconer.angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Estimates.ParallelScaleMean
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
 
 namespace OAI
 

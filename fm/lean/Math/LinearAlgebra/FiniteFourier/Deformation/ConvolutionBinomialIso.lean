@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionJetRoots
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionJetRoots
 import Mathlib.RingTheory.AdjoinRoot
 import Mathlib.LinearAlgebra.Vandermonde
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv

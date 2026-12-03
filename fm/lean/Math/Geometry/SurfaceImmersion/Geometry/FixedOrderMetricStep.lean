@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.ActualSmoothedStep
-import geometry.surface_immersion.geometry.NormalizedStepEnvelope
-import geometry.surface_immersion.geometry.FixedOrderThreshold
-import geometry.surface_immersion.geometry.ExactScaleOrdering
+import Geometry.SurfaceImmersion.Correction.ActualSmoothedStep
+import Geometry.SurfaceImmersion.Geometry.NormalizedStepEnvelope
+import Geometry.SurfaceImmersion.Geometry.FixedOrderThreshold
+import Geometry.SurfaceImmersion.Geometry.ExactScaleOrdering
 
 namespace OAI
 

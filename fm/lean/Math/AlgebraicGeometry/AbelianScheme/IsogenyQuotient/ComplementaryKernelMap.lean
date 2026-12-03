@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentMap
-import algebraic_geometry.picard.poincare_bundle.CoprimeKernels
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentMap
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeKernels
 
 /-! # Complementary Kernel Map -/
 

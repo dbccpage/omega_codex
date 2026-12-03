@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookCAT0
-import linear_algebra.spectral_books.SquaredDistance
+import LinearAlgebra.SpectralBooks.BookCAT0
+import LinearAlgebra.SpectralBooks.SquaredDistance
 
 /-!
 # Distances to the base of the Euclidean tangent hull

@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitPartialAssignment
-import number_theory.two_point.circuits.CircuitDecisionTree
+import NumberTheory.TwoPoint.Circuits.CircuitPartialAssignment
+import NumberTheory.TwoPoint.Circuits.CircuitDecisionTree
 
 namespace OAI
 

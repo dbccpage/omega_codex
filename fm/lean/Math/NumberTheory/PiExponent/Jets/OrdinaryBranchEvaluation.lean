@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.FormalBranchOrderRational
-import number_theory.pi_exponent.jets.OrdinaryJetDerivatives
+import NumberTheory.PiExponent.Jets.FormalBranchOrderRational
+import NumberTheory.PiExponent.Jets.OrdinaryJetDerivatives
 
 namespace OAI
 

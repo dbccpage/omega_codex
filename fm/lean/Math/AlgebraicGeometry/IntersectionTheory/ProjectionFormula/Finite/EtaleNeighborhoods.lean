@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.Finite
-import algebraic_geometry.intersection_theory.projection_formula.etale.StalkNeighborhood
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.Finite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.StalkNeighborhood
 
 /-! # Etale Neighborhoods -/
 

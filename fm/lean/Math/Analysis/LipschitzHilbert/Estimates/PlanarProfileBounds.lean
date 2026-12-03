@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PlanarModulatedJet
-import analysis.lipschitz_hilbert.packets.PlanarPacketDerivative
+import Analysis.LipschitzHilbert.Fourier.PlanarModulatedJet
+import Analysis.LipschitzHilbert.Packets.PlanarPacketDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.FunctionFieldUnitGerm
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.FunctionFieldUnitGerm
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Function Field Units -/
 

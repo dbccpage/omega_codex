@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.CompanionTransform
-import algebraic_geometry.resolution.blowups.global_surface.BoundedSequence
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.BoundedSequence
 
 /-! # Companion Sequence -/
 

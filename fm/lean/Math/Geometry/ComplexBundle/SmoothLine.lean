@@ -1,6 +1,6 @@
-import geometry.bundle_tests.Bundles
-import geometry.complex_bundle.Projective
-import geometry.complex_bundle.RealModel
+import Geometry.BundleTests.Bundles
+import Geometry.ComplexBundle.Projective
+import Geometry.ComplexBundle.RealModel
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.SectionTensorValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorComparisonComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionTensorModelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.SectionTensorValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorComparisonComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionTensorModelCriterion
 import Mathlib.Algebra.Algebra.Bilinear
 
 /-! # Cech Tensor Pushforward -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestRationalMarking
-import representation_theory.theta.geometric.family.PELCoordinates
-import representation_theory.theta.geometric.rational.CMLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestRationalMarking
+import RepresentationTheory.Theta.Geometric.Family.PELCoordinates
+import RepresentationTheory.Theta.Geometric.Rational.CMLinearity
 
 /-! # Test Field Marking -/
 

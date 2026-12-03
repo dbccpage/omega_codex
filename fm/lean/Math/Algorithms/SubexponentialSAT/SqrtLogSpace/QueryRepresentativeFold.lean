@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadRepresentativeSemantics
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadRepresentativeSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryAdapter
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.QueryRepresentativeFold
 open OAI.Algorithms.SubexponentialSAT.SqrtLog

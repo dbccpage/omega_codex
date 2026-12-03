@@ -1,5 +1,5 @@
-import hierarchy.ProbeCatalystCashRead
-import hierarchy.ProtocolRAMCatalystArchiveTerminal
+import Hierarchy.ProbeCatalystCashRead
+import Hierarchy.ProtocolRAMCatalystArchiveTerminal
 
 namespace OAI
 /-! # Reading the owner of a charged port at its original calendar date -/

@@ -1,5 +1,5 @@
-import topology.euclidean.IncreasingSubsetColimit
-import algebraic_topology.duality.poincare.CompactSupportOpen
+import Topology.Euclidean.IncreasingSubsetColimit
+import AlgebraicTopology.Duality.Poincare.CompactSupportOpen
 
 /-! # Compact Support Open Union -/
 

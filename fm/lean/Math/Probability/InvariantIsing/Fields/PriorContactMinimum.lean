@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PriorContactContinuity
+import Probability.InvariantIsing.Fields.PriorContactContinuity
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import algebraic_geometry.divisor_class.chern.abelian.FlasqueResolution
-import algebraic_geometry.divisor_class.chern.rational.HolomorphicPeriod
-import algebraic_geometry.divisor_class.chern.rational.SheafZeroIso
-import algebraic_geometry.hodge_conjecture.degree_two.SingularSheafZeroResolution
-import algebraic_topology.cohomology.singular.SheafFlasque
-import algebraic_topology.cohomology.singular.ParacompactComparison
-import algebraic_topology.de_rham.comparison.RationalSheafForget
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.FlasqueResolution
+import AlgebraicGeometry.DivisorClass.Chern.Rational.HolomorphicPeriod
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SheafZeroIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularSheafZeroResolution
+import AlgebraicTopology.Cohomology.Singular.SheafFlasque
+import AlgebraicTopology.Cohomology.Singular.ParacompactComparison
+import AlgebraicTopology.DeRham.Comparison.RationalSheafForget
 
 /-! # Betti Sheaf Comparison -/
 

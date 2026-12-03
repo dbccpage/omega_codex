@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaTorusModes
+import NumberTheory.CubicMoment.Theta.CubicThetaTorusModes
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

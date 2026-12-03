@@ -1,6 +1,6 @@
-import algebra.finitistic.tensor.BalancedFreeLeft
-import algebra.finitistic.ordinary.OrdinaryProjectiveTensor
-import algebra.finitistic.bimodule.BimoduleTensorFunctor
+import Algebra.Finitistic.Tensor.BalancedFreeLeft
+import Algebra.Finitistic.Ordinary.OrdinaryProjectiveTensor
+import Algebra.Finitistic.Bimodule.BimoduleTensorFunctor
 
 namespace OAI
 noncomputable section

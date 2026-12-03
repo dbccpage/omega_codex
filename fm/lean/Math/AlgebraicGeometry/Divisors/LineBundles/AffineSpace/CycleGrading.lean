@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.CycleCoordinates
-import algebraic_geometry.divisors.line_bundles.affine_line.CycleGrading
-import algebraic_geometry.divisors.line_bundles.closed.SupportImage
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.CycleCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.CycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportImage
 import Mathlib.SetTheory.Cardinal.NatCard
 
 /-! # Cycle Grading -/

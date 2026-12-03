@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateTaggedPairFamily
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateTaggedPairFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.planar_packing.ExactPair
-import analysis.planar_packing.LatticeIntegration
+import Analysis.PlanarPacking.ExactPair
+import Analysis.PlanarPacking.LatticeIntegration
 
 namespace OAI
 

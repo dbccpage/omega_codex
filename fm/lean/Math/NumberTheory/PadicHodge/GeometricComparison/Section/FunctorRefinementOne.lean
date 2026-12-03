@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.section.FunctorRefinementCoordinates
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.RefinementCohomology
-import number_theory.padic_hodge.geometric_comparison.cech.RefinementConeOneCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Section.FunctorRefinementCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.RefinementCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Cech.RefinementConeOneCoordinates
 
 /-! # Functor Refinement One -/
 

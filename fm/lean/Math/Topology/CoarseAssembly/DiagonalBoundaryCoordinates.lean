@@ -1,5 +1,5 @@
-import topology.coarse_assembly.SeparatedFamilyBoundary
-import topology.coarse_assembly.CayleyIntertwining
+import Topology.CoarseAssembly.SeparatedFamilyBoundary
+import Topology.CoarseAssembly.CayleyIntertwining
 
 namespace OAI
 

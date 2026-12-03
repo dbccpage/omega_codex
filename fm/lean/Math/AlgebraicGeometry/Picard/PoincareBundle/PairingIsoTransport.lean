@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.NaturalPairingOrthogonal
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalPairingOrthogonal
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Pairing Iso Transport -/

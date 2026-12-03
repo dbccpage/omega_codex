@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.VerifiedTableOrder
-import computability.quantum_factoring.PrimeComponentCircuit
-import computability.quantum_factoring.TableScanEmission
+import Computability.QuantumFactoring.VerifiedTableOrder
+import Computability.QuantumFactoring.PrimeComponentCircuit
+import Computability.QuantumFactoring.TableScanEmission
 
 namespace OAI
 

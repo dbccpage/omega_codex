@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchLookup
+import Computability.BorderVNP.ParseBatchLookup
 
 /-! # Boolean gates for adjacent read verification
 

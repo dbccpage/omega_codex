@@ -1,4 +1,4 @@
-import probability.sle.geometry.HolomorphicBoundaryAtoms
+import Probability.SLE.Geometry.HolomorphicBoundaryAtoms
 
 namespace OAI
 

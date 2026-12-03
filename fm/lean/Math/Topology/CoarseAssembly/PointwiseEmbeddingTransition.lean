@@ -1,5 +1,5 @@
-import topology.coarse_assembly.EmbeddingBoundaryComparison
-import topology.coarse_assembly.ProjectionBlocks
+import Topology.CoarseAssembly.EmbeddingBoundaryComparison
+import Topology.CoarseAssembly.ProjectionBlocks
 
 namespace OAI
 

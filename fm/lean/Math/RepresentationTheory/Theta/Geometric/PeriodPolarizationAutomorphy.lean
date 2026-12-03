@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PolarizationAutomorphy
+import RepresentationTheory.Theta.Geometric.PolarizationAutomorphy
 
 /-! # Period Polarization Automorphy -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.HorizontalHilbertLp
-import analysis.lipschitz_hilbert.fourier.ActualCutoffBandHigh
+import Analysis.LipschitzHilbert.Estimates.HorizontalHilbertLp
+import Analysis.LipschitzHilbert.Fourier.ActualCutoffBandHigh
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutationOrientedCompatibility
+import Combinatorics.Chromatic.GradedAlgebra.MutationOrientedCompatibility
 
 namespace OAI
 

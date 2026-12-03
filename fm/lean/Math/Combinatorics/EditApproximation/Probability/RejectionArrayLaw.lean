@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.RejectionRuntimeLaw
+import Combinatorics.EditApproximation.Probability.RejectionRuntimeLaw
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

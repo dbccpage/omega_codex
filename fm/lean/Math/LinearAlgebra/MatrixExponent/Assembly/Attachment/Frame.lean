@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Serial
 
 /-!
 # Keeping frozen tables while the core moves

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CircleArcWinding
-import algebraic_geometry.cycle_class.geometric.HomologyZeroNaturality
+import AlgebraicGeometry.DivisorClass.Chern.CircleArcWinding
+import AlgebraicGeometry.CycleClass.Geometric.HomologyZeroNaturality
 
 /-! # Circle Coordinates -/
 

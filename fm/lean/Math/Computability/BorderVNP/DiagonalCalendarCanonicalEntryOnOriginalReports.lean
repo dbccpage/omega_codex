@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarOriginalFieldCanonicalEntry
-import computability.border_vnp.DiagonalCalendarRegisteredSiteOperator
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarOriginalFieldCanonicalEntry
+import Computability.BorderVNP.DiagonalCalendarRegisteredSiteOperator
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
 
 /-! # The original canonical directory from the returned report family -/
 

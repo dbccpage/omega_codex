@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.independent.QuasicoherentGluing
-import number_theory.padic_hodge.integral_comparison.independent.AffineCokernels
-import number_theory.padic_hodge.integral_comparison.affine_open.ModuleGenerators
+import NumberTheory.PadicHodge.IntegralComparison.Independent.QuasicoherentGluing
+import NumberTheory.PadicHodge.IntegralComparison.Independent.AffineCokernels
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.ModuleGenerators
 
 /-! # Quasicoherent Cokernels -/
 

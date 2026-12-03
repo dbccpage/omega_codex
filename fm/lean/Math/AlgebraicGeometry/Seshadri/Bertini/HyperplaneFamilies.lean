@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.GenericHyperplanes
-import algebraic_geometry.seshadri.bertini.GeometricDomains
+import AlgebraicGeometry.Seshadri.Bertini.GenericHyperplanes
+import AlgebraicGeometry.Seshadri.Bertini.GeometricDomains
 
 namespace OAI
 

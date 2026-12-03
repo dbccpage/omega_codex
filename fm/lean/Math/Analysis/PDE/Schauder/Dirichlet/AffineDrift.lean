@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.JetTransform
+import Analysis.PDE.Schauder.Calculus.Boundary.JetTransform
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

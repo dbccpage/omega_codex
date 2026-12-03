@@ -1,6 +1,6 @@
-import information_theory.dimension_ten.ChoiTransfer
-import information_theory.dimension_ten.StateDensity
-import information_theory.dimension_ten.FiniteReadout
+import InformationTheory.DimensionTen.ChoiTransfer
+import InformationTheory.DimensionTen.StateDensity
+import InformationTheory.DimensionTen.FiniteReadout
 
 namespace OAI
 

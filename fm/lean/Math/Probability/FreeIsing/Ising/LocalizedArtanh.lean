@@ -1,7 +1,7 @@
-import probability.free_ising.energy.ArtanhResponseCoefficients
-import probability.free_ising.estimates.LocalizedArtanhFormula
-import probability.free_ising.gibbs.CompensatedSquare
-import probability.free_ising.martingales.ContinuousPosteriorMartingale
+import Probability.FreeIsing.Energy.ArtanhResponseCoefficients
+import Probability.FreeIsing.Estimates.LocalizedArtanhFormula
+import Probability.FreeIsing.Gibbs.CompensatedSquare
+import Probability.FreeIsing.Martingales.ContinuousPosteriorMartingale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreRouteHops
-import hierarchy.ProtocolRAMStripNativeFits
+import Hierarchy.ProtocolRAMCoreRouteHops
+import Hierarchy.ProtocolRAMStripNativeFits
 
 namespace OAI
 /-! # Costs and address bounds for settlement hop readers -/

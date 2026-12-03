@@ -1,6 +1,6 @@
-import computability.border_vnp.ModelSpecializationMap
-import computability.border_vnp.ModelSubstitute
-import computability.border_vnp.ModelHomogenize
+import Computability.BorderVNP.ModelSpecializationMap
+import Computability.BorderVNP.ModelSubstitute
+import Computability.BorderVNP.ModelHomogenize
 
 /-!
 # Specialization at the border

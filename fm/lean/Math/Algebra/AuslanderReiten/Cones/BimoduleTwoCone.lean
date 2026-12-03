@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.ExternalTensorTwoCone
-import algebra.auslander_reiten.tensor.ExternalEnveloping
-import algebra.auslander_reiten.bar.TBarLift
+import Algebra.AuslanderReiten.Tensor.ExternalTensorTwoCone
+import Algebra.AuslanderReiten.Tensor.ExternalEnveloping
+import Algebra.AuslanderReiten.Bar.TBarLift
 
 namespace OAI
 

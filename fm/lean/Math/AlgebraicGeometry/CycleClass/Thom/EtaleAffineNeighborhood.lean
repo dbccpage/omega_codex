@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.GlobalScalarEquiv
-import algebraic_geometry.cycle_class.thom.SmoothDiagonalCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Affine.GlobalScalarEquiv
+import AlgebraicGeometry.CycleClass.Thom.SmoothDiagonalCoordinates
 import Mathlib.AlgebraicGeometry.OpenImmersion
 
 /-! # Etale Affine Neighborhood -/

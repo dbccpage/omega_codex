@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.JoinedFrequencyQuotientInjectivity
+import Combinatorics.Progressions.Fourier.JoinedFrequencyQuotientInjectivity
 
 namespace OAI
 

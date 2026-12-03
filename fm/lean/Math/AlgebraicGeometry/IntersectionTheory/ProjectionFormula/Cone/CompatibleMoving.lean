@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.ChowMoving
-import algebraic_geometry.intersection_theory.projection_formula.MovingFamilyInvariance
-import algebraic_geometry.intersection_theory.projection_formula.CompatibleRelations
-import algebraic_geometry.intersection_theory.projection_formula.proper.SupportCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovingFamilyInvariance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CompatibleRelations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.SupportCycles
 
 /-! # Compatible Moving -/
 

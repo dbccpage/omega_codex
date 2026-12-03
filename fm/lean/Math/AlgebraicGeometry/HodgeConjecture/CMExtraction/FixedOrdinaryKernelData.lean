@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedOrdinaryKernelData
-import algebraic_geometry.pel_moduli.cm_points.ReductionLie
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedOrdinaryKernelData
+import AlgebraicGeometry.PELModuli.CMPoints.ReductionLie
 
 /-! # Fixed Ordinary Kernel Data -/
 

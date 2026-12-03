@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridSeedTape
-import computability.vpvnp.GrammarSize
+import Computability.BorderVNP.PackedGridSeedTape
+import Computability.VPVNP.GrammarSize
 
 /-! # Exact integer decoding of the prewired seed's padded body and sidecar -/
 

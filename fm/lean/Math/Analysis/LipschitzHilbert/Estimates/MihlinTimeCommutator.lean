@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalSamplingMihlin
-import analysis.lipschitz_hilbert.fourier.SharpVerticalCommutator
+import Analysis.LipschitzHilbert.Fourier.VerticalSamplingMihlin
+import Analysis.LipschitzHilbert.Fourier.SharpVerticalCommutator
 
 namespace OAI
 

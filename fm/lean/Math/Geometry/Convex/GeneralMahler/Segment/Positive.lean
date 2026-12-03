@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.Distant
+import Geometry.Convex.GeneralMahler.Segment.Distant
 
 namespace OAI
 /-! §08 both endpoints on positive tail. -/

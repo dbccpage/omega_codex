@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.HomogeneousPicardLocalSurjectivity
-import representation_theory.theta.geometric.HomogeneousParameterEmbedding
+import RepresentationTheory.Theta.Geometric.HomogeneousPicardLocalSurjectivity
+import RepresentationTheory.Theta.Geometric.HomogeneousParameterEmbedding
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Homogeneous Picard Universality -/

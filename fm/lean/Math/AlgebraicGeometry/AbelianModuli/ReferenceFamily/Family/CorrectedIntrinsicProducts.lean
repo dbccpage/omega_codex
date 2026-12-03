@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CorrectedSchemeSquare
-import algebraic_geometry.abelian_moduli.reference_family.TangentBasePoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeTensorDiagramIso
-import algebraic_geometry.abelian_moduli.reference_family.family.ProductDiagramCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CorrectedSchemeSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentBasePoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeTensorDiagramIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.ProductDiagramCoordinates
 
 /-! # Corrected Intrinsic Products -/
 

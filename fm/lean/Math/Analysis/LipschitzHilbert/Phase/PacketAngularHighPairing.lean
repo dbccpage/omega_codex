@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.PacketAngularPartition
-import analysis.lipschitz_hilbert.packets.PacketDataModelBilinearRecovery
-import analysis.lipschitz_hilbert.estimates.OrdinaryModelConstructionCost
-import analysis.lipschitz_hilbert.phase.SourceFullAngularGrid
+import Analysis.LipschitzHilbert.Phase.PacketAngularPartition
+import Analysis.LipschitzHilbert.Packets.PacketDataModelBilinearRecovery
+import Analysis.LipschitzHilbert.Estimates.OrdinaryModelConstructionCost
+import Analysis.LipschitzHilbert.Phase.SourceFullAngularGrid
 
 namespace OAI
 

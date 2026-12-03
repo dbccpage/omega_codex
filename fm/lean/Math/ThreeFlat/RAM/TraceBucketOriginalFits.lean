@@ -1,5 +1,5 @@
-import three_flat.ram.TraceBucketAtomValue
-import three_flat.ram.TraceBucketCapacity
+import ThreeFlat.RAM.TraceBucketAtomValue
+import ThreeFlat.RAM.TraceBucketCapacity
 
 namespace OAI
 /-! # First-stage bounds for the relay, original cells and rectangle padding -/

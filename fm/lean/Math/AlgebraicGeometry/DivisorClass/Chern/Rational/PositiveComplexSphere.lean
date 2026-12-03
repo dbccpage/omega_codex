@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.positive.ComplexCoordinates
-import algebraic_geometry.divisor_class.chern.DiskProductSphereGenerator
-import algebraic_geometry.divisor_class.chern.relative.FillingCycle
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
-import algebraic_geometry.cycle_class.geometric.RelativeHomologyExact
+import AlgebraicGeometry.DivisorClass.Chern.Positive.ComplexCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.DiskProductSphereGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Relative.FillingCycle
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomologyExact
 
 /-! # Positive Complex Sphere -/
 

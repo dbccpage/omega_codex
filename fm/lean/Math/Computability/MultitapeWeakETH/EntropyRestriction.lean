@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.CodedRestriction
-import computability.multitape_weak_eth.ColorRate
+import Computability.MultitapeWeakETH.CodedRestriction
+import Computability.MultitapeWeakETH.ColorRate
 
 /-! # Exact-type realization of the finite entropy comparison -/
 

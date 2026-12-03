@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CanceledPrimeMass
-import number_theory.totient_asymptotic.SmoothResidualMass
+import NumberTheory.TotientAsymptotic.CanceledPrimeMass
+import NumberTheory.TotientAsymptotic.SmoothResidualMass
 
 namespace OAI
 

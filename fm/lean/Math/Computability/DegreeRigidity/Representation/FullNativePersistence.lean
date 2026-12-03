@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.FullSetTruth
-import computability.degree_rigidity.representation.SourceTGenericPersistence
+import Computability.DegreeRigidity.SetModels.FullSetTruth
+import Computability.DegreeRigidity.Representation.SourceTGenericPersistence
 
 namespace OAI
 

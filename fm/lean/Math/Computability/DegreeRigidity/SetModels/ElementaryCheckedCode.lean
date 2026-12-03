@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ElementaryCollapsePoset
-import computability.degree_rigidity.syntax.CheckGraphConstruction
+import Computability.DegreeRigidity.SetModels.ElementaryCollapsePoset
+import Computability.DegreeRigidity.Syntax.CheckGraphConstruction
 
 namespace OAI
 

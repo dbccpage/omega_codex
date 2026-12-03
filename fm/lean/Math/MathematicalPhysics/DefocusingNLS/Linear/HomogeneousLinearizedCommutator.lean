@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorPotential
-import mathematical_physics.defocusing_nls.linear.HomogeneousDerivativeConjugation
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedCompact
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorPotential
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDerivativeConjugation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedCompact
 
 namespace OAI
 

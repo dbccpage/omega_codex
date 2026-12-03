@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.packing.FieldLift
-import linear_algebra.matrix_exponent.packing.TetherHost
-import linear_algebra.matrix_exponent.tagged.Hard
-import linear_algebra.matrix_exponent.radix.WideTag
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
+import LinearAlgebra.MatrixExponent.Packing.TetherHost
+import LinearAlgebra.MatrixExponent.Tagged.Hard
+import LinearAlgebra.MatrixExponent.Radix.WideTag
 import Mathlib.Data.Nat.Log
 
 /-! # Quantitative reduction bounds for one subround and one reset -/

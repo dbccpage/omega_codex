@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.RAM.Array
 import Mathlib.Tactic
 
 /-! Sequential writing of a row selector or a copied pivot list in the address bank. -/

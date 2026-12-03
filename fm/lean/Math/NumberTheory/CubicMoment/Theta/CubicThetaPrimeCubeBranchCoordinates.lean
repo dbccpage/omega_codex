@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeTriangularCoordinates
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeReductionResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeTriangularCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeReductionResidue
 
 namespace OAI
 

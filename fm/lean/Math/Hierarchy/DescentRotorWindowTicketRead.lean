@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorWindowPairs
+import Hierarchy.DescentRotorWindowPairs
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

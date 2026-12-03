@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.SmallKappaSausageMoments
-import probability.sle.TracePosCombined
+import Probability.SLE.SmallKappaSausageMoments
+import Probability.SLE.TracePosCombined
 
 namespace OAI
 

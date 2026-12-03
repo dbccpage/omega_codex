@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteScheduledWriters
-import computability.border_vnp.CubeRouteWrittenRecords
-import computability.border_vnp.TransmissionRouteFactory
+import Computability.BorderVNP.CubeRouteScheduledWriters
+import Computability.BorderVNP.CubeRouteWrittenRecords
+import Computability.BorderVNP.TransmissionRouteFactory
 
 /-! # Native descriptor placement in the physical pair-before-cell allocation -/
 

@@ -1,4 +1,4 @@
-import analysis.daugavet.ProductApproximation
+import Analysis.Daugavet.ProductApproximation
 
 namespace OAI
 

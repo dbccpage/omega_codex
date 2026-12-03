@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.Ops
+import Optimization.LinearProgramming.BitRAM.Ops
 
 /-! Shared physical request and reply registers for the numerical sign protocol. -/
 namespace OAI

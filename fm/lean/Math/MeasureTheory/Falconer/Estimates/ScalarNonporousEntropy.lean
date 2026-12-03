@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarActualPorousGain
+import MeasureTheory.Falconer.Estimates.ScalarActualPorousGain
 
 namespace OAI
 

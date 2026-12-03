@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OppositeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OppositeParameters
 
 /-! # Opposite Choice Compatibility -/
 

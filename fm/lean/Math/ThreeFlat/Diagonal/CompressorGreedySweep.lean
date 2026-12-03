@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorSweepImage
-import three_flat.diagonal.CompressorSweepSimulation
+import ThreeFlat.Diagonal.CompressorSweepImage
+import ThreeFlat.Diagonal.CompressorSweepSimulation
 
 namespace OAI
 /-! # The actual in-place native greedy sweep in the old graph's public vertex order -/

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseBoundaryCurve
-import geometry.surface_immersion.primitive.CrossingSafeNormalGluing
+import Geometry.SurfaceImmersion.Atlas.PhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Primitive.CrossingSafeNormalGluing
 
 namespace OAI
 

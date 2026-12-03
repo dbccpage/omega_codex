@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.VaughanTypeI
+import NumberTheory.EgyptianFractions.VaughanTypeI
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.OrientedBlockKernel
-import computability.max_cut.pcp.ParityIndependence
+import Computability.MaxCut.Games.OrientedBlockKernel
+import Computability.MaxCut.PCP.ParityIndependence
 
 namespace OAI
 

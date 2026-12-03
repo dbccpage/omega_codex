@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationSelectorReindex
+import Computability.VPVNP.PairSimulationSelectorReindex
 
 /-! # Decoding the physical term bursts along a compression branch
 

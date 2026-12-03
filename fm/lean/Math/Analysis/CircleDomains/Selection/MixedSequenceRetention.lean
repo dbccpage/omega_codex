@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.MixedModelExhaustion
-import analysis.circle_domains.selection.RealSequenceRetention
+import Analysis.CircleDomains.Topology.MixedModelExhaustion
+import Analysis.CircleDomains.Selection.RealSequenceRetention
 
 namespace OAI
 

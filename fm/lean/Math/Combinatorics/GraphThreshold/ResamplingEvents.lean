@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.Resampling
+import Combinatorics.GraphThreshold.Resampling
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Tactic
 

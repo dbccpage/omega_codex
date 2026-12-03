@@ -1,7 +1,7 @@
-import number_theory.ostmann.QuadraticSieveDyadicImprovementPrefix
-import number_theory.ostmann.QuadraticSieveSigned
-import number_theory.ostmann.QuadraticSieveSmoothingDescent
-import number_theory.ostmann.QuadraticSieveSmoothingStep
+import NumberTheory.Ostmann.QuadraticSieveDyadicImprovementPrefix
+import NumberTheory.Ostmann.QuadraticSieveSigned
+import NumberTheory.Ostmann.QuadraticSieveSmoothingDescent
+import NumberTheory.Ostmann.QuadraticSieveSmoothingStep
 
 namespace OAI
 

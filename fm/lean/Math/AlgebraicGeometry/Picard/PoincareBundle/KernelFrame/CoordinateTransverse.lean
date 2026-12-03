@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.CoordinateMap
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.FixedMap
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesTransverseTransport
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.CoordinateMap
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.FixedMap
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesTransverseTransport
 
 /-! # Coordinate Transverse -/
 

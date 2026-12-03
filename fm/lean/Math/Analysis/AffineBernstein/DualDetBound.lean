@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.LocalMaximumHessian
-import analysis.affine_bernstein.DualDetBarrier
+import Analysis.AffineBernstein.LocalMaximumHessian
+import Analysis.AffineBernstein.DualDetBarrier
 
 namespace OAI
 

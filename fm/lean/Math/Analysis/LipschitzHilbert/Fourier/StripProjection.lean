@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.RectangleLineCoordinates
+import Analysis.LipschitzHilbert.Geometry.RectangleLineCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.DecayNormalization
+import Geometry.TranslativeCovering.DecayNormalization
 
 namespace OAI
 

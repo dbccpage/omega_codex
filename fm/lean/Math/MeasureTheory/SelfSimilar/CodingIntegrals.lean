@@ -1,4 +1,4 @@
-import measure_theory.self_similar.BallIntegrability
+import MeasureTheory.SelfSimilar.BallIntegrability
 
 namespace OAI
 

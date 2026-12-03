@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalFullResidual
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalFullResidual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidatePrescribedLine
-import combinatorics.balanced_ryser.candidates.CandidateValidityWitness
+import Combinatorics.BalancedRyser.Candidates.CandidatePrescribedLine
+import Combinatorics.BalancedRyser.Candidates.CandidateValidityWitness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkRadialIBP
-import probability.perceptron.cavity.BulkSingleEmpiricalLimit
+import Probability.Perceptron.Cavity.BulkRadialIBP
+import Probability.Perceptron.Cavity.BulkSingleEmpiricalLimit
 
 namespace OAI
 

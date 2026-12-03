@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavityGapFubini
-import probability.diluted_spin.ReservoirBondEnergy
+import Probability.DilutedSpin.CavityGapFubini
+import Probability.DilutedSpin.ReservoirBondEnergy
 
 namespace OAI
 

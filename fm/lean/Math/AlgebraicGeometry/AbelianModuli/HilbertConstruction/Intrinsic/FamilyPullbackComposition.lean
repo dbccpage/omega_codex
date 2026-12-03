@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPullbackPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
-import algebraic_geometry.abelian_moduli.hilbert_construction.EqualBasePullbackProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPullbackPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EqualBasePullbackProjections
 
 /-! # Family Pullback Composition -/
 

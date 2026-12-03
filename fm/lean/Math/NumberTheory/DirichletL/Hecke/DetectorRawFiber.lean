@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.hecke.DetectorNoSlotInverseCount
-import number_theory.dirichlet_l.hecke.DetectorNoSlotPlainCount
-import number_theory.dirichlet_l.hecke.DetectorSupportedWitness
-import number_theory.dirichlet_l.hecke.DetectorBranchBudget
+import NumberTheory.DirichletL.Hecke.DetectorNoSlotInverseCount
+import NumberTheory.DirichletL.Hecke.DetectorNoSlotPlainCount
+import NumberTheory.DirichletL.Hecke.DetectorSupportedWitness
+import NumberTheory.DirichletL.Hecke.DetectorBranchBudget
 
 namespace OAI
 

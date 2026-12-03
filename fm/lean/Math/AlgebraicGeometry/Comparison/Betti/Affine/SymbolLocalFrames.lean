@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.SymbolFrameValues
-import algebraic_geometry.comparison.betti.holomorphic.CoefficientIndependence
+import AlgebraicGeometry.Comparison.Betti.Affine.SymbolFrameValues
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoefficientIndependence
 
 /-! # Symbol Local Frames -/
 

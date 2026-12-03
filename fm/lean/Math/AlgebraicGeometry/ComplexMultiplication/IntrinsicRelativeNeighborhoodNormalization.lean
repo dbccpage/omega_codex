@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.RelativeNeighborhoodPullback
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.ComplexMultiplication.RelativeNeighborhoodPullback
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Intrinsic Relative Neighborhood Normalization -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalCableWidthMachine
+import Hierarchy.DescentTerminalCableWidthMachine
 
 namespace OAI
 /-! # The actual four header tables and native cable width stream in the same memory -/

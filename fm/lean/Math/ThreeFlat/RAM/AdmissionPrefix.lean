@@ -1,4 +1,4 @@
-import three_flat.ram.MotifAdmission
+import ThreeFlat.RAM.MotifAdmission
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.FinRange
 

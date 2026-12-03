@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackSectionZero
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SectionPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackSectionZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SectionPullback
 
 /-! # Chart Section Vanishing -/
 

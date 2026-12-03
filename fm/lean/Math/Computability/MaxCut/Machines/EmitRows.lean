@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.CompareLoop
+import Computability.MaxCut.Machines.CompareLoop
 
 namespace OAI
 

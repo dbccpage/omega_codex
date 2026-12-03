@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopSelector
-import analysis.lipschitz_hilbert.trees.SourceInhabitedLabels
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopSelector
+import Analysis.LipschitzHilbert.Trees.SourceInhabitedLabels
 
 namespace OAI
 

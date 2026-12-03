@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.FubiniStudyGeneratedMultiple
-import algebraic_geometry.divisor_class.chern.holomorphic.GeneratedTwist
+import AlgebraicGeometry.DivisorClass.Chern.FubiniStudyGeneratedMultiple
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GeneratedTwist
 
 /-! # Twist Global Generation -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeLogHarmonic
-import number_theory.joint_dickman.arithmetic.PrimeLogarithmicReduction
+import NumberTheory.JointDickman.Arithmetic.PrimeLogHarmonic
+import NumberTheory.JointDickman.Arithmetic.PrimeLogarithmicReduction
 
 namespace OAI
 

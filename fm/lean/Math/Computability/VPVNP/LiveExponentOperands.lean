@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveExponentFrame
-import computability.vpvnp.LiveProgramLayout
+import Computability.VPVNP.LiveExponentFrame
+import Computability.VPVNP.LiveProgramLayout
 import Mathlib.Data.Fin.VecNotation
 
 /-!

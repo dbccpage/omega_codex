@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.BoxCoordinateBridge
-import analysis.conductivity.geometry.BoxMomentRightInverse
-import analysis.conductivity.sources.LocalRegular
+import Analysis.Conductivity.Geometry.BoxCoordinateBridge
+import Analysis.Conductivity.Geometry.BoxMomentRightInverse
+import Analysis.Conductivity.Sources.LocalRegular
 
 namespace OAI
 

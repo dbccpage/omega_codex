@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ManifoldPureClasses
-import analysis.differential_forms.manifold.ClosedPullback
-import analysis.differential_forms.manifold.PurePullback
+import AlgebraicTopology.DeRham.Comparison.ManifoldPureClasses
+import Analysis.DifferentialForms.Manifold.ClosedPullback
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Manifold Pure Classes Pullback -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGrowthMatrixCost
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthMatrixCost
 
 namespace OAI
 

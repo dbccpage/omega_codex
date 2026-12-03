@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.AbelianSecondHomologyNaturality
-import group_theory.polycyclic_recognition.algebra.AbelianH2ExteriorProduct
-import group_theory.polycyclic_recognition.algebra.ExteriorSquareRepresentation
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianSecondHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianH2ExteriorProduct
+import GroupTheory.PolycyclicRecognition.Algebra.ExteriorSquareRepresentation
 
 namespace OAI
 

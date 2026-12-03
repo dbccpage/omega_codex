@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.HistoryRouting
-import mathematical_physics.navier_stokes.velocity_detection.Periodization
+import MathematicalPhysics.NavierStokes.VelocityDetection.HistoryRouting
+import MathematicalPhysics.NavierStokes.VelocityDetection.Periodization
 
 namespace OAI
 

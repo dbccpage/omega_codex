@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.QuotientBaseChange
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Affine.QuotientBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
 
 /-! # Extended Quotient -/
 

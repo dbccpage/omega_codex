@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeNaturalComb
-import combinatorics.matching_count.machines.TreePredicate
+import Combinatorics.MatchingCount.Machines.TreeNaturalComb
+import Combinatorics.MatchingCount.Machines.TreePredicate
 
 namespace OAI
 

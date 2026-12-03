@@ -1,10 +1,10 @@
-import computability.border_vnp.CubeLabelStageCache
-import computability.border_vnp.CubeLabelStageScan
-import computability.border_vnp.LabelIndexChooserFit
-import computability.border_vnp.CubeLabelResources
-import computability.border_vnp.CubeLabelDirectoryTicks
-import computability.border_vnp.RoutingISATableEvents
-import computability.border_vnp.RoutingISALink
+import Computability.BorderVNP.CubeLabelStageCache
+import Computability.BorderVNP.CubeLabelStageScan
+import Computability.BorderVNP.LabelIndexChooserFit
+import Computability.BorderVNP.CubeLabelResources
+import Computability.BorderVNP.CubeLabelDirectoryTicks
+import Computability.BorderVNP.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISALink
 
 /-! # Reading all §8.1 labels back from the initialized native directory
 

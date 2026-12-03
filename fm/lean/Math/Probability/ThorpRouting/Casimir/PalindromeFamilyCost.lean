@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.CutoffMass
+import Probability.ThorpRouting.Casimir.CutoffMass
 
 namespace OAI
 

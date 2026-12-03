@@ -1,7 +1,7 @@
-import representation_theory.theta.kernel.IntrinsicPlaceGraph
-import representation_theory.theta.kernel.IntrinsicPeriodProjection
-import representation_theory.theta.kernel.IntrinsicGraphProjector
-import representation_theory.theta.kernel.IntrinsicSymplecticComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicPlaceGraph
+import RepresentationTheory.Theta.Kernel.IntrinsicPeriodProjection
+import RepresentationTheory.Theta.Kernel.IntrinsicGraphProjector
+import RepresentationTheory.Theta.Kernel.IntrinsicSymplecticComparison
 
 /-! # Intrinsic Place Cotangent -/
 

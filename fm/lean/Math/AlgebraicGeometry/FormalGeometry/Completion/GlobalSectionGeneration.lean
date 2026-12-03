@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.frame.SectionDetection
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SectionDetection
 
 /-! # Global Section Generation -/
 

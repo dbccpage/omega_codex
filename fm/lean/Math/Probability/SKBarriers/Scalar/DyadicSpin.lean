@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.DyadicScalar
-import probability.sk_barriers.scalar.ScalarSusceptibility
+import Probability.SKBarriers.Scalar.DyadicScalar
+import Probability.SKBarriers.Scalar.ScalarSusceptibility
 
 namespace OAI
 

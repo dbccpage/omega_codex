@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularFamilyProfile
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyProfile
 
 namespace OAI
 

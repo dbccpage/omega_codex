@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.algebra.PolyZNormalExtension
-import group_theory.polycyclic_recognition.geometry.NilpotentCentralRoots
-import group_theory.polycyclic_recognition.algebra.TorsionFreeAbelianRank
-import group_theory.polycyclic_recognition.finiteness.PolyZDuality
-import group_theory.polycyclic_recognition.algebra.Nilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.PolyZNormalExtension
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentCentralRoots
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeAbelianRank
+import GroupTheory.PolycyclicRecognition.Finiteness.PolyZDuality
+import GroupTheory.PolycyclicRecognition.Algebra.Nilpotent
 
 namespace OAI
 

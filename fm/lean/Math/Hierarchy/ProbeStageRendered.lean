@@ -1,4 +1,4 @@
-import hierarchy.ProbeMaskedRoute
+import Hierarchy.ProbeMaskedRoute
 
 namespace OAI
 /-! # The exact tile list rendered by the recursive subdivision -/

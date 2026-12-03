@@ -2,13 +2,13 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.EquivFin
-import linear_algebra.matrix_exponent.batch_descent.Pieces
+import LinearAlgebra.MatrixExponent.BatchDescent.Pieces
 import Mathlib.Logic.Equiv.Fin.Basic
-import linear_algebra.matrix_exponent.batch_descent.Plan
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.batch_descent.PortRelay
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.batch_descent.exterior.Supply
+import LinearAlgebra.MatrixExponent.BatchDescent.Plan
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.BatchDescent.PortRelay
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Supply
 
 /-!
 # Padding exterior stacks to whole rows

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.RationalUpdate
-import combinatorics.matching_count.algorithm.FiniteTrialLaw
+import Combinatorics.MatchingCount.Algorithm.RationalUpdate
+import Combinatorics.MatchingCount.Algorithm.FiniteTrialLaw
 
 namespace OAI
 

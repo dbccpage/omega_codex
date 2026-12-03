@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.InverseMetricFrames
-import geometry.rcd.coordinates.RegularHeatNormalization
+import Geometry.RCD.Coordinates.InverseMetricFrames
+import Geometry.RCD.Coordinates.RegularHeatNormalization
 
 namespace OAI
 

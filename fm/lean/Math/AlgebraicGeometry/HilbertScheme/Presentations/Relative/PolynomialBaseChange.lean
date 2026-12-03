@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialInclusion
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialInclusion
 
 /-! # Polynomial Base Change -/
 

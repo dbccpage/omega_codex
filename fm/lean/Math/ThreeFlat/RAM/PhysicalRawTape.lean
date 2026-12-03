@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalImageData
+import ThreeFlat.RAM.PhysicalImageData
 
 namespace OAI
 /-! # The bit-per-word tape of an H invocation -/

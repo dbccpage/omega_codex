@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISABroadcastModel
-import computability.border_vnp.RoutingISAAddressFit
+import Computability.BorderVNP.RoutingISABroadcastModel
+import Computability.BorderVNP.RoutingISAAddressFit
 
 /-!
 # Reading a named physical input bit

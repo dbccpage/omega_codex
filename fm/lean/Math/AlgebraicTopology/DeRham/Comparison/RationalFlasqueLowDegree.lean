@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.RationalSheafForget
-import algebraic_geometry.cycle_class.geometric.FlasqueLowDegree
+import AlgebraicTopology.DeRham.Comparison.RationalSheafForget
+import AlgebraicGeometry.CycleClass.Geometric.FlasqueLowDegree
 
 /-! # Rational Flasque Low Degree -/
 

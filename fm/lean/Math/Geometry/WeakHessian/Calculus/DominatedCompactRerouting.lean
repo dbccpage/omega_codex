@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.StrictSurplusCarrier
+import Geometry.WeakHessian.HeatFlow.StrictSurplusCarrier
 
 namespace OAI
 

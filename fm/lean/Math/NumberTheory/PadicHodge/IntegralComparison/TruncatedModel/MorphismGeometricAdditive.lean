@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGeometricHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.Coordinates
-import number_theory.padic_hodge.integral_comparison.witt.RestrictedHomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGeometricHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Coordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.RestrictedHomologyCoordinates
 
 /-! # Morphism Geometric Additive -/
 

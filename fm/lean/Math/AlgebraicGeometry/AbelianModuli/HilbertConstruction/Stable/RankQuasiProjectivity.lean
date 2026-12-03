@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankSchemeImmersion
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankSchemeImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Rank Quasi Projectivity -/
 

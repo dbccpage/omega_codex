@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.StructuredWeightScaling
+import NumberTheory.CubicMoment.Estimates.StructuredWeightScaling
 
 namespace OAI
 

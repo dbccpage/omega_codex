@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DyadicDimensionAdd
-import analysis.commutator.ProjectionSumEquivalence
+import Analysis.Commutator.DyadicDimensionAdd
+import Analysis.Commutator.ProjectionSumEquivalence
 
 namespace OAI
 

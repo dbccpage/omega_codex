@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MixedDifference
+import NumberTheory.TwoPoint.Bounds.MixedDifference
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

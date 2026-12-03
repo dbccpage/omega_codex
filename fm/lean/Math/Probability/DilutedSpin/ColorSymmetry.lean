@@ -1,4 +1,4 @@
-import probability.diluted_spin.ColorIterate
+import Probability.DilutedSpin.ColorIterate
 
 namespace OAI
 

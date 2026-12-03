@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.LargeColor
-import combinatorics.progression_coloring.UpperBound
+import Combinatorics.ProgressionColoring.LargeColor
+import Combinatorics.ProgressionColoring.UpperBound
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 

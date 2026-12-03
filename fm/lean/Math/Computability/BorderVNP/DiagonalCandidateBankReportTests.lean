@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReplayCandidateBanks
-import computability.border_vnp.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalReplayCandidateBanks
+import Computability.BorderVNP.DiagonalReplayReportStages
 
 /-! # The retained report checks on the original calendar search -/
 

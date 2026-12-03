@@ -1,7 +1,7 @@
-import geometry.relativity.cks.LocalMaximumHessian
-import geometry.relativity.cks.SurfaceFrames
-import geometry.relativity.cks.SurfaceNormal
-import geometry.relativity.cks.SurfaceChristoffel
+import Geometry.Relativity.CKS.LocalMaximumHessian
+import Geometry.Relativity.CKS.SurfaceFrames
+import Geometry.Relativity.CKS.SurfaceNormal
+import Geometry.Relativity.CKS.SurfaceChristoffel
 
 namespace OAI
 

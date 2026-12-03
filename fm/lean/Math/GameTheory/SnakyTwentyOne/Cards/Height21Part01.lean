@@ -1,9 +1,9 @@
-import game_theory.snaky_twenty_one.cards.Height15Part01
-import game_theory.snaky_twenty_one.cards.Height15Part03
-import game_theory.snaky_twenty_one.cards.Height20Part01
-import game_theory.snaky_twenty_one.certificate.Operations
-import game_theory.snaky_twenty_one.Model
-import game_theory.snaky_twenty_one.semantics.Game
+import GameTheory.SnakyTwentyOne.Cards.Height15Part01
+import GameTheory.SnakyTwentyOne.Cards.Height15Part03
+import GameTheory.SnakyTwentyOne.Cards.Height20Part01
+import GameTheory.SnakyTwentyOne.Certificate.Operations
+import GameTheory.SnakyTwentyOne.Model
+import GameTheory.SnakyTwentyOne.Semantics.Game
 
 namespace OAI
 

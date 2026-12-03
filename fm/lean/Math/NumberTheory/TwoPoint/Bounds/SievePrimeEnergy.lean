@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SieveUniformPairs
-import number_theory.two_point.bounds.SieveSingularAverage
+import NumberTheory.TwoPoint.Bounds.SieveUniformPairs
+import NumberTheory.TwoPoint.Bounds.SieveSingularAverage
 import Mathlib.Combinatorics.Additive.Energy
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAxisSample
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAxisSample
 
 namespace OAI
 

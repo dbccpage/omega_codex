@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPairing
-import algebraic_geometry.abelian_scheme.central_action.PolarizationEtale
-import algebraic_geometry.pel_moduli.integral_model.IsogenyComplementGeometry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPairing
+import AlgebraicGeometry.AbelianScheme.CentralAction.PolarizationEtale
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyComplementGeometry
 
 /-! # Complement -/
 

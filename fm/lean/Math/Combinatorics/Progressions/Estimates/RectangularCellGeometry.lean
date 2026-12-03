@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RectangularLatticeCells
+import Combinatorics.Progressions.Lattices.RectangularLatticeCells
 
 namespace OAI
 

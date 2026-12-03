@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Topology.MetricSpace.Lipschitz
-import combinatorics.progressions.estimates.ScalarBadSublevelRamp
-import combinatorics.progressions.estimates.UnitBoundProductDifference
-import combinatorics.progressions.linear.SpatialMatrixBlockWideProbability
+import Combinatorics.Progressions.Estimates.ScalarBadSublevelRamp
+import Combinatorics.Progressions.Estimates.UnitBoundProductDifference
+import Combinatorics.Progressions.Linear.SpatialMatrixBlockWideProbability
 
 namespace OAI
 

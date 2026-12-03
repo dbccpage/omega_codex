@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.DyadicQueryCallRAM
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.CallableOddBlock
+import Optimization.LinearProgramming.Compression.DyadicQueryCallRAM
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.CallableOddBlock
 
 /-! Native reentrant bisection. All persistent caller registers, including
 indirect array pointers, occupy the odd bank. The even bank can be repopulated

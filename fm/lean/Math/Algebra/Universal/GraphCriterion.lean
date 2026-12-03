@@ -1,4 +1,4 @@
-import algebra.universal.Congruence
+import Algebra.Universal.Congruence
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Pi

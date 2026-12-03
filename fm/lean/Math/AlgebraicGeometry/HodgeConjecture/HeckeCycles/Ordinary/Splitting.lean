@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.MultiplicativeFactor
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupTensorIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleGroupFunctor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.MultiplicativeFactor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupTensorIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleGroupFunctor
 
 /-! # Splitting -/
 

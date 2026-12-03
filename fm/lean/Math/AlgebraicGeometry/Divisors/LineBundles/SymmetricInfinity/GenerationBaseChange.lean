@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.projective.GenerationBaseChangeStep
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.IdealRestriction
-import algebraic_geometry.divisors.line_bundles.symmetric.AugmentedAffineChart
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Integral
+import AlgebraicGeometry.Divisors.LineBundles.Projective.GenerationBaseChangeStep
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.IdealRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AugmentedAffineChart
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Integral
 
 /-! # Generation Base Change -/
 

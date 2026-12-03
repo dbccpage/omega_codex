@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.AssignmentSlots
-import number_theory.ostmann.construction.RemainingRows
+import NumberTheory.Ostmann.Construction.AssignmentSlots
+import NumberTheory.Ostmann.Construction.RemainingRows
 
 namespace OAI
 

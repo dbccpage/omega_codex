@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.FullSphericalCell
-import topology.artin_groups.harmonic.PuncturedBoundaryIso
+import Topology.ArtinGroups.Realizations.FullSphericalCell
+import Topology.ArtinGroups.Harmonic.PuncturedBoundaryIso
 
 namespace OAI
 

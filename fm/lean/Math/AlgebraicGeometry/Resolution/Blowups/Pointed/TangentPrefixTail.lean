@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.pointed.TangentPrefixComparison
-import algebraic_geometry.resolution.blowups.control_prefix.DifferentialPullback
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.Pointed.TangentPrefixComparison
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.DifferentialPullback
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
 
 /-! # Tangent Prefix Tail -/
 

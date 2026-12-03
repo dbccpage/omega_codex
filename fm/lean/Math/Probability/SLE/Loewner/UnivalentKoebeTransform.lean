@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskRecentering
-import probability.sle.loewner.UnivalentOddRoot
+import Probability.SLE.Geometry.DiskRecentering
+import Probability.SLE.Loewner.UnivalentOddRoot
 
 namespace OAI
 

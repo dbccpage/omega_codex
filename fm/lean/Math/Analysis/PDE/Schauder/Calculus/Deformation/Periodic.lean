@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.deformation.Fields
-import analysis.pde.schauder.calculus.HolderPeriodicity
+import Analysis.PDE.Schauder.Calculus.Deformation.Fields
+import Analysis.PDE.Schauder.Calculus.HolderPeriodicity
 
 open Set Module
 open scoped ContDiff

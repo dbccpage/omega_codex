@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Cell
+import Analysis.Fourier.Restriction.Cell
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOverlapRead
-import hierarchy.TaggedWideWeightRead
+import Hierarchy.TaggedWideOverlapRead
+import Hierarchy.TaggedWideWeightRead
 
 namespace OAI
 /-! # The five original control operands read from physical chronological role tables -/

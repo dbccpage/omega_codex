@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelScalingFixedPoint
-import geometry.rcd.heat.KernelLogConstants
+import Geometry.RCD.Heat.KernelScalingFixedPoint
+import Geometry.RCD.Heat.KernelLogConstants
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomiyamaBimodule
+import Analysis.KadisonKastler.TomiyamaBimodule
 
 namespace OAI
 

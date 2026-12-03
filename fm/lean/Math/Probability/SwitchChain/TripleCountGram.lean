@@ -1,5 +1,5 @@
-import probability.switch_chain.TripleCountEigenvalue
-import probability.switch_chain.WeightedConditionalVariance
+import Probability.SwitchChain.TripleCountEigenvalue
+import Probability.SwitchChain.WeightedConditionalVariance
 
 namespace OAI
 

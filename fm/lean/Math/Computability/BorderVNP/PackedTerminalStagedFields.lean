@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkSewnStage
-import computability.border_vnp.PackedRoutingWideFields
+import Computability.BorderVNP.PackedInheritedWorkSewnStage
+import Computability.BorderVNP.PackedRoutingWideFields
 
 /-! # The physical private-program staging widths on the sewn network
 

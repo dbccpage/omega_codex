@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshWidthRead
-import three_flat.diagonal.RefreshTableStep
+import ThreeFlat.Diagonal.RefreshWidthRead
+import ThreeFlat.Diagonal.RefreshTableStep
 
 namespace OAI
 /-! # The common refresh width writer reproduces the physical target shape -/

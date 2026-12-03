@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPaidFields
-import hierarchy.DescentReachedScalarBookRun
+import Hierarchy.DescentReachedPaidFields
+import Hierarchy.DescentReachedScalarBookRun
 
 namespace OAI
 /-! # Native ordinary successor paid-record counts and isolated actor flags -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GeneratingRatios
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.AffineCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.AffineRangeConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.PullbackSectionBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GeneratingRatios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.AffineCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.AffineRangeConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.PullbackSectionBound
 
 /-! # Nonconstant Map Section Ratios -/
 

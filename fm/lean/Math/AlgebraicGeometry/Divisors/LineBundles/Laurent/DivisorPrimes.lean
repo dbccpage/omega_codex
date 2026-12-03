@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.laurent.PrimeExtension
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.PrimeExtension
 import Mathlib.RingTheory.Localization.Submodule
 
 /-! # Divisor Primes -/

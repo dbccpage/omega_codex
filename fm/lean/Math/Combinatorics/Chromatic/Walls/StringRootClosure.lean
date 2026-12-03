@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.StringLiteralClosure
+import Combinatorics.Chromatic.QuantumTorus.StringLiteralClosure
 
 namespace OAI
 

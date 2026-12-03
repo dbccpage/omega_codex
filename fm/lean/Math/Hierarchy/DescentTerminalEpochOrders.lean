@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEpochDecoder
-import hierarchy.DescentEpochOrderTypes
+import Hierarchy.DescentTerminalEpochDecoder
+import Hierarchy.DescentEpochOrderTypes
 
 namespace OAI
 /-! # Using each incoming branch's actual published matched-row ordering -/

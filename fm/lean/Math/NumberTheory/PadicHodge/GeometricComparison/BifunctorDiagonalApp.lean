@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.BifunctorDiagonalEq
+import NumberTheory.PadicHodge.GeometricComparison.BifunctorDiagonalEq
 
 /-! # Bifunctor Diagonal App -/
 

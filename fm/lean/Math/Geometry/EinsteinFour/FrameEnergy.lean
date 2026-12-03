@@ -1,6 +1,6 @@
-import geometry.einstein_four.FrameAverages
-import geometry.einstein_four.FrameOrientation
-import geometry.einstein_four.AngularEnergy
+import Geometry.EinsteinFour.FrameAverages
+import Geometry.EinsteinFour.FrameOrientation
+import Geometry.EinsteinFour.AngularEnergy
 
 namespace OAI
 

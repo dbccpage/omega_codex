@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.Normalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.Normalization
 
 /-! # Normalization Local -/
 

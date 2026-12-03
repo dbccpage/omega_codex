@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMeasuredParents
+import Hierarchy.DescentOrdinaryMeasuredParents
 
 namespace OAI
 /-! # Support and rejection of every positive ordinary signed parent register -/

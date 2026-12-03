@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.fourier.Walsh
+import Computability.VertexCover.Fourier.Walsh
 
 namespace OAI
 

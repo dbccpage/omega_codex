@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.SparseScalingOne
-import combinatorics.triangle_removal.embeddings.RestrictLabel
+import Combinatorics.TriangleRemoval.Process.SparseScalingOne
+import Combinatorics.TriangleRemoval.Embeddings.RestrictLabel
 
 namespace OAI
 

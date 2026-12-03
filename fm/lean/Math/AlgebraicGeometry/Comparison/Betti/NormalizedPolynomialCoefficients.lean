@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.NegativeLaurentMonomialExponents
+import AlgebraicGeometry.Comparison.Betti.NegativeLaurentMonomialExponents
 import Mathlib.LinearAlgebra.Finsupp.Supported
 
 /-! # Normalized Polynomial Coefficients -/

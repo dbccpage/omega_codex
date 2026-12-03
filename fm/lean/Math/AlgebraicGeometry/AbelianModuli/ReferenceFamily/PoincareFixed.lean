@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.FamilyTransport
-import algebraic_geometry.pel_moduli.integral_model.picard.Inv
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.FamilyTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.Inv
 
 /-! # Poincare Fixed -/
 

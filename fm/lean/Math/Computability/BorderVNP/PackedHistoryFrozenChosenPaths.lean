@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryFrozenPositiveSites
-import computability.border_vnp.PackedHistoryRoutingFrame
+import Computability.BorderVNP.PackedHistoryFrozenPositiveSites
+import Computability.BorderVNP.PackedHistoryRoutingFrame
 
 /-! # Returning choices and native packet memory on an encoded frozen history -/
 

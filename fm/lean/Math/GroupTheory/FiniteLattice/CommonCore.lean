@@ -1,7 +1,7 @@
-import group_theory.finite_lattice.CommonCoreStatement
-import group_theory.finite_lattice.AmbientCore
-import group_theory.finite_lattice.CanonicalQuotient
-import group_theory.finite_lattice.InnerAutomorphisms
+import GroupTheory.FiniteLattice.CommonCoreStatement
+import GroupTheory.FiniteLattice.AmbientCore
+import GroupTheory.FiniteLattice.CanonicalQuotient
+import GroupTheory.FiniteLattice.InnerAutomorphisms
 
 namespace OAI
 

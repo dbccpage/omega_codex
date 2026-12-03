@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ActualTailStateCapBarrier
+import Analysis.CoulombIonization.Localization.ActualTailStateCapBarrier
 
 namespace OAI
 

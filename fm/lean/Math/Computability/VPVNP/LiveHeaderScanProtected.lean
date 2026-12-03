@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderScanRows
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.LiveHeaderScanRows
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-!
 # Processor-site preservation during arbitrary scheduled scans

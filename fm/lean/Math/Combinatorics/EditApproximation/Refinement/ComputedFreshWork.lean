@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RankedMemoKernelFresh
-import combinatorics.edit_approximation.refinement.ComputedKernelWork
+import Combinatorics.EditApproximation.Geometry.RankedMemoKernelFresh
+import Combinatorics.EditApproximation.Refinement.ComputedKernelWork
 
 namespace OAI
 

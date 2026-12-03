@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.PacketLayout
-import optimization.linear_programming.ram.StrideCopy
-import optimization.linear_programming.native_price.Tape
+import Optimization.LinearProgramming.BitRAM.PacketLayout
+import Optimization.LinearProgramming.RAM.StrideCopy
+import Optimization.LinearProgramming.NativePrice.Tape
 
 namespace OAI
 namespace Optimization

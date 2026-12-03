@@ -1,8 +1,8 @@
-import algebra.depth_five.ActualProductRank
-import algebra.depth_five.CircuitWeightBound
-import algebra.depth_five.CircuitOutputDegree
-import algebra.depth_five.ActualWeightParameters
-import algebra.depth_five.ConfiguredRankData
+import Algebra.DepthFive.ActualProductRank
+import Algebra.DepthFive.CircuitWeightBound
+import Algebra.DepthFive.CircuitOutputDegree
+import Algebra.DepthFive.ActualWeightParameters
+import Algebra.DepthFive.ConfiguredRankData
 
 namespace OAI
 

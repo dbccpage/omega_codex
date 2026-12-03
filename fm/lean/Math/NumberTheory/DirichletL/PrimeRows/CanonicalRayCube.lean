@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CanonicalCubeChoice
-import number_theory.dirichlet_l.detector.RayCharacterFamily
+import NumberTheory.DirichletL.PrimeRows.CanonicalCubeChoice
+import NumberTheory.DirichletL.Detector.RayCharacterFamily
 
 namespace OAI
 

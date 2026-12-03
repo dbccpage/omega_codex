@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.CircleSmoothing
-import analysis.irrational_rotation.analysis.SawtoothSmoothing
-import analysis.irrational_rotation.rotation.CircleRepresentative
-import analysis.irrational_rotation.sampling.CircleCharacterDynamics
+import Analysis.IrrationalRotation.Model.CircleSmoothing
+import Analysis.IrrationalRotation.Analysis.SawtoothSmoothing
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Sampling.CircleCharacterDynamics
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 namespace OAI

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Basic
-import optimization.linear_programming.geometry.FrankWolfe
-import optimization.linear_programming.geometry.Clipping
+import Optimization.LinearProgramming.Geometry.Basic
+import Optimization.LinearProgramming.Geometry.FrankWolfe
+import Optimization.LinearProgramming.Geometry.Clipping
 
 /-! The geometric label test given the rational projector of Section 2. -/
 namespace OAI

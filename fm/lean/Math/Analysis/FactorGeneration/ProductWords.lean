@@ -1,4 +1,4 @@
-import analysis.factor_generation.ResidualMoments
+import Analysis.FactorGeneration.ResidualMoments
 
 namespace OAI
 

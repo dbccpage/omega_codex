@@ -1,7 +1,7 @@
 import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
 import Mathlib.Tactic
 import Mathlib.Topology.MetricSpace.Pseudo.Defs
-import combinatorics.balanced_ryser.candidates.Candidates
+import Combinatorics.BalancedRyser.Candidates.Candidates
 
 namespace OAI
 

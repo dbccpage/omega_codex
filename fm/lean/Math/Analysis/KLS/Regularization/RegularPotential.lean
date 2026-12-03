@@ -1,5 +1,5 @@
-import analysis.kls.stein.SteinHessianDefs
-import analysis.kls.measures.PotentialMeasure
+import Analysis.KLS.Stein.SteinHessianDefs
+import Analysis.KLS.Measures.PotentialMeasure
 
 namespace OAI
 

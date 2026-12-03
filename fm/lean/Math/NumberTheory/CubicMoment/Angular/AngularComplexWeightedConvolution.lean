@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularArithmeticTwist
-import number_theory.cubic_moment.angular.AngularShortUnsplitTuple
-import number_theory.cubic_moment.estimates.ComplexWeightedConvolution
+import NumberTheory.CubicMoment.Angular.AngularArithmeticTwist
+import NumberTheory.CubicMoment.Angular.AngularShortUnsplitTuple
+import NumberTheory.CubicMoment.Estimates.ComplexWeightedConvolution
 
 namespace OAI
 

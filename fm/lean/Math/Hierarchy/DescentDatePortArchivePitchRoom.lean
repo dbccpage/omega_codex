@@ -1,5 +1,5 @@
-import hierarchy.DescentDatePortArchiveDensity
-import hierarchy.DescentDatedArchiveWidths
+import Hierarchy.DescentDatePortArchiveDensity
+import Hierarchy.DescentDatedArchiveWidths
 
 namespace OAI
 /-! # Numerical room for both source buses, including the last short group -/

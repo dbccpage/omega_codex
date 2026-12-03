@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Compression
+import Analysis.Quantum.PPTSquare.Compression
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.ComputableResolvent
-import mathematical_physics.continuum_coulomb.one_particle.ContactQuotientBounds
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellLocalization
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ComputableResolvent
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactQuotientBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellLocalization
 
 namespace OAI
 

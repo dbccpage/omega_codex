@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEnrichedPathFrames
-import computability.border_vnp.PackedSelectedEpochOffset
-import computability.border_vnp.PackedSelectedTreeWork
+import Computability.BorderVNP.ShortenEnrichedPathFrames
+import Computability.BorderVNP.PackedSelectedEpochOffset
+import Computability.BorderVNP.PackedSelectedTreeWork
 
 /-! # Realizing all physical combining frames in an executed epoch
 

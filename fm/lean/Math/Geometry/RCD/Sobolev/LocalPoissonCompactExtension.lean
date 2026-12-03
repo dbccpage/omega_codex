@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.PoissonCompactExtension
-import geometry.rcd.sobolev.LocalGradientBoundedness
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
-import geometry.rcd.sobolev.PoissonLocality
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Sobolev.PoissonCompactExtension
+import Geometry.RCD.Sobolev.LocalGradientBoundedness
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Sobolev.PoissonLocality
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

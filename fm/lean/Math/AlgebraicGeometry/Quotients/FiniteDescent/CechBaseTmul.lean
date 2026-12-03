@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CechPullbackHomology
-import algebraic_geometry.quotients.finite_descent.CechScalarCoface
-import algebraic_geometry.quotients.finite_descent.CochainAdjunctionTranspose
+import AlgebraicGeometry.Quotients.FiniteDescent.CechPullbackHomology
+import AlgebraicGeometry.Quotients.FiniteDescent.CechScalarCoface
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainAdjunctionTranspose
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Cech Base Tmul -/

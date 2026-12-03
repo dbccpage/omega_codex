@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
-import computability.border_vnp.RoutingISASignedPrepInputCut
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.RoutingISASignedPrepInputCut
 
 /-! # Carrying the observed transmission into the original native owned scan -/
 

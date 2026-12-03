@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ActualOddPairLink
+import NumberTheory.Jacobsthal.Estimates.ActualOddPairLink
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.line.CurvaturePair
-import algebraic_geometry.divisor_class.chern.holomorphic.PositiveCurvature
-import analysis.hodge_theory.decomposition.EuclideanForms
-import analysis.hodge_theory.decomposition.EuclideanMetricDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Line.CurvaturePair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.PositiveCurvature
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
+import Analysis.HodgeTheory.Decomposition.EuclideanMetricDerivative
 
 /-! # Curvature Bound -/
 

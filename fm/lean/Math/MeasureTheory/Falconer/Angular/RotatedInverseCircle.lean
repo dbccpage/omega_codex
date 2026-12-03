@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.InverseCirclePower
-import measure_theory.falconer.angular.RotatedCircleIntegral
+import MeasureTheory.Falconer.Angular.InverseCirclePower
+import MeasureTheory.Falconer.Angular.RotatedCircleIntegral
 
 namespace OAI
 

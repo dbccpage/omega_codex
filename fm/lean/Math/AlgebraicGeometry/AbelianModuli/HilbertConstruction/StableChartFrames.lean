@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IntersectionBaseMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.ProjectiveTransport
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveAmbientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IntersectionBaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.ProjectiveTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveAmbientNaturality
 
 /-! # Stable Chart Frames -/
 

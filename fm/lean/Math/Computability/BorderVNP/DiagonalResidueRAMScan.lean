@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMFrame
+import Computability.BorderVNP.DiagonalResidueRAMFrame
 
 /-!
 # Sequential scans of binary choices and shared gate records

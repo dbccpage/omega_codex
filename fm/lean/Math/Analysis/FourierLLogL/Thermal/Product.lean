@@ -1,6 +1,6 @@
-import analysis.fourier_l_log_l.thermal.Side
-import analysis.fourier_l_log_l.dyadic.Span
-import analysis.fourier_l_log_l.compress.Thinning
+import Analysis.FourierLLogL.Thermal.Side
+import Analysis.FourierLLogL.Dyadic.Span
+import Analysis.FourierLLogL.Compress.Thinning
 
 /-! # Side-labeled greedy logarithmic sumset bound -/
 

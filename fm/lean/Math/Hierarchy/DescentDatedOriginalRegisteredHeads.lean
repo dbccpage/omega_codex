@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedRegisteredWalkBanks
-import hierarchy.DescentDatedRetainedOriginalHeads
-import hierarchy.DescentDatedRegisteredTicketBoard
-import hierarchy.DescentOrdinaryMountedInlet
+import Hierarchy.DescentDatedRegisteredWalkBanks
+import Hierarchy.DescentDatedRetainedOriginalHeads
+import Hierarchy.DescentDatedRegisteredTicketBoard
+import Hierarchy.DescentOrdinaryMountedInlet
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

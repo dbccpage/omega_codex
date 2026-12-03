@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortLayers
+import Computability.VPVNP.RAMSortLayers
 
 /-!
 # Local replay of the distributed sorting layers

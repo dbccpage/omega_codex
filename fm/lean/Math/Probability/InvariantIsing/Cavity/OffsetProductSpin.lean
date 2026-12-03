@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.OffsetBlockSpin
-import probability.invariant_ising.magnetic.RestrictedFullSpinAverage
-import probability.invariant_ising.cavity.CavityOverlapWeightedTest
+import Probability.InvariantIsing.Cavity.OffsetBlockSpin
+import Probability.InvariantIsing.Magnetic.RestrictedFullSpinAverage
+import Probability.InvariantIsing.Cavity.CavityOverlapWeightedTest
 
 namespace OAI
 

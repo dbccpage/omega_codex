@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceWindowEnergy
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceWindowEnergy
 
 namespace OAI
 

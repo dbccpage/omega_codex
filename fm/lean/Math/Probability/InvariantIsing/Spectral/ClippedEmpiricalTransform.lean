@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.CompactSpectralClipping
-import probability.invariant_ising.spectral.ResolventLipschitz
-import probability.invariant_ising.spectral.SpectralExcess
+import Probability.InvariantIsing.Spectral.CompactSpectralClipping
+import Probability.InvariantIsing.Spectral.ResolventLipschitz
+import Probability.InvariantIsing.Spectral.SpectralExcess
 
 namespace OAI
 

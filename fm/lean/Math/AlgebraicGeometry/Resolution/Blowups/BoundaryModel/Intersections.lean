@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.BoundaryModel
-import algebraic_geometry.resolution.blowups.boundary.CountReduction
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CountReduction
 
 /-! # Intersections -/
 

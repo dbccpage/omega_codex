@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteJordanUniformization
-import analysis.circle_domains.topology.PlaneHomeomorphFromSphere
+import Analysis.CircleDomains.Topology.FiniteJordanUniformization
+import Analysis.CircleDomains.Topology.PlaneHomeomorphFromSphere
 
 namespace OAI
 

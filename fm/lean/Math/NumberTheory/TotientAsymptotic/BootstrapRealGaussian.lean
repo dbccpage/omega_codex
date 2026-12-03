@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.BootstrapExceptionalCount
-import number_theory.totient_asymptotic.CoordinateRealEndpoint
-import number_theory.totient_asymptotic.BootstrapLargeHead
+import NumberTheory.TotientAsymptotic.BootstrapExceptionalCount
+import NumberTheory.TotientAsymptotic.CoordinateRealEndpoint
+import NumberTheory.TotientAsymptotic.BootstrapLargeHead
 
 namespace OAI
 

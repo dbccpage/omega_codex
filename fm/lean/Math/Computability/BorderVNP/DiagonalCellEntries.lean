@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCells
+import Computability.BorderVNP.PackedCells
 import Mathlib.Algebra.MvPolynomial.Basic
 import Mathlib.Algebra.GroupWithZero.WithZero
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.ScaledSmearPressure
-import analysis.coulomb_ionization.variational.RetainedRepulsion
+import Analysis.CoulombIonization.FieldAnalysis.ScaledSmearPressure
+import Analysis.CoulombIonization.Variational.RetainedRepulsion
 
 namespace OAI
 

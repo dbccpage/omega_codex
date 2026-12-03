@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BarChainExhaustion
-import group_theory.polycyclic_recognition.algebra.ExhaustionFunctionGluing
+import GroupTheory.PolycyclicRecognition.Analysis.BarChainExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.ExhaustionFunctionGluing
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 namespace OAI

@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalRecordFamily
 
 namespace OAI
 /-! # Final chronological depth of a selected physical run -/

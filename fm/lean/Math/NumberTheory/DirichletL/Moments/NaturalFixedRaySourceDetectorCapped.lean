@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceDetectorSlots
-import number_theory.dirichlet_l.moments.ExceptionalCappedAmplitude
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceDetectorSlots
+import NumberTheory.DirichletL.Moments.ExceptionalCappedAmplitude
 
 namespace OAI
 

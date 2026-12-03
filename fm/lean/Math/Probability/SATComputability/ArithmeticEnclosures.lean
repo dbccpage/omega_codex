@@ -1,5 +1,5 @@
-import probability.sat_computability.EffectiveLog
-import mathematical_physics.rapid_forcing.ComputableProfiles
+import Probability.SATComputability.EffectiveLog
+import MathematicalPhysics.RapidForcing.ComputableProfiles
 
 namespace OAI
 

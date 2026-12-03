@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChipSource
+import Hierarchy.DescentTerminalChipSource
 
 namespace OAI
 /-! # Genuine surviving graph-row keys at the universal static chip address -/

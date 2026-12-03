@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationSliceReads
-import computability.vpvnp.PairSimulationTerminalSplice
-import computability.vpvnp.PairSimulationRefreshSliceClock
-import computability.vpvnp.CompressorSliceIndexedStarts
+import Computability.VPVNP.PairSimulationSliceReads
+import Computability.VPVNP.PairSimulationTerminalSplice
+import Computability.VPVNP.PairSimulationRefreshSliceClock
+import Computability.VPVNP.CompressorSliceIndexedStarts
 
 /-!
 # Field traces below the terminal header

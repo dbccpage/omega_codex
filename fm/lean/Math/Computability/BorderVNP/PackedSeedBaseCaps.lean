@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedSeedSewnCaps
-import computability.border_vnp.PackedSeedBirthMass
-import computability.border_vnp.PackedSeedCellRecords
-import computability.border_vnp.PackedGridSeedTape
-import computability.border_vnp.PackedSiteRecords
+import Computability.BorderVNP.PackedSeedSewnCaps
+import Computability.BorderVNP.PackedSeedBirthMass
+import Computability.BorderVNP.PackedSeedCellRecords
+import Computability.BorderVNP.PackedGridSeedTape
+import Computability.BorderVNP.PackedSiteRecords
 
 /-!
 # Initial public and expanded site caps of the actual wired verifier

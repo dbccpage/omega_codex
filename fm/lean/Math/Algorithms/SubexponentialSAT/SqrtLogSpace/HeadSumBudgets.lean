@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableBudgets
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedCorrect
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeAddressedQuery
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramSourceParameters
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedCorrect
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeAddressedQuery
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramSourceParameters
 
 /-! Explicit compact boundary, source and arithmetic caps for the actual head
 sum. Their fixed polynomial certificates depend on source dimensions and

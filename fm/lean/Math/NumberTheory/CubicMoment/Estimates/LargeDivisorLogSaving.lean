@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LargeDivisorMass
-import number_theory.cubic_moment.estimates.LargeDivisorExponents
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
-import number_theory.cubic_moment.estimates.LogCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.LargeDivisorMass
+import NumberTheory.CubicMoment.Estimates.LargeDivisorExponents
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.LogCoefficientEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SmallPerturbationJordan
+import Analysis.CircleDomains.Topology.SmallPerturbationJordan
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.WeakBochner
-import algebraic_geometry.divisor_class.chern.holomorphic.GlobalProjectedBochnerPair
-import algebraic_geometry.divisor_class.chern.line.TensorMetricTest
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.WeakBochner
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GlobalProjectedBochnerPair
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorMetricTest
 
 /-! # Bochner Test Field -/
 

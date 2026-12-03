@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.MonomorphismLocalLifts
-import representation_theory.theta.geometric.affine.QuotientPoints
+import AlgebraicGeometry.FormalGeometry.Completion.MonomorphismLocalLifts
+import RepresentationTheory.Theta.Geometric.Affine.QuotientPoints
 
 /-! # Test Monomorphisms -/
 

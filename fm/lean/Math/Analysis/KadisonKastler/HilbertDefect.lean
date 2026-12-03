@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertContractionFactor
+import Analysis.KadisonKastler.HilbertContractionFactor
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order

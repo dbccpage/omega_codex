@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.MaximumPrinciple
-import geometry.riemannian.harmonic_core.BoundaryContinuity
+import Geometry.Riemannian.HarmonicCore.MaximumPrinciple
+import Geometry.Riemannian.HarmonicCore.BoundaryContinuity
 
 namespace OAI
 

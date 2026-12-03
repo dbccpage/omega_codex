@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.ImaginaryElement
+import AlgebraicGeometry.ComplexMultiplication.CM.ImaginaryElement
 import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic
 import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.Topology.Algebra.IsUniformGroup.Basic

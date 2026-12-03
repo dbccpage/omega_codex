@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.DegreeBits
+import Combinatorics.ParityLifts.DegreeBits
 
 namespace OAI
 

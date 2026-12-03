@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorScheduleEffects
-import computability.vpvnp.EvaluatorOutput
+import Computability.VPVNP.EvaluatorScheduleEffects
+import Computability.VPVNP.EvaluatorOutput
 
 /-!
 # The residue of the scheduler's actual index choices

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifPorts
+import Computability.MultitapeWeakETH.MotifPorts
 
 /-! # Compiling the selector and synchronization phase of a local motif map -/
 

@@ -1,8 +1,8 @@
-import measure_theory.falconer.estimates.EndpointSelectionLosses
-import measure_theory.falconer.measures.EndpointMassRatios
-import measure_theory.falconer.estimates.EndpointRowBudget
-import measure_theory.falconer.estimates.EndpointDyadicScale
-import measure_theory.falconer.estimates.DyadicLossAbsorption
+import MeasureTheory.Falconer.Estimates.EndpointSelectionLosses
+import MeasureTheory.Falconer.Measures.EndpointMassRatios
+import MeasureTheory.Falconer.Estimates.EndpointRowBudget
+import MeasureTheory.Falconer.Estimates.EndpointDyadicScale
+import MeasureTheory.Falconer.Estimates.DyadicLossAbsorption
 
 namespace OAI
 

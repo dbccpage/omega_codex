@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AnalyticInverseChart
-import group_theory.polycyclic_recognition.geometry.AnalyticRepresentationAtlas
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticInverseChart
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticRepresentationAtlas
 
 namespace OAI
 

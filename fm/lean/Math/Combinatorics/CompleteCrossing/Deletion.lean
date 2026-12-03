@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Drawing
+import Combinatorics.CompleteCrossing.Drawing
 import Mathlib.Order.Fin.Basic
 import Mathlib.Tactic
 

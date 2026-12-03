@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatExponentialEnergy
+import Geometry.RCD.Heat.HeatExponentialEnergy
 
 namespace OAI
 

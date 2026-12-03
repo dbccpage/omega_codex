@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ZeroTailAnalyticCount
+import MathematicalPhysics.DefocusingNLS.Certificates.ZeroTailAnalyticCount
 
 namespace OAI
 

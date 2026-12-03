@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarBookColumns
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentScalarBookColumns
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Weakening the native input aperture of the ordinary scalar gather -/

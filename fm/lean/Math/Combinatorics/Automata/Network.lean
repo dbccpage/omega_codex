@@ -1,6 +1,6 @@
-import combinatorics.automata.Cells
-import combinatorics.automata.Tours
-import combinatorics.automata.Normalization
+import Combinatorics.Automata.Cells
+import Combinatorics.Automata.Tours
+import Combinatorics.Automata.Normalization
 
 namespace OAI
 

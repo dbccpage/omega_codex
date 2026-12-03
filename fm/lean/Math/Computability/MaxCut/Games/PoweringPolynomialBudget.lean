@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.PoweringMachineVertex
+import Computability.MaxCut.Machines.PoweringMachineVertex
 
 namespace OAI
 

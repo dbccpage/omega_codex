@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverPreparation
-import hierarchy.TraceReceiverMapHeader
-import hierarchy.TraceReceiverMapSave
+import Hierarchy.TraceReceiverPreparation
+import Hierarchy.TraceReceiverMapHeader
+import Hierarchy.TraceReceiverMapSave
 
 namespace OAI
 /-! # Native counted terminal pin-map publication -/

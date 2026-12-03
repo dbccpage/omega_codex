@@ -1,8 +1,8 @@
-import three_flat.CatalyticEmbedding
-import linear_algebra.spectral_books.port_graph.PortChordWidths
-import linear_algebra.spectral_books.ClassComparison
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.MaskDiagonalPrice
+import ThreeFlat.CatalyticEmbedding
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
+import LinearAlgebra.SpectralBooks.ClassComparison
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
 
 namespace OAI
 /-! # Absorbing a finite hidden choice by genuine connected equality wires -/

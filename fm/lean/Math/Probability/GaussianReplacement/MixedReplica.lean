@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Gram
+import Probability.GaussianReplacement.Gram
 
 namespace OAI
 

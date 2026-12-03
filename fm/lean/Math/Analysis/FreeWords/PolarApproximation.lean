@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.UnitaryExtension
+import Analysis.FreeWords.UnitaryExtension
 
 namespace OAI
 

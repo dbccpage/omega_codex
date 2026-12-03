@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.BoundedNilpotentAction
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
+import NumberTheory.ArithmeticGroups.Lattices.BoundedNilpotentAction
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
 
 /-! # Bounded Infinitesimal Relations -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.MollifierKernel
+import Analysis.PDE.Schauder.Calculus.Boundary.MollifierKernel
 
 /-! Genuine joint smoothness of moving-scale regularization off scale zero. -/
 

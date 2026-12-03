@@ -1,5 +1,5 @@
-import hierarchy.DescentHostDegree
-import hierarchy.DescentMergedSiteLoad
+import Hierarchy.DescentHostDegree
+import Hierarchy.DescentMergedSiteLoad
 
 namespace OAI
 /-! # Paying the local load of a physical contracted gadget at the chosen dyadic gain -/

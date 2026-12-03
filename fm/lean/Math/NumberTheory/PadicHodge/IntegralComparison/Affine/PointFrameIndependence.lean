@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.PointParameterIndependence
-import number_theory.padic_hodge.integral_comparison.DifferentialConormalBasis
+import NumberTheory.PadicHodge.IntegralComparison.Affine.PointParameterIndependence
+import NumberTheory.PadicHodge.IntegralComparison.DifferentialConormalBasis
 import Mathlib.RingTheory.Etale.Basic
 
 /-! # Point Frame Independence -/

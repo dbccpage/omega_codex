@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.DivisorNorm
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DivisorNorm
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 
 /-! # Divisor Restriction -/
 

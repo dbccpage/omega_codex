@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.CycleLowestNormalization
-import algebraic_geometry.complex_multiplication.AdditiveIsoSquare
+import AlgebraicGeometry.ComplexMultiplication.Reference.CycleLowestNormalization
+import AlgebraicGeometry.ComplexMultiplication.AdditiveIsoSquare
 
 /-! # Injective Relative Open Naturality -/
 

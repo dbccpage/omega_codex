@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateCRTJointBudget
+import Computability.NearSquareRoot.FixedCandidateCRTJointBudget
 
 /-! # Effective CRT procedures from the native batch profile -/
 

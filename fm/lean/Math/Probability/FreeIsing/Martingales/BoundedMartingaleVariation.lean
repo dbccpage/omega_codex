@@ -1,5 +1,5 @@
-import probability.free_ising.martingales.TaylorRemainder
-import probability.free_ising.martingales.TransformL2
+import Probability.FreeIsing.Martingales.TaylorRemainder
+import Probability.FreeIsing.Martingales.TransformL2
 
 namespace OAI
 

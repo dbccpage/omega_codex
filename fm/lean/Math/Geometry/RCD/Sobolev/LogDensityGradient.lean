@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiEnergyIntegrability
+import Geometry.RCD.Transport.RenyiEnergyIntegrability
 
 namespace OAI
 

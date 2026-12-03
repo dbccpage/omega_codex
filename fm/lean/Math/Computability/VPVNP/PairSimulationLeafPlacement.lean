@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafGeometryLoad
-import computability.vpvnp.PairVertexImage
+import Computability.VPVNP.PairSimulationLeafGeometryLoad
+import Computability.VPVNP.PairVertexImage
 
 /-! # Allocating the leaf role inside the final vertex instruction image -/
 

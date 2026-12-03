@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierAlgebra
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierVanishing
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeFirstPeriodMean
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierAlgebra
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierVanishing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeFirstPeriodMean
 
 namespace OAI
 

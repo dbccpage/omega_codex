@@ -1,7 +1,7 @@
 import Mathlib.Data.Finset.Image
 import Mathlib.Data.Finset.Union
-import algebraic_geometry.plane_curves.Enclosure
-import algebraic_geometry.plane_curves.Intervals
+import AlgebraicGeometry.PlaneCurves.Enclosure
+import AlgebraicGeometry.PlaneCurves.Intervals
 
 namespace OAI
 

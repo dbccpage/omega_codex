@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopWeakTwo
+import Analysis.LipschitzHilbert.Estimates.TopWeakTwo
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.DyadicRadialTargets
-import geometry.rcd.coordinates.AffineFitDifference
+import Geometry.RCD.Harmonic.DyadicRadialTargets
+import Geometry.RCD.Coordinates.AffineFitDifference
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.proper_image.Covering
-import algebraic_geometry.cycle_class.geometric.ComplexFundamentalNaturality
-import algebraic_geometry.cycle_class.geometric.OpenFundamental
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Covering
+import AlgebraicGeometry.CycleClass.Geometric.ComplexFundamentalNaturality
+import AlgebraicGeometry.CycleClass.Geometric.OpenFundamental
 
 /-! # Local Orientation -/
 

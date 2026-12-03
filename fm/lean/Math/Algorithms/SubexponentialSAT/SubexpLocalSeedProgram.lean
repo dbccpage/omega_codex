@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLocalConstantProgram
-import algorithms.subexponential_sat.SubexpLocalLinearFactorProgram
-import algorithms.subexponential_sat.SubexpQuarticPowerProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLocalConstantProgram
+import Algorithms.SubexponentialSAT.SubexpLocalLinearFactorProgram
+import Algorithms.SubexponentialSAT.SubexpQuarticPowerProgram
 
 namespace OAI.Algorithms
 

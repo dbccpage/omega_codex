@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.CartierDualityTorsionComparison
+import AlgebraicGeometry.PELModuli.CMPoints.CartierDualityTorsionComparison
 
 /-! # Cartier Duality Torsion Isogeny -/
 

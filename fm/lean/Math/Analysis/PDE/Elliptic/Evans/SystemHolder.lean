@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.evans.BallOscillation
-import analysis.pde.elliptic.evans.HolderDecay
+import Analysis.PDE.Elliptic.Evans.BallOscillation
+import Analysis.PDE.Elliptic.Evans.HolderDecay
 
 open Set Metric
 noncomputable section

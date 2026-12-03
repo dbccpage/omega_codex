@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.FiniteZeroEuler
-import number_theory.pi_exponent.geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Cohomology.FiniteZeroEuler
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
 
 namespace OAI
 

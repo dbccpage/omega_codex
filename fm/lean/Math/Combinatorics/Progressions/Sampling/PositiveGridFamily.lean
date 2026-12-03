@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Group.Units.Equiv
-import combinatorics.progressions.estimates.CyclicComparisonMean
-import combinatorics.progressions.estimates.FiniteExceptionalMean
-import combinatorics.progressions.estimates.SimultaneousAxisCompression
-import combinatorics.progressions.fixed_density.Energy
+import Combinatorics.Progressions.Estimates.CyclicComparisonMean
+import Combinatorics.Progressions.Estimates.FiniteExceptionalMean
+import Combinatorics.Progressions.Estimates.SimultaneousAxisCompression
+import Combinatorics.Progressions.FixedDensity.Energy
 
 namespace OAI
 

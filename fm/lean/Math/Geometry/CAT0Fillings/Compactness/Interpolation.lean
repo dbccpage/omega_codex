@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.compactness.Ascoli
-import geometry.cat0_fillings.compactness.Atlas
+import Geometry.CAT0Fillings.Compactness.Ascoli
+import Geometry.CAT0Fillings.Compactness.Atlas
 
 namespace OAI
 

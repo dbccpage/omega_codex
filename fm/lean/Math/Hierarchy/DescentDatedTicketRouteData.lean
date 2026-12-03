@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedTicketWords
-import hierarchy.DescentDatedOperandRootSize
-import hierarchy.DescentDatedOperandTicketValue
-import hierarchy.DescentDatedRoutedArguments
+import Hierarchy.DescentDatedTicketWords
+import Hierarchy.DescentDatedOperandRootSize
+import Hierarchy.DescentDatedOperandTicketValue
+import Hierarchy.DescentDatedRoutedArguments
 
 namespace OAI
 /-! # Side and routing fields of a dated ticket as read by the ordinary operand resolver -/

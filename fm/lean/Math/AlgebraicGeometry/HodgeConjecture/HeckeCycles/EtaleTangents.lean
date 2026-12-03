@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TangentRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Iff
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TangentRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Iff
 import Mathlib.RingTheory.DualNumber
 
 /-! # Etale Tangents -/

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootFactorTransversal
+import NumberTheory.DukePrimeDegree.Geometry.RootFactorTransversal
 
 namespace OAI
 

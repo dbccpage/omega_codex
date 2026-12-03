@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRoutedAt
-import computability.border_vnp.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalSelectedReportRows
 
 /-! # Admission of the candidate read by the original native owner scan -/
 

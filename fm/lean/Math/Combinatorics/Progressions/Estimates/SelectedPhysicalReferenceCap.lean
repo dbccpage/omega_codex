@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResiduePhysicalCap
+import Combinatorics.Progressions.Lattices.ResiduePhysicalCap
 
 namespace OAI
 

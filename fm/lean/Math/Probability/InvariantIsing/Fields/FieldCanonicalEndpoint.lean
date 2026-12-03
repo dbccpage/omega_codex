@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticCanonicalSpin
+import Probability.InvariantIsing.Magnetic.MagneticCanonicalSpin
 
 namespace OAI
 

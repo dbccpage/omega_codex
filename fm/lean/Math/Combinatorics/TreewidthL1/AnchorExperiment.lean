@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.CachedEnsemble
+import Combinatorics.TreewidthL1.CachedEnsemble
 
 namespace OAI
 

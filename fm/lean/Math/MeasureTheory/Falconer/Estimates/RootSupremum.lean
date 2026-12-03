@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.RootParentEnergy
+import MeasureTheory.Falconer.Graphs.RootParentEnergy
 
 namespace OAI
 

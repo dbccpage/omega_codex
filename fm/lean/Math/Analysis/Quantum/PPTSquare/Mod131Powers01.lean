@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Mod131Products
+import Analysis.Quantum.PPTSquare.Mod131Products
 
 namespace OAI
 

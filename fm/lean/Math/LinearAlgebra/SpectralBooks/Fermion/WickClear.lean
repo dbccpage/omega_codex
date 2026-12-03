@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickKernel
+import LinearAlgebra.SpectralBooks.Fermion.WickKernel
 import Mathlib.Algebra.Polynomial.Laurent
 import Mathlib.Order.Filter.Finite
 

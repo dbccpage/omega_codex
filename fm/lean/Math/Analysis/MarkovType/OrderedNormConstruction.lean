@@ -1,6 +1,6 @@
-import analysis.markov_type.SpreadingConstruction
-import analysis.markov_type.SubdivisionOrderedNorm
-import analysis.markov_type.CoordinateRepresentability
+import Analysis.MarkovType.SpreadingConstruction
+import Analysis.MarkovType.SubdivisionOrderedNorm
+import Analysis.MarkovType.CoordinateRepresentability
 
 namespace OAI
 

@@ -1,12 +1,12 @@
-import computability.border_vnp.DiagonalSelectedPhaseWindows
-import computability.border_vnp.DiagonalFixedSignedSites
-import computability.border_vnp.DiagonalEnrichedReaderBounds
-import computability.border_vnp.DiagonalSelectedSchedule
-import computability.border_vnp.PackedHistorySeedExecution
-import computability.border_vnp.CellSparseExteriorBudget
-import computability.border_vnp.PackedFrozenNativeSeed
-import computability.border_vnp.PackedBankHookWordRoom
-import computability.border_vnp.PackedInheritedWorkJointRange
+import Computability.BorderVNP.DiagonalSelectedPhaseWindows
+import Computability.BorderVNP.DiagonalFixedSignedSites
+import Computability.BorderVNP.DiagonalEnrichedReaderBounds
+import Computability.BorderVNP.DiagonalSelectedSchedule
+import Computability.BorderVNP.PackedHistorySeedExecution
+import Computability.BorderVNP.CellSparseExteriorBudget
+import Computability.BorderVNP.PackedFrozenNativeSeed
+import Computability.BorderVNP.PackedBankHookWordRoom
+import Computability.BorderVNP.PackedInheritedWorkJointRange
 
 /-! # A common calibration for the signed grid, sparse private calls and live field reader -/
 

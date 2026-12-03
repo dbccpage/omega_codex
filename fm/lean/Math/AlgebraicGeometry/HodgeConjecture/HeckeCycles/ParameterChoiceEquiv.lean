@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ParameterSubgroupProperties
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ParameterModelDescent
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ParameterSubgroupProperties
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ParameterModelDescent
 
 /-! # Parameter Choice Equiv -/
 

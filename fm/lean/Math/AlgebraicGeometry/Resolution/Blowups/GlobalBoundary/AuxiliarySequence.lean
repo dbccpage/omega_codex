@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_boundary.Auxiliary
-import algebraic_geometry.resolution.blowups.global.ControlBoundaryEndpoint
-import algebraic_geometry.resolution.blowups.global.OrderBoundPreservation
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Auxiliary
+import AlgebraicGeometry.Resolution.Blowups.Global.ControlBoundaryEndpoint
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderBoundPreservation
 
 /-! # Auxiliary Sequence -/
 

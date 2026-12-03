@@ -1,4 +1,4 @@
-import algebra.depth_five.ScheduleEnds
+import Algebra.DepthFive.ScheduleEnds
 
 namespace OAI
 

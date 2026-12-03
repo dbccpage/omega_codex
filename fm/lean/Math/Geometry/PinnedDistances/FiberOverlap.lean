@@ -1,4 +1,4 @@
-import geometry.pinned_distances.SmallCells
+import Geometry.PinnedDistances.SmallCells
 
 namespace OAI
 

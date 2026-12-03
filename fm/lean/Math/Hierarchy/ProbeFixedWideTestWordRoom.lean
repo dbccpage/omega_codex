@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPreparedTests
-import hierarchy.TaggedWideNativeArena
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.ProbeFixedPreparedTests
+import Hierarchy.TaggedWideNativeArena
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # Numeric capacity of the two physical dated tests on the wide input -/

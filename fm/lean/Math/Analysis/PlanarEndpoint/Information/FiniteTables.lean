@@ -1,4 +1,4 @@
-import analysis.planar_endpoint.information.Logarithms
+import Analysis.PlanarEndpoint.Information.Logarithms
 
 namespace OAI
 

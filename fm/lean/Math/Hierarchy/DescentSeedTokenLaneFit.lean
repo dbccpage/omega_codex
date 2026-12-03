@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenWidths
-import hierarchy.DescentSeedPitchFill
+import Hierarchy.DescentSeedTokenWidths
+import Hierarchy.DescentSeedPitchFill
 
 namespace OAI
 /-! # Choosing a pitch that fits both sides of the original packed transpose -/

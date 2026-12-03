@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RootLeaves
+import NumberTheory.PrimePackets.RootLeaves
 
 namespace OAI
 

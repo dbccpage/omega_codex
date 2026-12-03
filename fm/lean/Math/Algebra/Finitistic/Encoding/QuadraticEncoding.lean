@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.ThreeVertexAlgebra
+import Algebra.Finitistic.Encoding.ThreeVertexAlgebra
 import Mathlib.RingTheory.TensorProduct.Finite
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.L1SequentialLimit
+import Geometry.RCD.Metric.L1SequentialLimit
 
 namespace OAI
 

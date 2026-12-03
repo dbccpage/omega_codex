@@ -1,5 +1,5 @@
-import probability.switch_chain.CrossCellConditionalExpectation
-import probability.switch_chain.CrossIndependent
+import Probability.SwitchChain.CrossCellConditionalExpectation
+import Probability.SwitchChain.CrossIndependent
 
 namespace OAI
 

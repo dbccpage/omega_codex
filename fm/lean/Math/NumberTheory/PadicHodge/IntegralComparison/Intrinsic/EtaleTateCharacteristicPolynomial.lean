@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.TateCharacteristicPolynomial
-import number_theory.padic_hodge.integral_comparison.AbelianRationalFiniteness
-import number_theory.padic_hodge.geometric_comparison.Rational
-import algebraic_geometry.formal_geometry.completion.endomorphism.GeometricEmbedding
+import NumberTheory.PadicHodge.IntegralComparison.TateCharacteristicPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.AbelianRationalFiniteness
+import NumberTheory.PadicHodge.GeometricComparison.Rational
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.GeometricEmbedding
 
 /-! # Etale Tate Characteristic Polynomial -/
 

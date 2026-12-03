@@ -1,6 +1,6 @@
-import computability.vpvnp.BalancedGrammar
-import computability.vpvnp.BalancedCoefficients
-import computability.vpvnp.CircuitGrammar
+import Computability.VPVNP.BalancedGrammar
+import Computability.VPVNP.BalancedCoefficients
+import Computability.VPVNP.CircuitGrammar
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVertexAscendingPaths
-import computability.vpvnp.PairSimulationWorkerPhaseEquiv
-import computability.vpvnp.PairSimulationTerminalProgram
-import computability.vpvnp.PairTerminalVertexFrameLinked
+import Computability.VPVNP.PairVertexAscendingPaths
+import Computability.VPVNP.PairSimulationWorkerPhaseEquiv
+import Computability.VPVNP.PairSimulationTerminalProgram
+import Computability.VPVNP.PairTerminalVertexFrameLinked
 
 /-!
 # The completed physical vertex phase

@@ -1,6 +1,6 @@
 import Mathlib.Data.List.NodupEquivFin
-import number_theory.ostmann.arithmetic.MovingTemplateSupport
-import number_theory.ostmann.arithmetic.MovingRestoredMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateSupport
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredMultiplier
 
 namespace OAI
 

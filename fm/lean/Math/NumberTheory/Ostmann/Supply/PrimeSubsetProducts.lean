@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Squarefree
 import Mathlib.Data.Finset.Powerset
-import number_theory.ostmann.quadratic_sieve.PublishedQuadraticSieve
+import NumberTheory.Ostmann.QuadraticSieve.PublishedQuadraticSieve
 
 namespace OAI
 

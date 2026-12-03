@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.PeriodCoordinates
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicPointwiseRegularProjection
-import geometry.complex_torus.riemann_projectivity.SeparatingLinearCoordinates
-import geometry.complex_torus.riemann_projectivity.RegularCoordinate
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.PeriodCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicPointwiseRegularProjection
+import Geometry.ComplexTorus.RiemannProjectivity.SeparatingLinearCoordinates
+import Geometry.ComplexTorus.RiemannProjectivity.RegularCoordinate
 
 /-! # Algebraic Regular Cone Equations -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.ExpanderFamily
+import Computability.MinUncut.PCP.ExpanderFamily
 
 namespace OAI
 

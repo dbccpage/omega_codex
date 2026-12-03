@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.MinkowskiSecondBoxGlue
+import Combinatorics.Progressions.Geometry.MinkowskiSecondBoxGlue
 
 namespace OAI
 

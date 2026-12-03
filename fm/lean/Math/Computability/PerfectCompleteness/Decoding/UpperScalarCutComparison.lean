@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.UpperScalarCutLaw
-import computability.perfect_completeness.foundations.ProjectedPrefixComparison
+import Computability.PerfectCompleteness.Decoding.UpperScalarCutLaw
+import Computability.PerfectCompleteness.Foundations.ProjectedPrefixComparison
 
 namespace OAI
 

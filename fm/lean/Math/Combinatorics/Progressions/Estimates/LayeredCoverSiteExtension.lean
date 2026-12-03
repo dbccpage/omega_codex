@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.CoefficientDeckChartRecovery
-import combinatorics.progressions.geometry.NormalizedCoveredChart
-import combinatorics.progressions.geometry.SeparatedChartExtension
-import combinatorics.progressions.lattices.CircleResiduePartition
+import Combinatorics.Progressions.Geometry.CoefficientDeckChartRecovery
+import Combinatorics.Progressions.Geometry.NormalizedCoveredChart
+import Combinatorics.Progressions.Geometry.SeparatedChartExtension
+import Combinatorics.Progressions.Lattices.CircleResiduePartition
 
 namespace OAI
 

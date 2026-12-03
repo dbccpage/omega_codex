@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Kernels
+import Analysis.DiskMaximal.Kernels
 
 namespace OAI
 

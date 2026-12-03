@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SeedPairStep
+import Probability.InvariantIsing.Fields.SeedPairStep
 
 namespace OAI
 

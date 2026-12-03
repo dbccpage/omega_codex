@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PlaneCoordinates
-import analysis.lipschitz_hilbert.geometry.SlopeDirection
+import Analysis.LipschitzHilbert.Estimates.PlaneCoordinates
+import Analysis.LipschitzHilbert.Geometry.SlopeDirection
 
 namespace OAI
 

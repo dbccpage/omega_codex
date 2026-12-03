@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SurfaceArcTimeCoordinates
+import Geometry.SurfaceImmersion.Whitney.SurfaceArcTimeCoordinates
 import Mathlib.Topology.UnitInterval
 
 namespace OAI

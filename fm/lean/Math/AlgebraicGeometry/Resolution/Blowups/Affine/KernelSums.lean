@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductRestriction
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductRestriction
 
 /-! # Kernel Sums -/
 

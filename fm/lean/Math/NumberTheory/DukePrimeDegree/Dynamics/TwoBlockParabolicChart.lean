@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TwoBlockNeutralAction
+import NumberTheory.DukePrimeDegree.Dynamics.TwoBlockNeutralAction
 
 namespace OAI
 

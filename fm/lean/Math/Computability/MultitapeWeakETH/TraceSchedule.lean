@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.InputBlocks
+import Computability.MultitapeWeakETH.InputBlocks
 
 /-! # The fixed trace schedule, its clock and its network bounds -/
 

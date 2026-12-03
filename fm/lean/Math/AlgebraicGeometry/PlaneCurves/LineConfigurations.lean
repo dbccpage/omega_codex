@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Prod
-import algebraic_geometry.plane_curves.LineObstructions
+import AlgebraicGeometry.PlaneCurves.LineObstructions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Spectral
+import Analysis.InterpolatedFactors.Spectral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.lattice_passage.StationaryCalibration
+import Probability.LatticePassage.StationaryCalibration
 
 namespace OAI
 

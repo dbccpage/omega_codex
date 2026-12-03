@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Reynolds
+import Probability.ThorpShuffle.Reynolds
 
 namespace OAI
 

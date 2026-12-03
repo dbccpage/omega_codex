@@ -1,4 +1,4 @@
-import geometry.hirsch.Floors
+import Geometry.Hirsch.Floors
 
 noncomputable section
 

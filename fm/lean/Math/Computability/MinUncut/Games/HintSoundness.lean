@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.games.HintSections
-import computability.min_uncut.estimates.CoefficientMoments
+import Computability.MinUncut.Games.HintSections
+import Computability.MinUncut.Estimates.CoefficientMoments
 
 namespace OAI
 

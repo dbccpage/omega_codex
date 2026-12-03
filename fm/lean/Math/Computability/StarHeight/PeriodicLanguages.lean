@@ -1,4 +1,4 @@
-import computability.star_height.EndSearch
+import Computability.StarHeight.EndSearch
 
 namespace OAI
 

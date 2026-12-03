@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionPacking
-import linear_algebra.finite_fourier.CircuitComposition
+import LinearAlgebra.FiniteFourier.ConvolutionPacking
+import LinearAlgebra.FiniteFourier.CircuitComposition
 
 /-! # Linear cost of mixed-radix input packing and output gathering -/
 

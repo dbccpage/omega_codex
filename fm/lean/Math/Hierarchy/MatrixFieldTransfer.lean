@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.CharacteristicAlternative
-import linear_algebra.spectral_books.RankLimit
-import three_flat.FiniteFieldReduction
+import LinearAlgebra.SpectralBooks.CharacteristicAlternative
+import LinearAlgebra.SpectralBooks.RankLimit
+import ThreeFlat.FiniteFieldReduction
 
 namespace OAI
 /-! # Transfer of the rectangular Gaussian rank test to every field

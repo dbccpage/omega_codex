@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Definitions
-import algebraic_geometry.hodge_conjecture.cm_variety.Products
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Definitions
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Products
 
 /-! # Switch -/
 

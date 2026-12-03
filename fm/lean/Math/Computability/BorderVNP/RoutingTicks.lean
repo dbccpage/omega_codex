@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedPotential
+import Computability.BorderVNP.PackedPotential
 
 /-!
 # The team tick estimate after physical routing

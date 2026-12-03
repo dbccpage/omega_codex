@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.CoherentAffineFinite
-import number_theory.pi_exponent.approximation.TwistSections
-import number_theory.pi_exponent.cohomology.FiniteCoverCohomology
+import NumberTheory.PiExponent.Ampleness.CoherentAffineFinite
+import NumberTheory.PiExponent.Approximation.TwistSections
+import NumberTheory.PiExponent.Cohomology.FiniteCoverCohomology
 
 namespace OAI
 

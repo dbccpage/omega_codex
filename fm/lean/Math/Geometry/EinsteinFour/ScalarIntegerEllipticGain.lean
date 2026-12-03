@@ -1,5 +1,5 @@
-import geometry.einstein_four.ScalarHalfBallCutoffs
-import geometry.einstein_four.ScalarH2EllipticGain
+import Geometry.EinsteinFour.ScalarHalfBallCutoffs
+import Geometry.EinsteinFour.ScalarH2EllipticGain
 
 namespace OAI
 

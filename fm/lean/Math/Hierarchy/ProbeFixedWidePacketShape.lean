@@ -1,9 +1,9 @@
-import hierarchy.TaggedWirePacketMiddleColumns
-import hierarchy.ProbeFixedWideBallotFields
-import hierarchy.TaggedWidePlacement
-import hierarchy.TaggedWideOriginalRoleShelf
-import hierarchy.TaggedWireRoleIndices
-import hierarchy.TaggedWireRolePageCore
+import Hierarchy.TaggedWirePacketMiddleColumns
+import Hierarchy.ProbeFixedWideBallotFields
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.TaggedWideOriginalRoleShelf
+import Hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireRolePageCore
 
 namespace OAI
 /-! # Exact dated column counts for the two physical packet geometries -/

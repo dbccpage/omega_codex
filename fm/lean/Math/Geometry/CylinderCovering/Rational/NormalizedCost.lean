@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.DomainArea
-import geometry.cylinder_covering.rational.EnergyIntegral
-import geometry.cylinder_covering.rational.CostExpansion
+import Geometry.CylinderCovering.Rational.DomainArea
+import Geometry.CylinderCovering.Rational.EnergyIntegral
+import Geometry.CylinderCovering.Rational.CostExpansion
 
 namespace OAI
 

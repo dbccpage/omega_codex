@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEmittedReportTransport
-import computability.border_vnp.DiagonalSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalEmittedReportTransport
+import Computability.BorderVNP.DiagonalSparsePlacementEvidence
 
 /-! # Relabelling the addresses of an already funded original report -/
 

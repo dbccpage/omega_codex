@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.MultiplierIdeals
-import algebraic_geometry.numerical_dimension.MultiplierSheaves
+import AlgebraicGeometry.NumericalDimension.MultiplierIdeals
+import AlgebraicGeometry.NumericalDimension.MultiplierSheaves
 
 namespace OAI
 

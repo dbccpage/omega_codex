@@ -1,6 +1,6 @@
-import category_theory.thomason.simplicial.KanBaseChangeExhaustion
-import category_theory.thomason.simplicial.KanSimplexContinuousFibers
-import category_theory.thomason.simplicial.RealizationCellClosure
+import CategoryTheory.Thomason.Simplicial.KanBaseChangeExhaustion
+import CategoryTheory.Thomason.Simplicial.KanSimplexContinuousFibers
+import CategoryTheory.Thomason.Simplicial.RealizationCellClosure
 import Mathlib.CategoryTheory.Limits.Types.Filtered
 
 namespace OAI

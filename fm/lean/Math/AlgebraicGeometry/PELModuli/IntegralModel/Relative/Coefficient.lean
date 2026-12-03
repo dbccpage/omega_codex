@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GeneralModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Morphisms
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceEnlargement
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GeneralModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Morphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceEnlargement
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
 
 /-! # Coefficient -/
 

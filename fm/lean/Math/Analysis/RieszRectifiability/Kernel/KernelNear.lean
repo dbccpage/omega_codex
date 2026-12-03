@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.InnerAnnuli
+import Analysis.RieszRectifiability.Kernel.InnerAnnuli
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphDegrees
+import MeasureTheory.Falconer.Graphs.GraphDegrees
 
 namespace OAI
 

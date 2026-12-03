@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.HierarchicalUsefulCollision
-import computability.perfect_completeness.foundations.DependentPredictionDifferenceLemmas
-import computability.perfect_completeness.sampling.HierarchicalBackgroundVariation
+import Computability.PerfectCompleteness.Decoding.HierarchicalUsefulCollision
+import Computability.PerfectCompleteness.Foundations.DependentPredictionDifferenceLemmas
+import Computability.PerfectCompleteness.Sampling.HierarchicalBackgroundVariation
 
 namespace OAI
 

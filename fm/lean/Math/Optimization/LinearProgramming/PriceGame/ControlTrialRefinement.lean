@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialRefinementBase
-import optimization.linear_programming.price_game.ControlTrialPrepare
+import Optimization.LinearProgramming.PriceGame.ControlTrialRefinementBase
+import Optimization.LinearProgramming.PriceGame.ControlTrialPrepare
 
 /-! Unconditional specialization of the explicit packed stack to the LCM transshipment procedure. -/
 

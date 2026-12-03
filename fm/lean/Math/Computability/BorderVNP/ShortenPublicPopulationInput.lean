@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPopulationNamed
-import computability.border_vnp.ShortenPublicMotionBin
+import Computability.BorderVNP.ShortenPublicPopulationNamed
+import Computability.BorderVNP.ShortenPublicMotionBin
 
 /-! # Public operands of the combined moved-bin population
 

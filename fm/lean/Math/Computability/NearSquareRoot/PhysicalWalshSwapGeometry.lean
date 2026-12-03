@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNodeSwap
-import computability.near_square_root.PhysicalWalshElementarySchedule
-import computability.near_square_root.CRTControlledBudget
+import Computability.NearSquareRoot.PhysicalWalshNodeSwap
+import Computability.NearSquareRoot.PhysicalWalshElementarySchedule
+import Computability.NearSquareRoot.CRTControlledBudget
 
 /-! # The two high windows in the dyadically extended Walsh lane -/
 

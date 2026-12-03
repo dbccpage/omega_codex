@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.FinitePrepDualNorm
-import geometry.smooth_yau.limits.RadialMetricDualNorm
+import Geometry.SmoothYau.Geometry.FinitePrepDualNorm
+import Geometry.SmoothYau.Limits.RadialMetricDualNorm
 
 namespace OAI
 

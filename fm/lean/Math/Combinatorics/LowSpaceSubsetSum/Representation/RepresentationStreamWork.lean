@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationParentComplete
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationParentComplete
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.PoincareTopHomology
-import group_theory.polycyclic_recognition.algebra.RankOneEndomorphisms
-import group_theory.polycyclic_recognition.finiteness.RationalNilpotentHomologyVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareTopHomology
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneEndomorphisms
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalNilpotentHomologyVanishing
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro
 
 namespace OAI

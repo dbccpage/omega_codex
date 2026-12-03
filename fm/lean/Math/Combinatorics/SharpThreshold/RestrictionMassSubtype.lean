@@ -1,6 +1,6 @@
-import combinatorics.sharp_threshold.FourierRestriction
-import combinatorics.sharp_threshold.FourierReindex
-import combinatorics.sharp_threshold.BlockSymmetry
+import Combinatorics.SharpThreshold.FourierRestriction
+import Combinatorics.SharpThreshold.FourierReindex
+import Combinatorics.SharpThreshold.BlockSymmetry
 
 namespace OAI
 

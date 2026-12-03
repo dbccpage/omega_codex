@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.AuxiliaryScalarStabilization
-import representation_theory.hecke.radial_dilation.FinitePadicCommutation
+import RepresentationTheory.Hecke.RadialDilation.AuxiliaryScalarStabilization
+import RepresentationTheory.Hecke.RadialDilation.FinitePadicCommutation
 
 /-! # Scalar Power Factorization -/
 

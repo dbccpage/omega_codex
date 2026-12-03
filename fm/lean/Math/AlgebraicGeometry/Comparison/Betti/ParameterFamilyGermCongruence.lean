@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.OperatorParameterJets
+import AlgebraicGeometry.Comparison.Betti.OperatorParameterJets
 
 /-! # Parameter Family Germ Congruence -/
 

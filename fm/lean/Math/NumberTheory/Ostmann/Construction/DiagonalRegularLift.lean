@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExternalResidueReduction
-import number_theory.ostmann.construction.DiagonalRegularMultiplier
+import NumberTheory.Ostmann.Construction.ExternalResidueReduction
+import NumberTheory.Ostmann.Construction.DiagonalRegularMultiplier
 
 namespace OAI
 

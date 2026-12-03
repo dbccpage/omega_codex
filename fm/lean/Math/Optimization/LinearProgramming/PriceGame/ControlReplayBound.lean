@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlCampaignNative
-import optimization.linear_programming.price_game.CampaignRounds
-import optimization.linear_programming.price_game.ControlEncodingPad
+import Optimization.LinearProgramming.PriceGame.ControlCampaignNative
+import Optimization.LinearProgramming.PriceGame.CampaignRounds
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPad
 
 /-! The global fuel for the native reply dispatcher is evaluated on the physical
 padded input word. The same polynomial covers both a first call and an arbitrary

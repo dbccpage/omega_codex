@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.HierarchyNumerator
+import Probability.ParisiFinite.HierarchyNumerator
 
 namespace OAI
 

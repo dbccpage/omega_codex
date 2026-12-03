@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SecondNeutralAxisTransport
-import algebraic_geometry.picard.poincare_bundle.NeutralPointNormalForm
-import algebraic_geometry.picard.poincare_bundle.QuotientProductComposition
+import AlgebraicGeometry.Picard.PoincareBundle.SecondNeutralAxisTransport
+import AlgebraicGeometry.Picard.PoincareBundle.NeutralPointNormalForm
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientProductComposition
 
 /-! # Second Neutral Total Transport -/
 

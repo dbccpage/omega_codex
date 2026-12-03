@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RadialMidpoint
-import geometry.rcd.transport.OptimalRadialMidpoint
+import Geometry.RCD.Transport.RadialMidpoint
+import Geometry.RCD.Transport.OptimalRadialMidpoint
 
 namespace OAI
 

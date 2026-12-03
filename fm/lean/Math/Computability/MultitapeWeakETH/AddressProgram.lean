@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.EndpointProgram
+import Computability.MultitapeWeakETH.EndpointProgram
 
 /-! # Computing the permuted address of every half-wire from the formula -/
 

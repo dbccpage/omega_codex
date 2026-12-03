@@ -1,6 +1,6 @@
-import analysis.mahler.SourceRawCoefficient
-import analysis.mahler.RawReindexedDerivative
-import analysis.mahler.SourceCoordinateForms
+import Analysis.Mahler.SourceRawCoefficient
+import Analysis.Mahler.RawReindexedDerivative
+import Analysis.Mahler.SourceCoordinateForms
 
 namespace OAI
 

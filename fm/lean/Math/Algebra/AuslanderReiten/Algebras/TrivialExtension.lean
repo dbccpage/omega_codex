@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.BaseAlgebra
+import Algebra.AuslanderReiten.Algebras.BaseAlgebra
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.BilinearForm.Properties
 import Mathlib.Tactic.Abel

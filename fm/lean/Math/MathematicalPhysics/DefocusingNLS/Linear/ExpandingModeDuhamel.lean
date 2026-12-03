@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelRestart
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelRestart
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

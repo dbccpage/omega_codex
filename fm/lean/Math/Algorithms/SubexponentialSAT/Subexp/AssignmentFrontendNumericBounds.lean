@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpVertexPairComplexity
-import algorithms.subexponential_sat.subexp.SequentialStep
-import algorithms.subexponential_sat.ScoreBuilderSizeBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpVertexPairComplexity
+import Algorithms.SubexponentialSAT.Subexp.SequentialStep
+import Algorithms.SubexponentialSAT.ScoreBuilderSizeBounds
 
 namespace OAI.Algorithms
 

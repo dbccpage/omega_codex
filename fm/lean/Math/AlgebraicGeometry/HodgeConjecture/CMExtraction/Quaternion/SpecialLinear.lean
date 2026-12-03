@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.Hermitian
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.Hermitian
 import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-! # Special Linear -/

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceCpuPacket
+import ThreeFlat.Diagonal.TraceCpuPacket
 
 namespace OAI
 /-! # Projections for the three CPU validation factors -/

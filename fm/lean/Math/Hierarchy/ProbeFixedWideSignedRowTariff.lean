@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSignedRow
-import hierarchy.ProbeFixedWideSignedPartyTariff
+import Hierarchy.ProbeFixedWideSignedRow
+import Hierarchy.ProbeFixedWideSignedPartyTariff
 
 namespace OAI
 /-! # The complete native selector, spill gather and signed party bank at an original date -/

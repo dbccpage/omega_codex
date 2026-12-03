@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.MatrixCorners
-import analysis.jiang_su.trace_cone.MatrixPositive
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.MatrixCorners
+import Analysis.JiangSu.TraceCone.MatrixPositive
 
 namespace OAI
 

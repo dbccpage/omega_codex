@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SourceThomProjection
-import algebraic_topology.cohomology.singular.Homotopy
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceThomProjection
+import AlgebraicTopology.Cohomology.Singular.Homotopy
 
 /-! # Normal Pair Source Retraction -/
 

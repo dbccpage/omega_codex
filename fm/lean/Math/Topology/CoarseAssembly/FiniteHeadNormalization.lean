@@ -1,5 +1,5 @@
-import topology.coarse_assembly.FiniteHeadBoundary
-import topology.coarse_assembly.UniformCycleNormalization
+import Topology.CoarseAssembly.FiniteHeadBoundary
+import Topology.CoarseAssembly.UniformCycleNormalization
 import Mathlib.Analysis.Normed.Lp.LpEquiv
 
 namespace OAI

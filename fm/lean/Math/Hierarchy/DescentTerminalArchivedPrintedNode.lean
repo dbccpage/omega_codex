@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentTerminalArchivedChartRead
-import hierarchy.DescentTerminalPrintedNode
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentTerminalArchivedChartRead
+import Hierarchy.DescentTerminalPrintedNode
 
 namespace OAI
 /-! The six native role fields read from an occupied slot in the original archive. -/

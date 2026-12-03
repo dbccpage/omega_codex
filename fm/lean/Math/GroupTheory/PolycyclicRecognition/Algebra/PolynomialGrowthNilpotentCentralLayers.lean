@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCentralLayerUnipotence
-import group_theory.polycyclic_recognition.analysis.RationalQuasiUnipotentFiltration
-import group_theory.polycyclic_recognition.algebra.VirtualNilpotentByAbelian
-import group_theory.polycyclic_recognition.algebra.Nilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCentralLayerUnipotence
+import GroupTheory.PolycyclicRecognition.Analysis.RationalQuasiUnipotentFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.VirtualNilpotentByAbelian
+import GroupTheory.PolycyclicRecognition.Algebra.Nilpotent
 
 namespace OAI
 

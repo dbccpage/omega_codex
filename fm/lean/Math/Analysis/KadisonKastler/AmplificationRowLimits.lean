@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.AmplificationPowerLimits
-import analysis.kadison_kastler.RecoveryRowDrift
-import analysis.kadison_kastler.RecoveryRandomizedFamily
+import Analysis.KadisonKastler.AmplificationPowerLimits
+import Analysis.KadisonKastler.RecoveryRowDrift
+import Analysis.KadisonKastler.RecoveryRandomizedFamily
 
 namespace OAI
 

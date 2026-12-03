@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.SmallSupportRepresentatives
-import algebraic_topology.duality.poincare.CapMayerVietorisChains
-import algebraic_topology.products.ChainDegreeTransport
+import AlgebraicTopology.Duality.Poincare.SmallSupportRepresentatives
+import AlgebraicTopology.Duality.Poincare.CapMayerVietorisChains
+import AlgebraicTopology.Products.ChainDegreeTransport
 
 /-! # Small Support Degree Transport -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteSpinEntropy
+import Probability.InvariantIsing.Core.FiniteSpinEntropy
 
 namespace OAI
 

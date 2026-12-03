@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialFrameForms
-import algebraic_geometry.crystalline.cohomology.pd.FormsTensorNaturality
-import algebraic_geometry.crystalline.cohomology.pd.PDDeRham
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialFrameForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormsTensorNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.PD.PDDeRham
 
 /-! # Polynomial Frame Tower -/
 

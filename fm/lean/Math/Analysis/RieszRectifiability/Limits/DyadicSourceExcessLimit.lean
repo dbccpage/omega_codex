@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.DyadicNormalAffineLimit
-import analysis.riesz_rectifiability.flatness.NormalAffineExcessBridge
+import Analysis.RieszRectifiability.Limits.DyadicNormalAffineLimit
+import Analysis.RieszRectifiability.Flatness.NormalAffineExcessBridge
 
 namespace OAI
 

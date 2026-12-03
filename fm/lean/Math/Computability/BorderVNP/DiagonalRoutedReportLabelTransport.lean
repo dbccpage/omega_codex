@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRoutedSourceReports
-import computability.border_vnp.DiagonalReportArgumentEmission
+import Computability.BorderVNP.DiagonalRoutedSourceReports
+import Computability.BorderVNP.DiagonalReportArgumentEmission
 
 /-! # Report arrays under equality of the source labels
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Tuning
+import Geometry.Hirsch.Tuning
 
 noncomputable section
 

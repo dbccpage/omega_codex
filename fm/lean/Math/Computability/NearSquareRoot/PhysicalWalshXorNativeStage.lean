@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorRowEnds
-import computability.near_square_root.PhysicalWalshXorOpcodeCommand
+import Computability.NearSquareRoot.PhysicalWalshXorRowEnds
+import Computability.NearSquareRoot.PhysicalWalshXorOpcodeCommand
 
 /-! # Compiling an opcode on an arbitrary number of high prefix rows
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalMaps
-import algebra.finitistic.ordinary.OrdinaryBimoduleCoefficients
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalMaps
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleCoefficients
 import Mathlib.Algebra.Homology.Additive
 
 namespace OAI

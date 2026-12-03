@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianNodePrior
-import probability.invariant_ising.cavity.CavityGaussianNodeCovariance
+import Probability.InvariantIsing.Cavity.CavityGaussianNodePrior
+import Probability.InvariantIsing.Cavity.CavityGaussianNodeCovariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.TerminalRateFormulas
-import linear_algebra.matrix_multiplication.field_construction.TerminalStatisticLaws
-import linear_algebra.matrix_multiplication.field_construction.StageCTerminalRates
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.TerminalRateFormulas
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.TerminalStatisticLaws
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.StageCTerminalRates
 
 namespace OAI
 

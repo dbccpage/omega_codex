@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RoughNoncubeLowHeight
+import NumberTheory.CubicMoment.Estimates.RoughNoncubeLowHeight
 
 namespace OAI
 

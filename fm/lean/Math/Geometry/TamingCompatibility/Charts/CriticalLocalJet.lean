@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.CriticalRescale
+import Geometry.TamingCompatibility.DifferentialForms.CriticalRescale
 
 namespace OAI
 

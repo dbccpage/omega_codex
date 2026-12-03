@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 

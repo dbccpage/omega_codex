@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMScan
+import Computability.BorderVNP.DiagonalResidueRAMScan
 
 /-! # Preparing finite advice and verifying the two valuation scans -/
 

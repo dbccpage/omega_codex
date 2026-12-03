@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.BinOffsets
+import MeasureTheory.Falconer.Geometry.BinOffsets
 import Mathlib.Analysis.PSeries
 
 namespace OAI

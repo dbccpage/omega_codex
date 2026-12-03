@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideRankedCuts
+import Hierarchy.TaggedWideRankedCuts
 
 namespace OAI
 /-! # The four native signed operations complete the common funded receipt -/

@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.ArbitrarySpectralExtension
-import linear_algebra.spectral_books.Curvature
-import linear_algebra.spectral_books.fermion.FermionExtract
-import linear_algebra.spectral_books.fermion.WickIdentity
-import linear_algebra.spectral_books.SectorEquality
+import LinearAlgebra.SpectralBooks.ArbitrarySpectralExtension
+import LinearAlgebra.SpectralBooks.Curvature
+import LinearAlgebra.SpectralBooks.Fermion.FermionExtract
+import LinearAlgebra.SpectralBooks.Fermion.WickIdentity
+import LinearAlgebra.SpectralBooks.SectorEquality
 
 /-! # Shifted crossings, norm rigidity and spectral CAT(0) extensions -/
 

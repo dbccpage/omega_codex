@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierModel
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierModel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
 import Mathlib.RingTheory.Etale.Pi
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 

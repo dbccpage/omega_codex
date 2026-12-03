@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTExtraBandGeometry
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraBandGeometry
 
 namespace OAI
 

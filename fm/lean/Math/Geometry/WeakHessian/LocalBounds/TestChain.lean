@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.TestBochner
-import geometry.weak_hessian.sobolev.LaplacianChain
+import Geometry.WeakHessian.Sobolev.TestBochner
+import Geometry.WeakHessian.Sobolev.LaplacianChain
 
 namespace OAI
 

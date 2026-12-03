@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_fock.PairIdentification
-import analysis.laughlin_fock.SpinTails
-import analysis.laughlin_fock.SwapCompression
+import Analysis.LaughlinFock.PairIdentification
+import Analysis.LaughlinFock.SpinTails
+import Analysis.LaughlinFock.SwapCompression
 
 namespace OAI
 

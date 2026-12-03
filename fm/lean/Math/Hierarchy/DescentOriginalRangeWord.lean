@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalRangeRegister
-import hierarchy.DescentOriginalNodeCapacity
-import hierarchy.DescentArchiveCellReads
+import Hierarchy.DescentOriginalRangeRegister
+import Hierarchy.DescentOriginalNodeCapacity
+import Hierarchy.DescentArchiveCellReads
 
 namespace OAI
 /-! # Reading a retained node at the original physical date -/

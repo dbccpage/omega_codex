@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NumberFieldExpandingPlace
-import group_theory.polycyclic_recognition.algebra.TranscendentalExpandingEmbedding
+import GroupTheory.PolycyclicRecognition.Algebra.NumberFieldExpandingPlace
+import GroupTheory.PolycyclicRecognition.Algebra.TranscendentalExpandingEmbedding
 import Mathlib.LinearAlgebra.Countable
 
 namespace OAI

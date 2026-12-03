@@ -1,5 +1,5 @@
-import analysis.nuclearity.UnitizedCoefficientConvexity
-import analysis.pure_infiniteness.PointNormFiniteCriterion
+import Analysis.Nuclearity.UnitizedCoefficientConvexity
+import Analysis.PureInfiniteness.PointNormFiniteCriterion
 
 namespace OAI
 

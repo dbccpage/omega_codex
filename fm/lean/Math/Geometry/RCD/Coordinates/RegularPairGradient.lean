@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPairProjection
-import geometry.rcd.sobolev.PoissonProjectionGradient
+import Geometry.RCD.Coordinates.RegularPairProjection
+import Geometry.RCD.Sobolev.PoissonProjectionGradient
 
 namespace OAI
 

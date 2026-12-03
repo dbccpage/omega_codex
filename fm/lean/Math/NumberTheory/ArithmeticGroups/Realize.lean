@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.CongruenceLevelDatum
-import number_theory.arithmetic_groups.EmbeddingLattice
-import number_theory.arithmetic_groups.Action
+import NumberTheory.ArithmeticGroups.CongruenceLevelDatum
+import NumberTheory.ArithmeticGroups.EmbeddingLattice
+import NumberTheory.ArithmeticGroups.Action
 
 /-! # Realize -/
 

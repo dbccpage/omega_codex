@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.CompactSmallObservations
-import number_theory.duke_prime_degree.dynamics.CentralizerContraction
-import number_theory.duke_prime_degree.entropy.DiagonalEntropy
+import NumberTheory.DukePrimeDegree.Entropy.CompactSmallObservations
+import NumberTheory.DukePrimeDegree.Dynamics.CentralizerContraction
+import NumberTheory.DukePrimeDegree.Entropy.DiagonalEntropy
 
 namespace OAI
 

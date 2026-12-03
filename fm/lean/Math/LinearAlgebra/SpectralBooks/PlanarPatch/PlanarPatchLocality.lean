@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPartition
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
 import Mathlib.Combinatorics.SimpleGraph.Metric
 
 /-! # Locality of planar patch selection

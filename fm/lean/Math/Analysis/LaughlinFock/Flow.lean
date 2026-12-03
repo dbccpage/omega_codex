@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.Covariance
+import Analysis.LaughlinFock.Covariance
 
 namespace OAI
 

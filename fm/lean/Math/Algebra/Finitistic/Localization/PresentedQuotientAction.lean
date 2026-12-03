@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.NormalizedQuotientAction
+import Algebra.Finitistic.Localization.NormalizedQuotientAction
 import Mathlib.Algebra.FreeAlgebra
 import Mathlib.Algebra.RingQuot
 

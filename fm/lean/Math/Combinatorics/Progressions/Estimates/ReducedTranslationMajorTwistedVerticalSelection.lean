@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ReducedTwistedSelectionBudget
-import combinatorics.progressions.fourier.WeightedTranslationTwistedCentralFrequency
-import combinatorics.progressions.nilpotent.CanonicalReducedMajorTwistedNiltest
+import Combinatorics.Progressions.Dynamics.ReducedTwistedSelectionBudget
+import Combinatorics.Progressions.Fourier.WeightedTranslationTwistedCentralFrequency
+import Combinatorics.Progressions.Nilpotent.CanonicalReducedMajorTwistedNiltest
 
 namespace OAI
 

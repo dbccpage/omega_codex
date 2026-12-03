@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalPoissonShiftedHessian
-import geometry.rcd.metric.RationalInteriorBalls
+import Geometry.RCD.Sobolev.LocalPoissonShiftedHessian
+import Geometry.RCD.Metric.RationalInteriorBalls
 
 namespace OAI
 

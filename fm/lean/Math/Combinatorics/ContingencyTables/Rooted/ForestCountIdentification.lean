@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.ForestAssignmentSplit
-import combinatorics.contingency_tables.sampling.PhysicalLargeProfiles
-import combinatorics.contingency_tables.rooted.ForestLargeMarginal
+import Combinatorics.ContingencyTables.Rooted.ForestAssignmentSplit
+import Combinatorics.ContingencyTables.Sampling.PhysicalLargeProfiles
+import Combinatorics.ContingencyTables.Rooted.ForestLargeMarginal
 
 namespace OAI
 

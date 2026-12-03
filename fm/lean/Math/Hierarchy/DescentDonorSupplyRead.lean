@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedDonorPrimitives
-import hierarchy.DescentPrintedDonor
-import hierarchy.DescentOrdinaryAtomBirthRead
+import Hierarchy.DescentPackedDonorPrimitives
+import Hierarchy.DescentPrintedDonor
+import Hierarchy.DescentOrdinaryAtomBirthRead
 
 namespace OAI
 /-! # The eight donor coefficients use only the actual selected profile word -/

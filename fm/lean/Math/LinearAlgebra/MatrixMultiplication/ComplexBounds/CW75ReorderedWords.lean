@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexConditionalPrefixWords
-import linear_algebra.matrix_multiplication.tensor.ComplexWitness
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexConditionalPrefixWords
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexWitness
 
 namespace OAI
 

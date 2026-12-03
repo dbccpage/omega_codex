@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomLocal
-import number_theory.padic_hodge.integral_comparison.intrinsic.CoefficientHomRestriction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomLocal
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.CoefficientHomRestriction
 
 /-! # Hom Restriction -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.SimplexLaw
-import combinatorics.independent_sets.geometry.RationalSimplexApproximation
-import combinatorics.independent_sets.reduction.Small
+import Combinatorics.IndependentSets.Reduction.SimplexLaw
+import Combinatorics.IndependentSets.Geometry.RationalSimplexApproximation
+import Combinatorics.IndependentSets.Reduction.Small
 
 namespace OAI
 

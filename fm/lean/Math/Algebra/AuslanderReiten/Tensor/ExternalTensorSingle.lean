@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorExact
+import Algebra.AuslanderReiten.Tensor.ExternalTensorExact
 import Mathlib.Algebra.Homology.Single
 
 namespace OAI

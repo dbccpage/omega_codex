@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireWordSeats
-import hierarchy.TaggedWireVisitOrder
+import Hierarchy.TaggedWireWordSeats
+import Hierarchy.TaggedWireVisitOrder
 
 namespace OAI
 /-! # Boundary sites of the actual core-board walk occurrences -/

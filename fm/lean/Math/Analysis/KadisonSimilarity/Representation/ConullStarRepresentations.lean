@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.AERepresentationAgreement
+import Analysis.KadisonSimilarity.Representation.AERepresentationAgreement
 
 namespace OAI
 

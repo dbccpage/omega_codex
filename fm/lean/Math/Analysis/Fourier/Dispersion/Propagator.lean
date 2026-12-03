@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Scaling
-import analysis.fourier.wave_packets.WaveDataLowTime
+import Analysis.Fourier.Dispersion.Scaling
+import Analysis.Fourier.WavePackets.WaveDataLowTime
 
 open OAI.Analysis.Fourier.Wave
 

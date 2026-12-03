@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorBranchBudget
-import computability.vpvnp.PairSimulationSelectorBounds
+import Computability.VPVNP.CursorBranchBudget
+import Computability.VPVNP.PairSimulationSelectorBounds
 
 /-!
 # Number of descriptor visits on the selected cursor branch

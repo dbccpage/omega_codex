@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.CrossProducts
-import analysis.finite_factor.sampling.ProductError
+import Analysis.FiniteFactor.OrbitSampling.CrossProducts
+import Analysis.FiniteFactor.Sampling.ProductError
 
 namespace OAI
 

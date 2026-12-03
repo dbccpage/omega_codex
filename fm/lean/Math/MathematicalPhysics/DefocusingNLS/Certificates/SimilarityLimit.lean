@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.BlowupRate
+import MathematicalPhysics.DefocusingNLS.Nonlinear.BlowupRate
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Topology.Algebra.Order.Field

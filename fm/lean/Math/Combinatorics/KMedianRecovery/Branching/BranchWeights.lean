@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CoveredCenter
-import combinatorics.k_median_recovery.sampling.SamplingStateMachine
+import Combinatorics.KMedianRecovery.Recovery.CoveredCenter
+import Combinatorics.KMedianRecovery.Sampling.SamplingStateMachine
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.PresentationFiberClass
-import algebraic_geometry.divisors.line_bundles.graph.ProductClass
-import algebraic_geometry.divisors.line_bundles.graph.SpecializationChowClass
-import algebraic_geometry.divisors.line_bundles.geometric.GraphPullback
-import algebraic_geometry.divisors.line_bundles.integral.FiberFundamentalCycle
+import AlgebraicGeometry.Divisors.LineBundles.PresentationFiberClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProductClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecializationChowClass
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.GraphPullback
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFundamentalCycle
 
 /-! # Chow Family Class -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.Epi
-import algebraic_geometry.picard.poincare_bundle.GeneralFieldPolarizationDescent
-import algebraic_geometry.picard.poincare_bundle.SchemeWeilGeometricBridge
+import AlgebraicGeometry.Picard.PoincareBundle.Epi
+import AlgebraicGeometry.Picard.PoincareBundle.GeneralFieldPolarizationDescent
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeWeilGeometricBridge
 
 /-! # Scheme -/
 

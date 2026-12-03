@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.QuartetExpansion
-import number_theory.ostmann.tree.QuartetPairMajorant
-import number_theory.ostmann.zero_density.PairDensity
+import NumberTheory.Ostmann.Characters.QuartetExpansion
+import NumberTheory.Ostmann.Tree.QuartetPairMajorant
+import NumberTheory.Ostmann.ZeroDensity.PairDensity
 
 namespace OAI
 

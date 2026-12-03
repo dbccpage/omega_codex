@@ -1,4 +1,4 @@
-import probability.sle.geometry.WeightedCompactTerminal
+import Probability.SLE.Geometry.WeightedCompactTerminal
 
 namespace OAI
 

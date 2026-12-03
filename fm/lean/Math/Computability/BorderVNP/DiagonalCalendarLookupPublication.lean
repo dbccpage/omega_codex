@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarLookupReportTests
-import computability.border_vnp.DiagonalCalendarPhysicalLookupPrivateWords
-import computability.border_vnp.DiagonalCalendarLookupExpectedPlacements
-import computability.border_vnp.DiagonalCalendarSiteReportPublication
-import computability.border_vnp.DiagonalSelectedLookupExterior
+import Computability.BorderVNP.DiagonalCalendarLookupReportTests
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookupPrivateWords
+import Computability.BorderVNP.DiagonalCalendarLookupExpectedPlacements
+import Computability.BorderVNP.DiagonalCalendarSiteReportPublication
+import Computability.BorderVNP.DiagonalSelectedLookupExterior
 
 /-! # Geometry and private placement of the selected lookup's actual sites -/
 

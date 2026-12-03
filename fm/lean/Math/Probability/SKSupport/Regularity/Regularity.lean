@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.control.ControlPayoffConvex
-import probability.sk_support.foundations.SmoothingStep
-import probability.sk_support.control.CoefficientApprox
+import Probability.SKSupport.Control.ControlPayoffConvex
+import Probability.SKSupport.Foundations.SmoothingStep
+import Probability.SKSupport.Control.CoefficientApprox
 
 namespace OAI
 

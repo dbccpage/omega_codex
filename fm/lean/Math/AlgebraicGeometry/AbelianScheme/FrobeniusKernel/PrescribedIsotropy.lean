@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointSplitFormula
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointSplitFormula
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPoints
 
 /-! # Prescribed Isotropy -/
 

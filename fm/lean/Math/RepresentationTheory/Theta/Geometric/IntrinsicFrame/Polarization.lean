@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FrameDiagonalForm
-import representation_theory.theta.geometric.intrinsic_frame.ChernForm
+import RepresentationTheory.Theta.Geometric.FrameDiagonalForm
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.ChernForm
 
 /-! # Polarization -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenFramedPlacement
-import computability.border_vnp.ShortenPackCatalogMean
+import Computability.BorderVNP.ShortenFramedPlacement
+import Computability.BorderVNP.ShortenPackCatalogMean
 
 /-!
 # Preparing the short segment types and their canonical charts

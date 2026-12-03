@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.PolynomialGenericity
+import Combinatorics.PolynomialVacuum.Algebra.PolynomialGenericity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussMellinTail
-import number_theory.cubic_moment.estimates.SemiprimeLowWindow
-import number_theory.cubic_moment.estimates.MellinComplement
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussMellinTail
+import NumberTheory.CubicMoment.Estimates.SemiprimeLowWindow
+import NumberTheory.CubicMoment.Estimates.MellinComplement
 
 namespace OAI
 

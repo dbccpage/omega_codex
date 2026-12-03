@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ClosedDifferenceDimension
-import algebraic_geometry.intersection_theory.projection_formula.CoincidenceBaseLocus
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ClosedDifferenceDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoincidenceBaseLocus
 
 /-! # Simultaneous Incidence Cut -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedWidePlacedSeed
+import Hierarchy.DescentNamedWidePlacedSeed
 
 namespace OAI
 /-! The original selector fold and the actual routed 17-column source refer to the same late memory. -/

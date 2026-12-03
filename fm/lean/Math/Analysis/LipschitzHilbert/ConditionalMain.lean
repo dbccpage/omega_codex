@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ConditionalUniformTruncation
-import analysis.lipschitz_hilbert.estimates.ShortTransformExtension
+import Analysis.LipschitzHilbert.Estimates.ConditionalUniformTruncation
+import Analysis.LipschitzHilbert.Estimates.ShortTransformExtension
 
 namespace OAI
 

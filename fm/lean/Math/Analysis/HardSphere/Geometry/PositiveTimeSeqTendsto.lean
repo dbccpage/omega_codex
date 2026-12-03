@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.BufferedAllowed
-import analysis.hard_sphere.path_bounds.PathTailConstant
-import analysis.hard_sphere.conditioning.PartialAlgebra
+import Analysis.HardSphere.Geometry.BufferedAllowed
+import Analysis.HardSphere.PathBounds.PathTailConstant
+import Analysis.HardSphere.Conditioning.PartialAlgebra
 
 namespace OAI
 

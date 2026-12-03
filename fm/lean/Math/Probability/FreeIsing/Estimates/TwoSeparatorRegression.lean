@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.BinaryRegression
+import Probability.FreeIsing.Gaussian.BinaryRegression
 
 namespace OAI
 

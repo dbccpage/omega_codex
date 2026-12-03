@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.SelectedLikelihood
-import computability.min_uncut.machines.AlphabetBudget
+import Computability.MinUncut.PCP.SelectedLikelihood
+import Computability.MinUncut.Machines.AlphabetBudget
 
 namespace OAI
 

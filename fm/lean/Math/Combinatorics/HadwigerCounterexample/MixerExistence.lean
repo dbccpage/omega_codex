@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PolarRankBounds
+import Combinatorics.HadwigerCounterexample.PolarRankBounds
 
 namespace OAI
 

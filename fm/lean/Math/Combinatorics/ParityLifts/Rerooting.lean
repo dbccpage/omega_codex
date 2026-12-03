@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.GlueVertices
+import Combinatorics.ParityLifts.GlueVertices
 
 namespace OAI
 

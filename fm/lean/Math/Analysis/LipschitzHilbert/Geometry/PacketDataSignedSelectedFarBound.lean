@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.geometry.PacketDataTreeFarEnergy
-import analysis.lipschitz_hilbert.packets.PacketDataTrimInteractions
-import analysis.lipschitz_hilbert.geometry.PacketDataSignedInteractionPacking
-import analysis.lipschitz_hilbert.packets.PacketDataSignedTopGeometry
-import analysis.lipschitz_hilbert.trees.SourceSelectedTopGeometry
+import Analysis.LipschitzHilbert.Geometry.PacketDataTreeFarEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataTrimInteractions
+import Analysis.LipschitzHilbert.Geometry.PacketDataSignedInteractionPacking
+import Analysis.LipschitzHilbert.Packets.PacketDataSignedTopGeometry
+import Analysis.LipschitzHilbert.Trees.SourceSelectedTopGeometry
 
 namespace OAI
 

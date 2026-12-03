@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotProductPrior
-import number_theory.ostmann.preliminaries.SubprobabilityTransfer
+import NumberTheory.Ostmann.Characters.PivotProductPrior
+import NumberTheory.Ostmann.Preliminaries.SubprobabilityTransfer
 
 namespace OAI
 

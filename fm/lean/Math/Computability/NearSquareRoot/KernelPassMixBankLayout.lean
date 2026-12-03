@@ -1,5 +1,5 @@
-import computability.integer_multiplication.Match
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Match
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Transposing a fixed bank of streams
 

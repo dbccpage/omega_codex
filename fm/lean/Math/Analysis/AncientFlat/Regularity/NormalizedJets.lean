@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.NormalizedGeometry
-import analysis.ancient_flat.regularity.ScaledJets
+import Analysis.AncientFlat.Geometry.NormalizedGeometry
+import Analysis.AncientFlat.Regularity.ScaledJets
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.LaguerreNormalization
+import Combinatorics.StripMass.LaguerreNormalization
 
 namespace OAI
 

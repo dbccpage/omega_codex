@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorZeros
-import number_theory.dirichlet_l.hecke.Conjugation
+import NumberTheory.DirichletL.Hecke.DetectorZeros
+import NumberTheory.DirichletL.Hecke.Conjugation
 
 namespace OAI
 

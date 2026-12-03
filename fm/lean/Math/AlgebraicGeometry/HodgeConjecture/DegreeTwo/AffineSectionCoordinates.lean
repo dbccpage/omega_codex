@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AnalyticCover
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticCover
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 
 /-! # Affine Section Coordinates -/
 

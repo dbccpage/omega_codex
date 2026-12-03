@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PathTags
-import analysis.circle_domains.topology.ClosedTimeCounts
-import analysis.circle_domains.topology.PathTolls
+import Analysis.CircleDomains.Topology.PathTags
+import Analysis.CircleDomains.Topology.ClosedTimeCounts
+import Analysis.CircleDomains.Topology.PathTolls
 
 namespace OAI
 

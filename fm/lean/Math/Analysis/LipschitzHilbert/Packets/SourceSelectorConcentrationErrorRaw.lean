@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationErrorSynthesis
-import analysis.lipschitz_hilbert.trees.SourceSlottedConcentration
-import analysis.lipschitz_hilbert.trees.SourceLabeledRawEnvelope
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationErrorSynthesis
+import Analysis.LipschitzHilbert.Trees.SourceSlottedConcentration
+import Analysis.LipschitzHilbert.Trees.SourceLabeledRawEnvelope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.OpenFundamental
-import algebraic_geometry.cycle_class.thom.proper_image.RationalCompactFundamental
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.OpenFundamental
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.RationalCompactFundamental
 
 /-! # Fundamental Degree Transport -/
 

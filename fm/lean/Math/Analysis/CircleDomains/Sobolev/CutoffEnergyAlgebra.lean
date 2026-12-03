@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FlattenedHeightError
+import Analysis.CircleDomains.Selection.FlattenedHeightError
 
 namespace OAI
 

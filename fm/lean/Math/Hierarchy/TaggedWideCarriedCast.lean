@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidePassApertures
+import Hierarchy.TaggedWidePassApertures
 
 namespace OAI
 /-! # Reindexing a live source bit through its true chronological width equality -/

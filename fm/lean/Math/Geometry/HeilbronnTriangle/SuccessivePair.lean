@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.ShortestIntegralVector
+import Geometry.HeilbronnTriangle.ShortestIntegralVector
 
 namespace OAI
 

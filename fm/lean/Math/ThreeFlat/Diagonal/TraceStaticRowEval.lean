@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceStaticRow
+import ThreeFlat.Diagonal.TraceStaticRow
 
 namespace OAI
 /-! # Evaluating the public row controls recovers the physical trace verifier -/

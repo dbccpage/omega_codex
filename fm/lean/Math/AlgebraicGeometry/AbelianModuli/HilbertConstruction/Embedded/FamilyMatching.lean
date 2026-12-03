@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.OpenRefinement
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.OpenRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyGluing
 
 /-! # Family Matching -/
 

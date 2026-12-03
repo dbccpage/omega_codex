@@ -1,5 +1,5 @@
-import hierarchy.FlatFieldExtension
-import hierarchy.IntegralRestriction
+import Hierarchy.FlatFieldExtension
+import Hierarchy.IntegralRestriction
 
 namespace OAI
 /-! # Field transfer of Euclidean spectral flats

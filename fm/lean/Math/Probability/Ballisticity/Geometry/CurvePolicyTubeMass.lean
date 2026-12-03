@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.estimates.PolicyGoodMass
-import probability.ballisticity.estimates.FinitePolicyFailure
-import probability.ballisticity.geometry.CurveWordTube
-import probability.ballisticity.estimates.ListPrefixSum
+import Probability.Ballisticity.Estimates.PolicyGoodMass
+import Probability.Ballisticity.Estimates.FinitePolicyFailure
+import Probability.Ballisticity.Geometry.CurveWordTube
+import Probability.Ballisticity.Estimates.ListPrefixSum
 
 namespace OAI
 

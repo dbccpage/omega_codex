@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverTemplate
-import hierarchy.GridReceiverHeader
-import three_flat.ram.PhysicalInputPhases
+import Hierarchy.TraceReceiverTemplate
+import Hierarchy.GridReceiverHeader
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Mounting the immutable verifier template from the receiver's own bit tape -/

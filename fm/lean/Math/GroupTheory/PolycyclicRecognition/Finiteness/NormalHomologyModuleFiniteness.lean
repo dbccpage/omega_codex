@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalHomologyActionComparison
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalHomologyActionComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ConditionalPlanar
-import measure_theory.falconer.shells.PreparedEndgame
+import MeasureTheory.Falconer.Estimates.ConditionalPlanar
+import MeasureTheory.Falconer.Shells.PreparedEndgame
 
 namespace OAI
 

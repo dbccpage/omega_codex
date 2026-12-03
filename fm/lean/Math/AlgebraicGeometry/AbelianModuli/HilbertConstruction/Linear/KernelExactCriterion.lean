@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.KernelDimensionCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KernelDimensionCriterion
 
 /-! # Kernel Exact Criterion -/
 

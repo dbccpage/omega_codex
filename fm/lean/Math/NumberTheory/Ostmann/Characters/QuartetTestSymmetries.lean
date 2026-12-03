@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.ConcreteQuartetFourier
+import NumberTheory.Ostmann.Characters.ConcreteQuartetFourier
 
 namespace OAI
 

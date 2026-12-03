@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Topology.Algebra.Group.Units
-import algebraic_geometry.plane_curves.Multipliers
-import algebraic_geometry.plane_curves.Parameters
+import AlgebraicGeometry.PlaneCurves.Multipliers
+import AlgebraicGeometry.PlaneCurves.Parameters
 
 namespace OAI
 

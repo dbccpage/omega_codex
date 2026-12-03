@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.EmbeddedGraphNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.EmbeddedGraphNaturality
 
 /-! # Embedded Morphism Functor -/
 

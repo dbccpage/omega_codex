@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SiteConditionedError
+import NumberTheory.JointDickman.Probability.SiteConditionedError
 
 namespace OAI
 

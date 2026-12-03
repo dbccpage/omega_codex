@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedHomePrefix
-import hierarchy.DescentPaddedNodeCells
+import Hierarchy.DescentRetainedHomePrefix
+import Hierarchy.DescentPaddedNodeCells
 
 namespace OAI
 /-! # Counting every original node of a donor from the issued role page -/

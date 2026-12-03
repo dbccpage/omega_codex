@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.SourceRadialTests
+import Combinatorics.SharpRamsey.Geometry.SourceRadialTests
 
 namespace OAI
 

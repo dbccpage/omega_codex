@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternHalfLogGoodArithmetic
-import number_theory.ostmann.arithmetic.MovingDiagonalNumericalRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternHalfLogGoodArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalNumericalRate
 
 namespace OAI
 

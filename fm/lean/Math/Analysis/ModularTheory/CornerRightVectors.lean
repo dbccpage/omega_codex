@@ -1,4 +1,4 @@
-import analysis.modular_theory.CornerVectors
+import Analysis.ModularTheory.CornerVectors
 
 namespace OAI
 

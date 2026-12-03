@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarTreeTotals
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeTotals
 
 /-! # Bounds for the subtree counts in a planar map certificate
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LipschitzGreenTrace
-import geometry.rcd.sobolev.LocalLipschitzDerivative
+import Geometry.RCD.Sobolev.LipschitzGreenTrace
+import Geometry.RCD.Sobolev.LocalLipschitzDerivative
 
 namespace OAI
 

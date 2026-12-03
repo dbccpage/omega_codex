@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.TruncatedLog
+import Geometry.WeakHessian.Entropy.TruncatedLog
 
 namespace OAI
 

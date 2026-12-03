@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.PlaneHalf
-import algebraic_geometry.divisor_class.chern.OrthantSphereEquator
-import algebraic_geometry.divisor_class.chern.OrthantHemisphereFaces
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.PlaneHalf
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSphereEquator
+import AlgebraicGeometry.DivisorClass.Chern.OrthantHemisphereFaces
 
 /-! # Plane Half Faces -/
 

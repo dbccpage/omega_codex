@@ -1,6 +1,6 @@
-import dynamics.three_torus.ColorBlocks
-import dynamics.three_torus.Prediction
-import dynamics.three_torus.SymmetricPackets
+import Dynamics.ThreeTorus.ColorBlocks
+import Dynamics.ThreeTorus.Prediction
+import Dynamics.ThreeTorus.SymmetricPackets
 
 namespace OAI
 

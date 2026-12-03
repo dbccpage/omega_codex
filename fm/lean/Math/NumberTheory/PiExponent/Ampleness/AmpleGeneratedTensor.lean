@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.FinitePullbackAmple
-import number_theory.pi_exponent.ampleness.LineAmpleOperations
-import number_theory.pi_exponent.approximation.GeneratorsSectionCover
-import number_theory.pi_exponent.geometry.LineBundleInverse
+import NumberTheory.PiExponent.Ampleness.FinitePullbackAmple
+import NumberTheory.PiExponent.Ampleness.LineAmpleOperations
+import NumberTheory.PiExponent.Approximation.GeneratorsSectionCover
+import NumberTheory.PiExponent.Geometry.LineBundleInverse
 
 namespace OAI
 

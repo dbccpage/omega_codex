@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PhysicalSpatialScales
+import Combinatorics.Progressions.Geometry.PhysicalSpatialScales
 
 namespace OAI
 

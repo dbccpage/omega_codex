@@ -1,5 +1,5 @@
-import probability.ising_perceptron.RetainedDisplacement
-import probability.ising_perceptron.VariationalDefs
+import Probability.IsingPerceptron.RetainedDisplacement
+import Probability.IsingPerceptron.VariationalDefs
 
 namespace OAI
 

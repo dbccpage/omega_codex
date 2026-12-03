@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CodePathLaws
-import analysis.circle_domains.probability.PathLawMixtures
+import Analysis.CircleDomains.Probability.CodePathLaws
+import Analysis.CircleDomains.Probability.PathLawMixtures
 
 namespace OAI
 

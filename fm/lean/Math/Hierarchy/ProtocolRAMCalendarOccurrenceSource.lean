@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarOccurrenceFormat
-import hierarchy.ProtocolRAMCalendarBuyMask
+import Hierarchy.ProtocolRAMCalendarOccurrenceFormat
+import Hierarchy.ProtocolRAMCalendarBuyMask
 
 namespace OAI
 /-! # Bind the mutable occurrence gate after the real repair-mask addresses have been placed -/

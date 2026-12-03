@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.SheafBaseChangeConservative
+import AlgebraicGeometry.PELModuli.IntegralModel.SheafBaseChangeConservative
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 
 /-! # Sheaf Base Change Conservative -/

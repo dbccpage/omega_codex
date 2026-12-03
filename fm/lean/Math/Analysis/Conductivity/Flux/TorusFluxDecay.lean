@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.geometry.TorusLeadingDecay
-import analysis.conductivity.fourier.PeriodicFamilyCorrection
-import analysis.conductivity.flux.TorusBoxFlux
-import analysis.conductivity.fourier.FlatFourierFlux
+import Analysis.Conductivity.Geometry.TorusLeadingDecay
+import Analysis.Conductivity.Fourier.PeriodicFamilyCorrection
+import Analysis.Conductivity.Flux.TorusBoxFlux
+import Analysis.Conductivity.Fourier.FlatFourierFlux
 
 namespace OAI
 

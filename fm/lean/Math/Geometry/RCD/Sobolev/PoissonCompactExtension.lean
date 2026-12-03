@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CompactGradientRepresentative
-import geometry.rcd.sobolev.CutoffPointwiseGradient
-import geometry.rcd.sobolev.PoissonCutoffSource
+import Geometry.RCD.Sobolev.CompactGradientRepresentative
+import Geometry.RCD.Sobolev.CutoffPointwiseGradient
+import Geometry.RCD.Sobolev.PoissonCutoffSource
 
 namespace OAI
 

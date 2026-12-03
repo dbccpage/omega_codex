@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeSignedWindow
-import computability.border_vnp.DiagonalJointCellProducts
+import Computability.BorderVNP.DiagonalNativeSignedWindow
+import Computability.BorderVNP.DiagonalJointCellProducts
 
 /-! # Joint weighted preparations of the real positive signed evaluator -/
 

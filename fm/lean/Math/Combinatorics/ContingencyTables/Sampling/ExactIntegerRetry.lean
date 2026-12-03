@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactIntegerProgram
-import combinatorics.contingency_tables.transport.RejectionLaw
+import Combinatorics.ContingencyTables.Sampling.ExactIntegerProgram
+import Combinatorics.ContingencyTables.Transport.RejectionLaw
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

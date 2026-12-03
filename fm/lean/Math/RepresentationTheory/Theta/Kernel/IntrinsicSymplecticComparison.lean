@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicCoordinateAgreement
+import RepresentationTheory.Theta.Kernel.IntrinsicCoordinateAgreement
 
 /-! # Intrinsic Symplectic Comparison -/
 

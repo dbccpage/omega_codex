@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.EuclideanSourceNoncomparableRegion
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanSourceNoncomparableRegion
 
 namespace OAI
 

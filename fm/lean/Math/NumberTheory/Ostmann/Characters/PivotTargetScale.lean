@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import number_theory.ostmann.construction.BackwardTargets
+import NumberTheory.Ostmann.Construction.BackwardTargets
 
 namespace OAI
 

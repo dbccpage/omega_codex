@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.ExtendBudget
-import combinatorics.k_median_recovery.recovery.ShortPrice
+import Combinatorics.KMedianRecovery.Algorithms.ExtendBudget
+import Combinatorics.KMedianRecovery.Recovery.ShortPrice
 
 namespace OAI
 

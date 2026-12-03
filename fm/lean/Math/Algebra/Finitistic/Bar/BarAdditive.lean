@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.TwoSidedBarFunctor
+import Algebra.Finitistic.Bar.TwoSidedBarFunctor
 
 namespace OAI
 open CategoryTheory TensorProduct

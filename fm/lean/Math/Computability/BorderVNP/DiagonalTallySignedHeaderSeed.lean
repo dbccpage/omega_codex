@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteJointPacket
-import computability.border_vnp.DiagonalPositiveHeaderSyntax
-import computability.border_vnp.DiagonalTallySignedFinish
+import Computability.BorderVNP.CubeRouteJointPacket
+import Computability.BorderVNP.DiagonalPositiveHeaderSyntax
+import Computability.BorderVNP.DiagonalTallySignedFinish
 
 /-! # The real signed reference packet and copied subtotal header at startup -/
 

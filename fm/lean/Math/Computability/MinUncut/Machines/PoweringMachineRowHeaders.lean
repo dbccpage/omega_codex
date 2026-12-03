@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.games.PoweringPlanBudget
-import computability.min_uncut.pcp.PoweringRowHeaderSemantics
+import Computability.MinUncut.Games.PoweringPlanBudget
+import Computability.MinUncut.PCP.PoweringRowHeaderSemantics
 
 namespace OAI
 

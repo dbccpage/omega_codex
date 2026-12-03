@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SlicePrice
+import LinearAlgebra.SpectralBooks.SlicePrice
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Price invariance under grouping and monotonicity of grouped operations

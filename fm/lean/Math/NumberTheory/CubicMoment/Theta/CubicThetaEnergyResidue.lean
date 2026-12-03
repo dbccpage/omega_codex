@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaEnergyMellin
-import number_theory.cubic_moment.estimates.CubicWhittakerEnergyContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergyMellin
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerEnergyContinuity
 
 namespace OAI
 

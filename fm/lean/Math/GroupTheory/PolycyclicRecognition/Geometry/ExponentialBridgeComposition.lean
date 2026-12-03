@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FactorBridgeComposition
+import GroupTheory.PolycyclicRecognition.Algebra.FactorBridgeComposition
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Tactic.Linarith
 

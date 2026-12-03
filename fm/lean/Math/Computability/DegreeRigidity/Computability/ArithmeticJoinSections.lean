@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.FiniteJoinSections
-import computability.degree_rigidity.computability.ArithmeticRelations
+import Computability.DegreeRigidity.Effective.FiniteJoinSections
+import Computability.DegreeRigidity.Computability.ArithmeticRelations
 
 namespace OAI
 

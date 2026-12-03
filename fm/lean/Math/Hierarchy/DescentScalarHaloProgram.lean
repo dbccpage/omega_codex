@@ -1,7 +1,7 @@
-import hierarchy.DescentScalarHaloPortROM
-import hierarchy.DescentOrdinaryRootTables
-import hierarchy.DescentSortedHaloRaster
-import hierarchy.DescentSortedRosterTariff
+import Hierarchy.DescentScalarHaloPortROM
+import Hierarchy.DescentOrdinaryRootTables
+import Hierarchy.DescentSortedHaloRaster
+import Hierarchy.DescentSortedRosterTariff
 
 namespace OAI
 /-! # A sorted four-hop directory and its original walk endpoints in one RAM state -/

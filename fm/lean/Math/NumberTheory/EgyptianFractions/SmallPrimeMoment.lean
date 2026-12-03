@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.SmallPrimeSelectedClass
-import number_theory.egyptian_fractions.DivisorClasses
-import number_theory.egyptian_fractions.DivisorPointwiseUniform
-import number_theory.egyptian_fractions.IntermediateBandDecay
+import NumberTheory.EgyptianFractions.SmallPrimeSelectedClass
+import NumberTheory.EgyptianFractions.DivisorClasses
+import NumberTheory.EgyptianFractions.DivisorPointwiseUniform
+import NumberTheory.EgyptianFractions.IntermediateBandDecay
 
 namespace OAI
 noncomputable section

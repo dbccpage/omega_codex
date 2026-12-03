@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ModelDegreeUniverse
-import computability.degree_rigidity.set_models.InternalPresentationEnumeration
+import Computability.DegreeRigidity.SetModels.ModelDegreeUniverse
+import Computability.DegreeRigidity.SetModels.InternalPresentationEnumeration
 
 namespace OAI
 

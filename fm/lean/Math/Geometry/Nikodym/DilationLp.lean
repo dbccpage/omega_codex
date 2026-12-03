@@ -1,4 +1,4 @@
-import geometry.nikodym.StripMoment
+import Geometry.Nikodym.StripMoment
 
 open OAI.Analysis.Fourier.Wave
 

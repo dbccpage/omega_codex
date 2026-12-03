@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.BiextensionPeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BiextensionPeriodPairing
 
 /-! # Class Pairing Naturality -/
 

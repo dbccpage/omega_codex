@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.NonlinearRecurrence
+import Computability.DirectedFeedback.Games.NonlinearRecurrence
 
 namespace OAI
 

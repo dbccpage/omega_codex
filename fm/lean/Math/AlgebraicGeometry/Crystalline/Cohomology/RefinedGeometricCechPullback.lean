@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
-import algebraic_geometry.crystalline.cohomology.cech.OpenBaseChangeNaturality
-import number_theory.padic_hodge.geometric_comparison.cech.FamilyRefinement
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.OpenBaseChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.FamilyRefinement
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 
 /-! # Refined Geometric Cech Pullback -/

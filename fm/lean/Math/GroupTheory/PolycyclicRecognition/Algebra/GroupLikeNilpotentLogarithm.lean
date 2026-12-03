@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CommutingUnipotentLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.CommutingUnipotentLogarithm
 import Mathlib.RingTheory.TensorProduct.Basic
 
 namespace OAI

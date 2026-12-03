@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ContinuousLocalGradientBound
-import geometry.rcd.harmonic.ColumnRepresentatives
-import geometry.rcd.harmonic.GramDirectionalError
+import Geometry.RCD.Sobolev.ContinuousLocalGradientBound
+import Geometry.RCD.Harmonic.ColumnRepresentatives
+import Geometry.RCD.Harmonic.GramDirectionalError
 
 namespace OAI
 

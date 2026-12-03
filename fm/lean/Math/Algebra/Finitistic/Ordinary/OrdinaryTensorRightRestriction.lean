@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTwoSidedTensor
-import algebra.finitistic.ordinary.OrdinaryAssociativeTensorModules
+import Algebra.Finitistic.Ordinary.OrdinaryTwoSidedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryAssociativeTensorModules
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 namespace OAI

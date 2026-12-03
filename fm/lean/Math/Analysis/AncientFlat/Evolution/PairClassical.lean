@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.ClassicalRHS
-import analysis.ancient_flat.evolution.LocalWeakToStrong
+import Analysis.AncientFlat.Evolution.ClassicalRHS
+import Analysis.AncientFlat.Evolution.LocalWeakToStrong
 
 namespace OAI
 noncomputable section

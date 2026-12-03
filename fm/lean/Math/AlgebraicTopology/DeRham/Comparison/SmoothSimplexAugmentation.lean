@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
-import algebraic_topology.de_rham.comparison.ManifoldZeroIntegration
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
-import algebraic_topology.cohomology.singular.SmoothSheafResolution
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
+import AlgebraicTopology.DeRham.Comparison.ManifoldZeroIntegration
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
+import AlgebraicTopology.Cohomology.Singular.SmoothSheafResolution
 
 /-! # Smooth Simplex Augmentation -/
 

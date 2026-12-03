@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.BipartitePivot
+import MeasureTheory.Falconer.Graphs.BipartitePivot
 
 namespace OAI
 

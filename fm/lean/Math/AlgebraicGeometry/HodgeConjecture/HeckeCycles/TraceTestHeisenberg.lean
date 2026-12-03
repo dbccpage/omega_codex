@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TracePhase
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TraceHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ReindexHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TracePhase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TraceHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ReindexHeisenberg
 
 /-! # Trace Test Heisenberg -/
 

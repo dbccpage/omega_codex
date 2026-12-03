@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportRename
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportRename
 
 namespace OAI
 

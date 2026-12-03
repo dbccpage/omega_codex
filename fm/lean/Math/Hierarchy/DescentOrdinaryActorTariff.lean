@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryVenueIngress
-import hierarchy.DescentOrdinaryVenueClip
+import Hierarchy.DescentOrdinaryVenueIngress
+import Hierarchy.DescentOrdinaryVenueClip
 
 namespace OAI
 /-! # Cost of issuing both physical actor ticket indices from one matched panel -/

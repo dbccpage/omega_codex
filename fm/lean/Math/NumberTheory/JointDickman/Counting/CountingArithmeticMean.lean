@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CountingModelEnvelope
-import number_theory.joint_dickman.amplification.ArithmeticPatternMeans
-import number_theory.joint_dickman.probability.CutNormTriangle
-import number_theory.joint_dickman.amplification.CandidateExpectedDegree
+import NumberTheory.JointDickman.Counting.CountingModelEnvelope
+import NumberTheory.JointDickman.Amplification.ArithmeticPatternMeans
+import NumberTheory.JointDickman.Probability.CutNormTriangle
+import NumberTheory.JointDickman.Amplification.CandidateExpectedDegree
 
 namespace OAI
 

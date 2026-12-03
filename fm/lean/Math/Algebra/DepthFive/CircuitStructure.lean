@@ -1,5 +1,5 @@
-import algebra.depth_five.ProductNormalization
-import algebra.depth_five.Homogeneity
+import Algebra.DepthFive.ProductNormalization
+import Algebra.DepthFive.Homogeneity
 
 namespace OAI
 

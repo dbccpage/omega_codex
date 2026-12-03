@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarExecutionOnStoredOriginalReports
-import computability.border_vnp.DiagonalCalendarEarnedOriginalReportPoints
-import computability.border_vnp.DiagonalCalendarLookupReports
+import Computability.BorderVNP.DiagonalCalendarExecutionOnStoredOriginalReports
+import Computability.BorderVNP.DiagonalCalendarEarnedOriginalReportPoints
+import Computability.BorderVNP.DiagonalCalendarLookupReports
 
 /-! # The complete physical execution at each selected original pin -/
 

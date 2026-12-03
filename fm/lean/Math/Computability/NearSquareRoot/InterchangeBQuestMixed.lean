@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestResolve
-import computability.near_square_root.InterchangeSpacePotential
+import Computability.NearSquareRoot.InterchangeBQuestResolve
+import Computability.NearSquareRoot.InterchangeSpacePotential
 
 /-! # Recursive commands with two kinds of child calls
 

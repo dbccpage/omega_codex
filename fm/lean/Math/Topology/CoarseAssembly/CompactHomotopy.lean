@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.HomotopyFilling
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.HomotopyFilling
 import Mathlib.Topology.CompactOpen
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 

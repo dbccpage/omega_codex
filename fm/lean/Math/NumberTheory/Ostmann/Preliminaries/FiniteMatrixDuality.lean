@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
-import number_theory.ostmann.quadratic.KernelEigenvalueBound
+import NumberTheory.Ostmann.Quadratic.KernelEigenvalueBound
 
 namespace OAI
 

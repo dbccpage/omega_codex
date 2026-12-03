@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ScalarRieszTestBounds
+import Analysis.RieszRectifiability.Kernel.ScalarRieszTestBounds
 
 namespace OAI
 

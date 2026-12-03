@@ -1,5 +1,5 @@
-import computability.vpvnp.IncidenceScan
-import computability.vpvnp.InterleavedPinning
+import Computability.VPVNP.IncidenceScan
+import Computability.VPVNP.InterleavedPinning
 
 /-! # Physical encoding of a selected set of columns
 

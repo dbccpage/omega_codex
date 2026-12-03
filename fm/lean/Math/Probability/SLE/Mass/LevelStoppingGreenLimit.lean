@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelStoppingSpatialKernel
-import probability.sle.mass.LevelGreenLimit
+import Probability.SLE.Mass.LevelStoppingSpatialKernel
+import Probability.SLE.Mass.LevelGreenLimit
 
 namespace OAI
 

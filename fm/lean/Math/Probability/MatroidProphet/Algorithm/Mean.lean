@@ -1,6 +1,6 @@
-import probability.matroid_prophet.GroupConditioning
-import probability.matroid_prophet.SafeParity
-import probability.matroid_prophet.residual.Global
+import Probability.MatroidProphet.GroupConditioning
+import Probability.MatroidProphet.SafeParity
+import Probability.MatroidProphet.Residual.Global
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBlockBimodule
-import algebra.finitistic.ordinary.OrdinaryRetainedBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryBlockBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedBimodule
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ProtectedShears
+import LinearAlgebra.FiniteFourier.ProtectedShears
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic
 

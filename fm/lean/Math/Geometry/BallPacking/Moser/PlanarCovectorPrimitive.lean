@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.BackgroundDensity
+import Geometry.BallPacking.Moser.BackgroundDensity
 
 namespace OAI
 

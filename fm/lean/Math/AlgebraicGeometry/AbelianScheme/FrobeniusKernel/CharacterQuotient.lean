@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterPicard
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ConstructedQuotientData
-import algebraic_geometry.picard.poincare_bundle.canonical.DualDataEquality
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterPicard
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ConstructedQuotientData
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.DualDataEquality
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Character Quotient -/
 

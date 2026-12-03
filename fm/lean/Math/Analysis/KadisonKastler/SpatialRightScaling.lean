@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialStateScaling
-import analysis.kadison_kastler.SpatialRightSlice
+import Analysis.KadisonKastler.SpatialStateScaling
+import Analysis.KadisonKastler.SpatialRightSlice
 
 namespace OAI
 

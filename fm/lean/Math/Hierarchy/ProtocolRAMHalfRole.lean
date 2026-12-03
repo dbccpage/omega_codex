@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSupergroupDirectory
+import Hierarchy.ProtocolRAMSupergroupDirectory
 
 namespace OAI
 /-! # Static local-role decoder for permanent turn seats -/

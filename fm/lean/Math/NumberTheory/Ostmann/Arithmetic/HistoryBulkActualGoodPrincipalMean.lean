@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.GiantCollisionError
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyOuterBackground
-import number_theory.ostmann.arithmetic.HistoryBulkGoodPatternAggregation
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyOuterBackground
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGoodPatternAggregation
 
 namespace OAI
 

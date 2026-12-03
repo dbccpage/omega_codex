@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.UniformBoundedApply
+import Analysis.RCDHeat.UniformBoundedApply
 
 namespace OAI
 

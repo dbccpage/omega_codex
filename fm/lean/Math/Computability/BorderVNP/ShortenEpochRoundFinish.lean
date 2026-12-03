@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochRoundWires
-import computability.border_vnp.ShortenEpochRoundRecords
+import Computability.BorderVNP.ShortenEpochRoundWires
+import Computability.BorderVNP.ShortenEpochRoundRecords
 
 /-!
 # Final motion and site realization of an actual pack

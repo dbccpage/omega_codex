@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.geometric.DegreeResultant
-import number_theory.padic_hodge.integral_comparison.polynomial.FrobeniusEtale
-import number_theory.padic_hodge.integral_comparison.geometric.TateRank
-import number_theory.padic_hodge.integral_comparison.intrinsic.TatePolynomialDeterminant
-import number_theory.padic_hodge.integral_comparison.TateDegreeResultantNorm
-import number_theory.padic_hodge.integral_comparison.NaturalResultantRigidity
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.DegreeResultant
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.FrobeniusEtale
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.TateRank
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TatePolynomialDeterminant
+import NumberTheory.PadicHodge.IntegralComparison.TateDegreeResultantNorm
+import NumberTheory.PadicHodge.IntegralComparison.NaturalResultantRigidity
 
 /-! # Frobenius Characteristic Polynomial -/
 

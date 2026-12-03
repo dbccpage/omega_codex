@@ -1,4 +1,4 @@
-import computability.vpvnp.CursorBounds
+import Computability.VPVNP.CursorBounds
 
 /-!
 # Capacity of the primed coefficient-counting RAM

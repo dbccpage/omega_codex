@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.CorrespondenceMaskContinuity
+import Analysis.CircleDomains.Rigidity.CorrespondenceMaskContinuity
 
 namespace OAI
 

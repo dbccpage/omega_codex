@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ModelCentering
-import analysis.affine_bernstein.NormedInteriorLimits
+import Analysis.AffineBernstein.ModelCentering
+import Analysis.AffineBernstein.NormedInteriorLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedReceivedFinish
-import computability.border_vnp.CubePhysicalReportReaders
+import Computability.BorderVNP.DiagonalSignedReceivedFinish
+import Computability.BorderVNP.CubePhysicalReportReaders
 
 /-! # The measured native finish for a complete recovered operand table -/
 

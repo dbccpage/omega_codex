@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.LocalRing.Quotient
-import number_theory.pi_exponent.local_algebra.LocalIntersectionMinimalSum
-import number_theory.pi_exponent.local_algebra.QuotientLocalizedLength
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionMinimalSum
+import NumberTheory.PiExponent.LocalAlgebra.QuotientLocalizedLength
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.Model
+import Analysis.RieszRectifiability.Model
 
 namespace OAI
 

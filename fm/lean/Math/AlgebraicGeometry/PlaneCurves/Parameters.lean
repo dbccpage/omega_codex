@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Archimedean.Basic
-import algebraic_geometry.plane_curves.ExponentSets
-import algebraic_geometry.plane_curves.TorusConfigurations
+import AlgebraicGeometry.PlaneCurves.ExponentSets
+import AlgebraicGeometry.PlaneCurves.TorusConfigurations
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ScheduledInstrument
+import Dynamics.ConditionalShuffle.ScheduledInstrument
 
 namespace OAI
 

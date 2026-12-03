@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.DividedCoordinates
-import algebraic_geometry.crystalline.cohomology.free_relative.BaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.DividedCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.BaseChange
 
 /-! # Coordinates Functor -/
 

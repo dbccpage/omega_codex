@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentPairFactors
-import number_theory.ostmann.construction.GroupedFixedPivotPair
+import NumberTheory.Ostmann.Construction.ConstituentPairFactors
+import NumberTheory.Ostmann.Construction.GroupedFixedPivotPair
 
 namespace OAI
 

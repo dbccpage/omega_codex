@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.SpectralRowEstimate
-import analysis.pure_infiniteness.ScalarSampling
+import Analysis.PureInfiniteness.SpectralRowEstimate
+import Analysis.PureInfiniteness.ScalarSampling
 
 namespace OAI
 

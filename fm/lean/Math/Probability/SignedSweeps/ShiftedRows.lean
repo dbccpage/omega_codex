@@ -1,5 +1,5 @@
-import probability.signed_sweeps.YoungCorners
-import probability.signed_sweeps.VandermondeBranch
+import Probability.SignedSweeps.YoungCorners
+import Probability.SignedSweeps.VandermondeBranch
 
 namespace OAI
 

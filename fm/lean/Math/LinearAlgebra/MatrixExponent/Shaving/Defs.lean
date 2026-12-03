@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.diagram.Wide
+import LinearAlgebra.MatrixExponent.Diagram.Wide
 import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.RingTheory.Finiteness.Defs
 

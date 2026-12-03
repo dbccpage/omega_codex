@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.InverseEndpointCoefficient
+import MeasureTheory.FalconerCompletion.Angular.InverseEndpointCoefficient
 
 namespace OAI
 

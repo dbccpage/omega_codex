@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.TightComplementarity
-import analysis.matrix_signing.matrices.Sandwich2
+import Analysis.MatrixSigning.Potential.TightComplementarity
+import Analysis.MatrixSigning.Matrices.Sandwich2
 
 namespace OAI
 

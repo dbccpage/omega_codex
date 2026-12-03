@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.SolvableSubgroupFG
-import probability.critical_percolation.nilpotent.AbelianConjugationGrowth
-import probability.critical_percolation.nilpotent.NilpotentInfiniteCenter
-import probability.critical_percolation.nilpotent.FiniteCyclicExtensionIndex
+import Probability.CriticalPercolation.Nilpotent.SolvableSubgroupFG
+import Probability.CriticalPercolation.Nilpotent.AbelianConjugationGrowth
+import Probability.CriticalPercolation.Nilpotent.NilpotentInfiniteCenter
+import Probability.CriticalPercolation.Nilpotent.FiniteCyclicExtensionIndex
 
 namespace OAI
 

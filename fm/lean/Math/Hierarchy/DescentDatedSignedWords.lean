@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinarySignedPhase
-import hierarchy.DescentSignedLedgerReads
+import Hierarchy.DescentDatedOrdinarySignedPhase
+import Hierarchy.DescentSignedLedgerReads
 
 namespace OAI
 /-! Exact word-level inputs/outputs of the dated rank and route calendar,

@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalSignedPhase
-import hierarchy.DescentRegisteredOrdinaryHeld
+import Hierarchy.DescentOriginalSignedPhase
+import Hierarchy.DescentRegisteredOrdinaryHeld
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

@@ -1,4 +1,4 @@
-import computability.mean_payoff.RawLabels
+import Computability.MeanPayoff.RawLabels
 
 namespace OAI
 

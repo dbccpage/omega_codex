@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientSpectralCuts
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientSpectralCuts
 import Mathlib.Tactic.Module
 
 namespace OAI

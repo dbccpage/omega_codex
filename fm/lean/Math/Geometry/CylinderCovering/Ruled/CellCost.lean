@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.ruled.CellCoordinates
-import geometry.cylinder_covering.ruled.Projection
+import Geometry.CylinderCovering.Ruled.CellCoordinates
+import Geometry.CylinderCovering.Ruled.Projection
 
 namespace OAI
 

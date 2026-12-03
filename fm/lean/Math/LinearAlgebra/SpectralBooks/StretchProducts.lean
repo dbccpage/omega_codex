@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.StretchPrice
-import linear_algebra.spectral_books.PermutationControl
+import LinearAlgebra.SpectralBooks.StretchPrice
+import LinearAlgebra.SpectralBooks.PermutationControl
 import Mathlib.Tactic
 
 /-! # Pricing the independent diagonals

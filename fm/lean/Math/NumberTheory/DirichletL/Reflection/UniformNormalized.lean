@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.UniformPhysical
-import number_theory.dirichlet_l.reflection.NormalizedPhysical
+import NumberTheory.DirichletL.Reflection.UniformPhysical
+import NumberTheory.DirichletL.Reflection.NormalizedPhysical
 
 namespace OAI
 

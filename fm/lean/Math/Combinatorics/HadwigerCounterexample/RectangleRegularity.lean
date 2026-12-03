@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ConditionalProjection
+import Combinatorics.HadwigerCounterexample.ConditionalProjection
 
 namespace OAI
 

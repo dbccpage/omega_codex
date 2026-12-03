@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Definitions
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarTrace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Definitions
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarTrace
 
 /-! # Galois Signs -/
 

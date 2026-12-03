@@ -1,5 +1,5 @@
-import hierarchy.BinaryTreeCore
-import hierarchy.GraphContractions
+import Hierarchy.BinaryTreeCore
+import Hierarchy.GraphContractions
 
 namespace OAI
 /-! # Size, degree and treewidth of complete binary trees -/

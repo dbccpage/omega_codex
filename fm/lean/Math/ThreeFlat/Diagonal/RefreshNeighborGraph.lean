@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Defs
-import three_flat.diagonal.RefreshNeighborRead
+import ThreeFlat.Diagonal.RefreshNeighborRead
 
 namespace OAI
 /-! # Correctness of both orientations of the refreshed adjacency table -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialRangeGuards
-import number_theory.ostmann.construction.HistoryPolynomialSpecialization
+import NumberTheory.Ostmann.Characters.PolynomialRangeGuards
+import NumberTheory.Ostmann.Construction.HistoryPolynomialSpecialization
 
 namespace OAI
 

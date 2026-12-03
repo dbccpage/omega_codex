@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasPrimitiveMean
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
-import geometry.surface_immersion.geometry.GlobalInputRecurrence
+import Geometry.SurfaceImmersion.Correction.AtlasPrimitiveMean
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Geometry.GlobalInputRecurrence
 
 namespace OAI
 

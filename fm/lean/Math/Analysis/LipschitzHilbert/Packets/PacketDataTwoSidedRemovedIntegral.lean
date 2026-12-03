@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDeletionTreeEstimate
+import Analysis.LipschitzHilbert.Packets.PacketDataDeletionTreeEstimate
 
 namespace OAI
 

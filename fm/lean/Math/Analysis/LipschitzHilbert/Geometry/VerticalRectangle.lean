@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SlopeRectangle
-import analysis.lipschitz_hilbert.geometry.SlopeDirection
+import Analysis.LipschitzHilbert.Geometry.SlopeRectangle
+import Analysis.LipschitzHilbert.Geometry.SlopeDirection
 
 namespace OAI
 

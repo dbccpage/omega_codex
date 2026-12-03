@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalFactorCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CommonCoverDegreeZero
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.DegreeZeroLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.DegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalFactorCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CommonCoverDegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.DegreeZeroLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.DegreeZero
 
 /-! # External Factor All Cohomology -/
 

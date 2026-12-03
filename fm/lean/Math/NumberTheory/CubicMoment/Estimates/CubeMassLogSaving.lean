@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.CubeMassComparison
-import number_theory.cubic_moment.estimates.DispersionModelEnergy
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.CubeMassComparison
+import NumberTheory.CubicMoment.Estimates.DispersionModelEnergy
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

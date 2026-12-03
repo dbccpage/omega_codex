@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Circuit
+import LinearAlgebra.FiniteFourier.Circuit
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Binary feedback systems

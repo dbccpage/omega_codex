@@ -1,4 +1,4 @@
-import hierarchy.DescentWholeGrain
+import Hierarchy.DescentWholeGrain
 
 namespace OAI
 /-! # One-bit specialization of the measured router input -/

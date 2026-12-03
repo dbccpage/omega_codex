@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.QuadraticCriterion
+import Analysis.Quantum.PPTSquare.QuadraticCriterion
 
 namespace OAI
 

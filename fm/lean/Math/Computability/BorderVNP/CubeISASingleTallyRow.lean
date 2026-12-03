@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISASingleTallyImage
+import Computability.BorderVNP.CubeISASingleTallyImage
 
 /-! # Computing a complete ordered singleton row on the native team machine
 

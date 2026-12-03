@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.AmbientSemisimpleCocycleReduction
-import group_theory.polycyclic_recognition.algebra.GaugeComposition
-import group_theory.polycyclic_recognition.algebra.GaugeFactorSymmetry
+import GroupTheory.PolycyclicRecognition.Algebra.AmbientSemisimpleCocycleReduction
+import GroupTheory.PolycyclicRecognition.Algebra.GaugeComposition
+import GroupTheory.PolycyclicRecognition.Algebra.GaugeFactorSymmetry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.fourier_transform.ScalarNetwork
+import Computability.FourierTransform.ScalarNetwork
 
 namespace OAI
 namespace PowerSaving.Cluster

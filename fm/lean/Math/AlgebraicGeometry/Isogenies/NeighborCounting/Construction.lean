@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.ParameterEq
-import algebraic_geometry.isogenies.neighbor_counting.Prerequisites
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ParameterEq
+import AlgebraicGeometry.Isogenies.NeighborCounting.Prerequisites
 
 /-! # Construction -/
 

@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverPreparedReturn
-import hierarchy.TraceReceiverParentReturn
-import hierarchy.TraceReceiverCommandRoom
-import hierarchy.TraceReceiverTerminalExecution
+import Hierarchy.TraceReceiverPreparedReturn
+import Hierarchy.TraceReceiverParentReturn
+import Hierarchy.TraceReceiverCommandRoom
+import Hierarchy.TraceReceiverTerminalExecution
 
 namespace OAI
 /-! # One terminal RAM execution from the re-elected S17 roster to the physical field evaluator -/

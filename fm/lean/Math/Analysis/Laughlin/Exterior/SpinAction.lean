@@ -1,5 +1,5 @@
-import analysis.laughlin.exterior.Scaling
-import analysis.laughlin.spin.Disjoint
+import Analysis.Laughlin.Exterior.Scaling
+import Analysis.Laughlin.Spin.Disjoint
 
 namespace OAI
 

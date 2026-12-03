@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.TailPrimeHeckeGroup
-import number_theory.cubic_moment.angular.AngularPrimeTailHeckeTail
-import number_theory.cubic_moment.estimates.LargeTupleRestrictedWeights
-import number_theory.cubic_moment.estimates.TailPrimeTailGeometry
+import NumberTheory.CubicMoment.Estimates.TailPrimeHeckeGroup
+import NumberTheory.CubicMoment.Angular.AngularPrimeTailHeckeTail
+import NumberTheory.CubicMoment.Estimates.LargeTupleRestrictedWeights
+import NumberTheory.CubicMoment.Estimates.TailPrimeTailGeometry
 
 namespace OAI
 

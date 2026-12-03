@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleLangTransversal
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleLangTransversal
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
 
 namespace OAI
 

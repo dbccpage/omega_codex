@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.Density
+import NumberTheory.ShortEgyptian.Density
 
 namespace OAI
 

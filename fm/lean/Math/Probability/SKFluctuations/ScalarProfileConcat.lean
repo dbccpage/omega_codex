@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.BackwardClockDerivative
-import probability.sk_fluctuations.ParametricTestLimit
+import Probability.SKFluctuations.BackwardClockDerivative
+import Probability.SKFluctuations.ParametricTestLimit
 
 namespace OAI
 

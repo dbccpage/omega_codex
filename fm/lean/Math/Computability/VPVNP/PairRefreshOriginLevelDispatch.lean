@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshOriginLevelGeometry
+import Computability.VPVNP.PairRefreshOriginLevelGeometry
 
 /-! # Preparing and dispatching a selected refresh head -/
 

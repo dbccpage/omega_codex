@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.Data
+import RepresentationTheory.Theta.Geometric.Data
 
 /-! # Joint Local Lattice -/
 

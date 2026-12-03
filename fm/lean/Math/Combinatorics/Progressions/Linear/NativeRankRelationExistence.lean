@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteTripleAssembly
-import combinatorics.progressions.estimates.NativeIntervalWeightPairs
-import combinatorics.progressions.linear.RankRelationBudget
+import Combinatorics.Progressions.Estimates.FiniteTripleAssembly
+import Combinatorics.Progressions.Estimates.NativeIntervalWeightPairs
+import Combinatorics.Progressions.Linear.RankRelationBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frame.CosimplicialRefinement
-import number_theory.padic_hodge.integral_comparison.frame.TupleRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Frame.CosimplicialRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Frame.TupleRefinement
 
 /-! # Family Refinement -/
 

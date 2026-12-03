@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.shooting.AxisFamilySeed
-import mathematical_physics.transonic.shooting.ShootingField
-import mathematical_physics.transonic.shooting.ClampedComparison
+import MathematicalPhysics.Transonic.Shooting.AxisFamilySeed
+import MathematicalPhysics.Transonic.Shooting.ShootingField
+import MathematicalPhysics.Transonic.Shooting.ClampedComparison
 
 namespace OAI
 

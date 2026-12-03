@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalResetTrunkScene
+import Hierarchy.DescentPhysicalResetTrunkScene
 
 namespace OAI
 /-! # Reading a signed physical stem column at the final trunk date -/

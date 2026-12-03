@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
 
 namespace OAI
 

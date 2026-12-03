@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularReflectedGauge
-import analysis.kadison_kastler.RegularCoreConjugateGenerators
+import Analysis.KadisonKastler.RegularReflectedGauge
+import Analysis.KadisonKastler.RegularCoreConjugateGenerators
 
 namespace OAI
 

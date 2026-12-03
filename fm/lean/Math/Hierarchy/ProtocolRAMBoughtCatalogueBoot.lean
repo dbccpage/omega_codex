@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMBoughtCatalogueImage
-import hierarchy.ProtocolRAMBoughtCatalogueROM
-import hierarchy.ProtocolRAMColumnRawRead
-import hierarchy.ProtocolRAMCoreCatalogueBoot
+import Hierarchy.ProtocolRAMBoughtCatalogueImage
+import Hierarchy.ProtocolRAMBoughtCatalogueROM
+import Hierarchy.ProtocolRAMColumnRawRead
+import Hierarchy.ProtocolRAMCoreCatalogueBoot
 
 namespace OAI
 /-! # Actual bought and core route readers share the priced boot image -/

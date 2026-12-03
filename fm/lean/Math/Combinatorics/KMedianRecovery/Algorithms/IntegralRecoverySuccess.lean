@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.IntegralRecoveryFeasible
-import combinatorics.k_median_recovery.recovery.RecoverySuccess
-import combinatorics.k_median_recovery.sampling.SamplerPrefixSuccess
+import Combinatorics.KMedianRecovery.Algorithms.IntegralRecoveryFeasible
+import Combinatorics.KMedianRecovery.Recovery.RecoverySuccess
+import Combinatorics.KMedianRecovery.Sampling.SamplerPrefixSuccess
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.OpenSectionValues
-import representation_theory.theta.geometric.PowerGaugeCover
+import RepresentationTheory.Theta.Geometric.Dual.OpenSectionValues
+import RepresentationTheory.Theta.Geometric.PowerGaugeCover
 
 /-! # Unit Evaluation -/
 

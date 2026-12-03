@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationMapCallArg
-import computability.vpvnp.PairSimulationMapExecutable
-import computability.vpvnp.PairSimulationMapDirectoryInit
-import computability.vpvnp.PairSimulationMapInitCompiler
+import Computability.VPVNP.PairSimulationMapCallArg
+import Computability.VPVNP.PairSimulationMapExecutable
+import Computability.VPVNP.PairSimulationMapDirectoryInit
+import Computability.VPVNP.PairSimulationMapInitCompiler
 
 /-!
 # Computing initial map registers from the private call descriptor

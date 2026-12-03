@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleTensorScalarAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.BundleSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleTensorScalarAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.BundleSectionBaseChange
 
 /-! # Section Base Change -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISARuns
+import Computability.BorderVNP.RoutingISARuns
 
 /-! # Unique execution of deterministic structured instruction fragments -/
 

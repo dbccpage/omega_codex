@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Normalization
+import Combinatorics.Sidorenko.Normalization
 
 namespace OAI
 

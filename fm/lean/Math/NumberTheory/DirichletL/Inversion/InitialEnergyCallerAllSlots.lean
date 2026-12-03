@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerBranch
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerMass
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerBranch
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.ConcreteInputRegularity
-import dynamics.entropy_counterexample.MapRegisterRegularity
-import dynamics.entropy_counterexample.ClockQuotientC1
+import Dynamics.EntropyCounterexample.ConcreteInputRegularity
+import Dynamics.EntropyCounterexample.MapRegisterRegularity
+import Dynamics.EntropyCounterexample.ClockQuotientC1
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.DegreeRefreshEntries
-import computability.vpvnp.DegreeRefreshPass
-import computability.vpvnp.NetworkMonomialIso
+import Computability.VPVNP.DegreeRefreshEntries
+import Computability.VPVNP.DegreeRefreshPass
+import Computability.VPVNP.NetworkMonomialIso
 
 /-!
 # Scalar witnesses on the dyadic refresh pass

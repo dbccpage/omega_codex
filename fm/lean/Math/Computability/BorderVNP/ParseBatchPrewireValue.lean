@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchPrewireBudget
+import Computability.BorderVNP.ParseBatchPrewireBudget
 
 /-! # Summation of the physical within-team variables before placement -/
 

@@ -1,6 +1,6 @@
-import analysis.nuclearity.QuotientTensorNorm
-import analysis.nuclearity.NuclearUnitizationCPAP
-import analysis.pure_infiniteness.AbsorptionFromQuotientNuclearity
+import Analysis.Nuclearity.QuotientTensorNorm
+import Analysis.Nuclearity.NuclearUnitizationCPAP
+import Analysis.PureInfiniteness.AbsorptionFromQuotientNuclearity
 
 namespace OAI
 

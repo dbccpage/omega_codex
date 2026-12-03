@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochNeighbors
-import computability.border_vnp.CoverSiteRoundingLoads
-import computability.border_vnp.ShortenFramedPacks
+import Computability.BorderVNP.ShortenEpochNeighbors
+import Computability.BorderVNP.CoverSiteRoundingLoads
+import Computability.BorderVNP.ShortenFramedPacks
 
 /-!
 # Concentration of physical wire midpoints under one sampled pack motion

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.TensorInclusions
-import algebraic_geometry.hilbert_scheme.presentations.cech.TensorAugmentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.TensorInclusions
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.TensorAugmentation
 
 /-! # Term Tensor Inclusion -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.TerminalReplicaRestoration
-import probability.perceptron.pressure.CountableTerminalRestoration
+import Probability.Perceptron.Interpolation.TerminalReplicaRestoration
+import Probability.Perceptron.Pressure.CountableTerminalRestoration
 
 namespace OAI
 

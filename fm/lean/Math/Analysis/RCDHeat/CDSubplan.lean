@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.CompactTransportVariation
+import Analysis.RCDHeat.CompactTransportVariation
 
 namespace OAI
 

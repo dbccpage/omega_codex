@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.NoetherianPairedHeckeSource
-import algebraic_geometry.abelian_moduli.reference_family.paired.KernelParameterChoice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NoetherianPairedHeckeSource
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.KernelParameterChoice
 
 /-! # Hecke Kernel Classification -/
 

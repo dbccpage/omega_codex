@@ -1,5 +1,5 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 

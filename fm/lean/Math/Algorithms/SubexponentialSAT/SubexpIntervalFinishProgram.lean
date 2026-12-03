@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpIntervalCoreProgram
-import algorithms.subexponential_sat.ModularQuotientPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpIntervalCoreProgram
+import Algorithms.SubexponentialSAT.ModularQuotientPrograms
 
 namespace OAI.Algorithms
 

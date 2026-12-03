@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszStationaryPhase
+import NumberTheory.TwoPoint.Halasz.HalaszStationaryPhase
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 
 namespace OAI

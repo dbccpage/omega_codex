@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import combinatorics.progressions.lattices.InjectiveSmallPrimeProduct
-import combinatorics.progressions.probability.ActualFixedSpatialUnchargedDensity
+import Combinatorics.Progressions.Lattices.InjectiveSmallPrimeProduct
+import Combinatorics.Progressions.Probability.ActualFixedSpatialUnchargedDensity
 
 namespace OAI
 

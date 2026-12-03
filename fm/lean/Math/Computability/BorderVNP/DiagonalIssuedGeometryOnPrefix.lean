@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedIssuedGeometry
-import computability.border_vnp.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalReturnedIssuedGeometry
+import Computability.BorderVNP.DiagonalJointSparseWindow
 
 /-! # The returned candidate's control frame on the original joint prefix -/
 

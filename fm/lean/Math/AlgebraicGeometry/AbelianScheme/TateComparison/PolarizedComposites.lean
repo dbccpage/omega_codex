@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Polarization
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.Polarization
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagComposites
 
 /-! # Polarized Composites -/
 

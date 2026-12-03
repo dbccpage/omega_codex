@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle_localization.ConformalKernels
+import Probability.SLELocalization.ConformalKernels
 
 namespace OAI
 

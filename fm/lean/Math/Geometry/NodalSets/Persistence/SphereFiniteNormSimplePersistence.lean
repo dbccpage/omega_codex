@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereIndexedGapContinuity
-import geometry.nodal_sets.charts.SphereIndexedGapSimplicityLemmas
-import geometry.nodal_sets.spectral.SphereIndexedSpectralCoverage
+import Geometry.NodalSets.Charts.SphereIndexedGapContinuity
+import Geometry.NodalSets.Charts.SphereIndexedGapSimplicityLemmas
+import Geometry.NodalSets.Spectral.SphereIndexedSpectralCoverage
 
 namespace OAI
 

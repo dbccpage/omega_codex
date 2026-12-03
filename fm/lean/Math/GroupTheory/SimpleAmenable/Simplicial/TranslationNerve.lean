@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.GroupoidComponentHomology
-import group_theory.simple_amenable.simplicial.BarComponents
+import GroupTheory.SimpleAmenable.Homology.GroupoidComponentHomology
+import GroupTheory.SimpleAmenable.Simplicial.BarComponents
 
 namespace OAI
 

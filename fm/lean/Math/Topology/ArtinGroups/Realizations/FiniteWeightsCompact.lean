@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightHomeomorph
+import Topology.ArtinGroups.Realizations.WeightHomeomorph
 
 namespace OAI
 

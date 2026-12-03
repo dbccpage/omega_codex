@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalPDNaturality
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalCoefficientComponent
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalPDNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalCoefficientComponent
 
 /-! # Principal Coefficient Naturality -/
 

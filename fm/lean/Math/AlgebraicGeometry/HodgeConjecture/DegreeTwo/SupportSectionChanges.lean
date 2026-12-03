@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportSheaf
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportThomResolution
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportSheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportThomResolution
 
 /-! # Support Section Changes -/
 

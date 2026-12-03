@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseEndExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseEndExt
 
 /-! # Integral End Evaluation -/
 

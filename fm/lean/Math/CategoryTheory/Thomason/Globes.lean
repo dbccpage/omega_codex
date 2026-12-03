@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.FilteredColimits
+import CategoryTheory.Thomason.FilteredColimits
 
 namespace OAI
 

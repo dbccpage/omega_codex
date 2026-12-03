@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaBorelSection
+import NumberTheory.CubicMoment.Theta.CubicThetaBorelSection
 import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 namespace OAI

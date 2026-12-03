@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionCoefficientComplex
-import algebraic_geometry.divisor_class.chern.GradientTensorCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionCoefficientComplex
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorCoefficient
 
 /-! # Connection Energy Matrix -/
 

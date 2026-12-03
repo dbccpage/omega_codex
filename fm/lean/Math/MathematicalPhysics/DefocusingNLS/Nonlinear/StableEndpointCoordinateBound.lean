@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableCoordinateBackwardBound
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableCoordinateBackwardBound
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BicentralizerStateLimit
-import analysis.kadison_kastler.UnitaryStateCentrality
+import Analysis.KadisonKastler.BicentralizerStateLimit
+import Analysis.KadisonKastler.UnitaryStateCentrality
 
 namespace OAI
 

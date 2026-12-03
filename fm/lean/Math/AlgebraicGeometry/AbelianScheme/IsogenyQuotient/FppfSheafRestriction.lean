@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.FppfSheafSectionDescent
+import AlgebraicGeometry.FormalGeometry.Completion.FppfSheafSectionDescent
 
 /-! # Fppf Sheaf Restriction -/
 

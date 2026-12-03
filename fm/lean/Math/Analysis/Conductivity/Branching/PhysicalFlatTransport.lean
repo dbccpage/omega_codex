@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalFlatEllipticity
+import Analysis.Conductivity.Variational.PhysicalFlatEllipticity
 
 namespace OAI
 

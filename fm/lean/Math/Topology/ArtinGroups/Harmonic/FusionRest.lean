@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.StringAdjacent
-import topology.artin_groups.harmonic.FusionVertex
+import Topology.ArtinGroups.Harmonic.StringAdjacent
+import Topology.ArtinGroups.Harmonic.FusionVertex
 
 namespace OAI
 

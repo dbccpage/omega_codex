@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineExpanderRowCleanup
-import computability.unique_games.machines.MachineExpanderRowDivision
-import computability.unique_games.machines.MachineExpanderRowEmitLemmas
+import Computability.UniqueGames.Machines.MachineExpanderRowCleanup
+import Computability.UniqueGames.Machines.MachineExpanderRowDivision
+import Computability.UniqueGames.Machines.MachineExpanderRowEmitLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetStemEntry
-import hierarchy.DescentResetStemStoredChart
+import Hierarchy.DescentPhysicalResetStemEntry
+import Hierarchy.DescentResetStemStoredChart
 
 namespace OAI
 /-! # The compact actor, hub, prior host and raw-neighbor registers in the dated stem memory -/

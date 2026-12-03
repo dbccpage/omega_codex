@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticResidueTests
+import NumberTheory.Ostmann.Quadratic.QuadraticResidueTests
 
 namespace OAI
 

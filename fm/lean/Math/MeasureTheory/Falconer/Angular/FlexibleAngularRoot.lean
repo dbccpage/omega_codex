@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PolicyRootApplication
-import measure_theory.falconer.fourier.JetNormalization
+import MeasureTheory.Falconer.Estimates.PolicyRootApplication
+import MeasureTheory.Falconer.Fourier.JetNormalization
 
 namespace OAI
 

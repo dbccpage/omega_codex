@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.affine.OrdinaryFormCoherence
-import algebraic_geometry.crystalline.cohomology.OrdinaryFormOpen
-import number_theory.padic_hodge.integral_comparison.smooth_proper.EtaleCover
-import number_theory.padic_hodge.integral_comparison.affine_open.EtaleCoordinates
-import number_theory.padic_hodge.integral_comparison.module.FiniteTypeIso
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.OrdinaryFormCoherence
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryFormOpen
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.EtaleCover
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.EtaleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Module.FiniteTypeIso
 
 /-! # Proper Ordinary Form Charts -/
 

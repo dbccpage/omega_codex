@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedIncomingNonpure
-import combinatorics.chromatic.walls.MutatedAnchors
+import Combinatorics.Chromatic.Walls.MutatedIncomingNonpure
+import Combinatorics.Chromatic.Walls.MutatedAnchors
 
 namespace OAI
 

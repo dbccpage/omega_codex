@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarBoxHeaderRoom
-import computability.border_vnp.DiagonalCalendarOriginalSiteRoom
-import computability.border_vnp.DiagonalCalendarOriginalPrograms
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.PackedReportPrivateSlotBound
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarBoxHeaderRoom
+import Computability.BorderVNP.DiagonalCalendarOriginalSiteRoom
+import Computability.BorderVNP.DiagonalCalendarOriginalPrograms
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.PackedReportPrivateSlotBound
 
 /-! # The original report slots and bodies throughout a frozen layout -/
 

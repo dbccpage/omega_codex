@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.PrimitiveExtension
-import combinatorics.progressions.geometry.NormalizedSpatialReplacement
-import combinatorics.progressions.geometry.SpatialStarCoordinates
-import combinatorics.progressions.sampling.SmoothSplitSampling
+import Combinatorics.Progressions.Estimates.PrimitiveExtension
+import Combinatorics.Progressions.Geometry.NormalizedSpatialReplacement
+import Combinatorics.Progressions.Geometry.SpatialStarCoordinates
+import Combinatorics.Progressions.Sampling.SmoothSplitSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.CubeVectors
+import Analysis.Fourier.SquareFunction.CubeVectors
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLargeTupleExceptionalHigh
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularLargeTupleNonflatHigh
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleExceptionalHigh
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularLargeTupleNonflatHigh
 
 namespace OAI
 

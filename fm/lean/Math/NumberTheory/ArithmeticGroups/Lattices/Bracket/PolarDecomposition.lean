@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.positive.BracketSquareRoot
+import NumberTheory.ArithmeticGroups.Lattices.Positive.BracketSquareRoot
 
 /-! # Polar Decomposition -/
 

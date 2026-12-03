@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointPlacement
-import computability.border_vnp.DiagonalJointWords
+import Computability.BorderVNP.DiagonalJointPlacement
+import Computability.BorderVNP.DiagonalJointWords
 
 /-! # The global number of selected packet-vertex occurrences in the calibrated batch
 

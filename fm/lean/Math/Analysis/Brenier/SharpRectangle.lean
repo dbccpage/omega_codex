@@ -1,4 +1,4 @@
-import analysis.brenier.SharpMaps
+import Analysis.Brenier.SharpMaps
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.Selection
-import geometry.hyperbolic_groups.SamplingStage
-import geometry.hyperbolic_groups.Presentation
+import Geometry.HyperbolicGroups.Selection
+import Geometry.HyperbolicGroups.SamplingStage
+import Geometry.HyperbolicGroups.Presentation
 
 namespace OAI
 

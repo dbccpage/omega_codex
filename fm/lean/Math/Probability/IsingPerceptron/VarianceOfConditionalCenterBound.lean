@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.MemLpOfAbsBound
+import Probability.IsingPerceptron.MemLpOfAbsBound
 
 namespace OAI
 

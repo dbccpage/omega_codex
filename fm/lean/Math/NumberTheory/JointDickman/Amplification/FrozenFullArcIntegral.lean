@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FrozenSmallArcIntegral
-import number_theory.joint_dickman.amplification.ScaledFourierTail
+import NumberTheory.JointDickman.Amplification.FrozenSmallArcIntegral
+import NumberTheory.JointDickman.Amplification.ScaledFourierTail
 
 namespace OAI
 

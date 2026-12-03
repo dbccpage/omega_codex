@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorScheduledTraceData
+import Computability.VPVNP.CompressorScheduledTraceData
 
 /-! # Native execution in chronological block order -/
 

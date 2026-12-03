@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SplitExteriorAdjunction
-import number_theory.padic_hodge.integral_comparison.smooth.ConormalRank
+import NumberTheory.PadicHodge.IntegralComparison.SplitExteriorAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ConormalRank
 
 /-! # Conormal Adjunction -/
 

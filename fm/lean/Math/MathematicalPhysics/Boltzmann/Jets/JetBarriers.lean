@@ -1,12 +1,12 @@
-import mathematical_physics.boltzmann.branching.DatumBounds
-import mathematical_physics.boltzmann.branching.GainNonnegative
-import mathematical_physics.boltzmann.branching.HotGainReduction
-import mathematical_physics.boltzmann.branching.LossIntegrability
-import mathematical_physics.boltzmann.branching.PlaneChart
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
-import mathematical_physics.boltzmann.collision.GaussianFrequency
-import mathematical_physics.boltzmann.collision.SheetGain
-import mathematical_physics.boltzmann.jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Branching.DatumBounds
+import MathematicalPhysics.Boltzmann.Branching.GainNonnegative
+import MathematicalPhysics.Boltzmann.Branching.HotGainReduction
+import MathematicalPhysics.Boltzmann.Branching.LossIntegrability
+import MathematicalPhysics.Boltzmann.Branching.PlaneChart
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Collision.GaussianFrequency
+import MathematicalPhysics.Boltzmann.Collision.SheetGain
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
 import Mathlib.Analysis.Calculus.Rademacher
 
 namespace OAI

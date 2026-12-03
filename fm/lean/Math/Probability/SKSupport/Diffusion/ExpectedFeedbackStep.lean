@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.foundations.ControlledState
-import probability.sk_support.foundations.ElementaryControl
+import Probability.SKSupport.Foundations.ControlledState
+import Probability.SKSupport.Foundations.ElementaryControl
 
 namespace OAI
 

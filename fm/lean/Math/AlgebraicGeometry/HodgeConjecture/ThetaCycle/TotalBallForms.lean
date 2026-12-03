@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallClosed
-import algebraic_geometry.hodge_conjecture.theta_cycle.InitialTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallClosed
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.InitialTensor
 
 /-! # Total Ball Forms -/
 

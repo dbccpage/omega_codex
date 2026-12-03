@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RadialFitCoordinates
-import geometry.rcd.metric.InwardLocality
+import Geometry.RCD.Coordinates.RadialFitCoordinates
+import Geometry.RCD.Metric.InwardLocality
 
 namespace OAI
 

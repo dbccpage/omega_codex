@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.Restriction
+import Computability.VertexCover.Analysis.Restriction
 
 namespace OAI
 

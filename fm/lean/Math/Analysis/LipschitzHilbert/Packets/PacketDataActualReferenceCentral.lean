@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedParentCentralGain
-import analysis.lipschitz_hilbert.packets.PacketDataActualReferenceArea
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedParentCentralGain
+import Analysis.LipschitzHilbert.Packets.PacketDataActualReferenceArea
 
 namespace OAI
 

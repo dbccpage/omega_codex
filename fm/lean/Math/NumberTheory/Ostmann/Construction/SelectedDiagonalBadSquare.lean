@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DiagonalBadPair
-import number_theory.ostmann.construction.DiagonalBadPairCount
-import number_theory.ostmann.construction.SelectedDiagonalFirstSquare
+import NumberTheory.Ostmann.Construction.DiagonalBadPair
+import NumberTheory.Ostmann.Construction.DiagonalBadPairCount
+import NumberTheory.Ostmann.Construction.SelectedDiagonalFirstSquare
 
 namespace OAI
 

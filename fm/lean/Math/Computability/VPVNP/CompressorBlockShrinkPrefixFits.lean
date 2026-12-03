@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorBlockCapacity
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorDescriptorTableFits
-import computability.vpvnp.CursorDescriptorWords
+import Computability.VPVNP.CompressorBlockCapacity
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorDescriptorTableFits
+import Computability.VPVNP.CursorDescriptorWords
 
 /-!
 # Word and instruction bounds for the shrinking prefix

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.currents.DenseTests
-import geometry.integral_fillings.charts.DensityPush
+import Geometry.IntegralFillings.Currents.DenseTests
+import Geometry.IntegralFillings.Charts.DensityPush
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeGridSupport
+import NumberTheory.Ostmann.Construction.PrimeGridSupport
 
 namespace OAI
 

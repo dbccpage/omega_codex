@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.PlaneLaplacian
+import Geometry.Perimeter.Regularity.PlaneLaplacian
 
 namespace OAI
 

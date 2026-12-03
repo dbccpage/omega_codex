@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.LocalFrameOperator
-import geometry.taming_compatibility.elliptic.LocalGarding
+import Geometry.TamingCompatibility.Charts.LocalFrameOperator
+import Geometry.TamingCompatibility.Elliptic.LocalGarding
 
 namespace OAI
 

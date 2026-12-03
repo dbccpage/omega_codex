@@ -1,6 +1,6 @@
-import geometry.rcd.heat.ScaledHeatCountableRegions
-import geometry.rcd.heat.HeatCylinderGluing
-import geometry.rcd.heat.HeatExhaustionScales
+import Geometry.RCD.Heat.ScaledHeatCountableRegions
+import Geometry.RCD.Heat.HeatCylinderGluing
+import Geometry.RCD.Heat.HeatExhaustionScales
 
 namespace OAI
 

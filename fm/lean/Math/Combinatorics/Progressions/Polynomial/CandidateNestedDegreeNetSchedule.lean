@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedFiniteForwardLaterWorkBudget
-import combinatorics.progressions.estimates.AllocatedExternalCandidateCoveredFamilySuccessor
+import Combinatorics.Progressions.Dynamics.PreparedFiniteForwardLaterWorkBudget
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateCoveredFamilySuccessor
 
 namespace OAI
 

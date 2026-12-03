@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousAngularUpper
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAngularUpper
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
 
 namespace OAI
 

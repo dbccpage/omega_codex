@@ -1,6 +1,6 @@
-import three_flat.diagonal.LaneBucketAddresses
-import three_flat.diagonal.LaneCursorPorts
-import three_flat.diagonal.TraceCircuitArray
+import ThreeFlat.Diagonal.LaneBucketAddresses
+import ThreeFlat.Diagonal.LaneCursorPorts
+import ThreeFlat.Diagonal.TraceCircuitArray
 
 namespace OAI
 /-! # Equality rows at a lane cursor relay vertex -/

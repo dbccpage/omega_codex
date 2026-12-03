@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceSourceTransportMatchedLaws
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagPrunedBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceSourceTransportMatchedLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagPrunedBudget
 
 namespace OAI
 

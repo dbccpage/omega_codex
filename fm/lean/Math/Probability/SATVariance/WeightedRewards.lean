@@ -1,4 +1,4 @@
-import probability.sat_variance.HiddenTests
+import Probability.SATVariance.HiddenTests
 
 namespace OAI
 

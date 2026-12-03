@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CocyclePathLifting
+import Topology.CoarseAssembly.CocyclePathLifting
 import Mathlib.Topology.Instances.AddCircle.Real
 
 namespace OAI

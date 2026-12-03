@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexSecondPageCycles
-import group_theory.polycyclic_recognition.finiteness.BicomplexHorizontalBoundary
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexSecondPageCycles
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexHorizontalBoundary
 
 namespace OAI
 

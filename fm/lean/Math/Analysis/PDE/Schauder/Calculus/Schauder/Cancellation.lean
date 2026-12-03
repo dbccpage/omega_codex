@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Annulus
+import Analysis.PDE.Schauder.Calculus.Schauder.Annulus
 
 /-! Exact cancellation of the actual Newtonian Hessian on concentric annuli. -/
 

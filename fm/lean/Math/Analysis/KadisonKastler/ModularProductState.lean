@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.SimpleProductStateExtension
-import analysis.kadison_kastler.ConjugateAlgebraSimplicity
-import analysis.kadison_kastler.ModularSpectralConstruction
-import analysis.kadison_kastler.TypeIIISmallNormalizer
-import analysis.kadison_kastler.TypeIIIProjectionComparison
-import analysis.kadison_kastler.VonNeumannSpectralCut
+import Analysis.KadisonKastler.SimpleProductStateExtension
+import Analysis.KadisonKastler.ConjugateAlgebraSimplicity
+import Analysis.KadisonKastler.ModularSpectralConstruction
+import Analysis.KadisonKastler.TypeIIISmallNormalizer
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.VonNeumannSpectralCut
 
 namespace OAI
 

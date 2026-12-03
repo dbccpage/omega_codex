@@ -1,6 +1,6 @@
-import topology.coarse_assembly.FilledEdges
-import topology.coarse_assembly.CocyclePathLifting
-import topology.coarse_assembly.LoopCircle
+import Topology.CoarseAssembly.FilledEdges
+import Topology.CoarseAssembly.CocyclePathLifting
+import Topology.CoarseAssembly.LoopCircle
 
 namespace OAI
 

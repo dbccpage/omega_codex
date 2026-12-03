@@ -1,5 +1,5 @@
-import information_theory.photon_number.BeamTrace
-import information_theory.photon_number.ThermalMetric
+import InformationTheory.PhotonNumber.BeamTrace
+import InformationTheory.PhotonNumber.ThermalMetric
 
 namespace OAI
 

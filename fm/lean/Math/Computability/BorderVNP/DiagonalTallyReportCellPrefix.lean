@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportBundleLoop
+import Computability.BorderVNP.DiagonalTallyReportBundleLoop
 
 /-! # Preparing all actual descriptors before sampling the owned cell's reports -/
 

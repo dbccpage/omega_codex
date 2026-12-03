@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.flux.FiniteEndPhysicalTensor
-import analysis.conductivity.sources.FacePasting
-import analysis.conductivity.variational.SymmetricQuadraticBound
+import Analysis.Conductivity.Flux.FiniteEndPhysicalTensor
+import Analysis.Conductivity.Sources.FacePasting
+import Analysis.Conductivity.Variational.SymmetricQuadraticBound
 
 namespace OAI
 

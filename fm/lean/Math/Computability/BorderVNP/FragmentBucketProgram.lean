@@ -1,8 +1,8 @@
-import computability.border_vnp.FragmentBucketPrefix
-import computability.border_vnp.FragmentBucketScatter
-import computability.border_vnp.FragmentBucketHeader
-import computability.border_vnp.RoutingISADeterministic
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.FragmentBucketPrefix
+import Computability.BorderVNP.FragmentBucketScatter
+import Computability.BorderVNP.FragmentBucketHeader
+import Computability.BorderVNP.RoutingISADeterministic
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # The actual linear-time stable bucket program on the sparse input fragment stream -/
 

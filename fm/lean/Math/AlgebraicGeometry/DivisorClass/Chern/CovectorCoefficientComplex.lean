@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CovectorPairCoefficient
-import analysis.hodge_theory.decomposition.ComplexOperatorLift
+import AlgebraicGeometry.DivisorClass.Chern.CovectorPairCoefficient
+import Analysis.HodgeTheory.Decomposition.ComplexOperatorLift
 
 /-! # Covector Coefficient Complex -/
 

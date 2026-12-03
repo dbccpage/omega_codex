@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPriorHostPad
-import hierarchy.DescentPriorNodePresenceShape
-import hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentResetPriorHostPad
+import Hierarchy.DescentPriorNodePresenceShape
+import Hierarchy.DescentScheduledResetChart
 
 namespace OAI
 /-! # A reset started from the actual height of the preceding two archives -/

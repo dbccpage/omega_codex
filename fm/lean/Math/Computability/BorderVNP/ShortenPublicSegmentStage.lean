@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicSegmentPhysical
+import Computability.BorderVNP.ShortenPublicSegmentPhysical
 
 /-!
 # Depth-uniform reconstruction of the geometric histogram input

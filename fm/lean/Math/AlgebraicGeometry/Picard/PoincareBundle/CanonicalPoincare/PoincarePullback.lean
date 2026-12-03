@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Map
-import algebraic_geometry.picard.poincare_bundle.product.PicardPullback
-import algebraic_geometry.picard.poincare_bundle.product.FamilyMap
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Map
+import AlgebraicGeometry.Picard.PoincareBundle.Product.PicardPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Product.FamilyMap
 
 /-! # Poincare Pullback -/
 

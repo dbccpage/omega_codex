@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorWinding
-import algebraic_geometry.hodge_conjecture.degree_two.EquationThomResidue
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorWinding
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.EquationThomResidue
 
 /-! # Divisor Thom To -/
 

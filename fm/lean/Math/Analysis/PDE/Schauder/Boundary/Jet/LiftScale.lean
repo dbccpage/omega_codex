@@ -1,4 +1,4 @@
-import analysis.pde.schauder.boundary.jet.LiftThird
+import Analysis.PDE.Schauder.Boundary.Jet.LiftThird
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 noncomputable section

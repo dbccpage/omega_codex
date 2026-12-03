@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianSingularFluctuation
+import Probability.InvariantIsing.Gaussian.GaussianSingularFluctuation
 
 namespace OAI
 

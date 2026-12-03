@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.AffinePhysicalArclength
+import Analysis.CircleDomains.Modulus.AffinePhysicalArclength
 
 namespace OAI
 

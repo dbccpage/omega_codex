@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledXor
-import computability.near_square_root.Asymptotic
+import Computability.NearSquareRoot.CRTControlledXor
+import Computability.NearSquareRoot.Asymptotic
 
 /-! # Charging control-table work to aligned payloads
 

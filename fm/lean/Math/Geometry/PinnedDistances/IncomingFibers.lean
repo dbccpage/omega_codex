@@ -1,4 +1,4 @@
-import geometry.pinned_distances.UniformCore
+import Geometry.PinnedDistances.UniformCore
 
 namespace OAI
 

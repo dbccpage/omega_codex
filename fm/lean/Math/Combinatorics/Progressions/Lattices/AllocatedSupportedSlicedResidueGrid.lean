@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.AllocatedSupportedSlicedResidueJet
-import combinatorics.progressions.probability.ContainedProgressionJetSourceLaw
-import combinatorics.progressions.sampling.DenseSliceGridScale
+import Combinatorics.Progressions.Lattices.AllocatedSupportedSlicedResidueJet
+import Combinatorics.Progressions.Probability.ContainedProgressionJetSourceLaw
+import Combinatorics.Progressions.Sampling.DenseSliceGridScale
 
 namespace OAI
 

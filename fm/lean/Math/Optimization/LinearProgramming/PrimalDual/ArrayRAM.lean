@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.ScanRAM
-import optimization.linear_programming.primal_dual.OutputSetup
+import Optimization.LinearProgramming.PrimalDual.ScanRAM
+import Optimization.LinearProgramming.PrimalDual.OutputSetup
 
 namespace OAI
 namespace Optimization

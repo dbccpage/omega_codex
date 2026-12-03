@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.LaplaceRemainder
+import NumberTheory.JointDickman.Analysis.LaplaceRemainder
 
 namespace OAI
 

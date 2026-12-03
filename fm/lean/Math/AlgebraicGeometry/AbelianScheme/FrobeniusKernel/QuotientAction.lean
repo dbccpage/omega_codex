@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.Epi
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientActionBase
+import AlgebraicGeometry.Picard.PoincareBundle.Epi
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientActionBase
 
 /-! # Quotient Action -/
 

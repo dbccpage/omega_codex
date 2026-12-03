@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.AestronglyMeasurableInitialMax
-import probability.sk_value.equations.BrownianIncrementIndepPast
+import Probability.SKValue.Equations.AestronglyMeasurableInitialMax
+import Probability.SKValue.Equations.BrownianIncrementIndepPast
 
 namespace OAI
 

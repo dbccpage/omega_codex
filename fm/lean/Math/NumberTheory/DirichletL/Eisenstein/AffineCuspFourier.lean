@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reciprocity.RamifiedCuspPhases
+import NumberTheory.DirichletL.Reciprocity.RamifiedCuspPhases
 
 namespace OAI
 

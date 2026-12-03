@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExpandedRangeReplay
-import number_theory.ostmann.construction.WordUnitCoefficient
+import NumberTheory.Ostmann.Construction.ExpandedRangeReplay
+import NumberTheory.Ostmann.Construction.WordUnitCoefficient
 
 namespace OAI
 

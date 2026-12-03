@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.TerminalStream
+import Combinatorics.RamseyFive.Iteration.TerminalStream
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.TensorEvaluationFunctor
+import Algebra.Finitistic.Localization.TensorEvaluationFunctor
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
 

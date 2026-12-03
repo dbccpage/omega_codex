@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SingularSphereCycle
+import GroupTheory.FiniteType.SingularSphereCycle
 
 namespace OAI
 

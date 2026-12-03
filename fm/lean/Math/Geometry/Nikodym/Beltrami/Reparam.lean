@@ -1,4 +1,4 @@
-import geometry.nikodym.beltrami.Geodesic
+import Geometry.Nikodym.Beltrami.Geodesic
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 
 noncomputable section

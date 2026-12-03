@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingErrorParameter
-import number_theory.joint_dickman.counting.SlowPeriodicMean
-import number_theory.joint_dickman.amplification.CandidateArithmeticPeriod
+import NumberTheory.JointDickman.Counting.CountingErrorParameter
+import NumberTheory.JointDickman.Counting.SlowPeriodicMean
+import NumberTheory.JointDickman.Amplification.CandidateArithmeticPeriod
 
 namespace OAI
 

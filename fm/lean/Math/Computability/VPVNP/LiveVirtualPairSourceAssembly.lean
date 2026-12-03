@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveCompressedPairTerminalAssembly
-import computability.vpvnp.LiveCompressedPairHeaderMemory
-import computability.vpvnp.LiveCompressedPairStageFrames
-import computability.vpvnp.LiveVirtualPairOccurrence
+import Computability.VPVNP.LiveCompressedPairTerminalAssembly
+import Computability.VPVNP.LiveCompressedPairHeaderMemory
+import Computability.VPVNP.LiveCompressedPairStageFrames
+import Computability.VPVNP.LiveVirtualPairOccurrence
 
 /-!
 # The source-run certificate of a concrete compressed pair

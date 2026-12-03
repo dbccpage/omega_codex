@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientFiberPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.PolynomialSubfunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.PolynomialSubfunctor
 
 /-! # Ambient Polynomial Functor -/
 

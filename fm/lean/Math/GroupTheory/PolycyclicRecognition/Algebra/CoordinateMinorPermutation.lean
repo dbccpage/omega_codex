@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ParameterSplit
-import group_theory.polycyclic_recognition.algebra.PolynomialFamilies
-import group_theory.polycyclic_recognition.geometry.PolynomialMinorDifferential
+import GroupTheory.PolycyclicRecognition.Algebra.ParameterSplit
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialFamilies
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialMinorDifferential
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

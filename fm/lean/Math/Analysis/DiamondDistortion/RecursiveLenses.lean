@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Backward
+import Analysis.DiamondDistortion.Backward
 
 namespace OAI
 

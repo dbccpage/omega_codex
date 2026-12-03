@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.TsupportBlowdownSubsetBall
+import Geometry.Perimeter.Regularity.TsupportBlowdownSubsetBall
 
 namespace OAI
 

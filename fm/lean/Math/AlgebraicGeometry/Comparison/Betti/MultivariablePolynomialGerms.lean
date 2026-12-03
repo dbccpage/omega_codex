@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.GermMaps
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.GermMaps
 import Mathlib.Algebra.MvPolynomial.Eval
 
 /-! # Multivariable Polynomial Germs -/

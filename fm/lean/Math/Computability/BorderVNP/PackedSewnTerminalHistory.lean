@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnRecordImage
-import computability.border_vnp.PackedFrozenFormats
+import Computability.BorderVNP.PackedSewnRecordImage
+import Computability.BorderVNP.PackedFrozenFormats
 
 /-! # Sewing the final site tapes on the shared routed and saved history inputs
 

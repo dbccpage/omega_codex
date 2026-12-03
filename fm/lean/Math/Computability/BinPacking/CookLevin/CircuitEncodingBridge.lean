@@ -1,7 +1,7 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Tactic.DeriveFintype
-import computability.bin_packing.computation.MachineHorner
-import computability.bin_packing.cook_levin.ConfigIndex
+import Computability.BinPacking.Computation.MachineHorner
+import Computability.BinPacking.CookLevin.ConfigIndex
 
 namespace OAI
 

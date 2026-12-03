@@ -1,4 +1,4 @@
-import geometry.pinned_distances.RandomGrids
+import Geometry.PinnedDistances.RandomGrids
 
 namespace OAI
 

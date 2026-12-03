@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothCrosscapConnectingArc
+import Geometry.SurfaceImmersion.Whitney.SmoothCrosscapConnectingArc
 
 namespace OAI
 

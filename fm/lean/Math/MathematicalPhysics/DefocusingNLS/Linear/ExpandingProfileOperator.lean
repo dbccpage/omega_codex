@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileUniformBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileUniformBound
 
 namespace OAI
 

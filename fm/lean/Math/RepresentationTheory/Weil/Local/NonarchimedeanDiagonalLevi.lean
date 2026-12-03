@@ -1,5 +1,5 @@
-import representation_theory.weil.local.NonarchimedeanDiagonalLift
-import representation_theory.weil.local.GaussianSquareClasses
+import RepresentationTheory.Weil.Local.NonarchimedeanDiagonalLift
+import RepresentationTheory.Weil.Local.GaussianSquareClasses
 
 /-! # Nonarchimedean Diagonal Levi -/
 

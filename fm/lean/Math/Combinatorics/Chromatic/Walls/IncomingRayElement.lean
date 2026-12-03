@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.ChartRefinement
-import combinatorics.chromatic.walls.RayIncomingIdentification
-import combinatorics.chromatic.graded_algebra.GradedFormalLog
+import Combinatorics.Chromatic.Walls.ChartRefinement
+import Combinatorics.Chromatic.Walls.RayIncomingIdentification
+import Combinatorics.Chromatic.GradedAlgebra.GradedFormalLog
 
 namespace OAI
 

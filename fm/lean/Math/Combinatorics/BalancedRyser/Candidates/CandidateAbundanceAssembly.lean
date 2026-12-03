@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.candidates.CandidateAbundance
-import combinatorics.balanced_ryser.candidates.CandidateConstituentTail
-import combinatorics.balanced_ryser.candidates.CandidateOppositeTransport
-import combinatorics.balanced_ryser.candidates.CandidatePairMoments
-import combinatorics.balanced_ryser.candidates.CandidateValidityAssembly
+import Combinatorics.BalancedRyser.Candidates.CandidateAbundance
+import Combinatorics.BalancedRyser.Candidates.CandidateConstituentTail
+import Combinatorics.BalancedRyser.Candidates.CandidateOppositeTransport
+import Combinatorics.BalancedRyser.Candidates.CandidatePairMoments
+import Combinatorics.BalancedRyser.Candidates.CandidateValidityAssembly
 
 namespace OAI
 

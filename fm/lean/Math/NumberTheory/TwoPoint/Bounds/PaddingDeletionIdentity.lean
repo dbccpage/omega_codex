@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingCutCost
+import NumberTheory.TwoPoint.Bounds.PaddingCutCost
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedProposalExecution
-import hierarchy.DescentWideSeedHeader
-import hierarchy.DescentExteriorAppendedWords
+import Hierarchy.DescentSeedProposalExecution
+import Hierarchy.DescentWideSeedHeader
+import Hierarchy.DescentExteriorAppendedWords
 
 namespace OAI
 /-! # The original source population in the complete initialized tape -/

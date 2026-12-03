@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
-import number_theory.pi_exponent.local_algebra.GenericCombination
-import number_theory.pi_exponent.local_algebra.RegularDegreePositivity
+import NumberTheory.PiExponent.LocalAlgebra.GenericCombination
+import NumberTheory.PiExponent.LocalAlgebra.RegularDegreePositivity
 
 namespace OAI
 

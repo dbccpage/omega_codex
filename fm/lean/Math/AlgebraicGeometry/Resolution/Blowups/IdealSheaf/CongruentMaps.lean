@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
-import algebraic_geometry.resolution.blowups.global.OrderLocusPreservation
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderLocusPreservation
 
 /-! # Congruent Maps -/
 

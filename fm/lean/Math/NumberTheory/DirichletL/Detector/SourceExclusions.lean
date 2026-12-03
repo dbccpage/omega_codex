@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighLFactorization
+import NumberTheory.DirichletL.Detector.HighLFactorization
 
 namespace OAI
 

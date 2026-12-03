@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSchwartzSlice
-import analysis.lipschitz_hilbert.trees.SourceVectorReproduction
+import Analysis.LipschitzHilbert.Fourier.PlanarSchwartzSlice
+import Analysis.LipschitzHilbert.Trees.SourceVectorReproduction
 
 namespace OAI
 

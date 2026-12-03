@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckPackBanks
+import Computability.BorderVNP.CoverDeckPackBanks
 
 /-! # One circuit selects the finite pack motion and its deck translation -/
 

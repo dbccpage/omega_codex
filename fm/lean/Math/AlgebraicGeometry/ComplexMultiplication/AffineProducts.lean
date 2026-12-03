@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.IntegralTensorProduct
+import AlgebraicGeometry.ComplexMultiplication.IntegralTensorProduct
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.AlgebraicGeometry.Properties
 

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.sheet_flows.Uniqueness
-import mathematical_physics.sheet_flows.EffectiveForcing
+import MathematicalPhysics.SheetFlows.Uniqueness
+import MathematicalPhysics.SheetFlows.EffectiveForcing
 
 namespace OAI
 

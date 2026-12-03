@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.GoodWordWeightedSum
+import NumberTheory.TwoPoint.Walks.GoodWordWeightedSum
 
 namespace OAI
 

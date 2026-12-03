@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ClassSupport
-import measure_theory.falconer.fourier.ProductFilterIntegral
+import MeasureTheory.Falconer.Measures.ClassSupport
+import MeasureTheory.Falconer.Fourier.ProductFilterIntegral
 
 namespace OAI
 

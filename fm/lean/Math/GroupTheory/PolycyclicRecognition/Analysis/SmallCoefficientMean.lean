@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.SmallCoefficientRing
-import group_theory.thompson.InvariantMean
+import GroupTheory.PolycyclicRecognition.Finiteness.SmallCoefficientRing
+import GroupTheory.Thompson.InvariantMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.SelectionDeficit
+import Probability.SKGap.Localization.SelectionDeficit
 
 namespace OAI
 

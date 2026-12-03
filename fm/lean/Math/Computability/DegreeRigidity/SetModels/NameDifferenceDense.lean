@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.UniformNameDescent
+import Computability.DegreeRigidity.Constructibility.UniformNameDescent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.RectangularCoordinates
-import algebraic_geometry.picard.poincare_bundle.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.RectangularCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.PullHom
 
 /-! # Rectangular Transport -/
 

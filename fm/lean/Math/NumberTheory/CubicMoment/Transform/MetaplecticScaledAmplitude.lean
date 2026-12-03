@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticBlockAmplitude
+import NumberTheory.CubicMoment.Transform.MetaplecticBlockAmplitude
 
 namespace OAI
 

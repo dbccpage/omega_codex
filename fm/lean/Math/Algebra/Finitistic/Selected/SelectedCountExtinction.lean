@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedCountCohomology
-import algebra.finitistic.iteration.IntegerIterateExtinction
+import Algebra.Finitistic.Selected.SelectedCountCohomology
+import Algebra.Finitistic.Iteration.IntegerIterateExtinction
 
 namespace OAI
 noncomputable section

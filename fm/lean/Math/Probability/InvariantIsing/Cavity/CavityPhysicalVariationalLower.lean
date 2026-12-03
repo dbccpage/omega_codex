@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityOriginalEntropyLimit
-import probability.invariant_ising.cavity.CavityPhysicalTrialLower
-import probability.invariant_ising.cavity.CavityVariationalTrialLower
+import Probability.InvariantIsing.Cavity.CavityOriginalEntropyLimit
+import Probability.InvariantIsing.Cavity.CavityPhysicalTrialLower
+import Probability.InvariantIsing.Cavity.CavityVariationalTrialLower
 
 namespace OAI
 

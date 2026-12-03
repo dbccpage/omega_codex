@@ -1,8 +1,8 @@
-import hierarchy.PathForces
-import hierarchy.ConnectedBlockLoad
-import hierarchy.FixedCutFamilyForcing
-import hierarchy.FormulaBlockFactors
-import hierarchy.FormulaPartitionRank
+import Hierarchy.PathForces
+import Hierarchy.ConnectedBlockLoad
+import Hierarchy.FixedCutFamilyForcing
+import Hierarchy.FormulaBlockFactors
+import Hierarchy.FormulaPartitionRank
 
 namespace OAI
 /-! # Forcing a lower bound from partitioned sums of a connected graph's wires -/

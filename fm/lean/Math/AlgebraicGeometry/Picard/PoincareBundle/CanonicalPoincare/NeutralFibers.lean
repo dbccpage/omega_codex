@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.UnitFrame
-import algebraic_geometry.picard.poincare_bundle.neutral.FiberFrames
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.UnitFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.FiberFrames
 
 /-! # Neutral Fibers -/
 

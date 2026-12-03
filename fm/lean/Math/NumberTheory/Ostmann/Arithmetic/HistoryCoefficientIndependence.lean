@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryNumeratorForms
+import NumberTheory.Ostmann.Arithmetic.HistoryNumeratorForms
 
 namespace OAI
 

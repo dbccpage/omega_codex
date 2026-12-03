@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBaseCutoffFactor
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Cavity.CavityBaseCutoffFactor
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
 
 namespace OAI
 

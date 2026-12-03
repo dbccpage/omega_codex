@@ -1,6 +1,6 @@
-import hierarchy.GraphWireCoefficients
-import hierarchy.GraphWireClass
-import hierarchy.ABPFirstCutBorder
+import Hierarchy.GraphWireCoefficients
+import Hierarchy.GraphWireClass
+import Hierarchy.ABPFirstCutBorder
 
 namespace OAI
 /-! # First-cut rank decompositions of graph equality wires -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ConnectingExt
-import algebraic_geometry.divisor_class.chern.sheaf.ResolutionClasses
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingExt
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.ResolutionClasses
 
 /-! # Boundary Resolution -/
 

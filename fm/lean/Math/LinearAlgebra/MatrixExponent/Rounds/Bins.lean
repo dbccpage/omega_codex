@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Nat.Log
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.diagram.Pad
-import linear_algebra.matrix_exponent.spectral.Path
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Diagram.Pad
+import LinearAlgebra.MatrixExponent.Spectral.Path
 
 /-!
 # Transposing a stack of parallel ports

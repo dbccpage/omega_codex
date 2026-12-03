@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramCommonLinear
-import number_theory.dirichlet_l.moments.Canonical
+import NumberTheory.DirichletL.Detector.GramCommonLinear
+import NumberTheory.DirichletL.Moments.Canonical
 
 namespace OAI
 

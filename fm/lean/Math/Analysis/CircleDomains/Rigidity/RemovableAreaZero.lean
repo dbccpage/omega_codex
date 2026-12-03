@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.RemovableNormalizedExtension
-import analysis.circle_domains.rigidity.ConductivityExterior
-import analysis.circle_domains.topology.HolomorphicHomeomorph
+import Analysis.CircleDomains.Rigidity.RemovableNormalizedExtension
+import Analysis.CircleDomains.Rigidity.ConductivityExterior
+import Analysis.CircleDomains.Topology.HolomorphicHomeomorph
 
 namespace OAI
 

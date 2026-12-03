@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitBravermanApproximation
-import number_theory.two_point.circuits.CircuitFourierDegree
+import NumberTheory.TwoPoint.Circuits.CircuitBravermanApproximation
+import NumberTheory.TwoPoint.Circuits.CircuitFourierDegree
 
 namespace OAI
 

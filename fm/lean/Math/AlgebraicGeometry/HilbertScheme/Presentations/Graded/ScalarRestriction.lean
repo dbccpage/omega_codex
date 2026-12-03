@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.IntegerPolynomialGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerPolynomialGrading
 import Mathlib.Algebra.DirectSum.Decomposition
 import Mathlib.RingTheory.MvPolynomial.Basic
 

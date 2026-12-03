@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.EtaleSubgroup
-import algebraic_geometry.abelian_scheme.torsion_quotient.UniversalIncidenceTo
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EtaleSubgroup
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.UniversalIncidenceTo
 
 /-! # Subgroup Marking Is -/
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireFeedAgreement
+import Hierarchy.TaggedWireFeedAgreement
 
 namespace OAI
 /-! # Original dated cap gate on any specified funded continuation -/

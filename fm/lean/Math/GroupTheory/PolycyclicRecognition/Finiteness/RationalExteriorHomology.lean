@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.RationalRepresentationFiniteness
-import group_theory.polycyclic_recognition.finiteness.ExteriorSquareHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalRepresentationFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.ExteriorSquareHomologyNaturality
 
 namespace OAI
 

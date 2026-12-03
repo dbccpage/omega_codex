@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedAnnealing
-import combinatorics.contingency_tables.counting.CompanionMinMass
-import combinatorics.contingency_tables.counting.CompanionInitialDraw
+import Combinatorics.ContingencyTables.Rooted.RootedAnnealing
+import Combinatorics.ContingencyTables.Counting.CompanionMinMass
+import Combinatorics.ContingencyTables.Counting.CompanionInitialDraw
 
 namespace OAI
 

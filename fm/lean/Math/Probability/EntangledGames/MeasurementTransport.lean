@@ -1,4 +1,4 @@
-import probability.entangled_games.Purification
+import Probability.EntangledGames.Purification
 
 namespace OAI
 

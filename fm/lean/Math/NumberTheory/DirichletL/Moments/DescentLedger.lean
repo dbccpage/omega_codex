@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondLedger
+import NumberTheory.DirichletL.Moments.SecondLedger
 
 namespace OAI
 

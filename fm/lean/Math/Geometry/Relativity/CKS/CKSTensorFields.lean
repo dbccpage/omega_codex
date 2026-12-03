@@ -1,5 +1,5 @@
-import geometry.relativity.cks.MixedCoefficientRealization
-import geometry.relativity.cks.CKSTensorJet
+import Geometry.Relativity.CKS.MixedCoefficientRealization
+import Geometry.Relativity.CKS.CKSTensorJet
 
 namespace OAI
 

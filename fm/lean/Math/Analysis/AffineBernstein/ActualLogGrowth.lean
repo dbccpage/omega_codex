@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualLogMeasure
-import analysis.affine_bernstein.ActualLogMeasureFurther
+import Analysis.AffineBernstein.ActualLogMeasure
+import Analysis.AffineBernstein.ActualLogMeasureFurther
 
 namespace OAI
 

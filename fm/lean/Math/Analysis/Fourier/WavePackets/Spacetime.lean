@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Young
+import Analysis.Fourier.WavePackets.Young
 
 namespace OAI.Analysis.Fourier.WavePackets
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.OddListExtraction
-import computability.perfect_completeness.foundations.SourceOddListsLemmas
-import computability.perfect_completeness.repetition.RepetitionRateLemmas
+import Computability.PerfectCompleteness.Foundations.OddListExtraction
+import Computability.PerfectCompleteness.Foundations.SourceOddListsLemmas
+import Computability.PerfectCompleteness.Repetition.RepetitionRateLemmas
 
 namespace OAI
 

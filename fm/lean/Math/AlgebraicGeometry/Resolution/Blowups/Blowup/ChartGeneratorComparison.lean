@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ChartLift
+import AlgebraicGeometry.Resolution.Blowups.ChartLift
 
 /-! # Chart Generator Comparison -/
 

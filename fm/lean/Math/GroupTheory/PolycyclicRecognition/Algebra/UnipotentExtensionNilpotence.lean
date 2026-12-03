@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.JointFixedResidualNilpotent
+import GroupTheory.PolycyclicRecognition.Lattices.JointFixedResidualNilpotent
 
 namespace OAI
 

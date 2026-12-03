@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.square_zero.TensorDescent
+import RepresentationTheory.Theta.Geometric.SquareZero.TensorDescent
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Zero Unit Naturality -/

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.CommutatorApproximation
-import number_theory.quaternion.arithmetic.LocalAlgebraUnitsDensity
+import NumberTheory.Quaternion.Arithmetic.CommutatorApproximation
+import NumberTheory.Quaternion.Arithmetic.LocalAlgebraUnitsDensity
 
 /-! # Character Kernel Approximation -/
 

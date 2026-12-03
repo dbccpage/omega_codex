@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBQuestCore
-import computability.near_square_root.InterchangeBQuestClock
-import computability.near_square_root.InterchangeTailBatch
+import Computability.NearSquareRoot.InterchangeBQuestCore
+import Computability.NearSquareRoot.InterchangeBQuestClock
+import Computability.NearSquareRoot.InterchangeTailBatch
 import Mathlib.Algebra.BigOperators.Ring.List
 
 /-!

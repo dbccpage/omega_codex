@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.PiRestrictionEquiv
+import AlgebraicGeometry.HilbertScheme.Presentations.PiRestrictionEquiv
 
 /-! # Pi Restriction Lift -/
 

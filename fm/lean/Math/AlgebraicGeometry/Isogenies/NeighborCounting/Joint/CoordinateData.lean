@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.joint.RationalMembership
-import algebraic_geometry.isogenies.neighbor_counting.CoordinateMapValues
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.RationalMembership
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinateMapValues
 
 /-! # Coordinate Data -/
 

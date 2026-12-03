@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.PositiveDistanceBins
+import MeasureTheory.Falconer.Geometry.PositiveDistanceBins
 
 namespace OAI
 

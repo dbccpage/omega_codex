@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ScaledTwistHilbertPolynomial
-import algebraic_geometry.pel_moduli.integral_model.projective.FamilyPolynomialBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.ScaledTwistHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.FamilyPolynomialBounds
 
 /-! # Scaled Polynomial Bounds -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarMonotone
+import Probability.SKRatio.Variational.ScalarMonotone
 
 namespace OAI
 

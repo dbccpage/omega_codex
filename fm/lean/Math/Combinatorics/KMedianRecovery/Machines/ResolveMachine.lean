@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.LengthCandidates
-import combinatorics.k_median_recovery.recovery.PlanResult
-import combinatorics.k_median_recovery.recovery.CrossEdge
+import Combinatorics.KMedianRecovery.Recovery.LengthCandidates
+import Combinatorics.KMedianRecovery.Recovery.PlanResult
+import Combinatorics.KMedianRecovery.Recovery.CrossEdge
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLocalCRTProgram
-import algorithms.subexponential_sat.SubexpLocalReadiness
-import algorithms.subexponential_sat.SubexpLocalValueCorrectness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLocalCRTProgram
+import Algorithms.SubexponentialSAT.SubexpLocalReadiness
+import Algorithms.SubexponentialSAT.SubexpLocalValueCorrectness
 
 namespace OAI.Algorithms
 

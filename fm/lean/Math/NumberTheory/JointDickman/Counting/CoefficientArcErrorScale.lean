@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GeometricBoxErrors
+import NumberTheory.JointDickman.Amplification.GeometricBoxErrors
 
 namespace OAI
 

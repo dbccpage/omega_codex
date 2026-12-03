@@ -1,5 +1,5 @@
-import topology.coarse_assembly.MultiplierBoundaryHomotopy
-import topology.coarse_assembly.InvolutionUnitaryPath
+import Topology.CoarseAssembly.MultiplierBoundaryHomotopy
+import Topology.CoarseAssembly.InvolutionUnitaryPath
 
 namespace OAI
 

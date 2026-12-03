@@ -1,4 +1,4 @@
-import analysis.triangular.schwartz.Gaussian
+import Analysis.Triangular.Schwartz.Gaussian
 
 namespace OAI
 

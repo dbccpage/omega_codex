@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.Model
-import analysis.coulomb_radii.packets.CoulombKernel
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Model
+import Analysis.CoulombRadii.Packets.CoulombKernel
 
 namespace OAI
 

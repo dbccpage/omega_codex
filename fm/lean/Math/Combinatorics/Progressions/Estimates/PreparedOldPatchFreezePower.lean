@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedCanonicalFreezeBudget
-import combinatorics.progressions.dynamics.PreparedEarlyStructuralPowerBudget
+import Combinatorics.Progressions.Dynamics.PreparedCanonicalFreezeBudget
+import Combinatorics.Progressions.Dynamics.PreparedEarlyStructuralPowerBudget
 
 namespace OAI
 

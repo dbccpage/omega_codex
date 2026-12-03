@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.cubic.Similarity
+import Geometry.CylinderCovering.Cubic.Similarity
 
 namespace OAI
 

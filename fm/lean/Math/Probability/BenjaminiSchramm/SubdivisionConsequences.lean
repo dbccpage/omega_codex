@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.Consequences
-import probability.benjamini_schramm.SubdivisionGeometry
-import probability.benjamini_schramm.EventMeasurability
+import Probability.BenjaminiSchramm.Consequences
+import Probability.BenjaminiSchramm.SubdivisionGeometry
+import Probability.BenjaminiSchramm.EventMeasurability
 
 namespace OAI
 

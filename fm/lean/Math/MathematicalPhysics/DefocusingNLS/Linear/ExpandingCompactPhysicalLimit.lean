@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactWeightLimit
-import mathematical_physics.defocusing_nls.linear.TorusPhysicalL2
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactWeightLimit
+import MathematicalPhysics.DefocusingNLS.Linear.TorusPhysicalL2
 
 namespace OAI
 

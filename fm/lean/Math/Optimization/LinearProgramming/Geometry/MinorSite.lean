@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Register contract at the instant the geometric tester issues a minor request. -/
 namespace OAI

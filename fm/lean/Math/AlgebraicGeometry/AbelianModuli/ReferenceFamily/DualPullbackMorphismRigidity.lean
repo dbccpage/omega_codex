@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.Product
-import algebraic_geometry.abelian_moduli.reference_family.dual.PullbackMorphismReduction
-import algebraic_geometry.abelian_moduli.reference_family.ProperProductInfinitesimalRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.Product
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PullbackMorphismReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProperProductInfinitesimalRigidity
 
 /-! # Dual Pullback Morphism Rigidity -/
 

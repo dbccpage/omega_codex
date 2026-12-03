@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.TablePolynomials
+import Combinatorics.MatchingPSD.TablePolynomials
 
 namespace OAI
 

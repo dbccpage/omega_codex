@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.WeightedScalarTests
+import Analysis.CircleDomains.Modulus.WeightedScalarTests
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 namespace OAI

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.operators.TracialLogNormSquare
-import analysis.irrational_rotation.spectral.QuasinilpotentTraceDerivative
-import analysis.irrational_rotation.spectral.QuasinilpotentDeterminantReduction
-import analysis.irrational_rotation.spectral.BrownDiracReduction
+import Analysis.IrrationalRotation.Operators.TracialLogNormSquare
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentTraceDerivative
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentDeterminantReduction
+import Analysis.IrrationalRotation.Spectral.BrownDiracReduction
 
 namespace OAI
 

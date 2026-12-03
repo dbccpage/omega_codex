@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DeterministicSubsetResidues
-import number_theory.egyptian_fractions.GeometricRawDensity
+import NumberTheory.EgyptianFractions.DeterministicSubsetResidues
+import NumberTheory.EgyptianFractions.GeometricRawDensity
 
 namespace OAI
 noncomputable section

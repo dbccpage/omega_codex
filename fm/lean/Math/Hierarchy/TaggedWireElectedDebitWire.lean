@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireElectedSource
-import hierarchy.TaggedWireStripDebitWire
+import Hierarchy.TaggedWireElectedSource
+import Hierarchy.TaggedWireStripDebitWire
 
 namespace OAI
 /-! # The physical chord of each original native row port, including unused padded lanes -/

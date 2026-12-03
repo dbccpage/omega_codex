@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetIOPipelineROM
-import computability.near_square_root.CommonAlphabetPublicAligned
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineROM
+import Computability.NearSquareRoot.CommonAlphabetPublicAligned
 
 /-! # Compiling a variable-alphabet source with literal binary I/O
 

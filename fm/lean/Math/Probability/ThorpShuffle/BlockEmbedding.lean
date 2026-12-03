@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.FourierPerturbation
+import Probability.ThorpShuffle.FourierPerturbation
 
 namespace OAI
 

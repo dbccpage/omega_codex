@@ -1,6 +1,6 @@
-import analysis.laughlin.exterior.FourConjugation
-import analysis.laughlin.four_body.GroupIntertwining
-import analysis.laughlin.pair.FockHaar
+import Analysis.Laughlin.Exterior.FourConjugation
+import Analysis.Laughlin.FourBody.GroupIntertwining
+import Analysis.Laughlin.Pair.FockHaar
 
 namespace OAI
 

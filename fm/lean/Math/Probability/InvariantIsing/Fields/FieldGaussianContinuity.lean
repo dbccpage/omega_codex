@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSpinTransition
-import probability.ising_perceptron.FiniteGaussianVariation
+import Probability.InvariantIsing.Fields.FieldSpinTransition
+import Probability.IsingPerceptron.FiniteGaussianVariation
 
 namespace OAI
 

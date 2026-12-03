@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.RegularizedDissipationBound
-import mathematical_physics.boltzmann.compactness.EntropyDissipationCoordinates
-import mathematical_physics.boltzmann.compactness.PhysicalEntropyProduction
+import MathematicalPhysics.Boltzmann.Approximation.RegularizedDissipationBound
+import MathematicalPhysics.Boltzmann.Compactness.EntropyDissipationCoordinates
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEntropyProduction
 
 namespace OAI
 

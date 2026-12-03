@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateProfile
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarComparison
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateProfile
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarComparison
 
 namespace OAI
 

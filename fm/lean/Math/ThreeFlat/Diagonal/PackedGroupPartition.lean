@@ -1,4 +1,4 @@
-import three_flat.diagonal.PackedBucketTransfer
+import ThreeFlat.Diagonal.PackedBucketTransfer
 
 namespace OAI
 /-! # Reindexing the complete external bit array by its physical owner -/

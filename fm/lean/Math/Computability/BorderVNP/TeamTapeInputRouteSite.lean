@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeInputRouteGeometry
-import computability.border_vnp.TeamTapeSortingLayout
+import Computability.BorderVNP.TeamTapeInputRouteGeometry
+import Computability.BorderVNP.TeamTapeSortingLayout
 
 /-! # A fully populated physical team sorting bank from the two retained bit streams
 

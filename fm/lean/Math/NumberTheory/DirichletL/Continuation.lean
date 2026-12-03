@@ -3,7 +3,7 @@ import Mathlib.Analysis.Complex.HalfPlane
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Analytic.Uniqueness
-import number_theory.dirichlet_l.Supremum
+import NumberTheory.DirichletL.Supremum
 
 namespace OAI
 

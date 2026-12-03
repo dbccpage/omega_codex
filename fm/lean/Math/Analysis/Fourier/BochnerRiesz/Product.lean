@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.ShortTime
-import analysis.fourier.bochner_riesz.TimeDilation
+import Analysis.Fourier.BochnerRiesz.ShortTime
+import Analysis.Fourier.BochnerRiesz.TimeDilation
 
 open OAI.Analysis.Fourier.Wave
 

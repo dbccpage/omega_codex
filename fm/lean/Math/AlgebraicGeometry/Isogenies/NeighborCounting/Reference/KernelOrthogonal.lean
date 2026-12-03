@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PolarizedKernelOrthogonal
-import algebraic_geometry.isogenies.neighbor_counting.canonical.PairingValues
+import AlgebraicGeometry.Isogenies.NeighborCounting.PolarizedKernelOrthogonal
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.PairingValues
 
 /-! # Kernel Orthogonal -/
 

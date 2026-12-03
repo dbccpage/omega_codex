@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.InvariantFormsTranslation
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerNaturality
-import algebraic_geometry.abelian_variety.InvariantClosed
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicProductMaps
+import RepresentationTheory.Theta.Geometric.InvariantFormsTranslation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerNaturality
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicProductMaps
 
 /-! # Invariant Forms Smooth -/
 

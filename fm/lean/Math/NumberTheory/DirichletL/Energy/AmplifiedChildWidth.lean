@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.AmplifiedChildWidth
-import number_theory.dirichlet_l.moments.FirstAmplifiedActiveCapacitySource
-import number_theory.dirichlet_l.energy.AmplifiedRayDictionary
-import number_theory.dirichlet_l.moments.FirstAmplifiedCapacityCommon
+import NumberTheory.DirichletL.Moments.AmplifiedChildWidth
+import NumberTheory.DirichletL.Moments.FirstAmplifiedActiveCapacitySource
+import NumberTheory.DirichletL.Energy.AmplifiedRayDictionary
+import NumberTheory.DirichletL.Moments.FirstAmplifiedCapacityCommon
 
 namespace OAI
 

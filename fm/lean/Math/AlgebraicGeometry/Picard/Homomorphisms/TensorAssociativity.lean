@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Trilinear
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.Picard.Homomorphisms.Trilinear
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Tensor Associativity -/
 

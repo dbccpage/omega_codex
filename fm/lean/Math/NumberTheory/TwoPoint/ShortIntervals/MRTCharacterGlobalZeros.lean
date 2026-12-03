@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTQuadraticLowZeros
-import number_theory.two_point.short_intervals.MRTCharacterNonrealZeros
+import NumberTheory.TwoPoint.ShortIntervals.MRTQuadraticLowZeros
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterNonrealZeros
 
 namespace OAI
 

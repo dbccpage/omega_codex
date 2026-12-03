@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.pulled.KernelFrameIsotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricMultiplicationUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.KernelFrameIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricMultiplicationUnits
 
 /-! # Multiplication Units -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.PowerSeriesContinuous
-import algebraic_geometry.quotients.finite_descent.PowerSeriesIs
-import algebraic_geometry.quotients.finite_descent.HomogeneousLineAt
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesContinuous
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesIs
+import AlgebraicGeometry.Quotients.FiniteDescent.HomogeneousLineAt
 
 /-! # Power Series Ne -/
 

@@ -1,8 +1,8 @@
-import category_theory.thomason.gray.CylinderAssembly
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
-import category_theory.thomason.strict.StrictIsomorphisms
-import category_theory.thomason.strict.StrictTerminalConeCategory
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Gray.CylinderAssembly
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Strict.StrictTerminalConeCategory
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 import Mathlib.Order.Interval.Set.OrdConnected
 import Mathlib.Order.UpperLower.Basic
 

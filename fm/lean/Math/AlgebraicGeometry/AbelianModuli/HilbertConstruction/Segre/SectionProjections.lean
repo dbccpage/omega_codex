@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.StandardChartEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.StandardChartEvaluation
 
 /-! # Section Projections -/
 

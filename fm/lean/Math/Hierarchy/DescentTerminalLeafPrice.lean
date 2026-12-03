@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalLeafDigits
+import Hierarchy.DescentTerminalLeafDigits
 
 namespace OAI
 /-! # Priced physical traversals of the real owners, hidden rows and operand rows -/

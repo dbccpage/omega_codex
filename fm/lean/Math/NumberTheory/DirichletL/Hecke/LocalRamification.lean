@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.Canonical
-import number_theory.dirichlet_l.ResidueCharacter
+import NumberTheory.DirichletL.Moments.Canonical
+import NumberTheory.DirichletL.ResidueCharacter
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RepresentedKernelCharacterMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RepresentedKernelCharacterMap
 
 /-! # Represented Kernel Character Group -/
 

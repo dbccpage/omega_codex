@@ -1,5 +1,5 @@
-import probability.free_ising.cavity.LogOdds
-import probability.free_ising.estimates.ComponentFieldRecursion
+import Probability.FreeIsing.Cavity.LogOdds
+import Probability.FreeIsing.Estimates.ComponentFieldRecursion
 
 namespace OAI
 

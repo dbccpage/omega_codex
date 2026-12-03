@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedExternalCandidateExponentialFreezingBudget
-import combinatorics.progressions.estimates.AllocatedExternalCandidateObservableRestriction
+import Combinatorics.Progressions.Dynamics.AllocatedExternalCandidateExponentialFreezingBudget
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateObservableRestriction
 
 namespace OAI
 

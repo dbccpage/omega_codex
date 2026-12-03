@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Period
+import RingTheory.Tachikawa.Period
 
 namespace OAI
 

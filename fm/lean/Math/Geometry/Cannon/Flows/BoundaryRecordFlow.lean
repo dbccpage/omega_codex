@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.flows.FlowSetup
-import geometry.cannon.boundary.BoundaryModulusSubexponential
-import geometry.cannon.boundary.BoundaryRecordData
+import Geometry.Cannon.Flows.FlowSetup
+import Geometry.Cannon.Boundary.BoundaryModulusSubexponential
+import Geometry.Cannon.Boundary.BoundaryRecordData
 
 namespace OAI
 

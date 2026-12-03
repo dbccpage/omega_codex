@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.DifferentialSymbol
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSectionCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedQuotientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DifferentialSymbol
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedQuotientCoordinates
 
 /-! # Differential Symbol -/
 

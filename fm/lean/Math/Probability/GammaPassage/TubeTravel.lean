@@ -1,4 +1,4 @@
-import probability.gamma_passage.TubeDeterministic
+import Probability.GammaPassage.TubeDeterministic
 
 namespace OAI
 

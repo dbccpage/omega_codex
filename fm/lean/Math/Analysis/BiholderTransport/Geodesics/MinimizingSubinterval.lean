@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.GeodesicBasics
-import analysis.biholder_transport.regularity.RiemannianMetricSegment
-import analysis.biholder_transport.geodesics.NoCorner
+import Analysis.BiholderTransport.Geodesics.GeodesicBasics
+import Analysis.BiholderTransport.Regularity.RiemannianMetricSegment
+import Analysis.BiholderTransport.Geodesics.NoCorner
 
 namespace OAI
 

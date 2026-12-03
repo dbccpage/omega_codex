@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.GlobalRecurrence
+import NumberTheory.CubicGram.GlobalRecurrence
 
 namespace OAI
 

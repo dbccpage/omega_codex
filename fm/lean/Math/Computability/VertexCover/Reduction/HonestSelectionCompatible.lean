@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetTableQueries
-import computability.vertex_cover.reduction.CompatibleSingleton
+import Computability.VertexCover.PCP.AlphabetTableQueries
+import Computability.VertexCover.Reduction.CompatibleSingleton
 
 namespace OAI
 

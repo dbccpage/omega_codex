@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.CofactorNormLeOne
-import number_theory.ordinary_correlations.absolute_defect.SumMultiplesIoc
-import number_theory.ordinary_correlations.absolute_defect.TruncatedWeightedPacket
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CofactorNormLeOne
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumMultiplesIoc
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TruncatedWeightedPacket
 
 namespace OAI
 

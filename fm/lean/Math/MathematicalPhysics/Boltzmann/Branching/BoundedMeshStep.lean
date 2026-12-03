@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.L2PairingBound
-import mathematical_physics.boltzmann.branching.ReferenceCollisionGeometry
-import mathematical_physics.boltzmann.branching.RestrictedCone
-import mathematical_physics.boltzmann.collision.VelocityAverageDifference
-import mathematical_physics.boltzmann.jets.OriginMeshStep
+import MathematicalPhysics.Boltzmann.Branching.L2PairingBound
+import MathematicalPhysics.Boltzmann.Branching.ReferenceCollisionGeometry
+import MathematicalPhysics.Boltzmann.Branching.RestrictedCone
+import MathematicalPhysics.Boltzmann.Collision.VelocityAverageDifference
+import MathematicalPhysics.Boltzmann.Jets.OriginMeshStep
 
 namespace OAI
 

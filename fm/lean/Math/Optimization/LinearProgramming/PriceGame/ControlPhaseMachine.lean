@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlCampaignFields
-import optimization.linear_programming.price_game.ControlWireCombined
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.ControlCampaignFields
+import Optimization.LinearProgramming.PriceGame.ControlWireCombined
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! Finite Boolean-stack program for the campaign/trial phase join. Stored continuations
 are ordinary data, including both branches of a genuine price query. -/

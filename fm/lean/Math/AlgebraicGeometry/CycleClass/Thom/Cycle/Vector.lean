@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.BaseVectorNormal
-import algebraic_geometry.cycle_class.thom.supported.CupNaturality
-import algebraic_geometry.cycle_class.thom.open.SupportedLift
+import AlgebraicGeometry.CycleClass.Thom.BaseVectorNormal
+import AlgebraicGeometry.CycleClass.Thom.Supported.CupNaturality
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportedLift
 
 /-! # Vector -/
 

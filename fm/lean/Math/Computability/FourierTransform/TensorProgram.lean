@@ -1,4 +1,4 @@
-import computability.fourier_transform.TensorSaving
+import Computability.FourierTransform.TensorSaving
 
 namespace OAI
 

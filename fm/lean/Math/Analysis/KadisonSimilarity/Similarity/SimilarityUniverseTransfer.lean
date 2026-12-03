@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.Amplification
+import Analysis.KadisonSimilarity.Representation.Amplification
 import Mathlib.Topology.UniformSpace.UniformEmbedding
 
 namespace OAI

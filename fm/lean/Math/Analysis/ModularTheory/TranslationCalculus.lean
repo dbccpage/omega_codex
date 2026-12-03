@@ -1,6 +1,6 @@
-import analysis.operator_algebra.VectorLpStrongConvergence
-import analysis.operator_algebra.ScalarLpLocalizedFunctions
-import analysis.modular_theory.FourierTranslation
+import Analysis.OperatorAlgebra.VectorLpStrongConvergence
+import Analysis.OperatorAlgebra.ScalarLpLocalizedFunctions
+import Analysis.ModularTheory.FourierTranslation
 
 namespace OAI
 

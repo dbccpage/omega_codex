@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianRotationCurve
+import Probability.InvariantIsing.Cavity.CavityGaussianRotationCurve
 
 namespace OAI
 

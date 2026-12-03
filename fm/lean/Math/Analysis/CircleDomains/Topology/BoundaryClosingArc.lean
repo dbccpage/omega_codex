@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CenteredBoundary
-import analysis.circle_domains.topology.TwoArcSimpleLoop
+import Analysis.CircleDomains.Topology.CenteredBoundary
+import Analysis.CircleDomains.Topology.TwoArcSimpleLoop
 
 namespace OAI
 

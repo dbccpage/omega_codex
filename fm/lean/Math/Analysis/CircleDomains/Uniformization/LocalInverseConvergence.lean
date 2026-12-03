@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactImageRetention
-import analysis.circle_domains.transfer.SourceAnchor
+import Analysis.CircleDomains.Topology.CompactImageRetention
+import Analysis.CircleDomains.Transfer.SourceAnchor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactRun
-import hierarchy.ProbeStageCompactProgram
+import Hierarchy.ProbeStageCompactRun
+import Hierarchy.ProbeStageCompactProgram
 
 namespace OAI
 /-! # Execution, program size, and supported opcodes of counted subdivision -/

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FiniteSchwartzBounds
-import representation_theory.theta.adelic.MinkowskiCoordinatesPosition
+import RepresentationTheory.Theta.Adelic.FiniteSchwartzBounds
+import RepresentationTheory.Theta.Adelic.MinkowskiCoordinatesPosition
 
 /-! # Support Lattice -/
 

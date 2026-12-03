@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeBandHarmonicTransferGeometry
+import NumberTheory.Ostmann.Arithmetic.PrimeBandHarmonicTransferGeometry
 
 namespace OAI
 

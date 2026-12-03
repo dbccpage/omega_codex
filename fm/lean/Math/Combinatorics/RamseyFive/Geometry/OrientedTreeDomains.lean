@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.TreeWeights
-import combinatorics.ramsey_five.geometry.OrientedNodeProcess
-import combinatorics.ramsey_five.geometry.TreeShape
-import combinatorics.ramsey_five.geometry.TargetCaps
-import combinatorics.ramsey_five.entropy.TargetLoss
+import Combinatorics.RamseyFive.Entropy.TreeWeights
+import Combinatorics.RamseyFive.Geometry.OrientedNodeProcess
+import Combinatorics.RamseyFive.Geometry.TreeShape
+import Combinatorics.RamseyFive.Geometry.TargetCaps
+import Combinatorics.RamseyFive.Entropy.TargetLoss
 
 namespace OAI
 

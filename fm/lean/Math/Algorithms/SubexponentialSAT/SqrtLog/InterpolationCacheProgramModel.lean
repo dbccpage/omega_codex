@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramNativeInverse
-import algorithms.subexponential_sat.sqrt_log.RingNodeProgramModel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramNativeInverse
+import Algorithms.SubexponentialSAT.SqrtLog.RingNodeProgramModel
 
 namespace OAI.Algorithms
 

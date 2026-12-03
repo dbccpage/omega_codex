@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateTreeWidths
-import hierarchy.DescentPrivateLeafHistogram
+import Hierarchy.DescentPrivateTreeWidths
+import Hierarchy.DescentPrivateLeafHistogram
 
 namespace OAI
 /-! # A shared root-and-leaf census of the two orientations of actual reset grains -/

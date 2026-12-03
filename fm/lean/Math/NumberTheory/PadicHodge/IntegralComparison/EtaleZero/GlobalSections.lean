@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.InjectiveSections
-import number_theory.padic_hodge.integral_comparison.etale_zero.ToGlobalResolution
-import number_theory.padic_hodge.integral_comparison.etale_zero.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.InjectiveSections
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.ToGlobalResolution
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.DeRham
 
 /-! # Global Sections -/
 

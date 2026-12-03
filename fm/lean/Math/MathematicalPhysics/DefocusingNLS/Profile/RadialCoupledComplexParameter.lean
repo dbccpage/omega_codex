@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoupledDerivativeParameter
-import mathematical_physics.defocusing_nls.profile.RadialPhaseConvergence
-import mathematical_physics.defocusing_nls.profile.RadialPolarJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledDerivativeParameter
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhaseConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarJet
 
 namespace OAI
 

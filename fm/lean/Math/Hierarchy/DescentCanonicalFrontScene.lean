@@ -1,4 +1,4 @@
-import hierarchy.DescentCanonicalFrontSources
+import Hierarchy.DescentCanonicalFrontSources
 
 namespace OAI
 /-! # The dated stem scene with its literal actor-directory addresses -/

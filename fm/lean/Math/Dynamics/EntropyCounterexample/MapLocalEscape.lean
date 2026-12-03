@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.MapPassageSchedule
-import dynamics.entropy_counterexample.MapConcretePassage
-import dynamics.entropy_counterexample.MapPreparationRadius
-import dynamics.entropy_counterexample.MapRecoveredReadout
+import Dynamics.EntropyCounterexample.MapPassageSchedule
+import Dynamics.EntropyCounterexample.MapConcretePassage
+import Dynamics.EntropyCounterexample.MapPreparationRadius
+import Dynamics.EntropyCounterexample.MapRecoveredReadout
 
 namespace OAI
 

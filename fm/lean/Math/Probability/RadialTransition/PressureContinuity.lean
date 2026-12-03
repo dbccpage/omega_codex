@@ -1,4 +1,4 @@
-import probability.radial_transition.CellDifferences
+import Probability.RadialTransition.CellDifferences
 
 namespace OAI
 

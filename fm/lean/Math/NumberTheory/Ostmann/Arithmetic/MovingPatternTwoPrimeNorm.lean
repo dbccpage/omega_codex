@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternTwoPrimeBulk
-import number_theory.ostmann.arithmetic.MovingPrimePointwiseNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTwoPrimeBulk
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePointwiseNorm
 
 namespace OAI
 

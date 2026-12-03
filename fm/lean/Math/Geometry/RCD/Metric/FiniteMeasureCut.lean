@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.FiniteDirectedCut
+import Geometry.RCD.Sobolev.FiniteDirectedCut
 
 namespace OAI
 

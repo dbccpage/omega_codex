@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.cohomology.singular.ChainRepresentatives
-import algebraic_geometry.cycle_class.geometric.RelativeHomologyExact
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomologyExact
 
 /-! # Connecting Representatives -/
 

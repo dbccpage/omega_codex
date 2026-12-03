@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ListChainsFromTuplesCone
+import GroupTheory.FiniteType.ListChainsFromTuplesCone
 
 namespace OAI
 

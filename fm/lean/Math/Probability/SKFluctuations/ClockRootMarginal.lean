@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ReplicaProfileDifferentiation
+import Probability.SKFluctuations.ReplicaProfileDifferentiation
 
 namespace OAI
 

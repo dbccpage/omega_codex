@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordPrimeCheckBound
+import NumberTheory.Ostmann.Construction.WordPrimeCheckBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyProgramFrame
-import optimization.linear_programming.compression.ProxyRelocation
+import Optimization.LinearProgramming.Compression.ProxyProgramFrame
+import Optimization.LinearProgramming.Compression.ProxyRelocation
 
 /-! The complete fixed scalar RAM program for one normalized small logarithm.
 It evaluates the same odd series kernel twice and then emits the dyadic bits. -/

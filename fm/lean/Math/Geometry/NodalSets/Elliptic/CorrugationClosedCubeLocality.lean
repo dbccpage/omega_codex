@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationGridAssembly
+import Geometry.NodalSets.Elliptic.CorrugationGridAssembly
 
 namespace OAI
 

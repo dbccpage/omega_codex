@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ShortSelectorNonsingularity
-import analysis.biholder_transport.regularity.MaximumDiagonal
+import Analysis.BiholderTransport.Regularity.ShortSelectorNonsingularity
+import Analysis.BiholderTransport.Regularity.MaximumDiagonal
 
 namespace OAI
 

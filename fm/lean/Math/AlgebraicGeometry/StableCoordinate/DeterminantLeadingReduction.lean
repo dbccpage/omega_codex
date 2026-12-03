@@ -1,7 +1,7 @@
-import algebraic_geometry.stable_coordinate.DeterminantNonzero
-import algebraic_geometry.stable_coordinate.DeterminantDomain
-import algebraic_geometry.stable_coordinate.LeadingLocallyNilpotent
-import algebraic_geometry.stable_coordinate.FactorialClosure
+import AlgebraicGeometry.StableCoordinate.DeterminantNonzero
+import AlgebraicGeometry.StableCoordinate.DeterminantDomain
+import AlgebraicGeometry.StableCoordinate.LeadingLocallyNilpotent
+import AlgebraicGeometry.StableCoordinate.FactorialClosure
 
 namespace OAI
 

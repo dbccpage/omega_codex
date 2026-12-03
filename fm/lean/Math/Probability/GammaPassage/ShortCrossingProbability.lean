@@ -1,5 +1,5 @@
-import probability.gamma_passage.ShortCrossingGeometry
-import probability.gamma_passage.BallTravel
+import Probability.GammaPassage.ShortCrossingGeometry
+import Probability.GammaPassage.BallTravel
 
 namespace OAI
 

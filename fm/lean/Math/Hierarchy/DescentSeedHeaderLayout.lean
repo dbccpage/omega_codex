@@ -1,10 +1,10 @@
-import hierarchy.DescentSeedPublicFront
-import hierarchy.DescentSeedChosenLayoutCore
-import hierarchy.DescentRoundQuota
-import hierarchy.DescentTerminalAppendixNumbers
-import hierarchy.DescentSeedNodeChart
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentSeedHeaderFloorNumbers
+import Hierarchy.DescentSeedPublicFront
+import Hierarchy.DescentSeedChosenLayoutCore
+import Hierarchy.DescentRoundQuota
+import Hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentSeedNodeChart
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentSeedHeaderFloorNumbers
 
 namespace OAI
 /-! # The original seed header, native register layout and first free address -/

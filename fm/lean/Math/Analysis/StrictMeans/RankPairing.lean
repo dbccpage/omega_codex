@@ -1,4 +1,4 @@
-import analysis.strict_means.CriticalRanks
+import Analysis.StrictMeans.CriticalRanks
 
 namespace OAI
 

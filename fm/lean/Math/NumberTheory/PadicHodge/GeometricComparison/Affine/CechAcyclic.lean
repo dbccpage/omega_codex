@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.OpenForms
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineFormsCechVanishing
-import number_theory.padic_hodge.geometric_comparison.module.InjectiveFlasque
-import number_theory.padic_hodge.geometric_comparison.module.FlasqueCech
+import NumberTheory.PadicHodge.GeometricComparison.OpenForms
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineFormsCechVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Module.InjectiveFlasque
+import NumberTheory.PadicHodge.GeometricComparison.Module.FlasqueCech
 
 /-! # Cech Acyclic -/
 

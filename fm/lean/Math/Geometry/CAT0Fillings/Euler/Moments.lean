@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.chord.NonnegativeMeasure
-import geometry.cat0_fillings.powers.PolynomialBound
+import Geometry.CAT0Fillings.Chord.NonnegativeMeasure
+import Geometry.CAT0Fillings.Powers.PolynomialBound
 
 namespace OAI
 

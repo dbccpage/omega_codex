@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.NormalizedSymbolFormL1
-import analysis.lipschitz_hilbert.fourier.NormalizedReverseConvolution
+import Analysis.LipschitzHilbert.Fourier.NormalizedSymbolFormL1
+import Analysis.LipschitzHilbert.Fourier.NormalizedReverseConvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.CompactPeakRatio
+import Analysis.SymmetricDomains.CompactPeakRatio
 
 namespace OAI
 

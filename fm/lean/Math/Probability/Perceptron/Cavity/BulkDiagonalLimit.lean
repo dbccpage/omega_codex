@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkSingleEmpiricalLimit
-import probability.perceptron.cavity.BulkTimeLaw
+import Probability.Perceptron.Cavity.BulkSingleEmpiricalLimit
+import Probability.Perceptron.Cavity.BulkTimeLaw
 
 namespace OAI
 

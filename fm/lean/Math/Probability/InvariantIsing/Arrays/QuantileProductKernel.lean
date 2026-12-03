@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.UltrametricProduct
-import probability.invariant_ising.core.Variational
+import Probability.InvariantIsing.Arrays.UltrametricProduct
+import Probability.InvariantIsing.Core.Variational
 
 namespace OAI
 

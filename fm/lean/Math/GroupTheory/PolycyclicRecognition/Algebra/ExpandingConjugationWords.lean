@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ComplexBinaryWords
-import group_theory.polycyclic_recognition.algebra.PolynomialGrowthNoFreePair
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexBinaryWords
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGrowthNoFreePair
 import Mathlib.GroupTheory.GroupAction.ConjAct
 
 namespace OAI

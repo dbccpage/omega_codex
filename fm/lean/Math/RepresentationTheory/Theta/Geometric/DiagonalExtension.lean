@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.DiagonalEigen
+import RepresentationTheory.Theta.Geometric.DiagonalEigen
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Diagonal Extension -/

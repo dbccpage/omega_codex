@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsShrinkGraph
-import computability.vpvnp.CompressorSlotPhaseCosts
-import computability.vpvnp.PairTraversalDirectories
+import Computability.VPVNP.CompressorRecordsShrinkGraph
+import Computability.VPVNP.CompressorSlotPhaseCosts
+import Computability.VPVNP.PairTraversalDirectories
 
 /-!
 # Building the preimage directory of the chosen shrinking layout

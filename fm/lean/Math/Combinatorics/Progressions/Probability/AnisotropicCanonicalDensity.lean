@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NormalizedFiberRescaling
-import combinatorics.progressions.geometry.AnisotropicSpatialCapBudget
+import Combinatorics.Progressions.Estimates.NormalizedFiberRescaling
+import Combinatorics.Progressions.Geometry.AnisotropicSpatialCapBudget
 
 namespace OAI
 

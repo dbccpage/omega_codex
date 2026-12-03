@@ -1,7 +1,7 @@
-import hierarchy.DescentResetLocalNodes
-import hierarchy.DescentPackedLocalLookup
-import hierarchy.DescentPackedFieldGather
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentResetLocalNodes
+import Hierarchy.DescentPackedLocalLookup
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native gathering of prior node and operand fields in the installed reset's local order -/

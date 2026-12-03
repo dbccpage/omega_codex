@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionButterflyPrepare
-import computability.near_square_root.PrecisionProductRelease
+import Computability.NearSquareRoot.PrecisionButterflyPrepare
+import Computability.NearSquareRoot.PrecisionProductRelease
 
 /-! # Running the rounded direct butterfly on adjacent tape records
 

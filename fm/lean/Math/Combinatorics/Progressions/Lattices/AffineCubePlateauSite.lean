@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.WeightedPlateauSiteApproximation
+import Combinatorics.Progressions.Estimates.WeightedPlateauSiteApproximation
 
 namespace OAI
 

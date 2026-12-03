@@ -1,14 +1,14 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.RegularNeighborhoodHeat
-import geometry.rcd.heat.ScaledHeatControls
-import geometry.rcd.sobolev.ScaledFixedCutoffNeighborhood
-import geometry.rcd.harmonic.ScaledNeighborhoodGram
-import geometry.rcd.harmonic.ScaledHarmonicMass
-import geometry.rcd.heat.ScaledHeatBase
-import geometry.rcd.sobolev.HarmonicEnergyBound
-import geometry.rcd.harmonic.NeighborhoodGramEnvelope
-import geometry.rcd.heat.EventualEnvelopeOrder
-import geometry.rcd.harmonic.ContinuousAffineImprovement
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.RegularNeighborhoodHeat
+import Geometry.RCD.Heat.ScaledHeatControls
+import Geometry.RCD.Sobolev.ScaledFixedCutoffNeighborhood
+import Geometry.RCD.Harmonic.ScaledNeighborhoodGram
+import Geometry.RCD.Harmonic.ScaledHarmonicMass
+import Geometry.RCD.Heat.ScaledHeatBase
+import Geometry.RCD.Sobolev.HarmonicEnergyBound
+import Geometry.RCD.Harmonic.NeighborhoodGramEnvelope
+import Geometry.RCD.Heat.EventualEnvelopeOrder
+import Geometry.RCD.Harmonic.ContinuousAffineImprovement
 
 namespace OAI
 

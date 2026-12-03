@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleEpiCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.FrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleEpiCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.FrameRestriction
 
 /-! # Section Cover Epi -/
 

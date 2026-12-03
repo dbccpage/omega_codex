@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.LinearSubstitution
+import RepresentationTheory.Weil.AdelicSplitting.LinearSubstitution
 
 /-! # Determinant Measure -/
 

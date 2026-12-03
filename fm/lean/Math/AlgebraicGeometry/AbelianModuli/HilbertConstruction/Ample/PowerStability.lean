@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerLocus
 
 /-! # Power Stability -/
 

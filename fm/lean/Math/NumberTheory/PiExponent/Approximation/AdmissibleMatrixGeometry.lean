@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.AdmissibleMatrixFrame
-import number_theory.pi_exponent.approximation.AdmissibleMatrixInterpolation
-import number_theory.pi_exponent.approximation.WeightedGlobalSectionBound
-import number_theory.pi_exponent.jets.AdmissibleJetPackets
-import number_theory.pi_exponent.jets.AdmissibleJetSurjectivity
+import NumberTheory.PiExponent.Approximation.AdmissibleMatrixFrame
+import NumberTheory.PiExponent.Approximation.AdmissibleMatrixInterpolation
+import NumberTheory.PiExponent.Approximation.WeightedGlobalSectionBound
+import NumberTheory.PiExponent.Jets.AdmissibleJetPackets
+import NumberTheory.PiExponent.Jets.AdmissibleJetSurjectivity
 
 namespace OAI
 

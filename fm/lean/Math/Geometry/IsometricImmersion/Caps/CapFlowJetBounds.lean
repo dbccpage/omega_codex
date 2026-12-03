@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapFlowCoordinateJets
+import Geometry.IsometricImmersion.Caps.CapFlowCoordinateJets
 
 namespace OAI
 

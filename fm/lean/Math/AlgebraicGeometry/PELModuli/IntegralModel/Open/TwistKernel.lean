@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.open.TwistCoordinates
-import algebraic_geometry.pel_moduli.integral_model.FramedRestrictionKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.TwistCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.FramedRestrictionKernel
 
 /-! # Twist Kernel -/
 

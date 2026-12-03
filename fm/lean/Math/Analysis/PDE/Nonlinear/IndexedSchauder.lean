@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.SmoothHolder
-import analysis.pde.dirichlet.MatrixTransport
-import analysis.normed.function.holder.C2HolderIsometry
+import Analysis.PDE.Nonlinear.SmoothHolder
+import Analysis.PDE.Dirichlet.MatrixTransport
+import Analysis.Normed.Function.Holder.C2HolderIsometry
 
 /-! Local Schauder regularity in an arbitrary finite Euclidean coordinate system. -/
 

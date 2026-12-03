@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.ReturnMapNoncompactness
-import analysis.sphere_isometry.CondensingFixedPoint
+import Analysis.SphereIsometry.ReturnMapNoncompactness
+import Analysis.SphereIsometry.CondensingFixedPoint
 
 namespace OAI
 

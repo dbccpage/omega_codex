@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.SelbergOptimal
+import NumberTheory.EgyptianFractions.SelbergOptimal
 
 namespace OAI
 noncomputable section

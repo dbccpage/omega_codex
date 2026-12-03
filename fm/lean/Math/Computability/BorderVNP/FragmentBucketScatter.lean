@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentBucketScatterStep
+import Computability.BorderVNP.FragmentBucketScatterStep
 
 /-! # Stable native scatter into consecutive per-cell triples -/
 

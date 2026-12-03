@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.JetStateAmbient
-import measure_theory.falconer.estimates.DescriptorPairBudget
+import MeasureTheory.Falconer.Fourier.JetStateAmbient
+import MeasureTheory.Falconer.Estimates.DescriptorPairBudget
 
 namespace OAI
 

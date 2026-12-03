@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.ParameterCostBounds
+import NumberTheory.Ostmann.QuadraticCenter.ParameterCostBounds
 
 namespace OAI
 

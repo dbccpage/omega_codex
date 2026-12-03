@@ -1,9 +1,9 @@
-import hierarchy.DescentResetChargeAmounts
-import hierarchy.DescentResetCompactTrunkPrice
-import hierarchy.DescentPhysicalResetDateTariff
-import hierarchy.DescentPhysicalResetTailTariff
-import hierarchy.DescentScheduledEnteredProgram
-import hierarchy.DescentContactOutputWork
+import Hierarchy.DescentResetChargeAmounts
+import Hierarchy.DescentResetCompactTrunkPrice
+import Hierarchy.DescentPhysicalResetDateTariff
+import Hierarchy.DescentPhysicalResetTailTariff
+import Hierarchy.DescentScheduledEnteredProgram
+import Hierarchy.DescentContactOutputWork
 
 namespace OAI
 /-! Bit charges for the public reset instruction, in its executed chronological order.

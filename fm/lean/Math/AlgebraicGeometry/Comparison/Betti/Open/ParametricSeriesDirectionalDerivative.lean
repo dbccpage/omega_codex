@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ParametricTailCauchy
-import algebraic_geometry.comparison.betti.ZeroJetDifferential
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricTailCauchy
+import AlgebraicGeometry.Comparison.Betti.ZeroJetDifferential
 
 /-! # Parametric Series Directional Derivative -/
 

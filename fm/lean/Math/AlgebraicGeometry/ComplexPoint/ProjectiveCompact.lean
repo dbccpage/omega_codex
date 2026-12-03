@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.ClosedImmersion
-import algebraic_geometry.complex_point.Projective
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.ComplexPoint.ClosedImmersion
+import AlgebraicGeometry.ComplexPoint.Projective
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Projective Compact -/
 

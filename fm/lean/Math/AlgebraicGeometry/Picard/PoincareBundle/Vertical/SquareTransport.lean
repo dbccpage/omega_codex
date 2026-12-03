@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.ProductGluing
-import algebraic_geometry.picard.poincare_bundle.product.SquareTransport
-import algebraic_geometry.picard.poincare_bundle.recovered.OverSquare
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ProductGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Product.SquareTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OverSquare
 
 /-! # Square Transport -/
 

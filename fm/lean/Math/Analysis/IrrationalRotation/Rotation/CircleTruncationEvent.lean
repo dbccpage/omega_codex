@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CircleTruncationEvent
-import analysis.irrational_rotation.couplings.CircleCouplingAttenuation
+import Analysis.IrrationalRotation.Model.CircleTruncationEvent
+import Analysis.IrrationalRotation.Couplings.CircleCouplingAttenuation
 
 namespace OAI
 

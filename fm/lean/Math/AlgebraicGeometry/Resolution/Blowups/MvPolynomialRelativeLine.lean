@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.AtVariable
-import algebraic_geometry.resolution.blowups.etale.HypersurfaceRetraction
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.AtVariable
+import AlgebraicGeometry.Resolution.Blowups.Etale.HypersurfaceRetraction
 
 /-! # Mv Polynomial Relative Line -/
 

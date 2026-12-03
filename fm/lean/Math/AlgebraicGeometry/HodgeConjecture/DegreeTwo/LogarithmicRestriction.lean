@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CechPullbackF
-import algebraic_geometry.divisor_class.chern.ContinuousGauge
-import algebraic_geometry.divisor_class.chern.LogGauge
-import algebraic_topology.cohomology.singular.RelativeSequence
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CechPullbackF
+import AlgebraicGeometry.DivisorClass.Chern.ContinuousGauge
+import AlgebraicGeometry.DivisorClass.Chern.LogGauge
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
 
 /-! # Logarithmic Restriction -/
 

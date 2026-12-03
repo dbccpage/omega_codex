@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationBlocks
-import number_theory.ostmann.arithmetic.HistoryPairReferenceSourceTransportLaws
-import number_theory.ostmann.arithmetic.HistoryPairReferenceSourceTransportSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationBlocks
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceSourceTransportLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceSourceTransportSamples
 
 namespace OAI
 

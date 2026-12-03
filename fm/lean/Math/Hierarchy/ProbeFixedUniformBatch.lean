@@ -1,6 +1,6 @@
-import hierarchy.ProbeStripRowWork
-import hierarchy.ProbeFixedUniformFailureExpr
-import hierarchy.ProbeFixedStripSizes
+import Hierarchy.ProbeStripRowWork
+import Hierarchy.ProbeFixedUniformFailureExpr
+import Hierarchy.ProbeFixedStripSizes
 
 namespace OAI
 /-! # A height-independent instruction bound for every actual padded calendar ballot -/

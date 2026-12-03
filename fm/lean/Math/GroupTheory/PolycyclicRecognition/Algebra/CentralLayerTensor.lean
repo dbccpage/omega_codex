@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralLayerPairing
-import group_theory.polycyclic_recognition.algebra.ScalarExteriorSurjection
+import GroupTheory.PolycyclicRecognition.Algebra.CentralLayerPairing
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarExteriorSurjection
 
 namespace OAI
 

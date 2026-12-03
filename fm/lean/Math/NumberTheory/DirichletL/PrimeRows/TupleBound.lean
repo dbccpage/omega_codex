@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.TupleSums
-import number_theory.dirichlet_l.prime_rows.TupleFactor
+import NumberTheory.DirichletL.PrimeRows.TupleSums
+import NumberTheory.DirichletL.PrimeRows.TupleFactor
 
 namespace OAI
 

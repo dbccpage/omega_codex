@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.AffineCoefficientEnergy
-import geometry.rcd.harmonic.AffineEvaluation
+import Geometry.RCD.Sobolev.AffineCoefficientEnergy
+import Geometry.RCD.Harmonic.AffineEvaluation
 
 namespace OAI
 

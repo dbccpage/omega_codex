@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticUniformAngular
-import number_theory.cubic_moment.transform.MetaplecticCompletedPoleBound
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformAngular
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedPoleBound
 
 namespace OAI
 

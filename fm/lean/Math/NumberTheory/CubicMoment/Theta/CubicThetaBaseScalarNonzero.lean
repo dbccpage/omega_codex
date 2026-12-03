@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelSection
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelSection
 
 namespace OAI
 

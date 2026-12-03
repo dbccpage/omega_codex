@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.MappedPicture
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
-import geometry.hyperbolic_groups.PlanarSubpairing
-import geometry.hyperbolic_groups.SubpairingGraph
+import Geometry.HyperbolicGroups.MappedPicture
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.PlanarSubpairing
+import Geometry.HyperbolicGroups.SubpairingGraph
 
 namespace OAI
 

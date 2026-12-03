@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.EulerOrderCriterion
-import algebraic_geometry.resolution.blowups.etale.ModuleDerivations
+import AlgebraicGeometry.Resolution.Blowups.Relative.EulerOrderCriterion
+import AlgebraicGeometry.Resolution.Blowups.Etale.ModuleDerivations
 
 /-! # Relative Order -/
 

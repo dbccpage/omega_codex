@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.BaseCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ZariskiCohomologyFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ImageType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.BaseCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ZariskiCohomologyFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ImageType
 
 /-! # Projective Zariski Finiteness -/
 

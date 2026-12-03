@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientOpenCoordinates
-import number_theory.padic_hodge.geometric_comparison.CochainComponent
-import number_theory.padic_hodge.geometric_comparison.integral.QuotientCechRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientOpenCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CochainComponent
+import NumberTheory.PadicHodge.GeometricComparison.Integral.QuotientCechRefinement
 
 /-! # Quotient One Coordinates -/
 

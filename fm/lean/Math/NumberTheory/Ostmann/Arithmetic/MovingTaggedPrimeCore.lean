@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplatePrimeCore
-import number_theory.ostmann.arithmetic.MovingOneGiant
+import NumberTheory.Ostmann.Arithmetic.MovingTemplatePrimeCore
+import NumberTheory.Ostmann.Arithmetic.MovingOneGiant
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.Data
-import representation_theory.theta.geometric.intrinsic.Hecke
-import representation_theory.theta.geometric.Complexify
-import algebraic_geometry.betti.ProjectiveCohomology
+import RepresentationTheory.Theta.Geometric.Data
+import RepresentationTheory.Theta.Geometric.Intrinsic.Hecke
+import RepresentationTheory.Theta.Geometric.Complexify
+import AlgebraicGeometry.Betti.ProjectiveCohomology
 
 /-! # Geometry -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPackedAnchorPair
-import hierarchy.ProtocolRAMPackedPlacement
+import Hierarchy.ProtocolRAMPackedAnchorPair
+import Hierarchy.ProtocolRAMPackedPlacement
 
 namespace OAI
 /-! # Interpreting the two genuine remapping passes on the mixed report -/

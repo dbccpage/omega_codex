@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveBaseRingModel
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveBaseRingModel
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
 
 /-! # Cech Cover Homology -/
 

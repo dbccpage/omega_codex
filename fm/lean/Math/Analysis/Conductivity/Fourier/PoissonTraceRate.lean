@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.TorusPoissonContinuous
-import analysis.conductivity.fourier.EndPoissonRepresentative
+import Analysis.Conductivity.Fourier.TorusPoissonContinuous
+import Analysis.Conductivity.Fourier.EndPoissonRepresentative
 
 namespace OAI
 

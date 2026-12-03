@@ -1,7 +1,7 @@
-import geometry.relativity.cks.CKSMassInputBounds
-import geometry.relativity.cks.LogRadiusJets
-import geometry.relativity.cks.JetBounds
-import geometry.relativity.cks.CKSTensorFields
+import Geometry.Relativity.CKS.CKSMassInputBounds
+import Geometry.Relativity.CKS.LogRadiusJets
+import Geometry.Relativity.CKS.JetBounds
+import Geometry.Relativity.CKS.CKSTensorFields
 
 namespace OAI
 

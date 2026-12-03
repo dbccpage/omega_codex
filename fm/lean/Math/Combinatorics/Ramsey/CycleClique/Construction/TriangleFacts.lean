@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.Monotonicity
+import Combinatorics.Ramsey.CycleClique.Construction.Monotonicity
 
 namespace OAI
 

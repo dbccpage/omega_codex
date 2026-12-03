@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.ForwardChartMutation
-import combinatorics.chromatic.walls.PolynomialIncomingProbes
+import Combinatorics.Chromatic.Walls.ForwardChartMutation
+import Combinatorics.Chromatic.Walls.PolynomialIncomingProbes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinFiniteCover
-import probability.invariant_ising.magnetic.RestrictedPressureFluctuation
+import Probability.InvariantIsing.Fields.SpinFiniteCover
+import Probability.InvariantIsing.Magnetic.RestrictedPressureFluctuation
 
 namespace OAI
 

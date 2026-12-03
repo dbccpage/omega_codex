@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTablePackedRun
+import Computability.NearSquareRoot.CRTTablePackedRun
 
 /-! # Exact execution of all compiled CRT switch layers -/
 

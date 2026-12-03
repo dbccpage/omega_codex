@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismPresentationsGraphs
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismPairCutdown
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismPresentationsGraphs
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismPairCutdown
 
 /-! # Automorphism Stratum -/
 

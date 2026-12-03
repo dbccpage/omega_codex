@@ -1,4 +1,4 @@
-import analysis.markov_type.CoefficientGrid
+import Analysis.MarkovType.CoefficientGrid
 import Mathlib.Topology.MetricSpace.Cauchy
 import Mathlib.Topology.Algebra.Ring.Real
 import Mathlib.Topology.Order.OrderClosed

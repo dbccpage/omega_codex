@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.FlatModuleRankOpen
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FlatModuleRankOpen
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientPoints
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Flat Rank Locus -/

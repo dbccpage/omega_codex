@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.NormalAffiliation
-import analysis.irrational_rotation.operators.BoundedRangeTrace
+import Analysis.IrrationalRotation.Model.NormalAffiliation
+import Analysis.IrrationalRotation.Operators.BoundedRangeTrace
 import Mathlib.Analysis.Normed.Module.HahnBanach
 
 namespace OAI

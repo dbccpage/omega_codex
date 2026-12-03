@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalMoveShrinkWidth
-import three_flat.diagonal.PhysicalMoveRefreshWidth
-import three_flat.diagonal.PhysicalStageProgram
+import ThreeFlat.Diagonal.PhysicalMoveShrinkWidth
+import ThreeFlat.Diagonal.PhysicalMoveRefreshWidth
+import ThreeFlat.Diagonal.PhysicalStageProgram
 
 namespace OAI
 /-! # A product of width allowances for the chronological physical program -/

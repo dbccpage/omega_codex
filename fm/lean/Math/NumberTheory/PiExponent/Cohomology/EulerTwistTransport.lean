@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.ModuleLinePowerLaws
-import number_theory.pi_exponent.cohomology.EulerZeroDimensional
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Approximation.ModuleLinePowerLaws
+import NumberTheory.PiExponent.Cohomology.EulerZeroDimensional
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

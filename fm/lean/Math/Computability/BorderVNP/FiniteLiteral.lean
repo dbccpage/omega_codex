@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionJointLiteral
-import computability.border_vnp.FiniteWideBootScale
+import Computability.BorderVNP.TransmissionJointLiteral
+import Computability.BorderVNP.FiniteWideBootScale
 
 /-! # The free literal field at a field-valued processor
 

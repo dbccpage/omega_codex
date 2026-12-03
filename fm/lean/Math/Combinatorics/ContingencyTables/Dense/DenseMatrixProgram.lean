@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseMatrixTable
-import combinatorics.contingency_tables.machines.IntegerMatrixProgram
+import Combinatorics.ContingencyTables.Dense.DenseMatrixTable
+import Combinatorics.ContingencyTables.Machines.IntegerMatrixProgram
 
 namespace OAI
 

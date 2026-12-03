@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.FocusingLower
-import analysis.fourier.local_smoothing.sharpness.ShellMeasure
-import analysis.fourier.restriction.ShiftedAnnulus
+import Analysis.Fourier.LocalSmoothing.Sharpness.FocusingLower
+import Analysis.Fourier.LocalSmoothing.Sharpness.ShellMeasure
+import Analysis.Fourier.Restriction.ShiftedAnnulus
 
 open OAI.Analysis.Fourier.Wave
 

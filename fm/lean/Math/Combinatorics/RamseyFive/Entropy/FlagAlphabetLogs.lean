@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.StageState
-import combinatorics.ramsey_five.marking.AllWindowBounds
-import combinatorics.ramsey_five.entropy.Rectangle
+import Combinatorics.RamseyFive.Iteration.StageState
+import Combinatorics.RamseyFive.Marking.AllWindowBounds
+import Combinatorics.RamseyFive.Entropy.Rectangle
 
 namespace OAI
 

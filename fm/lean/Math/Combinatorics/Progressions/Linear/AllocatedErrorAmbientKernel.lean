@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedErrorInterpolation
+import Combinatorics.Progressions.Estimates.AllocatedErrorInterpolation
 
 namespace OAI
 

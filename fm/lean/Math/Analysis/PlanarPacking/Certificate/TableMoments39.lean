@@ -1,7 +1,7 @@
-import analysis.planar_packing.certificate.TableDensityValues
-import analysis.planar_packing.TableRuleBridge
-import analysis.planar_packing.certificate.AtomKernels
-import analysis.planar_packing.certificate.KernelValues40
+import Analysis.PlanarPacking.Certificate.TableDensityValues
+import Analysis.PlanarPacking.TableRuleBridge
+import Analysis.PlanarPacking.Certificate.AtomKernels
+import Analysis.PlanarPacking.Certificate.KernelValues40
 
 namespace OAI
 

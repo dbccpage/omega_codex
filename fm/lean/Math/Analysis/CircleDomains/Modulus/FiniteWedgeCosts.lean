@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.WedgeIntegrability
-import analysis.circle_domains.selection.TerminalCounts
+import Analysis.CircleDomains.Sobolev.WedgeIntegrability
+import Analysis.CircleDomains.Selection.TerminalCounts
 
 namespace OAI
 

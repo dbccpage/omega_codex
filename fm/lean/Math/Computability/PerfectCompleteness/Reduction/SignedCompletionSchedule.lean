@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.ExactConditionalOutput
-import computability.perfect_completeness.foundations.RawOccurrenceOrderLemmas
-import computability.perfect_completeness.machines.FiniteConstraintMachine
+import Computability.PerfectCompleteness.Foundations.ExactConditionalOutput
+import Computability.PerfectCompleteness.Foundations.RawOccurrenceOrderLemmas
+import Computability.PerfectCompleteness.Machines.FiniteConstraintMachine
 
 namespace OAI
 

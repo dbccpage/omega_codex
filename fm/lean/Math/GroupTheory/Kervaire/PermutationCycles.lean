@@ -1,4 +1,4 @@
-import group_theory.kervaire.Reductions
+import GroupTheory.Kervaire.Reductions
 
 namespace OAI
 

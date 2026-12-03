@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ContinuousDensityCoupling
+import Geometry.RCD.Transport.ContinuousDensityCoupling
 
 namespace OAI
 

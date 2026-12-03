@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ChartImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ChartImage
 
 /-! # Frame Restriction Data -/
 

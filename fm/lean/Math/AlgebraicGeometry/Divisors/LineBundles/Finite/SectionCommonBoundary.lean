@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite.PrincipalBoundary
-import algebraic_geometry.divisors.line_bundles.finite.ParentSection
-import algebraic_geometry.cycle_class.thom.regular.SectionDivisorOrder
-import algebraic_geometry.cycle_class.thom.scheme.FiniteDivisorDetection
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PrincipalBoundary
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentSection
+import AlgebraicGeometry.CycleClass.Thom.Regular.SectionDivisorOrder
+import AlgebraicGeometry.CycleClass.Thom.Scheme.FiniteDivisorDetection
 
 /-! # Section Common Boundary -/
 

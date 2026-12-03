@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.NativeCache
-import optimization.linear_programming.compression.NativeProxyCost
-import optimization.linear_programming.compression.CommitOracle
-import optimization.linear_programming.lattice.LLLWire
+import Optimization.LinearProgramming.Compression.NativeCache
+import Optimization.LinearProgramming.Compression.NativeProxyCost
+import Optimization.LinearProgramming.Compression.CommitOracle
+import Optimization.LinearProgramming.Lattice.LLLWire
 
 /-! Coordinates, admissible coefficient budget, exact trichotomy, and the returned integer
 row for the numerical service. These definitions also serve the host RAM adapter. -/

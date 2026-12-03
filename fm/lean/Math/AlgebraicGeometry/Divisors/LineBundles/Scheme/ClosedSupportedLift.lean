@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Closed Supported Lift -/
 

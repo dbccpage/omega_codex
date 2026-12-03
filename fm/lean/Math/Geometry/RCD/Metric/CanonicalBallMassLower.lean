@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CanonicalLocalLower
+import Geometry.RCD.Heat.CanonicalLocalLower
 
 namespace OAI
 

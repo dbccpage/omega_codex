@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyAllocatedInputsDirectory
-import computability.border_vnp.DiagonalTallyReportOwnedAllocation
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsDirectory
+import Computability.BorderVNP.DiagonalTallyReportOwnedAllocation
 
 /-! # Allocating the true compact owner rows of the native report directory -/
 

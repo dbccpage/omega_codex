@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceHomologyCoordinates
-import number_theory.padic_hodge.integral_comparison.cech.ConeTotalMapCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafFrameGlobalTarget
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalCohomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceHomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConeTotalMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafFrameGlobalTarget
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalCohomology
 
 /-! # Morphism Target Geometric Edge -/
 

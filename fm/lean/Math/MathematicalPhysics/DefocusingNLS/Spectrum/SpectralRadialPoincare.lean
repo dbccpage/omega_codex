@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialHardyBoundary
-import mathematical_physics.defocusing_nls.profile.RadialComplexScalarAction
-import mathematical_physics.defocusing_nls.spectrum.SpectralComplexWeightedSquare
+import MathematicalPhysics.DefocusingNLS.Profile.RadialHardyBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexScalarAction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralComplexWeightedSquare
 
 namespace OAI
 

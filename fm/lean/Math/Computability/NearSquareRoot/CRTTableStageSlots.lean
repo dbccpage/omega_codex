@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableAxes
-import computability.near_square_root.CRTTableLevel
+import Computability.NearSquareRoot.CRTTableAxes
+import Computability.NearSquareRoot.CRTTableLevel
 
 /-! # Enumerating the target blocks of a CRT stage on the coded machine -/
 

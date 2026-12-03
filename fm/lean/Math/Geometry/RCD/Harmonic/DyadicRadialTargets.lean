@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.DyadicRadialFit
+import Geometry.RCD.Coordinates.DyadicRadialFit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleTensorPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleTensorPullback
 
 /-! # Module Open Base Change -/
 

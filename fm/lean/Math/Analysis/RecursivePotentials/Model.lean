@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.ChallengeDefinitions
+import Analysis.RecursivePotentials.ChallengeDefinitions
 
 namespace OAI
 

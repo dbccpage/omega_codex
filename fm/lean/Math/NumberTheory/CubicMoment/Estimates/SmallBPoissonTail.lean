@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBPoissonEnvelope
-import number_theory.cubic_moment.estimates.SmallBPoissonCutoff
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonEnvelope
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonCutoff
 
 namespace OAI
 

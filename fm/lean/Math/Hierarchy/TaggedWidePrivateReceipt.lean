@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideTerminalPrivateBits
-import hierarchy.TaggedWideCalendarFrame
+import Hierarchy.TaggedWideTerminalPrivateBits
+import Hierarchy.TaggedWideCalendarFrame
 
 namespace OAI
 /-! # Evaluation of the private part under a purchased branch’s common pin numbering -/

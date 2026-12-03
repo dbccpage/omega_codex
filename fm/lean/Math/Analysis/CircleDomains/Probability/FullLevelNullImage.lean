@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteLevelComponents
-import analysis.circle_domains.topology.LevelComponentNontrivial
+import Analysis.CircleDomains.Topology.FiniteLevelComponents
+import Analysis.CircleDomains.Topology.LevelComponentNontrivial
 
 namespace OAI
 

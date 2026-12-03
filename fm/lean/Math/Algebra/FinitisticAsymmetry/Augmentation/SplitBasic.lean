@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.Model
+import Algebra.FinitisticAsymmetry.Model
 
 namespace OAI
 

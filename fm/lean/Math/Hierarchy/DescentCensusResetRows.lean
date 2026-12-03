@@ -1,5 +1,5 @@
-import hierarchy.DescentCensusBlankRows
-import hierarchy.DescentOrderedReentry
+import Hierarchy.DescentCensusBlankRows
+import Hierarchy.DescentOrderedReentry
 
 namespace OAI
 /-! # The one potentially empty trunk per fallback terminal in a reentry -/

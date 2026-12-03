@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.SmoothForms
-import algebraic_geometry.cycles.functoriality.AnalyticInverse
-import analysis.differential_forms.manifold.ManifoldBidegree
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothForms
+import AlgebraicGeometry.Cycles.Functoriality.AnalyticInverse
+import Analysis.DifferentialForms.Manifold.ManifoldBidegree
 
 /-! # Holomorphic Sections -/
 

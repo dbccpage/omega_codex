@@ -1,7 +1,7 @@
-import measure_theory.falconer.graphs.GraphOriginalNonedgePower
-import measure_theory.falconer.graphs.GraphNonedgeFiniteSum
-import measure_theory.falconer.graphs.GraphActualQuadCells
-import measure_theory.falconer.graphs.GraphProfileCoefficient
+import MeasureTheory.Falconer.Graphs.GraphOriginalNonedgePower
+import MeasureTheory.Falconer.Graphs.GraphNonedgeFiniteSum
+import MeasureTheory.Falconer.Graphs.GraphActualQuadCells
+import MeasureTheory.Falconer.Graphs.GraphProfileCoefficient
 
 namespace OAI
 

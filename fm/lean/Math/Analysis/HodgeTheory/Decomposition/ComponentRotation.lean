@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.InfinitesimalTypeEigen
+import Analysis.HodgeTheory.Decomposition.InfinitesimalTypeEigen
 
 /-! # Component Rotation -/
 

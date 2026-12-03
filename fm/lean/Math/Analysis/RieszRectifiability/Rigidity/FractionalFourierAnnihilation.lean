@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.HeightTemperedDistribution
-import analysis.riesz_rectifiability.rigidity.FractionalFourierMultiplier
-import analysis.riesz_rectifiability.kernel.SchwartzNormDivision
+import Analysis.RieszRectifiability.Rigidity.HeightTemperedDistribution
+import Analysis.RieszRectifiability.Rigidity.FractionalFourierMultiplier
+import Analysis.RieszRectifiability.Kernel.SchwartzNormDivision
 
 namespace OAI
 

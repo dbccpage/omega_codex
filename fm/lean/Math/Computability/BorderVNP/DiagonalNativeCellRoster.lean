@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeTypedRows
-import computability.border_vnp.DiagonalNativeSparseProtection
-import computability.border_vnp.DiagonalTallyAllocatedTaskSource
-import computability.border_vnp.CellSparseExteriorBatchRun
+import Computability.BorderVNP.DiagonalNativeTypedRows
+import Computability.BorderVNP.DiagonalNativeSparseProtection
+import Computability.BorderVNP.DiagonalTallyAllocatedTaskSource
+import Computability.BorderVNP.CellSparseExteriorBatchRun
 
 /-! # Physical ownership of the cell dispatch rows through private packet preparation -/
 

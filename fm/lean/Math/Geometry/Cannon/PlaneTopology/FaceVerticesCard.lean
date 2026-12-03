@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.plane_topology.PairComponentClosure
+import Geometry.Cannon.PlaneTopology.PairComponentClosure
 
 namespace OAI
 

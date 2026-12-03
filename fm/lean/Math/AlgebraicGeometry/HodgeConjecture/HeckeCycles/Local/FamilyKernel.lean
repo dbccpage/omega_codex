@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OperatorFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OperatorFamily
 
 /-! # Family Kernel -/
 

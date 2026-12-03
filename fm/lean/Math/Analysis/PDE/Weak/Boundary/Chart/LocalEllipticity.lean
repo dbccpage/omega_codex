@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.chart.Ellipticity
+import Analysis.PDE.Weak.Boundary.Chart.Ellipticity
 
 noncomputable section
 open Set Filter _root_.MeasureTheory InnerProductSpace

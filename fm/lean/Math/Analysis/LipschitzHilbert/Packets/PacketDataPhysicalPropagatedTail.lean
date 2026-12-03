@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataStoppingPrefix
-import analysis.lipschitz_hilbert.trees.SourcePropagatedTailBound
+import Analysis.LipschitzHilbert.Packets.PacketDataStoppingPrefix
+import Analysis.LipschitzHilbert.Trees.SourcePropagatedTailBound
 
 namespace OAI
 

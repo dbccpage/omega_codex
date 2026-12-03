@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TensorMultilinearGenerators
-import group_theory.polycyclic_recognition.algebra.MultilinearCoordinatePair
+import GroupTheory.PolycyclicRecognition.Algebra.TensorMultilinearGenerators
+import GroupTheory.PolycyclicRecognition.Algebra.MultilinearCoordinatePair
 
 namespace OAI
 

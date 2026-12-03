@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.weak.Modular
+import Analysis.FourierLLogL.Weak.Modular
 
 noncomputable section
 open MeasureTheory Filter Set Function

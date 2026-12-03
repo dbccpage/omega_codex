@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.SamplingReference
-import combinatorics.k_median_recovery.machines.MenuMachine
+import Combinatorics.KMedianRecovery.Sampling.SamplingReference
+import Combinatorics.KMedianRecovery.Machines.MenuMachine
 
 namespace OAI
 

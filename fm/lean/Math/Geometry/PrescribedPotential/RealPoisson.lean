@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.RealSmoothOperator
-import geometry.prescribed_potential.PointPoisson
+import Geometry.PrescribedPotential.RealSmoothOperator
+import Geometry.PrescribedPotential.PointPoisson
 
 namespace OAI
 

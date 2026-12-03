@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenNodeProgram
+import Computability.BorderVNP.PackedFrozenNodeProgram
 
 /-! # Changing the enumeration used by the physical frozen writer -/
 

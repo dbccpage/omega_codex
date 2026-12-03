@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.CornerColumnPaths
-import algebra.finitistic.localization.ConcreteQuadraticDiagram
+import Algebra.Finitistic.Rectification.CornerColumnPaths
+import Algebra.Finitistic.Localization.ConcreteQuadraticDiagram
 
 namespace OAI
 noncomputable section

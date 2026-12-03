@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.NativeInnerBits
-import optimization.linear_programming.lattice.NativeReachHeight
-import optimization.linear_programming.lattice.BitInitCorrespondence
-import optimization.linear_programming.lattice.LLLSwapCost
+import Optimization.LinearProgramming.Lattice.NativeInnerBits
+import Optimization.LinearProgramming.Lattice.NativeReachHeight
+import Optimization.LinearProgramming.Lattice.BitInitCorrespondence
+import Optimization.LinearProgramming.Lattice.LLLSwapCost
 
 /-! One polynomial bounds every serialized entry of the native LLL controller,
 at all outer boundaries and at all partially completed size-reduction passes. -/

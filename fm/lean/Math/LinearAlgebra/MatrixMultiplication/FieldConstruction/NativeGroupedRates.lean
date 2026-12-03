@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.joint_extraction.GroupedEntropyPartition
-import linear_algebra.matrix_multiplication.field_construction.PairConditionalEntropy
-import linear_algebra.matrix_multiplication.field_construction.ComplementSums
+import LinearAlgebra.MatrixMultiplication.JointExtraction.GroupedEntropyPartition
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.PairConditionalEntropy
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ComplementSums
 import Mathlib.Data.List.NodupEquivFin
 
 namespace OAI

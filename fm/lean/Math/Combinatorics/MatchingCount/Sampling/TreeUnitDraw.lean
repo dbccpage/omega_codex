@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeUnitBranch
-import combinatorics.matching_count.sampling.TreeCategoricalValues
+import Combinatorics.MatchingCount.Sampling.TreeUnitBranch
+import Combinatorics.MatchingCount.Sampling.TreeCategoricalValues
 
 namespace OAI
 

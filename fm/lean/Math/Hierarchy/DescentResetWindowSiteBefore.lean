@@ -1,5 +1,5 @@
-import hierarchy.DescentResetParentOriginBlocks
-import hierarchy.DescentResetCompactParent
+import Hierarchy.DescentResetParentOriginBlocks
+import Hierarchy.DescentResetCompactParent
 
 namespace OAI
 /-! # Comparing two observed parent roots at a physical receiver -/

@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingDefinition
+import Combinatorics.Crossing.DrawingDefinition
 import Mathlib.Topology.Connected.Basic
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Topology.Separation.Hausdorff

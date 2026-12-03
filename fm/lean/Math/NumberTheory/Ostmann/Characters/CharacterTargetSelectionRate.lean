@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetCode
-import number_theory.ostmann.tree.CellGroupExponentialCost
+import NumberTheory.Ostmann.Characters.CharacterTargetCode
+import NumberTheory.Ostmann.Tree.CellGroupExponentialCost
 
 namespace OAI
 

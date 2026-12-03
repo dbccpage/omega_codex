@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.EnergyAlgebra
+import Analysis.LiebThirring.EnergyAlgebra
 
 namespace OAI
 

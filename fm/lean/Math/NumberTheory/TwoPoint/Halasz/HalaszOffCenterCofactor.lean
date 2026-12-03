@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszHighPrimeInput
-import number_theory.two_point.halasz.HalaszCofactorBandCount
+import NumberTheory.TwoPoint.Halasz.HalaszHighPrimeInput
+import NumberTheory.TwoPoint.Halasz.HalaszCofactorBandCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TotientCountingEnvelope
-import number_theory.totient_asymptotic.PrimeNumberTheorem
+import NumberTheory.TotientAsymptotic.TotientCountingEnvelope
+import NumberTheory.TotientAsymptotic.PrimeNumberTheorem
 
 namespace OAI
 

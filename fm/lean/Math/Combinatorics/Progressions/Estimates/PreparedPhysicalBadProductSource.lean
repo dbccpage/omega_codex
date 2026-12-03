@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PreparedCertifiedPhysicalBadProduct
-import combinatorics.progressions.estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
-import combinatorics.progressions.linear.AllocatedPhysicalRankWitnessLaw
+import Combinatorics.Progressions.Estimates.PreparedCertifiedPhysicalBadProduct
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
+import Combinatorics.Progressions.Linear.AllocatedPhysicalRankWitnessLaw
 
 namespace OAI
 

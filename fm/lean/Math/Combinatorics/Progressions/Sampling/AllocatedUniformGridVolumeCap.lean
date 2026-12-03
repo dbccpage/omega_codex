@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProductCutoffEnvelope
+import Combinatorics.Progressions.Estimates.AllocatedProductCutoffEnvelope
 
 namespace OAI
 

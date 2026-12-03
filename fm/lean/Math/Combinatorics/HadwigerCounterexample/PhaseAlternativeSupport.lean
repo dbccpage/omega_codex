@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.AdaptiveRecordBounds
-import combinatorics.hadwiger_counterexample.PhaseMomentBounds
+import Combinatorics.HadwigerCounterexample.AdaptiveRecordBounds
+import Combinatorics.HadwigerCounterexample.PhaseMomentBounds
 
 namespace OAI
 

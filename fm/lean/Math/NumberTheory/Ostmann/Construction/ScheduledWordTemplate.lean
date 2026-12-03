@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ReverseCopyMap
-import number_theory.ostmann.construction.WordTransferFormulaBounds
+import NumberTheory.Ostmann.Construction.ReverseCopyMap
+import NumberTheory.Ostmann.Construction.WordTransferFormulaBounds
 
 namespace OAI
 

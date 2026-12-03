@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.WeightedDirectionalBound
+import Geometry.RCD.Harmonic.WeightedDirectionalBound
 import Mathlib.Topology.UniformSpace.UniformConvergence
 
 namespace OAI

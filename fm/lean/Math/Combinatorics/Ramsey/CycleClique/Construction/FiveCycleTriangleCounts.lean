@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiveCycleTriangleOverlap
+import Combinatorics.Ramsey.CycleClique.Construction.FiveCycleTriangleOverlap
 
 namespace OAI
 

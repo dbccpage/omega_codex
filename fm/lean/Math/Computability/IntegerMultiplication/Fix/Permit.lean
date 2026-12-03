@@ -1,5 +1,5 @@
-import computability.integer_multiplication.fix.Recover
-import computability.integer_multiplication.strip.Halo
+import Computability.IntegerMultiplication.Fix.Recover
+import Computability.IntegerMultiplication.Strip.Halo
 
 namespace OAI
 namespace Computability

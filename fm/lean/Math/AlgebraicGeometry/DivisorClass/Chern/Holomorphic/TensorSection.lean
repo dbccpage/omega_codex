@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.TensorGaugeTransitions
-import algebraic_geometry.divisor_class.chern.holomorphic.FunctionGluing
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.TensorGaugeTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FunctionGluing
 
 /-! # Tensor Section -/
 

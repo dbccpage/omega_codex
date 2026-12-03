@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorOnlineCursorStartup
+import Computability.VPVNP.CompressorOnlineCursorStartup
 
 /-!
 # Calendar control across outer pair tag transfers

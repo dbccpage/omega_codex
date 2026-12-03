@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Coordinates
+import Analysis.SegmentLenses.Coordinates
 
 namespace OAI
 

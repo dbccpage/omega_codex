@@ -1,6 +1,6 @@
-import computability.vpvnp.FixedCompressionModels
-import computability.vpvnp.FixedNativeProgram
-import computability.vpvnp.SeparationConsequences
+import Computability.VPVNP.FixedCompressionModels
+import Computability.VPVNP.FixedNativeProgram
+import Computability.VPVNP.SeparationConsequences
 
 /-!
 # Choosing the exceptional length after the literal program

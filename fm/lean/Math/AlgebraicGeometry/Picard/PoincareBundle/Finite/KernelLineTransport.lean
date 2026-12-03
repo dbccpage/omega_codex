@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.LineTransport
-import algebraic_geometry.picard.poincare_bundle.finite.GroupLineFrame
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PositiveFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.LineTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.GroupLineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PositiveFormula
 
 /-! # Kernel Line Transport -/
 

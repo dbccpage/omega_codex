@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FourierNormalForm
-import representation_theory.weil.local.TransposeSubstitution
+import RepresentationTheory.Weil.Local.FourierNormalForm
+import RepresentationTheory.Weil.Local.TransposeSubstitution
 
 /-! # Symmetric Matrix Operations -/
 

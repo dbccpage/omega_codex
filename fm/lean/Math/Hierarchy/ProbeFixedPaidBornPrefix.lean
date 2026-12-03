@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedPaidBirthOrdinal
-import hierarchy.ProbeFixedPriorForest
-import hierarchy.ProbeFixedWideCoreOnly
-import hierarchy.ProbePaidPrefixPositive
-import hierarchy.TaggedWireDatedLedger
+import Hierarchy.ProbeFixedPaidBirthOrdinal
+import Hierarchy.ProbeFixedPriorForest
+import Hierarchy.ProbeFixedWideCoreOnly
+import Hierarchy.ProbePaidPrefixPositive
+import Hierarchy.TaggedWireDatedLedger
 
 namespace OAI
 /-! # A positive purchased row in the prefix was acquired at an earlier date -/

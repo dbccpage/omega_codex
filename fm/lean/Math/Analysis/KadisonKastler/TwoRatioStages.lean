@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoRatioRemoteComplement
-import analysis.kadison_kastler.ProductMatrixStages
+import Analysis.KadisonKastler.TwoRatioRemoteComplement
+import Analysis.KadisonKastler.ProductMatrixStages
 
 namespace OAI
 

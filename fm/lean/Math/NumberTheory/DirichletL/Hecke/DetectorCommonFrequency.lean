@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorFrequencyTail
-import number_theory.dirichlet_l.hecke.DetectorLower
+import NumberTheory.DirichletL.Hecke.DetectorFrequencyTail
+import NumberTheory.DirichletL.Hecke.DetectorLower
 
 namespace OAI
 

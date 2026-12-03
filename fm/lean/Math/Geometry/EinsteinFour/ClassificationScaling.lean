@@ -1,4 +1,4 @@
-import geometry.einstein_four.Statement
+import Geometry.EinsteinFour.Statement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.AllDimensions
+import MeasureTheory.Falconer.Estimates.AllDimensions
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.Linarith

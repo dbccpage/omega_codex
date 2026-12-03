@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireEntryStatic
+import Hierarchy.TaggedWireEntryStatic
 
 namespace OAI
 /-! # A fixed physical equality network computes the true exposed matrix -/

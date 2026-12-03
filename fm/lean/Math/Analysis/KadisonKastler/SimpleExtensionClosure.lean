@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CommutantScalarFromNorm
-import analysis.kadison_kastler.FaithfulReducingNorm
-import analysis.kadison_kastler.DerivationExtensionFactor
+import Analysis.KadisonKastler.CommutantScalarFromNorm
+import Analysis.KadisonKastler.FaithfulReducingNorm
+import Analysis.KadisonKastler.DerivationExtensionFactor
 
 namespace OAI
 

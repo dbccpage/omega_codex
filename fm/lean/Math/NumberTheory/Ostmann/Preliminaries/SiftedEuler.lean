@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SiftedWeights
+import NumberTheory.Ostmann.Preliminaries.SiftedWeights
 
 namespace OAI
 

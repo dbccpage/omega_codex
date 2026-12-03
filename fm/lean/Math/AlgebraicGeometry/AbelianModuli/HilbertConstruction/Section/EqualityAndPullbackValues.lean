@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.SectionGlobalValue
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.SectionGlobalValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Gluing
 
 /-! # Equality And Pullback Values -/
 

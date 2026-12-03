@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.SubexpFactorCountSetup
-import algorithms.subexponential_sat.SubexpScopeCountSetup
-import algorithms.subexponential_sat.SubexpClauseMastersProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SubexpFactorCountSetup
+import Algorithms.SubexponentialSAT.SubexpScopeCountSetup
+import Algorithms.SubexponentialSAT.SubexpClauseMastersProgram
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ShortPlanFlux
-import analysis.rcd_heat.WeightedGradientConvex
+import Geometry.RCD.Transport.ShortPlanFlux
+import Analysis.RCDHeat.WeightedGradientConvex
 
 namespace OAI
 

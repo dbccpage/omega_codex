@@ -1,4 +1,4 @@
-import probability.matroid_prophet.RankAccounting
+import Probability.MatroidProphet.RankAccounting
 
 namespace OAI
 

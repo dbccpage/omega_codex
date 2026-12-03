@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.continuation.ProperPaths
+import Geometry.BallPacking.Continuation.ProperPaths
 
 namespace OAI
 

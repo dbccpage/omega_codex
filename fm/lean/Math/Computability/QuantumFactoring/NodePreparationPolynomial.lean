@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalNodeKernel
-import computability.quantum_factoring.NetworkPoly
-import computability.quantum_factoring.ActualDivisorPolynomial
-import computability.quantum_factoring.PrimalityPolynomial
+import Computability.QuantumFactoring.PhysicalNodeKernel
+import Computability.QuantumFactoring.NetworkPoly
+import Computability.QuantumFactoring.ActualDivisorPolynomial
+import Computability.QuantumFactoring.PrimalityPolynomial
 
 namespace OAI
 

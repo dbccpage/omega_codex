@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExpandingLineBundleCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Quadratic
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.LineTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExpandingLineBundleCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Quadratic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.LineTrace
 
 /-! # Cohomology Vanishing -/
 

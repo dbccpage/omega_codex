@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.GramRobust
+import Probability.SKGap.Localization.GramRobust
 
 namespace OAI
 

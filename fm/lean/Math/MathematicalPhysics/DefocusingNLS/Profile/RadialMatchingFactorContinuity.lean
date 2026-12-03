@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeMatchingWronskian
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeMatchingWronskian
 
 namespace OAI
 

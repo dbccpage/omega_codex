@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealDerivativeErrorBounds
+import Geometry.NodalSets.Elliptic.RealDerivativeErrorBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CompactSmoothApproximation
-import combinatorics.progressions.estimates.UnitTestClipping
+import Combinatorics.Progressions.Estimates.CompactSmoothApproximation
+import Combinatorics.Progressions.Estimates.UnitTestClipping
 
 namespace OAI
 

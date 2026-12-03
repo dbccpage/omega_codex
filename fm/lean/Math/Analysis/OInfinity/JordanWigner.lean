@@ -1,4 +1,4 @@
-import analysis.o_infinity.EvenModeCAR
+import Analysis.OInfinity.EvenModeCAR
 
 namespace OAI
 

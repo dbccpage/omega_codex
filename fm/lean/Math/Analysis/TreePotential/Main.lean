@@ -1,4 +1,4 @@
-import analysis.tree_potential.UniformAverages
+import Analysis.TreePotential.UniformAverages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.SlotEstimates
-import analysis.kaplansky.regular.NearGram
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.SlotEstimates
+import Analysis.Kaplansky.Regular.NearGram
 
 namespace OAI
 

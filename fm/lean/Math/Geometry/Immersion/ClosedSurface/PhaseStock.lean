@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.PhaseWeights
-import geometry.immersion.closed_surface.PhaseGrid
+import Geometry.Immersion.ClosedSurface.PhaseWeights
+import Geometry.Immersion.ClosedSurface.PhaseGrid
 
 namespace OAI
 

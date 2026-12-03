@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.VectorCauchyLocalPrimitive
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyLocalPrimitive
 
 /-! # Vector Cauchy Local Naturality -/
 

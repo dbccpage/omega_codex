@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.VectorTerminalShift
-import probability.invariant_ising.fields.MarkEndpointKernel
-import probability.invariant_ising.magnetic.RestrictedEndpointKernel
+import Probability.InvariantIsing.Fields.VectorTerminalShift
+import Probability.InvariantIsing.Fields.MarkEndpointKernel
+import Probability.InvariantIsing.Magnetic.RestrictedEndpointKernel
 
 namespace OAI
 

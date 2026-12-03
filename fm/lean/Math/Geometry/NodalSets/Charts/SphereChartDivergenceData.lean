@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactMultiplierLemmas
-import geometry.nodal_sets.spectral.SphereResolventVariational
+import Geometry.NodalSets.Elliptic.RealCompactMultiplierLemmas
+import Geometry.NodalSets.Spectral.SphereResolventVariational
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSiteProcessorPorts
+import Computability.VPVNP.RAMTapeSiteProcessorPorts
 
 /-! # Recovering call-loop port names from the shared processor bank -/
 

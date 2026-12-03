@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralFiniteMapData
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalComposite
-import number_theory.padic_hodge.geometric_comparison.BicomplexComposite
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralFiniteMapData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalComposite
+import NumberTheory.PadicHodge.GeometricComparison.BicomplexComposite
 
 /-! # Integral Finite Composite Coordinates -/
 

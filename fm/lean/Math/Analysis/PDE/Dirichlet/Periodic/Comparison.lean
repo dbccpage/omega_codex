@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.Comparison
-import analysis.pde.dirichlet.periodic.Maximum
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.Comparison
+import Analysis.PDE.Dirichlet.Periodic.Maximum
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 open Set Filter Module
 open scoped Topology Matrix ComplexOrder

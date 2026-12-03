@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.sphere.layout.Squares
-import linear_algebra.matrix_exponent.sphere.order.History
-import linear_algebra.matrix_exponent.sphere.print.Pins
-import linear_algebra.matrix_exponent.sphere.layout.Host
-import linear_algebra.matrix_exponent.sphere.print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+import LinearAlgebra.MatrixExponent.Sphere.Order.History
+import LinearAlgebra.MatrixExponent.Sphere.Print.Pins
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Host
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
 
 /-! # Charges of all chunk and station positions at one cell -/
 

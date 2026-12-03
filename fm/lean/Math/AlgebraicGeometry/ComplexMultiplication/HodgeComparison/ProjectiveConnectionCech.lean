@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveChernCocycle
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalBerryPullback
-import algebraic_geometry.complex_multiplication.hodge_comparison.ConnectionTransgression
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveChernCocycle
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalBerryPullback
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ConnectionTransgression
 
 /-! # Projective Connection Cech -/
 

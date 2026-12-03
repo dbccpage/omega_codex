@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.GeometryBounds
+import Geometry.Immersion.ClosedSurface.GeometryBounds
 
 namespace OAI
 

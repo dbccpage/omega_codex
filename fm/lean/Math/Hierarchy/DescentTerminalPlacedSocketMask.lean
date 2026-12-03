@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPurchasedSockets
-import hierarchy.DescentTerminalMaskReady
-import hierarchy.DescentTerminalNormalizedVenues
+import Hierarchy.DescentTerminalPurchasedSockets
+import Hierarchy.DescentTerminalMaskReady
+import Hierarchy.DescentTerminalNormalizedVenues
 
 namespace OAI
 /-! # Original occupancy and installed lookup tables at the branch socket date -/

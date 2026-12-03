@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEmitter
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentTerminalEmitter
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Instruction names in the terminal emitter and its immutable data installation -/

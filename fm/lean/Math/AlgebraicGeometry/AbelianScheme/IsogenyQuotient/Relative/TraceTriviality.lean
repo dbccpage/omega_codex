@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TraceTrivialLineFrame
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ProperFrameNeighborhood
-import algebraic_geometry.abelian_scheme.cartier_duality.LocalIsomorphismsIs
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TraceTrivialLineFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProperFrameNeighborhood
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LocalIsomorphismsIs
 
 /-! # Trace Triviality -/
 

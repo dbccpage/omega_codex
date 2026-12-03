@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterIsoCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ProductProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterIsoCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ProductProjection
 
 /-! # Parameter Tensor Iso -/
 

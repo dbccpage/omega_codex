@@ -1,7 +1,7 @@
-import computability.vpvnp.DegreeRefreshMotif
-import computability.vpvnp.FlatteningWires
-import computability.vpvnp.GraphConnectivity
-import computability.vpvnp.MotifBlocks
+import Computability.VPVNP.DegreeRefreshMotif
+import Computability.VPVNP.FlatteningWires
+import Computability.VPVNP.GraphConnectivity
+import Computability.VPVNP.MotifBlocks
 
 /-!
 # The expander supply motif of a degree refresh

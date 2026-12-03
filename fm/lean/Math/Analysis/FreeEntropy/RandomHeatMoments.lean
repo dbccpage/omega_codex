@@ -1,4 +1,4 @@
-import analysis.free_entropy.RandomMatrixConvergence
+import Analysis.FreeEntropy.RandomMatrixConvergence
 
 namespace OAI
 

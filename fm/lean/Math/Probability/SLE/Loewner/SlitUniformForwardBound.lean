@@ -1,5 +1,5 @@
-import probability.sle.loewner.ReflectedChartLocalBound
-import probability.sle.loewner.CapacityRadiusBound
+import Probability.SLE.Loewner.ReflectedChartLocalBound
+import Probability.SLE.Loewner.CapacityRadiusBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFundedIndexedRouted
-import hierarchy.TaggedWireFundedMiddleReplay
-import hierarchy.TaggedWireFundedFeedReplay
-import hierarchy.TaggedWireFundedElectedReads
+import Hierarchy.TaggedWideFundedIndexedRouted
+import Hierarchy.TaggedWireFundedMiddleReplay
+import Hierarchy.TaggedWireFundedFeedReplay
+import Hierarchy.TaggedWireFundedElectedReads
 
 namespace OAI
 /-! # Original tape, chronological date, and paid operands of the recovered visit -/

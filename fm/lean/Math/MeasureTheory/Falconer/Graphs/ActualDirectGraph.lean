@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.DirectPolicyWitness
-import measure_theory.falconer.angular.AngularStateDropping
-import measure_theory.falconer.estimates.ActualProductEquation13
+import MeasureTheory.Falconer.Recursion.DirectPolicyWitness
+import MeasureTheory.Falconer.Angular.AngularStateDropping
+import MeasureTheory.Falconer.Estimates.ActualProductEquation13
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.ExponentialLevels
+import Analysis.DirectCrouzeix.ExponentialLevels
 
 namespace OAI
 

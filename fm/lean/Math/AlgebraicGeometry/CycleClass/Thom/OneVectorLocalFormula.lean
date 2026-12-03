@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.VectorLocalFormula
-import algebraic_geometry.cycle_class.thom.IsolatedOneSection
+import AlgebraicGeometry.CycleClass.Thom.VectorLocalFormula
+import AlgebraicGeometry.CycleClass.Thom.IsolatedOneSection
 
 /-! # One Vector Local Formula -/
 

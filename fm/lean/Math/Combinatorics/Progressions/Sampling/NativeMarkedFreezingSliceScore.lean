@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.NormalizedResidueBlockCells
-import combinatorics.progressions.lattices.ResidueBlockLongSideBudget
+import Combinatorics.Progressions.Lattices.NormalizedResidueBlockCells
+import Combinatorics.Progressions.Lattices.ResidueBlockLongSideBudget
 
 namespace OAI
 

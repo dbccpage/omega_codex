@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FilteredComparison
+import NumberTheory.TotientAsymptotic.FilteredComparison
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

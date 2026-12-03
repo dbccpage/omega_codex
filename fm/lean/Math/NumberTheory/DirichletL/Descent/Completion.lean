@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.descent.IdealMasks
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Descent.IdealMasks
 
 namespace OAI
 

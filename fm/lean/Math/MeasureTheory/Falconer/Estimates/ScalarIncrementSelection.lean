@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarEnergyRefinement
+import MeasureTheory.Falconer.Estimates.ScalarEnergyRefinement
 import Mathlib.Combinatorics.Pigeonhole
 
 namespace OAI

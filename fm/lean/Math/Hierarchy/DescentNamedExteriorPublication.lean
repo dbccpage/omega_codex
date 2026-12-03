@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedExteriorRows
-import hierarchy.DescentExteriorReelLayout
+import Hierarchy.DescentNamedExteriorRows
+import Hierarchy.DescentExteriorReelLayout
 
 namespace OAI
 /-! # Authentic published native matrix of a named epoch path -/

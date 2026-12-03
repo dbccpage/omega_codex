@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.OpenPushforward
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Functor
-import algebraic_geometry.crystalline.cohomology.InjectiveProductsCore
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.OpenPushforward
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveProductsCore
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # Cech Terms -/

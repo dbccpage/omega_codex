@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.LocalGeneratorOrbit
-import group_theory.polycyclic_recognition.algebra.CoordinateSchemeSubmersion
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateTopology
-import group_theory.polycyclic_recognition.algebra.AdmissibleConjugateScheme
+import GroupTheory.PolycyclicRecognition.Algebra.LocalGeneratorOrbit
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateSchemeSubmersion
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateTopology
+import GroupTheory.PolycyclicRecognition.Algebra.AdmissibleConjugateScheme
 
 namespace OAI
 

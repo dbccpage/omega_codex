@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.MonoResidueFields
-import algebraic_geometry.picard.theta_construction.RelativeLocalEquations
-import algebraic_geometry.picard.theta_construction.RelativeTriviality
+import RepresentationTheory.Theta.Geometric.MonoResidueFields
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeLocalEquations
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeTriviality
 
 /-! # Relative Fiber Triviality -/
 

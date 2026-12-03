@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalGraphPositions
+import Hierarchy.DescentTerminalGraphPositions
 
 namespace OAI
 /-! # The two ends of a real terminal cable issue identical port-row queries -/

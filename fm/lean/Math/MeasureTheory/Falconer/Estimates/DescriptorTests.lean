@@ -1,8 +1,8 @@
-import measure_theory.falconer.estimates.TestWidths
-import measure_theory.falconer.estimates.ConditionalCollision
-import measure_theory.falconer.geometry.ConditionalProjectionTest
-import measure_theory.falconer.estimates.ParallelGood
-import measure_theory.falconer.recursion.PolicyDescriptors
+import MeasureTheory.Falconer.Estimates.TestWidths
+import MeasureTheory.Falconer.Estimates.ConditionalCollision
+import MeasureTheory.Falconer.Geometry.ConditionalProjectionTest
+import MeasureTheory.Falconer.Estimates.ParallelGood
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
 
 namespace OAI
 

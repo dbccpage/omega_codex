@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootCentralizer
+import NumberTheory.DukePrimeDegree.Dynamics.RootCentralizer
 
 namespace OAI
 

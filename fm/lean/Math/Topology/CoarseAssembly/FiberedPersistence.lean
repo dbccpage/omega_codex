@@ -1,9 +1,9 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.FiniteWindingIndex
-import topology.coarse_assembly.RipsFamilyRestriction
-import topology.coarse_assembly.RipsPathCoarsening
-import topology.coarse_assembly.ConcreteSpaces
-import topology.coarse_assembly.Persistence
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.FiniteWindingIndex
+import Topology.CoarseAssembly.RipsFamilyRestriction
+import Topology.CoarseAssembly.RipsPathCoarsening
+import Topology.CoarseAssembly.ConcreteSpaces
+import Topology.CoarseAssembly.Persistence
 
 namespace OAI
 

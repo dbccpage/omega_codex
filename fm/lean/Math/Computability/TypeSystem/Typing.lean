@@ -1,4 +1,4 @@
-import computability.type_system.Reduction
+import Computability.TypeSystem.Reduction
 
 namespace OAI
 

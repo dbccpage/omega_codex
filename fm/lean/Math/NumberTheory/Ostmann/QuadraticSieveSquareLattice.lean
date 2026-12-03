@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveSmoothed
-import number_theory.ostmann.QuadraticSieveSquareIntegralBase
+import NumberTheory.Ostmann.QuadraticSieveSmoothed
+import NumberTheory.Ostmann.QuadraticSieveSquareIntegralBase
 
 namespace OAI
 

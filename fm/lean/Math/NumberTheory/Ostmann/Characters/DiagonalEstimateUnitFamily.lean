@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateExternal
-import number_theory.ostmann.characters.DiagonalEstimateUnitEnergy
-import number_theory.ostmann.characters.TemplateConstituentNormFixed
+import NumberTheory.Ostmann.Characters.DiagonalEstimateExternal
+import NumberTheory.Ostmann.Characters.DiagonalEstimateUnitEnergy
+import NumberTheory.Ostmann.Characters.TemplateConstituentNormFixed
 
 namespace OAI
 

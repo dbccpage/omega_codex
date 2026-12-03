@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.fourier.FrequencyTwists
+import NumberTheory.DirichletL.Fourier.FrequencyTwists
 
 namespace OAI
 

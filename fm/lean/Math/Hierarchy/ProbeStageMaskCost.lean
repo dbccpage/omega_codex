@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageScanCost
+import Hierarchy.ProbeStageScanCost
 
 namespace OAI
 /-! # Fallbacks and linear charges for the actual masked coloring trajectory -/

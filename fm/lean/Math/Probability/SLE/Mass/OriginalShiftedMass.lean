@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassRemaining
-import probability.sle.stochastic.ProgressiveStoppedTime
+import Probability.SLE.Mass.CanonicalMassRemaining
+import Probability.SLE.Stochastic.ProgressiveStoppedTime
 
 namespace OAI
 

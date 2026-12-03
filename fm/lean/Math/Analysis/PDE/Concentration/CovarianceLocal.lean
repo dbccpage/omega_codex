@@ -1,4 +1,4 @@
-import analysis.pde.concentration.CurrentCovariance
+import Analysis.PDE.Concentration.CurrentCovariance
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

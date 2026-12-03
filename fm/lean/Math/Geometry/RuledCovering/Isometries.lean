@@ -1,4 +1,4 @@
-import geometry.ruled_covering.HyperbolicCover
+import Geometry.RuledCovering.HyperbolicCover
 
 namespace OAI
 

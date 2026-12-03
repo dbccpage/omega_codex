@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
 
 /-! # Specializing the frozen calendar on a returned route check -/
 

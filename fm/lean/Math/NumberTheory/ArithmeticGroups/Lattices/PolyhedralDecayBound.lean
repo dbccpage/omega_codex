@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.lie.AutomorphismTransversal
+import NumberTheory.ArithmeticGroups.Lattices.Lie.AutomorphismTransversal
 
 /-! # Polyhedral Decay Bound -/
 

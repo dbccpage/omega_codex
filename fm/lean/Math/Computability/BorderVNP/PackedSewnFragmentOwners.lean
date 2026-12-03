@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnWireRoster
-import computability.border_vnp.PackedSewnFragmentJoin
+import Computability.BorderVNP.PackedSewnWireRoster
+import Computability.BorderVNP.PackedSewnFragmentJoin
 
 /-! # Real owners of the joined exterior fragment passes -/
 

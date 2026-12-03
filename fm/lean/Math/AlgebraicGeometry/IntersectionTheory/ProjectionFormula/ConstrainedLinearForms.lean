@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.AffineNeighborhood
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.AffineNeighborhood
 
 /-! # Constrained Linear Forms -/
 

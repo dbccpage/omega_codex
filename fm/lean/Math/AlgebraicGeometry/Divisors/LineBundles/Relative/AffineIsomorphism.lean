@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.relative.AffineMap
+import AlgebraicGeometry.Divisors.LineBundles.Relative.AffineMap
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Affine Isomorphism -/

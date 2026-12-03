@@ -1,4 +1,4 @@
-import analysis.tree_potential.StartModulus
+import Analysis.TreePotential.StartModulus
 
 namespace OAI
 

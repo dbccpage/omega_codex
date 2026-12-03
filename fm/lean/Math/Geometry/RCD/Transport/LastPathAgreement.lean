@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PathAgreement
+import Geometry.RCD.Transport.PathAgreement
 
 namespace OAI
 

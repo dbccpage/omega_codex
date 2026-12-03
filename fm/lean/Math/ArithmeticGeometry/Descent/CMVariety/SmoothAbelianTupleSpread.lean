@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.RestrictedTupleComparison
-import arithmetic_geometry.descent.cm_variety.SmoothTwoStageCoefficients
+import ArithmeticGeometry.Descent.CMVariety.RestrictedTupleComparison
+import ArithmeticGeometry.Descent.CMVariety.SmoothTwoStageCoefficients
 
 /-! # Smooth Abelian Tuple Spread -/
 

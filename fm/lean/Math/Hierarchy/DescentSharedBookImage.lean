@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedBookScan
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentSharedBookScan
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # The shared scalar fallback book mounted from its public finite coordinates -/

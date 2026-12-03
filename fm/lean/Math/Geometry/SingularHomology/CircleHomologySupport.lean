@@ -1,9 +1,9 @@
-import dynamics.entropy_counterexample.CircleDoublingChains
-import geometry.singular_homology.SingularSimplexCircleLift
-import geometry.singular_homology.HomologyEvaluation
-import dynamics.entropy_counterexample.CircleClockDoubling
-import dynamics.entropy_counterexample.SphereSquareEquator
-import dynamics.entropy_counterexample.CircleWindingCocycle
+import Dynamics.EntropyCounterexample.CircleDoublingChains
+import Geometry.SingularHomology.SingularSimplexCircleLift
+import Geometry.SingularHomology.HomologyEvaluation
+import Dynamics.EntropyCounterexample.CircleClockDoubling
+import Dynamics.EntropyCounterexample.SphereSquareEquator
+import Dynamics.EntropyCounterexample.CircleWindingCocycle
 
 namespace OAI
 

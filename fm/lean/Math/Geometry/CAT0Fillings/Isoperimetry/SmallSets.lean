@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.isoperimetry.SmallCells
+import Geometry.CAT0Fillings.Isoperimetry.SmallCells
 
 namespace OAI
 

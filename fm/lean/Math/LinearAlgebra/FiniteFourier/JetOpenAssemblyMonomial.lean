@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.JetOpenAssemblyMatrix
-import linear_algebra.finite_fourier.JetOpenAssemblyBasis
-import linear_algebra.finite_fourier.DyadicLayerCost
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyMatrix
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyBasis
+import LinearAlgebra.FiniteFourier.DyadicLayerCost
 
 /-! # Synchronized layers on jet coordinates
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeakFluxConstant
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeakFluxConstant
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

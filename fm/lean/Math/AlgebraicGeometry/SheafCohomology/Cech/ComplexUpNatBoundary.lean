@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatCoordinates
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatCoordinates
 
 /-! # Complex Up Nat Boundary -/
 

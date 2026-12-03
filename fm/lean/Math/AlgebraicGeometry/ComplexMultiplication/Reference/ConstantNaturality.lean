@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantInverseImageNaturality
-import algebraic_geometry.complex_multiplication.reference.InverseImageMap
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantInverseImageNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.InverseImageMap
 
 /-! # Constant Naturality -/
 

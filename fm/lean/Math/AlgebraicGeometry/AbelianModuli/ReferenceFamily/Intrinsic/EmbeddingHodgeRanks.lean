@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingHodgeCriterion
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingPeriodProjection
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingHodgeCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingPeriodProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
 
 /-! # Embedding Hodge Ranks -/
 

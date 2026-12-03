@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.ProjectionFailureSequence
+import Geometry.RCD.Harmonic.ProjectionFailureSequence
 
 namespace OAI
 

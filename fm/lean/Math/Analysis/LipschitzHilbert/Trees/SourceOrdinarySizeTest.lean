@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityKeepers
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
-import analysis.lipschitz_hilbert.trees.SourceDensityScaledForest
+import Analysis.LipschitzHilbert.Trees.SourceDensityKeepers
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceDensityScaledForest
 
 namespace OAI
 

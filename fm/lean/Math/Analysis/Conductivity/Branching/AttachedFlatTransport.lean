@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalFlatTransport
-import analysis.conductivity.flux.AttachedFlatTensor
+import Analysis.Conductivity.Branching.PhysicalFlatTransport
+import Analysis.Conductivity.Flux.AttachedFlatTensor
 
 namespace OAI
 

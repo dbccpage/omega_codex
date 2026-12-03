@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.ArithmeticSize
-import combinatorics.matching_count.machines.CoinTM1Finite
-import combinatorics.matching_count.tapes.PhysicalAlphabet
-import combinatorics.matching_count.tapes.CoinSupport
+import Combinatorics.MatchingCount.Arithmetic.ArithmeticSize
+import Combinatorics.MatchingCount.Machines.CoinTM1Finite
+import Combinatorics.MatchingCount.Tapes.PhysicalAlphabet
+import Combinatorics.MatchingCount.Tapes.CoinSupport
 
 namespace OAI
 

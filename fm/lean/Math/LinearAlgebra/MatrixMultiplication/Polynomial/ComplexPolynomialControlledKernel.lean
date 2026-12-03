@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialLocalConstruction
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialLocalConstruction
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentReadyGeometryPhase
+import Hierarchy.DescentReadyGeometryPhase
 
 namespace OAI
 /-! # Word work and names of the complete native donor geometry phase -/

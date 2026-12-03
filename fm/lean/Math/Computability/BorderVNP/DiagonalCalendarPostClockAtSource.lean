@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPhysicalPostOperands
-import computability.border_vnp.DiagonalWriterPostLayout
+import Computability.BorderVNP.DiagonalCalendarPhysicalPostOperands
+import Computability.BorderVNP.DiagonalWriterPostLayout
 
 /-! # Scalar clock read directly from the deployed physical post request -/
 

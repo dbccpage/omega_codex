@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.NuclearTensorMap
+import Analysis.WeakInfiniteness.NuclearTensorMap
 
 namespace OAI
 

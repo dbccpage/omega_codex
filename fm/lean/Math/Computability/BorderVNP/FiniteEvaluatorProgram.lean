@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteEvaluatorPublicPhase
-import computability.border_vnp.FiniteEvaluatorPrepareReports
-import computability.border_vnp.FiniteEvaluatorCells
-import computability.border_vnp.FiniteEvaluatorCubePacket
-import computability.border_vnp.FiniteProfileContinuation
+import Computability.BorderVNP.FiniteEvaluatorPublicPhase
+import Computability.BorderVNP.FiniteEvaluatorPrepareReports
+import Computability.BorderVNP.FiniteEvaluatorCells
+import Computability.BorderVNP.FiniteEvaluatorCubePacket
+import Computability.BorderVNP.FiniteProfileContinuation
 
 /-! # The closed word-RAM evaluator for the finite-field diagonal
 

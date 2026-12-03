@@ -1,5 +1,5 @@
-import analysis.pde.green.localized.FiberCutoff
-import analysis.pde.green.physical.FullProjection
+import Analysis.PDE.Green.Localized.FiberCutoff
+import Analysis.PDE.Green.Physical.FullProjection
 
 /-! Uniform weighted cutoff control for a time-local extension of the actual
 rational fiber defining function. -/

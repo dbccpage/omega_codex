@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.GridFactorWord
-import linear_algebra.finite_fourier.WorkingGroup
+import LinearAlgebra.FiniteFourier.GridFactorWord
+import LinearAlgebra.FiniteFourier.WorkingGroup
 
 /-! # The second application of the occupied-workspace Toeplitz word
 

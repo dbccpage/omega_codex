@@ -1,12 +1,12 @@
-import geometry.rcd.heat.BakryLedouxScalarBochner
-import geometry.rcd.heat.NonpositiveBakryLedoux
-import geometry.rcd.coordinates.BoundedRegularLocalization
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
-import geometry.rcd.sobolev.CompactEnergyDensity
-import geometry.rcd.sobolev.CompactBochnerTest
-import geometry.rcd.sobolev.WeakLaplacianMixedSourceL2
-import geometry.rcd.sobolev.BochnerTestForm
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Heat.BakryLedouxScalarBochner
+import Geometry.RCD.Heat.NonpositiveBakryLedoux
+import Geometry.RCD.Coordinates.BoundedRegularLocalization
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Sobolev.CompactEnergyDensity
+import Geometry.RCD.Sobolev.CompactBochnerTest
+import Geometry.RCD.Sobolev.WeakLaplacianMixedSourceL2
+import Geometry.RCD.Sobolev.BochnerTestForm
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

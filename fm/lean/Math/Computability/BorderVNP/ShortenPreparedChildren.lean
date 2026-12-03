@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPreparedLabels
-import computability.border_vnp.ShortenPlacedStep
+import Computability.BorderVNP.ShortenPreparedLabels
+import Computability.BorderVNP.ShortenPlacedStep
 
 /-!
 # Charging and reindexing the actual children of a combining step

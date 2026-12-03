@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredWindow
-import hierarchy.DescentPackedEpochShelfLayout
-import hierarchy.DescentOrdinaryCountDates
-import hierarchy.DescentNamedRegisteredStaticCore
+import Hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentPackedEpochShelfLayout
+import Hierarchy.DescentOrdinaryCountDates
+import Hierarchy.DescentNamedRegisteredStaticCore
 
 namespace OAI
 /-! # Date-indexed packed ballot shelves in the register calendar -/

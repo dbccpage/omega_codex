@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpScheduleRuntime
-import algorithms.subexponential_sat.SubexpLayoutSpec
-import algorithms.subexponential_sat.DyadicSchedule
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpScheduleRuntime
+import Algorithms.SubexponentialSAT.SubexpLayoutSpec
+import Algorithms.SubexponentialSAT.DyadicSchedule
 
 namespace OAI.Algorithms
 

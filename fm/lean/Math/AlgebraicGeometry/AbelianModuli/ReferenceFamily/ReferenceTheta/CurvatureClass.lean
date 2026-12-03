@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.ConnectionCech
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.LogarithmicDefect
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveCurvatureDefect
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.ConnectionCech
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.LogarithmicDefect
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveCurvatureDefect
 
 /-! # Curvature Class -/
 

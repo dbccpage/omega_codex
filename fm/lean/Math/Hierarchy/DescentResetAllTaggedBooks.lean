@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRegisteredOperandRows
-import hierarchy.DescentEncodedBookTags
+import Hierarchy.DescentResetRegisteredOperandRows
+import Hierarchy.DescentEncodedBookTags
 
 namespace OAI
 /-! # The physical reset return publishes a common tagged operand archive -/

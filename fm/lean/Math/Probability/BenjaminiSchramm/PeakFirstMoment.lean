@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakLayerEstimate
+import Probability.BenjaminiSchramm.PeakLayerEstimate
 
 namespace OAI
 

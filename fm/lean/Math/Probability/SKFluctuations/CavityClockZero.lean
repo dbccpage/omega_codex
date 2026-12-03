@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.ActualPairCut
-import probability.sk_fluctuations.VarianceJet
+import Probability.SKFluctuations.ActualPairCut
+import Probability.SKFluctuations.VarianceJet
 
 namespace OAI
 

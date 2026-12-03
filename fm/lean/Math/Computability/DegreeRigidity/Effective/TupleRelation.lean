@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.TupleFormula
-import computability.degree_rigidity.set_models.InternalContainer
+import Computability.DegreeRigidity.Effective.TupleFormula
+import Computability.DegreeRigidity.SetModels.InternalContainer
 
 namespace OAI
 

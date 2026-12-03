@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.SmoothFormD
+import Analysis.DifferentialForms.Manifold.SmoothFormD
 import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 import Mathlib.Data.Fin.Tuple.Basic
 

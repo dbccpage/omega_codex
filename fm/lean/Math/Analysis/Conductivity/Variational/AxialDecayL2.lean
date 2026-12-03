@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.SpectralTrace
-import analysis.conductivity.fourier.CylinderFourier
+import Analysis.Conductivity.Fourier.SpectralTrace
+import Analysis.Conductivity.Fourier.CylinderFourier
 
 namespace OAI
 

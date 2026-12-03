@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorLimitingGG
-import probability.invariant_ising.spectral.SpectralGGGeometry
+import Probability.InvariantIsing.Arrays.TensorLimitingGG
+import Probability.InvariantIsing.Spectral.SpectralGGGeometry
 
 namespace OAI
 

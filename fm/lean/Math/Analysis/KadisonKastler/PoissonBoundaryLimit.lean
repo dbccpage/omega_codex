@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PoissonVectorAverage
-import analysis.kadison_kastler.SmoothedNormalizerLimit
+import Analysis.KadisonKastler.PoissonVectorAverage
+import Analysis.KadisonKastler.SmoothedNormalizerLimit
 import Mathlib.Analysis.Complex.Circle
 
 namespace OAI

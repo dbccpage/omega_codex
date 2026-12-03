@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.PrimePrincipal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.PrimePrincipal
 import Mathlib.RingTheory.Ideal.UFD
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 

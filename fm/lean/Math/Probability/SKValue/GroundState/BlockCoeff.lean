@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.RotatedCoefficients
+import Probability.SKValue.GroundState.RotatedCoefficients
 
 namespace OAI
 

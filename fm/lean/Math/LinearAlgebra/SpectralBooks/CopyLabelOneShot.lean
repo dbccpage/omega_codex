@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.CopyLabelDegeneration
-import linear_algebra.spectral_books.CopyLabelOutput
-import linear_algebra.spectral_books.RawPriceTransport
-import linear_algebra.spectral_books.SpectralSublevels
+import LinearAlgebra.SpectralBooks.CopyLabelDegeneration
+import LinearAlgebra.SpectralBooks.CopyLabelOutput
+import LinearAlgebra.SpectralBooks.RawPriceTransport
+import LinearAlgebra.SpectralBooks.SpectralSublevels
 
 /-! # Spectral estimate for a single shared-label degeneration -/
 

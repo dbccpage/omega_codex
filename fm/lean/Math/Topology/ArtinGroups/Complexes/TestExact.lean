@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.FiniteHomotopySetoid
-import topology.artin_groups.complexes.TestUpperBound
-import topology.artin_groups.complexes.ScalarSupportedCochainShift
+import Topology.ArtinGroups.Complexes.FiniteHomotopySetoid
+import Topology.ArtinGroups.Complexes.TestUpperBound
+import Topology.ArtinGroups.Complexes.ScalarSupportedCochainShift
 
 namespace OAI
 

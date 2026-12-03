@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.HeightMeanValue
+import Geometry.Perimeter.Regularity.HeightMeanValue
 
 namespace OAI
 

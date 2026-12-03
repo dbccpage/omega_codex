@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingNetwork
-import three_flat.routing.CallBatches
-import hierarchy.TaggedShorterFields
+import Computability.BorderVNP.CrossingNetwork
+import ThreeFlat.Routing.CallBatches
+import Hierarchy.TaggedShorterFields
 
 namespace OAI
 /-! # Full cable assignments from canonical uniform terminal words -/

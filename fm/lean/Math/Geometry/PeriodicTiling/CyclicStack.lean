@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.Stacking
+import Geometry.PeriodicTiling.Stacking
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 
 namespace OAI

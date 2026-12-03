@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.repetition.SelectedJointGame
-import computability.vertex_cover.repetition.QuestionMarginal
-import computability.vertex_cover.repetition.DistributionMaps
-import computability.vertex_cover.repetition.SelectedCommon
+import Computability.VertexCover.Repetition.SelectedJointGame
+import Computability.VertexCover.Repetition.QuestionMarginal
+import Computability.VertexCover.Repetition.DistributionMaps
+import Computability.VertexCover.Repetition.SelectedCommon
 
 namespace OAI
 

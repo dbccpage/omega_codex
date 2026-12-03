@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentResetControlCuts
-import hierarchy.DescentNamedPriorVenueRoom
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetControlCuts
+import Hierarchy.DescentNamedPriorVenueRoom
 
 namespace OAI
 /-! The receiver's control columns read the shape-major scene and the two banks

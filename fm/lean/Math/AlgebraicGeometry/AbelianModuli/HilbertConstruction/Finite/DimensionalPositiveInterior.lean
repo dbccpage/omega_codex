@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConvexPositiveFunctionalInterior
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.BasisInteriorWitness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConvexPositiveFunctionalInterior
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.BasisInteriorWitness
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # Dimensional Positive Interior -/

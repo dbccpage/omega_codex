@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.PeriodFieldAction
-import algebraic_geometry.abelian_moduli.reference_family.PeriodActionLieRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.PeriodFieldAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodActionLieRanks
 
 /-! # Field Eigenspaces -/
 

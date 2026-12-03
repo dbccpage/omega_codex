@@ -1,4 +1,4 @@
-import analysis.free_entropy.Signal
+import Analysis.FreeEntropy.Signal
 
 namespace OAI
 

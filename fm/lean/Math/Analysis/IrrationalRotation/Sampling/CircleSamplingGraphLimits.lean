@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.sampling.CircleSamplingGraph
-import analysis.irrational_rotation.analysis.GraphMeasureConvergence
-import analysis.irrational_rotation.analysis.L2UniformAbsoluteContinuity
-import analysis.irrational_rotation.sampling.CirclePhaseTails
+import Analysis.IrrationalRotation.Sampling.CircleSamplingGraph
+import Analysis.IrrationalRotation.Analysis.GraphMeasureConvergence
+import Analysis.IrrationalRotation.Analysis.L2UniformAbsoluteContinuity
+import Analysis.IrrationalRotation.Sampling.CirclePhaseTails
 
 namespace OAI
 

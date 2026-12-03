@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.DistinguishedRoughness
-import number_theory.cubic_moment.estimates.GeometricPrimeBins
-import number_theory.cubic_moment.decomposition.StoppedPrimePredicate
+import NumberTheory.CubicMoment.Decomposition.DistinguishedRoughness
+import NumberTheory.CubicMoment.Estimates.GeometricPrimeBins
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimePredicate
 
 namespace OAI
 

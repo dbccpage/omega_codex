@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CountableReferenceBallImages
-import representation_theory.theta.geometric.holomorphic.ImageMeasure
+import RepresentationTheory.Theta.Geometric.CountableReferenceBallImages
+import RepresentationTheory.Theta.Geometric.Holomorphic.ImageMeasure
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 /-! # Component Dimension Lower -/

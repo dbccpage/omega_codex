@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DispersionCommonFactors
-import number_theory.cubic_moment.estimates.GramOperator
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicMoment.Estimates.DispersionCommonFactors
+import NumberTheory.CubicMoment.Estimates.GramOperator
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

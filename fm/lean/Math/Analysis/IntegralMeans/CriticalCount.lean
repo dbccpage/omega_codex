@@ -1,4 +1,4 @@
-import analysis.integral_means.LevelIndex
+import Analysis.IntegralMeans.LevelIndex
 
 namespace OAI
 

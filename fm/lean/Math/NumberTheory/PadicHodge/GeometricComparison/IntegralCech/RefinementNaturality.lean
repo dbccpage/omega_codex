@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.cech.IdentityRefinement
-import number_theory.padic_hodge.geometric_comparison.de_rham.IdentityForms
-import number_theory.padic_hodge.geometric_comparison.integral_cech.Naturality
-import number_theory.padic_hodge.geometric_comparison.de_rham.Functor
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinementCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.Cech.IdentityRefinement
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.IdentityForms
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.Naturality
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Functor
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinementCoefficient
 
 /-! # Refinement Naturality -/
 

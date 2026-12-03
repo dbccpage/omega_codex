@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.GlobalGraphPowerParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.GlobalGraphPowerParameter
 
 /-! # Polarization Parameter -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedDonors
-import hierarchy.DescentPackedPrivateStage
+import Hierarchy.DescentIssuedDonors
+import Hierarchy.DescentPackedPrivateStage
 
 namespace OAI
 /-! # Advancing the private archive word from the real matched donor column -/

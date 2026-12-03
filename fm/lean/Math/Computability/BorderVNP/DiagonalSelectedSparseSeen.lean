@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalSeedExtrasSparseSeen
-import computability.border_vnp.DiagonalPublishedCallPlacement
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalSeedExtrasSparseSeen
+import Computability.BorderVNP.DiagonalPublishedCallPlacement
 
 /-! # The exact private call of the selected signed seed and real received proposal -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshPaddingHeader
+import Computability.NearSquareRoot.PhysicalWalshPaddingHeader
 
 /-! # Padding and depth from runtime template parameters
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Zero Sections -/
 

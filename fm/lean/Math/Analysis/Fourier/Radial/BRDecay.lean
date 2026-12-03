@@ -1,6 +1,6 @@
-import analysis.fourier.radial.BRAsymptotic
-import analysis.fourier.radial.BRFourier
-import analysis.fourier.radial.Decay
+import Analysis.Fourier.Radial.BRAsymptotic
+import Analysis.Fourier.Radial.BRFourier
+import Analysis.Fourier.Radial.Decay
 
 open OAI.Analysis.Fourier.Wave
 

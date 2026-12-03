@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothPhysicalPullback
+import Analysis.CircleDomains.Sobolev.SmoothPhysicalPullback
 
 namespace OAI
 

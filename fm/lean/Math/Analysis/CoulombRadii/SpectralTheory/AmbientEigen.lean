@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.SortedCut
-import analysis.coulomb_radii.spectral_theory.SectorBottomBridge
-import analysis.coulomb_radii.form_domain.H1Pairing
+import Analysis.CoulombRadii.FormDomain.SortedCut
+import Analysis.CoulombRadii.SpectralTheory.SectorBottomBridge
+import Analysis.CoulombRadii.FormDomain.H1Pairing
 
 namespace OAI
 

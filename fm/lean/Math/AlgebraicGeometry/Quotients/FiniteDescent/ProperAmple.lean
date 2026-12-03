@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.Ample
-import algebraic_geometry.quotients.finite_descent.AmplePullbackIs
-import algebraic_geometry.quotients.finite_descent.LineTrivializationOf
-import algebraic_geometry.quotients.finite_descent.GeometricPointsOf
+import AlgebraicGeometry.Quotients.FiniteDescent.Ample
+import AlgebraicGeometry.Quotients.FiniteDescent.AmplePullbackIs
+import AlgebraicGeometry.Quotients.FiniteDescent.LineTrivializationOf
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricPointsOf
 
 /-! # Proper Ample -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPrivateMaskVolume
-import hierarchy.DescentResetEvidenceCoefficient
-import hierarchy.DescentResetSelectedRootRooms
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentResetPrivateMaskVolume
+import Hierarchy.DescentResetEvidenceCoefficient
+import Hierarchy.DescentResetSelectedRootRooms
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! Charge the private mask period at the selected root operand width of this reset date. -/

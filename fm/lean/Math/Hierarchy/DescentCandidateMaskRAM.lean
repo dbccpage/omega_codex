@@ -1,5 +1,5 @@
-import hierarchy.DescentGatheredLookupWords
-import hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentGatheredLookupWords
+import Hierarchy.DescentResetFieldAssembler
 
 namespace OAI
 /-! # The shared packed presence, endpoint and grain mask for reset candidates -/

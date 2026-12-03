@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GradedAbsoluteClass
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteProjection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedAbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteProjection
 
 /-! # Class Degree Pullback -/
 

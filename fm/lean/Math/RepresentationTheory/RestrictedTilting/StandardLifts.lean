@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.WeightBounds
+import RepresentationTheory.RestrictedTilting.WeightBounds
 
 namespace OAI
 

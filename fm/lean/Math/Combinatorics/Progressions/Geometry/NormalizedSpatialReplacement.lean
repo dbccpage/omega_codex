@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NormalizedImageMask
-import combinatorics.progressions.estimates.PeelingDecomposition
-import combinatorics.progressions.probability.NormalizedJetDensitySupport
+import Combinatorics.Progressions.Estimates.NormalizedImageMask
+import Combinatorics.Progressions.Estimates.PeelingDecomposition
+import Combinatorics.Progressions.Probability.NormalizedJetDensitySupport
 
 namespace OAI
 

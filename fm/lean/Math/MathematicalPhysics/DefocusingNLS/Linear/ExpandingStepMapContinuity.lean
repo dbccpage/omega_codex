@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileContinuity
-import mathematical_physics.defocusing_nls.linear.ExpandingStepMap
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStepMap
 
 namespace OAI
 

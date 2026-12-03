@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.RationalLattice21
-import combinatorics.sum_product.alignment.RationalLattice25
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.RationalLattice21
+import Combinatorics.SumProduct.Alignment.RationalLattice25
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.MasterRecovery
-import analysis.coulomb_ionization.variational.WidthKernelAmplitude
-import analysis.coulomb_ionization.radial_bounds.RootMomentCauchyBarrier
+import Analysis.CoulombIonization.Variational.MasterRecovery
+import Analysis.CoulombIonization.Variational.WidthKernelAmplitude
+import Analysis.CoulombIonization.RadialBounds.RootMomentCauchyBarrier
 
 namespace OAI
 

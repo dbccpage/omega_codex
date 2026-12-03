@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereReferenceMeasurePositive
-import geometry.nodal_sets.elliptic.CompactParameterEllipticityLemmas
+import Geometry.NodalSets.Charts.SphereReferenceMeasurePositive
+import Geometry.NodalSets.Elliptic.CompactParameterEllipticityLemmas
 
 namespace OAI
 

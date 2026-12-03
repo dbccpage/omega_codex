@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAFragmentArena
-import computability.border_vnp.RoutingISATypedTaskWindows
-import computability.border_vnp.DiagonalTallyAlign
-import computability.border_vnp.PackedRoutingControls
+import Computability.BorderVNP.RoutingISAFragmentArena
+import Computability.BorderVNP.RoutingISATypedTaskWindows
+import Computability.BorderVNP.DiagonalTallyAlign
+import Computability.BorderVNP.PackedRoutingControls
 
 /-! # Length-only scalar choices for the owned cells and the residue-entry query
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentReferenceFrequency
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentReferenceTermBasic
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanLaws
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentReferenceFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentReferenceTermBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanLaws
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramActual
 
 namespace OAI
 

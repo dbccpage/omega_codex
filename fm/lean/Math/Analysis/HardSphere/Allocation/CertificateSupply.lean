@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.hard_sphere.allocation.CertificateSix
-import analysis.hard_sphere.path_bounds.ShiftTails
-import analysis.hard_sphere.path_bounds.ShiftUniformMGF
-import analysis.hard_sphere.path_bounds.GridTailTransfer
-import analysis.hard_sphere.orbitals.GridLowStationary
-import analysis.hard_sphere.cutoffs.Mesh
+import Analysis.HardSphere.Allocation.CertificateSix
+import Analysis.HardSphere.PathBounds.ShiftTails
+import Analysis.HardSphere.PathBounds.ShiftUniformMGF
+import Analysis.HardSphere.PathBounds.GridTailTransfer
+import Analysis.HardSphere.Orbitals.GridLowStationary
+import Analysis.HardSphere.Cutoffs.Mesh
 
 namespace OAI
 

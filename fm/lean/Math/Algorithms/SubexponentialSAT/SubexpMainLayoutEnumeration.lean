@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLayoutSemantics
-import algorithms.subexponential_sat.subexp.LocalBasisBatchRefinement
-import algorithms.subexponential_sat.subexp.ComputedBankBundle
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLayoutSemantics
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchRefinement
+import Algorithms.SubexponentialSAT.Subexp.ComputedBankBundle
 
 namespace OAI.Algorithms
 

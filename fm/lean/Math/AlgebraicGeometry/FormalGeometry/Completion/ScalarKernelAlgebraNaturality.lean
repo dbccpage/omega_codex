@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ScalarKernelTransition
+import AlgebraicGeometry.FormalGeometry.Completion.ScalarKernelTransition
 
 /-! # Scalar Kernel Algebra Naturality -/
 

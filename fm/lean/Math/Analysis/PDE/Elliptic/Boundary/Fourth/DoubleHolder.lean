@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.fourth.ComposeTensor
-import analysis.normed.function.holder.boundary.LowerJetHolder
-import analysis.pde.schauder.calculus.schauder.HolderPullback
+import Analysis.PDE.Elliptic.Boundary.Fourth.ComposeTensor
+import Analysis.Normed.Function.Holder.Boundary.LowerJetHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
 
 noncomputable section
 open Set Filter

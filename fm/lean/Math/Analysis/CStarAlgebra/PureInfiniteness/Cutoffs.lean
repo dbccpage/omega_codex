@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.OrthogonalSlots
+import Analysis.CStarAlgebra.PureInfiniteness.OrthogonalSlots
 
 namespace OAI
 

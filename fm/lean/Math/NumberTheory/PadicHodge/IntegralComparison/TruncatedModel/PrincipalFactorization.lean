@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSections
-import number_theory.padic_hodge.integral_comparison.truncated_model.Incoming
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalDiagramFactorization
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSections
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Incoming
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalDiagramFactorization
 
 /-! # Principal Factorization -/
 

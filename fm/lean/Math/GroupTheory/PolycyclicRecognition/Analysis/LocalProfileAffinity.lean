@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.LocalGeneratorAccessibility
-import group_theory.polycyclic_recognition.geometry.LocalFlowLabel
-import group_theory.polycyclic_recognition.geometry.FlowStepIteration
+import GroupTheory.PolycyclicRecognition.Algebra.LocalGeneratorAccessibility
+import GroupTheory.PolycyclicRecognition.Geometry.LocalFlowLabel
+import GroupTheory.PolycyclicRecognition.Geometry.FlowStepIteration
 
 namespace OAI
 

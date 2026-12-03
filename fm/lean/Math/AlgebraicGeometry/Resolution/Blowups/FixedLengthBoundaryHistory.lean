@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.control_prefix.IdealTransforms
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceLength
-import algebraic_geometry.resolution.blowups.finite.BoundaryHistoryExtension
-import algebraic_geometry.resolution.blowups.global.SequenceHistoryLabels
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.IdealTransforms
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceLength
+import AlgebraicGeometry.Resolution.Blowups.Finite.BoundaryHistoryExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceHistoryLabels
 
 /-! # Fixed Length Boundary History -/
 

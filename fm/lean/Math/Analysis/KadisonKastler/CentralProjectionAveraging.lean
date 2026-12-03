@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CentralProjectionComparison
+import Analysis.KadisonKastler.CentralProjectionComparison
 
 namespace OAI
 

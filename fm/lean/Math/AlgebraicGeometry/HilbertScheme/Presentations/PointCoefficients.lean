@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.GermNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.GermNaturality
 import Mathlib.AlgebraicGeometry.Stalk
 
 /-! # Point Coefficients -/

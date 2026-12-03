@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialApproximation
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
 import Lean.Elab.Tactic.Omega
 
 open OAI.LinearAlgebra.MatrixExponent

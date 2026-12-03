@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.LocalMinimalOf
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalMinimalOf
 
 /-! # Local Differential Normal Form -/
 

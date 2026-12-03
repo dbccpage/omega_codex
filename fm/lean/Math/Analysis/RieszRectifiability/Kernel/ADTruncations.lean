@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.TruncationIntegrability
+import Analysis.RieszRectifiability.Kernel.TruncationIntegrability
 
 namespace OAI
 

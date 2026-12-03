@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripDirectoryCore
-import hierarchy.ProtocolRAMStoredMarkFlags
+import Hierarchy.ProbeStripDirectoryCore
+import Hierarchy.ProtocolRAMStoredMarkFlags
 
 namespace OAI
 /-! # The retained DFS cells, signed flags and header at a later acquired strip -/

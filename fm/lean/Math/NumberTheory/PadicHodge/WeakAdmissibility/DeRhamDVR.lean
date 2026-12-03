@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.DeRhamEmbedding
-import number_theory.padic_hodge.weak_admissibility.PrincipalCompletion
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamEmbedding
+import NumberTheory.PadicHodge.WeakAdmissibility.PrincipalCompletion
 
 /-! # De Rham DVR -/
 

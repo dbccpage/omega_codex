@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.SectionCartierRegular
+import NumberTheory.PiExponent.Geometry.SectionCartierRegular
 
 namespace OAI
 

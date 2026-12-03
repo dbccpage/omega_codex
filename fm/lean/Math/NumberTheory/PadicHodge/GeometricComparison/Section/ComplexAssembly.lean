@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctor
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctor
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
 
 /-! # Complex Assembly -/
 

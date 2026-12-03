@@ -1,4 +1,4 @@
-import hierarchy.DescentParallelIncidentStream
+import Hierarchy.DescentParallelIncidentStream
 
 namespace OAI
 /-! # Produce each directed local position from all neighbors by the paid short comparison scan -/

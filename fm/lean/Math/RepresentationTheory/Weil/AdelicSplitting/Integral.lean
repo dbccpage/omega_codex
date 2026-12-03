@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.Characters
-import representation_theory.weil.adelic_splitting.CentralProduct
+import RepresentationTheory.Weil.AdelicSplitting.Characters
+import RepresentationTheory.Weil.AdelicSplitting.CentralProduct
 
 /-! # Integral -/
 

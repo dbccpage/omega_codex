@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.DevelopmentDeck
-import geometry.hyperbolic_groups.DevelopmentProper
+import Geometry.HyperbolicGroups.DevelopmentDeck
+import Geometry.HyperbolicGroups.DevelopmentProper
 
 namespace OAI
 

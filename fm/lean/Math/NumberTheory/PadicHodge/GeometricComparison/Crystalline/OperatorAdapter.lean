@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.FrobeniusAdapter
-import number_theory.padic_hodge.geometric_comparison.crystalline.CoefficientAdapter
+import NumberTheory.PadicHodge.GeometricComparison.FrobeniusAdapter
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.CoefficientAdapter
 
 /-! # Operator Adapter -/
 

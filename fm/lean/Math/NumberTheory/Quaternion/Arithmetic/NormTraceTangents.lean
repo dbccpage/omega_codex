@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.SimultaneousNormClosure
-import number_theory.quaternion.arithmetic.ProductCurveTangents
+import NumberTheory.Quaternion.Arithmetic.SimultaneousNormClosure
+import NumberTheory.Quaternion.Arithmetic.ProductCurveTangents
 
 /-! # Norm Trace Tangents -/
 

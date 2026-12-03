@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.LocalPhysicalCorrection
+import Analysis.Conductivity.Sources.LocalPhysicalCorrection
 
 namespace OAI
 

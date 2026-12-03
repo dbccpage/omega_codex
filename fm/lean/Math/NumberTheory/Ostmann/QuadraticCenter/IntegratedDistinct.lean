@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.WeightedRepeat
+import NumberTheory.Ostmann.QuadraticCenter.WeightedRepeat
 
 namespace OAI
 

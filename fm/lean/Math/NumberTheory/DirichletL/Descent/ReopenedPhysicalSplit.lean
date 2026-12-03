@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ReopenedBlocks
-import number_theory.dirichlet_l.descent.FirstRetainedPhysical
+import NumberTheory.DirichletL.Descent.ReopenedBlocks
+import NumberTheory.DirichletL.Descent.FirstRetainedPhysical
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.GaussianProduct
+import RepresentationTheory.Theta.Adelic.GaussianProduct
 
 /-! # Gaussian Evaluation -/
 

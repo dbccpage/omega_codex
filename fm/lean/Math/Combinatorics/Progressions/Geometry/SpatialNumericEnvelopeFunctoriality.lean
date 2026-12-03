@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointSource
-import combinatorics.progressions.estimates.BoundedAnisotropicTupleChoices
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointSource
+import Combinatorics.Progressions.Estimates.BoundedAnisotropicTupleChoices
 
 namespace OAI
 

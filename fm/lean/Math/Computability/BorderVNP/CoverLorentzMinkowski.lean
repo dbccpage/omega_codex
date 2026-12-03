@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzMatrix
+import Computability.BorderVNP.CoverLorentzMatrix
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.LinearAlgebra.Countable
 import Mathlib.MeasureTheory.Group.GeometryOfNumbers

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.InvariantSubspaces
+import Analysis.WeakInfiniteness.InvariantSubspaces
 
 namespace OAI
 

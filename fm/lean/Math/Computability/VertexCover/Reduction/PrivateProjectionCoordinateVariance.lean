@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.SeparatorBoundCube
-import computability.vertex_cover.reduction.PrivateProjectionGroupLower
+import Computability.VertexCover.Analysis.SeparatorBoundCube
+import Computability.VertexCover.Reduction.PrivateProjectionGroupLower
 
 namespace OAI
 

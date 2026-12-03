@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopLatticeDecay
-import analysis.lipschitz_hilbert.packets.PolynomialPacket
+import Analysis.LipschitzHilbert.Estimates.TopLatticeDecay
+import Analysis.LipschitzHilbert.Packets.PolynomialPacket
 
 namespace OAI
 

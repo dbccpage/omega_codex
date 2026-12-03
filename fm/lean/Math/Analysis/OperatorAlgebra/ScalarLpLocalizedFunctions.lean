@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarLpIntervalCommutant
+import Analysis.OperatorAlgebra.ScalarLpIntervalCommutant
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 
 namespace OAI

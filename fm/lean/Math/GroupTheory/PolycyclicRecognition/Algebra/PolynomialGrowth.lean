@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.GromovInput
-import group_theory.polycyclic_recognition.algebra.Nilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.GromovInput
+import GroupTheory.PolycyclicRecognition.Algebra.Nilpotent
 
 namespace OAI
 

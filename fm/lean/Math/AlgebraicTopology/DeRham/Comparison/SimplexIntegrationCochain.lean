@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SmoothSimplexCochains
-import algebraic_topology.de_rham.comparison.SmoothSimplexStokes
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexCochains
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexStokes
 
 /-! # Simplex Integration Cochain -/
 

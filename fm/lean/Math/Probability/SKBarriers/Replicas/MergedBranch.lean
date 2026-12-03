@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.PairRecursion
+import Probability.SKBarriers.Replicas.PairRecursion
 
 namespace OAI
 

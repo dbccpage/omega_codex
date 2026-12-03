@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainBoot
-import algorithms.subexponential_sat.SubexpLeafContract
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainBoot
+import Algorithms.SubexponentialSAT.SubexpLeafContract
 
 namespace OAI.Algorithms
 

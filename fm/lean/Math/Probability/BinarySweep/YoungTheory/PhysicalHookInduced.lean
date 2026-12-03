@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.representations.IrrepTransport
-import probability.binary_sweep.conditional.PlacementCycleMoment
+import Probability.BinarySweep.Representations.IrrepTransport
+import Probability.BinarySweep.Conditional.PlacementCycleMoment
 
 namespace OAI
 

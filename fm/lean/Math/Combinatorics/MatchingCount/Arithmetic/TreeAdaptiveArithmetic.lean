@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.RationalEstimator
-import combinatorics.matching_count.sampling.TreeDPCount
-import combinatorics.matching_count.algorithm.TreeEstimator
-import combinatorics.matching_count.algorithm.TreeScalingCorrect
-import combinatorics.matching_count.algorithm.TreeReweight
+import Combinatorics.MatchingCount.Algorithm.RationalEstimator
+import Combinatorics.MatchingCount.Sampling.TreeDPCount
+import Combinatorics.MatchingCount.Algorithm.TreeEstimator
+import Combinatorics.MatchingCount.Algorithm.TreeScalingCorrect
+import Combinatorics.MatchingCount.Algorithm.TreeReweight
 
 namespace OAI
 

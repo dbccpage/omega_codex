@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.gaussian.PlantedEmpirical
-import probability.sk_ratio.quantization.QuantizerExistence
-import probability.sk_ratio.quantization.BinPullback
-import probability.sk_ratio.quantization.CompactTolerance
+import Probability.SKRatio.Gaussian.PlantedEmpirical
+import Probability.SKRatio.Quantization.QuantizerExistence
+import Probability.SKRatio.Quantization.BinPullback
+import Probability.SKRatio.Quantization.CompactTolerance
 
 namespace OAI
 

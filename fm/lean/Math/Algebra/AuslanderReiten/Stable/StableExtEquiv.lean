@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.StableExt
-import algebra.auslander_reiten.resolutions.ResolutionHomology
+import Algebra.AuslanderReiten.Stable.StableExt
+import Algebra.AuslanderReiten.Resolutions.ResolutionHomology
 
 namespace OAI
 

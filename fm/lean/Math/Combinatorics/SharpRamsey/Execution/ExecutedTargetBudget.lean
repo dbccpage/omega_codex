@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ExecutedEndpoint
-import combinatorics.sharp_ramsey.execution.ExecutedSupportTrim
+import Combinatorics.SharpRamsey.Execution.ExecutedEndpoint
+import Combinatorics.SharpRamsey.Execution.ExecutedSupportTrim
 
 namespace OAI
 

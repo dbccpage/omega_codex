@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalUnitTest
-import representation_theory.hecke.radial_dilation.IndexedPrimeChart
-import representation_theory.hecke.radial_dilation.TensorCommutant
-import representation_theory.hecke.radial_dilation.LocalCharacterConductor
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalUnitTest
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeChart
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.LocalCharacterConductor
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Prime Unramified -/
 

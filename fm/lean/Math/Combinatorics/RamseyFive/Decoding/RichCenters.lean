@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.FlatPoints
+import Combinatorics.RamseyFive.Geometry.FlatPoints
 
 namespace OAI
 

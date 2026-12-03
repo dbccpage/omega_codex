@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledDerivative
-import analysis.lipschitz_hilbert.fourier.CovariantLineMotion
-import analysis.lipschitz_hilbert.packets.PlanarPacketContinuity
+import Analysis.LipschitzHilbert.Trees.SourceLabeledDerivative
+import Analysis.LipschitzHilbert.Fourier.CovariantLineMotion
+import Analysis.LipschitzHilbert.Packets.PlanarPacketContinuity
 
 namespace OAI
 

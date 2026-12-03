@@ -1,8 +1,8 @@
-import analysis.nonexpansive.CandidateRecords
-import analysis.nonexpansive.CandidatePreparation
-import analysis.nonexpansive.SequentialHistory
-import analysis.nonexpansive.AdaptiveParentReturn
-import analysis.nonexpansive.AnchorAdaptiveSelection
+import Analysis.Nonexpansive.CandidateRecords
+import Analysis.Nonexpansive.CandidatePreparation
+import Analysis.Nonexpansive.SequentialHistory
+import Analysis.Nonexpansive.AdaptiveParentReturn
+import Analysis.Nonexpansive.AnchorAdaptiveSelection
 
 namespace OAI
 

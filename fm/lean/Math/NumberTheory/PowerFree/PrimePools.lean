@@ -1,4 +1,4 @@
-import number_theory.power_free.WeightedRelations
+import NumberTheory.PowerFree.WeightedRelations
 
 namespace OAI
 

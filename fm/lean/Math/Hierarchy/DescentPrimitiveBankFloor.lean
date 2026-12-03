@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPrimitiveExtent
-import hierarchy.DescentOrdinaryPaletteBankFloor
+import Hierarchy.DescentDatedPrimitiveExtent
+import Hierarchy.DescentOrdinaryPaletteBankFloor
 
 namespace OAI
 /-! Each durable primitive page starts after the beginning of the emitted operand suffix. -/

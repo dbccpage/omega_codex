@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.TensorCoordinates
-import number_theory.padic_hodge.geometric_comparison.PowerFiltration
+import NumberTheory.PadicHodge.GeometricComparison.TensorCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.PowerFiltration
 
 /-! # Coefficient Coordinates Filtration -/
 

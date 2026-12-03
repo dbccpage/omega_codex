@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CellArithmetic
-import number_theory.dirichlet_l.reflection.OriginalRetainedSlots
+import NumberTheory.DirichletL.Reflection.CellArithmetic
+import NumberTheory.DirichletL.Reflection.OriginalRetainedSlots
 
 namespace OAI
 

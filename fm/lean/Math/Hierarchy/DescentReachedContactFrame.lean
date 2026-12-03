@@ -1,6 +1,6 @@
-import hierarchy.DescentCanonicalPeerProgram
-import hierarchy.DescentPhysicalResetTrunkScene
-import hierarchy.DescentPhysicalPeerProbe
+import Hierarchy.DescentCanonicalPeerProgram
+import Hierarchy.DescentPhysicalResetTrunkScene
+import Hierarchy.DescentPhysicalPeerProbe
 
 namespace OAI
 /-! # Reached donor and marker words survive the physical reset trunk -/

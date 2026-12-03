@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ThirdOrderBottom
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ThirdOrderBottom
 
 namespace OAI
 

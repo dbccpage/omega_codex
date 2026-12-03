@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.RectangleDerivativeRepresentatives
+import Analysis.CircleDomains.Sobolev.RectangleDerivativeRepresentatives
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.Deriv.Prod

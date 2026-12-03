@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedActiveSiteChartValues
+import Combinatorics.Progressions.Geometry.AllocatedActiveSiteChartValues
 
 namespace OAI
 

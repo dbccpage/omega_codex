@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.SuffixDirectionGeometry
-import measure_theory.falconer.angular.SuffixAngularRadius
-import measure_theory.falconer.recursion.DescriptorGoodTransfer
+import MeasureTheory.Falconer.Recursion.SuffixDirectionGeometry
+import MeasureTheory.Falconer.Angular.SuffixAngularRadius
+import MeasureTheory.Falconer.Recursion.DescriptorGoodTransfer
 
 namespace OAI
 

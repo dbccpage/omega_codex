@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityComparisonRates
-import probability.invariant_ising.arrays.TensorProfiles
-import probability.invariant_ising.arrays.MonomialEnumeration
+import Probability.InvariantIsing.Cavity.CavityComparisonRates
+import Probability.InvariantIsing.Arrays.TensorProfiles
+import Probability.InvariantIsing.Arrays.MonomialEnumeration
 
 namespace OAI
 

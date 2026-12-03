@@ -1,13 +1,13 @@
 import Mathlib
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.hierarchy.ConstantWeightMean
-import probability.sk_barriers.parisi.CDFJointSusceptibility
-import probability.sk_barriers.locking.NarrowScheduleScale
-import probability.sk_barriers.locking.NarrowBlockStats
-import probability.sk_barriers.locking.NarrowTimeAnalytic
-import probability.sk_barriers.locking.FourBlockAtom
-import probability.sk_barriers.locking.FourBlockQuadratic
-import probability.sk_barriers.locking.FourBlockMass
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Hierarchy.ConstantWeightMean
+import Probability.SKBarriers.Parisi.CDFJointSusceptibility
+import Probability.SKBarriers.Locking.NarrowScheduleScale
+import Probability.SKBarriers.Locking.NarrowBlockStats
+import Probability.SKBarriers.Locking.NarrowTimeAnalytic
+import Probability.SKBarriers.Locking.FourBlockAtom
+import Probability.SKBarriers.Locking.FourBlockQuadratic
+import Probability.SKBarriers.Locking.FourBlockMass
 
 namespace OAI
 

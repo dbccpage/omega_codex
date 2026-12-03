@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarFinishShape
+import Computability.BorderVNP.DiagonalCalendarFinishShape
 
 /-! # The original concrete sort dimensions of the selected calendar table -/
 

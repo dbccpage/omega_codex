@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorPrivateFields
-import hierarchy.DescentPrivateTreeGeometry
-import hierarchy.DescentPrivateTreeRoutes
+import Hierarchy.DescentRotorPrivateFields
+import Hierarchy.DescentPrivateTreeGeometry
+import Hierarchy.DescentPrivateTreeRoutes
 
 namespace OAI
 /-! # Branch-independent fallback slots with live width read from the common prefix bank -/

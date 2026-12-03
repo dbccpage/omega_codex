@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteIndexDistribution
+import Probability.InvariantIsing.Core.FiniteIndexDistribution
 
 namespace OAI
 

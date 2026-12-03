@@ -1,4 +1,4 @@
-import probability.classical_on.DyadicSums
+import Probability.ClassicalON.DyadicSums
 
 namespace OAI
 

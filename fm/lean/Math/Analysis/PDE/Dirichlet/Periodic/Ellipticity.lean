@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.C2
-import analysis.pde.dirichlet.SolutionEllipticity
+import Analysis.PDE.Dirichlet.Periodic.C2
+import Analysis.PDE.Dirichlet.SolutionEllipticity
 
 open Set Module
 open scoped Matrix ComplexOrder Matrix.Norms.Elementwise

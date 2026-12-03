@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarVerdict
-import hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMCalendarArena
 
 namespace OAI
 /-! # The original chronological ordering preserves every earlier machine verdict -/

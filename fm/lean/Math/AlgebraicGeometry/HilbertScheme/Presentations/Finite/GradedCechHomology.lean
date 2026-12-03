@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.FreeCechHomology
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.ComplexSequences
-import algebraic_geometry.hilbert_scheme.presentations.bounded.ModuleCechHomology
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedPolynomialModules
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.FreeCechHomology
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.ComplexSequences
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.ModuleCechHomology
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedPolynomialModules
 
 /-! # Graded Cech Homology -/
 

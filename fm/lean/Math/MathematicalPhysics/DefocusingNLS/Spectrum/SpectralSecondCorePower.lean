@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondClassicalFlux
-import mathematical_physics.defocusing_nls.spectrum.SpectralEulerRegularBranch
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCoreLocality
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondClassicalFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEulerRegularBranch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCoreLocality
 
 namespace OAI
 

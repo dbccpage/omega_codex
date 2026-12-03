@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLBitWidth
-import optimization.linear_programming.lattice.NativeStorageBound
+import Optimization.LinearProgramming.Lattice.LLLBitWidth
+import Optimization.LinearProgramming.Lattice.NativeStorageBound
 
 /-! The actual polynomial width budget used by the bit-stack LLL program. -/
 

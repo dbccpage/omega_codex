@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ConormalEigenquotient
-import algebraic_geometry.pel_moduli.integral_model.LieRanks
+import AlgebraicGeometry.PELModuli.IntegralModel.ConormalEigenquotient
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRanks
 
 /-! # Lie Rank Quotient Criterion -/
 

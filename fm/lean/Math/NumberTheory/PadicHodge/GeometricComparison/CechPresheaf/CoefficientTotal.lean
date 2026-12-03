@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
-import algebraic_geometry.comparison.betti.finite.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalFunctor
 
 /-! # Coefficient Total -/
 

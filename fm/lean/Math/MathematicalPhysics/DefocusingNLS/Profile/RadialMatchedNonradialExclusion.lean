@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCompactExclusion
-import mathematical_physics.defocusing_nls.profile.RadialFreeSpectralDisk
-import mathematical_physics.defocusing_nls.certificates.FreeOutgoingNonvanishing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCompactExclusion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSpectralDisk
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeOutgoingNonvanishing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavityEndpointCount
-import probability.diluted_spin.FirstMomentFresh
+import Probability.DilutedSpin.CavityEndpointCount
+import Probability.DilutedSpin.FirstMomentFresh
 
 namespace OAI
 

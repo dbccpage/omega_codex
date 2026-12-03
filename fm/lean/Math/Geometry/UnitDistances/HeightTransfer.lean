@@ -1,4 +1,4 @@
-import geometry.unit_distances.AbsoluteValues
+import Geometry.UnitDistances.AbsoluteValues
 
 namespace OAI
 

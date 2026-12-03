@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.LadderCalculus
+import Analysis.LaughlinFock.LadderCalculus
 
 namespace OAI
 

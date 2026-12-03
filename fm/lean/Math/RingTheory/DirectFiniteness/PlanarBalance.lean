@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.DetachmentGenus
+import RingTheory.DirectFiniteness.DetachmentGenus
 
 namespace OAI
 

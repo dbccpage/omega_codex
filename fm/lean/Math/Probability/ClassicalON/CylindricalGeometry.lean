@@ -1,4 +1,4 @@
-import probability.classical_on.AmplitudeLaw
+import Probability.ClassicalON.AmplitudeLaw
 
 namespace OAI
 

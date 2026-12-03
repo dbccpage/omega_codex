@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CompanionMetropolisProgram
-import combinatorics.contingency_tables.counting.CompanionEvaluatedWeightLaw
-import combinatorics.contingency_tables.transport.FiniteMetropolisTransport
-import combinatorics.contingency_tables.rooted.RootedBooleanPhase
+import Combinatorics.ContingencyTables.Counting.CompanionMetropolisProgram
+import Combinatorics.ContingencyTables.Counting.CompanionEvaluatedWeightLaw
+import Combinatorics.ContingencyTables.Transport.FiniteMetropolisTransport
+import Combinatorics.ContingencyTables.Rooted.RootedBooleanPhase
 
 namespace OAI
 

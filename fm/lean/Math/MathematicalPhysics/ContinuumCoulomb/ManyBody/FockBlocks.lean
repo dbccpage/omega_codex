@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FockNorm
-import mathematical_physics.continuum_coulomb.many_body.HalfFilledSector
-import mathematical_physics.continuum_coulomb.many_body.HubbardReduction
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockNorm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HalfFilledSector
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardReduction
 
 namespace OAI
 

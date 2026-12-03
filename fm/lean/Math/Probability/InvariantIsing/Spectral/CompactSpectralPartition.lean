@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.PositiveSpectralRounding
-import probability.invariant_ising.spectral.CompactSpectralQuantizers
+import Probability.InvariantIsing.Spectral.PositiveSpectralRounding
+import Probability.InvariantIsing.Spectral.CompactSpectralQuantizers
 
 namespace OAI
 

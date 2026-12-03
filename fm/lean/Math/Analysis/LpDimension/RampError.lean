@@ -1,4 +1,4 @@
-import analysis.lp_dimension.RetractionIntegrals
+import Analysis.LpDimension.RetractionIntegrals
 
 namespace OAI
 

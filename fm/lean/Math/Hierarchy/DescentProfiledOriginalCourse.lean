@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedProfiledOrdinaryAdvance
-import hierarchy.DescentRegisterOriginalCourse
-import hierarchy.DescentProfiledResetAdvance
-import hierarchy.DescentProfiledResetWords
+import Hierarchy.DescentNamedProfiledOrdinaryAdvance
+import Hierarchy.DescentRegisterOriginalCourse
+import Hierarchy.DescentProfiledResetAdvance
+import Hierarchy.DescentProfiledResetWords
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

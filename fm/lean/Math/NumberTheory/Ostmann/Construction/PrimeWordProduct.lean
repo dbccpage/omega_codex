@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeCellWordPriors
+import NumberTheory.Ostmann.Construction.PrimeCellWordPriors
 
 namespace OAI
 

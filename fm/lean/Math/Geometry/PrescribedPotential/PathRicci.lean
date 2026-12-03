@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.PotentialLinearCalculus
-import geometry.prescribed_potential.ScalarFrameCalculus
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedPotential.PotentialLinearCalculus
+import Geometry.PrescribedPotential.ScalarFrameCalculus
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

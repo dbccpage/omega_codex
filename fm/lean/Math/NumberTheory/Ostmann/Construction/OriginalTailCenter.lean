@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OriginalLiftProbability
-import number_theory.ostmann.construction.OriginalCommonCenter
+import NumberTheory.Ostmann.Construction.OriginalLiftProbability
+import NumberTheory.Ostmann.Construction.OriginalCommonCenter
 
 namespace OAI
 

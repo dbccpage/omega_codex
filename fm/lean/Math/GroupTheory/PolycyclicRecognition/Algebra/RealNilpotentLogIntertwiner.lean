@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentLogIntertwiner
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentLogIntertwiner
 import Mathlib.Basic.Real.Basic
 
 namespace OAI

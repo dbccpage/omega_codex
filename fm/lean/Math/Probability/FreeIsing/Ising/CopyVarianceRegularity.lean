@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyVarianceContinuity
-import probability.free_ising.ising.PosteriorL2Continuity
+import Probability.FreeIsing.Ising.CopyVarianceContinuity
+import Probability.FreeIsing.Ising.PosteriorL2Continuity
 
 namespace OAI
 

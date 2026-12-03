@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.ExpandingArray
-import mathematical_physics.navier_stokes.velocity_detection.StacksLookup
-import mathematical_physics.navier_stokes.velocity_detection.CenterPathsSignedCenter
+import MathematicalPhysics.NavierStokes.VelocityDetection.ExpandingArray
+import MathematicalPhysics.NavierStokes.VelocityDetection.StacksLookup
+import MathematicalPhysics.NavierStokes.VelocityDetection.CenterPathsSignedCenter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PositiveSourceTail
-import geometry.rcd.sobolev.PositiveSourceTest
+import Geometry.RCD.Sobolev.PositiveSourceTail
+import Geometry.RCD.Sobolev.PositiveSourceTest
 
 namespace OAI
 

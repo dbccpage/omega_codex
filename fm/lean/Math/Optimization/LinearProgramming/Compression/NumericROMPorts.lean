@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.FrameFirstHeader
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.FrameFirstHeader
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Compute the finite cache-window and BitRAM ports in disposable low address registers.
 The source cache data and all logical address words from 60 upwards remain intact. -/

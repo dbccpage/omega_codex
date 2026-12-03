@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorNumericHeads
-import hierarchy.DescentDonorParts
-import hierarchy.DescentDonorEncodedBits
+import Hierarchy.DescentDonorNumericHeads
+import Hierarchy.DescentDonorParts
+import Hierarchy.DescentDonorEncodedBits
 
 namespace OAI
 /-! The six packed donor fields determine every ordinary birth-chip output bit. -/

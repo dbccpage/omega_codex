@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardMultiplication
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardMultiplication
 
 /-! # Line Bundle Symmetrization -/
 

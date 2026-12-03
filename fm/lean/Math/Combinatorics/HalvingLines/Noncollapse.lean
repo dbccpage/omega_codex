@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Foliations
+import Combinatorics.HalvingLines.Foliations
 
 namespace OAI
 

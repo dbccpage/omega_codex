@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointCoordinateCoefficientChange
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointCoordinateCoefficientChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
 
 /-! # Point Polynomial Coefficient Naturality -/
 

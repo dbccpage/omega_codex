@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Coordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Coordinates
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Multiplication Matrices -/

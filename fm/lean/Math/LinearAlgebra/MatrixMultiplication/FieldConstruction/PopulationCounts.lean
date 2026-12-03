@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.separation.ComplexFiniteControl
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexFiniteControl
 
 namespace OAI
 

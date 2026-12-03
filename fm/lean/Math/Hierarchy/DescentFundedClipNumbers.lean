@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryRasterNumbers
-import hierarchy.DescentOrdinaryVenueClipNumbers
+import Hierarchy.DescentDatedOrdinaryRasterNumbers
+import Hierarchy.DescentOrdinaryVenueClipNumbers
 
 namespace OAI
 /-! # The native clipping choice made by the current ordinary scheduler -/

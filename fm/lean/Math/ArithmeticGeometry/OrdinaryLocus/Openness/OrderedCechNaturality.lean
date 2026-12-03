@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.OrderedCechCoverCohomology
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
+import ArithmeticGeometry.OrdinaryLocus.Openness.OrderedCechCoverCohomology
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
 
 /-! # Ordered Cech Naturality -/
 

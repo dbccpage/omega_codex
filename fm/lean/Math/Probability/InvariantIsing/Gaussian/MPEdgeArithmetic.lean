@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternPublishedInputs
+import Probability.InvariantIsing.Gaussian.GaussianPatternPublishedInputs
 
 namespace OAI
 

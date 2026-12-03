@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackWindowSources
-import hierarchy.DescentSharedBookTariff
+import Hierarchy.DescentFallbackWindowSources
+import Hierarchy.DescentSharedBookTariff
 
 namespace OAI
 /-! # The authentic wire, self, opposite-stencil, and shared-price operand banks -/

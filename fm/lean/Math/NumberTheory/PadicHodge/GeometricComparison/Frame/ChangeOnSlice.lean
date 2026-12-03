@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Change
-import number_theory.padic_hodge.integral_comparison.relative.ComplexRestriction
-import number_theory.padic_hodge.integral_comparison.relative.ResolutionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Change
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ResolutionFunctor
 
 /-! # Change On Slice -/
 

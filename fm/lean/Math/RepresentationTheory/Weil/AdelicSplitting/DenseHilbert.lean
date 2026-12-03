@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanSpace
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanSpace
 import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-! # Dense Hilbert -/

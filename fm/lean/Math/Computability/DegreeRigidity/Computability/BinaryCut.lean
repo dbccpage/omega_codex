@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.BinaryMachine
+import Computability.DegreeRigidity.Computability.BinaryMachine
 
 namespace OAI
 

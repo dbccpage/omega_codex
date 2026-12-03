@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.LocallyCompactErgodicComponents
-import group_theory.polycyclic_recognition.algebra.KernelConullRepair
-import group_theory.polycyclic_recognition.analysis.ErgodicDecompositionInput
+import GroupTheory.PolycyclicRecognition.Analysis.LocallyCompactErgodicComponents
+import GroupTheory.PolycyclicRecognition.Algebra.KernelConullRepair
+import GroupTheory.PolycyclicRecognition.Analysis.ErgodicDecompositionInput
 
 namespace OAI
 

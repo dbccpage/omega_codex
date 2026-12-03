@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Profiles
+import Geometry.Convex.GeneralMahler.Profiles
 
 namespace OAI
 /-! §07 stable Laplace moments. Define using the translated Gaussian variable

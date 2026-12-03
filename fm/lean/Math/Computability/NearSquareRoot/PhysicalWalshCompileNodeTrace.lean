@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeRate
-import computability.near_square_root.PhysicalWalshCompileEntry
+import Computability.NearSquareRoot.PhysicalWalshNodeRate
+import Computability.NearSquareRoot.PhysicalWalshCompileEntry
 
 /-! # Keeping the recursive command on a descendant-closed family of shapes -/
 

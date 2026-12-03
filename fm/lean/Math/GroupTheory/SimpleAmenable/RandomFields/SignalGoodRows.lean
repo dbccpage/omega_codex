@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.SignalCutoff
+import GroupTheory.SimpleAmenable.RandomFields.SignalCutoff
 
 namespace OAI
 

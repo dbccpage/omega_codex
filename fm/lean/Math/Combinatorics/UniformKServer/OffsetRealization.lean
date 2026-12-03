@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteTable
-import combinatorics.uniform_k_server.OffsetLP
+import Combinatorics.UniformKServer.FiniteTable
+import Combinatorics.UniformKServer.OffsetLP
 
 namespace OAI
 

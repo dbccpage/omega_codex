@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.HierarchicalProjectedSliceLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalProjectedSliceLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.NativePriceRange
-import optimization.linear_programming.compression.MetadataNat
-import optimization.linear_programming.oracle_spec.PriceGame
+import Optimization.LinearProgramming.BitRAM.NativePriceRange
+import Optimization.LinearProgramming.Compression.MetadataNat
+import Optimization.LinearProgramming.OracleSpec.PriceGame
 
 /-! Native emission of the exact three public fields of one price-game epoch. -/
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.SplitBundle
+import Probability.LogConcave.JetEstimates.SplitBundle
 
 namespace OAI
 

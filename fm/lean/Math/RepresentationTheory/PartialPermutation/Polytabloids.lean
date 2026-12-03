@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.AlternatingTabloids
+import RepresentationTheory.PartialPermutation.AlternatingTabloids
 
 namespace OAI
 

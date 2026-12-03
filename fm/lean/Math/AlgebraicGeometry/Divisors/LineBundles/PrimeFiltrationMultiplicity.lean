@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.LocalizedPrimeFactor
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedPrimeFactor
 import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
 
 /-! # Prime Filtration Multiplicity -/

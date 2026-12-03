@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.CharacteristicAlternative
-import linear_algebra.spectral_books.GeodesicExtension
-import linear_algebra.spectral_books.Rigidity
-import linear_algebra.spectral_books.WireRecursion
+import LinearAlgebra.SpectralBooks.CharacteristicAlternative
+import LinearAlgebra.SpectralBooks.GeodesicExtension
+import LinearAlgebra.SpectralBooks.Rigidity
+import LinearAlgebra.SpectralBooks.WireRecursion
 
 /-!
 # Spectral axis extensions from curvature

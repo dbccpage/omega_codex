@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalSupply
+import Analysis.HardSphere.Allocation.PhysicalSupply
 
 namespace OAI
 

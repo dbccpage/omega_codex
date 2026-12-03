@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OrthogonalBracketCompactness
-import number_theory.arithmetic_groups.lattices.RegularSymmetricDerivation
-import number_theory.arithmetic_groups.lattices.bilinear.DerivationExponential
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalBracketCompactness
+import NumberTheory.ArithmeticGroups.Lattices.RegularSymmetricDerivation
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.DerivationExponential
 
 /-! # Orthogonal Bracket Algebra -/
 

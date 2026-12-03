@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.jacobsthal.analysis.ImplicitDerivatives
+import NumberTheory.Jacobsthal.Analysis.ImplicitDerivatives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.EllipticRegularity
-import algebraic_geometry.complex_multiplication.hodge_comparison.StrongCutoffGradient
-import algebraic_geometry.complex_multiplication.hodge_comparison.WeakEquationLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EllipticRegularity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.StrongCutoffGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.WeakEquationLocalization
 
 /-! # Higher Cutoff Regularity -/
 

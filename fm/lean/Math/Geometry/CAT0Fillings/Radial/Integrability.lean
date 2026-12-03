@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.HilbertCharts
-import geometry.cat0_fillings.geometry.Polarization
-import geometry.cat0_fillings.radial.MeasurableBound
+import Geometry.CAT0Fillings.Differentiation.HilbertCharts
+import Geometry.CAT0Fillings.Geometry.Polarization
+import Geometry.CAT0Fillings.Radial.MeasurableBound
 
 namespace OAI
 

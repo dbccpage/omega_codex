@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarEisenstein
-import number_theory.cubic_moment.theta.CubicThetaPrimaryMassEuler
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarEisenstein
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryMassEuler
 
 namespace OAI
 

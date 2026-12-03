@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ReverseSides
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelQuotient
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.ReverseSides
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelQuotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
 
 /-! # Polarized Kernel -/
 

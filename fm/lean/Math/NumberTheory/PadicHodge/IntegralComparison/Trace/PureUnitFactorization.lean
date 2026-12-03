@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.trace.PureUnitNaturality
-import number_theory.padic_hodge.integral_comparison.trace.PureRefinement
-import number_theory.padic_hodge.integral_comparison.RefinedTraceNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureUnitNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureRefinement
+import NumberTheory.PadicHodge.IntegralComparison.RefinedTraceNaturality
 
 /-! # Pure Unit Factorization -/
 

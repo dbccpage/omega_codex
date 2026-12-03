@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.MatrixWirtinger
+import Geometry.PrescribedRicci.MatrixWirtinger
 
 namespace OAI
 

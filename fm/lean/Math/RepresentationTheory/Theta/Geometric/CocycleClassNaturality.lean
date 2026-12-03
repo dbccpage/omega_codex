@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.CocycleClassIndependence
-import algebraic_geometry.hodge_conjecture.degree_two.LogarithmicRestriction
-import algebraic_topology.cohomology.singular.Homotopy
+import RepresentationTheory.Theta.Geometric.CocycleClassIndependence
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LogarithmicRestriction
+import AlgebraicTopology.Cohomology.Singular.Homotopy
 
 /-! # Cocycle Class Naturality -/
 

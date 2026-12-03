@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.CoherentVanishing
-import algebraic_geometry.sheaf_cohomology.AffineH
+import AlgebraicGeometry.SheafCohomology.CoherentVanishing
+import AlgebraicGeometry.SheafCohomology.AffineH
 
 /-! # Affine Comparison -/
 

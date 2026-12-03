@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CommonShiftQuotientFrequency
-import combinatorics.progressions.geometry.MarkedDirectionCoordinates
+import Combinatorics.Progressions.Fourier.CommonShiftQuotientFrequency
+import Combinatorics.Progressions.Geometry.MarkedDirectionCoordinates
 
 namespace OAI
 

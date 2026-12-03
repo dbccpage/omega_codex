@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyUnits
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsBasic
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorSupport
-import number_theory.ostmann.arithmetic.HistorySupportReductionLocal
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyUnits
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorSupport
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionLocal
 
 namespace OAI
 

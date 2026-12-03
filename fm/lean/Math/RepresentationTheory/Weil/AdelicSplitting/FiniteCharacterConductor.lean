@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.IntegralAdeles
-import representation_theory.weil.adelic_splitting.UnramifiedCharacter
-import representation_theory.weil.adelic_splitting.CharacterProduct
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.IntegralAdeles
+import RepresentationTheory.Weil.AdelicSplitting.UnramifiedCharacter
+import RepresentationTheory.Weil.AdelicSplitting.CharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
 
 /-! # Finite Character Conductor -/
 

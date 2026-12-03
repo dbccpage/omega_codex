@@ -1,4 +1,4 @@
-import combinatorics.crossing.SurgeryCutWalks
+import Combinatorics.Crossing.SurgeryCutWalks
 
 namespace OAI
 

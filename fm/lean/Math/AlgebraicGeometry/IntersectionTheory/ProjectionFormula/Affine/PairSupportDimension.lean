@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ProductDimension
-import algebraic_geometry.intersection_theory.projection_formula.SpecScalarSections
-import algebraic_geometry.foundations.scheme.SupportDimension
-import algebraic_geometry.foundations.scheme.SupportAffineInclusion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpecScalarSections
+import AlgebraicGeometry.Foundations.Scheme.SupportDimension
+import AlgebraicGeometry.Foundations.Scheme.SupportAffineInclusion
 
 /-! # Pair Support Dimension -/
 

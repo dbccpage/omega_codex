@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.Realization
-import analysis.matrix_signing.realization.RoutineLength
-import analysis.matrix_signing.complexity.NaturalPolynomial
+import Analysis.MatrixSigning.Realization.Realization
+import Analysis.MatrixSigning.Realization.RoutineLength
+import Analysis.MatrixSigning.Complexity.NaturalPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordScan
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMTapeWordScan
+import Computability.VPVNP.RAMProgram
 
 /-!
 # Arithmetic and logical RAM opcodes in the finite scan control

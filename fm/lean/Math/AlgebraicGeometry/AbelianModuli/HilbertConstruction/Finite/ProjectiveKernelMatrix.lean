@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ModuleCoordinateBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ModuleCoordinateBaseChange
 
 /-! # Projective Kernel Matrix -/
 

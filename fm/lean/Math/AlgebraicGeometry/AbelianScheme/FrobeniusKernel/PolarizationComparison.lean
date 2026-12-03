@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardPullback
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCancellation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientActionBase
-import algebraic_geometry.abelian_moduli.hilbert_construction.PolarizationData
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardPullback
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCancellation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientActionBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PolarizationData
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
 
 /-! # Polarization Comparison -/
 

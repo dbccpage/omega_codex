@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.WeightedSchwartzPair
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzTestIntegral
-import algebraic_geometry.divisor_class.chern.line.TensorMetricTest
+import AlgebraicGeometry.DivisorClass.Chern.Projective.WeightedSchwartzPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzTestIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorMetricTest
 
 /-! # Test Source Coordinates -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.fock.Beam
-import information_theory.photon_number.Gibbs
-import analysis.TensorLp
+import MathematicalPhysics.Fock.Beam
+import InformationTheory.PhotonNumber.Gibbs
+import Analysis.TensorLp
 
 namespace OAI
 

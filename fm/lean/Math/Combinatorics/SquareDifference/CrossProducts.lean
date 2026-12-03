@@ -1,4 +1,4 @@
-import combinatorics.square_difference.AffineTuples
+import Combinatorics.SquareDifference.AffineTuples
 
 namespace OAI
 

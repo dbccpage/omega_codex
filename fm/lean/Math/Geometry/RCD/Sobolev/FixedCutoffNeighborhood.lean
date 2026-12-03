@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.RegularDyadicData
-import geometry.rcd.coordinates.UniformPolarizedError
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.RegularDyadicData
+import Geometry.RCD.Coordinates.UniformPolarizedError
 
 namespace OAI
 

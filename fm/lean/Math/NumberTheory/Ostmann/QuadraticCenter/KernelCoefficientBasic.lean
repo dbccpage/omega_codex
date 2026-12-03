@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.CompositeCenter
-import number_theory.ostmann.quadratic_center.PrimeProductReindex
-import number_theory.ostmann.quadratic_center.RepeatAverage
+import NumberTheory.Ostmann.QuadraticCenter.CompositeCenter
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductReindex
+import NumberTheory.Ostmann.QuadraticCenter.RepeatAverage
 
 namespace OAI
 

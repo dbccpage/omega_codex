@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.SmoothExpressions
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothExpressions
 
 namespace OAI
 

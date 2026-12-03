@@ -1,5 +1,5 @@
-import three_flat.ram.InitialRelayGraph
-import three_flat.ram.InitialRelayStored
+import ThreeFlat.RAM.InitialRelayGraph
+import ThreeFlat.RAM.InitialRelayStored
 
 namespace OAI
 /-! # The native two-scan bootstrap publishes the initial lifted graph -/

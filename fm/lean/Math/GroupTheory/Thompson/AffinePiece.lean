@@ -1,4 +1,4 @@
-import group_theory.thompson.IntervalCharts
+import GroupTheory.Thompson.IntervalCharts
 
 namespace OAI
 

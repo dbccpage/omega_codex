@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.LocalizedArtanhFormula
-import probability.free_ising.ising.CanonicalContinuousFields
-import probability.free_ising.ising.CopyEnergyIntegrability
+import Probability.FreeIsing.Estimates.LocalizedArtanhFormula
+import Probability.FreeIsing.Ising.CanonicalContinuousFields
+import Probability.FreeIsing.Ising.CopyEnergyIntegrability
 
 namespace OAI
 

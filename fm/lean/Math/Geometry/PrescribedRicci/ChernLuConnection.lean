@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.CurvatureRicci
-import geometry.prescribed_ricci.KahlerGradientEnergy
-import geometry.prescribed_ricci.KaehlerTrace
-import geometry.prescribed_ricci.MatrixWirtingerExtra
+import Geometry.PrescribedRicci.CurvatureRicci
+import Geometry.PrescribedRicci.KahlerGradientEnergy
+import Geometry.PrescribedRicci.KaehlerTrace
+import Geometry.PrescribedRicci.MatrixWirtingerExtra
 
 namespace OAI
 

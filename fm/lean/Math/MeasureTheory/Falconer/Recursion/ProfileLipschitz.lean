@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileInterpolation
-import measure_theory.falconer.estimates.QuantitativeDifferentiation
+import MeasureTheory.Falconer.Recursion.ProfileInterpolation
+import MeasureTheory.Falconer.Estimates.QuantitativeDifferentiation
 
 namespace OAI
 

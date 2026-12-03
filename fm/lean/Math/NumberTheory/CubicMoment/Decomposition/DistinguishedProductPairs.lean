@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppingProductSlice
+import NumberTheory.CubicMoment.Decomposition.StoppingProductSlice
 
 namespace OAI
 

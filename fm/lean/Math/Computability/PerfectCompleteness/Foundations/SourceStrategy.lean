@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.machines.DomainEncoding
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Machines.DomainEncoding
 
 namespace OAI
 

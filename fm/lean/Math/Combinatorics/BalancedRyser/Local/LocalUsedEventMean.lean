@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.LocalInjectionBudget
-import combinatorics.balanced_ryser.local.LocalTwoReuseUsedEvents
-import combinatorics.balanced_ryser.local.LocalUsedEventUnion
+import Combinatorics.BalancedRyser.Local.LocalInjectionBudget
+import Combinatorics.BalancedRyser.Local.LocalTwoReuseUsedEvents
+import Combinatorics.BalancedRyser.Local.LocalUsedEventUnion
 
 namespace OAI
 

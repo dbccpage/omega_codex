@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.GridRestoredGeometry
+import Geometry.SurfaceImmersion.Atlas.GridRestoredGeometry
 
 namespace OAI
 

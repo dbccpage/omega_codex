@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedNativeBoards
+import Hierarchy.ProbeFixedNativeBoards
 
 namespace OAI
 /-! # Sampler addresses on the mounted payload and purchase boards -/

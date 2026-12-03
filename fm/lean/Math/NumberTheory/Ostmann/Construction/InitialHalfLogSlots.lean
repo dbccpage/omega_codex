@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialHalfBulkProduct
-import number_theory.ostmann.arithmetic.MovingBulkPairedCutoffs
+import NumberTheory.Ostmann.Construction.InitialHalfBulkProduct
+import NumberTheory.Ostmann.Arithmetic.MovingBulkPairedCutoffs
 
 namespace OAI
 

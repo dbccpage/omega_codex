@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.growth.PolynomialGrowthDescent
+import Probability.CriticalPercolation.Growth.PolynomialGrowthDescent
 
 namespace OAI
 

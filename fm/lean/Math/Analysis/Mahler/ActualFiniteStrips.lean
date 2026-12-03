@@ -1,5 +1,5 @@
-import analysis.mahler.FiniteStrips
-import analysis.mahler.GlobalPlanarMonotonicity
+import Analysis.Mahler.FiniteStrips
+import Analysis.Mahler.GlobalPlanarMonotonicity
 
 namespace OAI
 

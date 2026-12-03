@@ -1,5 +1,5 @@
-import analysis.pde.concentration.PeriodicMixed
-import analysis.pde.concentration.FrequencyParameters
+import Analysis.PDE.Concentration.PeriodicMixed
+import Analysis.PDE.Concentration.FrequencyParameters
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCalibratedShape
-import hierarchy.DescentNamedLeafCalibration
-import hierarchy.DescentNamedPublishedExterior
+import Hierarchy.DescentTerminalCalibratedShape
+import Hierarchy.DescentNamedLeafCalibration
+import Hierarchy.DescentNamedPublishedExterior
 
 namespace OAI
 /-! # The public terminal pool of the named compiler consists of complete chip bins -/

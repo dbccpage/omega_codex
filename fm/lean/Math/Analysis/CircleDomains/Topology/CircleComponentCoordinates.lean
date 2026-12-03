@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundedRoundDisks
+import Analysis.CircleDomains.Topology.BoundedRoundDisks
 
 namespace OAI
 

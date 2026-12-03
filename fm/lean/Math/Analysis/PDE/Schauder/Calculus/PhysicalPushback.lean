@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.deformation.Fields
-import analysis.normed.function.holder.C2HolderLattice
-import analysis.normed.function.holder.C2HolderRegularity
+import Analysis.PDE.Schauder.Calculus.Deformation.Fields
+import Analysis.Normed.Function.Holder.C2HolderLattice
+import Analysis.Normed.Function.Holder.C2HolderRegularity
 
 open Set Module
 open scoped ContDiff

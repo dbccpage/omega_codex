@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveSubscheme
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveSubscheme
 import Mathlib.LinearAlgebra.Pi
 
 /-! # Projective Reindex -/

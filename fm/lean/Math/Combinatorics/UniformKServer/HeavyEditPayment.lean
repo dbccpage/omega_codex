@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyRecordGeometry
-import combinatorics.uniform_k_server.HeavyEditRamp
+import Combinatorics.UniformKServer.HeavyRecordGeometry
+import Combinatorics.UniformKServer.HeavyEditRamp
 
 namespace OAI
 

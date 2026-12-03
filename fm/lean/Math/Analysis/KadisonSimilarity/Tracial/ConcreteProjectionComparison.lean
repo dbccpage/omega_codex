@@ -1,5 +1,5 @@
-import analysis.factor_generation.ProjectionComparison
-import analysis.kadison_similarity.tracial.FullColumnTheorem
+import Analysis.FactorGeneration.ProjectionComparison
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
 
 namespace OAI
 

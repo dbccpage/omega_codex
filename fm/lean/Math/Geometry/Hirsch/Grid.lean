@@ -1,4 +1,4 @@
-import geometry.hirsch.Hitting
+import Geometry.Hirsch.Hitting
 
 noncomputable section
 

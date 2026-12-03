@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrameSourceOwnedAt
+import Computability.BorderVNP.DiagonalFrameSourceOwnedAt
 
 /-! # Reindexing the actual issued ownership state at the common frame -/
 

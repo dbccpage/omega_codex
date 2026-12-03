@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRecursionOpen
-import computability.near_square_root.InterchangeCenterThick
+import Computability.NearSquareRoot.InterchangeROMRecursionOpen
+import Computability.NearSquareRoot.InterchangeCenterThick
 
 /-!
 # Closing the literal native controller on its thick requests

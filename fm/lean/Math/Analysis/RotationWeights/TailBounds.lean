@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Thresholds
+import Analysis.RotationWeights.Thresholds
 
 namespace OAI
 

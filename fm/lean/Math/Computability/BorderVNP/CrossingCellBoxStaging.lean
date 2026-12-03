@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingCellBoxRecords
+import Computability.BorderVNP.CrossingCellBoxRecords
 
 /-!
 # Sparse copies of a local row into a fixed-stride bank

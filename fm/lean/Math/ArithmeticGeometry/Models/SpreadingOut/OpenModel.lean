@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GoodOpen
-import arithmetic_geometry.models.Isomorphisms
+import ArithmeticGeometry.Models.SpreadingOut.GoodOpen
+import ArithmeticGeometry.Models.Isomorphisms
 
 /-! # Open Model -/
 

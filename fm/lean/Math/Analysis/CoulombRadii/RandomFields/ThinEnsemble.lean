@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.screening.AtomicBudgetScreening
-import analysis.coulomb_radii.thomas_fermi.BinaryEnsemble
-import analysis.coulomb_radii.localization.ThinIMS
+import Analysis.CoulombRadii.Screening.AtomicBudgetScreening
+import Analysis.CoulombRadii.ThomasFermi.BinaryEnsemble
+import Analysis.CoulombRadii.Localization.ThinIMS
 
 namespace OAI
 

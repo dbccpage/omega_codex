@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.TraceCLM
+import Analysis.MatrixSigning.Matrices.TraceCLM
 
 namespace OAI
 

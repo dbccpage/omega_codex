@@ -1,4 +1,4 @@
-import analysis.lp_dimension.ConvolutionError
+import Analysis.LpDimension.ConvolutionError
 
 namespace OAI
 

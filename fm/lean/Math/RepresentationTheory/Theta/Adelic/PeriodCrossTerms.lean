@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.PeriodPlaceProjection
-import representation_theory.theta.adelic.PositionPlaceProjection
+import RepresentationTheory.Theta.Adelic.PeriodPlaceProjection
+import RepresentationTheory.Theta.Adelic.PositionPlaceProjection
 
 /-! # Period Cross Terms -/
 

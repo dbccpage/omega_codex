@@ -1,7 +1,7 @@
-import computability.near_square_root.BoundedProgramCompile
-import computability.near_square_root.BoundedReleaseClock
-import computability.near_square_root.ScheduleSchoolIO
-import computability.integer_multiplication.bits.Word
+import Computability.NearSquareRoot.BoundedProgramCompile
+import Computability.NearSquareRoot.BoundedReleaseClock
+import Computability.NearSquareRoot.ScheduleSchoolIO
+import Computability.IntegerMultiplication.Bits.Word
 
 /-! # Compiling a space-bounded multiplication task to the manuscript's machine model
 

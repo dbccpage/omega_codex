@@ -1,8 +1,8 @@
-import analysis.nuclear_ultrapower.Predecessors
-import analysis.nuclear_ultrapower.NormUltrapower
-import analysis.nuclear_ultrapower.FullGroupAlgebra
-import analysis.nuclear_ultrapower.FaithfulGNS
-import analysis.nuclear_ultrapower.ModTwo
+import Analysis.NuclearUltrapower.Predecessors
+import Analysis.NuclearUltrapower.NormUltrapower
+import Analysis.NuclearUltrapower.FullGroupAlgebra
+import Analysis.NuclearUltrapower.FaithfulGNS
+import Analysis.NuclearUltrapower.ModTwo
 
 namespace OAI
 

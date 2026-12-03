@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.ComplexExpressionFamily
-import linear_algebra.matrix_fields.tensors.TerminalRelabel
+import LinearAlgebra.MatrixFields.Construction.ComplexExpressionFamily
+import LinearAlgebra.MatrixFields.Tensors.TerminalRelabel
 
 namespace OAI
 

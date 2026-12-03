@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.calculus.CubeDifferentiation
+import Probability.SKBarriers.Calculus.CubeDifferentiation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.BasedComplexComplex
-import topology.artin_groups.complexes.FiniteSum2
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
+import Topology.ArtinGroups.Complexes.FiniteSum2
 
 namespace OAI
 

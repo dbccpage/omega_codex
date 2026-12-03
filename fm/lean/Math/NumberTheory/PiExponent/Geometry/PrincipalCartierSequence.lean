@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.IntegralLineSections
-import number_theory.pi_exponent.local_algebra.IdealModule
+import NumberTheory.PiExponent.Approximation.IntegralLineSections
+import NumberTheory.PiExponent.LocalAlgebra.IdealModule
 
 namespace OAI
 

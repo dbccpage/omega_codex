@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorDemandCounts
-import three_flat.diagonal.CompressorOrderIndex
+import ThreeFlat.Diagonal.CompressorDemandCounts
+import ThreeFlat.Diagonal.CompressorOrderIndex
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

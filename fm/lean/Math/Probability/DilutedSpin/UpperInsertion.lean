@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityRateLimits
-import probability.diluted_spin.MixedEnergy
-import probability.diluted_spin.PoissonInsertionLimit
+import Probability.DilutedSpin.CavityRateLimits
+import Probability.DilutedSpin.MixedEnergy
+import Probability.DilutedSpin.PoissonInsertionLimit
 
 namespace OAI
 

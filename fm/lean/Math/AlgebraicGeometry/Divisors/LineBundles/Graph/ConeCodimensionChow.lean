@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.graph.SpecializationCycleCodimension
-import algebraic_geometry.divisors.line_bundles.LocallyConstantDimension
-import algebraic_geometry.divisors.line_bundles.projective.ComponentDimensionLocallyConstant
-import algebraic_geometry.divisors.line_bundles.affine_bundle.FiberRank
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecializationCycleCodimension
+import AlgebraicGeometry.Divisors.LineBundles.LocallyConstantDimension
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ComponentDimensionLocallyConstant
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.FiberRank
 
 /-! # Cone Codimension Chow -/
 

@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.binary.BinaryCoordinateActionWork
-import combinatorics.edit_approximation.binary.BinaryUnskippedKernel
-import combinatorics.edit_approximation.binary.BinaryPowerStorage
-import combinatorics.edit_approximation.geometry.LocalOnlineProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryCoordinateActionWork
+import Combinatorics.EditApproximation.Binary.BinaryUnskippedKernel
+import Combinatorics.EditApproximation.Binary.BinaryPowerStorage
+import Combinatorics.EditApproximation.Geometry.LocalOnlineProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

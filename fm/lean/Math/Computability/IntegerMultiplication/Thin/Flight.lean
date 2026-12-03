@@ -1,6 +1,6 @@
-import computability.integer_multiplication.thin.Edge
-import computability.integer_multiplication.strip.Pacing
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Thin.Edge
+import Computability.IntegerMultiplication.Strip.Pacing
+import Computability.IntegerMultiplication.Code.Iter
 
 namespace OAI
 namespace Computability

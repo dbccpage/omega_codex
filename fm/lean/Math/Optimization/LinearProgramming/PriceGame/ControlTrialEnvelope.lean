@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlEncodingPopulation
-import optimization.linear_programming.price_game.TrialWireBound
-import optimization.linear_programming.price_game.ControlEncodingGuard
-import optimization.linear_programming.price_game.CampaignWeightCost
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPopulation
+import Optimization.LinearProgramming.PriceGame.TrialWireBound
+import Optimization.LinearProgramming.PriceGame.ControlEncodingGuard
+import Optimization.LinearProgramming.PriceGame.CampaignWeightCost
 
 /-! One explicit numeric envelope for every intermediate state of a campaign trial. -/
 namespace OAI

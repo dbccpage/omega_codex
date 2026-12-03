@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.TypedMap
-import number_theory.padic_hodge.integral_comparison.module_cech.Pushforward
-import number_theory.padic_hodge.integral_comparison.module_cech.CohomologyNaturality
-import algebraic_geometry.crystalline.cohomology.cech.OpenBaseChangeNaturality
-import arithmetic_geometry.ordinary_locus.openness.OrderedCechNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.TypedMap
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.Pushforward
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CohomologyNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.OpenBaseChangeNaturality
+import ArithmeticGeometry.OrdinaryLocus.Openness.OrderedCechNaturality
 
 /-! # Pushforward Naturality -/
 

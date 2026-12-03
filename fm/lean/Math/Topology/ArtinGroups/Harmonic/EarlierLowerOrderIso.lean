@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.realizations.EarlierUpperContractible
-import topology.artin_groups.realizations.WeightColor
-import topology.artin_groups.realizations.NegativeBlockContractible
+import Topology.ArtinGroups.Realizations.EarlierUpperContractible
+import Topology.ArtinGroups.Realizations.WeightColor
+import Topology.ArtinGroups.Realizations.NegativeBlockContractible
 
 namespace OAI
 

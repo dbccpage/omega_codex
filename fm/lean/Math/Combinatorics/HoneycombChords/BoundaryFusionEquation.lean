@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.ReflectionEquation
+import Combinatorics.HoneycombChords.ReflectionEquation
 
 namespace OAI
 

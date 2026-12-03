@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberSectionSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LinearCombinationNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberSectionSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LinearCombinationNonvanishing
 
 /-! # Fiber Section Generation -/
 

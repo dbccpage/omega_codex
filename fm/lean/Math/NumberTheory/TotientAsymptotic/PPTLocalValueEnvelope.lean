@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TailProductBounds
-import number_theory.totient_asymptotic.CollisionCoordinateEndpoint
+import NumberTheory.TotientAsymptotic.TailProductBounds
+import NumberTheory.TotientAsymptotic.CollisionCoordinateEndpoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularWidths
-import measure_theory.falconer.angular.AngleMaskPeriodicity
+import MeasureTheory.Falconer.Angular.AngularWidths
+import MeasureTheory.Falconer.Angular.AngleMaskPeriodicity
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 namespace OAI

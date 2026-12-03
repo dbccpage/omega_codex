@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.field.KernelQuotient
-import algebraic_geometry.isogenies.neighbor_counting.ReducedPicardSheafRepresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.KernelQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.ReducedPicardSheafRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterQuotient
 
 /-! # Character Kernel Quotient -/
 

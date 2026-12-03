@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.compression.ComputedCompressionStep
+import Combinatorics.KMedian.Compression.ComputedCompressionStep
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.FiniteTensorComparison
+import Algebra.AuslanderReiten.Coordinates.FiniteTensorComparison
 
 namespace OAI
 

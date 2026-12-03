@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.FiniteRadiusStop
+import Probability.SLE.FiniteRadiusStop
 
 namespace OAI
 

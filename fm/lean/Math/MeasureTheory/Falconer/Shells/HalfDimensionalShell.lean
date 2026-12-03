@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.IntegratedSmoothing
-import measure_theory.falconer.estimates.CriticalScale
-import measure_theory.falconer.slicing.GaussianAmplification
+import MeasureTheory.Falconer.Fourier.IntegratedSmoothing
+import MeasureTheory.Falconer.Estimates.CriticalScale
+import MeasureTheory.Falconer.Slicing.GaussianAmplification
 
 namespace OAI
 

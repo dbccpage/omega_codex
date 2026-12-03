@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialCapacityContinuity
-import probability.sle.loewner.InitialCapacityStrict
+import Probability.SLE.Loewner.InitialCapacityContinuity
+import Probability.SLE.Loewner.InitialCapacityStrict
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Order.Hom.Set
 

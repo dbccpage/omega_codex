@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePageSweep
-import hierarchy.ProbeSparseParticipantSheet
+import Hierarchy.TaggedWidePageSweep
+import Hierarchy.ProbeSparseParticipantSheet
 
 namespace OAI
 /-! # Retaining the actual signed candidate-party fields of a paid scatter -/

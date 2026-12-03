@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.WindowBatch
+import NumberTheory.GaussianMoat.WindowBatch
 
 namespace OAI
 

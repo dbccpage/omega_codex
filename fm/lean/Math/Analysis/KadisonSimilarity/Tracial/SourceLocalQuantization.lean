@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.FiniteFactorPresentation
-import analysis.kadison_similarity.tracial.RelativeMatrixQuantization
-import analysis.kadison_similarity.tracial.InternalSourceStages
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorPresentation
+import Analysis.KadisonSimilarity.Tracial.RelativeMatrixQuantization
+import Analysis.KadisonSimilarity.Tracial.InternalSourceStages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.HeightShift
-import mathematical_physics.navier_stokes.forced_computation.programs.RationalLoader
-import mathematical_physics.navier_stokes.forced_computation.programs.ObservationByInstruction
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.HeightShift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RationalLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ObservationByInstruction
 
 namespace OAI
 

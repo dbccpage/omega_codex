@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalWeights
-import combinatorics.ramsey.cycle_clique.construction.PackingOptions
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalWeights
+import Combinatorics.Ramsey.CycleClique.Construction.PackingOptions
 
 namespace OAI
 

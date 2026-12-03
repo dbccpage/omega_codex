@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.sharpness.AnnularPacket
+import Analysis.Fourier.LocalSmoothing.Sharpness.AnnularPacket
 
 open OAI.Analysis.Fourier.Wave
 

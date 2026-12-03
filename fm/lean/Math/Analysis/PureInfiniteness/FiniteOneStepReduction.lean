@@ -1,7 +1,7 @@
-import analysis.pure_infiniteness.CommutativeRelativeCopies
-import analysis.pure_infiniteness.CompressedCoefficientAlgebra
-import analysis.pure_infiniteness.CollapseFiniteCompression
-import analysis.pure_infiniteness.FiniteFamilyAbelianization
+import Analysis.PureInfiniteness.CommutativeRelativeCopies
+import Analysis.PureInfiniteness.CompressedCoefficientAlgebra
+import Analysis.PureInfiniteness.CollapseFiniteCompression
+import Analysis.PureInfiniteness.FiniteFamilyAbelianization
 
 namespace OAI
 

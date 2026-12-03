@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateCoefficient
-import number_theory.ostmann.arithmetic.MovingOriginalSampleExpansion
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalSampleExpansion
 
 namespace OAI
 

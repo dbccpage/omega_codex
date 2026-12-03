@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelStoppingGreenLimit
-import probability.sle.mass.LevelMeanMeasure
+import Probability.SLE.Mass.LevelStoppingGreenLimit
+import Probability.SLE.Mass.LevelMeanMeasure
 
 namespace OAI
 

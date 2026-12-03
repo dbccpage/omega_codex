@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.TilingBasic
 import Mathlib.Algebra.Ring.Periodic
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.BigOperators

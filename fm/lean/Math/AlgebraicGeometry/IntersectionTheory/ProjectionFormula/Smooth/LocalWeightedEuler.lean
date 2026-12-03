@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.FixedPrimeFiltration
-import algebraic_geometry.intersection_theory.projection_formula.affine.ExternalDimension
-import algebraic_geometry.intersection_theory.projection_formula.finite.MultiplicitySum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FixedPrimeFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ExternalDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.MultiplicitySum
 
 /-! # Local Weighted Euler -/
 

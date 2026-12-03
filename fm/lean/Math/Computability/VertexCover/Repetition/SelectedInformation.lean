@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.Reveal
-import computability.vertex_cover.information.SideInformation
+import Computability.VertexCover.Repetition.Reveal
+import Computability.VertexCover.Information.SideInformation
 
 namespace OAI
 

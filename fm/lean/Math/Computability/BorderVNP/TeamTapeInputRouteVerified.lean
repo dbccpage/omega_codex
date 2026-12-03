@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputRouteDispatch
+import Computability.BorderVNP.TeamTapeInputRouteDispatch
 
 /-! # Final owner banks and all-branch clock of the physical team router -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestGrid
-import optimization.linear_programming.lattice.LLL
+import Optimization.LinearProgramming.Compression.RequestGrid
+import Optimization.LinearProgramming.Lattice.LLL
 
 /-! The two outcomes of the finite request test and its reduction to rational arithmetic. -/
 

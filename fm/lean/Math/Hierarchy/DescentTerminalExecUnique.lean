@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMMachine
+import Hierarchy.ProtocolRAMMachine
 
 namespace OAI
 /-! # Determinism of two exact native output images -/

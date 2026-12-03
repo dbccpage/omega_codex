@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.recovery.InheritedMasks
-import linear_algebra.matrix_multiplication.recovery.ExactRecovery
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMasks
+import LinearAlgebra.MatrixMultiplication.Recovery.ExactRecovery
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Algebra.BigOperators.Field
 

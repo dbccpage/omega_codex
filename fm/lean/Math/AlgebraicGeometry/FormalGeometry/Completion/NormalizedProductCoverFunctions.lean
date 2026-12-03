@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.proper.ProductCoverFunctions
-import algebraic_geometry.formal_geometry.completion.NormalizedLocalProductMap
-import algebraic_geometry.formal_geometry.completion.NormalizedLocalSetup
-import algebraic_geometry.formal_geometry.completion.NormalizedLocalFiber
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProductCoverFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedLocalProductMap
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedLocalSetup
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedLocalFiber
 
 /-! # Normalized Product Cover Functions -/
 

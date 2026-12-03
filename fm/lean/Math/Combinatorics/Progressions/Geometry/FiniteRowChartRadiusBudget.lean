@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MixedCoveredSiteExtraction
+import Combinatorics.Progressions.Estimates.MixedCoveredSiteExtraction
 
 namespace OAI
 

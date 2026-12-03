@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.ComputedStageTime
+import Combinatorics.EditApproximation.Refinement.ComputedStageTime
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverSmooth
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticModels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverSmooth
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticModels
 
 /-! # Deep Source -/
 

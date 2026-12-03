@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.UnifiedPhysicalTable
-import combinatorics.edit_approximation.geometry.LocalOnlineProgram
-import combinatorics.edit_approximation.refinement.PhysicalDependencyRank
-import combinatorics.edit_approximation.probability.Median
+import Combinatorics.EditApproximation.Geometry.UnifiedPhysicalTable
+import Combinatorics.EditApproximation.Geometry.LocalOnlineProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalDependencyRank
+import Combinatorics.EditApproximation.Probability.Median
 
 namespace OAI
 

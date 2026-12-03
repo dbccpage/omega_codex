@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpAlgorithm
-import algorithms.subexponential_sat.SubexpPostfixControl
-import algorithms.subexponential_sat.SubexpHornerProgram
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.ExecCNFRecords
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpAlgorithm
+import Algorithms.SubexponentialSAT.SubexpPostfixControl
+import Algorithms.SubexponentialSAT.SubexpHornerProgram
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.ExecCNFRecords
 
 namespace OAI.Algorithms
 

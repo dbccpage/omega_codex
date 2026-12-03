@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.HausdorffZeroCounting
-import analysis.circle_domains.probability.AnalyticFiniteMeasurability
+import Analysis.CircleDomains.Probability.HausdorffZeroCounting
+import Analysis.CircleDomains.Probability.AnalyticFiniteMeasurability
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelChoice
-import computability.border_vnp.CubePublicLabels
+import Computability.BorderVNP.CubeLabelChoice
+import Computability.BorderVNP.CubePublicLabels
 
 /-!
 # Compressed cable labels and their bitwise loads

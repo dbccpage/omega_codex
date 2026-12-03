@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.PairedHitting
+import NumberTheory.Jacobsthal.Paths.PairedHitting
 
 namespace OAI
 

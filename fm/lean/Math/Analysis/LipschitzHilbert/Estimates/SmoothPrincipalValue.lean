@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.Truncation
+import Analysis.LipschitzHilbert.Estimates.Truncation
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul

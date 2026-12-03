@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.DevelopmentGeodesic
-import geometry.hyperbolic_groups.UniformGeodesicProper
+import Geometry.HyperbolicGroups.DevelopmentGeodesic
+import Geometry.HyperbolicGroups.UniformGeodesicProper
 
 namespace OAI
 

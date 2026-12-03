@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PairTotalMass
-import number_theory.ostmann.tree.UniformMellin
+import NumberTheory.Ostmann.Tree.PairTotalMass
+import NumberTheory.Ostmann.Tree.UniformMellin
 
 namespace OAI
 

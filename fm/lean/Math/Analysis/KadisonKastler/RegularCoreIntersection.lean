@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PublishedRegularDiagonal
-import analysis.kadison_kastler.RegularCoreAlgebra
-import analysis.kadison_kastler.RegularCoreFixed
-import analysis.kadison_kastler.CharacterAverageDescent
+import Analysis.KadisonKastler.PublishedRegularDiagonal
+import Analysis.KadisonKastler.RegularCoreAlgebra
+import Analysis.KadisonKastler.RegularCoreFixed
+import Analysis.KadisonKastler.CharacterAverageDescent
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

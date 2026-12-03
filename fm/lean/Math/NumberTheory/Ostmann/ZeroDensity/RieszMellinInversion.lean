@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RieszMellinKernel
+import NumberTheory.Ostmann.ZeroDensity.RieszMellinKernel
 
 namespace OAI
 

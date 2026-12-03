@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalTaperCandidates
+import Combinatorics.KMedian.Rounding.RationalTaperCandidates
 
 namespace OAI
 

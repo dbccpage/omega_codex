@@ -1,11 +1,11 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
-import algebraic_topology.de_rham.comparison.GeometricCycleClassMeaning
-import algebraic_topology.de_rham.comparison.GeometricCycleTraceMeaning
-import algebraic_geometry.cycle_class.geometric.CompactRelativeTrace
-import algebraic_geometry.cycle_class.geometric.RelativeChainD
-import algebraic_topology.duality.poincare.CompactMeaning
-import algebraic_topology.duality.poincare.CompactSupportOpen
-import algebraic_topology.duality.poincare.CompactTraceEvaluation
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClassMeaning
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTraceMeaning
+import AlgebraicGeometry.CycleClass.Geometric.CompactRelativeTrace
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainD
+import AlgebraicTopology.Duality.Poincare.CompactMeaning
+import AlgebraicTopology.Duality.Poincare.CompactSupportOpen
+import AlgebraicTopology.Duality.Poincare.CompactTraceEvaluation
 
 /-! # Geometric Cycle Trace Characterization -/
 

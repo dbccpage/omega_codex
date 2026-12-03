@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.PathZero
-import topology.artin_groups.complexes.ExtendLayer
+import Topology.ArtinGroups.Quivers.PathZero
+import Topology.ArtinGroups.Complexes.ExtendLayer
 
 namespace OAI
 

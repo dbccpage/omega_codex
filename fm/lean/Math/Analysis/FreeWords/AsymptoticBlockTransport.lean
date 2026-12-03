@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.AsymptoticProduct
+import Analysis.FreeWords.AsymptoticProduct
 
 namespace OAI
 

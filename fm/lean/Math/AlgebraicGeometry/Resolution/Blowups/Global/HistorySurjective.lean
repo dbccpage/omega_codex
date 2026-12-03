@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.LogarithmicLe
-import algebraic_geometry.resolution.blowups.relative.LogarithmicBoundary
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicLe
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicBoundary
 
 /-! # History Surjective -/
 

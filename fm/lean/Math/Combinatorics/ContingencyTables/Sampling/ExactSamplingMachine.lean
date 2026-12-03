@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactExpectedTime
-import combinatorics.contingency_tables.sampling.ExactRarePublicBound
+import Combinatorics.ContingencyTables.Sampling.ExactExpectedTime
+import Combinatorics.ContingencyTables.Sampling.ExactRarePublicBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.WeightedPrincipal
+import Geometry.TamingCompatibility.Elliptic.WeightedPrincipal
 
 namespace OAI
 

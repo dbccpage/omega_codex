@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorRecordChoices
-import computability.vpvnp.CompressionHistory
-import computability.vpvnp.MotifEntryWitness
-import computability.vpvnp.CursorInitialCheck
-import computability.vpvnp.CursorStateCount
-import computability.vpvnp.RAMGuessBudget
+import Computability.VPVNP.CompressorRecordChoices
+import Computability.VPVNP.CompressionHistory
+import Computability.VPVNP.MotifEntryWitness
+import Computability.VPVNP.CursorInitialCheck
+import Computability.VPVNP.CursorStateCount
+import Computability.VPVNP.RAMGuessBudget
 
 /-!
 # Binary paths through a local compression history

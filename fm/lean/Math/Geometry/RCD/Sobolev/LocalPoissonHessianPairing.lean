@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CompactPoissonHessian
-import geometry.rcd.sobolev.LocalPoissonCompactExtension
-import geometry.rcd.sobolev.HessianLocality
+import Geometry.RCD.Sobolev.CompactPoissonHessian
+import Geometry.RCD.Sobolev.LocalPoissonCompactExtension
+import Geometry.RCD.Sobolev.HessianLocality
 
 namespace OAI
 

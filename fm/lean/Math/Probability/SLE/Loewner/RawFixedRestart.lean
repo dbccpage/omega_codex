@@ -1,6 +1,6 @@
-import probability.sle.mass.PositiveMassContinuity
-import probability.sle.mass.CanonicalMassRestart
-import probability.sle.mass.RawScaledMassPaths
+import Probability.SLE.Mass.PositiveMassContinuity
+import Probability.SLE.Mass.CanonicalMassRestart
+import Probability.SLE.Mass.RawScaledMassPaths
 
 namespace OAI
 

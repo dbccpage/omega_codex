@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.conformal.CutoffBump
+import Geometry.Cannon.Conformal.CutoffBump
 
 namespace OAI
 

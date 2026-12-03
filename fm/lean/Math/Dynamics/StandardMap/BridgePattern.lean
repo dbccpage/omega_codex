@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeSamples
+import Dynamics.StandardMap.BridgeSamples
 
 namespace OAI
 

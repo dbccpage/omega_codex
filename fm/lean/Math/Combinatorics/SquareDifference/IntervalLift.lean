@@ -1,4 +1,4 @@
-import combinatorics.square_difference.UniformTransfer
+import Combinatorics.SquareDifference.UniformTransfer
 
 namespace OAI
 

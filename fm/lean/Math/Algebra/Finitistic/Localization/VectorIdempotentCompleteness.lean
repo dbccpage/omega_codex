@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.VectorComplexFormality
-import algebra.finitistic.localization.IdempotentImageEvaluation
+import Algebra.Finitistic.Localization.VectorComplexFormality
+import Algebra.Finitistic.Localization.IdempotentImageEvaluation
 
 namespace OAI
 noncomputable section

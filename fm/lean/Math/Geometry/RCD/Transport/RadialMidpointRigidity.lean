@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RadialGeodesic
-import geometry.rcd.transport.DiracTransportCost
+import Geometry.RCD.Transport.RadialGeodesic
+import Geometry.RCD.Transport.DiracTransportCost
 
 namespace OAI
 

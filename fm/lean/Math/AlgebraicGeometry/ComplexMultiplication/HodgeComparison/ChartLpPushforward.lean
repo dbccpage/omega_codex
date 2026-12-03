@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartAlmostEverywhere
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpEmbeddingExtension
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpRestrictedExtension
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartAlmostEverywhere
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpEmbeddingExtension
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpRestrictedExtension
 
 /-! # Chart Lp Pushforward -/
 

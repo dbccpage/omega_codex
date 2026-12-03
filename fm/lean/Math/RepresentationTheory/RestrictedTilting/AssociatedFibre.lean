@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.PlaneFibre
-import representation_theory.restricted_tilting.AssociatedNumerator
-import representation_theory.restricted_tilting.XChartLineEval
+import RepresentationTheory.RestrictedTilting.PlaneFibre
+import RepresentationTheory.RestrictedTilting.AssociatedNumerator
+import RepresentationTheory.RestrictedTilting.XChartLineEval
 
 namespace OAI
 

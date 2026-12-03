@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ExtSmallComparison
+import AlgebraicGeometry.ComplexMultiplication.ExtSmallComparison
 
 /-! # Shifted Derived Augmentation -/
 

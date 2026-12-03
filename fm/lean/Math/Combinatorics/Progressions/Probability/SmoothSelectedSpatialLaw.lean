@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SmoothIntegerImage
+import Combinatorics.Progressions.Lattices.SmoothIntegerImage
 
 namespace OAI
 

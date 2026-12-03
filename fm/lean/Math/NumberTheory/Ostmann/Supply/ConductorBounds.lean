@@ -1,7 +1,7 @@
-import number_theory.ostmann.supply.RetainedBandScales
-import number_theory.ostmann.supply.SmoothPrimeWeight
-import number_theory.ostmann.zero_density.PrincipalSmoothingAbel
-import number_theory.ostmann.zero_density.SupplyPrimeScales
+import NumberTheory.Ostmann.Supply.RetainedBandScales
+import NumberTheory.Ostmann.Supply.SmoothPrimeWeight
+import NumberTheory.Ostmann.ZeroDensity.PrincipalSmoothingAbel
+import NumberTheory.Ostmann.ZeroDensity.SupplyPrimeScales
 
 namespace OAI
 

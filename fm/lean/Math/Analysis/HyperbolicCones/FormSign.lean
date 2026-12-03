@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.FormRigidity
+import Analysis.HyperbolicCones.FormRigidity
 
 namespace OAI
 

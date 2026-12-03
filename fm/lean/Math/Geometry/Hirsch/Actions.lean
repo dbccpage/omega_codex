@@ -1,4 +1,4 @@
-import geometry.hirsch.Machine
+import Geometry.Hirsch.Machine
 
 noncomputable section
 

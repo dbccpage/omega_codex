@@ -1,5 +1,5 @@
-import representation_theory.weil.local.CharacterMeasure
-import representation_theory.weil.local.FunctionsMetaplectic
+import RepresentationTheory.Weil.Local.CharacterMeasure
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
 
 /-! # Modulation Measure -/
 

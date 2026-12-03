@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.GenericFreshCost
+import Combinatorics.RamseyFive.Entropy.GenericFreshCost
 
 namespace OAI
 

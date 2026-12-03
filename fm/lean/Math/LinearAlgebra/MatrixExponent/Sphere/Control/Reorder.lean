@@ -1,9 +1,9 @@
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fin.Tuple.Basic
-import linear_algebra.matrix_exponent.sphere.control.Depth
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
+import LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
 
 /-!
 # Recording a sequence with few interruptions

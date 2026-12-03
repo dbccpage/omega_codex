@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireOldBoardNative
-import hierarchy.TaggedWideSpillLayout
-import hierarchy.TaggedWideControlFields
-import hierarchy.ProtocolRAMDateSpillPage
+import Hierarchy.TaggedWireOldBoardNative
+import Hierarchy.TaggedWideSpillLayout
+import Hierarchy.TaggedWideControlFields
+import Hierarchy.ProtocolRAMDateSpillPage
 
 namespace OAI
 /-! # Additional date sheets for the signed-to-clipped intermediate and the two halves of a spill -/

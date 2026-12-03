@@ -1,5 +1,5 @@
-import hierarchy.TaggedSortedKeys
-import hierarchy.TaggedStableObservations
+import Hierarchy.TaggedSortedKeys
+import Hierarchy.TaggedStableObservations
 import Mathlib.Data.List.FinRange
 
 namespace OAI

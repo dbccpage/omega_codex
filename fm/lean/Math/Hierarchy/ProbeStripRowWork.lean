@@ -1,6 +1,6 @@
-import hierarchy.ProbeStripPortBoard
-import hierarchy.ProbeStripFormat
-import hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProbeStripPortBoard
+import Hierarchy.ProbeStripFormat
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
 
 namespace OAI
 /-! # Work of the original selector, alphabet, stock and printed wire in a padded strip -/

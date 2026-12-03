@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.nilpotent.ApexNetDefinitions
+import Geometry.CylinderCovering.Nilpotent.ApexNetDefinitions
 
 namespace OAI
 

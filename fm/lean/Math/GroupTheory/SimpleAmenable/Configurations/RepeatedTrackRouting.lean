@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.TemplateRelators
-import group_theory.simple_amenable.polygon_geometry.PrivateBankWord
+import GroupTheory.SimpleAmenable.CentralCovers.TemplateRelators
+import GroupTheory.SimpleAmenable.PolygonGeometry.PrivateBankWord
 
 namespace OAI
 

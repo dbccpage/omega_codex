@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.edges.Extended
+import Analysis.FourierLLogL.Edges.Extended
 
 /-! # The edge bounds in the global road -/
 open Function Set Filter

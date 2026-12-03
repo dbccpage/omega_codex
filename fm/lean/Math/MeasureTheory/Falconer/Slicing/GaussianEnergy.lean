@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianMass
+import MeasureTheory.Falconer.Slicing.GaussianMass
 
 namespace OAI
 

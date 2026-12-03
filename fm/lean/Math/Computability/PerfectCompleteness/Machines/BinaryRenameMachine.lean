@@ -1,9 +1,9 @@
 import Mathlib.Data.List.Basic
-import computability.perfect_completeness.machines.BinaryHeaderMachine
-import computability.perfect_completeness.machines.BinaryRenameLoop
-import computability.perfect_completeness.machines.BinaryRenameWords
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineFiniteAlphabet
+import Computability.PerfectCompleteness.Machines.BinaryHeaderMachine
+import Computability.PerfectCompleteness.Machines.BinaryRenameLoop
+import Computability.PerfectCompleteness.Machines.BinaryRenameWords
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
 
 namespace OAI
 

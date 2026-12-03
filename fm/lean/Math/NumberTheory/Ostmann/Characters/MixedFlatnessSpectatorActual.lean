@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasHarmonic
-import number_theory.ostmann.characters.MixedFlatnessSpectator
+import NumberTheory.Ostmann.Characters.HigherBiasHarmonic
+import NumberTheory.Ostmann.Characters.MixedFlatnessSpectator
 
 namespace OAI
 

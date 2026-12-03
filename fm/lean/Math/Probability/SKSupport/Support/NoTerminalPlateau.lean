@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.regularity.ClosedTime
-import probability.sk_support.support.ContactPotential
+import Probability.SKSupport.Regularity.ClosedTime
+import Probability.SKSupport.Support.ContactPotential
 
 namespace OAI
 

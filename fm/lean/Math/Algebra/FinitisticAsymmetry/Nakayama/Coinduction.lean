@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finitistic_asymmetry.nakayama.Modules
-import algebra.finitistic_asymmetry.rickard.InjectiveSums
+import Algebra.FinitisticAsymmetry.Nakayama.Modules
+import Algebra.FinitisticAsymmetry.Rickard.InjectiveSums
 
 namespace OAI
 

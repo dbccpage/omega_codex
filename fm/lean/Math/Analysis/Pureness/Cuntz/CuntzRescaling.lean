@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.CStarCuntz
+import Analysis.Pureness.Cuntz.CStarCuntz
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

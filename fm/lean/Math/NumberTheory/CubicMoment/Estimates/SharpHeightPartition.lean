@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SharpHeightIntegral
-import number_theory.cubic_moment.estimates.DyadicWeightIntegral
+import NumberTheory.CubicMoment.Estimates.SharpHeightIntegral
+import NumberTheory.CubicMoment.Estimates.DyadicWeightIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ObservedAnnularCountBarrier
-import analysis.coulomb_ionization.form_domain.GraphWeightIntegral
+import Analysis.CoulombIonization.Localization.ObservedAnnularCountBarrier
+import Analysis.CoulombIonization.FormDomain.GraphWeightIntegral
 
 namespace OAI
 

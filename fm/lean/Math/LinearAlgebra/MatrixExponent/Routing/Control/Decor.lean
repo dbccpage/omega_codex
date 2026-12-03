@@ -1,8 +1,8 @@
 import Mathlib.GroupTheory.GroupAction.Basic
 import Mathlib.Data.Fintype.Pi
-import linear_algebra.matrix_exponent.routing.Round
-import linear_algebra.matrix_exponent.spectral.Place
-import linear_algebra.matrix_exponent.routing.GeometryPrices
+import LinearAlgebra.MatrixExponent.Routing.Round
+import LinearAlgebra.MatrixExponent.Spectral.Place
+import LinearAlgebra.MatrixExponent.Routing.GeometryPrices
 
 /-!
 # Finite observations of a pointed group action

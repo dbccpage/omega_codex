@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCellProduct
-import computability.border_vnp.DiagonalNativePackedProduct
+import Computability.BorderVNP.DiagonalNativeCellProduct
+import Computability.BorderVNP.DiagonalNativePackedProduct
 
 /-! # Expansion of the actual per-team preparations and owned sparse cell sums -/
 

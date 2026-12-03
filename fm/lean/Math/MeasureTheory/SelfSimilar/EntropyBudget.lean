@@ -1,4 +1,4 @@
-import measure_theory.self_similar.BlockWords
+import MeasureTheory.SelfSimilar.BlockWords
 
 namespace OAI
 

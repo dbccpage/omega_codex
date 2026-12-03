@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorCoordinatePullbackBounds
-import geometry.surface_immersion.geometry.LocalizedCompositionBounds
+import Geometry.SurfaceImmersion.Atlas.TensorCoordinatePullbackBounds
+import Geometry.SurfaceImmersion.Geometry.LocalizedCompositionBounds
 
 namespace OAI
 

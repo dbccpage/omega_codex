@@ -1,4 +1,4 @@
-import probability.sle.geometry.SmallImageSemicircle
+import Probability.SLE.Geometry.SmallImageSemicircle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.Wave
+import Analysis.Calculus.Current.Wave
 
 namespace OAI.Analysis.Calculus.Current
 

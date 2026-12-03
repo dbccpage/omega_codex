@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.OpenBaseChange
+import AlgebraicGeometry.Seshadri.Sheaves.OpenBaseChange
 
 namespace OAI
 

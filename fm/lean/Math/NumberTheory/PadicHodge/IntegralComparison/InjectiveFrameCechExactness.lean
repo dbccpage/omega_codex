@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.SectionIso
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.SectionIso
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Injective Frame Cech Exactness -/

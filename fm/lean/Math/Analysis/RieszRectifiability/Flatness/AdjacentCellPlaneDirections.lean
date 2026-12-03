@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.LocalPlaneDirectionComparison
-import analysis.riesz_rectifiability.restart.CoherentStoppingDichotomy
+import Analysis.RieszRectifiability.Flatness.LocalPlaneDirectionComparison
+import Analysis.RieszRectifiability.Restart.CoherentStoppingDichotomy
 
 namespace OAI
 

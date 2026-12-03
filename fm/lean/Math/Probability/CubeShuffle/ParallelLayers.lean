@@ -1,4 +1,4 @@
-import probability.cube_shuffle.RoutingNetwork
+import Probability.CubeShuffle.RoutingNetwork
 
 namespace OAI
 

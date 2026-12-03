@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedScaledBounds
-import combinatorics.contingency_tables.rooted.RootedFactorialApplication
-import combinatorics.contingency_tables.counting.CompanionAnnealing
+import Combinatorics.ContingencyTables.Rooted.RootedScaledBounds
+import Combinatorics.ContingencyTables.Rooted.RootedFactorialApplication
+import Combinatorics.ContingencyTables.Counting.CompanionAnnealing
 
 namespace OAI
 

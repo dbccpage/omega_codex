@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.Terminal
+import Probability.SKFluctuations.Terminal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.AffineCoordinates
+import ArithmeticGeometry.Descent.CMVariety.AffineCoordinates
 import Mathlib.RingTheory.Unramified.LocalStructure
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 

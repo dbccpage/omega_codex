@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealThetaDecay
-import number_theory.cubic_moment.estimates.ResidueIdealCharacters
-import number_theory.cubic_moment.estimates.ShortMoebiusFinite
+import NumberTheory.CubicMoment.Estimates.IdealThetaDecay
+import NumberTheory.CubicMoment.Estimates.ResidueIdealCharacters
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusFinite
 
 namespace OAI
 

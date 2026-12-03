@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityRays
-import number_theory.dirichlet_l.descent.GlobalPriorityPhysical
+import NumberTheory.DirichletL.Descent.GlobalPriorityRays
+import NumberTheory.DirichletL.Descent.GlobalPriorityPhysical
 
 namespace OAI
 

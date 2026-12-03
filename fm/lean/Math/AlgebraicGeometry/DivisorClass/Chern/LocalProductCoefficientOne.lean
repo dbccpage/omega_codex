@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ZeroTangentCrossCycle
-import algebraic_geometry.divisor_class.chern.line.ProductCupNormalization
+import AlgebraicGeometry.DivisorClass.Chern.ZeroTangentCrossCycle
+import AlgebraicGeometry.DivisorClass.Chern.Line.ProductCupNormalization
 
 /-! # Local Product Coefficient One -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeEnergyValue
-import number_theory.cubic_moment.theta.CubicThetaInversionInvolutive
-import number_theory.cubic_moment.theta.CubicThetaCoordinatePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEnergyValue
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionInvolutive
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinatePairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ParametricFullResidueCoveredExtension
-import combinatorics.progressions.polynomial.MeasureDegreeZeroTwistTransfer
+import Combinatorics.Progressions.Lattices.ParametricFullResidueCoveredExtension
+import Combinatorics.Progressions.Polynomial.MeasureDegreeZeroTwistTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.MultiplierDivergence
+import Geometry.IsometricImmersion.Energy.MultiplierDivergence
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Tactic.FunProp

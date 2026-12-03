@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpinSplit
-import probability.invariant_ising.cavity.CavityContinuousReplicaTilt
+import Probability.InvariantIsing.Cavity.CavitySpinSplit
+import Probability.InvariantIsing.Cavity.CavityContinuousReplicaTilt
 
 namespace OAI
 

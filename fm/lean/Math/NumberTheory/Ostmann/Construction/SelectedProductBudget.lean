@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedCompensationFrequency
+import NumberTheory.Ostmann.Construction.SelectedCompensationFrequency
 
 namespace OAI
 

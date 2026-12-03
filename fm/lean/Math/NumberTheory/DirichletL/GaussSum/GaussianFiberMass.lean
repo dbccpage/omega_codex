@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.GaussianDualLimit
+import NumberTheory.DirichletL.GaussSum.GaussianDualLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PowersetCardTriple
+import Combinatorics.TriangleRemoval.Process.PowersetCardTriple
 
 namespace OAI
 

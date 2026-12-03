@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.Mirror
-import algebraic_geometry.character_varieties.cutting.MarkedDiagram
+import AlgebraicGeometry.CharacterVarieties.Frames.Mirror
+import AlgebraicGeometry.CharacterVarieties.Cutting.MarkedDiagram
 
 namespace OAI
 

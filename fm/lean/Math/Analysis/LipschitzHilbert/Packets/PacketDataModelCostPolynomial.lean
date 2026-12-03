@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniversalEstimate
+import Analysis.LipschitzHilbert.Packets.PacketDataUniversalEstimate
 
 namespace OAI
 

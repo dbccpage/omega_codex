@@ -1,8 +1,8 @@
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.Haar.Unique
-import combinatorics.progressions.fourier.EuclideanJetTorus
-import combinatorics.progressions.lattices.MixedArrayIntegerImage
-import combinatorics.progressions.polynomial.BooleanJetHighDegree
+import Combinatorics.Progressions.Fourier.EuclideanJetTorus
+import Combinatorics.Progressions.Lattices.MixedArrayIntegerImage
+import Combinatorics.Progressions.Polynomial.BooleanJetHighDegree
 
 namespace OAI
 

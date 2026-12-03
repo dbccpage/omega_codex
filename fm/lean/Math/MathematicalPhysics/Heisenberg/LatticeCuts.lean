@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LatticePaths
+import MathematicalPhysics.Heisenberg.LatticePaths
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMStageMoves
-import computability.near_square_root.InterchangeROMStageCompute
-import computability.near_square_root.InterchangeROMProgramEffective
-import computability.near_square_root.ScheduleRegisterLoomROM
+import Computability.NearSquareRoot.InterchangeROMStageMoves
+import Computability.NearSquareRoot.InterchangeROMStageCompute
+import Computability.NearSquareRoot.InterchangeROMProgramEffective
+import Computability.NearSquareRoot.ScheduleRegisterLoomROM
 
 /-! # Quotation of the complete Hamming stage -/
 

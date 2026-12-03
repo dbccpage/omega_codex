@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine_section.EquivReduction
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.EquivReduction
 
 /-! # Equiv Neighborhood -/
 

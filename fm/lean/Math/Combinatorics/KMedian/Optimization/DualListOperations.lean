@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.FractionalDual
-import combinatorics.k_median.optimization.LPListFacts
-import combinatorics.k_median.compression.GaussianListOperations
+import Combinatorics.KMedian.Optimization.FractionalDual
+import Combinatorics.KMedian.Optimization.LPListFacts
+import Combinatorics.KMedian.Compression.GaussianListOperations
 
 namespace OAI
 

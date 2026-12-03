@@ -1,5 +1,5 @@
-import category_theory.thomason.strict.StrictCompositeListReplacement
-import category_theory.thomason.transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
 import Mathlib.SetTheory.Cardinal.NatCard
 
 namespace OAI

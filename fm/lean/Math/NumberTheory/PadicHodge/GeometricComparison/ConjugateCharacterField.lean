@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CharacterKernel
-import number_theory.padic_hodge.geometric_comparison.finite.CharacterField
+import NumberTheory.PadicHodge.GeometricComparison.CharacterKernel
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CharacterField
 
 /-! # Conjugate Character Field -/
 

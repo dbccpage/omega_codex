@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.FourStationarySupport
+import MeasureTheory.Falconer.Angular.FourStationarySupport
 
 namespace OAI
 

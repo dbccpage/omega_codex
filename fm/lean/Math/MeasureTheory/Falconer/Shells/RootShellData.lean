@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RootFiniteSeparation
-import measure_theory.falconer.measures.RootNormalizedCoefficients
+import MeasureTheory.Falconer.Estimates.RootFiniteSeparation
+import MeasureTheory.Falconer.Measures.RootNormalizedCoefficients
 
 namespace OAI
 

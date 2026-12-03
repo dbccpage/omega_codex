@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.MarkedTuples
+import NumberTheory.DirichletL.Reflection.MarkedTuples
 
 namespace OAI
 

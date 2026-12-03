@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Polarization
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardKernelFiniteness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Polarization
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardKernelFiniteness
 
 /-! # Isogeny Polarization Uniqueness -/
 

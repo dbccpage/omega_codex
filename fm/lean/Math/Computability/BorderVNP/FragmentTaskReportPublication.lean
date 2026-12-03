@@ -1,6 +1,6 @@
-import computability.border_vnp.FragmentTaskGeometryPublication
-import computability.border_vnp.FragmentTaskPublishedRanks
-import computability.border_vnp.FragmentTaskReportWidths
+import Computability.BorderVNP.FragmentTaskGeometryPublication
+import Computability.BorderVNP.FragmentTaskPublishedRanks
+import Computability.BorderVNP.FragmentTaskReportWidths
 
 /-! # Physical task-source geometry of every returned native report tape -/
 

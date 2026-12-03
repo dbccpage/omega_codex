@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanRecurrenceBoxes
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxMass
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRecurrenceBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxMass
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

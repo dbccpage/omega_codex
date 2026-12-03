@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairRows
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRows
 
 namespace OAI
 

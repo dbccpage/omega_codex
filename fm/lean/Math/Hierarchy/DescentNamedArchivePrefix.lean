@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedPrefixState
-import hierarchy.DescentRegisterArchiveClaim
-import hierarchy.DescentNamedPrimitivePalette
-import hierarchy.DescentNamedPrivateArchive
-import hierarchy.DescentNamedRoleRangeRead
+import Hierarchy.DescentNamedPrefixState
+import Hierarchy.DescentRegisterArchiveClaim
+import Hierarchy.DescentNamedPrimitivePalette
+import Hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentNamedRoleRangeRead
 
 namespace OAI
 /-! # The positive numbered branch keeps the original two node fields, seven operands and primitive labels -/

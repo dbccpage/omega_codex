@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.ClosedSupport
-import algebraic_geometry.intersection_theory.projection_formula.divisor.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.ClosedSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.DivisorRestriction
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Support Closure -/

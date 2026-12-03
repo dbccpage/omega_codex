@@ -1,8 +1,8 @@
-import hierarchy.DescentResetPublishedTariff
-import hierarchy.DescentResetCanvasIngressBill
-import hierarchy.DescentContactOutputWork
-import hierarchy.DescentPhysicalResetDateTariff
-import hierarchy.DescentResetReceivedTariff
+import Hierarchy.DescentResetPublishedTariff
+import Hierarchy.DescentResetCanvasIngressBill
+import Hierarchy.DescentContactOutputWork
+import Hierarchy.DescentPhysicalResetDateTariff
+import Hierarchy.DescentResetReceivedTariff
 
 namespace OAI
 /-! Word costs on the original date before and after the actor directory. -/

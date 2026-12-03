@@ -1,6 +1,6 @@
-import hierarchy.DescentMatrixBirthLoad
-import hierarchy.DescentSelectedHubs
-import hierarchy.DescentRecordedBranch
+import Hierarchy.DescentMatrixBirthLoad
+import Hierarchy.DescentSelectedHubs
+import Hierarchy.DescentRecordedBranch
 
 namespace OAI
 /-! # The actual retained atom list and the newly born six-party scalar rows -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.NormalQuotientOpenFrame
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientOpenFrame
 import Mathlib.RingTheory.Localization.Ideal
 
 /-! # Unit Open Lift -/

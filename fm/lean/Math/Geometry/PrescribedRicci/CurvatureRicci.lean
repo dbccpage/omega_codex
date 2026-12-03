@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernLuAlgebra
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.ChernLuAlgebra
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

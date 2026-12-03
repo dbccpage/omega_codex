@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.shifted_crossing.ShortenTensor
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenTensor
 
 /-! # The price of the two original opposite wires -/
 

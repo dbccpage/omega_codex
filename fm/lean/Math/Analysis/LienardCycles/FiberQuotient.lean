@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ModelScaling
+import Analysis.LienardCycles.ModelScaling
 
 namespace OAI
 

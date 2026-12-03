@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedStackPortLift
-import analysis.matrix_signing.machines.BinaryToUnaryRun
+import Analysis.MatrixSigning.Machines.FixedStackPortLift
+import Analysis.MatrixSigning.Machines.BinaryToUnaryRun
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeConjugateNormalization
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.RootValuations
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeConjugateNormalization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.RootValuations
 
 /-! # Satake Parameters -/
 

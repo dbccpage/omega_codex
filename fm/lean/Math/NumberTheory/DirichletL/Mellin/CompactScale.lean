@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.FiniteEulerFactors
+import NumberTheory.DirichletL.Hecke.FiniteEulerFactors
 
 namespace OAI
 

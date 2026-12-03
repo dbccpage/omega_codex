@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.JointEigenSumIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.JointEigenSumIndependence
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Dimension.Finrank
 

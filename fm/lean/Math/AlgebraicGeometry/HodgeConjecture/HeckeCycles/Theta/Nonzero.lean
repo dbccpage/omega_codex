@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Vacuum
-import representation_theory.theta.Convergence
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Vacuum
+import RepresentationTheory.Theta.Convergence
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Nonzero -/
 

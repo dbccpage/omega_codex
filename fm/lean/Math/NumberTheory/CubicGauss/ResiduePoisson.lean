@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.LatticePoisson
+import NumberTheory.CubicGauss.LatticePoisson
 
 namespace OAI
 

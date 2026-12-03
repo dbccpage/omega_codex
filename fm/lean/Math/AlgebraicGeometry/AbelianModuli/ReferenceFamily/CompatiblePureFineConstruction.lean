@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.CompatibleLevel
-import algebraic_geometry.abelian_moduli.reference_family.DivisorLevelInt
-import algebraic_geometry.abelian_moduli.reference_family.pure.AddedLevelClassification
-import algebraic_geometry.abelian_moduli.reference_family.AddedLevelRelabeling
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompatibleLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DivisorLevelInt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.AddedLevelClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AddedLevelRelabeling
 
 /-! # Compatible Pure Fine Construction -/
 

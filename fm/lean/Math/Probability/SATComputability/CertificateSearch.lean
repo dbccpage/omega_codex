@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.RatOperations
+import MathematicalPhysics.RapidForcing.RatOperations
 import Mathlib.Computability.PartrecCode
 
 namespace OAI

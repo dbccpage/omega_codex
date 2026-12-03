@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorPublicCounts
-import hierarchy.DescentNativeDonorROM
-import hierarchy.DescentPackedCounterFrame
-import hierarchy.ProtocolRAMPortScale
+import Hierarchy.DescentDonorPublicCounts
+import Hierarchy.DescentNativeDonorROM
+import Hierarchy.DescentPackedCounterFrame
+import Hierarchy.ProtocolRAMPortScale
 
 namespace OAI
 /-! # The unconditional public machine for the native private counter -/

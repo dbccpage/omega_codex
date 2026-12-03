@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.CechPushforwardTotal
-import number_theory.padic_hodge.integral_comparison.relative_cech.Reindex
-import number_theory.padic_hodge.integral_comparison.relative_cech.ReindexGlobal
-import number_theory.padic_hodge.integral_comparison.principal.PresheafCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CechPushforwardTotal
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Reindex
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.ReindexGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafCover
 
 /-! # Cech Pushforward -/
 

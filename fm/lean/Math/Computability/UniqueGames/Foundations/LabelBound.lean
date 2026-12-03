@@ -1,5 +1,5 @@
-import computability.unique_games.foundations.FiniteTrialsLemmas
-import computability.unique_games.foundations.Rectangle
+import Computability.UniqueGames.Foundations.FiniteTrialsLemmas
+import Computability.UniqueGames.Foundations.Rectangle
 
 namespace OAI
 

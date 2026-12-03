@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.NormalCoordinates2
-import analysis.biholder_transport.volume.RadialCalibration
+import Analysis.BiholderTransport.Coordinates.NormalCoordinates2
+import Analysis.BiholderTransport.Volume.RadialCalibration
 
 namespace OAI
 

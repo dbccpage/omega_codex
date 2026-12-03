@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryAdviceCharge
-import computability.border_vnp.PackedPotential
+import Computability.BorderVNP.GeometryAdviceCharge
+import Computability.BorderVNP.PackedPotential
 
 /-! # Literal reserve and running time for the geometry advice
 

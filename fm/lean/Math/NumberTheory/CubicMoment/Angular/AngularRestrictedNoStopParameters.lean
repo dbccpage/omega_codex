@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.RestrictedNoStopParameters
-import number_theory.cubic_moment.decomposition.NoStopParameters
-import number_theory.cubic_moment.decomposition.DistinguishedScalePartition
-import number_theory.cubic_moment.estimates.LargeTupleCount
+import NumberTheory.CubicMoment.Estimates.RestrictedNoStopParameters
+import NumberTheory.CubicMoment.Decomposition.NoStopParameters
+import NumberTheory.CubicMoment.Decomposition.DistinguishedScalePartition
+import NumberTheory.CubicMoment.Estimates.LargeTupleCount
 
 namespace OAI
 

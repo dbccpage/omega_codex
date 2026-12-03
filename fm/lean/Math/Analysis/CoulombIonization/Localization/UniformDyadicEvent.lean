@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.UniformPhysicalEvent
+import Analysis.CoulombIonization.ThomasFermi.UniformPhysicalEvent
 
 namespace OAI
 

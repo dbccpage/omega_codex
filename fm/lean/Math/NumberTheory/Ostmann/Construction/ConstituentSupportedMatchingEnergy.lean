@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentMatchingEnergy
-import number_theory.ostmann.arithmetic.SupportedMatchedHistoryEnergy
-import number_theory.ostmann.construction.HarmonicTupleProductBound
+import NumberTheory.Ostmann.Construction.ConstituentMatchingEnergy
+import NumberTheory.Ostmann.Arithmetic.SupportedMatchedHistoryEnergy
+import NumberTheory.Ostmann.Construction.HarmonicTupleProductBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BiasedAffineContradiction
-import number_theory.ostmann.construction.FiniteBiasPopulation
+import NumberTheory.Ostmann.Construction.BiasedAffineContradiction
+import NumberTheory.Ostmann.Construction.FiniteBiasPopulation
 
 namespace OAI
 

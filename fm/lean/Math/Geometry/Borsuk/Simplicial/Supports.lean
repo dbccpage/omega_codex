@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.UnitRadial
-import geometry.borsuk.simplicial.GeneralTarget
+import Geometry.Borsuk.Simplicial.UnitRadial
+import Geometry.Borsuk.Simplicial.GeneralTarget
 
 namespace OAI
 

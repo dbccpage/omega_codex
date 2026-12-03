@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TangentWalkCenters
+import GroupTheory.SimpleAmenable.PolygonGeometry.TangentWalkCenters
 
 namespace OAI
 

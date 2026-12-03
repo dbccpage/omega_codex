@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.coherent.TensorNilpotence
-import algebraic_geometry.sheaf_cohomology.projective.IntrinsicDegree
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.TensorNilpotence
+import AlgebraicGeometry.SheafCohomology.Projective.IntrinsicDegree
 
 /-! # Structure Dimension -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.CenteredColumns
+import Geometry.RCD.Harmonic.CenteredColumns
 
 namespace OAI
 

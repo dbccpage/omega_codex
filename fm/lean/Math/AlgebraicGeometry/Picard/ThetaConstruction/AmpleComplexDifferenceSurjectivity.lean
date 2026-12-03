@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicCoordinatePeriodModel
-import algebraic_geometry.picard.theta_construction.PrimitiveDifferenceComplexSurjectivity
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicCoordinatePeriodModel
+import AlgebraicGeometry.Picard.ThetaConstruction.PrimitiveDifferenceComplexSurjectivity
 
 /-! # Ample Complex Difference Surjectivity -/
 

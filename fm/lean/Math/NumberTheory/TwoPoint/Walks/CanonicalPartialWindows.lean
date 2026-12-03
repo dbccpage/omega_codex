@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.CanonicalTupleSlices
-import number_theory.two_point.bounds.ExtractedWindowScale
-import number_theory.two_point.bounds.BinCutoffGeometry
+import NumberTheory.TwoPoint.Walks.CanonicalTupleSlices
+import NumberTheory.TwoPoint.Bounds.ExtractedWindowScale
+import NumberTheory.TwoPoint.Bounds.BinCutoffGeometry
 
 namespace OAI
 

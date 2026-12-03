@@ -1,4 +1,4 @@
-import geometry.einstein_four.FlowJointDifferentiability
+import Geometry.EinsteinFour.FlowJointDifferentiability
 
 namespace OAI
 

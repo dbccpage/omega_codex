@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingDyadicIdentity
+import NumberTheory.JointDickman.Counting.CountingDyadicIdentity
 
 namespace OAI
 

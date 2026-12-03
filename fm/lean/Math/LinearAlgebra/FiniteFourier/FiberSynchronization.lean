@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.OccupiedWord
-import linear_algebra.finite_fourier.FiberGrouping
-import linear_algebra.finite_fourier.FewFibers
+import LinearAlgebra.FiniteFourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.FiberGrouping
+import LinearAlgebra.FiniteFourier.FewFibers
 import Mathlib.Data.Nat.Log
 
 /-! # The occupied-fibers synchronization lemma

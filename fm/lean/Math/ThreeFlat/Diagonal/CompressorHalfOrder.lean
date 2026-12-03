@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkSubdivision
+import ThreeFlat.Diagonal.ShrinkSubdivision
 
 namespace OAI
 /-! # The physical order of the halves incident at a regular compressor site -/

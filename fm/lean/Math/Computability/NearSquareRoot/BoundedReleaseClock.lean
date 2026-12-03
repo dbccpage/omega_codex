@@ -1,4 +1,4 @@
-import computability.near_square_root.Asymptotic
+import Computability.NearSquareRoot.Asymptotic
 
 /-! # Cost of releasing a fixed-tape multiplication program
 

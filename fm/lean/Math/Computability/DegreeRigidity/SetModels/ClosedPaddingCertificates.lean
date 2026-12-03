@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.RecursiveOmegaBound
-import computability.degree_rigidity.constructibility.InternalOmegaFixedPoint
-import computability.degree_rigidity.ordinal_codes.VectorCodeLevels
+import Computability.DegreeRigidity.SetModels.RecursiveOmegaBound
+import Computability.DegreeRigidity.Constructibility.InternalOmegaFixedPoint
+import Computability.DegreeRigidity.OrdinalCodes.VectorCodeLevels
 
 namespace OAI
 

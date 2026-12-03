@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.Induction
-import optimization.linear_programming.lattice.ProjectionMatrix
+import Optimization.LinearProgramming.Lattice.Induction
+import Optimization.LinearProgramming.Lattice.ProjectionMatrix
 
 /-! Correctness of the bounded iteration that builds the comparison directions. -/
 

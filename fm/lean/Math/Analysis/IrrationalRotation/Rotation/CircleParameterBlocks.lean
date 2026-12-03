@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CircleParameters
+import Analysis.IrrationalRotation.Model.CircleParameters
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Tactic
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.FrameFlow
-import geometry.einstein_four.WeightedCurve
+import Geometry.EinsteinFour.FrameFlow
+import Geometry.EinsteinFour.WeightedCurve
 
 namespace OAI
 

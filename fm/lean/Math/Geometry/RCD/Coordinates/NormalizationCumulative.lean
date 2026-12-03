@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatCumulative
+import Geometry.RCD.Heat.HeatCumulative
 
 namespace OAI
 

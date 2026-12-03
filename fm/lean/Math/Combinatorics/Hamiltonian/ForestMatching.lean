@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Matching
+import Combinatorics.Hamiltonian.Matching
 
 namespace OAI
 

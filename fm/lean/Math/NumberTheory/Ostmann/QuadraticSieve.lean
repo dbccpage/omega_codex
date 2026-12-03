@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveReciprocity
+import NumberTheory.Ostmann.QuadraticSieveReciprocity
 
 namespace OAI
 

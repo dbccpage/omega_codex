@@ -1,5 +1,5 @@
-import computability.fourier_transform.ParameterPrograms
-import computability.fourier_transform.ChirpConvolution
+import Computability.FourierTransform.ParameterPrograms
+import Computability.FourierTransform.ChirpConvolution
 
 namespace OAI
 

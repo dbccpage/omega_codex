@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveComparison
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveComparison
 
 /-! # Degree Zero -/
 

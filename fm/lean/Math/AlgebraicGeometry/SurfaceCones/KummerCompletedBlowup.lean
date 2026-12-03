@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CompletedCartierNoetherian
+import AlgebraicGeometry.SurfaceCones.CompletedCartierNoetherian
 
 namespace OAI
 

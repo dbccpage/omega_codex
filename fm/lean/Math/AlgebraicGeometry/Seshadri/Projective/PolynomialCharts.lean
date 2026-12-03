@@ -15,7 +15,7 @@ limitations under the License.
 This file has been modified.
 -/
 import Mathlib
-import algebraic_geometry.seshadri.bertini.IntegralSubschemes
+import AlgebraicGeometry.Seshadri.Bertini.IntegralSubschemes
 
 namespace OAI
 

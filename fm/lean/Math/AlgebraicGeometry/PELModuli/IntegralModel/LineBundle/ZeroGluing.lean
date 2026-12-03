@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareIsoFrames
-import algebraic_geometry.picard.poincare_bundle.ordinary.SquareGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareIsoFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.SquareGluing
 
 /-! # Zero Gluing -/
 

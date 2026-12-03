@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanMeasurableGeneratorChains
-import group_theory.polycyclic_recognition.geometry.CartanTemplateSupports
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasurableGeneratorChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTemplateSupports
 
 namespace OAI
 

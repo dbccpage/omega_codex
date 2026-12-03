@@ -1,6 +1,6 @@
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentCableDonorNames
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentCableDonorNames
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # A fresh source-local comparison order after an actual reset -/

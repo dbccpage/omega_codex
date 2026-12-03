@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedPeriod
-import number_theory.ostmann.arithmetic.MovingReducedWeight
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedPeriod
+import NumberTheory.Ostmann.Arithmetic.MovingReducedWeight
 
 namespace OAI
 

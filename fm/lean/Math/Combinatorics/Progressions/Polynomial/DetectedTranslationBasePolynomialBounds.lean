@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ControlledDetectedTranslationBaseBounds
+import Combinatorics.Progressions.Estimates.ControlledDetectedTranslationBaseBounds
 
 namespace OAI
 

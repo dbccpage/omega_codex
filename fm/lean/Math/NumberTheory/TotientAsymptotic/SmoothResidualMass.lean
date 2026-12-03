@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CofactorEnvelope
-import number_theory.totient_asymptotic.NormalityAlignment
+import NumberTheory.TotientAsymptotic.CofactorEnvelope
+import NumberTheory.TotientAsymptotic.NormalityAlignment
 import Mathlib.NumberTheory.EulerProduct.Basic
 
 namespace OAI

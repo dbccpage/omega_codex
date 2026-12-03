@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyMemo
-import combinatorics.edit_approximation.refinement.PhysicalFamilySampling
-import combinatorics.edit_approximation.probability.RejectionMemoCost
-import combinatorics.edit_approximation.refinement.ComputedFamilyEncoding
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyMemo
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilySampling
+import Combinatorics.EditApproximation.Probability.RejectionMemoCost
+import Combinatorics.EditApproximation.Refinement.ComputedFamilyEncoding
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

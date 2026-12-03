@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSeedExecute
-import computability.border_vnp.PackedFrozenNativePort
-import computability.border_vnp.PackedInheritedWorkSeedBank
+import Computability.BorderVNP.PackedFrozenSeedExecute
+import Computability.BorderVNP.PackedFrozenNativePort
+import Computability.BorderVNP.PackedInheritedWorkSeedBank
 
 /-! # True terminal geometry, widths and immutable rows from the signed seed -/
 

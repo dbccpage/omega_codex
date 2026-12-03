@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceCalculus
-import analysis.pde.schauder.calculus.schauder.MatrixFunctional
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceCalculus
+import Analysis.PDE.Schauder.Calculus.Schauder.MatrixFunctional
 
 /-! The exact variable-coefficient equation obeyed by a difference quotient. -/
 

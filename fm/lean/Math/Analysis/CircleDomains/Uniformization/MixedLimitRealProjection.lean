@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.MixedAssignedLimit
+import Analysis.CircleDomains.Uniformization.MixedAssignedLimit
 
 namespace OAI
 

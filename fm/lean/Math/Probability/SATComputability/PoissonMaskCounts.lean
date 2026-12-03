@@ -1,6 +1,6 @@
-import probability.sat_computability.FinitePushforward
-import probability.sat_computability.ClauseRestoration
-import probability.diluted_spin.RootProductLaw
+import Probability.SATComputability.FinitePushforward
+import Probability.SATComputability.ClauseRestoration
+import Probability.DilutedSpin.RootProductLaw
 
 namespace OAI
 

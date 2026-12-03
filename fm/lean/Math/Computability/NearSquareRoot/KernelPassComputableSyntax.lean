@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelComputableDyadic
-import computability.near_square_root.KernelPassCutoff
+import Computability.NearSquareRoot.KernelComputableDyadic
+import Computability.NearSquareRoot.KernelPassCutoff
 
 /-! # Primitive recursive stack syntax for a finite pass description
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualFaceCounts
-import geometry.hyperbolic_groups.FanActivation
+import Geometry.HyperbolicGroups.ActualFaceCounts
+import Geometry.HyperbolicGroups.FanActivation
 
 namespace OAI
 

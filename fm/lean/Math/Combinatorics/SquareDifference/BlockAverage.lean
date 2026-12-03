@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PositiveResidue
+import Combinatorics.SquareDifference.PositiveResidue
 
 namespace OAI
 

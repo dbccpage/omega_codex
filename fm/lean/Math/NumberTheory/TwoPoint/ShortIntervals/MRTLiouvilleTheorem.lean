@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTShortTheorem
-import number_theory.two_point.short_intervals.MRTLiouvilleDistance
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortTheorem
+import NumberTheory.TwoPoint.ShortIntervals.MRTLiouvilleDistance
 
 namespace OAI
 

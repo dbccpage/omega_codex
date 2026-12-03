@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteNarrowPartition
+import Analysis.LipschitzHilbert.Estimates.FiniteNarrowPartition
 
 namespace OAI
 

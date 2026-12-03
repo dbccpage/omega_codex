@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopLogAbsorption
-import analysis.lipschitz_hilbert.trees.SourceSnapshotSize
+import Analysis.LipschitzHilbert.Estimates.TopLogAbsorption
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotSize
 
 namespace OAI
 

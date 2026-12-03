@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RequiredPrimeSubset
-import number_theory.joint_dickman.arithmetic.PrimeCountChernoff
+import NumberTheory.JointDickman.Arithmetic.RequiredPrimeSubset
+import NumberTheory.JointDickman.Arithmetic.PrimeCountChernoff
 
 namespace OAI
 

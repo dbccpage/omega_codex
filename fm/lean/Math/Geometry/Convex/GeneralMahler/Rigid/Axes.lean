@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.rigid.Basis
+import Geometry.Convex.GeneralMahler.Rigid.Basis
 
 namespace OAI
 /-! Lipschitz/homogeneous with diagonal Jacobian a.e. ⇒

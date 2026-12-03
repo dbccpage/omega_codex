@@ -1,5 +1,5 @@
-import dynamics.three_torus.FiniteBlocks
-import dynamics.three_torus.Prediction
+import Dynamics.ThreeTorus.FiniteBlocks
+import Dynamics.ThreeTorus.Prediction
 
 namespace OAI
 

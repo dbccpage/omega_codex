@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.RepresentedFiniteSymmetrization
-import analysis.kadison_similarity.tracial.MatrixGNSRecovery
+import Analysis.KadisonSimilarity.Representation.RepresentedFiniteSymmetrization
+import Analysis.KadisonSimilarity.Tracial.MatrixGNSRecovery
 
 namespace OAI
 

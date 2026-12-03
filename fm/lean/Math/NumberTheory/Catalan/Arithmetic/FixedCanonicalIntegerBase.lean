@@ -1,5 +1,5 @@
-import number_theory.catalan.determinants.FixedClearedColumnsAll
-import number_theory.catalan.polynomial.FixedBaseCertificateTransfer
+import NumberTheory.Catalan.Determinants.FixedClearedColumnsAll
+import NumberTheory.Catalan.Polynomial.FixedBaseCertificateTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AbelianPeriodsTo
-import algebraic_geometry.abelian_variety.PureAverage
-import algebraic_geometry.hodge_conjecture.degree_two.PureCovectorsOf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AbelianPeriodsTo
+import AlgebraicGeometry.AbelianVariety.PureAverage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PureCovectorsOf
 
 /-! # Periods -/
 

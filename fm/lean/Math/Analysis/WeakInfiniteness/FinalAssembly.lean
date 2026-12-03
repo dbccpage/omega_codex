@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CoreSelection
-import analysis.weak_infiniteness.IdealComparison2
-import analysis.weak_infiniteness.PrimitiveIdealTest
+import Analysis.WeakInfiniteness.CoreSelection
+import Analysis.WeakInfiniteness.IdealComparison2
+import Analysis.WeakInfiniteness.PrimitiveIdealTest
 
 namespace OAI
 

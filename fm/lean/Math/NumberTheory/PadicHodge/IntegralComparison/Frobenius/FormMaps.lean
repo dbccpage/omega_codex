@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamComplex
-import number_theory.padic_hodge.integral_comparison.OrdinaryFormScalars
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamComplex
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryFormScalars
 
 /-! # Form Maps -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.sheaf.CechPullbackTotal
-import algebraic_geometry.comparison.betti.AdditiveCechImage
-import algebraic_geometry.comparison.betti.cech.Row
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechPullbackTotal
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechImage
+import AlgebraicGeometry.Comparison.Betti.Cech.Row
 
 /-! # Column -/
 

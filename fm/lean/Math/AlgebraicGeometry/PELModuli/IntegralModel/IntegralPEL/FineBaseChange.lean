@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.ScalarRestriction
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.ScalarRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
 
 /-! # Fine Base Change -/
 

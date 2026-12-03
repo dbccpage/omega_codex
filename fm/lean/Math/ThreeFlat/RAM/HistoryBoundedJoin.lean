@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryBatchTape
-import three_flat.ram.HistoryCompiledRows
+import ThreeFlat.RAM.HistoryBatchTape
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # Bounded-degree selected joins with independently located old streams -/

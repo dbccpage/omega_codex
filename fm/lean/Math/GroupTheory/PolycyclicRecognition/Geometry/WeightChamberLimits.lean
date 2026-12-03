@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightChambers
+import GroupTheory.PolycyclicRecognition.Geometry.WeightChambers
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceIdeal
-import algebraic_geometry.resolution.blowups.affine.KernelOrderEquiv
-import algebraic_geometry.resolution.blowups.affine.IdealChartDescent
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceIdeal
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelOrderEquiv
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealChartDescent
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Subspace Sheaf Center -/

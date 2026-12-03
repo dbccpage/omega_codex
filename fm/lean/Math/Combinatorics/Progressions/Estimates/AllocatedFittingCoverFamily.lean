@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedCompatibleSourceBudget
-import combinatorics.progressions.sampling.AllocatedOriginalCommonSampling
+import Combinatorics.Progressions.Dynamics.AllocatedCompatibleSourceBudget
+import Combinatorics.Progressions.Sampling.AllocatedOriginalCommonSampling
 
 namespace OAI
 

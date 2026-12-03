@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricKernelChoices
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricIntegralBlocks
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockTateChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricKernelChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricIntegralBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockTateChoices
 
 /-! # Geometric Branches -/
 

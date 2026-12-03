@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.MapReadout
-import dynamics.entropy_counterexample.MapPassagePhase
+import Dynamics.EntropyCounterexample.MapReadout
+import Dynamics.EntropyCounterexample.MapPassagePhase
 
 namespace OAI
 

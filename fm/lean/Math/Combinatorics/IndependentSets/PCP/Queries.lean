@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.GraphTables
-import combinatorics.independent_sets.pcp.Enumeration
+import Combinatorics.IndependentSets.PCP.GraphTables
+import Combinatorics.IndependentSets.PCP.Enumeration
 
 namespace OAI
 

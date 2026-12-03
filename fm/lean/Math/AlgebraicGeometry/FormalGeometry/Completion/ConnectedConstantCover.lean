@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.ConstantScheme
-import algebraic_geometry.formal_geometry.completion.EtaleSectionIso
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.ConstantScheme
+import AlgebraicGeometry.FormalGeometry.Completion.EtaleSectionIso
 
 /-! # Connected Constant Cover -/
 

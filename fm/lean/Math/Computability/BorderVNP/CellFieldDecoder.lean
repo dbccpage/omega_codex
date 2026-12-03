@@ -1,4 +1,4 @@
-import computability.border_vnp.CellStackTape
+import Computability.BorderVNP.CellStackTape
 
 /-! # Reading binary integers from sparse private descriptors
 

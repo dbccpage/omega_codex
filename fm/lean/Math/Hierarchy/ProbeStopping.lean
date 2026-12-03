@@ -1,4 +1,4 @@
-import hierarchy.ProbeLedger
+import Hierarchy.ProbeLedger
 
 namespace OAI
 /-! # Uniform stopping for the adaptive mesh with a signed cash account

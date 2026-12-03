@@ -1,4 +1,4 @@
-import computability.superstring.PrefixMatching
+import Computability.Superstring.PrefixMatching
 
 namespace OAI
 

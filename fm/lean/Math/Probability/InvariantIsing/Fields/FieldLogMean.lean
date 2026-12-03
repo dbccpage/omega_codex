@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldLogNormalizer
-import probability.invariant_ising.cavity.CavityFiniteFieldVariance
-import probability.invariant_ising.cavity.CavityScalarRoot
+import Probability.InvariantIsing.Fields.FieldLogNormalizer
+import Probability.InvariantIsing.Cavity.CavityFiniteFieldVariance
+import Probability.InvariantIsing.Cavity.CavityScalarRoot
 
 namespace OAI
 

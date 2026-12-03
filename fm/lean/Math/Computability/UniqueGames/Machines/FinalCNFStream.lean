@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import computability.unique_games.machines.FinalCNFMachineLemmas
-import computability.unique_games.machines.FinalCNFRowPlanLemmas
+import Computability.UniqueGames.Machines.FinalCNFMachineLemmas
+import Computability.UniqueGames.Machines.FinalCNFRowPlanLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.VaughanBilinear
-import number_theory.egyptian_fractions.GeometricCharacterBound
-import number_theory.egyptian_fractions.RationalPhaseSpacing
+import NumberTheory.EgyptianFractions.VaughanBilinear
+import NumberTheory.EgyptianFractions.GeometricCharacterBound
+import NumberTheory.EgyptianFractions.RationalPhaseSpacing
 
 namespace OAI
 noncomputable section

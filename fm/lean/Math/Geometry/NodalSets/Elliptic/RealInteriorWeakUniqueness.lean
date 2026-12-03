@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
-import geometry.nodal_sets.elliptic.RealInteriorWeakProduct
+import Geometry.NodalSets.Elliptic.RealInteriorWeakProduct
 
 namespace OAI
 

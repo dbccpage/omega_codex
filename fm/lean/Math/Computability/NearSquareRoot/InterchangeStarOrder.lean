@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Lag
+import Computability.IntegerMultiplication.Port.Lag
 import Mathlib.Data.Prod.Lex
 import Mathlib.Data.Finset.Max
 

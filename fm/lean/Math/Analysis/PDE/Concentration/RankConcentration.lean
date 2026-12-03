@@ -1,5 +1,5 @@
-import analysis.pde.concentration.RankConcentrationComparison
-import linear_algebra.moore.MooreRankDeterminant
+import Analysis.PDE.Concentration.RankConcentrationComparison
+import LinearAlgebra.Moore.MooreRankDeterminant
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SlopePartition
-import analysis.lipschitz_hilbert.phase.AngularNormalization
+import Analysis.LipschitzHilbert.Estimates.SlopePartition
+import Analysis.LipschitzHilbert.Phase.AngularNormalization
 
 namespace OAI
 

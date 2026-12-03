@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakRadialCancellation
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Sobolev.WeakRadialCancellation
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.completion.HierarchyWords
-import linear_algebra.matrix_multiplication.completion.Labels
+import LinearAlgebra.MatrixMultiplication.Completion.HierarchyWords
+import LinearAlgebra.MatrixMultiplication.Completion.Labels
 
 namespace OAI
 

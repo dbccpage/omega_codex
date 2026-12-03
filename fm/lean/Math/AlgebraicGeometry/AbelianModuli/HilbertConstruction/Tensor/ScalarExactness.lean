@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Extension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Extension
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Scalar Exactness -/

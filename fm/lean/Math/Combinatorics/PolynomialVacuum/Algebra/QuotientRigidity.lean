@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.ThreeSiteRestriction
-import combinatorics.polynomial_vacuum.algebra.AllFinalCupZeros
+import Combinatorics.PolynomialVacuum.Algebra.ThreeSiteRestriction
+import Combinatorics.PolynomialVacuum.Algebra.AllFinalCupZeros
 
 namespace OAI
 

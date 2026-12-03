@@ -1,6 +1,6 @@
-import hierarchy.DescentMatchLaneNumbers
-import hierarchy.DescentCensusLaneNumbers
-import hierarchy.DescentDonorLaneNumbers
+import Hierarchy.DescentMatchLaneNumbers
+import Hierarchy.DescentCensusLaneNumbers
+import Hierarchy.DescentDonorLaneNumbers
 
 namespace OAI
 /-! # The installed donor lane also holds the ordinary matcher's actual tables -/

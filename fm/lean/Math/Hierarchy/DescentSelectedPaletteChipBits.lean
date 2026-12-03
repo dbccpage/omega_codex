@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryBornChip
-import hierarchy.DescentOrdinaryPaletteBirth
+import Hierarchy.DescentOrdinaryBornChip
+import Hierarchy.DescentOrdinaryPaletteBirth
 
 namespace OAI
 /-! # Bit axes of the original newborn palette chip -/

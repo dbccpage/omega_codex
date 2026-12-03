@@ -1,6 +1,6 @@
-import computability.border_vnp.CellEmitAddress
-import computability.border_vnp.CellProfileEmitFields
-import computability.border_vnp.CellProfileGenerator
+import Computability.BorderVNP.CellEmitAddress
+import Computability.BorderVNP.CellProfileEmitFields
+import Computability.BorderVNP.CellProfileGenerator
 
 /-! # Native descriptors for physical profile ports and scratch rectangles -/
 

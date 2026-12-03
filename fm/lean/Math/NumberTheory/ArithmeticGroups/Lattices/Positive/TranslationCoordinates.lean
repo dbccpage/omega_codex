@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UnipotentExponentialHomeomorph
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentExponentialHomeomorph
 
 /-! # Translation Coordinates -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileRepairProgram
-import combinatorics.contingency_tables.sampling.InverseSmallRepair
+import Combinatorics.ContingencyTables.Sampling.ProfileRepairProgram
+import Combinatorics.ContingencyTables.Sampling.InverseSmallRepair
 
 namespace OAI
 

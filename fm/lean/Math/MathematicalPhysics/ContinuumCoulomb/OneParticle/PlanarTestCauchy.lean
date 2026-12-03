@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarGroundIdentity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarGroundIdentity
 
 namespace OAI
 

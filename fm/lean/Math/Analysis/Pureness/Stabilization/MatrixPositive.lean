@@ -1,6 +1,6 @@
-import analysis.pureness.stabilization.MatrixLimit
-import analysis.pureness.stabilization.CuntzFunctor
-import analysis.pureness.stabilization.Perturbation
+import Analysis.Pureness.Stabilization.MatrixLimit
+import Analysis.Pureness.Stabilization.CuntzFunctor
+import Analysis.Pureness.Stabilization.Perturbation
 
 namespace OAI
 noncomputable section

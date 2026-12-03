@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PatchRawTransfer
-import analysis.coulomb_radii.thomas_fermi.TFPotentialParameter
+import Analysis.CoulombRadii.FieldAnalysis.PatchRawTransfer
+import Analysis.CoulombRadii.ThomasFermi.TFPotentialParameter
 
 namespace OAI
 

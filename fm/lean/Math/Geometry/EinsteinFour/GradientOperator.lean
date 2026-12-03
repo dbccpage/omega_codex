@@ -1,4 +1,4 @@
-import geometry.einstein_four.GradientCasimir
+import Geometry.EinsteinFour.GradientCasimir
 
 namespace OAI
 

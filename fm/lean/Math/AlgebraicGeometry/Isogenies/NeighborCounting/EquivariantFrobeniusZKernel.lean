@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.MixedActiveKernel
-import algebraic_geometry.isogenies.neighbor_counting.EquivariantActiveInclusions
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenSourceIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.MixedActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.EquivariantActiveInclusions
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenSourceIso
 
 /-! # Equivariant Frobenius Z Kernel -/
 

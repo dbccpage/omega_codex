@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.CrossingShortening
-import linear_algebra.spectral_books.WireWidthClass
-import linear_algebra.spectral_books.ConcreteSpectrum
+import LinearAlgebra.SpectralBooks.CrossingShortening
+import LinearAlgebra.SpectralBooks.WireWidthClass
+import LinearAlgebra.SpectralBooks.ConcreteSpectrum
 
 /-!
 # The crossing as a product of ordinary wires

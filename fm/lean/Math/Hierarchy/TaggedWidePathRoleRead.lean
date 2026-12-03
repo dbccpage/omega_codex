@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePathRoleCells
-import hierarchy.TaggedWideOriginalDateFields
+import Hierarchy.TaggedWidePathRoleCells
+import Hierarchy.TaggedWideOriginalDateFields
 
 namespace OAI
 /-! # The original site-bit placements of a complete signed categorical path -/

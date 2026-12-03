@@ -1,7 +1,7 @@
-import analysis.ancient_flat.evolution.CoreProfile
-import analysis.ancient_flat.evolution.GeneralWindows
-import analysis.ancient_flat.geometry.InteriorSchauder
-import analysis.ancient_flat.weighted.WeightedEstimateCore
+import Analysis.AncientFlat.Evolution.CoreProfile
+import Analysis.AncientFlat.Evolution.GeneralWindows
+import Analysis.AncientFlat.Geometry.InteriorSchauder
+import Analysis.AncientFlat.Weighted.WeightedEstimateCore
 
 namespace OAI
 noncomputable section

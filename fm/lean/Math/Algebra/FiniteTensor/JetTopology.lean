@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.WeierstrassConstraints
+import Algebra.FiniteTensor.WeierstrassConstraints
 
 namespace OAI
 

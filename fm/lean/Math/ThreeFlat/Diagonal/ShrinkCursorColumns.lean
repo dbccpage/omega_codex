@@ -1,8 +1,8 @@
-import three_flat.diagonal.ShrinkRecordBase
-import three_flat.diagonal.PhysicalShrinkBase
-import three_flat.diagonal.ShrinkNavigationLocal
-import three_flat.diagonal.ShrinkCursorLayout
-import three_flat.diagonal.RefreshCursorLayout
+import ThreeFlat.Diagonal.ShrinkRecordBase
+import ThreeFlat.Diagonal.PhysicalShrinkBase
+import ThreeFlat.Diagonal.ShrinkNavigationLocal
+import ThreeFlat.Diagonal.ShrinkCursorLayout
+import ThreeFlat.Diagonal.RefreshCursorLayout
 
 namespace OAI
 /-! # True graph and width columns between successive native stage calls -/

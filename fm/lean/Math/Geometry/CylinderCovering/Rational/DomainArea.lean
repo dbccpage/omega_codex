@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.CeilingIntegralDefinitions
-import geometry.ruled_covering.Main
-import geometry.cylinder_covering.rational.CeilingIntegral
-import geometry.cylinder_covering.rational.Domain
+import Geometry.CylinderCovering.Rational.CeilingIntegralDefinitions
+import Geometry.RuledCovering.Main
+import Geometry.CylinderCovering.Rational.CeilingIntegral
+import Geometry.CylinderCovering.Rational.Domain
 
 namespace OAI
 

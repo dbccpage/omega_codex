@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.TorsionEvaluationRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.ConfigurationLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedIdealCoordinateLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.TorsionEvaluationRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.ConfigurationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedIdealCoordinateLift
 
 /-! # Torsion Configuration Lift -/
 

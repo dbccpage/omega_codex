@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.OrderedTuples
+import Analysis.KadisonKastler.OrderedTuples
 import Mathlib.Data.List.Permutation
 import Mathlib.Data.Sym.Card
 

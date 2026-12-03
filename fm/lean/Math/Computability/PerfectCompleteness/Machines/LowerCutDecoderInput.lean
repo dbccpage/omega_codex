@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.HierarchicalLowerMatrixInput
+import Computability.PerfectCompleteness.Machines.HierarchicalLowerMatrixInput
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.BochnerTestForm
-import geometry.rcd.sobolev.WeightedGammaL2Algebra
-import geometry.rcd.sobolev.WeightedLaplacianPair
-import geometry.rcd.sobolev.CompactBochnerTest
+import Geometry.RCD.Sobolev.BochnerTestForm
+import Geometry.RCD.Sobolev.WeightedGammaL2Algebra
+import Geometry.RCD.Sobolev.WeightedLaplacianPair
+import Geometry.RCD.Sobolev.CompactBochnerTest
 
 namespace OAI
 

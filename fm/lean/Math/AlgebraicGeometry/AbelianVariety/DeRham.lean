@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.PowerImage
-import algebraic_geometry.abelian_variety.CyclePeriods
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.AbelianVariety.PowerImage
+import AlgebraicGeometry.AbelianVariety.CyclePeriods
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # De Rham -/
 

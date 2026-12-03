@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.RosatiBasisPullback
-import algebraic_geometry.pel_moduli.integral_model.SmoothEquationLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.RosatiBasisPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothEquationLocus
 
 /-! # Rosati Locus -/
 

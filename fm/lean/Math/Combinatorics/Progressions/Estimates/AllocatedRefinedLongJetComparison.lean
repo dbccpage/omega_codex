@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedLongJetMixture
+import Combinatorics.Progressions.Probability.AllocatedLongJetMixture
 
 namespace OAI
 

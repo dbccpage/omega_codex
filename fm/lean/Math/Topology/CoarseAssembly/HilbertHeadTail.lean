@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CountableHilbertSum
+import Topology.CoarseAssembly.CountableHilbertSum
 
 namespace OAI
 

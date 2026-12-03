@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleColumnOperators
+import RepresentationTheory.VertexAlgebra.ModuleColumnOperators
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import computability.vpvnp.RankQueryResourceBounds
-import computability.vpvnp.RankQueryBoundedExecution
-import computability.vpvnp.RankCoordinateCramer
-import computability.vpvnp.MacaulayQueryBounds
-import computability.vpvnp.RankQueryDescribeBounds
-import computability.vpvnp.RankQueryStackGramSpace
+import Computability.VPVNP.RankQueryResourceBounds
+import Computability.VPVNP.RankQueryBoundedExecution
+import Computability.VPVNP.RankCoordinateCramer
+import Computability.VPVNP.MacaulayQueryBounds
+import Computability.VPVNP.RankQueryDescribeBounds
+import Computability.VPVNP.RankQueryStackGramSpace
 
 /-!
 # Fixed-depth resource bounds for Appendix D coordinate queries

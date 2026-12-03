@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCoulombLipschitz
-import mathematical_physics.continuum_coulomb.one_particle.PlanarRadial
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCoulombLipschitz
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarRadial
 
 namespace OAI
 

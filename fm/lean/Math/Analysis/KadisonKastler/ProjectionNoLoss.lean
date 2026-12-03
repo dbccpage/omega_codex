@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowVarianceEquality
+import Analysis.KadisonKastler.RowVarianceEquality
 
 namespace OAI
 

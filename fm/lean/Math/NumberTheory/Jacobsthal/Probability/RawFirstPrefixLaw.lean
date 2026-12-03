@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.OneStepHistoryReconstruction
+import NumberTheory.Jacobsthal.Paths.OneStepHistoryReconstruction
 
 namespace OAI
 

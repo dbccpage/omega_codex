@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenRouteData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenRouteData
 
 namespace OAI
 

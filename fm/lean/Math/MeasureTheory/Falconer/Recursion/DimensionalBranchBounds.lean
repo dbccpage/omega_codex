@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ReachedBranchWeights
-import measure_theory.falconer.recursion.ProfileExcess
+import MeasureTheory.Falconer.Recursion.ReachedBranchWeights
+import MeasureTheory.Falconer.Recursion.ProfileExcess
 
 namespace OAI
 

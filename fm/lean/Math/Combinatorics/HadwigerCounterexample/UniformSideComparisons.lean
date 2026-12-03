@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CommonPartitionRefinement
+import Combinatorics.HadwigerCounterexample.CommonPartitionRefinement
 
 namespace OAI
 

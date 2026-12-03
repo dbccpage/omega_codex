@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalAlignedClaims
-import computability.border_vnp.DiagonalNativeSignedTags
+import Computability.BorderVNP.CubePhysicalAlignedClaims
+import Computability.BorderVNP.DiagonalNativeSignedTags
 
 /-! # Charged time of returning signed tally paths for arbitrary common guesses -/
 

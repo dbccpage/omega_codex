@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.ColumnNormalization
+import Analysis.WeakInfiniteness.ColumnNormalization
 
 namespace OAI
 

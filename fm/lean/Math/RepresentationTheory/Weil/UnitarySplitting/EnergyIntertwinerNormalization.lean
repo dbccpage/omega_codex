@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.Kernel
-import representation_theory.weil.unitary_splitting.UltraIntertwinerNormalization
+import RepresentationTheory.Weil.UnitarySplitting.Kernel
+import RepresentationTheory.Weil.UnitarySplitting.UltraIntertwinerNormalization
 
 /-! # Energy Intertwiner Normalization -/
 

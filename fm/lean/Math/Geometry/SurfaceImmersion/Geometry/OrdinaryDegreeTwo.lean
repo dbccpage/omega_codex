@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LinePuncturedNeighborhood
-import geometry.surface_immersion.geometry.CurveEdgeParametrization
+import Geometry.SurfaceImmersion.Geometry.LinePuncturedNeighborhood
+import Geometry.SurfaceImmersion.Geometry.CurveEdgeParametrization
 
 namespace OAI
 

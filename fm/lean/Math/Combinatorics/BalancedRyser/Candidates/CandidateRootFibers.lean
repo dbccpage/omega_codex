@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateRetentionBridge
-import combinatorics.balanced_ryser.probability.RootSuccess
+import Combinatorics.BalancedRyser.Candidates.CandidateRetentionBridge
+import Combinatorics.BalancedRyser.Probability.RootSuccess
 
 namespace OAI
 

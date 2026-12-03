@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.arithmetic.ProgramComposition
-import linear_algebra.spectral_books.FormalCircuit
+import LinearAlgebra.MatrixMultiplication.Arithmetic.ProgramComposition
+import LinearAlgebra.SpectralBooks.FormalCircuit
 import Mathlib.Algebra.MvPolynomial.Monad
 
 /-! # Formal polynomial semantics of program substitution -/

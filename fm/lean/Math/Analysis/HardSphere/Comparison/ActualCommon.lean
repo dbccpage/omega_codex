@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.ReferenceResample
-import analysis.hard_sphere.conditioning.PermutationObserved
+import Analysis.HardSphere.Conditioning.ReferenceResample
+import Analysis.HardSphere.Conditioning.PermutationObserved
 
 namespace OAI
 

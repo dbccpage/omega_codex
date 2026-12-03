@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.simplex.ProjectionDefinitions
-import geometry.cylinder_covering.simplex.Diameter
+import Geometry.CylinderCovering.Simplex.ProjectionDefinitions
+import Geometry.CylinderCovering.Simplex.Diameter
 
 namespace OAI
 

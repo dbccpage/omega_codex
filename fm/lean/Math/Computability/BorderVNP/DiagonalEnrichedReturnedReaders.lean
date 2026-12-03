@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNumberedSeedReports
-import computability.border_vnp.DiagonalWiredReturnedReportRows
-import computability.border_vnp.CubePhysicalReportReaders
+import Computability.BorderVNP.DiagonalNumberedSeedReports
+import Computability.BorderVNP.DiagonalWiredReturnedReportRows
+import Computability.BorderVNP.CubePhysicalReportReaders
 
 /-! # Signed operand readers for the actual exterior-sewn source history -/
 

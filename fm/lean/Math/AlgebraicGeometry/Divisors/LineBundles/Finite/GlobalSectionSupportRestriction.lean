@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.RegularPrincipalSupport
-import algebraic_geometry.divisors.line_bundles.finite.SectionSupport
-import algebraic_geometry.divisors.line_bundles.finite.ParentSection
+import AlgebraicGeometry.Divisors.LineBundles.Finite.RegularPrincipalSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentSection
 
 /-! # Global Section Support Restriction -/
 

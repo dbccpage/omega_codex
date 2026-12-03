@@ -1,5 +1,5 @@
-import analysis.modular_recovery.StrongIntegrals
-import analysis.modular_recovery.SpectralCalculus
+import Analysis.ModularRecovery.StrongIntegrals
+import Analysis.ModularRecovery.SpectralCalculus
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

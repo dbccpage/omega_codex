@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialSpatialState
-import analysis.operator_algebra.TracialTensorVector
+import Analysis.OperatorAlgebra.TracialSpatialState
+import Analysis.OperatorAlgebra.TracialTensorVector
 
 namespace OAI
 

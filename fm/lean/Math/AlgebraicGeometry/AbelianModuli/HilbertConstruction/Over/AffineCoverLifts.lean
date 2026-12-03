@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.MorphismFactorization
-import algebraic_geometry.hilbert_scheme.presentations.OverFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.MorphismFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.OverFactorization
 
 /-! # Affine Cover Lifts -/
 

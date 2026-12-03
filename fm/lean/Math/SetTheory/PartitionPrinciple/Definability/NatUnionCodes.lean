@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.SetRankBounds
+import SetTheory.PartitionPrinciple.Transfinite.SetRankBounds
 
 namespace OAI
 

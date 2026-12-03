@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ScalarMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ScalarMaps
 
 /-! # Over Scalars -/
 

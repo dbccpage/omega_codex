@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.IncidenceGap
-import computability.max_cut.games.NoiseEnumeration
-import computability.max_cut.pcp.Hastad
+import Computability.MaxCut.Games.IncidenceGap
+import Computability.MaxCut.Games.NoiseEnumeration
+import Computability.MaxCut.PCP.Hastad
 
 namespace OAI
 

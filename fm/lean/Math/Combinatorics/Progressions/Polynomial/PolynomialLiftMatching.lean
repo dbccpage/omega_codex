@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.FormalPolynomialCorrectionStep
+import Combinatorics.Progressions.Polynomial.FormalPolynomialCorrectionStep
 
 namespace OAI
 

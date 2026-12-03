@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.global_function.ResidueEvaluation
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineFiniteness
-import number_theory.padic_hodge.integral_comparison.ResidueLiftingSurjectivity
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.ResidueEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.ResidueLiftingSurjectivity
 
 /-! # Crystalline Generation -/
 

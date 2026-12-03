@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.GroupFunctor
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.GroupFunctor
 
 /-! # Group -/
 

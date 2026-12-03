@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.ReflectionPairCurve
-import probability.invariant_ising.haar.HaarDifferentiableCurve
+import Probability.InvariantIsing.Haar.ReflectionPairCurve
+import Probability.InvariantIsing.Haar.HaarDifferentiableCurve
 
 namespace OAI
 

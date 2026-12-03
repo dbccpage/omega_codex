@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ExceptionalBasics
+import Combinatorics.SquareDifference.ExceptionalBasics
 
 namespace OAI
 

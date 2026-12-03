@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PrimitiveFiberInverse
-import geometry.surface_immersion.geometry.TensorBundleInverse
-import geometry.surface_immersion.primitive.CurvedAtlasPrimitives
+import Geometry.SurfaceImmersion.Primitive.PrimitiveFiberInverse
+import Geometry.SurfaceImmersion.Geometry.TensorBundleInverse
+import Geometry.SurfaceImmersion.Primitive.CurvedAtlasPrimitives
 
 namespace OAI
 

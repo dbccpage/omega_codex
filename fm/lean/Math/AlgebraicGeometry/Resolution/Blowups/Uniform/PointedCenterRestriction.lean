@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.pointed.GlobalOpenComparison
-import algebraic_geometry.resolution.blowups.mixed.CenterPrincipalEquations
-import algebraic_geometry.resolution.blowups.global.AtlasFromAffineCover
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterComposition
+import AlgebraicGeometry.Resolution.Blowups.Pointed.GlobalOpenComparison
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterPrincipalEquations
+import AlgebraicGeometry.Resolution.Blowups.Global.AtlasFromAffineCover
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterComposition
 
 /-! # Pointed Center Restriction -/
 

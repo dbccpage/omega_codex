@@ -1,5 +1,5 @@
-import representation_theory.hecke.Geometric
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FixedDilation
+import RepresentationTheory.Hecke.Geometric
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FixedDilation
 
 /-! # Fixed Geometric -/
 

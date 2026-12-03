@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStockPortPlan
-import hierarchy.ProbeRepairHistogramAccount
+import Hierarchy.ProtocolRAMStockPortPlan
+import Hierarchy.ProbeRepairHistogramAccount
 
 namespace OAI
 /-! # Integer width credited to each destination by the original elected histogram rows -/

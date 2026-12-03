@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AbelianH2CrossProduct
-import group_theory.polycyclic_recognition.finiteness.ExteriorSquareHomology
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianH2CrossProduct
+import GroupTheory.PolycyclicRecognition.Finiteness.ExteriorSquareHomology
 
 namespace OAI
 

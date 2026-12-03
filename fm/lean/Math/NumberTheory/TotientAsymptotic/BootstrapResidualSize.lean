@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ThirdPrimeSize
-import number_theory.totient_asymptotic.PreimageOmega
+import NumberTheory.TotientAsymptotic.ThirdPrimeSize
+import NumberTheory.TotientAsymptotic.PreimageOmega
 
 namespace OAI
 

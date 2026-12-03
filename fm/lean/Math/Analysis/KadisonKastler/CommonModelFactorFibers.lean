@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonFiberCenterPredicate
-import analysis.kadison_kastler.CommonRankCoordinates
+import Analysis.KadisonKastler.CommonFiberCenterPredicate
+import Analysis.KadisonKastler.CommonRankCoordinates
 
 namespace OAI
 

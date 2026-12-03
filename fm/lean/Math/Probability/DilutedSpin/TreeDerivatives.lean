@@ -1,4 +1,4 @@
-import probability.diluted_spin.FiniteProducts
+import Probability.DilutedSpin.FiniteProducts
 
 namespace OAI
 

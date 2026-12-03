@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.AngularMoments
+import Probability.SLE.AngularMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.AssembledAdmissibleDrawing
-import combinatorics.crossing.FiniteAffineCover
+import Combinatorics.Crossing.AssembledAdmissibleDrawing
+import Combinatorics.Crossing.FiniteAffineCover
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticPopulationContinuity
-import probability.invariant_ising.spectral.FiniteSpectralContinuity
+import Probability.InvariantIsing.Magnetic.MagneticPopulationContinuity
+import Probability.InvariantIsing.Spectral.FiniteSpectralContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.LimitOmegaCertificates
-import computability.degree_rigidity.set_models.FinitePresentation
+import Computability.DegreeRigidity.OrdinalCodes.LimitOmegaCertificates
+import Computability.DegreeRigidity.SetModels.FinitePresentation
 
 namespace OAI
 

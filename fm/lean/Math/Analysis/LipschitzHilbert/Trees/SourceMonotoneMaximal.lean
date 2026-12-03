@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceGlobalDyadicMaximal
+import Analysis.LipschitzHilbert.Trees.SourceGlobalDyadicMaximal
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ScalarGraphCoding
-import measure_theory.falconer.geometry.IntegerMixedRefinement
+import MeasureTheory.Falconer.Graphs.ScalarGraphCoding
+import MeasureTheory.Falconer.Geometry.IntegerMixedRefinement
 
 namespace OAI
 

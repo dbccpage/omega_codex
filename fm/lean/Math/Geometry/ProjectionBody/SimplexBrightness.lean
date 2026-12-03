@@ -1,9 +1,9 @@
-import geometry.projection_body.SimplexFacetCharts
-import geometry.projection_body.GraphProjection
-import geometry.projection_body.SimplexVolume
-import geometry.projection_body.AffineChartMeasure
-import geometry.projection_body.BrightnessSum
-import geometry.projection_body.ProjectionKernel
+import Geometry.ProjectionBody.SimplexFacetCharts
+import Geometry.ProjectionBody.GraphProjection
+import Geometry.ProjectionBody.SimplexVolume
+import Geometry.ProjectionBody.AffineChartMeasure
+import Geometry.ProjectionBody.BrightnessSum
+import Geometry.ProjectionBody.ProjectionKernel
 
 namespace OAI
 

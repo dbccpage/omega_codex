@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.GlobalSourceNaturality
-import algebraic_geometry.cycle_class.thom.regular.CompactStage
+import AlgebraicGeometry.CycleClass.Thom.GlobalSourceNaturality
+import AlgebraicGeometry.CycleClass.Thom.Regular.CompactStage
 
 /-! # Compact Stage Naturality -/
 

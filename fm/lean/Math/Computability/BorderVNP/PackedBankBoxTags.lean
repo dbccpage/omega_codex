@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankBoxPhysical
-import computability.border_vnp.DiagonalTaggedRound
-import computability.border_vnp.ParseBatchBitCounts
+import Computability.BorderVNP.PackedBankBoxPhysical
+import Computability.BorderVNP.DiagonalTaggedRound
+import Computability.BorderVNP.ParseBatchBitCounts
 
 /-! # Exact paid-entry tags at a physical sewn site
 

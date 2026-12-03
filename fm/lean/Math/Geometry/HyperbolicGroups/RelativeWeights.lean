@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualWeights
-import geometry.hyperbolic_groups.RelativeMultiplicity
-import geometry.hyperbolic_groups.RelativeApexProducer
+import Geometry.HyperbolicGroups.ActualWeights
+import Geometry.HyperbolicGroups.RelativeMultiplicity
+import Geometry.HyperbolicGroups.RelativeApexProducer
 
 namespace OAI
 

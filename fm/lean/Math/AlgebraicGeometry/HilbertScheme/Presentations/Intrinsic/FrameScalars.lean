@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FrameScalarRescaling
-import algebraic_geometry.sheaf_cohomology.projective.UnitScalar
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameScalarRescaling
+import AlgebraicGeometry.SheafCohomology.Projective.UnitScalar
 
 /-! # Frame Scalars -/
 

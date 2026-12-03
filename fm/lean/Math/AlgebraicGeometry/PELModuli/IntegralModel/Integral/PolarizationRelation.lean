@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.PolarizationOverlap
-import algebraic_geometry.pel_moduli.integral_model.integral.PolarizationPointTransport
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.TransportCocycle
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.Point
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PolarizationOverlap
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PolarizationPointTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.TransportCocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.Point
 
 /-! # Polarization Relation -/
 

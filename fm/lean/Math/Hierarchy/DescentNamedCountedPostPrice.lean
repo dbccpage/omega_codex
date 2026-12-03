@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedPostEarlyInvoice
+import Hierarchy.DescentNamedPostEarlyInvoice
 
 namespace OAI
 /-! # The exact count, early reel, deferred terminal-preflight and late reel interval of the issued stage -/

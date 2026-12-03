@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ComplexLocallyFiniteFundamental
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteRestrictionNaturality
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocallyFiniteFundamental
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteRestrictionNaturality
 import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-! # Complex Fundamental Naturality -/

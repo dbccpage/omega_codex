@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.DirectedIntegralEstimate
+import Geometry.IsometricImmersion.Energy.DirectedIntegralEstimate
 
 namespace OAI
 

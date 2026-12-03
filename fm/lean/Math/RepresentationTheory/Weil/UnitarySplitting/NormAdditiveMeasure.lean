@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.MultiplicativeHaar
-import representation_theory.weil.unitary_splitting.NormHaar
-import representation_theory.weil.unitary_splitting.NormKernelOpen
+import RepresentationTheory.Weil.UnitarySplitting.MultiplicativeHaar
+import RepresentationTheory.Weil.UnitarySplitting.NormHaar
+import RepresentationTheory.Weil.UnitarySplitting.NormKernelOpen
 
 /-! # Norm Additive Measure -/
 

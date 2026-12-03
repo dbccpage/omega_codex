@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityPrimitiveHybrid
-import number_theory.ostmann.zero_density.DensityAbscissaEnergy
+import NumberTheory.Ostmann.ZeroDensity.DensityPrimitiveHybrid
+import NumberTheory.Ostmann.ZeroDensity.DensityAbscissaEnergy
 
 namespace OAI
 

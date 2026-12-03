@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.AbsolutePiola
-import geometry.nodal_sets.elliptic.CompactSmoothExtension
+import Geometry.NodalSets.Charts.AbsolutePiola
+import Geometry.NodalSets.Elliptic.CompactSmoothExtension
 
 namespace OAI
 

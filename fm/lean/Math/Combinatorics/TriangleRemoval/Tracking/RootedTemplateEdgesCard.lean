@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.RootedInjectionEquivFree
-import combinatorics.triangle_removal.spectral.FallingFactorialNormalizedProduct
+import Combinatorics.TriangleRemoval.Tracking.RootedInjectionEquivFree
+import Combinatorics.TriangleRemoval.Spectral.FallingFactorialNormalizedProduct
 
 namespace OAI
 

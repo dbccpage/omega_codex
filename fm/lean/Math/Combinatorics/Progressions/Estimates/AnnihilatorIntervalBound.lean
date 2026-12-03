@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AnnihilatingCoordinateResidue
-import combinatorics.progressions.lattices.ResidueSliceCountingCost
+import Combinatorics.Progressions.Lattices.AnnihilatingCoordinateResidue
+import Combinatorics.Progressions.Lattices.ResidueSliceCountingCost
 
 namespace OAI
 

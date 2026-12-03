@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FiniteArithmeticStep
-import number_theory.ostmann.construction.ConstituentAtomProductBounds
+import NumberTheory.Ostmann.Arithmetic.FiniteArithmeticStep
+import NumberTheory.Ostmann.Construction.ConstituentAtomProductBounds
 
 namespace OAI
 

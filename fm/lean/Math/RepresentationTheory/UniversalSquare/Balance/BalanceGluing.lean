@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.BalanceColumns
-import representation_theory.universal_square.balance.BalanceInduction
-import representation_theory.universal_square.balance.BalanceProduct
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.BalanceColumns
+import RepresentationTheory.UniversalSquare.Balance.BalanceInduction
+import RepresentationTheory.UniversalSquare.Balance.BalanceProduct
 
 namespace OAI
 

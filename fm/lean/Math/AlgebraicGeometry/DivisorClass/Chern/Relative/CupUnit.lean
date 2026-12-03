@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.ConstantSheaf
-import algebraic_geometry.cycle_class.geometric.RelativeCup
-import algebraic_topology.products.Cup
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ConstantSheaf
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCup
+import AlgebraicTopology.Products.Cup
 
 /-! # Cup Unit -/
 

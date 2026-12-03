@@ -1,5 +1,5 @@
-import probability.matroid_secretary.pivots.MarkedTransactions
-import probability.matroid_secretary.pivots.CertificateAuxSeed
+import Probability.MatroidSecretary.Pivots.MarkedTransactions
+import Probability.MatroidSecretary.Pivots.CertificateAuxSeed
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 

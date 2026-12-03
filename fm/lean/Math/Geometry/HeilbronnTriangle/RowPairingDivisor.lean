@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.PairingDivisor
-import geometry.heilbronn_triangle.RowLattice
+import Geometry.HeilbronnTriangle.PairingDivisor
+import Geometry.HeilbronnTriangle.RowLattice
 
 namespace OAI
 

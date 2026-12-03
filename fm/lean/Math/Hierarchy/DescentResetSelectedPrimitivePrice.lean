@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPrimitiveDatePrice
-import hierarchy.DescentResetSelectedReceipt
-import hierarchy.DescentPhysicalResetTailTariff
+import Hierarchy.DescentResetPrimitiveDatePrice
+import Hierarchy.DescentResetSelectedReceipt
+import Hierarchy.DescentPhysicalResetTailTariff
 
 namespace OAI
 /-! # The primitive price at the actually selected reset date and packed pitch -/

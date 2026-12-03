@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPositiveCoreFrozenDirectory
-import computability.border_vnp.DiagonalPositiveCoreSignedDirectory
-import computability.border_vnp.CubeRouteCommonOwners
-import computability.border_vnp.PackedBottomReportBundle
-import computability.border_vnp.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.DiagonalPositiveCoreFrozenDirectory
+import Computability.BorderVNP.DiagonalPositiveCoreSignedDirectory
+import Computability.BorderVNP.CubeRouteCommonOwners
+import Computability.BorderVNP.PackedBottomReportBundle
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
 
 /-! # Signed report inputs for alternative claims on one physical geometry -/
 

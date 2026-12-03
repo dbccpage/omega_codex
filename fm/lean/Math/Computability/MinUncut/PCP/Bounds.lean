@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.Occurrences
+import Computability.MinUncut.PCP.Occurrences
 
 namespace OAI
 

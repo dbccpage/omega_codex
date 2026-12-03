@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.FiniteConvolution
-import number_theory.ostmann.supply.FourierKernel
+import NumberTheory.Ostmann.Supply.FiniteConvolution
+import NumberTheory.Ostmann.Supply.FourierKernel
 
 namespace OAI
 

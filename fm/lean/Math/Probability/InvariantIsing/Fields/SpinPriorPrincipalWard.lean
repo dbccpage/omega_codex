@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorReplicaMixture
-import probability.invariant_ising.arrays.TensorCascadeWard
-import probability.invariant_ising.arrays.TensorCascadeDiagonalWard
+import Probability.InvariantIsing.Fields.SpinPriorReplicaMixture
+import Probability.InvariantIsing.Arrays.TensorCascadeWard
+import Probability.InvariantIsing.Arrays.TensorCascadeDiagonalWard
 
 namespace OAI
 

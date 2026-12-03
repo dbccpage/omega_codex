@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSymmetryIndependence
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSymmetryIndependence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSymbol
 
 namespace OAI
 

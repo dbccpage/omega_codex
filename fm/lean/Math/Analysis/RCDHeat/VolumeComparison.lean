@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.DynamicalPlan
+import Analysis.RCDHeat.DynamicalPlan
 
 namespace OAI
 

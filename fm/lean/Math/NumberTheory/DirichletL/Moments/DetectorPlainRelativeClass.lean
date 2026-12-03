@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.Bands
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceCharacters
+import NumberTheory.DirichletL.Energy.Bands
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceCharacters
 
 namespace OAI
 

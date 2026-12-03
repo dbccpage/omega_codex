@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordIncidenceLayout
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorRecordIncidenceLayout
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # Reading the base slots at lane zero

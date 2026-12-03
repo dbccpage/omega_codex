@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.FiniteSelection
+import Combinatorics.ThinTrees.FiniteSelection
 
 namespace OAI
 

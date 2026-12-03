@@ -3,8 +3,8 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sum
-import computability.bin_packing.pcp.BinaryFormula
-import computability.bin_packing.pcp.CloudRounding
+import Computability.BinPacking.PCP.BinaryFormula
+import Computability.BinPacking.PCP.CloudRounding
 
 namespace OAI
 

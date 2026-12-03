@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PreferredJetDomain
+import Geometry.SurfaceImmersion.Geometry.PreferredJetDomain
 
 namespace OAI
 

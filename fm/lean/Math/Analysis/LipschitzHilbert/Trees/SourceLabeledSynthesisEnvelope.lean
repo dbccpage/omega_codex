@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledRawEnvelope
-import analysis.lipschitz_hilbert.packets.PacketVectorDerivative
+import Analysis.LipschitzHilbert.Trees.SourceLabeledRawEnvelope
+import Analysis.LipschitzHilbert.Packets.PacketVectorDerivative
 
 namespace OAI
 

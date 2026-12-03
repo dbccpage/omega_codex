@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedWriterScan
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalReturnedWriterScan
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # The typed candidate on the actual returned directory scan -/
 

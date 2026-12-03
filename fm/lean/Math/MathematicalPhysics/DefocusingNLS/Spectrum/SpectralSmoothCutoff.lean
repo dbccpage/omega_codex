@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicJetMultiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicJetMultiplier
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

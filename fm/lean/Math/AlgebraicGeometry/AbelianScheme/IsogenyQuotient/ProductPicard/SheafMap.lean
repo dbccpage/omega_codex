@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.HorizontalClasses
-import algebraic_geometry.picard.poincare_bundle.HomogeneousComparison
-import algebraic_geometry.picard.homomorphisms.UnbundledGroup
+import AlgebraicGeometry.Picard.PoincareBundle.HorizontalClasses
+import AlgebraicGeometry.Picard.PoincareBundle.HomogeneousComparison
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGroup
 
 /-! # Sheaf Map -/
 

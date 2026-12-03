@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.FiniteWitnessProbability
+import NumberTheory.Ostmann.Preliminaries.FiniteWitnessProbability
 
 namespace OAI
 

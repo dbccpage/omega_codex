@@ -1,6 +1,6 @@
-import three_flat.routing.CallPoolBudget
-import hierarchy.DescentTerminalCalibratedRowArithmetic
-import hierarchy.DescentDatedAddressRate
+import ThreeFlat.Routing.CallPoolBudget
+import Hierarchy.DescentTerminalCalibratedRowArithmetic
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! A common address exponent for every integral terminal row budget with the same word-sized scalar fields. -/

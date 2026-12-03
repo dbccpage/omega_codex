@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSeedOrigin
-import hierarchy.DescentDatedVenueFrame
-import hierarchy.DescentPrivateHeader
+import Hierarchy.DescentDatedSeedOrigin
+import Hierarchy.DescentDatedVenueFrame
+import Hierarchy.DescentPrivateHeader
 
 namespace OAI
 /-! # First-date sources after the actual ten-instruction private-counter clear -/

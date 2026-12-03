@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalReturnedFragmentGeometry
-import computability.border_vnp.DiagonalReturnedFragmentRawRows
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.FiniteProfilePublishedLabels
+import Computability.BorderVNP.DiagonalReturnedFragmentGeometry
+import Computability.BorderVNP.DiagonalReturnedFragmentRawRows
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.FiniteProfilePublishedLabels
 
 /-! # The same crossing cables and compact directory on the original team's arbitrary report -/
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.DeletionProbability
-import combinatorics.balanced_ryser.deletion.ExponentialDomination
+import Combinatorics.BalancedRyser.Deletion.DeletionProbability
+import Combinatorics.BalancedRyser.Deletion.ExponentialDomination
 
 namespace OAI
 

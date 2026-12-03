@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.InnerMeanCoordinateExclusion
-import analysis.circle_domains.probability.CenteredTerminalLaw
-import analysis.circle_domains.selection.RecursiveReductionBase
-import analysis.circle_domains.selection.MeanExclusionWitness
+import Analysis.CircleDomains.Selection.InnerMeanCoordinateExclusion
+import Analysis.CircleDomains.Probability.CenteredTerminalLaw
+import Analysis.CircleDomains.Selection.RecursiveReductionBase
+import Analysis.CircleDomains.Selection.MeanExclusionWitness
 
 namespace OAI
 

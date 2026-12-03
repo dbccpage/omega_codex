@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.FrameScalars
-import algebraic_geometry.comparison.betti.open.FrameScalarTransport
-import algebraic_geometry.comparison.betti.projective_twist.SectionCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.IntegerTwistTransitions
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FrameScalars
+import AlgebraicGeometry.Comparison.Betti.Open.FrameScalarTransport
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.SectionCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.IntegerTwistTransitions
 
 /-! # Frame Transitions -/
 

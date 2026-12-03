@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultZeroKernel
-import algebraic_geometry.divisor_class.chern.SmoothScalarDolbeaultProduct
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultZeroKernel
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarDolbeaultProduct
 
 /-! # Smooth Zero Form Functions -/
 

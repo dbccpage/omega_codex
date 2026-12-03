@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenConditions
-import computability.degree_rigidity.set_models.InternalCollapseDense
-import computability.degree_rigidity.set_models.InternalAtomicTruth
+import Computability.DegreeRigidity.CohenForcing.InternalCohenConditions
+import Computability.DegreeRigidity.SetModels.InternalCollapseDense
+import Computability.DegreeRigidity.SetModels.InternalAtomicTruth
 
 namespace OAI
 

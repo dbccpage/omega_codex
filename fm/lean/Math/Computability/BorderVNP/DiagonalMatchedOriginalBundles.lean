@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReceivedOriginalVisits
-import computability.border_vnp.DiagonalTallyAllocatedInputsBundle
-import computability.border_vnp.PackedBottomReportBundle
+import Computability.BorderVNP.DiagonalReceivedOriginalVisits
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsBundle
+import Computability.BorderVNP.PackedBottomReportBundle
 
 /-! # Original deliveries retained by a matching report -/
 

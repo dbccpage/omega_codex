@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFundedBallotSnapshots
-import hierarchy.TaggedWideSignedEndpointReads
-import hierarchy.ProbeFixedWideSpillBallotObservation
+import Hierarchy.TaggedWideFundedBallotSnapshots
+import Hierarchy.TaggedWideSignedEndpointReads
+import Hierarchy.ProbeFixedWideSpillBallotObservation
 
 namespace OAI
 /-! # Native neighbor reads on the two signed before/preclip processors -/

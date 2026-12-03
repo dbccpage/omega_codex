@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Concentration
+import Analysis.RotationWeights.Concentration
 
 namespace OAI
 

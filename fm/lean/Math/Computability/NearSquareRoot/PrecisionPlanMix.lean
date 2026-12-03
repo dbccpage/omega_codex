@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionPlanNode
+import Computability.NearSquareRoot.PrecisionPlanNode
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.MagneticMomentDensity
+import Analysis.VlasovMaxwell.Retarded.MagneticMomentDensity
 
 namespace OAI
 

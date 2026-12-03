@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshGatherProgram
-import computability.near_square_root.PhysicalWalshGroupedRate
-import computability.near_square_root.SynchronizedBitAddress
+import Computability.NearSquareRoot.PhysicalWalshGatherProgram
+import Computability.NearSquareRoot.PhysicalWalshGroupedRate
+import Computability.NearSquareRoot.SynchronizedBitAddress
 
 /-! # Applying a uniform physical bit-position router in both directions
 

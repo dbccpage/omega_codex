@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryRawCenterCost
-import combinatorics.edit_approximation.binary.BinaryRoundedWork
+import Combinatorics.EditApproximation.Queries.QueryRawCenterCost
+import Combinatorics.EditApproximation.Binary.BinaryRoundedWork
 
 namespace OAI
 

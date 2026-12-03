@@ -1,4 +1,4 @@
-import three_flat.diagonal.RankDefect
+import ThreeFlat.Diagonal.RankDefect
 
 namespace OAI
 /-! # Entry evaluation by guesses at block boundaries

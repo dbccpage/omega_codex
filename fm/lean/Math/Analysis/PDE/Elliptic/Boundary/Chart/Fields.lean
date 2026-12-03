@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.LogRemainderHolder
-import analysis.pde.elliptic.boundary.NormalizedChart
+import Analysis.PDE.Elliptic.Boundary.LogRemainderHolder
+import Analysis.PDE.Elliptic.Boundary.NormalizedChart
 
 /-! Coordinate tangent fields are pushed forward by the genuine boundary chart.
 Their differentiated scalar fields are exactly mixed derivatives in flat coordinates. -/

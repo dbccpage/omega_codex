@@ -1,5 +1,5 @@
-import probability.sle.geometry.BoundaryRadialDistance
-import probability.sle.loewner.SmoothRawTrace
+import Probability.SLE.Geometry.BoundaryRadialDistance
+import Probability.SLE.Loewner.SmoothRawTrace
 
 namespace OAI
 

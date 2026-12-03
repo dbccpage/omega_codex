@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.MomentFiltration
-import algebraic_geometry.divisors.line_bundles.projective.InfinityChartsChowGeneration
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.MomentFiltration
+import AlgebraicGeometry.Divisors.LineBundles.Projective.InfinityChartsChowGeneration
 
 /-! # Moment Injective -/
 

@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.InnerPackets
-import optimization.linear_programming.compression.InnerCoordinates
-import optimization.linear_programming.compression.CachePadBounds
-import optimization.linear_programming.lattice.BitRoundSession
+import Optimization.LinearProgramming.Compression.InnerPackets
+import Optimization.LinearProgramming.Compression.InnerCoordinates
+import Optimization.LinearProgramming.Compression.CachePadBounds
+import Optimization.LinearProgramming.Lattice.BitRoundSession
 
 /-! Native rounding sessions using the cache comparator's two-bit response. The transcript
 contains only canonical sign words whose actual rescaled L¹ exponent fits the fixed cutoff. -/

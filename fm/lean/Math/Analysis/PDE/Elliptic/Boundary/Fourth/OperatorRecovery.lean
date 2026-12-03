@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.fourth.Tangential
-import analysis.pde.elliptic.boundary.third.LocalRecovery
-import analysis.pde.schauder.dirichlet.EuclideanCoefficientHolder
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tangential
+import Analysis.PDE.Elliptic.Boundary.Third.LocalRecovery
+import Analysis.PDE.Schauder.Dirichlet.EuclideanCoefficientHolder
 
 noncomputable section
 open Set

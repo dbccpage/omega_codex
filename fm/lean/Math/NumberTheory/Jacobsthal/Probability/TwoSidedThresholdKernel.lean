@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.TwoSidedThresholdGeometry
-import number_theory.jacobsthal.paths.ActualThresholdArrival
+import NumberTheory.Jacobsthal.Partitions.TwoSidedThresholdGeometry
+import NumberTheory.Jacobsthal.Paths.ActualThresholdArrival
 
 namespace OAI
 

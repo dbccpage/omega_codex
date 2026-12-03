@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.RationalSymmetricGeneration
-import representation_theory.hecke.radial_dilation.RingWeyl
-import representation_theory.theta.Generators
+import RepresentationTheory.Hecke.RadialDilation.RationalSymmetricGeneration
+import RepresentationTheory.Hecke.RadialDilation.RingWeyl
+import RepresentationTheory.Theta.Generators
 
 /-! # Rational Unipotent Generation -/
 

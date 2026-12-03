@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.FrozenBatchBound
-import combinatorics.k_median.process.PhaseBatchBound
+import Combinatorics.KMedian.Process.FrozenBatchBound
+import Combinatorics.KMedian.Process.PhaseBatchBound
 
 namespace OAI
 

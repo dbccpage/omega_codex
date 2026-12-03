@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinProjectionTrial
-import probability.invariant_ising.fields.FieldSpinProjectionEnergy
-import probability.invariant_ising.magnetic.RestrictedFieldTerminal
+import Probability.InvariantIsing.Fields.SpinProjectionTrial
+import Probability.InvariantIsing.Fields.FieldSpinProjectionEnergy
+import Probability.InvariantIsing.Magnetic.RestrictedFieldTerminal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.ResidueAllowed
-import topology.artin_groups.harmonic.MultiplicityZero
+import Topology.ArtinGroups.Harmonic.ResidueAllowed
+import Topology.ArtinGroups.Harmonic.MultiplicityZero
 
 namespace OAI
 

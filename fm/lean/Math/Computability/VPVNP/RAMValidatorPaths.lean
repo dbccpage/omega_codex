@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMValidatorWork
-import computability.vpvnp.RAMPathCount
+import Computability.VPVNP.RAMValidatorWork
+import Computability.VPVNP.RAMPathCount
 
 /-!
 # Private binary multiplicity of the executable site validator

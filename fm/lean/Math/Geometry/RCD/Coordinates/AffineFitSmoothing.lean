@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.AffineFitRecurrence
+import Geometry.RCD.Coordinates.AffineFitRecurrence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PortTileKernel
-import three_flat.diagonal.PortMotifGrid
+import ThreeFlat.Diagonal.PortTileKernel
+import ThreeFlat.Diagonal.PortMotifGrid
 
 namespace OAI
 /-! # Finite grid identities in the original port coordinates -/

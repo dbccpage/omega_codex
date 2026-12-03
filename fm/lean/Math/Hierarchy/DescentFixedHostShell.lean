@@ -1,10 +1,10 @@
-import hierarchy.DescentFixedHostShellRows
-import hierarchy.DescentNamedPaidShape
-import hierarchy.DescentNamedPreflightFormat
-import hierarchy.DescentTerminalFieldSum
-import hierarchy.DescentTerminalAppendixBinMonotone
-import hierarchy.DescentTerminalPublicIdentity
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentFixedHostShellRows
+import Hierarchy.DescentNamedPaidShape
+import Hierarchy.DescentNamedPreflightFormat
+import Hierarchy.DescentTerminalFieldSum
+import Hierarchy.DescentTerminalAppendixBinMonotone
+import Hierarchy.DescentTerminalPublicIdentity
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Exact chip dimensions and the two public header addresses on the original shell -/

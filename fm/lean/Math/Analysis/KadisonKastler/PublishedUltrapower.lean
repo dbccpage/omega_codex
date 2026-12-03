@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConcreteFiniteTrace
+import Analysis.KadisonKastler.ConcreteFiniteTrace
 
 namespace OAI
 

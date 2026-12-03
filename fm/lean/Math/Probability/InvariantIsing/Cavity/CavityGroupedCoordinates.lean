@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectorStabilizer
-import probability.invariant_ising.cavity.CavityProjectedSpinNumerator
+import Probability.InvariantIsing.Cavity.CavityProjectorStabilizer
+import Probability.InvariantIsing.Cavity.CavityProjectedSpinNumerator
 
 namespace OAI
 

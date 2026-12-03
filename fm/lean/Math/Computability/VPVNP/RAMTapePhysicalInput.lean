@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeInputStartup
-import computability.vpvnp.RAMTapeInputParameters
+import Computability.VPVNP.RAMTapeInputStartup
+import Computability.VPVNP.RAMTapeInputParameters
 
 /-!
 # Complete uniform finite-stack reader for a live site

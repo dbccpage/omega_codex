@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.NormalInductionExact
-import group_theory.polycyclic_recognition.algebra.InductionTrivial
-import group_theory.polycyclic_recognition.algebra.CyclicQuotientSequence
+import GroupTheory.PolycyclicRecognition.Algebra.NormalInductionExact
+import GroupTheory.PolycyclicRecognition.Algebra.InductionTrivial
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicQuotientSequence
 
 namespace OAI
 

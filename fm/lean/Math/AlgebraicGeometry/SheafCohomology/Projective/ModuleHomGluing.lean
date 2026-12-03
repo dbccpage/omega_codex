@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.LinearHom
+import AlgebraicGeometry.SheafCohomology.Projective.LinearHom
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Module Hom Gluing -/

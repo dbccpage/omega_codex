@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FunctionAction
-import representation_theory.weil.local.UnitaryInner
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FunctionAction
+import RepresentationTheory.Weil.Local.UnitaryInner
 
 /-! # Local Integral -/
 

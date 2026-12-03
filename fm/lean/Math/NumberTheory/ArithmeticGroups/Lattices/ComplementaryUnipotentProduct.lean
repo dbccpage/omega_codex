@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.positive.DerivationProductCoordinates
-import number_theory.arithmetic_groups.lattices.split.InvariantProductCoordinates
-import number_theory.arithmetic_groups.lattices.NilSubmoduleAffineHomeomorphism
-import number_theory.arithmetic_groups.lattices.UnipotentExponentialHomeomorph
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Split.InvariantProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.NilSubmoduleAffineHomeomorphism
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentExponentialHomeomorph
 
 /-! # Complementary Unipotent Product -/
 

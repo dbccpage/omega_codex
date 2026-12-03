@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CapHotSourceIntegrability
-import mathematical_physics.boltzmann.branching.AverageMajorant
-import mathematical_physics.boltzmann.branching.WeightedHotRegularity
+import MathematicalPhysics.Boltzmann.Approximation.CapHotSourceIntegrability
+import MathematicalPhysics.Boltzmann.Branching.AverageMajorant
+import MathematicalPhysics.Boltzmann.Branching.WeightedHotRegularity
 
 namespace OAI
 

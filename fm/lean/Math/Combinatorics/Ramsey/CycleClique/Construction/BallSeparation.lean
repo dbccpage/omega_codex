@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.Definitions
+import Combinatorics.Ramsey.CycleClique.Construction.Definitions
 import Mathlib.Combinatorics.SimpleGraph.Paths
 
 namespace OAI

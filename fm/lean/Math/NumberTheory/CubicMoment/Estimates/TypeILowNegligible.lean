@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeILowIntegral
-import number_theory.cubic_moment.estimates.LogPowerSaving
+import NumberTheory.CubicMoment.Estimates.TypeILowIntegral
+import NumberTheory.CubicMoment.Estimates.LogPowerSaving
 
 namespace OAI
 

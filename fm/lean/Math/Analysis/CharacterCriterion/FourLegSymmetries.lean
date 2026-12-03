@@ -1,4 +1,4 @@
-import analysis.character_criterion.TensorSections
+import Analysis.CharacterCriterion.TensorSections
 
 namespace OAI
 

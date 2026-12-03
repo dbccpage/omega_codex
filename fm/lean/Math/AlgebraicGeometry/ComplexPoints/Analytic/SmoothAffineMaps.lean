@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 
 /-! # Smooth Affine Maps -/

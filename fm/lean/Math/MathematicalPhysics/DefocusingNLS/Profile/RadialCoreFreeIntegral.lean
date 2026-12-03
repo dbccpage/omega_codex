@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoreComplex
-import mathematical_physics.defocusing_nls.profile.RadialFreePropagation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoreComplex
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreePropagation
 
 namespace OAI
 

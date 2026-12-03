@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.triple_total.RowInjection
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalEdge
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.RowInjection
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalEdge
 
 /-! # Vertical Edge -/
 

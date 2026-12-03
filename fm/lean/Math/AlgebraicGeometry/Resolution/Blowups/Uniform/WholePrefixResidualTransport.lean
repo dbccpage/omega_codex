@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.control_prefix.HomogenizedTransport
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.HomogenizedTransport
 
 /-! # Whole Prefix Residual Transport -/
 

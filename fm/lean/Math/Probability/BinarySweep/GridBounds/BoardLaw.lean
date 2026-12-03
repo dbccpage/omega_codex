@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GridSplitSweep
-import probability.binary_sweep.finite_laws.FiniteLawAverage
+import Probability.BinarySweep.GridBounds.GridSplitSweep
+import Probability.BinarySweep.FiniteLaws.FiniteLawAverage
 
 namespace OAI
 

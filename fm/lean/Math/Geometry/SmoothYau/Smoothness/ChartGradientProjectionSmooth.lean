@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.CoordinateGradientPairScalarCorrection
+import Geometry.SmoothYau.Geometry.CoordinateGradientPairScalarCorrection
 
 namespace OAI
 

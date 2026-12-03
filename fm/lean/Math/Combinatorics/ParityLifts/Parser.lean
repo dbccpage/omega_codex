@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SAT
+import Combinatorics.ParityLifts.SAT
 
 namespace OAI
 

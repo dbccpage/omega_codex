@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkCallHeader
-import computability.vpvnp.PairShrinkArgumentReadBounds
+import Computability.VPVNP.PairShrinkCallHeader
+import Computability.VPVNP.PairShrinkArgumentReadBounds
 
 /-!
 # Addresses read by the CD rank scan

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialIdealSheaf
-import algebraic_geometry.resolution.blowups.affine.ComplexNaturality
-import algebraic_geometry.resolution.blowups.smooth.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.Affine.ComplexNaturality
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialEquiv
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-! # Differential Sheaf Restriction -/

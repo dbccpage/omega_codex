@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.DecayComparison
-import analysis.mumford_shah.ProjectionPairing
+import Analysis.MumfordShah.DecayComparison
+import Analysis.MumfordShah.ProjectionPairing
 
 namespace OAI
 

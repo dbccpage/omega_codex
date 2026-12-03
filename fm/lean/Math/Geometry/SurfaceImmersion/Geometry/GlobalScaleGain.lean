@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.GlobalShiftedSmoothing
-import geometry.surface_immersion.geometry.ShiftedScaleGain
+import Geometry.SurfaceImmersion.Correction.GlobalShiftedSmoothing
+import Geometry.SurfaceImmersion.Geometry.ShiftedScaleGain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.PuiseuxCalculus
+import Analysis.PathSelection.PuiseuxCalculus
 
 namespace OAI
 

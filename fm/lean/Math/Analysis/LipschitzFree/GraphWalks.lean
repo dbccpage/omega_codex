@@ -1,6 +1,6 @@
-import analysis.lipschitz_free.PortGraphs
-import analysis.lipschitz_free.StatePaths
-import analysis.lipschitz_free.SignedTests
+import Analysis.LipschitzFree.PortGraphs
+import Analysis.LipschitzFree.StatePaths
+import Analysis.LipschitzFree.SignedTests
 
 namespace OAI
 

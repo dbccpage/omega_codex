@@ -1,4 +1,4 @@
-import number_theory.catalan.arithmetic.PrimeNonvanishing
+import NumberTheory.Catalan.Arithmetic.PrimeNonvanishing
 
 namespace OAI
 

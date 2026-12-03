@@ -1,5 +1,5 @@
-import ring_theory.bass_trace.MatrixVanishing
-import ring_theory.bass_trace.Definitions
+import RingTheory.BassTrace.MatrixVanishing
+import RingTheory.BassTrace.Definitions
 
 namespace OAI
 

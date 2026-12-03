@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshChecked
-import computability.near_square_root.PhysicalWalshRecursion
+import Computability.NearSquareRoot.PhysicalWalshChecked
+import Computability.NearSquareRoot.PhysicalWalshRecursion
 
 /-! # Recursive execution of a rounded normalized Walsh template
 

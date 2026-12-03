@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.GridCutoffSupport
-import geometry.surface_immersion.correction.GoodSmoothingAtlas
-import geometry.immersion.closed_surface.AtlasWeights
-import geometry.immersion.closed_surface.LengthMargins
+import Geometry.SurfaceImmersion.Atlas.GridCutoffSupport
+import Geometry.SurfaceImmersion.Correction.GoodSmoothingAtlas
+import Geometry.Immersion.ClosedSurface.AtlasWeights
+import Geometry.Immersion.ClosedSurface.LengthMargins
 
 namespace OAI
 

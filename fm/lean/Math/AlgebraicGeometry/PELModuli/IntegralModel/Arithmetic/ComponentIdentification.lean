@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.ComponentAlbaneseBaseChange
-import algebraic_geometry.pel_moduli.integral_model.ComponentCoproduct
-import algebraic_geometry.pel_moduli.integral_model.fixed.ArithmeticIsomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentAlbaneseBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentCoproduct
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.ArithmeticIsomorphisms
 
 /-! # Component Identification -/
 

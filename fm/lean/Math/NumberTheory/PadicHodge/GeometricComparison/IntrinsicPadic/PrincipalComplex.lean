@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameFunctor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameBaseIdeal
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameFunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameBaseIdeal
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameComplex
 
 /-! # Principal Complex -/
 

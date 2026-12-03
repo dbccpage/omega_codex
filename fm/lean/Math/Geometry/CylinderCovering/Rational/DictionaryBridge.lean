@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.DictionaryStatementDefinitions
-import geometry.cylinder_covering.rational.CostDictionary
-import geometry.cylinder_covering.rational.Realization
+import Geometry.CylinderCovering.Rational.DictionaryStatementDefinitions
+import Geometry.CylinderCovering.Rational.CostDictionary
+import Geometry.CylinderCovering.Rational.Realization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsogenyComplement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.EtaleDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupLocus
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsogenyComplement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.EtaleDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupLocus
 
 /-! # Etale -/
 

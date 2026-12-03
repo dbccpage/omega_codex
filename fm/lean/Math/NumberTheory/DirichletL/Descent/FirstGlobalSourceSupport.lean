@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstPhysicalFamily
+import NumberTheory.DirichletL.Descent.FirstPhysicalFamily
 
 namespace OAI
 

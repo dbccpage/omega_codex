@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticPairFrozenEquivalence
+import Combinatorics.Progressions.Estimates.QuarticPairFrozenEquivalence
 
 namespace OAI
 

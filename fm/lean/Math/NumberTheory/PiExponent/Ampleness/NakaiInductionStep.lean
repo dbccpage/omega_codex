@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.NakaiAmpleFromSections
-import number_theory.pi_exponent.cohomology.EulerDifferencePolynomial
-import number_theory.pi_exponent.cohomology.EulerPolynomialDegree
-import number_theory.pi_exponent.geometry.CurveDegreeLaws
+import NumberTheory.PiExponent.Ampleness.NakaiAmpleFromSections
+import NumberTheory.PiExponent.Cohomology.EulerDifferencePolynomial
+import NumberTheory.PiExponent.Cohomology.EulerPolynomialDegree
+import NumberTheory.PiExponent.Geometry.CurveDegreeLaws
 
 namespace OAI
 

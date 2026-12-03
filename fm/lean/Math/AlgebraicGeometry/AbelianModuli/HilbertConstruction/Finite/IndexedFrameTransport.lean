@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.IndexedProjectiveFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.IndexedProjectiveFrames
 import Mathlib.LinearAlgebra.Basis.SMul
 
 /-! # Indexed Frame Transport -/

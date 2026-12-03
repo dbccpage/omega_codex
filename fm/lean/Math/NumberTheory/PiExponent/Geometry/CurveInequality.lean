@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.approximation.FibreWeightSeparation
-import number_theory.pi_exponent.cohomology.CurveDerivativeVanishing
-import number_theory.pi_exponent.geometry.CurveParameterFinite
-import number_theory.pi_exponent.jets.FormalAuxiliaryJet
-import number_theory.pi_exponent.jets.OrdinaryAuxiliaryJet
-import number_theory.pi_exponent.local_algebra.CoordinateContactBound
+import NumberTheory.PiExponent.Approximation.FibreWeightSeparation
+import NumberTheory.PiExponent.Cohomology.CurveDerivativeVanishing
+import NumberTheory.PiExponent.Geometry.CurveParameterFinite
+import NumberTheory.PiExponent.Jets.FormalAuxiliaryJet
+import NumberTheory.PiExponent.Jets.OrdinaryAuxiliaryJet
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateContactBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SequenceCellProfileSegment
-import group_theory.polycyclic_recognition.analysis.RescaledProfileLegs
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCellProfileSegment
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProfileLegs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.Support
-import algebraic_geometry.cycle_class.thom.affine.DiagonalSupportKernel
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Support
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalSupportKernel
 
 /-! # Open Neighborhood -/
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.TransverseContainedCenterCoordinates
-import algebraic_geometry.resolution.blowups.ReplacementBoundaryEmbedding
-import algebraic_geometry.resolution.blowups.boundary_model.AdjoinCoordinate
-import algebraic_geometry.resolution.blowups.boundary_model.EquationCongruence
-import algebraic_geometry.resolution.blowups.boundary.Coordinates
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.TransverseContainedCenterCoordinates
+import AlgebraicGeometry.Resolution.Blowups.ReplacementBoundaryEmbedding
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.AdjoinCoordinate
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.EquationCongruence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.Coordinates
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
 
 /-! # Contained Hypersurface Center Chart -/
 

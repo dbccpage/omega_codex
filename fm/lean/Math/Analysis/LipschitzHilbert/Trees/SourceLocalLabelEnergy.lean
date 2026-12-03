@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourcePlanarGramSchur
-import analysis.lipschitz_hilbert.trees.SourceGramGeometry
-import analysis.lipschitz_hilbert.trees.SourceSlopeLabels
+import Analysis.LipschitzHilbert.Trees.SourcePlanarGramSchur
+import Analysis.LipschitzHilbert.Trees.SourceGramGeometry
+import Analysis.LipschitzHilbert.Trees.SourceSlopeLabels
 
 namespace OAI
 

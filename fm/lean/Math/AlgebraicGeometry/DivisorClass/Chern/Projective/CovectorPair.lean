@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.MetricCoefficients
+import Analysis.HodgeTheory.Decomposition.MetricCoefficients
 
 /-! # Covector Pair -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.DialogueProof
+import Optimization.LinearProgramming.OracleSpec.DialogueProof
 
 /-! Deploy a finite pure stack `Procedure` as the dispatcher of an interactive machine. -/
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import arithmetic_geometry.ordinary_locus.openness.ModulePullbackOpen
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
-import algebraic_geometry.pel_moduli.integral_model.picard.OpenDescentComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModulePullbackOpen
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.OpenDescentComparison
 
 /-! # Line Hom Descent -/
 

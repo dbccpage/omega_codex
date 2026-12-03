@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SquareLayerSum
+import NumberTheory.TotientAsymptotic.SquareLayerSum
 
 namespace OAI
 

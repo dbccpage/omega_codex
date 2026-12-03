@@ -1,5 +1,5 @@
-import geometry.nikodym.GeodesicLinearization
-import geometry.nikodym.jacobi.Speed
+import Geometry.Nikodym.GeodesicLinearization
+import Geometry.Nikodym.Jacobi.Speed
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.LocalGeodesicFlow

@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.weak.Vector
+import Analysis.PDE.Weak.Boundary.Weak.Vector
 
 /-! Entrywise properties inherited from the actual real elliptic operator,
 for use in normal derivative recovery. -/

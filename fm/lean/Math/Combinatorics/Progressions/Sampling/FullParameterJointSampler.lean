@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.SelectedParameterBudget
-import combinatorics.progressions.estimates.CanonicalEmptyLayerGeometry
-import combinatorics.progressions.geometry.ExplicitMixedUniformBox
-import combinatorics.progressions.geometry.FixedCenterBoxDomination
-import combinatorics.progressions.lattices.LayerSamplerIntegerBox
+import Combinatorics.Progressions.Dynamics.SelectedParameterBudget
+import Combinatorics.Progressions.Estimates.CanonicalEmptyLayerGeometry
+import Combinatorics.Progressions.Geometry.ExplicitMixedUniformBox
+import Combinatorics.Progressions.Geometry.FixedCenterBoxDomination
+import Combinatorics.Progressions.Lattices.LayerSamplerIntegerBox
 
 namespace OAI
 

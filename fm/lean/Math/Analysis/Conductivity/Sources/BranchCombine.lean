@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.CopiedScalarCoefficient
+import Analysis.Conductivity.Sources.CopiedScalarCoefficient
 
 namespace OAI
 

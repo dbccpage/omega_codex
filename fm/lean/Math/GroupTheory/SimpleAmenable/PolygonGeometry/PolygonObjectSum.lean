@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonGroupoidTracks
+import GroupTheory.SimpleAmenable.Configurations.PolygonGroupoidTracks
 
 namespace OAI
 

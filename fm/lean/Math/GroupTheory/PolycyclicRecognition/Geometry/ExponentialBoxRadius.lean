@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.RescaledMetricSmallness
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledMetricSmallness
 
 namespace OAI
 

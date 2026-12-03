@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.HolderTimeChange
+import Analysis.AncientFlat.Regularity.HolderTimeChange
 
 namespace OAI
 noncomputable section

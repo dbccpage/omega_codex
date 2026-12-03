@@ -1,4 +1,4 @@
-import computability.border_vnp.CellTeamBitDelivery
+import Computability.BorderVNP.CellTeamBitDelivery
 
 /-! # The total exterior-bank width of the cells on one native team
 

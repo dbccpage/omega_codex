@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.Parameters
+import Combinatorics.ProgressionColoring.Parameters
 import Mathlib.Algebra.IsPrimePow
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.NumberTheory.Bertrand

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ConditionalFairSplit
+import NumberTheory.JointDickman.Probability.ConditionalFairSplit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.AmpleBertini
-import algebraic_geometry.seshadri.projective.CenteredEmbedding
-import algebraic_geometry.seshadri.projective.QuarticIdealBertini
+import AlgebraicGeometry.Seshadri.Projective.AmpleBertini
+import AlgebraicGeometry.Seshadri.Projective.CenteredEmbedding
+import AlgebraicGeometry.Seshadri.Projective.QuarticIdealBertini
 
 namespace OAI
 

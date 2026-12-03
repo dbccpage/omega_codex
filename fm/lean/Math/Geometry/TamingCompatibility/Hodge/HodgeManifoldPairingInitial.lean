@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeKernelWeakAction
+import Geometry.TamingCompatibility.Hodge.HodgeKernelWeakAction
 
 namespace OAI
 

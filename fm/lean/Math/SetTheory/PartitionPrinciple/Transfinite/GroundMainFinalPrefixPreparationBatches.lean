@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralPrefixPreparationInputs
-import set_theory.partition_principle.geometry.GroundMainFinalEnumeratedCertificateFamilies
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralPrefixPreparationInputs
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalEnumeratedCertificateFamilies
 
 namespace OAI
 

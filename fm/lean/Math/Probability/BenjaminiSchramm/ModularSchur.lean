@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.CriticalFiniteness
-import probability.benjamini_schramm.TiltedSusceptibility
-import probability.benjamini_schramm.Nonunimodular
+import Probability.BenjaminiSchramm.CriticalFiniteness
+import Probability.BenjaminiSchramm.TiltedSusceptibility
+import Probability.BenjaminiSchramm.Nonunimodular
 
 namespace OAI
 

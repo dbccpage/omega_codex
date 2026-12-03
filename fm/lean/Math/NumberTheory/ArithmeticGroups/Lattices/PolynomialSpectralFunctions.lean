@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.EigenbasisSemisimple
+import NumberTheory.ArithmeticGroups.Lattices.EigenbasisSemisimple
 import Mathlib.LinearAlgebra.Lagrange
 
 /-! # Polynomial Spectral Functions -/

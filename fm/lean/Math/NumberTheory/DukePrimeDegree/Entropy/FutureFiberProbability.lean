@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FutureFiberEntropy
-import number_theory.duke_prime_degree.entropy.InfiniteLabelProbability
+import NumberTheory.DukePrimeDegree.Entropy.FutureFiberEntropy
+import NumberTheory.DukePrimeDegree.Entropy.InfiniteLabelProbability
 
 namespace OAI
 

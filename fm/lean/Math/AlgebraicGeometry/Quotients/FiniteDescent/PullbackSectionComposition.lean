@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TensorPullbackComposition
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullbackComposition
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
 
 /-! # Pullback Section Composition -/
 

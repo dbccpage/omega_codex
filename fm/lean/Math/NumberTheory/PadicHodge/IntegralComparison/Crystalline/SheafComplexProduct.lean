@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.CoefficientPairing
-import number_theory.padic_hodge.integral_comparison.sheafified.CochainUnit
-import number_theory.padic_hodge.integral_comparison.module.SheafTensor
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoefficientPairing
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.CochainUnit
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafTensor
 
 /-! # Sheaf Complex Product -/
 

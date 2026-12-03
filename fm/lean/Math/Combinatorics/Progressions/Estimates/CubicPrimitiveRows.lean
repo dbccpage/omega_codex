@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.CubicCyclicErrorBudget
-import combinatorics.progressions.estimates.CubicOriginalDiagonalComparison
+import Combinatorics.Progressions.Dynamics.CubicCyclicErrorBudget
+import Combinatorics.Progressions.Estimates.CubicOriginalDiagonalComparison
 
 namespace OAI
 

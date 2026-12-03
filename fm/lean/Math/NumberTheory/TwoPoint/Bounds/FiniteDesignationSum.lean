@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ManyUnlitCatalog
-import number_theory.two_point.walks.GoodWordWeightedSum
+import NumberTheory.TwoPoint.Walks.ManyUnlitCatalog
+import NumberTheory.TwoPoint.Walks.GoodWordWeightedSum
 
 namespace OAI
 

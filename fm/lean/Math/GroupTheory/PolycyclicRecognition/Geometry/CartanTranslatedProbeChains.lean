@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxProbeChains
-import group_theory.polycyclic_recognition.analysis.RescaledProbeChains
-import group_theory.polycyclic_recognition.algebra.BoundedPrefixEnvelope
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxProbeChains
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProbeChains
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedPrefixEnvelope
 
 namespace OAI
 

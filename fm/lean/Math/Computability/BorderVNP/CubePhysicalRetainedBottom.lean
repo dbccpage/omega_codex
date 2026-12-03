@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalBottomExtraction
-import computability.border_vnp.PackedHistoryOuterPrivateSites
-import computability.border_vnp.PackedInheritedPlacementWork
+import Computability.BorderVNP.CubePhysicalBottomExtraction
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedInheritedPlacementWork
 
 /-! # Recovering bottom wire choices from the actual installed private banks
 

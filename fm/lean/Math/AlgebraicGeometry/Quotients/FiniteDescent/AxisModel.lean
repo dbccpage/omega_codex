@@ -1,11 +1,11 @@
-import algebraic_geometry.quotients.finite_descent.TwoAxisCycleLift
-import algebraic_geometry.quotients.finite_descent.ResidueModel
-import algebraic_geometry.quotients.finite_descent.FiberTensor
-import algebraic_geometry.quotients.finite_descent.ModelOrdinaryBaseChange
-import algebraic_geometry.quotients.finite_descent.ModelFrame
-import algebraic_geometry.quotients.finite_descent.ModelSection
-import algebraic_geometry.quotients.finite_descent.SectionPair
-import algebraic_geometry.quotients.finite_descent.TensorExtensionQuasi
+import AlgebraicGeometry.Quotients.FiniteDescent.TwoAxisCycleLift
+import AlgebraicGeometry.Quotients.FiniteDescent.ResidueModel
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelOrdinaryBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelSection
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionPair
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorExtensionQuasi
 
 /-! # Axis Model -/
 

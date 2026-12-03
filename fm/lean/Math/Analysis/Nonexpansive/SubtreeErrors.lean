@@ -1,4 +1,4 @@
-import analysis.nonexpansive.SubtreeEvaluation
+import Analysis.Nonexpansive.SubtreeEvaluation
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

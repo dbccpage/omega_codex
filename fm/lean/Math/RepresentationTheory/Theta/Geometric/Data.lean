@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.TateComparison
-import representation_theory.theta.geometric.period.Ne
-import representation_theory.theta.geometric.Away
-import representation_theory.theta.geometric.Differentials
-import algebraic_geometry.abelian_moduli.reference_family.Groups
+import RepresentationTheory.Theta.Geometric.TateComparison
+import RepresentationTheory.Theta.Geometric.Period.Ne
+import RepresentationTheory.Theta.Geometric.Away
+import RepresentationTheory.Theta.Geometric.Differentials
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
 
 /-! # Data -/
 

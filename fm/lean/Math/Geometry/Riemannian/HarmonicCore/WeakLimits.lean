@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.CoefficientDifference
-import geometry.riemannian.harmonic_core.WeakDerivative
+import Geometry.Riemannian.HarmonicCore.CoefficientDifference
+import Geometry.Riemannian.HarmonicCore.WeakDerivative
 
 namespace OAI
 

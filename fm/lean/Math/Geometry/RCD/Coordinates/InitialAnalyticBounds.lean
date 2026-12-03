@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.WorkingNormalizerBound
-import geometry.rcd.sobolev.HarmonicBochnerConstruction
+import Geometry.RCD.Coordinates.WorkingNormalizerBound
+import Geometry.RCD.Sobolev.HarmonicBochnerConstruction
 
 namespace OAI
 

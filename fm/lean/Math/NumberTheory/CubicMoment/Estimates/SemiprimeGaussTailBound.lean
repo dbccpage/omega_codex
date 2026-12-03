@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailWeights
-import number_theory.cubic_moment.estimates.SemiprimeHeightBlock
-import number_theory.cubic_moment.estimates.TailPrimeHeightRanges
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailWeights
+import NumberTheory.CubicMoment.Estimates.SemiprimeHeightBlock
+import NumberTheory.CubicMoment.Estimates.TailPrimeHeightRanges
 
 namespace OAI
 

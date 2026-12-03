@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorMatrixROM
-import hierarchy.DescentExteriorCoefficient
+import Hierarchy.DescentExteriorMatrixROM
+import Hierarchy.DescentExteriorCoefficient
 
 namespace OAI
 /-! # Installing the computed cumulative matrix and running the exterior checker -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SieveResidue
-import number_theory.cubic_moment.transform.MetaplecticRadialEulerTail
+import NumberTheory.CubicMoment.Estimates.SieveResidue
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialEulerTail
 
 namespace OAI
 

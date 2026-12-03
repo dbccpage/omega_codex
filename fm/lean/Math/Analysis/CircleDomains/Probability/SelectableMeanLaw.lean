@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.RecursiveMeanCompatibility
-import analysis.circle_domains.rigidity.SelectableMaskedCoordinate
-import analysis.circle_domains.rigidity.OrderedMaskedSelection
-import analysis.circle_domains.topology.SubarcPointAvoidance
+import Analysis.CircleDomains.Selection.RecursiveMeanCompatibility
+import Analysis.CircleDomains.Rigidity.SelectableMaskedCoordinate
+import Analysis.CircleDomains.Rigidity.OrderedMaskedSelection
+import Analysis.CircleDomains.Topology.SubarcPointAvoidance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.harmonic.GeneralizedGramSpectrum
-import probability.critical_percolation.harmonic.HarmonicFunctionSpace
+import Probability.CriticalPercolation.Harmonic.GeneralizedGramSpectrum
+import Probability.CriticalPercolation.Harmonic.HarmonicFunctionSpace
 
 namespace OAI
 

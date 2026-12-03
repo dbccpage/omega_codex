@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
 
 namespace OAI
 /-! # Contraction of shared hidden, external and literal bit addresses -/

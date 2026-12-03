@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.LaguerreScaling
+import Combinatorics.StripMass.LaguerreScaling
 
 namespace OAI
 

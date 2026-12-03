@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianSemigroup
-import probability.invariant_ising.magnetic.MagneticScalarSlab
+import Probability.InvariantIsing.Fields.FieldGaussianSemigroup
+import Probability.InvariantIsing.Magnetic.MagneticScalarSlab
 
 namespace OAI
 

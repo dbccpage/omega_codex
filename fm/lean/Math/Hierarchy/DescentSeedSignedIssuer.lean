@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedSignedRaster
-import hierarchy.DescentSeedSignedFull
+import Hierarchy.DescentSeedSignedRaster
+import Hierarchy.DescentSeedSignedFull
 
 namespace OAI
 /-! One executable first-stage signed census shared by every copy, block and histogram reader. -/

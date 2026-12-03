@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.SmoothingRho
-import computability.min_uncut.estimates.ExpectResampleRow
+import Computability.MinUncut.Analysis.SmoothingRho
+import Computability.MinUncut.Estimates.ExpectResampleRow
 
 namespace OAI
 

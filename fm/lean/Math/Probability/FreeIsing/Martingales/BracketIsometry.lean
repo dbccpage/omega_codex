@@ -1,5 +1,5 @@
-import probability.free_ising.martingales.QuadraticVariation
-import probability.free_ising.martingales.TransformL2
+import Probability.FreeIsing.Martingales.QuadraticVariation
+import Probability.FreeIsing.Martingales.TransformL2
 
 namespace OAI
 

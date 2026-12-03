@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinTensorRootVariance
+import Probability.InvariantIsing.Arrays.NSpinTensorRootVariance
 
 namespace OAI
 

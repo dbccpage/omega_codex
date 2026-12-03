@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.RadialCutoffSupported
-import geometry.taming_compatibility.functional.RadialEnergyDual
+import Geometry.TamingCompatibility.Charts.RadialCutoffSupported
+import Geometry.TamingCompatibility.Functional.RadialEnergyDual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetAllNodeMetadata
-import hierarchy.DescentDatePortArchiveRead
+import Hierarchy.DescentResetAllNodeMetadata
+import Hierarchy.DescentDatePortArchiveRead
 
 namespace OAI
 /-! # All reached node metadata on the reset output -/

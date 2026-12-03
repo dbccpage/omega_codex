@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.BulkConcentration
-import probability.perceptron.pressure.SphericalPatternDirection
-import probability.perceptron.cavity.BulkFreshRestore
+import Probability.Perceptron.Cavity.BulkConcentration
+import Probability.Perceptron.Pressure.SphericalPatternDirection
+import Probability.Perceptron.Cavity.BulkFreshRestore
 
 namespace OAI
 

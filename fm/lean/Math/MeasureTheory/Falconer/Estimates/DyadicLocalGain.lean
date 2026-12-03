@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.LocalPruningGain
-import measure_theory.falconer.geometry.OccupiedCellSeparation
+import MeasureTheory.Falconer.Measures.LocalPruningGain
+import MeasureTheory.Falconer.Geometry.OccupiedCellSeparation
 
 namespace OAI
 

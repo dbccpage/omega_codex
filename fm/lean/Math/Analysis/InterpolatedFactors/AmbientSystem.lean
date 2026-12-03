@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Ambient
+import Analysis.InterpolatedFactors.Ambient
 
 namespace OAI
 

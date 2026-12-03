@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.NormalizedFourierProfile
-import number_theory.ostmann.characters.PolynomialWeightPair
+import NumberTheory.Ostmann.Characters.NormalizedFourierProfile
+import NumberTheory.Ostmann.Characters.PolynomialWeightPair
 
 namespace OAI
 

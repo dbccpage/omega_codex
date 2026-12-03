@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphSubsetCalculus
+import Dynamics.StandardMap.GraphSubsetCalculus
 
 namespace OAI
 

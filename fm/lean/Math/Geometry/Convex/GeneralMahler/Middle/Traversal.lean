@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.middle.Bound2
+import Geometry.Convex.GeneralMahler.Middle.Bound2
 
 namespace OAI
 /-! Uniform second derivative bound of endpoint spectral averages for smooth profiles. -/

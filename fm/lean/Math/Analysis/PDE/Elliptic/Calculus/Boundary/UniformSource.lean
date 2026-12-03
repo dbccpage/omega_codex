@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.calculus.boundary.ActualSource
-import analysis.pde.elliptic.calculus.boundary.ChartFields
+import Analysis.PDE.Elliptic.Calculus.Boundary.ActualSource
+import Analysis.PDE.Elliptic.Calculus.Boundary.ChartFields
 
 /-! Uniform forcing for the true differentiated nonlinear equation in a
 fixed smooth chart. All constants precede the varying potential. -/

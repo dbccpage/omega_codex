@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CuntzChangeOfBasis
-import analysis.kadison_kastler.RelativeMatrixFactorEquiv
-import analysis.kadison_kastler.ConcreteUCP
+import Analysis.KadisonKastler.CuntzChangeOfBasis
+import Analysis.KadisonKastler.RelativeMatrixFactorEquiv
+import Analysis.KadisonKastler.ConcreteUCP
 
 namespace OAI
 

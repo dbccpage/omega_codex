@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RadialCenteredEnergy
-import number_theory.dirichlet_l.moments.ExceptionalCappedAmplitude
+import NumberTheory.DirichletL.Moments.RadialCenteredEnergy
+import NumberTheory.DirichletL.Moments.ExceptionalCappedAmplitude
 
 namespace OAI
 

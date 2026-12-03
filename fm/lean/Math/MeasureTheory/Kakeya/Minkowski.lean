@@ -1,4 +1,4 @@
-import measure_theory.kakeya.MinkowskiCover
+import MeasureTheory.Kakeya.MinkowskiCover
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureContinuity
-import mathematical_physics.defocusing_nls.profile.RadialMatchedHardy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedHardy
 
 namespace OAI
 

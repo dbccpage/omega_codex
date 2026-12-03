@@ -1,5 +1,5 @@
-import geometry.relativity.cks.LogRadialIdentity
-import geometry.relativity.cks.CKSScaledBounds
+import Geometry.Relativity.CKS.LogRadialIdentity
+import Geometry.Relativity.CKS.CKSScaledBounds
 
 namespace OAI
 

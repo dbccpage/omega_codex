@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.triangular.TriangularProjective
-import algebra.auslander_reiten.complete.CompleteResolution
+import Algebra.AuslanderReiten.Triangular.TriangularProjective
+import Algebra.AuslanderReiten.Complete.CompleteResolution
 
 namespace OAI
 

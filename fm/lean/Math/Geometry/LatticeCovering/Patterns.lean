@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Residuals
+import Geometry.LatticeCovering.Residuals
 
 namespace OAI
 

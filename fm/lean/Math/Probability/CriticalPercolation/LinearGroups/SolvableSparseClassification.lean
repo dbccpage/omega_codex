@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.criticality.VirtualIndicability
-import probability.critical_percolation.nilpotent.FiniteKernelNilpotent
-import probability.critical_percolation.growth.KernelGrowthDescent
-import probability.critical_percolation.linear_groups.SolvablePeriodicCenter
+import Probability.CriticalPercolation.Criticality.VirtualIndicability
+import Probability.CriticalPercolation.Nilpotent.FiniteKernelNilpotent
+import Probability.CriticalPercolation.Growth.KernelGrowthDescent
+import Probability.CriticalPercolation.LinearGroups.SolvablePeriodicCenter
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import arithmetic_geometry.models.spreading_out.GoodOpenFiber
-import arithmetic_geometry.models.spreading_out.FiniteTypeCoefficientBase
-import arithmetic_geometry.models.spreading_out.DedekindGeometric
-import arithmetic_geometry.models.spreading_out.DedekindCoefficient
+import ArithmeticGeometry.Models.SpreadingOut.GoodOpenFiber
+import ArithmeticGeometry.Models.SpreadingOut.FiniteTypeCoefficientBase
+import ArithmeticGeometry.Models.SpreadingOut.DedekindGeometric
+import ArithmeticGeometry.Models.SpreadingOut.DedekindCoefficient
 
 /-! # Geometric Proper -/
 

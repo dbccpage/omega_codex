@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableSetup
+import Computability.BorderVNP.RoutingISATableSetup
 
 /-! # Clearing the upper and lower triangles of the pair-width table -/
 

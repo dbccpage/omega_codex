@@ -1,5 +1,5 @@
-import probability.switch_chain.TripleGraphEncoding
-import probability.switch_chain.ForcedColumns
+import Probability.SwitchChain.TripleGraphEncoding
+import Probability.SwitchChain.ForcedColumns
 
 namespace OAI
 

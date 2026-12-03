@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.SubexpSetupStorage
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramProduct
+import Algorithms.SubexponentialSAT.SubexpSetupStorage
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramProduct
 
 /-! The seven fixed persistent cache words are physically copied into the
 native arithmetic environment. Cleanup clears those seven copies; both

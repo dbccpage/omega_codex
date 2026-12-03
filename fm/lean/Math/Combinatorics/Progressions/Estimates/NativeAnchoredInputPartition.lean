@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.NativeAnchoredSquareNiltests
+import Combinatorics.Progressions.Nilpotent.NativeAnchoredSquareNiltests
 
 namespace OAI
 

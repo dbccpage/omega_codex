@@ -1,7 +1,7 @@
-import analysis.finite_factor.crossed_product.PreparedFinite
-import analysis.finite_factor.crossed_product.ScalarCenter
-import analysis.finite_factor.crossed_product.PredualIdentification
-import analysis.finite_factor.crossed_product.InvariantConull
+import Analysis.FiniteFactor.CrossedProduct.PreparedFinite
+import Analysis.FiniteFactor.CrossedProduct.ScalarCenter
+import Analysis.FiniteFactor.CrossedProduct.PredualIdentification
+import Analysis.FiniteFactor.CrossedProduct.InvariantConull
 
 namespace OAI
 

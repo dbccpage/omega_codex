@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CanonicalFirst
-import number_theory.dirichlet_l.moments.SourceRow
+import NumberTheory.DirichletL.Moments.CanonicalFirst
+import NumberTheory.DirichletL.Moments.SourceRow
 
 namespace OAI
 

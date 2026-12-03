@@ -1,4 +1,4 @@
-import computability.space_simulation.register.Comp
+import Computability.SpaceSimulation.Register.Comp
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.products.CupBoundaries
-import algebraic_geometry.cycle_class.geometric.RelativeCochainHomotopy
+import AlgebraicTopology.Products.CupBoundaries
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainHomotopy
 
 /-! # Relative Cup -/
 

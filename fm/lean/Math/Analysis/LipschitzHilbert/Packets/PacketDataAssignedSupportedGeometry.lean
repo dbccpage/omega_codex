@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedLabeledGeometry
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopSelector
+import Analysis.LipschitzHilbert.Packets.SourceSupportedLabeledGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopSelector
 
 namespace OAI
 

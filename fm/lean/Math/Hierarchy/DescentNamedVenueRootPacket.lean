@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedPrimitiveVenue
-import hierarchy.DescentNamedPacketRankEntry
-import hierarchy.DescentNamedFundedPacket
-import hierarchy.DescentRecordedCensusMass
+import Hierarchy.DescentNamedPrimitiveVenue
+import Hierarchy.DescentNamedPacketRankEntry
+import Hierarchy.DescentNamedFundedPacket
+import Hierarchy.DescentRecordedCensusMass
 
 namespace OAI
 /-! Primitive venue and compact census from the measured root packet on the original named date. -/

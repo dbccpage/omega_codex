@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SharpRemainderDecay
+import Analysis.LipschitzHilbert.Estimates.SharpRemainderDecay
 
 namespace OAI
 

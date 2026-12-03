@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IsolatedSectionHead
-import algebraic_geometry.cycle_class.thom.section.BaseRestriction
+import AlgebraicGeometry.CycleClass.Thom.IsolatedSectionHead
+import AlgebraicGeometry.CycleClass.Thom.Section.BaseRestriction
 
 /-! # Isolated Vector Section Head -/
 

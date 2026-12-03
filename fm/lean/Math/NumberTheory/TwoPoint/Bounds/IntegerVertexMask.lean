@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.IntegerPathProduct
-import number_theory.two_point.bounds.IntegerClosedCatalog
+import NumberTheory.TwoPoint.Bounds.IntegerPathProduct
+import NumberTheory.TwoPoint.Bounds.IntegerClosedCatalog
 
 namespace OAI
 

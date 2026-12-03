@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.MixedArrayImageSupport
-import combinatorics.progressions.probability.CoefficientJetDensityFactors
-import combinatorics.progressions.probability.MixedCoveredDensityMass
+import Combinatorics.Progressions.Geometry.MixedArrayImageSupport
+import Combinatorics.Progressions.Probability.CoefficientJetDensityFactors
+import Combinatorics.Progressions.Probability.MixedCoveredDensityMass
 
 namespace OAI
 

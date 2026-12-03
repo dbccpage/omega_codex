@@ -1,4 +1,4 @@
-import analysis.cotype.Fourier
+import Analysis.Cotype.Fourier
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

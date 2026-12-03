@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.PairIntegrability
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.PairIntegrability
 
 /-! # Curvature Bound -/
 

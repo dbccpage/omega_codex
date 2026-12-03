@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedKernelPrimitiveBudget
-import combinatorics.progressions.probability.ScalarCubeWindowLaw
+import Combinatorics.Progressions.Linear.AllocatedKernelPrimitiveBudget
+import Combinatorics.Progressions.Probability.ScalarCubeWindowLaw
 
 namespace OAI
 

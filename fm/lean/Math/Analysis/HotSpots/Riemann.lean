@@ -3,7 +3,7 @@ Portions of this file have been adapted from an external source.
 The source copyright header and license information are preserved below.
 -/
 
-import analysis.hot_spots.Conformal
+import Analysis.HotSpots.Conformal
 
 namespace OAI
 

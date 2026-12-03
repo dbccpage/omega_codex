@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.LinearMeanBudgetsFromBounds
-import geometry.surface_immersion.correction.PolynomialMeanIteration
+import Geometry.SurfaceImmersion.Correction.LinearMeanBudgetsFromBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanIteration
 
 namespace OAI
 

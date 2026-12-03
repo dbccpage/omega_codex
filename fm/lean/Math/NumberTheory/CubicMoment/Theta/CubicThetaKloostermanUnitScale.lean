@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaKloostermanFourierGram
-import number_theory.cubic_moment.theta.CubicThetaConstantCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanFourierGram
+import NumberTheory.CubicMoment.Theta.CubicThetaConstantCharacter
 
 namespace OAI
 

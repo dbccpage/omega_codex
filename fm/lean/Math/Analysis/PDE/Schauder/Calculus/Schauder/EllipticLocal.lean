@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.AffineHolder
-import analysis.pde.schauder.calculus.schauder.Unnormalize
+import Analysis.PDE.Schauder.Calculus.Schauder.AffineHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.Unnormalize
 
 /-! The sharp-exponent local C²→C²,α theorem for arbitrary positive definite real coefficients. -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutTriplePreparationProgramBasic
-import algorithms.subexponential_sat.subexp.GatherProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutTriplePreparationProgramBasic
+import Algorithms.SubexponentialSAT.Subexp.GatherProgram
 
 namespace OAI.Algorithms
 

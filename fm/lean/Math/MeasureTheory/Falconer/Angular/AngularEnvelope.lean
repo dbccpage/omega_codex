@@ -1,8 +1,8 @@
-import measure_theory.falconer.angular.AngularTerminal
-import measure_theory.falconer.fourier.ChartSymbolControl
-import measure_theory.falconer.fourier.SpatialSymbols
-import measure_theory.falconer.geometry.NormalizedInverseFactors
-import measure_theory.falconer.estimates.SpatialEndpointFamily
+import MeasureTheory.Falconer.Angular.AngularTerminal
+import MeasureTheory.Falconer.Fourier.ChartSymbolControl
+import MeasureTheory.Falconer.Fourier.SpatialSymbols
+import MeasureTheory.Falconer.Geometry.NormalizedInverseFactors
+import MeasureTheory.Falconer.Estimates.SpatialEndpointFamily
 
 namespace OAI
 

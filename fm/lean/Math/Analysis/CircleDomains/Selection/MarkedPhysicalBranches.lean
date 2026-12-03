@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.MarkedBranchNeighborhoods
-import analysis.circle_domains.topology.CutoffCore
-import analysis.circle_domains.topology.CircleLifts
+import Analysis.CircleDomains.Topology.MarkedBranchNeighborhoods
+import Analysis.CircleDomains.Topology.CutoffCore
+import Analysis.CircleDomains.Topology.CircleLifts
 
 namespace OAI
 

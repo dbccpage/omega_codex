@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedBoxBatchProgram
-import computability.near_square_root.SynchronizedBatchSlots
-import computability.near_square_root.SynchronizedScheduleSemantics
+import Computability.NearSquareRoot.SynchronizedBoxBatchProgram
+import Computability.NearSquareRoot.SynchronizedBatchSlots
+import Computability.NearSquareRoot.SynchronizedScheduleSemantics
 
 /-! # The synchronized opcode tape of the computed coprime box
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellPassages
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortPairing
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellPassages
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortPairing
 
 namespace OAI
 

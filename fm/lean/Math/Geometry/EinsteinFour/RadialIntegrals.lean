@@ -1,4 +1,4 @@
-import geometry.einstein_four.SineEstimates
+import Geometry.EinsteinFour.SineEstimates
 
 namespace OAI
 

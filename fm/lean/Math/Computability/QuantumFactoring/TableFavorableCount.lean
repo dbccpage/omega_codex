@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TableLevelCircuit
-import computability.quantum_factoring.TableDirectPhi
-import computability.quantum_factoring.WordSumCircuit
+import Computability.QuantumFactoring.TableLevelCircuit
+import Computability.QuantumFactoring.TableDirectPhi
+import Computability.QuantumFactoring.WordSumCircuit
 
 namespace OAI
 

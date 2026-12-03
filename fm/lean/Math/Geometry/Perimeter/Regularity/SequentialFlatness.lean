@@ -1,8 +1,8 @@
-import geometry.perimeter.regularity.PlaneHeightLimit
-import geometry.perimeter.regularity.HarmonicHeightLimit
-import geometry.perimeter.regularity.FiberQuadraticLimit
-import geometry.perimeter.regularity.SupportImprovement
-import geometry.perimeter.regularity.HarmonicLimitBounds
+import Geometry.Perimeter.Regularity.PlaneHeightLimit
+import Geometry.Perimeter.Regularity.HarmonicHeightLimit
+import Geometry.Perimeter.Regularity.FiberQuadraticLimit
+import Geometry.Perimeter.Regularity.SupportImprovement
+import Geometry.Perimeter.Regularity.HarmonicLimitBounds
 
 namespace OAI
 

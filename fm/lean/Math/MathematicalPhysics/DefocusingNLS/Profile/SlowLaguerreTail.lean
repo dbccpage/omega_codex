@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ShiftedSlowGrowth
+import MathematicalPhysics.DefocusingNLS.Certificates.ShiftedSlowGrowth
 
 namespace OAI
 

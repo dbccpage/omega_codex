@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.GlobalDolbeaultForms
-import representation_theory.theta.geometric.DolbeaultQuotient
+import RepresentationTheory.Theta.Geometric.GlobalDolbeaultForms
+import RepresentationTheory.Theta.Geometric.DolbeaultQuotient
 
 /-! # Closed Pure Dolbeault Map -/
 

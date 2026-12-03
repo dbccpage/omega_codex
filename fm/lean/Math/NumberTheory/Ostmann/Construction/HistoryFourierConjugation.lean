@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import number_theory.ostmann.construction.WordHistoryCoefficient
+import NumberTheory.Ostmann.Construction.WordHistoryCoefficient
 
 namespace OAI
 

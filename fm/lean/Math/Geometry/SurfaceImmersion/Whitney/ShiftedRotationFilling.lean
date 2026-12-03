@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ShiftedRotationFrame
-import geometry.surface_immersion.whitney.DoubleRotationFilling
+import Geometry.SurfaceImmersion.Whitney.ShiftedRotationFrame
+import Geometry.SurfaceImmersion.Whitney.DoubleRotationFilling
 
 namespace OAI
 

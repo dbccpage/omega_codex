@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.ZariskiCechInjective
+import AlgebraicGeometry.Crystalline.Cohomology.ZariskiCechInjective
 
 /-! # Zariski Cech Is -/
 

@@ -1,5 +1,5 @@
-import probability.gaussian_replacement.StreamGeometry
-import probability.gaussian_regression.ReplicaMoments
+import Probability.GaussianReplacement.StreamGeometry
+import Probability.GaussianRegression.ReplicaMoments
 
 namespace OAI
 

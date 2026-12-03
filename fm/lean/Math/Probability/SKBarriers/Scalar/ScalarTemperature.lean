@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileTemperature
+import Probability.SKBarriers.Parisi.QuantileTemperature
 
 namespace OAI
 

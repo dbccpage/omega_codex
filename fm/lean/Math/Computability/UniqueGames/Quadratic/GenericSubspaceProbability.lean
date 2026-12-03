@@ -1,9 +1,9 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Tactic.Linarith
-import computability.unique_games.quadratic.AlignmentCertificateLemmas
-import computability.unique_games.quadratic.GenericSeparationLemmas
-import computability.unique_games.quadratic.UniformSubspaces
+import Computability.UniqueGames.Quadratic.AlignmentCertificateLemmas
+import Computability.UniqueGames.Quadratic.GenericSeparationLemmas
+import Computability.UniqueGames.Quadratic.UniformSubspaces
 
 namespace OAI
 

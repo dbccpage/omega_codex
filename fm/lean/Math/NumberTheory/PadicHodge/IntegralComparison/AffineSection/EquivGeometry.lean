@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.PairedOpenSectionEquiv
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
+import NumberTheory.PadicHodge.IntegralComparison.PairedOpenSectionEquiv
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
 
 /-! # Equiv Geometry -/
 

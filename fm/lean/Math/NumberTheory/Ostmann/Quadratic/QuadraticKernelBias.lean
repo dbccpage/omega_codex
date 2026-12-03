@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticAmplificationBias
-import number_theory.ostmann.preliminaries.PrimeDivisors
+import NumberTheory.Ostmann.Quadratic.QuadraticAmplificationBias
+import NumberTheory.Ostmann.Preliminaries.PrimeDivisors
 
 namespace OAI
 

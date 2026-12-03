@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesOrigin
-import algorithms.subexponential_sat.sqrt_log.BucketProgramControllerResources
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramCrudeBounds
-import algorithms.subexponential_sat.sqrt_log.AsymptoticResidual
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesOrigin
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramControllerResources
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramCrudeBounds
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticResidual
 
 namespace OAI.Algorithms
 

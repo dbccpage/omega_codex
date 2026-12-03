@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionStraight
+import Computability.BorderVNP.TransmissionStraight
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Sparse iteration cost for the physical interval directory -/

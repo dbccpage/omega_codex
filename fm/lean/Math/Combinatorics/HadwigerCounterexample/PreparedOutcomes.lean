@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PreparationConditions
+import Combinatorics.HadwigerCounterexample.PreparationConditions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.MarkedEndgame
-import number_theory.egyptian_fractions.MarkedGroupingUnits
-import number_theory.egyptian_fractions.Distinctize
+import NumberTheory.EgyptianFractions.MarkedEndgame
+import NumberTheory.EgyptianFractions.MarkedGroupingUnits
+import NumberTheory.EgyptianFractions.Distinctize
 
 namespace OAI
 noncomputable section

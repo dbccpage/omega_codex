@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.PriorGGWardExistence
-import probability.invariant_ising.spectral.SpectralCanonicalIdentification
-import probability.invariant_ising.spectral.SpectralArrayEnergy
-import probability.invariant_ising.arrays.TensorSingleObservable
+import Probability.InvariantIsing.Fields.PriorGGWardExistence
+import Probability.InvariantIsing.Spectral.SpectralCanonicalIdentification
+import Probability.InvariantIsing.Spectral.SpectralArrayEnergy
+import Probability.InvariantIsing.Arrays.TensorSingleObservable
 
 namespace OAI
 

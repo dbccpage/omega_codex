@@ -1,6 +1,6 @@
-import computability.border_vnp.CellProfileEmit
-import computability.border_vnp.CellProfileWidths
-import computability.border_vnp.CellEmitBoxes
+import Computability.BorderVNP.CellProfileEmit
+import Computability.BorderVNP.CellProfileWidths
+import Computability.BorderVNP.CellEmitBoxes
 
 /-! # The complete native serializer of public cell wiring guards
 

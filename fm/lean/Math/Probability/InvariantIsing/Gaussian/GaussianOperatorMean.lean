@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.UnitBilinearNorm
+import Probability.InvariantIsing.Core.UnitBilinearNorm
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

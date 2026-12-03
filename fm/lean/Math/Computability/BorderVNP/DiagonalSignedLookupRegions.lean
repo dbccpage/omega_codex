@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyGadgetHandoff
-import computability.border_vnp.FiniteEvaluatorCubeReadLocation
+import Computability.BorderVNP.DiagonalTallyGadgetHandoff
+import Computability.BorderVNP.FiniteEvaluatorCubeReadLocation
 
 namespace OAI
 namespace Computability

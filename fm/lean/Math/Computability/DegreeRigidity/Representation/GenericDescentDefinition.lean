@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GenericPersistenceDescent
-import computability.degree_rigidity.constructibility.PersistentOneRealDefinition
+import Computability.DegreeRigidity.Representation.GenericPersistenceDescent
+import Computability.DegreeRigidity.Constructibility.PersistentOneRealDefinition
 
 namespace OAI
 

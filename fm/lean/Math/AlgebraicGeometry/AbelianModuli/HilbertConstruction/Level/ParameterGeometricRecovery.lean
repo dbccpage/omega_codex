@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.LevelParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantMonoidIsoRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GeometricPointDiagram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.LevelParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantMonoidIsoRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GeometricPointDiagram
 
 /-! # Parameter Geometric Recovery -/
 

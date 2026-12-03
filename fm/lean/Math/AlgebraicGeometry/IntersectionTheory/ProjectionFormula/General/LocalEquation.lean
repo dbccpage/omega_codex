@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.PrimeEquationOrder
-import algebraic_geometry.intersection_theory.projection_formula.SpecifiedCycle
-import algebraic_geometry.intersection_theory.projection_formula.support.FractionIdentity
-import algebraic_geometry.intersection_theory.projection_formula.principal.Integral
-import algebraic_geometry.intersection_theory.projection_formula.AvoidingDivisorUnit
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeEquationOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpecifiedCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.FractionIdentity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Integral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AvoidingDivisorUnit
 
 /-! # Local Equation -/
 

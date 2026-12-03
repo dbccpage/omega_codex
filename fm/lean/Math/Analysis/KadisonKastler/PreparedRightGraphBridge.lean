@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PreparedGraphComparison
-import analysis.kadison_kastler.PreparedPairState
-import analysis.kadison_kastler.PublishedLocalizedEmbedding
+import Analysis.KadisonKastler.PreparedGraphComparison
+import Analysis.KadisonKastler.PreparedPairState
+import Analysis.KadisonKastler.PublishedLocalizedEmbedding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideInstalledLayout
+import Hierarchy.TaggedWideInstalledLayout
 
 namespace OAI
 /-! # Exact terminal-ROM contents of the fully assembled static input -/

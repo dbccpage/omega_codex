@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedHeaderLayout
+import Hierarchy.DescentSeedHeaderLayout
 
 namespace OAI
 /-! # The seed header precedes the register directories and token transposition -/

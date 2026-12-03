@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineCharacterValues
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineCharacterValues
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafDescent
 
 /-! # Affine Sheaf Iso -/
 

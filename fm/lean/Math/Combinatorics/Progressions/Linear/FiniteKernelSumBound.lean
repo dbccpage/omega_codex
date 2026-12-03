@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FiniteEqualityPatternCard
+import Combinatorics.Progressions.Estimates.FiniteEqualityPatternCard
 
 namespace OAI
 

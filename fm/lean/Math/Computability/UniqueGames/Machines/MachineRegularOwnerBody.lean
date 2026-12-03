@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineRegularOwnerProgram
+import Computability.UniqueGames.Machines.MachineRegularOwnerProgram
 
 namespace OAI
 

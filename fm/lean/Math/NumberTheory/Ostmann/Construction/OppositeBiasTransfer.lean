@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.BooleanAlgebra
-import number_theory.ostmann.preliminaries.TestFunctions
+import NumberTheory.Ostmann.Preliminaries.TestFunctions
 
 namespace OAI
 

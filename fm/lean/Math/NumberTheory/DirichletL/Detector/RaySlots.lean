@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.RayPrimeNormalizer
-import number_theory.dirichlet_l.detector.PrincipalResidueActual
+import NumberTheory.DirichletL.RayPrimeNormalizer
+import NumberTheory.DirichletL.Detector.PrincipalResidueActual
 
 namespace OAI
 

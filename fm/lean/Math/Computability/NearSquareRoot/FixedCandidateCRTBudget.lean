@@ -1,8 +1,8 @@
-import computability.near_square_root.FixedCandidateCRTSweep
-import computability.near_square_root.CRTPositionClock
-import computability.near_square_root.SynchronizedPermutationBudgetRate
-import computability.near_square_root.IntegerBudget
-import computability.near_square_root.PhysicalWalshRouterClock
+import Computability.NearSquareRoot.FixedCandidateCRTSweep
+import Computability.NearSquareRoot.CRTPositionClock
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetRate
+import Computability.NearSquareRoot.IntegerBudget
+import Computability.NearSquareRoot.PhysicalWalshRouterClock
 
 /-! # The whole CRT sweep on the multiplication record array
 

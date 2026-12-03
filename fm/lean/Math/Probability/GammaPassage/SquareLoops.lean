@@ -1,4 +1,4 @@
-import probability.gamma_passage.BoundaryCycles
+import Probability.GammaPassage.BoundaryCycles
 import Mathlib.Logic.Equiv.Fin.Rotate
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise

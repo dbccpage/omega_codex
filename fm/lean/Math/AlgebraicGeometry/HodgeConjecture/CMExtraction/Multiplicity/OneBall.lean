@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneLocal
-import representation_theory.theta.adelic.BallGeometryData
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneLocal
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 
 /-! # One Ball -/
 

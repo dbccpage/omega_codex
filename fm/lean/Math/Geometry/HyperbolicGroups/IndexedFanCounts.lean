@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FiniteFanData
+import Geometry.HyperbolicGroups.FiniteFanData
 
 namespace OAI
 

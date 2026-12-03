@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.RationalHistory
-import number_theory.ostmann.characters.ZeroVariable
+import NumberTheory.Ostmann.Characters.RationalHistory
+import NumberTheory.Ostmann.Characters.ZeroVariable
 
 namespace OAI
 

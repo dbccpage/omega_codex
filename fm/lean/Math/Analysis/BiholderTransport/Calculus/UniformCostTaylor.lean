@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ManifoldLipschitz
-import analysis.biholder_transport.geodesics.MinimizingChartParameters
-import analysis.biholder_transport.regularity.RayAnchor
-import analysis.biholder_transport.regularity.CompactUniformSecondRemainder
+import Analysis.BiholderTransport.Coordinates.ManifoldLipschitz
+import Analysis.BiholderTransport.Geodesics.MinimizingChartParameters
+import Analysis.BiholderTransport.Regularity.RayAnchor
+import Analysis.BiholderTransport.Regularity.CompactUniformSecondRemainder
 
 namespace OAI
 

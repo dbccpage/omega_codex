@@ -1,6 +1,6 @@
-import computability.depth_three.MarkerPermutation
-import computability.depth_three.FiniteProbability
-import computability.depth_three.Core
+import Computability.DepthThree.MarkerPermutation
+import Computability.DepthThree.FiniteProbability
+import Computability.DepthThree.Core
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.Bool.Basic
 import Mathlib.Tactic.Positivity

@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.UnitAnalyticJordanParametrization
-import analysis.circle_domains.transfer.GlobalCoreExtension
+import Analysis.CircleDomains.Reflection.UnitAnalyticJordanParametrization
+import Analysis.CircleDomains.Transfer.GlobalCoreExtension
 
 namespace OAI
 

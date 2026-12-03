@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Reconstruction
-import algebraic_geometry.pel_moduli.integral_model.polarized.IsoRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Reconstruction
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.IsoRigidity
 
 /-! # Frame Uniqueness -/
 

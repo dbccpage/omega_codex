@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.LLLBitLoopNative
-import optimization.linear_programming.lattice.LLLBitSpace
-import optimization.linear_programming.lattice.BitInitialState
-import optimization.linear_programming.lattice.BitSwapNative
+import Optimization.LinearProgramming.Lattice.LLLBitLoopNative
+import Optimization.LinearProgramming.Lattice.LLLBitSpace
+import Optimization.LinearProgramming.Lattice.BitInitialState
+import Optimization.LinearProgramming.Lattice.BitSwapNative
 
 /-! A closed finite bit-stack program for integral lattice-basis reduction. Its time and
 width clocks are computed from the physical input tape. The output theorem applies

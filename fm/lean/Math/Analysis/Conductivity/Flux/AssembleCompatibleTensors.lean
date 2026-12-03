@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.MeasurableDisjointGluing
-import analysis.conductivity.variational.CompactDepthReductionRegular
+import Analysis.Conductivity.Branching.MeasurableDisjointGluing
+import Analysis.Conductivity.Variational.CompactDepthReductionRegular
 
 namespace OAI
 

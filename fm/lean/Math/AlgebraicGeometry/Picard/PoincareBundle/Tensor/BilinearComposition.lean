@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackMap
-import algebraic_geometry.picard.poincare_bundle.AdjointIsoUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackMap
+import AlgebraicGeometry.Picard.PoincareBundle.AdjointIsoUnits
 
 /-! # Bilinear Composition -/
 

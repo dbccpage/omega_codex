@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.OrdinaryCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.lifted.OrdinaryCoordinateModel
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.LiftBlockIso
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.EvaluatedBlockSplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.OrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.OrdinaryCoordinateModel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.LiftBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.EvaluatedBlockSplitting
 
 /-! # Evaluation DVR Ordinary Coordinates -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentPhysicalResetTrunkScene
-import hierarchy.DescentPhysicalResetStemChart
-import hierarchy.DescentResetPeerPublicTerms
-import hierarchy.DescentDatedActorAperture
-import hierarchy.DescentDatedResetOutput
-import hierarchy.DescentContactDonorMarkers
+import Hierarchy.DescentPhysicalResetTrunkScene
+import Hierarchy.DescentPhysicalResetStemChart
+import Hierarchy.DescentResetPeerPublicTerms
+import Hierarchy.DescentDatedActorAperture
+import Hierarchy.DescentDatedResetOutput
+import Hierarchy.DescentContactDonorMarkers
 
 namespace OAI
 /-! # Public reset operands from the actual actor directory, paid roots, and earlier signed banks -/

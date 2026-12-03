@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Formula
+import Algebra.FormulaHitting.Formula
 import Mathlib.Data.Matrix.Block
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases

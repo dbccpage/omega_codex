@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.SliceImage
-import number_theory.padic_hodge.integral_comparison.bounded.SliceCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SliceImage
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SliceCohomology
 
 /-! # Slice Sections -/
 

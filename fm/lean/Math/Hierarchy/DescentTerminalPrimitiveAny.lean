@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPrimitiveSchedule
+import Hierarchy.DescentTerminalPrimitiveSchedule
 
 namespace OAI
 /-! # The native primitive page issuer terminates at the same clock for every input -/

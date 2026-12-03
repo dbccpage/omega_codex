@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechReindex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechReindex
 
 /-! # Cech Map Reindex -/
 

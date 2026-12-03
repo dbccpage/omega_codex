@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISANatural
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISANatural
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-!
 # Native per-cable mean update in a label trial

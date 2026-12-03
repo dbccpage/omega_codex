@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeHermiteOps
+import LinearAlgebra.FiniteFourier.PrimeHermiteOps
 
 /-! # Serial and parallel circuits on ordinary work rows -/
 

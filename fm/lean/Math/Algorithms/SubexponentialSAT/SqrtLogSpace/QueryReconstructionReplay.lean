@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryReconstruction
-import algorithms.subexponential_sat.sqrt_log_space.ReconstructionReplay
-import algorithms.subexponential_sat.sqrt_log_space.NodeFinishReplay
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReconstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ReconstructionReplay
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeFinishReplay
 
 /-! The complete streamed recovery command does not inspect or modify the
 marked-record cursor320 or accumulated mass322. This includes the paid jet

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.NoSingleFaceDiscordance
-import geometry.cannon.plane_topology.IntrinsicCircleData
-import geometry.cannon.circle_packing.TrianglePoint
+import Geometry.Cannon.PlaneTopology.NoSingleFaceDiscordance
+import Geometry.Cannon.PlaneTopology.IntrinsicCircleData
+import Geometry.Cannon.CirclePacking.TrianglePoint
 
 namespace OAI
 

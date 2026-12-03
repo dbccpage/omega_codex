@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.affine.BaseChangeSectionPushout
+import NumberTheory.PadicHodge.GeometricComparison.Affine.BaseChangeSectionPushout
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Open Base Change Pushout -/

@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.ChunkTail
+import Combinatorics.Ryser.Selection.ChunkTail
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity

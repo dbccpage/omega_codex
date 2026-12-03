@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HomomorphismsIntrinsic
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Polarization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HomomorphismsIntrinsic
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Polarization
 
 /-! # Homomorphisms Scaling -/
 

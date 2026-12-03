@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechDeRham
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamNaturality
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechDeRham
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamNaturality
 
 /-! # Cech De Rham Naturality -/
 

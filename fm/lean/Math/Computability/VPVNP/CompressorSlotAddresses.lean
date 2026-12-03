@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordSlots
+import Computability.VPVNP.CompressorRecordSlots
 
 /-!
 # Scanning the address space for surviving slot records

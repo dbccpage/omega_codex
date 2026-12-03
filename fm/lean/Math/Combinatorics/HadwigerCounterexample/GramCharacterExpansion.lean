@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CrossPatternCorrelation
+import Combinatorics.HadwigerCounterexample.CrossPatternCorrelation
 
 namespace OAI
 

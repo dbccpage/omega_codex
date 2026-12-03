@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.TreeSourceSpaces
-import computability.perfect_completeness.sampling.UniformLatent
+import Computability.PerfectCompleteness.Construction.TreeSourceSpaces
+import Computability.PerfectCompleteness.Sampling.UniformLatent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorRAMSchedule
-import computability.vpvnp.LiveEvaluatorRAMCell
-import computability.vpvnp.LiveEvaluatorRAMImage
+import Computability.VPVNP.LiveEvaluatorRAMSchedule
+import Computability.VPVNP.LiveEvaluatorRAMCell
+import Computability.VPVNP.LiveEvaluatorRAMImage
 
 /-!
 # Scheduled cell operands in the actual live configuration memory

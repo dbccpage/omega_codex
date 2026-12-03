@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechBaseChangeComponents
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseChangeComponents
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
 
 /-! # Cech Base Change Factors -/
 

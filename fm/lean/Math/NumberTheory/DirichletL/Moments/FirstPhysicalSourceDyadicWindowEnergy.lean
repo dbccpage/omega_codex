@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceWindowEnergy
-import number_theory.dirichlet_l.moments.SecondWindowBudget
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceWindowEnergy
+import NumberTheory.DirichletL.Moments.SecondWindowBudget
 
 namespace OAI
 

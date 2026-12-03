@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcRamareWindow
-import number_theory.two_point.fourier.MinorArcDyadicSummation
+import NumberTheory.TwoPoint.Fourier.MinorArcRamareWindow
+import NumberTheory.TwoPoint.Fourier.MinorArcDyadicSummation
 
 namespace OAI
 

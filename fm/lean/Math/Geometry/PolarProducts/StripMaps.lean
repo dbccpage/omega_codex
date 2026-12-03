@@ -1,4 +1,4 @@
-import geometry.polar_products.LensBounds
+import Geometry.PolarProducts.LensBounds
 
 namespace OAI
 

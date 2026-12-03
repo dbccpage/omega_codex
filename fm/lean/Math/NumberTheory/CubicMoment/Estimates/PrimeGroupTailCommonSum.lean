@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailCommonBlock
-import number_theory.cubic_moment.estimates.SmallBCommonSum
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailCommonBlock
+import NumberTheory.CubicMoment.Estimates.SmallBCommonSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenPrice
-import hierarchy.DescentResetStemProjectRate
+import Hierarchy.DescentSeedTokenPrice
+import Hierarchy.DescentResetStemProjectRate
 
 namespace OAI
 /-! # Uniform physical address and tariff bounds for the entire seed token deck -/

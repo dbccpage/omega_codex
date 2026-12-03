@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.PackedHistoryDenseStep
-import computability.border_vnp.ShortenPublicParallelStage
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.PackedHistoryDenseStep
+import Computability.BorderVNP.ShortenPublicParallelStage
 
 /-! # Reading the complete saved cable directory at a normalized physical node
 

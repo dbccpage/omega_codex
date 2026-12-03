@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.CompositeGauss
-import number_theory.cubic_gauss.JacobiSums
+import NumberTheory.CubicGauss.CompositeGauss
+import NumberTheory.CubicGauss.JacobiSums
 
 namespace OAI
 

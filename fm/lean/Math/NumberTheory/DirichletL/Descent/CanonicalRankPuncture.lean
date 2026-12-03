@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalCompleteRankNormalized
+import NumberTheory.DirichletL.Descent.CanonicalCompleteRankNormalized
 
 namespace OAI
 

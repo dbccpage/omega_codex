@@ -1,4 +1,4 @@
-import analysis.signed_disk.LocalCancellation4
+import Analysis.SignedDisk.LocalCancellation4
 
 namespace OAI
 

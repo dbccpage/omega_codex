@@ -1,4 +1,4 @@
-import probability.free_ising.gibbs.CovarianceIntrinsicEnergy
+import Probability.FreeIsing.Gibbs.CovarianceIntrinsicEnergy
 
 namespace OAI
 

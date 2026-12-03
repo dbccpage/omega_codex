@@ -1,8 +1,8 @@
-import hierarchy.DescentPublicOperandInputs
-import hierarchy.DescentPhysicalOperandMenu
-import hierarchy.DescentPhysicalResetOriginalSeries
-import hierarchy.DescentPhysicalResetJointScene
-import hierarchy.DescentDatedWholeOperands
+import Hierarchy.DescentPublicOperandInputs
+import Hierarchy.DescentPhysicalOperandMenu
+import Hierarchy.DescentPhysicalResetOriginalSeries
+import Hierarchy.DescentPhysicalResetJointScene
+import Hierarchy.DescentDatedWholeOperands
 
 namespace OAI
 /-! # Actual dated banks supplying the public reset operand menu -/

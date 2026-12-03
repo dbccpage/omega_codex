@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSelectedCursorLeaf
-import computability.vpvnp.PairVirtualCursorLeafBounds
-import computability.vpvnp.PairVirtualCursorLeafTransfer
-import computability.vpvnp.PairVertexOrdinalRoleCost
+import Computability.VPVNP.PairSelectedCursorLeaf
+import Computability.VPVNP.PairVirtualCursorLeafBounds
+import Computability.VPVNP.PairVirtualCursorLeafTransfer
+import Computability.VPVNP.PairVertexOrdinalRoleCost
 
 /-! # Cursor leaf checks in the numbered lanes of the live processor -/
 

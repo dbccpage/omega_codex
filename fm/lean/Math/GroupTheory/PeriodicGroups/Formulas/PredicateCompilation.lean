@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.formulas.LocalPredicates
+import GroupTheory.PeriodicGroups.Formulas.LocalPredicates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.ListHitMaximum
-import computability.vertex_cover.reduction.FiniteMeanUnionBound
+import Computability.VertexCover.Reduction.ListHitMaximum
+import Computability.VertexCover.Reduction.FiniteMeanUnionBound
 
 namespace OAI
 

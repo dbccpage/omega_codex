@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.clusters.ClusterTail
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Clusters.ClusterTail
 
 namespace OAI
 

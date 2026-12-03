@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomScalarWiring
-import computability.border_vnp.PackedBottomNamedReads
+import Computability.BorderVNP.PackedBottomScalarWiring
+import Computability.BorderVNP.PackedBottomNamedReads
 
 /-! # Exact acceptance of an original weighted box and its report supplement
 

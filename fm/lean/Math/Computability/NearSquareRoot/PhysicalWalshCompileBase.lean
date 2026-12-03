@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNodeBase
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.near_square_root.ScheduleGeneratorSyntax
+import Computability.NearSquareRoot.PhysicalWalshNodeBase
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
 
 /-! # One terminal command for all selected-bit templates
 

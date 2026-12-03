@@ -1,4 +1,4 @@
-import probability.matroid_prophet.pivots.OccurrenceSupport
+import Probability.MatroidProphet.Pivots.OccurrenceSupport
 
 namespace OAI
 

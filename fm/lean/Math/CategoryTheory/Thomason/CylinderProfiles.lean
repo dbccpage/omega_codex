@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.StandardComparison
+import CategoryTheory.Thomason.StandardComparison
 
 namespace OAI
 

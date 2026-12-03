@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.MeasureLaplacianProduct
+import Geometry.RCD.Sobolev.MeasureLaplacianProduct
 
 namespace OAI
 

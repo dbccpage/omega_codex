@@ -1,9 +1,9 @@
-import measure_theory.falconer.estimates.ControlledEndpointGain
-import measure_theory.falconer.estimates.EndpointSphericalPreparation
-import measure_theory.falconer.angular.EndpointAngularParameters
-import measure_theory.falconer.slicing.GaussianMomentScale
-import measure_theory.falconer.estimates.EndpointApplicationNumerics
-import measure_theory.falconer.angular.OriginalDirectionChart
+import MeasureTheory.Falconer.Estimates.ControlledEndpointGain
+import MeasureTheory.Falconer.Estimates.EndpointSphericalPreparation
+import MeasureTheory.Falconer.Angular.EndpointAngularParameters
+import MeasureTheory.Falconer.Slicing.GaussianMomentScale
+import MeasureTheory.Falconer.Estimates.EndpointApplicationNumerics
+import MeasureTheory.Falconer.Angular.OriginalDirectionChart
 
 namespace OAI
 

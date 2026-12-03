@@ -1,6 +1,6 @@
-import hierarchy.DescentHaloRankRAM
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentHaloRankRAM
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Convert an actual eight-hop local ticket to the sorted next cable neighbor -/

@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineSingleOrbitProgramLemmas
-import computability.unique_games.pcp.SourceRuntimeSpace
+import Computability.UniqueGames.Machines.MachineSingleOrbitProgramLemmas
+import Computability.UniqueGames.PCP.SourceRuntimeSpace
 
 namespace OAI
 

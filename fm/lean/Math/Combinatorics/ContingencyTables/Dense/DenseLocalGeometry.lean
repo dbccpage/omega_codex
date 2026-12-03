@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseInteriorVolume
-import combinatorics.contingency_tables.dense.DenseChain
+import Combinatorics.ContingencyTables.Dense.DenseInteriorVolume
+import Combinatorics.ContingencyTables.Dense.DenseChain
 
 namespace OAI
 

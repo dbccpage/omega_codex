@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundBelowIndexedCarriers
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitGroupLaws
+import SetTheory.PartitionPrinciple.Definability.GroundBelowIndexedCarriers
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitGroupLaws
 
 namespace OAI
 

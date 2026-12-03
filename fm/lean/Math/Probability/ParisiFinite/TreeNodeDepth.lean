@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.SumFinLtNat
+import Probability.ParisiFinite.SumFinLtNat
 
 namespace OAI
 

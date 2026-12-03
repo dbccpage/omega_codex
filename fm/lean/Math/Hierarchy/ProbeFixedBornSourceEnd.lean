@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarStripHistFields
-import hierarchy.ProtocolRAMColumnReaderBounds
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.ProtocolRAMCalendarStripHistFields
+import Hierarchy.ProtocolRAMColumnReaderBounds
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # Addresses actually read by a newly purchased historical link and its source key -/

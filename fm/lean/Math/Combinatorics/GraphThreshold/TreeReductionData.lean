@@ -1,5 +1,5 @@
-import combinatorics.graph_threshold.ProbabilityTree
-import combinatorics.graph_threshold.ResamplingEvents
+import Combinatorics.GraphThreshold.ProbabilityTree
+import Combinatorics.GraphThreshold.ResamplingEvents
 
 namespace OAI
 

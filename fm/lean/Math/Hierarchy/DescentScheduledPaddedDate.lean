@@ -1,8 +1,8 @@
-import hierarchy.DescentFullPriorPad
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentScheduledEnteredProgram
-import hierarchy.DescentResetHostPadRegisters
-import hierarchy.DescentPriorArchiveDate
+import Hierarchy.DescentFullPriorPad
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentScheduledEnteredProgram
+import Hierarchy.DescentResetHostPadRegisters
+import Hierarchy.DescentPriorArchiveDate
 
 namespace OAI
 /-! The complete physical date pays for reindexing every preceding register page. -/

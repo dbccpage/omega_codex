@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Projectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Projectors
 
 /-! # Commuting Projectors -/
 

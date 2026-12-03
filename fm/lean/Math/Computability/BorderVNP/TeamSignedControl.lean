@@ -1,5 +1,5 @@
-import computability.border_vnp.SignedPaths
-import computability.vpvnp.RAMTapeRun
+import Computability.BorderVNP.SignedPaths
+import Computability.VPVNP.RAMTapeRun
 
 /-! # Physical tape controls with signed halts
 

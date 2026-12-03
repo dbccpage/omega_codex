@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.MajorArcApproximationBridge
+import NumberTheory.EgyptianFractions.MajorArcApproximationBridge
 
 namespace OAI
 noncomputable section

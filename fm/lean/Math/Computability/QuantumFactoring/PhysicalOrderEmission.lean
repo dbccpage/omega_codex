@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.OrderSamplerEmission
+import Computability.QuantumFactoring.OrderSamplerEmission
 
 namespace OAI
 

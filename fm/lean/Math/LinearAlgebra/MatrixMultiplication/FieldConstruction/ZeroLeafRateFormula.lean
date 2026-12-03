@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_parameters.LeafRates
+import LinearAlgebra.MatrixMultiplication.FieldParameters.LeafRates
 
 namespace OAI
 

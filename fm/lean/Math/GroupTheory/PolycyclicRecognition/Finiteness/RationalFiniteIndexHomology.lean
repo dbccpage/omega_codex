@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SubgroupShapiroReturn
-import group_theory.polycyclic_recognition.algebra.RationalModuleFunctor
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupShapiroReturn
+import GroupTheory.PolycyclicRecognition.Algebra.RationalModuleFunctor
 
 namespace OAI
 

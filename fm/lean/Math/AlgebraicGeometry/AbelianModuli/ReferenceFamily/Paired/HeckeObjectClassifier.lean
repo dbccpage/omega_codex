@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.HeckeKernelClassification
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELSourceTransport
-import algebraic_geometry.abelian_moduli.reference_family.pel.SourceParameterRelabel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.HeckeKernelClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELSourceTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.SourceParameterRelabel
 
 /-! # Hecke Object Classifier -/
 

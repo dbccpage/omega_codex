@@ -1,4 +1,4 @@
-import analysis.allen_cahn.JetProducts
+import Analysis.AllenCahn.JetProducts
 
 namespace OAI
 

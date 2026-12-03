@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.BaseChartFlux
-import geometry.nodal_sets.charts.CenteredSphereMetricLemmas
+import Geometry.NodalSets.Charts.BaseChartFlux
+import Geometry.NodalSets.Charts.CenteredSphereMetricLemmas
 
 namespace OAI
 

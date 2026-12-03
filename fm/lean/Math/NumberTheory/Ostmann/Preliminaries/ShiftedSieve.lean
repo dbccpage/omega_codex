@@ -1,7 +1,7 @@
-import number_theory.ostmann.preliminaries.CountSquare
-import number_theory.ostmann.preliminaries.SiftedBound
-import number_theory.ostmann.preliminaries.SiftedInterpolation
-import number_theory.ostmann.preliminaries.SiftedScales
+import NumberTheory.Ostmann.Preliminaries.CountSquare
+import NumberTheory.Ostmann.Preliminaries.SiftedBound
+import NumberTheory.Ostmann.Preliminaries.SiftedInterpolation
+import NumberTheory.Ostmann.Preliminaries.SiftedScales
 
 namespace OAI
 

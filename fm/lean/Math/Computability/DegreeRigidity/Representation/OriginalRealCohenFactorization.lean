@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenManyAbsorption
-import computability.degree_rigidity.cohen_forcing.CohenUnusedTransport
-import computability.degree_rigidity.representation.OriginalRealFullIteration
+import Computability.DegreeRigidity.CohenForcing.CohenManyAbsorption
+import Computability.DegreeRigidity.CohenForcing.CohenUnusedTransport
+import Computability.DegreeRigidity.Representation.OriginalRealFullIteration
 
 namespace OAI
 

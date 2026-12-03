@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanFiniteMeasureCompactness
+import Geometry.RCD.Metric.EuclideanFiniteMeasureCompactness
 
 namespace OAI
 

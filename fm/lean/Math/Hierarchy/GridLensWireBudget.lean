@@ -1,5 +1,5 @@
-import hierarchy.GridLensPaths
-import hierarchy.GridLensSegments
+import Hierarchy.GridLensPaths
+import Hierarchy.GridLensSegments
 
 namespace OAI
 /-! # The geometry budget of the actual equality tests and mounted catalysts

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderSchedule
-import computability.vpvnp.CursorBounds
-import computability.vpvnp.RAMSiteBounds
+import Computability.VPVNP.LiveHeaderSchedule
+import Computability.VPVNP.CursorBounds
+import Computability.VPVNP.RAMSiteBounds
 
 /-!
 # Choosing the site exponent after the header sizes

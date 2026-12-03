@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStripPortReads
-import hierarchy.ProtocolRAMStripHorizontal
-import hierarchy.ProbeCoreWalks
+import Hierarchy.ProtocolRAMStripPortReads
+import Hierarchy.ProtocolRAMStripHorizontal
+import Hierarchy.ProbeCoreWalks
 
 namespace OAI
 /-! # Native edge ordinals for payload, quote and catalyst settlement walks -/

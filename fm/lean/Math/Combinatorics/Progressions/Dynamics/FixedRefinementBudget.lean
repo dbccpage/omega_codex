@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RefinementEnlargement
+import Combinatorics.Progressions.Estimates.RefinementEnlargement
 
 namespace OAI
 

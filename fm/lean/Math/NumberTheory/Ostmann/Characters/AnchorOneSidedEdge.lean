@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AnchorPairCode
-import number_theory.ostmann.zero_density.DirichletGraphFactor
+import NumberTheory.Ostmann.Characters.AnchorPairCode
+import NumberTheory.Ostmann.ZeroDensity.DirichletGraphFactor
 
 namespace OAI
 

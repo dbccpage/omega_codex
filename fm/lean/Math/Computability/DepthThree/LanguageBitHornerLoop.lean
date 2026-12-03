@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageBitLoopInvariants
+import Computability.DepthThree.LanguageBitLoopInvariants
 
 namespace OAI
 

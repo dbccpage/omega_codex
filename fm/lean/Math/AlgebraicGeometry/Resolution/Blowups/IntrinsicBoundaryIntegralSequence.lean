@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_boundary.SequenceCompatibility
-import algebraic_geometry.resolution.blowups.integral.IntrinsicCenterSequence
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.SequenceCompatibility
+import AlgebraicGeometry.Resolution.Blowups.Integral.IntrinsicCenterSequence
 
 /-! # Intrinsic Boundary Integral Sequence -/
 

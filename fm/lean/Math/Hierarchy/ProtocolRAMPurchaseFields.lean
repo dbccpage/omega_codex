@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseTape
+import Hierarchy.ProtocolRAMPurchaseTape
 
 namespace OAI
 /-! # Read bounds for the fixed sampler path expressions -/

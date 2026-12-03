@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarEconomicBootFrame
+import Hierarchy.ProtocolRAMCalendarEconomicBootFrame
 
 namespace OAI
 /-! # The economic public ROM preserves each higher terminal or private source word -/

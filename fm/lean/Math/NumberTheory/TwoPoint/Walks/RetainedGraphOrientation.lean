@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeComplexMatrix
-import number_theory.two_point.walks.FiveColorBilinear
+import NumberTheory.TwoPoint.Bounds.PrimeComplexMatrix
+import NumberTheory.TwoPoint.Walks.FiveColorBilinear
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.TopologicalIntervalCylinder
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.RealizedSimplexWeakEquivalences
-import category_theory.thomason.simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Gray.TopologicalIntervalCylinder
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.RealizedSimplexWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
 import Mathlib.Topology.Category.TopCat.Monoidal
 
 namespace OAI

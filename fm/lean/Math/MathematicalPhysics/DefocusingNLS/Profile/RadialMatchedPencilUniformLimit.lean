@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCompactJointLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralJointUniformLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderAnalytic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCompactJointLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralJointUniformLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderAnalytic
 
 namespace OAI
 

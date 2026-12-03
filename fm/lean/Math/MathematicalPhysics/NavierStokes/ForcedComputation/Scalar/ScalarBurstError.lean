@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.VelocityDetectorScales
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.VelocityDetectorScales
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.GlobalKernelLinearization
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalKernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
 
 /-! # Action Laws -/
 

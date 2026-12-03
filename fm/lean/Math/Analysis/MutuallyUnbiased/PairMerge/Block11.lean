@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.certificate.IntegerMerge
-import analysis.mutually_unbiased.pair_data.Data
-import analysis.mutually_unbiased.pair_merge.Block10
+import Analysis.MutuallyUnbiased.Certificate.IntegerMerge
+import Analysis.MutuallyUnbiased.PairData.Data
+import Analysis.MutuallyUnbiased.PairMerge.Block10
 
 namespace OAI
 

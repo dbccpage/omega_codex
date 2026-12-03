@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SeedIndependentPairEvaluation
+import Probability.InvariantIsing.Fields.SeedIndependentPairEvaluation
 
 namespace OAI
 

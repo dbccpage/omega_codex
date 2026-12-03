@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.Dimension
-import three_flat.ProfileTail
-import three_flat.StudentTail
+import LinearAlgebra.SpectralBooks.Dimension
+import ThreeFlat.ProfileTail
+import ThreeFlat.StudentTail
 
 namespace OAI
 /-! # The dimension-three Student test in load coordinates -/

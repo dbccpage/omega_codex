@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedTerminalSignedGridEmitterCost
-import computability.border_vnp.DiagonalSignedPublishedSections
-import computability.border_vnp.FiniteEvaluatorCubeOpenRoom
-import computability.border_vnp.CubeRouteDataLayouts
-import computability.border_vnp.RoutingISASignedPhysicalRoomDirectories
+import Computability.BorderVNP.PackedTerminalSignedGridEmitterCost
+import Computability.BorderVNP.DiagonalSignedPublishedSections
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenRoom
+import Computability.BorderVNP.CubeRouteDataLayouts
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomDirectories
 
 /-! # The two original-bundle banks following the selected signed cell packet -/
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.FiniteUniformConditioning
-import combinatorics.balanced_ryser.probability.UniformRestriction
+import Combinatorics.BalancedRyser.Probability.FiniteUniformConditioning
+import Combinatorics.BalancedRyser.Probability.UniformRestriction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.measure.CurvatureTail
-import geometry.weak_hessian.transport.LocalizedActionBound
+import Geometry.WeakHessian.Measure.CurvatureTail
+import Geometry.WeakHessian.Transport.LocalizedActionBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.green.LocalExtension
+import Analysis.PDE.Green.LocalExtension
 
 /-! Actual compact smooth tests transported through a local boundary
 chart. A cutoff prevents the global formula for the inverse chart from

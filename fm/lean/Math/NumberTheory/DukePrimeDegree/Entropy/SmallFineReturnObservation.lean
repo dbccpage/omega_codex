@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.SmallFineReturnRefinement
-import number_theory.duke_prime_degree.entropy.EncodedObservationEntropy
-import number_theory.duke_prime_degree.dynamics.ErgodicReturnLevels
+import NumberTheory.DukePrimeDegree.Dynamics.SmallFineReturnRefinement
+import NumberTheory.DukePrimeDegree.Entropy.EncodedObservationEntropy
+import NumberTheory.DukePrimeDegree.Dynamics.ErgodicReturnLevels
 
 namespace OAI
 

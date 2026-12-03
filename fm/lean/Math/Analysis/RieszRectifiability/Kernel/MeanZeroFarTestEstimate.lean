@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SubtractedFarTestEstimate
+import Analysis.RieszRectifiability.Kernel.SubtractedFarTestEstimate
 
 namespace OAI
 

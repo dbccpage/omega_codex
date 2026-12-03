@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeMeanFactors
-import computability.border_vnp.CubeMeanLoads
+import Computability.BorderVNP.CubeMeanFactors
+import Computability.BorderVNP.CubeMeanLoads
 
 /-! # Incident-row arithmetic for the public cube-label scan
 

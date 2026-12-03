@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondTail
-import number_theory.dirichlet_l.moments.FirstTailAggregate
-import number_theory.dirichlet_l.moments.SecondHeightFamily
+import NumberTheory.DirichletL.Moments.SecondTail
+import NumberTheory.DirichletL.Moments.FirstTailAggregate
+import NumberTheory.DirichletL.Moments.SecondHeightFamily
 
 namespace OAI
 

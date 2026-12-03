@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.periodic.Infinity
-import analysis.pde.dirichlet.rough.RegularityGlobal
+import Analysis.Calculus.SmoothExtension.Periodic.Infinity
+import Analysis.PDE.Dirichlet.Rough.RegularityGlobal
 
 noncomputable section
 open Set Filter Module

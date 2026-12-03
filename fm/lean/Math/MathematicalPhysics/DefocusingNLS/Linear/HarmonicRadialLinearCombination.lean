@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HarmonicRadialNonvanishing
+import MathematicalPhysics.DefocusingNLS.Linear.HarmonicRadialNonvanishing
 
 namespace OAI
 

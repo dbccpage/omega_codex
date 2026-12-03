@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.PullbackNaturality
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.PullbackNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackComposition
 
 /-! # Pullback Composition -/
 

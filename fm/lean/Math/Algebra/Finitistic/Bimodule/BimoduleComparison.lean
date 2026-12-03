@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleBar
-import algebra.finitistic.bimodule.BimoduleDerived
+import Algebra.Finitistic.Bimodule.BimoduleBar
+import Algebra.Finitistic.Bimodule.BimoduleDerived
 
 namespace OAI
 open CategoryTheory

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseAlgorithm
-import combinatorics.k_median.sparse.SparseMarginalTools
-import combinatorics.k_median.sparse.SparseMomentAlgebra
-import combinatorics.k_median.sparse.SparseBernoulliFeatures
+import Combinatorics.KMedian.Sparse.SparseAlgorithm
+import Combinatorics.KMedian.Sparse.SparseMarginalTools
+import Combinatorics.KMedian.Sparse.SparseMomentAlgebra
+import Combinatorics.KMedian.Sparse.SparseBernoulliFeatures
 
 namespace OAI
 

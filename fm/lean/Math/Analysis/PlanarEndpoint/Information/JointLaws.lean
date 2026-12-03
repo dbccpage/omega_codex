@@ -1,5 +1,5 @@
-import analysis.planar_endpoint.information.FiniteLaws
-import analysis.planar_endpoint.information.Sampling
+import Analysis.PlanarEndpoint.Information.FiniteLaws
+import Analysis.PlanarEndpoint.Information.Sampling
 
 namespace OAI
 

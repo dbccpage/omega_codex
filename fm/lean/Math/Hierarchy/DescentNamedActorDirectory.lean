@@ -1,7 +1,7 @@
-import hierarchy.DescentRecordedPublicActorDirectory
-import hierarchy.DescentFallbackActorWordRoom
-import hierarchy.DescentNamedActorReady
-import hierarchy.DescentCalendarPrivatePages
+import Hierarchy.DescentRecordedPublicActorDirectory
+import Hierarchy.DescentFallbackActorWordRoom
+import Hierarchy.DescentNamedActorReady
+import Hierarchy.DescentCalendarPrivatePages
 
 namespace OAI
 /-! # The named reset runs its original receiver and actor classifier on the attained stencil -/

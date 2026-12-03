@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarResponseBounds
-import probability.sk_barriers.hierarchy.ConstantWeightStats
-import probability.sk_barriers.hierarchy.ListPrefixVariance
+import Probability.SKBarriers.Scalar.ScalarResponseBounds
+import Probability.SKBarriers.Hierarchy.ConstantWeightStats
+import Probability.SKBarriers.Hierarchy.ListPrefixVariance
 
 namespace OAI
 

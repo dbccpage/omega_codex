@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.InjectiveFrameCechExactness
-import number_theory.padic_hodge.integral_comparison.lifted.IntegerSheafEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveFrameCechExactness
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.IntegerSheafEquivalence
 
 /-! # Injective Abelian Cech Exactness -/
 

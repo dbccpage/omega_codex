@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedRootWork
-import hierarchy.DescentResetReceivedSourcePrice
+import Hierarchy.DescentIssuedRootWork
+import Hierarchy.DescentResetReceivedSourcePrice
 
 namespace OAI
 /-! Raw sender and candidate operand costs on the stage's actual paid rotor sources. -/

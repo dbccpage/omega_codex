@@ -2,7 +2,7 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Algebra.Field.ZMod
-import number_theory.ostmann.tree.BottomPairCoordinates
+import NumberTheory.Ostmann.Tree.BottomPairCoordinates
 
 namespace OAI
 

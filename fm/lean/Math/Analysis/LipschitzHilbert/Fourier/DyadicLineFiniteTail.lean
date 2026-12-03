@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicLineCarleson
-import analysis.lipschitz_hilbert.estimates.CarlesonExponential
+import Analysis.LipschitzHilbert.Fourier.DyadicLineCarleson
+import Analysis.LipschitzHilbert.Estimates.CarlesonExponential
 
 namespace OAI
 

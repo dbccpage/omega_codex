@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTMultiscaleEnergy
+import NumberTheory.TwoPointCorrelations.MRTMultiscaleEnergy
 
 namespace OAI
 

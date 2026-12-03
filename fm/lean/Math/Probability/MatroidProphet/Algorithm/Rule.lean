@@ -1,5 +1,5 @@
-import probability.matroid_prophet.LayerOnline
-import probability.matroid_prophet.density.Birth
+import Probability.MatroidProphet.LayerOnline
+import Probability.MatroidProphet.Density.Birth
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

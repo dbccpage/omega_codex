@@ -1,4 +1,4 @@
-import algebra.drinfeld.Reduction
+import Algebra.Drinfeld.Reduction
 
 namespace OAI
 

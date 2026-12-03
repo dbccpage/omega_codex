@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.DegreeRankLayers
+import Combinatorics.Progressions.Polynomial.DegreeRankLayers
 
 namespace OAI
 

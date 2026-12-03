@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedStep
-import computability.border_vnp.ShortenPhysicalClosed
+import Computability.BorderVNP.DiagonalTaggedStep
+import Computability.BorderVNP.ShortenPhysicalClosed
 
 /-! # Saving tagged tables at adaptive shortening nodes
 

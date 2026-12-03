@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzAnnulusSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzAnnulusSampling
 
 namespace OAI
 

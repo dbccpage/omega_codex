@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.binary.BooleanMachine
+import Combinatorics.KMedian.Binary.BooleanMachine
 
 namespace OAI
 

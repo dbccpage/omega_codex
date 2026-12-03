@@ -1,12 +1,12 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicTorsionRigidity
-import arithmetic_geometry.descent.cm_variety.FamilyLevelPeriods
-import arithmetic_geometry.descent.cm_variety.PresentedTorsionPeriods
-import arithmetic_geometry.descent.cm_variety.PresentedLevel
-import arithmetic_geometry.descent.cm_variety.IntrinsicPeriods
-import arithmetic_geometry.descent.cm_variety.ContinuousPresentedPeriods
-import arithmetic_geometry.descent.cm_variety.PresentedDerivativeCoordinates
-import arithmetic_geometry.descent.cm_variety.IntrinsicFamilyEndomorphismDerivative
-import arithmetic_geometry.descent.cm_variety.IntrinsicFamilyRigidity
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicTorsionRigidity
+import ArithmeticGeometry.Descent.CMVariety.FamilyLevelPeriods
+import ArithmeticGeometry.Descent.CMVariety.PresentedTorsionPeriods
+import ArithmeticGeometry.Descent.CMVariety.PresentedLevel
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicPeriods
+import ArithmeticGeometry.Descent.CMVariety.ContinuousPresentedPeriods
+import ArithmeticGeometry.Descent.CMVariety.PresentedDerivativeCoordinates
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFamilyEndomorphismDerivative
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFamilyRigidity
 
 /-! # Intrinsic Scheme Level Rigidity -/
 

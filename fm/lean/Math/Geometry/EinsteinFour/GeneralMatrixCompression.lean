@@ -1,6 +1,6 @@
-import geometry.einstein_four.GradientCoordinateModel
-import geometry.einstein_four.GradientPairing
-import geometry.einstein_four.MatrixSlotOperator
+import Geometry.EinsteinFour.GradientCoordinateModel
+import Geometry.EinsteinFour.GradientPairing
+import Geometry.EinsteinFour.MatrixSlotOperator
 
 namespace OAI
 

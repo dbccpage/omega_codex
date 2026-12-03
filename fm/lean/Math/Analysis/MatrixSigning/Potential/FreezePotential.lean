@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.ShiftFeasibleMap
-import analysis.matrix_signing.optimization.NearestEndpoint
-import analysis.matrix_signing.matrices.OperatorNormSquare
+import Analysis.MatrixSigning.Potential.ShiftFeasibleMap
+import Analysis.MatrixSigning.Optimization.NearestEndpoint
+import Analysis.MatrixSigning.Matrices.OperatorNormSquare
 
 namespace OAI
 

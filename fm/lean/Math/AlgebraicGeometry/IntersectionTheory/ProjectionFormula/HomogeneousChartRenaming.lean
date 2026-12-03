@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.Dehomogenization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.Dehomogenization
 
 /-! # Homogeneous Chart Renaming -/
 

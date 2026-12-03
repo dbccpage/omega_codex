@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertCompression
-import analysis.kadison_kastler.PureStateExtension
+import Analysis.KadisonKastler.HilbertCompression
+import Analysis.KadisonKastler.PureStateExtension
 
 namespace OAI
 

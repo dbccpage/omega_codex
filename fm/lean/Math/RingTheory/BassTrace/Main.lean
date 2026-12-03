@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.ModuleK0
+import RingTheory.BassTrace.ModuleK0
 
 namespace OAI
 

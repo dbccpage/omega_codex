@@ -1,6 +1,6 @@
-import computability.vpvnp.MacaulayReaderWidth
-import computability.vpvnp.LabelEvaluatorIndexedPins
-import computability.vpvnp.EvaluatorAdviceBounds
+import Computability.VPVNP.MacaulayReaderWidth
+import Computability.VPVNP.LabelEvaluatorIndexedPins
+import Computability.VPVNP.EvaluatorAdviceBounds
 
 /-! # Prime-independent word widths for the actual finite-slice equations -/
 

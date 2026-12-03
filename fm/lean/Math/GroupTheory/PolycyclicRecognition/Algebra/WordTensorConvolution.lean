@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalWordCoproduct
-import group_theory.polycyclic_recognition.algebra.RationalWordOperators
+import GroupTheory.PolycyclicRecognition.Algebra.RationalWordCoproduct
+import GroupTheory.PolycyclicRecognition.Algebra.RationalWordOperators
 import Mathlib.Algebra.Algebra.Bilinear
 import Mathlib.Tactic.NoncommRing
 

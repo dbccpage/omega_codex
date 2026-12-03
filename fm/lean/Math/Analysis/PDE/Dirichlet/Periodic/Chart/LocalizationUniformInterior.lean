@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationUniformInteriorJets
-import analysis.pde.schauder.calculus.boundary.ScaledEquiv
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationUniformInteriorJets
+import Analysis.PDE.Schauder.Calculus.Boundary.ScaledEquiv
 
 open Set Metric
 open scoped Topology

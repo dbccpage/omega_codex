@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RationalPowerCircuit
-import computability.quantum_factoring.PolyBounds
+import Computability.QuantumFactoring.RationalPowerCircuit
+import Computability.QuantumFactoring.PolyBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionSurvival
-import combinatorics.low_space_subset_sum.streams.WeightEncoding
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionSurvival
+import Combinatorics.LowSpaceSubsetSum.Streams.WeightEncoding
 import Mathlib.Data.List.Sublists
 import Mathlib.Data.List.ProdSigma
 

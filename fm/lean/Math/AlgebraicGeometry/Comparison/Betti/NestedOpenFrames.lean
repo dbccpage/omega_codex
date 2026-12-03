@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.UnitFrame
-import algebraic_geometry.sheaf_cohomology.projective.Dual
+import AlgebraicGeometry.Comparison.Betti.Open.UnitFrame
+import AlgebraicGeometry.SheafCohomology.Projective.Dual
 
 /-! # Nested Open Frames -/
 

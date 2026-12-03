@@ -1,4 +1,4 @@
-import analysis.naimark.Stages
+import Analysis.Naimark.Stages
 
 namespace OAI
 

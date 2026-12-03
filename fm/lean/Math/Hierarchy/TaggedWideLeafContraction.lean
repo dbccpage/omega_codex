@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideLeafBanks
-import hierarchy.TaggedWideLeafFactors
-import hierarchy.TaggedWideOutputPlane
-import hierarchy.TaggedWideReportedFiniteSums
+import Hierarchy.TaggedWideLeafBanks
+import Hierarchy.TaggedWideLeafFactors
+import Hierarchy.TaggedWideOutputPlane
+import Hierarchy.TaggedWideReportedFiniteSums
 
 namespace OAI
 /-! # One workspace contraction for all positive, private and site wires -/

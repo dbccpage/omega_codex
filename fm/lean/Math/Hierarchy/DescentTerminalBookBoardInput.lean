@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBookBoard
-import hierarchy.DescentTerminalBookNative
-import hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalBookBoard
+import Hierarchy.DescentTerminalBookNative
+import Hierarchy.DescentTerminalMaskAllocation
 
 namespace OAI
 /-! # The exact pre-Book RAM sources, with host comparator and packed group digits -/

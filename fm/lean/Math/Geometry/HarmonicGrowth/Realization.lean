@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.Cycling
-import geometry.harmonic_growth.Intrinsic
+import Geometry.HarmonicGrowth.Cycling
+import Geometry.HarmonicGrowth.Intrinsic
 
 namespace OAI
 

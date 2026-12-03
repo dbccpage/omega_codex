@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideReportedWidth
-import hierarchy.ProbeFixedWideRetainedPrefix
+import Hierarchy.ProbeFixedWideReportedWidth
+import Hierarchy.ProbeFixedWideRetainedPrefix
 
 namespace OAI
 /-! # The live old paid-width bit on each true original terminal row -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PositiveCountableWeights
+import Analysis.CircleDomains.Modulus.PositiveCountableWeights
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import Mathlib.Topology.Sequences
 

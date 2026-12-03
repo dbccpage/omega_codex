@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.SourceField
+import Analysis.VlasovMaxwell.Retarded.SourceField
 
 namespace OAI
 

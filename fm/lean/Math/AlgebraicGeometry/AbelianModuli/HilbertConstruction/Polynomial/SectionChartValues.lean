@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.SectionChartFractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PowerFrameValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.SectionChartFractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PowerFrameValues
 
 /-! # Section Chart Values -/
 

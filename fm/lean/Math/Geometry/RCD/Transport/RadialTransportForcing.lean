@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ProjectedEulerIdentity
-import geometry.rcd.transport.RadialTransport
+import Geometry.RCD.Sobolev.ProjectedEulerIdentity
+import Geometry.RCD.Transport.RadialTransport
 
 namespace OAI
 

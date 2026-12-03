@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTranscript
-import computability.vpvnp.RAMExecution
+import Computability.BorderVNP.TeamTranscript
+import Computability.VPVNP.RAMExecution
 
 /-!
 # Adaptive shared-memory instructions and signed paths

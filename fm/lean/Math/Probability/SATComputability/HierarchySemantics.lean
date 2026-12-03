@@ -1,5 +1,5 @@
-import probability.sat_computability.HierarchyTable
-import probability.sat_computability.FiniteTrialEvaluation
+import Probability.SATComputability.HierarchyTable
+import Probability.SATComputability.FiniteTrialEvaluation
 
 namespace OAI
 

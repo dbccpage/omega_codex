@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.NetworkFromFlow
-import combinatorics.polynomial_vacuum.bridge.FiniteOpenPath
+import Combinatorics.PolynomialVacuum.Cylinder.NetworkFromFlow
+import Combinatorics.PolynomialVacuum.Bridge.FiniteOpenPath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConjugateRightAlgebra
-import analysis.kadison_kastler.PublishedIncreasingMatrixInjectivity
+import Analysis.KadisonKastler.ConjugateRightAlgebra
+import Analysis.KadisonKastler.PublishedIncreasingMatrixInjectivity
 
 namespace OAI
 

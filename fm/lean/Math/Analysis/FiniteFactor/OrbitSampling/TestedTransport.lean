@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.SecondMarginal
+import Analysis.FiniteFactor.OrbitSampling.SecondMarginal
 
 namespace OAI
 

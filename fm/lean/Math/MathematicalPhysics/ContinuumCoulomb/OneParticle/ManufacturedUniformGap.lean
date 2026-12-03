@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedGapScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedGapScale
 
 namespace OAI
 

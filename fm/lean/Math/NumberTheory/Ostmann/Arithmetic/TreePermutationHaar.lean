@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PermutationHaar
-import number_theory.ostmann.tree.Diagram
+import NumberTheory.Ostmann.Arithmetic.PermutationHaar
+import NumberTheory.Ostmann.Tree.Diagram
 
 namespace OAI
 

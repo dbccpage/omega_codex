@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.FullCircleDecomposition
-import measure_theory.falconer.angular.CircleDirectCoefficients
+import MeasureTheory.Falconer.Angular.FullCircleDecomposition
+import MeasureTheory.Falconer.Angular.CircleDirectCoefficients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FiniteQuadraticCyclic
+import RepresentationTheory.Weil.Local.FiniteQuadraticCyclic
 import Mathlib.Data.Nat.Factorization.Basic
 
 /-! # Finite Quadratic Dyadic -/

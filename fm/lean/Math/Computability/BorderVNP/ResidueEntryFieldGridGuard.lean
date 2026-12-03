@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryVerifierCore
+import Computability.BorderVNP.ResidueEntryVerifierCore
 
 /-! # Binary guesses on the multiplicative grid
 

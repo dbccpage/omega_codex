@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialTypeIHeight
-import number_theory.cubic_moment.estimates.RadialTypeIIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialTypeIHeight
+import NumberTheory.CubicMoment.Estimates.RadialTypeIIntegral
 
 namespace OAI
 

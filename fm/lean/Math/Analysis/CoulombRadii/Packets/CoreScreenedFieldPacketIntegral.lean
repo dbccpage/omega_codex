@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CoreScreenedField
-import analysis.coulomb_radii.localization.DensityCut
+import Analysis.CoulombRadii.Screening.CoreScreenedField
+import Analysis.CoulombRadii.Localization.DensityCut
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPositiveReportChoices
+import Computability.BorderVNP.DiagonalPositiveReportChoices
 import Mathlib.Data.List.Forall2
 
 /-! # Recovering the accepted report choices from unscreened physical cell weights -/

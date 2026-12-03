@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.StabilizerRestriction
+import NumberTheory.ArithmeticGroups.Lattices.StabilizerRestriction
 
 /-! # Lie Invariant Subspaces -/
 

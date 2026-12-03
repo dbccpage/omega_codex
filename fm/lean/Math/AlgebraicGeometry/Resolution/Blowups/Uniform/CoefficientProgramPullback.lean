@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.uniform.CoefficientCarrierProgram
-import algebraic_geometry.resolution.blowups.uniform.ControlProgramSystem
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CarrierBaseChange
-import algebraic_geometry.resolution.blowups.etale.SchemeDimension
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
-import algebraic_geometry.resolution.blowups.CarrierPullbackStep
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CoefficientCarrierProgram
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ControlProgramSystem
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CarrierBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.SchemeDimension
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.CarrierPullbackStep
 
 /-! # Coefficient Program Pullback -/
 

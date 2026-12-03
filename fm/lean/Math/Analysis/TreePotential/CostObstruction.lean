@@ -1,4 +1,4 @@
-import analysis.tree_potential.QuadraticCost
+import Analysis.TreePotential.QuadraticCost
 
 namespace OAI
 

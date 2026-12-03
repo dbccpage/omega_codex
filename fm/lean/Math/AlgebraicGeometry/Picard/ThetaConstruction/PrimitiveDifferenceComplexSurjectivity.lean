@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.SameChernDifferenceValues
-import algebraic_geometry.picard.theta_construction.IntegralDualPointSeparation
+import AlgebraicGeometry.Picard.ThetaConstruction.SameChernDifferenceValues
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualPointSeparation
 
 /-! # Primitive Difference Complex Surjectivity -/
 

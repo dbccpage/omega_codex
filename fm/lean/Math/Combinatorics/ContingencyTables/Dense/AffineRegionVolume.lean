@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.AffineRegion
+import Combinatorics.ContingencyTables.Dense.AffineRegion
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

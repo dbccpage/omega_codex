@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.IsoImage
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-! # Module Presentations -/

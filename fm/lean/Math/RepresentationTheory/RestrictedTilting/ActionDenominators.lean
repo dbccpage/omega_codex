@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.restricted_tilting.LatticeGluing
-import representation_theory.restricted_tilting.PolynomialActions
+import RepresentationTheory.RestrictedTilting.LatticeGluing
+import RepresentationTheory.RestrictedTilting.PolynomialActions
 
 namespace OAI
 

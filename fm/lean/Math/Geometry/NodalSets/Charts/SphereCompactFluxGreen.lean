@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartScalarExtension
-import geometry.nodal_sets.charts.SphereSmoothGreenLocal
-import geometry.nodal_sets.elliptic.CompactFluxGreen
+import Geometry.NodalSets.Charts.SphereChartScalarExtension
+import Geometry.NodalSets.Charts.SphereSmoothGreenLocal
+import Geometry.NodalSets.Elliptic.CompactFluxGreen
 
 namespace OAI
 

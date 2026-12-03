@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondFluxPrimitive
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialLocalDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondFluxPrimitive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialLocalDerivative
 
 namespace OAI
 

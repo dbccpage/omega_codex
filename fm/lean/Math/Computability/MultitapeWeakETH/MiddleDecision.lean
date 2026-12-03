@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SparseDecision
-import computability.multitape_weak_eth.SparseNode
+import Computability.MultitapeWeakETH.SparseDecision
+import Computability.MultitapeWeakETH.SparseNode
 
 /-! # The deterministic variable-count consequence of characteristic-zero Port
 

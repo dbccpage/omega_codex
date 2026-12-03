@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
 
 namespace OAI
 

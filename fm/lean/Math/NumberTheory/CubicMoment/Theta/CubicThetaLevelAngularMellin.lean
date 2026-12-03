@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaLevelAngularReciprocity
-import number_theory.cubic_moment.theta.CubicThetaLevelInverse
-import number_theory.cubic_moment.estimates.ThetaMellinSplitAngular
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelAngularReciprocity
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelInverse
+import NumberTheory.CubicMoment.Estimates.ThetaMellinSplitAngular
 
 namespace OAI
 

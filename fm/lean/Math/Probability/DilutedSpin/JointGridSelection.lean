@@ -1,4 +1,4 @@
-import probability.diluted_spin.JointPhysicalSelection
+import Probability.DilutedSpin.JointPhysicalSelection
 
 namespace OAI
 

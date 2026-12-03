@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMRepairPR
-import computability.near_square_root.InterchangeROMRepairApply
-import computability.near_square_root.InterchangeROMRepairReindex
-import computability.near_square_root.ScheduleGeneratorCharacteristic
+import Computability.NearSquareRoot.InterchangeROMRepairPR
+import Computability.NearSquareRoot.InterchangeROMRepairApply
+import Computability.NearSquareRoot.InterchangeROMRepairReindex
+import Computability.NearSquareRoot.ScheduleGeneratorCharacteristic
 
 /-! # Effective selection of all ground coefficients in a binary interchange -/
 

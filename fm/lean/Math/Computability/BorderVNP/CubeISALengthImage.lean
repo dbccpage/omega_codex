@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALengthScan
-import computability.border_vnp.CubePhysicalDeclarationWords
+import Computability.BorderVNP.CubeISALengthScan
+import Computability.BorderVNP.CubePhysicalDeclarationWords
 import Mathlib.Data.Sym.Sym2.Order
 import Mathlib.Logic.Equiv.Fin.Basic
 

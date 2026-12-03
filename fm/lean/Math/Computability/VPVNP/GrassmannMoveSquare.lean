@@ -1,5 +1,5 @@
-import computability.vpvnp.CompletionReplacement
-import computability.vpvnp.GrassmannFrameDimensions
+import Computability.VPVNP.CompletionReplacement
+import Computability.VPVNP.GrassmannFrameDimensions
 
 /-!
 # The quadrilateral of a completion-column move

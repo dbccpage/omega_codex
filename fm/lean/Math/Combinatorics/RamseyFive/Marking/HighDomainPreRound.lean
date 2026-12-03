@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.HighFourPreRound
-import combinatorics.ramsey_five.marking.HighDomainEndpoints
+import Combinatorics.RamseyFive.Marking.HighFourPreRound
+import Combinatorics.RamseyFive.Marking.HighDomainEndpoints
 
 namespace OAI
 

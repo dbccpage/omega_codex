@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOriginalSampleExpansion
-import number_theory.ostmann.arithmetic.MovingPrimeArithmeticTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalSampleExpansion
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeArithmeticTransfer
 
 namespace OAI
 

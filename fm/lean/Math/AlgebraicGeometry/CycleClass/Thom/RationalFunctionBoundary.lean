@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.PrincipalBoundary
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.divisor_class.chern.AnalyticTransitions
-import algebraic_geometry.complex_points.analytic.OpenImmersion
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.CycleClass.Thom.PrincipalBoundary
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticTransitions
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Rational Function Boundary -/
 

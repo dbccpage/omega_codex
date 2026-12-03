@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.CechCocycle
-import algebraic_geometry.picard.poincare_bundle.cech.UnitCoaction
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.CechCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.UnitCoaction
 
 /-! # Cech Coaction -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.affine.ChartCotangentRealization
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartCotangentRealization
 
 /-! # Tangent Derivation -/
 

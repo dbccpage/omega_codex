@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.IntegrationDerivedNormalization
-import algebraic_geometry.comparison.betti.IntegratedSingularDerivedClass
-import algebraic_geometry.comparison.betti.CochainClassNormalization
-import algebraic_geometry.betti.ProjectiveComponentClassMeaning
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.Comparison.Betti.IntegrationDerivedNormalization
+import AlgebraicGeometry.Comparison.Betti.IntegratedSingularDerivedClass
+import AlgebraicGeometry.Comparison.Betti.CochainClassNormalization
+import AlgebraicGeometry.Betti.ProjectiveComponentClassMeaning
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Integration Derived Class -/
 

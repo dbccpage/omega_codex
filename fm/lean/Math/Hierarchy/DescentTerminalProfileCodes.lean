@@ -1,4 +1,4 @@
-import hierarchy.DescentSixPartyProfiles
+import Hierarchy.DescentSixPartyProfiles
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

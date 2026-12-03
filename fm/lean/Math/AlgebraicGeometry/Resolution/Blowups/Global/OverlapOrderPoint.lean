@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.global.ComparisonChartPoint
-import algebraic_geometry.resolution.blowups.global.OverlapTangentCongruence
-import algebraic_geometry.resolution.blowups.CommonBlowupOrderNeighborhood
-import algebraic_geometry.resolution.blowups.SpecifiedBlowupChartPoint
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Global.ComparisonChartPoint
+import AlgebraicGeometry.Resolution.Blowups.Global.OverlapTangentCongruence
+import AlgebraicGeometry.Resolution.Blowups.CommonBlowupOrderNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.SpecifiedBlowupChartPoint
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
 
 /-! # Overlap Order Point -/
 

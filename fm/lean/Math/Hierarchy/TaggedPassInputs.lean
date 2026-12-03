@@ -1,6 +1,6 @@
-import hierarchy.TaggedPassHoles
-import hierarchy.TaggedPassExit
-import hierarchy.TaggedBlockRecords
+import Hierarchy.TaggedPassHoles
+import Hierarchy.TaggedPassExit
+import Hierarchy.TaggedBlockRecords
 
 namespace OAI
 /-! # Rectangular input wiring and retained block prefixes of a radix pass -/

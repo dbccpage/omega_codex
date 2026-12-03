@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.PrimeProducts
+import NumberTheory.ShortEgyptian.PrimeProducts
 
 namespace OAI
 

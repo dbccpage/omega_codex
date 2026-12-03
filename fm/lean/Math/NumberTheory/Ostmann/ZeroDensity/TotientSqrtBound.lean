@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Sqrt
-import number_theory.ostmann.arithmetic.SquareRootProbability
-import number_theory.ostmann.preliminaries.DivisorPowerBound
+import NumberTheory.Ostmann.Arithmetic.SquareRootProbability
+import NumberTheory.Ostmann.Preliminaries.DivisorPowerBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.RoughDivergence
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughDivergence
 
 /-! # Energy Support -/
 

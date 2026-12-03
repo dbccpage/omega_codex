@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.Assembly
+import Computability.MinUncut.Estimates.Assembly
 
 namespace OAI
 

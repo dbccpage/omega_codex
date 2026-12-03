@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.GaussLocalPositionCell
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.GaussLocalPositionCell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedTerminalPopulation
-import hierarchy.DescentTerminalPriorArena
-import hierarchy.DescentTerminalCohortRun
+import Hierarchy.DescentNamedTerminalPopulation
+import Hierarchy.DescentTerminalPriorArena
+import Hierarchy.DescentTerminalCohortRun
 
 namespace OAI
 /-! # Actual selected f1/f3 fields at the end of the fixed frozen-cohort allocation -/

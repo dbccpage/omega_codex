@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMouthExtent
-import hierarchy.DescentDatedWOriginPrice
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedMouthExtent
+import Hierarchy.DescentDatedWOriginPrice
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! The true post-vector aperture for the actor-origin registers and the three returned

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.InteriorL2Sup
-import analysis.ancient_flat.geometry.WindowHolderCover
+import Analysis.AncientFlat.Geometry.InteriorL2Sup
+import Analysis.AncientFlat.Geometry.WindowHolderCover
 
 namespace OAI
 noncomputable section

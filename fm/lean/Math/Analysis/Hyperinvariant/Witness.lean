@@ -1,8 +1,8 @@
-import analysis.hyperinvariant.ProjectionBridge
-import analysis.finite_factor.crossed_product.PreparedFactor
-import analysis.finite_factor.crossed_product.InvariantProjection
-import analysis.finite_factor.crossed_product.HilbertSeparable
-import analysis.finite_factor.matrix.Entries
+import Analysis.Hyperinvariant.ProjectionBridge
+import Analysis.FiniteFactor.CrossedProduct.PreparedFactor
+import Analysis.FiniteFactor.CrossedProduct.InvariantProjection
+import Analysis.FiniteFactor.CrossedProduct.HilbertSeparable
+import Analysis.FiniteFactor.Matrix.Entries
 
 namespace OAI
 

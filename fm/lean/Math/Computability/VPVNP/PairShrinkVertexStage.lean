@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkHiddenSegment
-import computability.vpvnp.PairShrinkMapReload
-import computability.vpvnp.CompressorShrinkResidentLayout
-import computability.vpvnp.CompressionTemplates
+import Computability.VPVNP.PairShrinkHiddenSegment
+import Computability.VPVNP.PairShrinkMapReload
+import Computability.VPVNP.CompressorShrinkResidentLayout
+import Computability.VPVNP.CompressionTemplates
 
 /-!
 # Child, absorbed-field, and map code in one shrinking stage

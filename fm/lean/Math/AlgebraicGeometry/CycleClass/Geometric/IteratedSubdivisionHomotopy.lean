@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.EventuallySmall
-import algebraic_geometry.cycle_class.geometric.SmallSubdivisionHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.EventuallySmall
+import AlgebraicGeometry.CycleClass.Geometric.SmallSubdivisionHomotopy
 
 /-! # Iterated Subdivision Homotopy -/
 

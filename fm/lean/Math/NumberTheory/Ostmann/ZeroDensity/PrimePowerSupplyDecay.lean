@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.PrimePowerTransfer
-import number_theory.ostmann.zero_density.ContourPolynomial
+import NumberTheory.Ostmann.Supply.PrimePowerTransfer
+import NumberTheory.Ostmann.ZeroDensity.ContourPolynomial
 
 namespace OAI
 

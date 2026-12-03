@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.finite.TypeRingDimensionBound
-import algebraic_geometry.resolution.blowups.open.CoverDimension
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Finite.TypeRingDimensionBound
+import AlgebraicGeometry.Resolution.Blowups.Open.CoverDimension
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
 
 /-! # Finite Dimension -/
 

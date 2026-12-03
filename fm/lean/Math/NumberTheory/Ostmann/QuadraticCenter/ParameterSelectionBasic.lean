@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
-import number_theory.ostmann.quadratic_center.BiasSelectionAuxiliary
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionAuxiliary
 
 namespace OAI
 

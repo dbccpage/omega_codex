@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshCompileChildAdapter
-import computability.near_square_root.KernelComputableTemplateSearch
-import computability.near_square_root.PhysicalWalshCompileSound
-import computability.near_square_root.PhysicalWalshCompileRegisters
-import computability.near_square_root.PhysicalWalshNodeCall
+import Computability.NearSquareRoot.PhysicalWalshCompileChildAdapter
+import Computability.NearSquareRoot.KernelComputableTemplateSearch
+import Computability.NearSquareRoot.PhysicalWalshCompileSound
+import Computability.NearSquareRoot.PhysicalWalshCompileRegisters
+import Computability.NearSquareRoot.PhysicalWalshNodeCall
 
 /-! # One emitted recursive child call with its parent frame restored -/
 

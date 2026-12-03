@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AffineLowestLayer
-import combinatorics.progressions.polynomial.MixedWeightedPolynomialRename
+import Combinatorics.Progressions.Lattices.AffineLowestLayer
+import Combinatorics.Progressions.Polynomial.MixedWeightedPolynomialRename
 
 namespace OAI
 

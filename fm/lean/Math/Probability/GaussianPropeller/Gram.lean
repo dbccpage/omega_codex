@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Deletion
+import Probability.GaussianPropeller.Deletion
 
 namespace OAI
 

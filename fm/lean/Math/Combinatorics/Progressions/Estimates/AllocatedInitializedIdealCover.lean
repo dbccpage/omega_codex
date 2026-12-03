@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SiteSourcePrimitiveBudget
-import combinatorics.progressions.linear.AllocatedGoodKernelIdealCoverError
+import Combinatorics.Progressions.Dynamics.SiteSourcePrimitiveBudget
+import Combinatorics.Progressions.Linear.AllocatedGoodKernelIdealCoverError
 
 namespace OAI
 

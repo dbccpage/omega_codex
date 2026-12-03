@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ExtCocycleNormalization
-import algebraic_geometry.comparison.betti.ResolutionCocycleNaturality
-import algebraic_geometry.comparison.betti.ResolutionMapExtension
+import AlgebraicGeometry.Comparison.Betti.ExtCocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.ResolutionCocycleNaturality
+import AlgebraicGeometry.Comparison.Betti.ResolutionMapExtension
 
 /-! # Ext Exact Functor Naturality -/
 

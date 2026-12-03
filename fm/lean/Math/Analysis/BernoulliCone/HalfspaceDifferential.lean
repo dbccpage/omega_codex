@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HomogeneousCalculus
+import Analysis.BernoulliCone.HomogeneousCalculus
 
 namespace OAI
 

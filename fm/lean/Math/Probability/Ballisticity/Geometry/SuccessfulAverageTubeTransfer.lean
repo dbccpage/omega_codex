@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.ConvolutionCentersClose
-import probability.ballisticity.coupling.QuenchedConditionedTubeTransfer
-import probability.ballisticity.estimates.SuccessfulAverage
+import Probability.Ballisticity.Estimates.ConvolutionCentersClose
+import Probability.Ballisticity.Coupling.QuenchedConditionedTubeTransfer
+import Probability.Ballisticity.Estimates.SuccessfulAverage
 
 namespace OAI
 

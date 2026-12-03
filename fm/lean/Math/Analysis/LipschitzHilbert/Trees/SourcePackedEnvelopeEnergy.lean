@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SourcePackingIntegral
+import Analysis.LipschitzHilbert.Geometry.SourcePackingIntegral
 
 namespace OAI
 

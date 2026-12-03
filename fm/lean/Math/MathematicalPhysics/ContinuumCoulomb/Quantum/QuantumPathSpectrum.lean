@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathSubdivision
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredResetSample
-import hierarchy.DescentNamedSheetReturnBill
-import hierarchy.DescentResetLookupTraffic
+import Hierarchy.DescentRegisteredResetSample
+import Hierarchy.DescentNamedSheetReturnBill
+import Hierarchy.DescentResetLookupTraffic
 
 namespace OAI
 /-! Six costs of the actual ranked and retained operand phase, expressed at its entry. -/

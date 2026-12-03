@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredCone
-import group_theory.polycyclic_recognition.geometry.CartanFactorHaarInvariance
-import group_theory.polycyclic_recognition.geometry.CartanWeightHaar
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredCone
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHaarInvariance
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeightHaar
 
 namespace OAI
 

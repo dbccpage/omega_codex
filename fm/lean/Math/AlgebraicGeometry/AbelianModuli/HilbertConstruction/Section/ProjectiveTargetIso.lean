@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
 
 /-! # Projective Target Iso -/
 

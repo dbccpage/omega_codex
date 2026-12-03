@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalGlobalQuery
-import combinatorics.edit_approximation.geometry.RankedMemoSimulation
+import Combinatorics.EditApproximation.Refinement.PhysicalGlobalQuery
+import Combinatorics.EditApproximation.Geometry.RankedMemoSimulation
 
 namespace OAI
 

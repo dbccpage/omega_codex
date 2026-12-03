@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterGammaRealBound
-import number_theory.ostmann.zero_density.VonMangoldtPole
+import NumberTheory.Ostmann.ZeroDensity.CharacterGammaRealBound
+import NumberTheory.Ostmann.ZeroDensity.VonMangoldtPole
 
 namespace OAI
 

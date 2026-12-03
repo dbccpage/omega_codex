@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.ComponentHarmonic
+import Analysis.HodgeTheory.Decomposition.ComponentHarmonic
 
 /-! # Harmonic Filtration -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedModelSeries
-import number_theory.cubic_moment.theta.CubicThetaAngularFrequency
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedModelSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularFrequency
 
 namespace OAI
 

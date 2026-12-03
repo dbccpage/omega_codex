@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.GridPlacementWidth
+import LinearAlgebra.SpectralBooks.GridPlacementWidth
 
 /-! # The occupied labels for the private and joint doubled-grid tensors -/
 

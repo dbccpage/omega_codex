@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeProductNormTransfer
-import number_theory.ostmann.construction.PrimeProductParameterBudget
+import NumberTheory.Ostmann.Construction.PrimeProductNormTransfer
+import NumberTheory.Ostmann.Construction.PrimeProductParameterBudget
 
 namespace OAI
 

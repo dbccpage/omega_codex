@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationHistory
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PairSimulationHistory
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Private bit fields in a final-site call

@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.uniform.IncidenceSurfaceProgram
-import algebraic_geometry.resolution.blowups.global.BoundedChoicePullback
-import algebraic_geometry.resolution.blowups.control_prefix.EtaleDataPullback
-import algebraic_geometry.resolution.blowups.control_prefix.EtalePullbackExistence
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonBoundary
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonOpen
-import algebraic_geometry.resolution.blowups.control_prefix.Bounds
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceSurfaceProgram
+import AlgebraicGeometry.Resolution.Blowups.Global.BoundedChoicePullback
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.EtaleDataPullback
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.EtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonBoundary
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonOpen
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Bounds
 
 /-! # Surface Program Etale Pullback -/
 

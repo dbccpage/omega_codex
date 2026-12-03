@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.ModuleQuasiIso
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechQuasiIso
-import number_theory.padic_hodge.integral_comparison.supported.ConcentrationForget
-import number_theory.padic_hodge.integral_comparison.QuasicoherentTruncation
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Supported.ConcentrationForget
+import NumberTheory.PadicHodge.IntegralComparison.QuasicoherentTruncation
 
 /-! # Concentration -/
 

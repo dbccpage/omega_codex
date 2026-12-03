@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CappedLowerTangents
-import analysis.riesz_rectifiability.limits.CappedFlatBallLimits
-import analysis.riesz_rectifiability.limits.UniformNonflatLimits
+import Analysis.RieszRectifiability.Foundations.CappedLowerTangents
+import Analysis.RieszRectifiability.Limits.CappedFlatBallLimits
+import Analysis.RieszRectifiability.Limits.UniformNonflatLimits
 
 namespace OAI
 

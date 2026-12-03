@@ -1,7 +1,7 @@
 import Mathlib.Combinatorics.Hall.Finite
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Fintype.Perm
-import linear_algebra.matrix_exponent.routing.GeometryTerms
+import LinearAlgebra.MatrixExponent.Routing.GeometryTerms
 import Mathlib.GroupTheory.GroupAction.Basic
 import Mathlib.Algebra.Group.Subgroup.Basic
 import Mathlib.Algebra.Group.End

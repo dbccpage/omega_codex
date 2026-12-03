@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidWidthCore
-import hierarchy.ProtocolRAMReportedChargeKeys
-import hierarchy.ProtocolRAMCalendarDepletedSink
+import Hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMReportedChargeKeys
+import Hierarchy.ProtocolRAMCalendarDepletedSink
 
 namespace OAI
 /-! # Native aggregation of all paid installed widths on the physical edge bank -/

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.AxialAtomicSheet
+import MathematicalPhysics.Boltzmann.Collision.AxialAtomicSheet
 
 namespace OAI
 

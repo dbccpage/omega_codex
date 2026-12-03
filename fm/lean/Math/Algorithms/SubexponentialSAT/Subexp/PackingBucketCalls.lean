@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.BucketProgram
-import algorithms.subexponential_sat.subexp.PackingFrameCount
-import algorithms.subexponential_sat.subexp.PackingUnaryMin
-import algorithms.subexponential_sat.subexp.SelectorMapProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.BucketProgram
+import Algorithms.SubexponentialSAT.Subexp.PackingFrameCount
+import Algorithms.SubexponentialSAT.Subexp.PackingUnaryMin
+import Algorithms.SubexponentialSAT.Subexp.SelectorMapProgram
 
 namespace OAI.Algorithms
 

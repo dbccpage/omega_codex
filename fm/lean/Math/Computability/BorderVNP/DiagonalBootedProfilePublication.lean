@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedProfilePublication
-import computability.border_vnp.DiagonalBootedGeometryProfile
+import Computability.BorderVNP.DiagonalSignedProfilePublication
+import Computability.BorderVNP.DiagonalBootedGeometryProfile
 
 /-! # Signed placement and directory outputs of a particular booted physical pin -/
 

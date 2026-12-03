@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISALink
+import Computability.BorderVNP.RoutingISALink
 
 /-!
 # Inverting the signed instruction table

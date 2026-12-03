@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.OrderedProfileIntervals
+import MeasureTheory.Falconer.Recursion.OrderedProfileIntervals
 
 namespace OAI
 

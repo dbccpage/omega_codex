@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ResidueSpatialSiteExpansion
-import combinatorics.progressions.lattices.SmoothSpatialResidueMixture
+import Combinatorics.Progressions.Lattices.ResidueSpatialSiteExpansion
+import Combinatorics.Progressions.Lattices.SmoothSpatialResidueMixture
 
 namespace OAI
 

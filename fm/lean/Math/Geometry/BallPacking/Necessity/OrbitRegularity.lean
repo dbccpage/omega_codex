@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.FrozenResponse
+import Geometry.BallPacking.Necessity.FrozenResponse
 
 namespace OAI
 

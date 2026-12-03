@@ -1,4 +1,4 @@
-import computability.vpvnp.StructuredStacks
+import Computability.VPVNP.StructuredStacks
 
 /-! # Stop bounds through deterministic prefixes of the transcript validator
 

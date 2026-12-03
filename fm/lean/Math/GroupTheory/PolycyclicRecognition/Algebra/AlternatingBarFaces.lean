@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SignedPermutationCancellation
+import GroupTheory.PolycyclicRecognition.Algebra.SignedPermutationCancellation
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Finsupp.Basic
 

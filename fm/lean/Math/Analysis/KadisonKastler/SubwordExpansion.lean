@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeCuts
+import Analysis.KadisonKastler.FreeCuts
 import Mathlib.Data.List.Sublists
 import Mathlib.Algebra.BigOperators.Ring.List
 import Mathlib.Algebra.BigOperators.Intervals

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.EllipticEquations
-import analysis.pde.elliptic.FrameRecovery
-import analysis.pde.elliptic.evans.SystemHolder
+import Analysis.PDE.Dirichlet.EllipticEquations
+import Analysis.PDE.Elliptic.FrameRecovery
+import Analysis.PDE.Elliptic.Evans.SystemHolder
 
 open Set Metric InnerProductSpace
 open scoped Matrix ComplexOrder

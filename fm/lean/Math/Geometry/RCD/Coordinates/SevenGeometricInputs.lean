@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.GeometricInputCoordinates
-import geometry.rcd.harmonic.HarmonicMomentConstruction
+import Geometry.RCD.Coordinates.GeometricInputCoordinates
+import Geometry.RCD.Harmonic.HarmonicMomentConstruction
 
 namespace OAI
 

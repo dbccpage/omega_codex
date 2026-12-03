@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.ZeroDeterminantCount
-import geometry.heilbronn_triangle.AuxiliaryThreeCase
+import Geometry.HeilbronnTriangle.ZeroDeterminantCount
+import Geometry.HeilbronnTriangle.AuxiliaryThreeCase
 
 namespace OAI
 

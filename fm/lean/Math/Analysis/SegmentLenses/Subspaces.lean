@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Embeddings
+import Analysis.SegmentLenses.Embeddings
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseIntegerProgram
-import combinatorics.contingency_tables.dense.DenseExponentArithmetic
+import Combinatorics.ContingencyTables.Dense.DenseIntegerProgram
+import Combinatorics.ContingencyTables.Dense.DenseExponentArithmetic
 
 namespace OAI
 

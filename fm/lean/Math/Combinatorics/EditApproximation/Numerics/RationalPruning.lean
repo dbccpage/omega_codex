@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalBoundsAllSeeds
+import Combinatorics.EditApproximation.Refinement.PhysicalBoundsAllSeeds
 
 namespace OAI
 

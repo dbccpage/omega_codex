@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ResidualErrorAllocation
-import combinatorics.progressions.polynomial.PolynomialPerturbationScaleBudget
+import Combinatorics.Progressions.Estimates.ResidualErrorAllocation
+import Combinatorics.Progressions.Polynomial.PolynomialPerturbationScaleBudget
 
 namespace OAI
 

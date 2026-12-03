@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.OneSidedGraphFactor
+import NumberTheory.Ostmann.Arithmetic.OneSidedGraphFactor
 
 namespace OAI
 

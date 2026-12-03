@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.GradedGeneratorLimit
+import GroupTheory.PolycyclicRecognition.Algebra.GradedGeneratorLimit
 import Mathlib.Topology.UniformSpace.CompactConvergence
 
 namespace OAI

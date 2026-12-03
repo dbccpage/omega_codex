@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeISAPrepare
-import computability.vpvnp.RankQueryStackDispatch
+import Computability.VPVNP.RAMTapeISAPrepare
+import Computability.VPVNP.RankQueryStackDispatch
 
 /-!
 # Fixed bit-stack routines for register decision trees

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalControllerRun
-import computability.vpvnp.PairSimulationTerminalProgram
-import computability.vpvnp.PairSimulationTerminalPhaseBuild
+import Computability.VPVNP.PairTraversalControllerRun
+import Computability.VPVNP.PairSimulationTerminalProgram
+import Computability.VPVNP.PairSimulationTerminalPhaseBuild
 
 /-!
 # Entering the native traversal controller in the terminal machine

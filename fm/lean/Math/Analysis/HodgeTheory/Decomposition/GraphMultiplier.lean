@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.CommutatorBounds
-import analysis.hodge_theory.decomposition.GraphNorm
-import analysis.hodge_theory.decomposition.Multiplier
+import Analysis.HodgeTheory.Decomposition.CommutatorBounds
+import Analysis.HodgeTheory.Decomposition.GraphNorm
+import Analysis.HodgeTheory.Decomposition.Multiplier
 
 /-! # Graph Multiplier -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.moore.Adjugate
+import LinearAlgebra.Moore.Adjugate
 
 /-! Nonvanishing of the normal cofactor when the tangential restriction is
 positive definite, without requiring a prior principal-minor formula. -/

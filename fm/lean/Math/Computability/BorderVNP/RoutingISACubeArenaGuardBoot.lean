@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACubeArenaGuardFrame
-import computability.border_vnp.CubeTeamOwnedPublicPrefix
-import computability.border_vnp.CubeRouteDataLayouts
+import Computability.BorderVNP.RoutingISACubeArenaGuardFrame
+import Computability.BorderVNP.CubeTeamOwnedPublicPrefix
+import Computability.BorderVNP.CubeRouteDataLayouts
 
 /-! # Recovering the real padding frame from the native public group prefix -/
 

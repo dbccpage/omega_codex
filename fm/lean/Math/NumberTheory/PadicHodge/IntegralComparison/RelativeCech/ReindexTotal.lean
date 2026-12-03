@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.ReindexExtension
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexRefinement
-import number_theory.padic_hodge.integral_comparison.relative_cech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.ReindexExtension
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexRefinement
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Refinement
 
 /-! # Reindex Total -/
 

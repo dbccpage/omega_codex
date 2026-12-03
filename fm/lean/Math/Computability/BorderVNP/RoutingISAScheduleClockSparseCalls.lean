@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAScheduleClockTypedInput
-import computability.border_vnp.RoutingISAScheduleClockArguments
-import computability.border_vnp.CellSparseExteriorBatchRun
-import computability.border_vnp.CellSparseExteriorSupplementalCost
+import Computability.BorderVNP.RoutingISAScheduleClockTypedInput
+import Computability.BorderVNP.RoutingISAScheduleClockArguments
+import Computability.BorderVNP.CellSparseExteriorBatchRun
+import Computability.BorderVNP.CellSparseExteriorSupplementalCost
 
 /-! # Native argument and directory charges after sparse exterior encoding
 

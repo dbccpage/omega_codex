@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.CharacteristicZeroFlat
-import number_theory.padic_hodge.integral_comparison.CoefficientConstants
-import algebraic_geometry.sheaf_cohomology.ExtNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.CharacteristicZeroFlat
+import NumberTheory.PadicHodge.IntegralComparison.CoefficientConstants
+import AlgebraicGeometry.SheafCohomology.ExtNaturality
 
 /-! # Characteristic Zero Sheaf -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarMeasuredSender
+import Hierarchy.DescentCalendarMeasuredSender
 
 namespace OAI
 /-! # The single measured sender source for the chronological peer report -/

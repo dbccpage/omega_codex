@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.NormalizedLimitEquivalence
-import analysis.circle_domains.uniformization.OmittedLimits
+import Analysis.CircleDomains.Modulus.NormalizedLimitEquivalence
+import Analysis.CircleDomains.Uniformization.OmittedLimits
 
 namespace OAI
 

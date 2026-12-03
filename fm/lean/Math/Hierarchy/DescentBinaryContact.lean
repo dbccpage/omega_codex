@@ -1,6 +1,6 @@
-import hierarchy.DescentContactTree
-import hierarchy.DescentLocalTables
-import computability.border_vnp.BitVolume
+import Hierarchy.DescentContactTree
+import Hierarchy.DescentLocalTables
+import Computability.BorderVNP.BitVolume
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

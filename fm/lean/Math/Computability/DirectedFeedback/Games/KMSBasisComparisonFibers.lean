@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.MatrixChartDegreeNeighbors
+import Computability.DirectedFeedback.Games.MatrixChartDegreeNeighbors
 
 namespace OAI
 

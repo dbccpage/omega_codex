@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorHopTables
-import hierarchy.DescentExteriorPrintedCalendar
+import Hierarchy.DescentExteriorHopTables
+import Hierarchy.DescentExteriorPrintedCalendar
 
 namespace OAI
 /-! # The ordinary and reset shape tables use public calendar data -/

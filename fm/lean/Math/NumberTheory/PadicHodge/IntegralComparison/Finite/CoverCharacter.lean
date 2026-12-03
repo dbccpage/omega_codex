@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CoverCharacter
-import number_theory.padic_hodge.integral_comparison.finite.CoverFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.CoverCharacter
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CoverFiniteness
 
 /-! # Cover Character -/
 

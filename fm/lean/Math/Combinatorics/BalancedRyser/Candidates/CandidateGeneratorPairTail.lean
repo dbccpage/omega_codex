@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateGeneratorPairMoments
+import Combinatorics.BalancedRyser.Candidates.CandidateGeneratorPairMoments
 
 namespace OAI
 

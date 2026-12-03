@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.section.AffineNeighborhoodInside
+import AlgebraicGeometry.Divisors.LineBundles.Section.AffineNeighborhoodInside
 
 /-! # Morphism Neighborhoods -/
 

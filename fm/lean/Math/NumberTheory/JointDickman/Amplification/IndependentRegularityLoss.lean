@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SingleRegularityLoss
-import number_theory.joint_dickman.arithmetic.SingleSieveMean
+import NumberTheory.JointDickman.Amplification.SingleRegularityLoss
+import NumberTheory.JointDickman.Arithmetic.SingleSieveMean
 
 namespace OAI
 

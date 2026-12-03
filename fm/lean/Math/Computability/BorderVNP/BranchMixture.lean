@@ -1,8 +1,8 @@
-import computability.border_vnp.BranchMixtureSelection
-import computability.border_vnp.BranchIncidenceRelation
-import computability.border_vnp.BranchGraphBadLocus
-import computability.border_vnp.BranchWeightedGraph
-import computability.border_vnp.BranchGridExtension
+import Computability.BorderVNP.BranchMixtureSelection
+import Computability.BorderVNP.BranchIncidenceRelation
+import Computability.BorderVNP.BranchGraphBadLocus
+import Computability.BorderVNP.BranchWeightedGraph
+import Computability.BorderVNP.BranchGridExtension
 
 /-!
 # Finite intersection by a short tuple of weighted slices

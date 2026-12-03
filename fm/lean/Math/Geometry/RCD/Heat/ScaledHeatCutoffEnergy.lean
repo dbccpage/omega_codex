@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CutoffGaugeEnergy
-import geometry.rcd.heat.ScaledHeatWeakEnergy
-import geometry.rcd.heat.FixedGaugeTimePairing
+import Geometry.RCD.Sobolev.CutoffGaugeEnergy
+import Geometry.RCD.Heat.ScaledHeatWeakEnergy
+import Geometry.RCD.Heat.FixedGaugeTimePairing
 
 namespace OAI
 

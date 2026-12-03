@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LogarithmicLoss
+import NumberTheory.CubicMoment.Estimates.LogarithmicLoss
 
 namespace OAI
 

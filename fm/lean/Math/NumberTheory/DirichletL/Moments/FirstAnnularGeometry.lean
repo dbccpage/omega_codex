@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstAnnularEnergy
-import number_theory.dirichlet_l.moments.AmplifiedRetainedRadius
+import NumberTheory.DirichletL.Moments.FirstAnnularEnergy
+import NumberTheory.DirichletL.Moments.AmplifiedRetainedRadius
 
 namespace OAI
 

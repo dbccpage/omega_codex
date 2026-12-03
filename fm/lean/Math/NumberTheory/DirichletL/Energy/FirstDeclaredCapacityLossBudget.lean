@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.FirstStageLossBudget
+import NumberTheory.DirichletL.Energy.FirstStageLossBudget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.FinitePlacementDiameter
-import linear_algebra.spectral_books.FinitePlacementNormalization
-import linear_algebra.spectral_books.PriceMetricQuotient
-import linear_algebra.spectral_books.TensorGroupCompose
+import LinearAlgebra.SpectralBooks.FinitePlacementDiameter
+import LinearAlgebra.SpectralBooks.FinitePlacementNormalization
+import LinearAlgebra.SpectralBooks.PriceMetricQuotient
+import LinearAlgebra.SpectralBooks.TensorGroupCompose
 
 /-! # A finite spectral price as a metric spectral space
 

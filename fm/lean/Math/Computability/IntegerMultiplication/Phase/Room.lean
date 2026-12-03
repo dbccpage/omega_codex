@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Align
+import Computability.IntegerMultiplication.Phase.Align
 
 namespace OAI
 namespace Computability

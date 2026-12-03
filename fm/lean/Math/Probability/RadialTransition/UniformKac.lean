@@ -1,4 +1,4 @@
-import probability.radial_transition.SqrtGrid
+import Probability.RadialTransition.SqrtGrid
 
 namespace OAI
 

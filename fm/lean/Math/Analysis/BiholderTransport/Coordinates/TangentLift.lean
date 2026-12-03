@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SmoothDistance
+import Analysis.BiholderTransport.Calculus.SmoothDistance
 
 namespace OAI
 

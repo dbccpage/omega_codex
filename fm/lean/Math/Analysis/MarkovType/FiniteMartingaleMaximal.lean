@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteMartingaleConditional
-import analysis.markov_type.FiniteFirstCrossing
+import Analysis.MarkovType.FiniteMartingaleConditional
+import Analysis.MarkovType.FiniteFirstCrossing
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 

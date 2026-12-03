@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ResolventLocalRootBounds
-import analysis.kadison_kastler.ModularThresholdBounds
-import analysis.kadison_kastler.ModularPositiveOperator
-import analysis.kadison_kastler.GraphResolventFunctionalCalculus
+import Analysis.KadisonKastler.ResolventLocalRootBounds
+import Analysis.KadisonKastler.ModularThresholdBounds
+import Analysis.KadisonKastler.ModularPositiveOperator
+import Analysis.KadisonKastler.GraphResolventFunctionalCalculus
 
 namespace OAI
 

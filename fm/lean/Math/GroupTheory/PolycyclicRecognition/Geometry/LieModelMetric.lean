@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.SolvableLatticeModel
-import group_theory.polycyclic_recognition.analysis.LinearMetricChains
+import GroupTheory.PolycyclicRecognition.Lattices.SolvableLatticeModel
+import GroupTheory.PolycyclicRecognition.Analysis.LinearMetricChains
 import Mathlib.Topology.Connected.Clopen
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereCompactFluxGreen
-import geometry.nodal_sets.charts.SphereCompletedGreenTest
+import Geometry.NodalSets.Charts.SphereCompactFluxGreen
+import Geometry.NodalSets.Charts.SphereCompletedGreenTest
 
 namespace OAI
 

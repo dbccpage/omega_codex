@@ -1,4 +1,4 @@
-import probability.critical_z3.Resampling
+import Probability.CriticalZ3.Resampling
 
 namespace OAI
 

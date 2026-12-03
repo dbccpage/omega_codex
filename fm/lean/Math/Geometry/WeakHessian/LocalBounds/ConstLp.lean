@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.RelaxedProx
-import geometry.weak_hessian.transport.LocalSlopeCompContraction
-import geometry.weak_hessian.local_bounds.RealClip
+import Geometry.WeakHessian.LocalBounds.RelaxedProx
+import Geometry.WeakHessian.Transport.LocalSlopeCompContraction
+import Geometry.WeakHessian.LocalBounds.RealClip
 
 namespace OAI
 

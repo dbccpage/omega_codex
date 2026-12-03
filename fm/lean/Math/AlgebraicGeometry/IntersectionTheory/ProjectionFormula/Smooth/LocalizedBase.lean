@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.LocalFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.LocalFiber
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 
 /-! # Localized Base -/

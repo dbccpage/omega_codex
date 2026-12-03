@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatConcentration
-import geometry.rcd.heat.HeatOverlapKernel
+import Geometry.RCD.Heat.HeatConcentration
+import Geometry.RCD.Heat.HeatOverlapKernel
 
 namespace OAI
 

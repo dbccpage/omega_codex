@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.product_measure.FiniteOpenWitness
-import probability.critical_percolation.gluing.CorridorNormalization
-import probability.critical_percolation.criticality.RestrictedSeed
+import Probability.CriticalPercolation.ProductMeasure.FiniteOpenWitness
+import Probability.CriticalPercolation.Gluing.CorridorNormalization
+import Probability.CriticalPercolation.Criticality.RestrictedSeed
 
 namespace OAI
 

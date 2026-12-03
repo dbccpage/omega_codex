@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationSubsetNoise
+import Combinatorics.KMedian.Preparation.PreparationSubsetNoise
 
 namespace OAI
 

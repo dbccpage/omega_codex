@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.PointParameterSource
-import number_theory.padic_hodge.integral_comparison.SectionPuncturePullback
-import number_theory.padic_hodge.integral_comparison.ComplementaryAffineCover
-import number_theory.padic_hodge.integral_comparison.relative.AffineCommonCover
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.PointParameterSource
+import NumberTheory.PadicHodge.IntegralComparison.SectionPuncturePullback
+import NumberTheory.PadicHodge.IntegralComparison.ComplementaryAffineCover
+import NumberTheory.PadicHodge.IntegralComparison.Relative.AffineCommonCover
 
 /-! # Point Parameter Cover -/
 

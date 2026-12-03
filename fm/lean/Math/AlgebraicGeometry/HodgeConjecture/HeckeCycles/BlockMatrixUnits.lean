@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ElementaryMatrixUnits
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ElementaryMatrixUnits
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-! # Block Matrix Units -/

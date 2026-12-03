@@ -1,7 +1,7 @@
-import computability.border_vnp.ResidueEntryBasis
-import computability.border_vnp.ResidueEntryCircuitGadget
-import computability.border_vnp.ResidueEntryFieldGuess
-import computability.border_vnp.ResidueEntryFrame
+import Computability.BorderVNP.ResidueEntryBasis
+import Computability.BorderVNP.ResidueEntryCircuitGadget
+import Computability.BorderVNP.ResidueEntryFieldGuess
+import Computability.BorderVNP.ResidueEntryFrame
 
 /-! # Register inputs of the shared residue-entry verifier
 

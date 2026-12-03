@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientIntrinsicArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceGeometricFrame
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientIntrinsicArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceGeometricFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicTransition
 
 /-! # Coefficient Source Frame -/
 

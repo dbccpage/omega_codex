@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedSlicedCoveredComparison
-import combinatorics.progressions.estimates.AllocatedSlicedEndpointIdentity
-import combinatorics.progressions.estimates.PhysicalActiveIdealSite
+import Combinatorics.Progressions.Estimates.AllocatedSlicedCoveredComparison
+import Combinatorics.Progressions.Estimates.AllocatedSlicedEndpointIdentity
+import Combinatorics.Progressions.Estimates.PhysicalActiveIdealSite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RadialFitCoordinates
-import geometry.rcd.coordinates.NormalizedRadialError
+import Geometry.RCD.Coordinates.RadialFitCoordinates
+import Geometry.RCD.Coordinates.NormalizedRadialError
 
 namespace OAI
 

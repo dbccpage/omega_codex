@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralShellInnerRobin
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinNormBounds
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningComparison
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralShellInnerRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinNormBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnComparison
 
 namespace OAI
 

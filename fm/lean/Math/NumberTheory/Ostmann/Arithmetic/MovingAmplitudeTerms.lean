@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeIndex
-import number_theory.ostmann.arithmetic.MovingTemplateTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeIndex
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateTransfer
 
 namespace OAI
 

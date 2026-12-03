@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedComparisonAbsorptionBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedComparisonAbsorptionBasic
 
 namespace OAI
 

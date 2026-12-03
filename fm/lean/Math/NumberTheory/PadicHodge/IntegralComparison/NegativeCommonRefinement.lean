@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.coherent.CoherentPullback
-import number_theory.padic_hodge.integral_comparison.KernelTowerMap
-import number_theory.padic_hodge.integral_comparison.projective.NegativeResolution
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.CoherentPullback
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerMap
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativeResolution
 
 /-! # Negative Common Refinement -/
 

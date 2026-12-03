@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverRegisteredGeometry
-import hierarchy.TraceReceiverRootPrice
-import hierarchy.TraceReceiverCachedDimensions
+import Hierarchy.TraceReceiverRegisteredGeometry
+import Hierarchy.TraceReceiverRootPrice
+import Hierarchy.TraceReceiverCachedDimensions
 
 namespace OAI
 /-! # Joint terminal bill from the actual decoded selected native root -/

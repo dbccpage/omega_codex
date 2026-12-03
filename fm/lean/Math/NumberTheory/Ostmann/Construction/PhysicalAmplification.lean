@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AmplificationWeight
-import number_theory.ostmann.construction.PhysicalMomentLower
-import number_theory.ostmann.arithmetic.ScaledPoisson
+import NumberTheory.Ostmann.QuadraticCenter.AmplificationWeight
+import NumberTheory.Ostmann.Construction.PhysicalMomentLower
+import NumberTheory.Ostmann.Arithmetic.ScaledPoisson
 
 namespace OAI
 

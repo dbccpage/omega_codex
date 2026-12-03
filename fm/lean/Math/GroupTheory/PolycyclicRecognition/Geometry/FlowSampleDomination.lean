@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FlowProbabilityCutoffs
-import group_theory.polycyclic_recognition.geometry.OccupationFlowLimit
+import GroupTheory.PolycyclicRecognition.Geometry.FlowProbabilityCutoffs
+import GroupTheory.PolycyclicRecognition.Geometry.OccupationFlowLimit
 
 namespace OAI
 

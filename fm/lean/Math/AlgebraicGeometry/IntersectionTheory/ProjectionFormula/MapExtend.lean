@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ChainToCochain
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChainToCochain
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Zero
 
 /-! # Map Extend -/

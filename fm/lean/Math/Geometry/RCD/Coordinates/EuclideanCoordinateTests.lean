@@ -1,5 +1,5 @@
-import geometry.rcd.metric.EuclideanInteriorSmoothExtension
-import geometry.rcd.metric.EuclideanGreenIdentity
+import Geometry.RCD.Metric.EuclideanInteriorSmoothExtension
+import Geometry.RCD.Metric.EuclideanGreenIdentity
 
 namespace OAI
 

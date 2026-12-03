@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedFixedContact
-import hierarchy.DescentFixedExceptionalRouter
-import hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentOrderedFixedContact
+import Hierarchy.DescentFixedExceptionalRouter
+import Hierarchy.DescentOrderedResetRows
 
 namespace OAI
 /-! # The installed fallback tables read the true incoming and joining ordered cables -/

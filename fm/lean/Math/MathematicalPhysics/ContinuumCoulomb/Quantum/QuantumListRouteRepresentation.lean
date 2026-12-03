@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRouteSelection
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRoutePieces
-import mathematical_physics.continuum_coulomb.quantum.QuantumListScheduleRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRouteSelection
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRoutePieces
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListScheduleRealization
 
 namespace OAI
 

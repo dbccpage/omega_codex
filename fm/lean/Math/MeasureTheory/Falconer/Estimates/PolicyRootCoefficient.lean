@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PolicyRootApplication
+import MeasureTheory.Falconer.Estimates.PolicyRootApplication
 
 namespace OAI
 

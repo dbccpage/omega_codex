@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RetainedFineDensityConfigurationMeasurable
-import analysis.coulomb_radii.form_domain.CoreKinetic
+import Analysis.CoulombRadii.FieldAnalysis.RetainedFineDensityConfigurationMeasurable
+import Analysis.CoulombRadii.FormDomain.CoreKinetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.SpecializationCartier
-import algebraic_geometry.divisors.line_bundles.SpecializationCycleForgetting
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecializationCartier
+import AlgebraicGeometry.Divisors.LineBundles.SpecializationCycleForgetting
 
 /-! # Specialization Comparison -/
 

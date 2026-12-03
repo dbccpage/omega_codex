@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMNativeFormat
-import hierarchy.ProtocolRAMStockCommitPortSources
-import hierarchy.ProtocolRAMStockPortPlan
+import Hierarchy.ProtocolRAMNativeFormat
+import Hierarchy.ProtocolRAMStockCommitPortSources
+import Hierarchy.ProtocolRAMStockPortPlan
 
 namespace OAI
 /-! # Binding a physical padded occurrence to the actual native commit plan -/

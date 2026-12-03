@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 
 /-!
 # Subdividing ordinary wires and pinning padding in Proposition 7.2

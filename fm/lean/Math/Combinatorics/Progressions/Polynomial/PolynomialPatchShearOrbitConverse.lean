@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.estimates.WeightedLoweringTriangular
-import combinatorics.progressions.polynomial.PolynomialShearWeightedOrbitCoordinates
+import Combinatorics.Progressions.Estimates.WeightedLoweringTriangular
+import Combinatorics.Progressions.Polynomial.PolynomialShearWeightedOrbitCoordinates
 
 namespace OAI
 

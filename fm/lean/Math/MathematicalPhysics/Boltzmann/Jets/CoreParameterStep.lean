@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.FiveGainRank
-import mathematical_physics.boltzmann.branching.RedundantParameterSupport
-import mathematical_physics.boltzmann.collision.WeightLocalL1
-import mathematical_physics.boltzmann.jets.CoreDensityTranslation
-import mathematical_physics.boltzmann.jets.FreeCoreGainKernel
+import MathematicalPhysics.Boltzmann.Branching.FiveGainRank
+import MathematicalPhysics.Boltzmann.Branching.RedundantParameterSupport
+import MathematicalPhysics.Boltzmann.Collision.WeightLocalL1
+import MathematicalPhysics.Boltzmann.Jets.CoreDensityTranslation
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreGainKernel
 
 namespace OAI
 

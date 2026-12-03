@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OverMorphismAlgebra
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionLiftFibers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OverMorphismAlgebra
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionLiftFibers
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Rational Point Chart -/

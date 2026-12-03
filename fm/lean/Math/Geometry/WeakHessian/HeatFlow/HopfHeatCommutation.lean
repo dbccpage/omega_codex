@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.SpatialHeat
-import geometry.weak_hessian.local_bounds.SpatialDual
-import geometry.weak_hessian.calculus.CompactHopf
+import Geometry.WeakHessian.HeatFlow.SpatialHeat
+import Geometry.WeakHessian.LocalBounds.SpatialDual
+import Geometry.WeakHessian.Calculus.CompactHopf
 
 namespace OAI
 

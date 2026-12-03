@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
-import analysis.kadison_similarity.representation.FiniteAmplificationReduction
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Representation.FiniteAmplificationReduction
 
 namespace OAI
 

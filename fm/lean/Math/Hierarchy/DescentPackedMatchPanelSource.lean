@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchInstalled
+import Hierarchy.DescentPackedMatchInstalled
 
 namespace OAI
 /-! # The actual assembled donor register survives the matcher -/

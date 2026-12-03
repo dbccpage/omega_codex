@@ -1,6 +1,6 @@
-import geometry.riemannian.NikodymRiemannianLevelHoles
-import geometry.nikodym.CoordinateLevelMeasurable
-import geometry.nikodym.Porosity
+import Geometry.Riemannian.NikodymRiemannianLevelHoles
+import Geometry.Nikodym.CoordinateLevelMeasurable
+import Geometry.Nikodym.Porosity
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 noncomputable section

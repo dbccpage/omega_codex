@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.RandomBounds
+import NumberTheory.ShortEgyptian.RandomBounds
 
 namespace OAI
 

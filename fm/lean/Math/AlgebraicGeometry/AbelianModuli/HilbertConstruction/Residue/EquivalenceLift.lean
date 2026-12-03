@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.BasisLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.BasisLift
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Equivalence Lift -/

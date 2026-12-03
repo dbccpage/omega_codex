@@ -1,6 +1,6 @@
-import hierarchy.DescentResetAnyActorDirectory
-import hierarchy.DescentTerminalExecUnique
-import hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentResetAnyActorDirectory
+import Hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentResetActorPlanes
 
 namespace OAI
 /-! # Recovering both native actor directories from the actual published reset shape page -/

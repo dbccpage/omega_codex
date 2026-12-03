@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.QuadraticKernelBounds
+import MeasureTheory.Falconer.Fourier.QuadraticKernelBounds
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

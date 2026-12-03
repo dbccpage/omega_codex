@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.MinimalCycleLifting
-import algebraic_geometry.quotients.finite_descent.MinimalCohomologyRigidity
+import AlgebraicGeometry.Quotients.FiniteDescent.MinimalCycleLifting
+import AlgebraicGeometry.Quotients.FiniteDescent.MinimalCohomologyRigidity
 
 /-! # Minimal Comparison -/
 

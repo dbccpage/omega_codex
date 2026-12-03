@@ -1,4 +1,4 @@
-import probability.switch_chain.DisjointCellGraph
+import Probability.SwitchChain.DisjointCellGraph
 
 namespace OAI
 

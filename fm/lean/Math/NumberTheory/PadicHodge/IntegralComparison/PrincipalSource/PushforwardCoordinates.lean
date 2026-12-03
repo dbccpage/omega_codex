@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.NestedPushforward
-import number_theory.padic_hodge.integral_comparison.principal_source.ReferenceCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.AmbientProducts
+import NumberTheory.PadicHodge.IntegralComparison.Principal.NestedPushforward
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.ReferenceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AmbientProducts
 
 /-! # Pushforward Coordinates -/
 

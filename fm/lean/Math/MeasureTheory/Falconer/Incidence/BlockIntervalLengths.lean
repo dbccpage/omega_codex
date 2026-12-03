@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.RoundedBlockIntervals
+import MeasureTheory.Falconer.Incidence.RoundedBlockIntervals
 
 namespace OAI
 

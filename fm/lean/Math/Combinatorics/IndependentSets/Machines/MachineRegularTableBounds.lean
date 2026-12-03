@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularTableTrace
-import combinatorics.independent_sets.machines.MachineRegularOwnerBodyBounds
+import Combinatorics.IndependentSets.Machines.MachineRegularTableTrace
+import Combinatorics.IndependentSets.Machines.MachineRegularOwnerBodyBounds
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.CompactAnalyticOpen
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.abelian_moduli.reference_family.EtaleSmooth
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CompactAnalyticOpen
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleSmooth
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
 import Mathlib.Topology.Connected.Clopen
 
 /-! # Quasi Projective Components -/

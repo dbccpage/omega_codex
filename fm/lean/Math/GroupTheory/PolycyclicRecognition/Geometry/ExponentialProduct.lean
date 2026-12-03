@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SmoothExponentialCurve
-import group_theory.polycyclic_recognition.geometry.LieProductDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothExponentialCurve
+import GroupTheory.PolycyclicRecognition.Geometry.LieProductDifferential
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

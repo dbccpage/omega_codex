@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.Unramified
-import number_theory.dirichlet_l.detector.SourceExclusions
+import NumberTheory.DirichletL.PrimeRows.Unramified
+import NumberTheory.DirichletL.Detector.SourceExclusions
 
 namespace OAI
 

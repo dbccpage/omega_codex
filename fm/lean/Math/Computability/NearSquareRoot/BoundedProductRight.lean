@@ -1,4 +1,4 @@
-import computability.near_square_root.BoundedProduct
+import Computability.NearSquareRoot.BoundedProduct
 
 /-!
 # Space-certified operations on two encoded fields

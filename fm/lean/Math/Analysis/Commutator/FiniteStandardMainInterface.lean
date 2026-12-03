@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteStandardRepresented
+import Analysis.Commutator.FiniteStandardRepresented
 
 namespace OAI
 

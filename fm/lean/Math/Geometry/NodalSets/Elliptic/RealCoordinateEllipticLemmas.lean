@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.GlobalCorrection
+import Geometry.NodalSets.Coefficients.GlobalCorrection
 
 namespace OAI
 

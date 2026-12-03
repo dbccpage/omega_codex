@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.DoubleGaussianKMS
-import analysis.kadison_kastler.MovingGaussianAverage
-import analysis.kadison_kastler.GaussianNormBounds
+import Analysis.KadisonKastler.DoubleGaussianKMS
+import Analysis.KadisonKastler.MovingGaussianAverage
+import Analysis.KadisonKastler.GaussianNormBounds
 
 namespace OAI
 

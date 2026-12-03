@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PolarizedBlockPairingIso
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActionBlockTorsionInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.PolarizedBlockPairingIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActionBlockTorsionInclusion
 
 /-! # Action Block Pairing Iso -/
 

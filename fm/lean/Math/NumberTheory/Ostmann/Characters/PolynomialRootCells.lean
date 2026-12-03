@@ -3,7 +3,7 @@ import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Data.Finset.Sort
 import Mathlib.Topology.Algebra.Polynomial
-import number_theory.ostmann.characters.MonotoneWeightVariation
+import NumberTheory.Ostmann.Characters.MonotoneWeightVariation
 
 namespace OAI
 

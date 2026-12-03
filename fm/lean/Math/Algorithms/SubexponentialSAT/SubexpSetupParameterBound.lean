@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSetupBoundSpec
-import algorithms.subexponential_sat.DyadicParameterBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSetupBoundSpec
+import Algorithms.SubexponentialSAT.DyadicParameterBounds
 
 namespace OAI.Algorithms
 

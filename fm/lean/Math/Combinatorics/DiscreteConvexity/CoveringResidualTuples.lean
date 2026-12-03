@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.CoveringBasic
+import Combinatorics.DiscreteConvexity.CoveringBasic
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

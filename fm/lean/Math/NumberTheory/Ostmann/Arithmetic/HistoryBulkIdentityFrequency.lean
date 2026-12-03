@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIdentityFrequencyIndicator
-import number_theory.ostmann.arithmetic.HistoryBulkIdentityFrequencySchedules
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIdentityFrequencyIndicator
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIdentityFrequencySchedules
 
 namespace OAI
 

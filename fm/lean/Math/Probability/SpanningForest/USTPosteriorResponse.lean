@@ -1,6 +1,6 @@
-import probability.spanning_forest.USTFiniteTilt
-import probability.spanning_forest.FiniteUSTProbability
-import probability.spanning_forest.PosteriorTiltLimit
+import Probability.SpanningForest.USTFiniteTilt
+import Probability.SpanningForest.FiniteUSTProbability
+import Probability.SpanningForest.PosteriorTiltLimit
 
 namespace OAI
 

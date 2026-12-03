@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.square_zero.PicardReflection
-import representation_theory.theta.geometric.ParameterizedPicardClass
+import RepresentationTheory.Theta.Geometric.SquareZero.PicardReflection
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
 
 /-! # Parameter Reflection -/
 

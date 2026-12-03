@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimePowerDivisors
-import number_theory.cubic_moment.estimates.PrimePowerSupport
-import number_theory.cubic_moment.estimates.BalancedErrorMoment
+import NumberTheory.CubicMoment.Estimates.PrimePowerDivisors
+import NumberTheory.CubicMoment.Estimates.PrimePowerSupport
+import NumberTheory.CubicMoment.Estimates.BalancedErrorMoment
 
 namespace OAI
 

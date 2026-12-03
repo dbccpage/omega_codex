@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.SourceBundleBlockPaths
-import group_theory.polycyclic_recognition.analysis.CenteredImagePaths
-import group_theory.polycyclic_recognition.analysis.FiniteSupportChainPaths
+import GroupTheory.PolycyclicRecognition.Analysis.SourceBundleBlockPaths
+import GroupTheory.PolycyclicRecognition.Analysis.CenteredImagePaths
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteSupportChainPaths
 
 namespace OAI
 

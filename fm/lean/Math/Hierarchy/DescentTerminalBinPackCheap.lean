@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBinPack
-import hierarchy.ProtocolRAMSumScores
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalBinPack
+import Hierarchy.ProtocolRAMSumScores
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Linear cheap-opcode prefix allocation of the physical terminal bins -/

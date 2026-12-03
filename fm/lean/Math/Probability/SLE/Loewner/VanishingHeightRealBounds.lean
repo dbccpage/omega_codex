@@ -1,5 +1,5 @@
-import probability.sle.geometry.OutwardRealBarrier
-import probability.sle.stochastic.ScalarExponentialLower
+import Probability.SLE.Geometry.OutwardRealBarrier
+import Probability.SLE.Stochastic.ScalarExponentialLower
 
 namespace OAI
 

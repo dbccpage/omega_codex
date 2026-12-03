@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeRepair
+import LinearAlgebra.FiniteFourier.PrimeRepair
 
 /-! # The full-rate Hermite repair program in ordinary coordinates -/
 

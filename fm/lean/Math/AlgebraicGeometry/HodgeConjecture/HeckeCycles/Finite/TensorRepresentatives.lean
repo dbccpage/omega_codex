@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.AdelicTestCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.TestTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.AdelicTestCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.TestTransport
 
 /-! # Tensor Representatives -/
 

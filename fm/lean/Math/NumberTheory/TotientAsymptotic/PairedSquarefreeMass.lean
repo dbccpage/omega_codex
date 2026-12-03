@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CommonPrimeMass
-import number_theory.totient_asymptotic.SquarefreeCollisionMass
+import NumberTheory.TotientAsymptotic.CommonPrimeMass
+import NumberTheory.TotientAsymptotic.SquarefreeCollisionMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISABroadcastCopy
-import computability.border_vnp.RoutingISABroadcastCompare
+import Computability.BorderVNP.RoutingISABroadcastCopy
+import Computability.BorderVNP.RoutingISABroadcastCompare
 
 /-! # Complete native common-broadcast test
 

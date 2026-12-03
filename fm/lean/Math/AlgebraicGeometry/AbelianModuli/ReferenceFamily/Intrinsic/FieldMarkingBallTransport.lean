@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FieldMarkingTransport
-import algebraic_geometry.abelian_moduli.reference_family.normalized.HermitianTransport
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FieldMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FieldMarkingTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.HermitianTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FieldMaps
 
 /-! # Field Marking Ball Transport -/
 

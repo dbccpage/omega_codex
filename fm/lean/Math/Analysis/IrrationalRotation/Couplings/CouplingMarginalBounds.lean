@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CouplingMarginalBounds
+import Analysis.IrrationalRotation.Model.CouplingMarginalBounds
 import Mathlib
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.structure.RealCutoff
+import NumberTheory.SiegelZeros.Structure.RealCutoff
 
 namespace OAI
 

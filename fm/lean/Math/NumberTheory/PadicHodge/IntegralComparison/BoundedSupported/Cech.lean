@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCech
-import number_theory.padic_hodge.integral_comparison.bounded_supported.Sections
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCech
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.Sections
 
 /-! # Cech -/
 

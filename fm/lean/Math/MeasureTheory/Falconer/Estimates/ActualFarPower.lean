@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ActualFarSourceBuffer
+import MeasureTheory.Falconer.Estimates.ActualFarSourceBuffer
 
 namespace OAI
 

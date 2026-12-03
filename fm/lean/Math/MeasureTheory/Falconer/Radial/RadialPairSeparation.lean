@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialRemoveDiagonal
+import MeasureTheory.Falconer.Radial.RadialRemoveDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.CharacterScalars
-import algebraic_geometry.picard.poincare_bundle.CharacterFamilyEvaluation
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterScalars
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterFamilyEvaluation
 
 /-! # Character Evaluation -/
 

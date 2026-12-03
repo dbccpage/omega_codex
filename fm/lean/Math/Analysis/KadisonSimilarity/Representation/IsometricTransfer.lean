@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.OperatorAlgebra
+import Analysis.KadisonSimilarity.OperatorAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.LocalBoundaryBlowupPreservation
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryBlowupPreservation
 
 /-! # Local Boundary Property -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerPairPackingRational
-import optimization.linear_programming.compression.SymbolicAreas
+import Optimization.LinearProgramming.Compression.PowerPairPackingRational
+import Optimization.LinearProgramming.Compression.SymbolicAreas
 
 /-! Serialize the selected signed-power operands from the persistent caller's
 descriptor registers. The base, exponent, digit and output arrays can be reused

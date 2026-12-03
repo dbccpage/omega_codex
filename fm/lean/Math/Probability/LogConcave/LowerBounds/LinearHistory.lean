@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.lower_bounds.RoundFrames
-import probability.log_concave.sampling.TapeSnocEquiv
+import Probability.LogConcave.LowerBounds.RoundFrames
+import Probability.LogConcave.Sampling.TapeSnocEquiv
 
 namespace OAI
 

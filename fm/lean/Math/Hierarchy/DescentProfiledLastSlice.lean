@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledResetArea
-import hierarchy.DescentTerminalRegisteredSliceFields
+import Hierarchy.DescentProfiledResetArea
+import Hierarchy.DescentTerminalRegisteredSliceFields
 
 namespace OAI
 /-! Lookup and row extents at the actual final profiled register position. -/

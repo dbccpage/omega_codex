@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarPrivatePages
-import hierarchy.DescentResetPreparedPeerOrigins
-import hierarchy.DescentPreparedRootArrays
+import Hierarchy.DescentCalendarPrivatePages
+import Hierarchy.DescentResetPreparedPeerOrigins
+import Hierarchy.DescentPreparedRootArrays
 
 namespace OAI
 /-! # Measured private-root words at the publicly chosen calendar precision -/

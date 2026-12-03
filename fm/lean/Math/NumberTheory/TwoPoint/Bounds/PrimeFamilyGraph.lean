@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PrimeFamilyWeights
-import number_theory.two_point.bounds.MaskedIntegerEdges
-import number_theory.two_point.bounds.MatrixAction
+import NumberTheory.TwoPoint.Bounds.PrimeFamilyWeights
+import NumberTheory.TwoPoint.Bounds.MaskedIntegerEdges
+import NumberTheory.TwoPoint.Bounds.MatrixAction
 
 namespace OAI
 

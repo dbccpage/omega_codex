@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBandLookup
-import computability.border_vnp.PackedStableActiveOffsets
-import computability.border_vnp.ShortenSeedDescriptorFrozen
-import computability.border_vnp.PackedCutCircuit
+import Computability.BorderVNP.PackedBandLookup
+import Computability.BorderVNP.PackedStableActiveOffsets
+import Computability.BorderVNP.ShortenSeedDescriptorFrozen
+import Computability.BorderVNP.PackedCutCircuit
 
 /-! # Source words for every cut of an actual pack
 

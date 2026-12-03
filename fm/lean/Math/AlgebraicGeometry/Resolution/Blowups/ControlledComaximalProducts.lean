@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.disjoint.FactorTransform
-import algebraic_geometry.resolution.blowups.smooth.ComponentBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorTransform
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ComponentBoundaryAtlas
 
 /-! # Controlled Comaximal Products -/
 

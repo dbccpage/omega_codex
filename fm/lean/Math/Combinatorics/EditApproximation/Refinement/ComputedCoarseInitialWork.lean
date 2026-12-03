@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseCandidateWork
-import combinatorics.edit_approximation.coarse.CoarseInitialScalar
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseCandidateWork
+import Combinatorics.EditApproximation.Coarse.CoarseInitialScalar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RadialTransportForcing
-import geometry.rcd.harmonic.AffineForcingBound
+import Geometry.RCD.Transport.RadialTransportForcing
+import Geometry.RCD.Harmonic.AffineForcingBound
 
 namespace OAI
 

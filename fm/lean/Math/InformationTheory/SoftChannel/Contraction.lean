@@ -1,4 +1,4 @@
-import information_theory.soft_channel.Comparison
+import InformationTheory.SoftChannel.Comparison
 
 namespace OAI
 

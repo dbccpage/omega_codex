@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RealScaleLargeMoment
-import number_theory.cubic_moment.angular.AngularLargeConductorMoment
+import NumberTheory.CubicMoment.Estimates.RealScaleLargeMoment
+import NumberTheory.CubicMoment.Angular.AngularLargeConductorMoment
 
 namespace OAI
 

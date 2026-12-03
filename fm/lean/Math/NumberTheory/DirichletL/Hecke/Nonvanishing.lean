@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.FinalAssemblyUnconditional
-import number_theory.dirichlet_l.hecke.ConditionalNonvanishing
-import number_theory.dirichlet_l.hecke.RayFamily
+import NumberTheory.DirichletL.Detector.FinalAssemblyUnconditional
+import NumberTheory.DirichletL.Hecke.ConditionalNonvanishing
+import NumberTheory.DirichletL.Hecke.RayFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.SchwartzCoordinates
-import algebraic_geometry.complex_multiplication.hodge_comparison.Bounds
+import Analysis.HodgeTheory.Decomposition.SchwartzCoordinates
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Bounds
 
 /-! # Sobolev Postcomposition -/
 

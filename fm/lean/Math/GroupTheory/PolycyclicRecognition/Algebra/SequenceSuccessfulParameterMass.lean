@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SuccessfulParameterMass
-import group_theory.polycyclic_recognition.algebra.SequenceBackwardRecurrence
+import GroupTheory.PolycyclicRecognition.Algebra.SuccessfulParameterMass
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceBackwardRecurrence
 
 namespace OAI
 

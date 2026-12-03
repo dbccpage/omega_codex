@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.BoundedRelativeAction
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionFunctor
-import algebraic_geometry.pel_moduli.integral_model.integral.LieRankRestriction
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.BoundedRelativeAction
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieRankRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
 
 /-! # Action Functor -/
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.CompactAnomalyTest
+import NumberTheory.Jacobsthal.Harmonic.CompactAnomalyTest
 
 namespace OAI
 

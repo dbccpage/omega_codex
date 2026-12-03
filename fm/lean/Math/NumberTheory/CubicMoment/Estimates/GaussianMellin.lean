@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RieszFubini
-import number_theory.cubic_moment.estimates.GaussianDuality
+import NumberTheory.CubicMoment.Estimates.RieszFubini
+import NumberTheory.CubicMoment.Estimates.GaussianDuality
 
 namespace OAI
 

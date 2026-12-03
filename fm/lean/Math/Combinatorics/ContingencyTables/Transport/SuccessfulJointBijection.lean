@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.OriginalBalancedJoint
-import combinatorics.contingency_tables.sampling.FirstPaperSuccessRatio
+import Combinatorics.ContingencyTables.Sampling.OriginalBalancedJoint
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSuccessRatio
 
 namespace OAI
 

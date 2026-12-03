@@ -1,6 +1,6 @@
-import computability.vpvnp.ContractionValue
-import computability.vpvnp.StarPacking
-import computability.vpvnp.StarGrowth
+import Computability.VPVNP.ContractionValue
+import Computability.VPVNP.StarPacking
+import Computability.VPVNP.StarGrowth
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!

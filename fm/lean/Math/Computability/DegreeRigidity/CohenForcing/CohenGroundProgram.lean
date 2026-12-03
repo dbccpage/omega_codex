@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenGroundJump
-import computability.degree_rigidity.effective.UniformCohenIteration
-import computability.degree_rigidity.effective.UniformTableSimulation
+import Computability.DegreeRigidity.CohenForcing.CohenGroundJump
+import Computability.DegreeRigidity.Effective.UniformCohenIteration
+import Computability.DegreeRigidity.Effective.UniformTableSimulation
 
 namespace OAI
 

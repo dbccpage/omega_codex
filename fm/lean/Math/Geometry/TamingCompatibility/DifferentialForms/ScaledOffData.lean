@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HarmonicOffJet
+import Geometry.TamingCompatibility.Hodge.HarmonicOffJet
 
 namespace OAI
 

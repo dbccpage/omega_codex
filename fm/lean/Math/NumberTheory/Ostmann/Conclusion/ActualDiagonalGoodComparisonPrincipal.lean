@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedPrincipal
-import number_theory.ostmann.conclusion.ActualComparisonSpectator
-import number_theory.ostmann.construction.SelectedDiagonalSplit
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedPrincipal
+import NumberTheory.Ostmann.Conclusion.ActualComparisonSpectator
+import NumberTheory.Ostmann.Construction.SelectedDiagonalSplit
 
 namespace OAI
 

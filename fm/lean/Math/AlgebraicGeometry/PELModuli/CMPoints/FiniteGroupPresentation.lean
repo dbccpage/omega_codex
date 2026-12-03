@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Finite Group Presentation -/
 

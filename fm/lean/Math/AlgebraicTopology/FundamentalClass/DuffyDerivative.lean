@@ -1,4 +1,4 @@
-import algebraic_topology.fundamental_class.DuffyDomain
+import AlgebraicTopology.FundamentalClass.DuffyDomain
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.LinearAlgebra.Determinant

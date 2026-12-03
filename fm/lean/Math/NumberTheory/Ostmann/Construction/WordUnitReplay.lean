@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordRangePolynomial
+import NumberTheory.Ostmann.Construction.WordRangePolynomial
 
 namespace OAI
 

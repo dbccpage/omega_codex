@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowSlitKernel
-import mathematical_physics.defocusing_nls.certificates.AnalyticMatchingColumn
+import MathematicalPhysics.DefocusingNLS.Profile.SlowSlitKernel
+import MathematicalPhysics.DefocusingNLS.Certificates.AnalyticMatchingColumn
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.LogarithmicTargets
+import NumberTheory.DirichletL.CubicSieve.LogarithmicTargets
 
 namespace OAI
 

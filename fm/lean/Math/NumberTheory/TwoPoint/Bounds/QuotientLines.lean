@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.LinearPivots
+import NumberTheory.TwoPoint.Bounds.LinearPivots
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dimension.DivisionRing
 

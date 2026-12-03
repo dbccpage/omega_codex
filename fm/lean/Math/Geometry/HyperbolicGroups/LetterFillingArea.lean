@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.LetterNormalPicture
-import geometry.hyperbolic_groups.NormalDiskArea
+import Geometry.HyperbolicGroups.LetterNormalPicture
+import Geometry.HyperbolicGroups.NormalDiskArea
 
 namespace OAI
 

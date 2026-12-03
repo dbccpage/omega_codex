@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMeanSquare
+import NumberTheory.TwoPoint.ShortIntervals.MRTMeanSquare
 import Mathlib.NumberTheory.LSeries.Basic
 
 namespace OAI

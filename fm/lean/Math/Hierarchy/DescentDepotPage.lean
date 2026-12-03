@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMScan
 import Mathlib.Data.Nat.Log
 
 namespace OAI

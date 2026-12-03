@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTimeGrouping
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTimeGrouping
 
 namespace OAI
 

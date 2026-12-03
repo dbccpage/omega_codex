@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.DyadicFourierWord
-import linear_algebra.finite_fourier.DyadicCoefficientsPacking
+import LinearAlgebra.FiniteFourier.DyadicFourierWord
+import LinearAlgebra.FiniteFourier.DyadicCoefficientsPacking
 
 /-! # Fourier words on the dyadic list and its jet extensions -/
 

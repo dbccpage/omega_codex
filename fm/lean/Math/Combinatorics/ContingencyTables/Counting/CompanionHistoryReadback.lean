@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionStoredRepresentation
-import combinatorics.contingency_tables.counting.CompanionOuterPhaseSemantics
-import combinatorics.contingency_tables.counting.CompanionCanonicalHistoryLaw
+import Combinatorics.ContingencyTables.Counting.CompanionStoredRepresentation
+import Combinatorics.ContingencyTables.Counting.CompanionOuterPhaseSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionCanonicalHistoryLaw
 
 namespace OAI
 

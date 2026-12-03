@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineExpanderFamilyCycle
+import Computability.MinUncut.Machines.MachineExpanderFamilyCycle
 
 namespace OAI
 

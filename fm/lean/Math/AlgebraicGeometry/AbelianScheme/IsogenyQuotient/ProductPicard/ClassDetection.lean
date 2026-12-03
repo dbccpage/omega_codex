@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.FiniteKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.SheafKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.FiniteKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.SheafKernel
 
 /-! # Class Detection -/
 

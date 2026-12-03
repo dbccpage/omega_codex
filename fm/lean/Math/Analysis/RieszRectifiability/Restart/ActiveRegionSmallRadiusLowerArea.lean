@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.LatticeRadiusAbove
-import analysis.riesz_rectifiability.restart.ActiveCellMassArea
+import Analysis.RieszRectifiability.Nets.LatticeRadiusAbove
+import Analysis.RieszRectifiability.Restart.ActiveCellMassArea
 
 namespace OAI
 

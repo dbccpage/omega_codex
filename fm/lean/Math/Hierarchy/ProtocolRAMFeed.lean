@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMScan
-import hierarchy.ProbeFeed
+import Hierarchy.ProtocolRAMScan
+import Hierarchy.ProbeFeed
 
 namespace OAI
 /-! # Integer reserve feeds on the advised native tape -/

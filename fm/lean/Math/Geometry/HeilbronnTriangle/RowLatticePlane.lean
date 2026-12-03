@@ -1,8 +1,8 @@
-import geometry.heilbronn_triangle.RowLattice
-import geometry.heilbronn_triangle.PlaneReduction
-import geometry.heilbronn_triangle.PlaneFunctional
-import geometry.heilbronn_triangle.EqualCoordinatePlane
-import geometry.heilbronn_triangle.PlaneLines
+import Geometry.HeilbronnTriangle.RowLattice
+import Geometry.HeilbronnTriangle.PlaneReduction
+import Geometry.HeilbronnTriangle.PlaneFunctional
+import Geometry.HeilbronnTriangle.EqualCoordinatePlane
+import Geometry.HeilbronnTriangle.PlaneLines
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SimultaneousRowFamily
+import Analysis.KadisonKastler.SimultaneousRowFamily
 
 namespace OAI
 

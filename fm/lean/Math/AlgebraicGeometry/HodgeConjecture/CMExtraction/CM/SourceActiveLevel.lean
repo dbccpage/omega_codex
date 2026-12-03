@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ActiveInverse
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.AwayLevelTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedInsert
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ActiveInverse
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.AwayLevelTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedInsert
 
 /-! # Source Active Level -/
 

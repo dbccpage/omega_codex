@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.GramCommonSum
-import number_theory.dirichlet_l.detector.GramCommonLinear
-import number_theory.dirichlet_l.moments.SupportedCorrelation
+import NumberTheory.DirichletL.Detector.GramCommonSum
+import NumberTheory.DirichletL.Detector.GramCommonLinear
+import NumberTheory.DirichletL.Moments.SupportedCorrelation
 
 namespace OAI
 

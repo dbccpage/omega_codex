@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed.DualGraphPowerDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubfunctorOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.PolarizationSubfunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Fixed.DualGraphPowerDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubfunctorOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.PolarizationSubfunctor
 
 /-! # Dual Graph Power Locality -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.reduction.CompletionSelection
-import combinatorics.k_median.reduction.LocalCompletion
-import combinatorics.k_median.reduction.RationalLocalChoice
+import Combinatorics.KMedian.Reduction.CompletionSelection
+import Combinatorics.KMedian.Reduction.LocalCompletion
+import Combinatorics.KMedian.Reduction.RationalLocalChoice
 
 namespace OAI
 

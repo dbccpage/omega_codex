@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedPlanarRouting
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarIteration
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedPlanarRouting
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarIteration
 
 namespace OAI
 

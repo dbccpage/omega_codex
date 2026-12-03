@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.ZetaPoleBounds
-import number_theory.ostmann.dirichlet.GrowthIntegral
+import NumberTheory.Jacobsthal.Primes.ZetaPoleBounds
+import NumberTheory.Ostmann.Dirichlet.GrowthIntegral
 
 namespace OAI
 

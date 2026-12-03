@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedWorldNames
-import hierarchy.DescentResidentDonorNames
+import Hierarchy.DescentSeedWorldNames
+import Hierarchy.DescentResidentDonorNames
 
 namespace OAI
 /-! # Start the first nonlinear ordinary choice on the numbered physical seed graph

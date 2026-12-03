@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CokernelCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CokernelCompletion
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Completion Cokernel Eq -/

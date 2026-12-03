@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTActualResidual
-import number_theory.totient_asymptotic.PPTLeadingMismatch
+import NumberTheory.TotientAsymptotic.PPTActualResidual
+import NumberTheory.TotientAsymptotic.PPTLeadingMismatch
 
 namespace OAI
 

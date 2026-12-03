@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactCurveArc
+import Geometry.SurfaceImmersion.Whitney.CompactCurveArc
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.graphs.ExperimentSupport
-import combinatorics.matching_count.machines.PhysicalSequential
-import combinatorics.matching_count.tapes.Physical
+import Combinatorics.MatchingCount.Graphs.ExperimentSupport
+import Combinatorics.MatchingCount.Machines.PhysicalSequential
+import Combinatorics.MatchingCount.Tapes.Physical
 
 namespace OAI
 

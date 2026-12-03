@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCanonicalProjectedNativeSource
-import combinatorics.progressions.estimates.PreparedModularCanonicalDetectorThreshold
-import combinatorics.progressions.geometry.AllocatedCanonicalSpatialCoarseSource
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalProjectedNativeSource
+import Combinatorics.Progressions.Estimates.PreparedModularCanonicalDetectorThreshold
+import Combinatorics.Progressions.Geometry.AllocatedCanonicalSpatialCoarseSource
 
 namespace OAI
 

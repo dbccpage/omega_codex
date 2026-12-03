@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.PhaseMetricPositive
-import geometry.surface_immersion.atlas.PhaseMetricRegularity
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
-import geometry.surface_immersion.atlas.PhaseDiskNormalGluing
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricPositive
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRegularity
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Atlas.PhaseDiskNormalGluing
 
 namespace OAI
 

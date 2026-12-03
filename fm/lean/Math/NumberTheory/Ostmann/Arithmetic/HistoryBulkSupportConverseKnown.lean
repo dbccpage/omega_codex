@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseFrequency
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyGuardContextBridge
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseFrequency
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyGuardContextBridge
 
 namespace OAI
 

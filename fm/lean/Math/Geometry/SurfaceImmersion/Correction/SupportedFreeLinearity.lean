@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PerturbedFreeModeSize
-import geometry.surface_immersion.geometry.FiniteParametrixLinearity
+import Geometry.SurfaceImmersion.Correction.PerturbedFreeModeSize
+import Geometry.SurfaceImmersion.Geometry.FiniteParametrixLinearity
 
 namespace OAI
 

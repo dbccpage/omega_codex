@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Space
+import Analysis.C0Absorption.Space
 
 namespace OAI
 

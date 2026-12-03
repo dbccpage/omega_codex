@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphRowMoments
+import Analysis.KadisonKastler.GraphRowMoments
 
 namespace OAI
 

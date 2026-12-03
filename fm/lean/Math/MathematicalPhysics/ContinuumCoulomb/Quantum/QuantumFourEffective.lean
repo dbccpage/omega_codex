@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourCouplingScale
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourCouplingScale
 
 namespace OAI
 

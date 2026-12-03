@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedCableSerial
-import hierarchy.DescentGroupStageData
+import Hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentGroupStageData
 
 namespace OAI
 /-! # Distinct-neighbor ordinals and their fixed-capacity host table -/

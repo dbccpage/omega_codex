@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSelectorCapture
-import hierarchy.DescentNamedWidePrimitiveSources
-import hierarchy.DescentNamedOriginalFundedMiddle
-import hierarchy.DescentMountedOriginalFundedMiddle
+import Hierarchy.DescentNamedSelectorCapture
+import Hierarchy.DescentNamedWidePrimitiveSources
+import Hierarchy.DescentNamedOriginalFundedMiddle
+import Hierarchy.DescentMountedOriginalFundedMiddle
 
 namespace OAI
 /-! # The original dated program at the native terminal preflight and book addresses -/

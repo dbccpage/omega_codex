@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.operators.Regularize
-import analysis.hard_sphere.bridges.GaussianPacking
+import Analysis.HardSphere.Operators.Regularize
+import Analysis.HardSphere.Bridges.GaussianPacking
 
 namespace OAI
 

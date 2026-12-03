@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkResidentRun
-import computability.vpvnp.CompressorShrinkResidentHeaders
-import computability.vpvnp.CompressorShrinkSelectedScans
+import Computability.VPVNP.CompressorShrinkResidentRun
+import Computability.VPVNP.CompressorShrinkResidentHeaders
+import Computability.VPVNP.CompressorShrinkSelectedScans
 
 /-! # Cursors and probe addresses in the resident counter, append, and publication scans -/
 

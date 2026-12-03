@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.CellSymbols
-import measure_theory.falconer.angular.QuantitativeCaps
+import MeasureTheory.Falconer.Fourier.CellSymbols
+import MeasureTheory.Falconer.Angular.QuantitativeCaps
 
 namespace OAI
 

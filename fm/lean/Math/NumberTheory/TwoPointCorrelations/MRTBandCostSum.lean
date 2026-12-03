@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTBandMixedBound
-import number_theory.two_point_correlations.MRTLogBinEndpoints
+import NumberTheory.TwoPointCorrelations.MRTBandMixedBound
+import NumberTheory.TwoPointCorrelations.MRTLogBinEndpoints
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TracePairLeaf
-import three_flat.diagonal.TraceBucketImage
-import three_flat.ram.HistoryInitialSeed
+import ThreeFlat.Diagonal.TracePairLeaf
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.RAM.HistoryInitialSeed
 
 namespace OAI
 /-! # Exact physical sizes of each first trace or later relay leaf -/

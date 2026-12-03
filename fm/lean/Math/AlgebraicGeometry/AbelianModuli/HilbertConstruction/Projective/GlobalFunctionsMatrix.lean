@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GlobalFunctionsCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.SectionsKernelMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GlobalFunctionsCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.SectionsKernelMatrix
 
 /-! # Global Functions Matrix -/
 

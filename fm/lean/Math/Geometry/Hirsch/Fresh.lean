@@ -1,4 +1,4 @@
-import geometry.hirsch.Visibility
+import Geometry.Hirsch.Visibility
 
 noncomputable section
 

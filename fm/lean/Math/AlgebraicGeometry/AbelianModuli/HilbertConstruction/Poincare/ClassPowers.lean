@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.MultiplicationIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AtIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.MultiplicationIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AtIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassGroup
 
 /-! # Class Powers -/
 

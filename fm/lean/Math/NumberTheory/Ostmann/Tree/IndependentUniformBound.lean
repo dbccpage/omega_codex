@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.IndependentMajorants
+import NumberTheory.Ostmann.Tree.IndependentMajorants
 
 namespace OAI
 

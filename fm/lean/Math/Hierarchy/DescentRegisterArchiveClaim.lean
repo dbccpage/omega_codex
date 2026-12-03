@@ -1,10 +1,10 @@
-import hierarchy.DescentArchiveRegisterFlag
-import hierarchy.DescentReachedArgumentPointer
-import hierarchy.DescentRegisterArchiveInduction
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentChronologicalBundle
-import hierarchy.DescentArchivePalette
-import hierarchy.DescentRegisterArchiveSeedClaim
+import Hierarchy.DescentArchiveRegisterFlag
+import Hierarchy.DescentReachedArgumentPointer
+import Hierarchy.DescentRegisterArchiveInduction
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentArchivePalette
+import Hierarchy.DescentRegisterArchiveSeedClaim
 
 namespace OAI
 /-! # The actual primitive encoding, local node order and operand intervals along a path -/

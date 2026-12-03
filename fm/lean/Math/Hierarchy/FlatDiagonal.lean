@@ -1,9 +1,9 @@
-import hierarchy.FlatFieldTransfer
-import hierarchy.ExcludedCubeExpanders
-import hierarchy.GridProgrammed
-import hierarchy.CollapseDescent
-import hierarchy.TaggedWidthLimit
-import hierarchy.TaggedApproximation
+import Hierarchy.FlatFieldTransfer
+import Hierarchy.ExcludedCubeExpanders
+import Hierarchy.GridProgrammed
+import Hierarchy.CollapseDescent
+import Hierarchy.TaggedWidthLimit
+import Hierarchy.TaggedApproximation
 
 namespace OAI
 /-! # From the protocol, descent, lens and trace theorems to every spectral flat

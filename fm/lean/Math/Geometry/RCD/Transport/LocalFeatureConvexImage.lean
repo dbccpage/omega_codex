@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LocalMidpointFeatures
-import geometry.rcd.transport.ClosedMidpointConvex
+import Geometry.RCD.Transport.LocalMidpointFeatures
+import Geometry.RCD.Transport.ClosedMidpointConvex
 
 namespace OAI
 

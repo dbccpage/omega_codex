@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreCoefficient
-import number_theory.cubic_moment.theta.CubicThetaFreeCubeIndex
-import number_theory.cubic_moment.theta.CubicThetaFreeLocalVoronoi
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaFreeCubeIndex
+import NumberTheory.CubicMoment.Theta.CubicThetaFreeLocalVoronoi
 
 namespace OAI
 

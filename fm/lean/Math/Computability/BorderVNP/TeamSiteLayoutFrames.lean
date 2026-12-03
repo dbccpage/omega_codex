@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteLayout
+import Computability.BorderVNP.TeamSiteLayout
 
 /-! # Cutting raw register handoffs from a signed processor tape
 

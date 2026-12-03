@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferenceFieldSpecialization
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferenceTwistEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.DifferenceNonrealization
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.CartesianVanishingReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferenceFieldSpecialization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferenceTwistEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.DifferenceNonrealization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.CartesianVanishingReflection
 
 /-! # Difference Twist Field Vanishing -/
 

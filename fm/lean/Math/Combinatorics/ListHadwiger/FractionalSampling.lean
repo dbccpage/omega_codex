@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Fractional
+import Combinatorics.ListHadwiger.Fractional
 
 namespace OAI
 

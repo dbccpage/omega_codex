@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.JointSupportAnchors
-import analysis.riesz_rectifiability.flatness.ConditionedPlaneComparison
+import Analysis.RieszRectifiability.Foundations.JointSupportAnchors
+import Analysis.RieszRectifiability.Flatness.ConditionedPlaneComparison
 
 namespace OAI
 

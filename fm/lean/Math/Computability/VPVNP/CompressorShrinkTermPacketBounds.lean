@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkTermPackets
-import computability.vpvnp.CompressorOrdinalProgress
+import Computability.VPVNP.CompressorShrinkTermPackets
+import Computability.VPVNP.CompressorOrdinalProgress
 
 /-!
 # Work and data-arena bounds of the shrinking term packets

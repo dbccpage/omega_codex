@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ChernAdjoint
-import representation_theory.theta.geometric.LinePeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ChernAdjoint
+import RepresentationTheory.Theta.Geometric.LinePeriodPairing
 
 /-! # Poincare Period Pairing -/
 

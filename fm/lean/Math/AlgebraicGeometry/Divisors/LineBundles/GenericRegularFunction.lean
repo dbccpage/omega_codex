@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
-import algebraic_geometry.divisors.line_bundles.RegularDivisor
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.RegularDivisor
 
 /-! # Generic Regular Function -/
 

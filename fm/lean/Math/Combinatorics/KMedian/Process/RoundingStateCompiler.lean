@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.RoundingUniformStep
+import Combinatorics.KMedian.Process.RoundingUniformStep
 
 namespace OAI
 

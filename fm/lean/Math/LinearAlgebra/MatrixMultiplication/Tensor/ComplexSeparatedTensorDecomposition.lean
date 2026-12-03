@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.separation.ComplexFiniteSeparation
-import linear_algebra.matrix_multiplication.tensor.ComplexDotPairing
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexFiniteSeparation
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexDotPairing
 
 namespace OAI
 

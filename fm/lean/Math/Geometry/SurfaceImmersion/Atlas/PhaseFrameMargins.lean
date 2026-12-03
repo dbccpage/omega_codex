@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.NormalDenominatorMargins
-import geometry.surface_immersion.atlas.PhaseReparametrization
-import geometry.immersion.closed_surface.DenominatorBounds
+import Geometry.SurfaceImmersion.Geometry.NormalDenominatorMargins
+import Geometry.SurfaceImmersion.Atlas.PhaseReparametrization
+import Geometry.Immersion.ClosedSurface.DenominatorBounds
 
 namespace OAI
 

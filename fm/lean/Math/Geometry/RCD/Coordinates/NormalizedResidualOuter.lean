@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.LocalResidualOuterBound
-import geometry.rcd.coordinates.NormalizedFitEnergy
+import Geometry.RCD.Harmonic.LocalResidualOuterBound
+import Geometry.RCD.Coordinates.NormalizedFitEnergy
 
 namespace OAI
 

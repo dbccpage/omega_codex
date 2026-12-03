@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ModuleCechPullbackShort
-import algebraic_geometry.quotients.finite_descent.CechShort
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleCechPullbackShort
+import AlgebraicGeometry.Quotients.FiniteDescent.CechShort
 
 /-! # Cech Cover Construction Equality -/
 

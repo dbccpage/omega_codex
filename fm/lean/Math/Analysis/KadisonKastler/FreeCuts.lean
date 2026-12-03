@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeWordConstants
+import Analysis.KadisonKastler.FreeWordConstants
 
 namespace OAI
 

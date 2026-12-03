@@ -1,8 +1,8 @@
-import computability.quantum_factoring.BitStackRationalDivision
-import optimization.linear_programming.lattice.BitProjectorData
-import optimization.linear_programming.lattice.BitMatrixProcedures
-import optimization.linear_programming.lattice.BitList
-import optimization.linear_programming.lattice.BitGuarded
+import Computability.QuantumFactoring.BitStackRationalDivision
+import Optimization.LinearProgramming.Lattice.BitProjectorData
+import Optimization.LinearProgramming.Lattice.BitMatrixProcedures
+import Optimization.LinearProgramming.Lattice.BitList
+import Optimization.LinearProgramming.Lattice.BitGuarded
 
 /-! A uniform finite Boolean-stack program for each dense rational projector update. -/
 

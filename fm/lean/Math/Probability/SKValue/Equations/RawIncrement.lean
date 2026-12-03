@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.UniformGridRiemannBound
-import probability.sk_value.equations.FirstMomentPerturbation
+import Probability.SKValue.Evolution.UniformGridRiemannBound
+import Probability.SKValue.Equations.FirstMomentPerturbation
 
 namespace OAI
 

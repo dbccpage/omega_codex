@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.NormalizedRadialTests
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.NormalizedRadialTests
 
 namespace OAI
 

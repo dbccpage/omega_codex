@@ -1,6 +1,6 @@
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.CountedProcedure
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.CountedProcedure
 
 namespace OAI
 /-! # Counting native labels, registers and public operands of the terminal scan instructions -/

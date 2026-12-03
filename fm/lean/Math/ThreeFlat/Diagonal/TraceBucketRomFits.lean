@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBucketImage
-import three_flat.ram.TraceBucketCapacity
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.RAM.TraceBucketCapacity
 
 namespace OAI
 /-! # A genuine eleven-word trace table establishes the native word bounds -/

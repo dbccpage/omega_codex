@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.MixedCoordinateCalculus
+import Geometry.IsometricImmersion.Calculus.MixedCoordinateCalculus
 
 namespace OAI
 

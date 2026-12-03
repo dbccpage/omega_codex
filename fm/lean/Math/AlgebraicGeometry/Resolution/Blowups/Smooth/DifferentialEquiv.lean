@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialNaturality
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialNaturality
 import Mathlib.RingTheory.RingHom.Etale
 
 /-! # Differential Equiv -/

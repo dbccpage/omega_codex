@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GaussianExpectation
+import Analysis.TriangularHilbert.GaussianExpectation
 
 namespace OAI
 

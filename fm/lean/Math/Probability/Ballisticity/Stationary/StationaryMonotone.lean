@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayFiniteClasses
-import probability.ballisticity.estimates.ClassFinset
+import Probability.Ballisticity.Stationary.ArrayFiniteClasses
+import Probability.Ballisticity.Estimates.ClassFinset
 
 namespace OAI
 

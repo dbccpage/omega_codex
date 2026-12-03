@@ -1,5 +1,5 @@
-import hierarchy.DescentPriorArchiveLimits
-import hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentPriorArchiveLimits
+import Hierarchy.DescentDatedRegisterState
 
 namespace OAI
 /-! # The original argument, arity and role pages below each chronological cut -/

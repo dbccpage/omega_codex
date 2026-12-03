@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CentralNullHomotopy
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Components
+import NumberTheory.PadicHodge.IntegralComparison.CentralNullHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Components
 
 /-! # Punctured Homotopy -/
 

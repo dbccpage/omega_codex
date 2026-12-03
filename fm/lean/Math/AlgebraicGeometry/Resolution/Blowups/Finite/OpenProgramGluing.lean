@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.finite.OpenControlPrefixGluing
-import algebraic_geometry.resolution.blowups.control_prefix.EndpointOpenCover
-import algebraic_geometry.resolution.blowups.TraceOpenCoverDescent
+import AlgebraicGeometry.Resolution.Blowups.Finite.OpenControlPrefixGluing
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.EndpointOpenCover
+import AlgebraicGeometry.Resolution.Blowups.TraceOpenCoverDescent
 
 /-! # Open Program Gluing -/
 

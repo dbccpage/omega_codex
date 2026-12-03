@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.ContinuousSelection
+import Probability.FreeIsing.Martingales.ContinuousSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceMasked
-import analysis.lipschitz_hilbert.packets.PacketDataStoppingPrefix
-import analysis.lipschitz_hilbert.trees.SourceSelectedGoodEvent
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceMasked
+import Analysis.LipschitzHilbert.Packets.PacketDataStoppingPrefix
+import Analysis.LipschitzHilbert.Trees.SourceSelectedGoodEvent
 
 namespace OAI
 

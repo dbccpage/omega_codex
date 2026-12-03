@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sources.PhysicalMaximum
-import analysis.conductivity.sources.BranchCombine
-import analysis.conductivity.branching.PhysicalTraceTransport
+import Analysis.Conductivity.Sources.PhysicalMaximum
+import Analysis.Conductivity.Sources.BranchCombine
+import Analysis.Conductivity.Branching.PhysicalTraceTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNativeFrameDescriptor
+import Computability.VPVNP.PairNativeFrameDescriptor
 
 /-!
 # Uniform bound for the native terminal histogram address

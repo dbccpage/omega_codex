@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ReaderEnumeration
-import computability.multitape_weak_eth.VolumeBounds
+import Computability.MultitapeWeakETH.ReaderEnumeration
+import Computability.MultitapeWeakETH.VolumeBounds
 
 /-! # Exact enumeration with separate outer and local Boolean loops -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.AnnihilatorStates
+import Analysis.WeakInfiniteness.AnnihilatorStates
 
 namespace OAI
 

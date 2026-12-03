@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.TubeFiberCoordinates
+import MeasureTheory.Falconer.Geometry.TubeFiberCoordinates
 
 namespace OAI
 

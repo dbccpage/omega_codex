@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.RecursiveWords
+import Combinatorics.EditDistance.RecursiveWords
 
 namespace OAI
 

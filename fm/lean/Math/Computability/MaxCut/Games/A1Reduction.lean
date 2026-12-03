@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.UpperMobius
+import Computability.MaxCut.Games.UpperMobius
 
 namespace OAI
 

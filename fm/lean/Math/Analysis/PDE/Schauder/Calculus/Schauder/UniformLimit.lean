@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.SolutionCauchy
+import Analysis.PDE.Schauder.Calculus.Schauder.SolutionCauchy
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 
 /-! Uniform completeness in a quantitative form suitable for Newtonian derivative limits. -/

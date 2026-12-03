@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.AngularPowerDynkin
+import Probability.SLE.AngularPowerDynkin
 
 namespace OAI
 

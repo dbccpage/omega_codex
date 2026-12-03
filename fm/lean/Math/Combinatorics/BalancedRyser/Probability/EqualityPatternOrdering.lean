@@ -1,6 +1,6 @@
 import Mathlib.Data.List.NodupEquivFin
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.SmallReusePermutation
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.SmallReusePermutation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.SpreadFactorArrows
-import algebraic_geometry.pel_moduli.cm_points.GenericIntegralAction
-import algebraic_geometry.pel_moduli.cm_points.ActionTransport
+import AlgebraicGeometry.PELModuli.CMPoints.SpreadFactorArrows
+import AlgebraicGeometry.PELModuli.CMPoints.GenericIntegralAction
+import AlgebraicGeometry.PELModuli.CMPoints.ActionTransport
 
 /-! # Spread Actions -/
 

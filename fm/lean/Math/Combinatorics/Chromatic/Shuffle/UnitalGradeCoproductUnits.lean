@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalCoproductUnits
-import combinatorics.chromatic.shuffle.UnitalTensorGradeInclusion
+import Combinatorics.Chromatic.Shuffle.UnitalCoproductUnits
+import Combinatorics.Chromatic.Shuffle.UnitalTensorGradeInclusion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.InvariantFormsRealization
-import representation_theory.theta.geometric.affine.IdentityDimension
+import RepresentationTheory.Theta.Geometric.InvariantFormsRealization
+import RepresentationTheory.Theta.Geometric.Affine.IdentityDimension
 
 /-! # Group Holomorphic Lift -/
 

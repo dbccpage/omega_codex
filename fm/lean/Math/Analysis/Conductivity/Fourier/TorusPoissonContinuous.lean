@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.TorusPoissonFlow
-import analysis.conductivity.fourier.TorusFourierSmooth
+import Analysis.Conductivity.Fourier.TorusPoissonFlow
+import Analysis.Conductivity.Fourier.TorusFourierSmooth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarRoundingBalls
-import measure_theory.falconer.geometry.ScalarWeakProjection
+import MeasureTheory.Falconer.Geometry.ScalarRoundingBalls
+import MeasureTheory.Falconer.Geometry.ScalarWeakProjection
 
 namespace OAI
 

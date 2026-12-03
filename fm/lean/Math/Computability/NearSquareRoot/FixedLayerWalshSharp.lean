@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerWalshProfile
-import computability.near_square_root.SynchronizedPermutationBudgetInput
-import computability.near_square_root.PhysicalWalshRouterClock
+import Computability.NearSquareRoot.FixedLayerWalshProfile
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetInput
+import Computability.NearSquareRoot.PhysicalWalshRouterClock
 
 /-! # Packed recursive traces at the Walsh row's sparse clock -/
 

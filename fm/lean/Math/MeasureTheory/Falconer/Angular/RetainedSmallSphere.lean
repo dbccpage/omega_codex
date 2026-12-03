@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.SingleSphereRadial
+import MeasureTheory.Falconer.Radial.SingleSphereRadial
 
 namespace OAI
 

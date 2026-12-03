@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.UnitFlowSmoothing
-import number_theory.duke_prime_degree.geometry.RootContraction
-import number_theory.prime_packets.ErgodicDecomposition
+import NumberTheory.DukePrimeDegree.Dynamics.UnitFlowSmoothing
+import NumberTheory.DukePrimeDegree.Geometry.RootContraction
+import NumberTheory.PrimePackets.ErgodicDecomposition
 
 namespace OAI
 

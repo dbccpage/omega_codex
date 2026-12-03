@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmittedReportedRouteData
-import computability.border_vnp.DiagonalRoutedReportProposals
+import Computability.BorderVNP.DiagonalAdmittedReportedRouteData
+import Computability.BorderVNP.DiagonalRoutedReportProposals
 
 /-! # Transporting a physical report and its route through one source equivalence -/
 

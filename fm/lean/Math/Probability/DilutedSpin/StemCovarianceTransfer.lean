@@ -1,4 +1,4 @@
-import probability.diluted_spin.DoubledStemProjection
+import Probability.DilutedSpin.DoubledStemProjection
 
 namespace OAI
 

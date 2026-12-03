@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ProjectedNativeCoefficient
-import combinatorics.progressions.estimates.RealImageFactorCorrection
-import combinatorics.progressions.linear.RefilteredKernelConstantBounds
+import Combinatorics.Progressions.Estimates.ProjectedNativeCoefficient
+import Combinatorics.Progressions.Estimates.RealImageFactorCorrection
+import Combinatorics.Progressions.Linear.RefilteredKernelConstantBounds
 
 namespace OAI
 

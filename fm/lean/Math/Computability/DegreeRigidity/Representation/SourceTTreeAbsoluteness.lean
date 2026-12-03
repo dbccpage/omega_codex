@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticTreeDescent
-import computability.degree_rigidity.set_models.InternalNaturalRelationReal
+import Computability.DegreeRigidity.Computability.ArithmeticTreeDescent
+import Computability.DegreeRigidity.SetModels.InternalNaturalRelationReal
 
 namespace OAI
 

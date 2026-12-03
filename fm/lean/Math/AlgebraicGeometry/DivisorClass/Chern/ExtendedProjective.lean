@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ExtendComponentProjectiveMap
-import algebraic_geometry.divisor_class.chern.GeneratingNaturality
-import algebraic_geometry.divisor_class.chern.ComponentCohomologyExtension
+import AlgebraicGeometry.DivisorClass.Chern.ExtendComponentProjectiveMap
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingNaturality
+import AlgebraicGeometry.DivisorClass.Chern.ComponentCohomologyExtension
 
 /-! # Extended Projective -/
 

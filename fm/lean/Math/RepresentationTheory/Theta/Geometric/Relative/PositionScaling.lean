@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePositionTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.ScalarLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePositionTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.ScalarLattices
 
 /-! # Position Scaling -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.trace.DualityComplex
-import number_theory.padic_hodge.integral_comparison.DualHomologyTransport
+import NumberTheory.PadicHodge.IntegralComparison.Trace.DualityComplex
+import NumberTheory.PadicHodge.IntegralComparison.DualHomologyTransport
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Duality Homology -/

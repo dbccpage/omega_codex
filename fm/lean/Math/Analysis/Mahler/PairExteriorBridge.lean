@@ -1,4 +1,4 @@
-import analysis.mahler.PairTransgression
+import Analysis.Mahler.PairTransgression
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.OriginalScalarizationCauchy
-import analysis.conductivity.variational.PhysicalOpenVoltage
+import Analysis.Conductivity.Scalarization.OriginalScalarizationCauchy
+import Analysis.Conductivity.Variational.PhysicalOpenVoltage
 
 namespace OAI
 

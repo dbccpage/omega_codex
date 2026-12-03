@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.TrimmedBoundaryCertificates
+import Computability.DegreeRigidity.OrdinalCodes.TrimmedBoundaryCertificates
 
 namespace OAI
 

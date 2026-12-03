@@ -1,6 +1,6 @@
-import algebraic_geometry.abhyankar_sathaye.FiberFormulas
-import algebraic_geometry.abhyankar_sathaye.LinearPresentation
-import algebraic_geometry.abhyankar_sathaye.Stabilization
+import AlgebraicGeometry.AbhyankarSathaye.FiberFormulas
+import AlgebraicGeometry.AbhyankarSathaye.LinearPresentation
+import AlgebraicGeometry.AbhyankarSathaye.Stabilization
 
 namespace OAI
 

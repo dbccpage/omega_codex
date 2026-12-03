@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.InwardMaskSelection
-import analysis.circle_domains.topology.QuotientDiskTopology
-import analysis.circle_domains.rigidity.AssembledMaskedModel
+import Analysis.CircleDomains.Rigidity.InwardMaskSelection
+import Analysis.CircleDomains.Topology.QuotientDiskTopology
+import Analysis.CircleDomains.Rigidity.AssembledMaskedModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.ShapeTopology
+import Dynamics.StandardMap.ShapeTopology
 
 namespace OAI
 

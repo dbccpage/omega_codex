@@ -1,4 +1,4 @@
-import analysis.littlewood.Model
+import Analysis.Littlewood.Model
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedMeasurable
-import analysis.coulomb_ionization.thomas_fermi.PatchGapMeasurable
-import analysis.coulomb_ionization.field_analysis.CoreFieldRegularity
-import analysis.coulomb_ionization.field_analysis.RetainedPatchDensity
+import Analysis.CoulombIonization.FieldAnalysis.RetainedMeasurable
+import Analysis.CoulombIonization.ThomasFermi.PatchGapMeasurable
+import Analysis.CoulombIonization.FieldAnalysis.CoreFieldRegularity
+import Analysis.CoulombIonization.FieldAnalysis.RetainedPatchDensity
 
 namespace OAI
 

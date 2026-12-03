@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CentralTypeTranslation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.Types
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NormalizedCentral
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CentralTypeTranslation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.Types
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NormalizedCentral
 
 /-! # Identity -/
 

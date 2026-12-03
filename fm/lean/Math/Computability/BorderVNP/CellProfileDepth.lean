@@ -1,5 +1,5 @@
-import computability.border_vnp.CellProfileGenerator
-import computability.border_vnp.CellGeneratorDepth
+import Computability.BorderVNP.CellProfileGenerator
+import Computability.BorderVNP.CellGeneratorDepth
 
 /-! # Fixed interpreter depths for the complete profile descriptor -/
 

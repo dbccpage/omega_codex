@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCommutativeSheaf
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardExactness
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCommutativeSheaf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardExactness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafKernels
 
 /-! # Picard Commutative -/
 

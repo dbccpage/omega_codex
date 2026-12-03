@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientChange
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForgetNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForgetNaturality
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-! # Coefficient Total -/

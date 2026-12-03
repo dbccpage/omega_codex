@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.compression.CircuitBitBound
-import combinatorics.k_median.compression.RationalScaling
-import combinatorics.k_median.compression.GaussianTabulated
+import Combinatorics.KMedian.Compression.CircuitBitBound
+import Combinatorics.KMedian.Compression.RationalScaling
+import Combinatorics.KMedian.Compression.GaussianTabulated
 
 namespace OAI
 

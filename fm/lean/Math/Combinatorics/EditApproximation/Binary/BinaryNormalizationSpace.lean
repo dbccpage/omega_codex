@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryOnlineRangeSpace
-import combinatorics.edit_approximation.binary.BitQuerySpace
-import combinatorics.edit_approximation.binary.BitQueryNormalize
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryOnlineRangeSpace
+import Combinatorics.EditApproximation.Binary.BitQuerySpace
+import Combinatorics.EditApproximation.Binary.BitQueryNormalize
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

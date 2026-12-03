@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.adelic_splitting.Normalization
-import representation_theory.weil.adelic_splitting.RationalLevi
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.AdelicSplitting.Normalization
+import RepresentationTheory.Weil.AdelicSplitting.RationalLevi
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 
 /-! # Corrected Normalization Analysis -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.MarkedDiagram
+import AlgebraicGeometry.CharacterVarieties.Cutting.MarkedDiagram
 
 namespace OAI
 

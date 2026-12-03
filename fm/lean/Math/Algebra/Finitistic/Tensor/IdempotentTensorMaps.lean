@@ -1,4 +1,4 @@
-import algebra.finitistic.tensor.IdempotentTensor
+import Algebra.Finitistic.Tensor.IdempotentTensor
 import Mathlib.Algebra.Module.Projective
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FiniteSmallCorner
-import analysis.commutator.MatrixCommute
-import analysis.commutator.MatrixCornerInclusion
+import Analysis.Commutator.FiniteSmallCorner
+import Analysis.Commutator.MatrixCommute
+import Analysis.Commutator.MatrixCornerInclusion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticNormCharacter
-import representation_theory.weil.local.RealLevi
+import RepresentationTheory.Theta.Adelic.QuadraticNormCharacter
+import RepresentationTheory.Weil.Local.RealLevi
 
 /-! # Real Norm Gaussian -/
 

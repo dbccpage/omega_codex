@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.Nodes
-import linear_algebra.spectral_books.MarkedRelocation
-import linear_algebra.spectral_books.DiagonalProduct
+import LinearAlgebra.SpectralBooks.SiteTensor.Nodes
+import LinearAlgebra.SpectralBooks.MarkedRelocation
+import LinearAlgebra.SpectralBooks.DiagonalProduct
 
 /-! # The identity wire at the root of the relocation tree
 

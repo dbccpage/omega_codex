@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshFrontSquareJoint
-import computability.near_square_root.PhysicalWalshCompileElementaryFull
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareJoint
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryFull
 
 /-! # The same front-gate command realizes slow and sharp executions -/
 

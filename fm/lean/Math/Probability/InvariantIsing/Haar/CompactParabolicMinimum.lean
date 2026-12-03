@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticMinimumCalculus
+import Probability.InvariantIsing.Magnetic.MagneticMinimumCalculus
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

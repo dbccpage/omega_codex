@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELAdapters
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicPoincare
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardGroupMap
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELAdapters
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicPoincare
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardGroupMap
 
 /-! # PEL Family -/
 

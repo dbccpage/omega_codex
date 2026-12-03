@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRangeCalibration
-import hierarchy.DescentNamedScalarPrintRoom
+import Hierarchy.DescentTerminalRangeCalibration
+import Hierarchy.DescentNamedScalarPrintRoom
 
 namespace OAI
 /-! # The named terminal preflight's actual scalar menu arguments -/

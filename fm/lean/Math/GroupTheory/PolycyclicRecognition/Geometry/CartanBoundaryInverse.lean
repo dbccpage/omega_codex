@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayCompactCollapse
-import group_theory.polycyclic_recognition.geometry.BoundaryInverseShadow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayCompactCollapse
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryInverseShadow
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.PeriodicPartition
+import Probability.ClassicalON.PeriodicPartition
 
 namespace OAI
 

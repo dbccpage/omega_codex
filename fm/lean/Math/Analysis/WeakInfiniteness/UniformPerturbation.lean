@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.PerturbationRows
-import analysis.weak_infiniteness.SupportedSeparation
-import analysis.weak_infiniteness.UniformGap
+import Analysis.WeakInfiniteness.PerturbationRows
+import Analysis.WeakInfiniteness.SupportedSeparation
+import Analysis.WeakInfiniteness.UniformGap
 
 namespace OAI
 

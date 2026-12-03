@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
-import algebraic_geometry.pel_moduli.integral_model.PolarizationFiberLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationFiberLine
 
 /-! # Polarization Line Transport -/
 

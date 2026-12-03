@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOneGiantDiagonal
-import number_theory.ostmann.arithmetic.MovingTemplateWeightedSupport
+import NumberTheory.Ostmann.Arithmetic.MovingOneGiantDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateWeightedSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ComplexNormalEq
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalEq
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Normed.Operator.Prod
 import Mathlib.Topology.Algebra.Module.Equiv

@@ -1,5 +1,5 @@
-import computability.border_vnp.Model
-import computability.vpvnp.Classes
+import Computability.BorderVNP.Model
+import Computability.VPVNP.Classes
 import Mathlib.Algebra.MvPolynomial.CommRing
 
 /-!

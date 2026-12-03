@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.BalancedTensorComparisonMaps
-import algebra.auslander_reiten.modules.FiniteModuleEvaluation
+import Algebra.AuslanderReiten.Tensor.BalancedTensorComparisonMaps
+import Algebra.AuslanderReiten.Modules.FiniteModuleEvaluation
 
 namespace OAI
 

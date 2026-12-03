@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeCompletedAdjoint
-import number_theory.cubic_moment.theta.CubicThetaPrimeWeakLift
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeCompletedAdjoint
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeWeakLift
 
 namespace OAI
 

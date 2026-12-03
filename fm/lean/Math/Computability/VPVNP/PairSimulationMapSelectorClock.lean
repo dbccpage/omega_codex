@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapSelectors
-import computability.vpvnp.PairSimulationAnchorClock
+import Computability.VPVNP.PairSimulationMapSelectors
+import Computability.VPVNP.PairSimulationAnchorClock
 
 /-!
 # Exact time for a successful map selector phase

@@ -1,7 +1,7 @@
-import analysis.operator_algebra.IntertwinerCompression
-import analysis.operator_algebra.StandardCommutantOpposite
-import analysis.nuclearity.CPFaithfulRestriction
-import analysis.modular_theory.CommutantExpectation
+import Analysis.OperatorAlgebra.IntertwinerCompression
+import Analysis.OperatorAlgebra.StandardCommutantOpposite
+import Analysis.Nuclearity.CPFaithfulRestriction
+import Analysis.ModularTheory.CommutantExpectation
 
 namespace OAI
 

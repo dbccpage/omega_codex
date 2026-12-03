@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.ProperCoherentCoefficient
-import algebraic_geometry.crystalline.cohomology.base.ModuleCoefficientPresheaf
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
-import number_theory.padic_hodge.integral_comparison.finite.ScalarRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCoherentCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ModuleCoefficientPresheaf
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ScalarRestriction
 
 /-! # Proper Coherent Cech -/
 

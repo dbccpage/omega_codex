@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.DenseInterpolation
+import SetTheory.PartitionPrinciple.Forcing.DenseInterpolation
 
 namespace OAI
 

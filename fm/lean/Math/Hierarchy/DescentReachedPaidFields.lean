@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedScalarVenue
-import hierarchy.DescentReachedDonorSlots
-import hierarchy.DescentPaidResidentLand
-import hierarchy.DescentPaidResidentCensus
+import Hierarchy.DescentReachedScalarVenue
+import Hierarchy.DescentReachedDonorSlots
+import Hierarchy.DescentPaidResidentLand
+import Hierarchy.DescentPaidResidentCensus
 
 namespace OAI
 /-! # The paid census from the issued seven actor venues and predecessor counters -/

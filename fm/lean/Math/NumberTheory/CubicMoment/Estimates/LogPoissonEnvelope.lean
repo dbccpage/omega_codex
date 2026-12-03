@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PoissonAbsoluteDyad
-import number_theory.cubic_moment.estimates.FullPrimeMellinEnvelope
+import NumberTheory.CubicMoment.Estimates.PoissonAbsoluteDyad
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellinEnvelope
 
 namespace OAI
 

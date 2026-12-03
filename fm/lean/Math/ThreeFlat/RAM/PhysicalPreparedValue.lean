@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalPreludeRun
-import three_flat.ram.PhysicalPreparedMachine
-import three_flat.ram.PhysicalRawTape
-import three_flat.ram.PhysicalExternalOnly
+import ThreeFlat.RAM.PhysicalPreludeRun
+import ThreeFlat.RAM.PhysicalPreparedMachine
+import ThreeFlat.RAM.PhysicalRawTape
+import ThreeFlat.RAM.PhysicalExternalOnly
 
 namespace OAI
 /-! # The H evaluator starting from the actual paired external memory -/

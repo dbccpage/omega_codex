@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartEnergyBounds
-import geometry.nodal_sets.charts.SphereFiniteChartL2Comparison
-import geometry.nodal_sets.elliptic.RealCubeEnergyCompactness
+import Geometry.NodalSets.Charts.SphereChartEnergyBounds
+import Geometry.NodalSets.Charts.SphereFiniteChartL2Comparison
+import Geometry.NodalSets.Elliptic.RealCubeEnergyCompactness
 
 namespace OAI
 

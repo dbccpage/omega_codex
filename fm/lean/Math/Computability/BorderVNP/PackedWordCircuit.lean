@@ -1,7 +1,7 @@
-import computability.border_vnp.CrossingParallelFrame
-import computability.border_vnp.ParseBatchWordArithmetic
-import computability.border_vnp.ParseBatchVerifierCountWords
-import computability.vpvnp.VerifierMachineSplice
+import Computability.BorderVNP.CrossingParallelFrame
+import Computability.BorderVNP.ParseBatchWordArithmetic
+import Computability.BorderVNP.ParseBatchVerifierCountWords
+import Computability.VPVNP.VerifierMachineSplice
 
 /-! # Shared Boolean circuits for public width calculations
 

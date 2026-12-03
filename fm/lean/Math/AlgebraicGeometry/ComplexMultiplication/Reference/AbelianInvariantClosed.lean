@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.AbelianInvariantGlobal
-import algebraic_geometry.abelian_variety.InvariantClosed
+import AlgebraicGeometry.ComplexMultiplication.Reference.AbelianInvariantGlobal
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
 
 /-! # Abelian Invariant Closed -/
 

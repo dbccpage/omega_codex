@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CechBaseTmul
-import algebraic_geometry.quotients.finite_descent.CechPullbackComponents
-import algebraic_geometry.quotients.finite_descent.CechScalarComponents
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseTmul
+import AlgebraicGeometry.Quotients.FiniteDescent.CechPullbackComponents
+import AlgebraicGeometry.Quotients.FiniteDescent.CechScalarComponents
 
 /-! # Cech Base Change Components -/
 

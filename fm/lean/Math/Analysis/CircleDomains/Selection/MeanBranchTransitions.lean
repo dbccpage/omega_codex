@@ -1,7 +1,7 @@
-import analysis.circle_domains.transfer.LogarithmicCutCharts
-import analysis.circle_domains.selection.LiftedMeanBands
-import analysis.circle_domains.selection.GeometricIndexPeriod
-import analysis.circle_domains.selection.LocalBandTransitions
+import Analysis.CircleDomains.Transfer.LogarithmicCutCharts
+import Analysis.CircleDomains.Selection.LiftedMeanBands
+import Analysis.CircleDomains.Selection.GeometricIndexPeriod
+import Analysis.CircleDomains.Selection.LocalBandTransitions
 
 namespace OAI
 

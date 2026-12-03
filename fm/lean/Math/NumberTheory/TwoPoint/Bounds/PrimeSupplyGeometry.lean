@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePrimeBands
+import NumberTheory.TwoPoint.Fourier.ModFivePrimeBands
 
 namespace OAI
 

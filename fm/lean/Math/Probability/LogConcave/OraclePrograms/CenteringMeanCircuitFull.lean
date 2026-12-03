@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.sampling.VelocityJointLip
-import probability.log_concave.complexity.KernelAnalyticNormalizedBudget
-import probability.log_concave.sampling.StationaryMeanTarget
+import Probability.LogConcave.Sampling.VelocityJointLip
+import Probability.LogConcave.Complexity.KernelAnalyticNormalizedBudget
+import Probability.LogConcave.Sampling.StationaryMeanTarget
 
 namespace OAI
 

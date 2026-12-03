@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.ScalarExtensionOn
-import algebraic_geometry.crystalline.cohomology.semilinear.HomologyRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.ScalarExtensionOn
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.HomologyRestriction
 
 /-! # Base Change Homology -/
 

@@ -1,6 +1,6 @@
-import algebra.depth_five.ActualCircuitRank
-import algebra.depth_five.ActualImmRank
-import algebra.depth_five.LowerAsymptotics
+import Algebra.DepthFive.ActualCircuitRank
+import Algebra.DepthFive.ActualImmRank
+import Algebra.DepthFive.LowerAsymptotics
 
 namespace OAI
 

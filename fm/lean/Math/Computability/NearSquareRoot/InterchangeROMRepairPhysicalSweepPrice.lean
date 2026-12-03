@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepCost
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepCost
 
 /-! # Effective scan factors for an entire packed spectral leaf -/
 

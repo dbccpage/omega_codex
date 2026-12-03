@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleSectionIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleSectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardSections
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-! # Spec Global Section Identities -/

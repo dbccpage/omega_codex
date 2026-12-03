@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.EVIConvexity
+import Analysis.RCDHeat.EVIConvexity
 
 namespace OAI
 

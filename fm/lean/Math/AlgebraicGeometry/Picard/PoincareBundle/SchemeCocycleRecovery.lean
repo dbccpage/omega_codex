@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SchemeCocycleCoordinates
-import algebraic_geometry.picard.poincare_bundle.UniversalCocycleProduct
-import algebraic_geometry.picard.poincare_bundle.finite.CocycleSchemeValues
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeCocycleCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.UniversalCocycleProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.CocycleSchemeValues
 
 /-! # Scheme Cocycle Recovery -/
 

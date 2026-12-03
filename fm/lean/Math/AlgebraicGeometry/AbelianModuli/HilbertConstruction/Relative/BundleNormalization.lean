@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.BundleIsoSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.FiberComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundlePullbackNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.BundleIsoSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.FiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundlePullbackNormalization
 
 /-! # Bundle Normalization -/
 

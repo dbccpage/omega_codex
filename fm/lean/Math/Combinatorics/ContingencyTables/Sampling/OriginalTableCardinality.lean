@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.OriginalTableBox
-import combinatorics.contingency_tables.machines.FirstSuccessProgram
+import Combinatorics.ContingencyTables.Sampling.OriginalTableBox
+import Combinatorics.ContingencyTables.Machines.FirstSuccessProgram
 
 namespace OAI
 

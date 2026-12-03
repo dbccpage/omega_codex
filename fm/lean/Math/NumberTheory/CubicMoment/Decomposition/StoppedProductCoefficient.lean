@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallBStoppedAlphaEnergy
+import NumberTheory.CubicMoment.Estimates.SmallBStoppedAlphaEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.DyadicLineGrid
+import Analysis.LipschitzHilbert.Trees.DyadicLineGrid
 import Mathlib.Data.Int.Interval
 
 namespace OAI

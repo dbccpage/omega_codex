@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedCenteredShortJointGoodData
-import combinatorics.progressions.geometry.JointExceptionalSpatialWidthBudget
+import Combinatorics.Progressions.Estimates.PreparedCenteredShortJointGoodData
+import Combinatorics.Progressions.Geometry.JointExceptionalSpatialWidthBudget
 
 namespace OAI
 

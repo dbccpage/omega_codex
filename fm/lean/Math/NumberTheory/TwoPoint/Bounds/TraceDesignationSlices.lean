@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ProhibitedTraceTerms
+import NumberTheory.TwoPoint.Walks.ProhibitedTraceTerms
 
 namespace OAI
 

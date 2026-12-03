@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.FiniteSourceCoordinates
-import algebra.auslander_reiten.hom_complex.FullHomShiftedIdentity
-import algebra.auslander_reiten.coordinates.IteratedShiftNaturality
+import Algebra.AuslanderReiten.Coordinates.FiniteSourceCoordinates
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedIdentity
+import Algebra.AuslanderReiten.Coordinates.IteratedShiftNaturality
 
 namespace OAI
 

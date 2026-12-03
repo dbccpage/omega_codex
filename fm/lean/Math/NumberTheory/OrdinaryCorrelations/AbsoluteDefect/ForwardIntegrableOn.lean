@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.AeNotNatTranslate
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AeNotNatTranslate
 
 namespace OAI
 

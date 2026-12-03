@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.ProjectedDirections
-import measure_theory.falconer.estimates.SphericalEnergy
+import MeasureTheory.Falconer.Angular.ProjectedDirections
+import MeasureTheory.Falconer.Estimates.SphericalEnergy
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

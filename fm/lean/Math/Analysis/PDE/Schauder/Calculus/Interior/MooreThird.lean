@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.ThirdPointwise
-import analysis.pde.schauder.calculus.interior.MooreEquation
+import Analysis.PDE.Schauder.Calculus.Interior.ThirdPointwise
+import Analysis.PDE.Schauder.Calculus.Interior.MooreEquation
 
 noncomputable section
 open Set Metric InnerProductSpace

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PerturbationCoefficientLaw
+import Combinatorics.Progressions.Probability.PerturbationCoefficientLaw
 
 namespace OAI
 

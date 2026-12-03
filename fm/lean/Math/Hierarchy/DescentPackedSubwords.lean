@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Splitting an existing packed word into smaller dyadic lane groups -/

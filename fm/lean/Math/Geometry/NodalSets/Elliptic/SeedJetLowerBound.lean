@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import geometry.nodal_sets.elliptic.UniformContact
+import Geometry.NodalSets.Elliptic.UniformContact
 
 namespace OAI
 

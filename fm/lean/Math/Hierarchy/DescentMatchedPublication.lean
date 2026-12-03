@@ -1,7 +1,7 @@
-import hierarchy.DescentMatchedPairGraph
-import hierarchy.DescentMatchedPairSweep
-import hierarchy.DescentPackingBalanceWords
-import hierarchy.DescentMatchedTableOrder
+import Hierarchy.DescentMatchedPairGraph
+import Hierarchy.DescentMatchedPairSweep
+import Hierarchy.DescentPackingBalanceWords
+import Hierarchy.DescentMatchedTableOrder
 
 namespace OAI
 /-! # Actual native color-pair records in the complete final nine-word table -/

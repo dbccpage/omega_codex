@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Weights
+import LinearAlgebra.MatrixExponent.Rectangle.Weights
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 namespace OAI.LinearAlgebra.MatrixExponent.Rectangle

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.FiniteEtaleDualBasis
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtaleDualBasis
 
 /-! # Trace Duality -/
 

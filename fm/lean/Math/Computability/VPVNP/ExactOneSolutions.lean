@@ -1,5 +1,5 @@
-import computability.vpvnp.ExactOneFirst
-import computability.vpvnp.ExactOneClauses
+import Computability.VPVNP.ExactOneFirst
+import Computability.VPVNP.ExactOneClauses
 
 /-!
 # The parsimonious conversion from CNF to exact-one constraints

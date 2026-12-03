@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Formula
+import Algebra.FormulaHitting.Formula
 import Mathlib.Algebra.FreeMonoid.Basic
 import Mathlib.Algebra.MonoidAlgebra.Basic
 

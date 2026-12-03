@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.PivotExecution
-import combinatorics.sharp_ramsey.execution.ExecutedSupportTrim
+import Combinatorics.SharpRamsey.Trees.PivotExecution
+import Combinatorics.SharpRamsey.Execution.ExecutedSupportTrim
 
 namespace OAI
 

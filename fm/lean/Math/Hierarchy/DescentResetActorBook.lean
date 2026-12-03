@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStencilActors
-import hierarchy.DescentSharedBookImage
-import hierarchy.DescentIssuedSharedBook
+import Hierarchy.DescentResetStencilActors
+import Hierarchy.DescentSharedBookImage
+import Hierarchy.DescentIssuedSharedBook
 
 namespace OAI
 /-! # Physical candidate counts for every legal fallback shape -/

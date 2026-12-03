@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.LocalizedSiftingAlmostPeriods
-import combinatorics.progressions.estimates.MatchedFlatDecay
-import combinatorics.progressions.estimates.PeelingCellCaps
-import combinatorics.progressions.estimates.PeelingChildBound
-import combinatorics.progressions.estimates.RefinementErrorNormalization
+import Combinatorics.Progressions.Estimates.LocalizedSiftingAlmostPeriods
+import Combinatorics.Progressions.Estimates.MatchedFlatDecay
+import Combinatorics.Progressions.Estimates.PeelingCellCaps
+import Combinatorics.Progressions.Estimates.PeelingChildBound
+import Combinatorics.Progressions.Estimates.RefinementErrorNormalization
 
 namespace OAI
 

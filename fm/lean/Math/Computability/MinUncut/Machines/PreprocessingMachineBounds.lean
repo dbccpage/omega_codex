@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingPaddingOffsets
-import computability.min_uncut.pcp.ExpanderRowControl
+import Computability.MinUncut.PCP.PreprocessingPaddingOffsets
+import Computability.MinUncut.PCP.ExpanderRowControl
 
 namespace OAI
 

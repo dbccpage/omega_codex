@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealSheaf
-import algebraic_geometry.resolution.blowups.global_controlled.Factorization
-import algebraic_geometry.resolution.blowups.affine.KernelOrderEquiv
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Factorization
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelOrderEquiv
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
 
 /-! # Principal Colon Factorization -/
 

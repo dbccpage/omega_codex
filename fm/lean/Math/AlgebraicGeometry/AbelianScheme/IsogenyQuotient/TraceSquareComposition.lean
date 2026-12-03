@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedTraceBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormSquareComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedTraceBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormSquareComposition
 
 /-! # Trace Square Composition -/
 

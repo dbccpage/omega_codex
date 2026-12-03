@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.CompactHeatOsmoticRegular
-import geometry.rcd.heat.CompactHeatOsmoticTransfer
-import geometry.rcd.heat.CompactHeatUniformDensity
-import geometry.rcd.coordinates.FixedGaugeRegularGradient
-import geometry.rcd.heat.BoundedHeatMixedMovingDensity
+import Geometry.RCD.Coordinates.CompactHeatOsmoticRegular
+import Geometry.RCD.Heat.CompactHeatOsmoticTransfer
+import Geometry.RCD.Heat.CompactHeatUniformDensity
+import Geometry.RCD.Coordinates.FixedGaugeRegularGradient
+import Geometry.RCD.Heat.BoundedHeatMixedMovingDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.IndependenceMoments
+import Analysis.KadisonKastler.IndependenceMoments
 import Mathlib.Algebra.Group.Conj
 
 namespace OAI

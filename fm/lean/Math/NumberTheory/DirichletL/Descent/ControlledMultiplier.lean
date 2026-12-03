@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ActiveReflection
+import NumberTheory.DirichletL.Descent.ActiveReflection
 
 namespace OAI
 

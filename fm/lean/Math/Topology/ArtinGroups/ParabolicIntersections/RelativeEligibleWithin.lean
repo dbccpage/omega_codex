@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativeAllEligible
-import topology.artin_groups.parabolic_intersections.PointedCosetProduct
+import Topology.ArtinGroups.ParabolicIntersections.RelativeAllEligible
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetProduct
 
 namespace OAI
 

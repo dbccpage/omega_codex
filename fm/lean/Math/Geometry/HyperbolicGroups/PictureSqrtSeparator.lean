@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.TreePathIntDepth
-import geometry.hyperbolic_groups.AnnularSeparator
-import geometry.hyperbolic_groups.PictureBFSSeparator
-import geometry.hyperbolic_groups.PictureRootSeparator
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.TreePathIntDepth
+import Geometry.HyperbolicGroups.AnnularSeparator
+import Geometry.HyperbolicGroups.PictureBFSSeparator
+import Geometry.HyperbolicGroups.PictureRootSeparator
 
 namespace OAI
 

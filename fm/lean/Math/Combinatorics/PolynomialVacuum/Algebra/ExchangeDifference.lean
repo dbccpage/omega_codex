@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.ExchangeDiscrepancy
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDiscrepancy
 
 namespace OAI
 

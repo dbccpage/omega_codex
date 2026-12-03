@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RealAnnihilatorCorrections
+import Combinatorics.Progressions.Estimates.RealAnnihilatorCorrections
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.footprints.ProjectionDefinitions
-import geometry.cylinder_covering.radial.RiemannDefinitions
+import Geometry.CylinderCovering.Footprints.ProjectionDefinitions
+import Geometry.CylinderCovering.Radial.RiemannDefinitions
 
 namespace OAI
 

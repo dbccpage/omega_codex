@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCascadeBlockLimit
-import probability.invariant_ising.spectral.SpectralArrayGG
+import Probability.InvariantIsing.Cavity.CavityCascadeBlockLimit
+import Probability.InvariantIsing.Spectral.SpectralArrayGG
 
 namespace OAI
 

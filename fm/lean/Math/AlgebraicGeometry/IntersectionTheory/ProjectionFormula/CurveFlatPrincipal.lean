@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveFiberCycle
-import algebraic_geometry.intersection_theory.projection_formula.principal.Integral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveFiberCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Integral
 
 /-! # Curve Flat Principal -/
 

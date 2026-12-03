@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OpenBaseChangePushout
-import number_theory.padic_hodge.geometric_comparison.ScalarFormsChange
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
-import number_theory.padic_hodge.geometric_comparison.affine.DeRhamScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenBaseChangePushout
+import NumberTheory.PadicHodge.GeometricComparison.ScalarFormsChange
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
+import NumberTheory.PadicHodge.GeometricComparison.Affine.DeRhamScalarExtension
 
 /-! # Open Section Base -/
 

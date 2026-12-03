@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRRightDerivative
-import probability.invariant_ising.cavity.CavitySchurDerivative
+import Probability.InvariantIsing.Cavity.CavityRRightDerivative
+import Probability.InvariantIsing.Cavity.CavitySchurDerivative
 
 namespace OAI
 

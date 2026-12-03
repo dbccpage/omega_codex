@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueNormSumCard
-import number_theory.ostmann.arithmetic.HistoryBulkResidueNormSumTests
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueNormSumCard
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueNormSumTests
 
 namespace OAI
 

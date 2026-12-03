@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.SectionFiniteChart
+import AlgebraicGeometry.SurfaceCones.SectionFiniteChart
 
 namespace OAI
 

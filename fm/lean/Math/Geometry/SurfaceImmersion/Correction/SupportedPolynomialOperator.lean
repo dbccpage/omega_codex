@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
-import geometry.surface_immersion.geometry.JetVariationSupport
-import geometry.surface_immersion.geometry.JetVariationLinearity
-import geometry.surface_immersion.correction.WeightedPolynomialVariation
-import geometry.immersion.closed_surface.MeanSupport
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
+import Geometry.SurfaceImmersion.Geometry.JetVariationSupport
+import Geometry.SurfaceImmersion.Geometry.JetVariationLinearity
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialVariation
+import Geometry.Immersion.ClosedSurface.MeanSupport
 
 namespace OAI
 

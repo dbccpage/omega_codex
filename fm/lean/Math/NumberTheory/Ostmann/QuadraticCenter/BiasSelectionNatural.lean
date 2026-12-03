@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.BiasSelectionActual
-import number_theory.ostmann.quadratic_center.DyadicSelection
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionActual
+import NumberTheory.Ostmann.QuadraticCenter.DyadicSelection
 
 namespace OAI
 

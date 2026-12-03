@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.PolarizedSchemeGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedLineCanonicalComparisons
-import algebraic_geometry.abelian_moduli.reference_family.PoincareFixedComparison
-import algebraic_geometry.abelian_moduli.reference_family.polarized.PoincareTotalMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.PolarizedSchemeGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedLineCanonicalComparisons
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareFixedComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.PoincareTotalMap
 
 /-! # Poincare Transitions -/
 

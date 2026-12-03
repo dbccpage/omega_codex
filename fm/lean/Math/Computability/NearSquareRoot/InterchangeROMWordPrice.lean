@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMWordLedger
+import Computability.NearSquareRoot.InterchangeROMWordLedger
 
 /-! # A computable coefficient for the whole address word
 

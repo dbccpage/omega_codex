@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.SourceTupleResetPlacementLemmas
-import computability.perfect_completeness.machines.CompletedEdgeMachine
+import Computability.PerfectCompleteness.Foundations.SourceTupleResetPlacementLemmas
+import Computability.PerfectCompleteness.Machines.CompletedEdgeMachine
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.MarginalGrowth
-import number_theory.jacobsthal.estimates.MarginalProfiles
-import number_theory.jacobsthal.primes.PrimeMarginalRecursion
+import NumberTheory.Jacobsthal.Estimates.MarginalGrowth
+import NumberTheory.Jacobsthal.Estimates.MarginalProfiles
+import NumberTheory.Jacobsthal.Primes.PrimeMarginalRecursion
 
 namespace OAI
 

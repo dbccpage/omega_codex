@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassMonoid
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorInverse
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorInverse
 import Mathlib.Algebra.Group.Units.Defs
 
 /-! # Class Group -/

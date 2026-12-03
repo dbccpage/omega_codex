@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.dynamics.GreedyInvariant
-import probability.sk_barriers.dynamics.PredictableGrid
+import Probability.SKBarriers.Dynamics.GreedyInvariant
+import Probability.SKBarriers.Dynamics.PredictableGrid
 
 namespace OAI
 

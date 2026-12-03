@@ -1,4 +1,4 @@
-import analysis.steinitz.Gain
+import Analysis.Steinitz.Gain
 
 namespace OAI
 

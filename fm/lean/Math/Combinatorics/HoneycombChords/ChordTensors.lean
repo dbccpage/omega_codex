@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.Occupancy
+import Combinatorics.HoneycombChords.Occupancy
 
 namespace OAI
 

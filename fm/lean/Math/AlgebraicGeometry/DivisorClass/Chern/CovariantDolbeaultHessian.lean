@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.Cutoff
+import AlgebraicGeometry.DivisorClass.Chern.Line.Cutoff
 
 /-! # Covariant Dolbeault Hessian -/
 

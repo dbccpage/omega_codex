@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.TransformedGaussSeparation
-import mathematical_physics.continuum_coulomb.one_particle.CenteredGrid
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.TransformedGaussSeparation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CenteredGrid
 
 namespace OAI
 

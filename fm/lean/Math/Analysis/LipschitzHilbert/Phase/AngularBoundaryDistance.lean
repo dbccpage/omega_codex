@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryGeometry
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryGeometry
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

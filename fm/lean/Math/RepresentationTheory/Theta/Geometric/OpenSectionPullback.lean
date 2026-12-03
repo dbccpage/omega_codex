@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.complex.SectionEvaluation
+import RepresentationTheory.Theta.Geometric.Complex.SectionEvaluation
 
 /-! # Open Section Pullback -/
 

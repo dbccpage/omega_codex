@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductRestriction
-import algebraic_geometry.abelian_moduli.reference_family.dual.OpenMapLaws
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartRestrictionSquares
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.OpenMapLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartRestrictionSquares
 
 /-! # Normalized Product Restrictions -/
 

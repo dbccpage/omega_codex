@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.StandardFunctionSheaf
-import algebraic_geometry.comparison.betti.MultivariablePolynomialGerms
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StandardFunctionSheaf
+import AlgebraicGeometry.Comparison.Betti.MultivariablePolynomialGerms
 
 /-! # Polynomial Holomorphic Sections -/
 

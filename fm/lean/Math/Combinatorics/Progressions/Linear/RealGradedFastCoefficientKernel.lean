@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.GradedUnitEvaluation
+import Combinatorics.Progressions.Estimates.GradedUnitEvaluation
 
 namespace OAI
 

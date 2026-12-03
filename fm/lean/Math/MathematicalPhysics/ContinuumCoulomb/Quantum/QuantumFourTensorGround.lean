@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorError
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFamilyBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumGroundComparison
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorError
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFamilyBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGroundComparison
 
 namespace OAI
 

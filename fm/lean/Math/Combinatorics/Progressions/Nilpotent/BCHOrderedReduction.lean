@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.BoundedAdaptedBasis
+import Combinatorics.Progressions.Linear.BoundedAdaptedBasis
 
 namespace OAI
 

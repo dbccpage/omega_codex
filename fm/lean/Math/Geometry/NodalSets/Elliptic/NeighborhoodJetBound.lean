@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.EnvelopeRegion
-import geometry.nodal_sets.elliptic.NormalizedJetPolynomialBound
+import Geometry.NodalSets.Elliptic.EnvelopeRegion
+import Geometry.NodalSets.Elliptic.NormalizedJetPolynomialBound
 
 namespace OAI
 

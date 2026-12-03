@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.SegmentNonconjugacy
+import Geometry.WeakMTW.Variations.SegmentNonconjugacy
 
 namespace OAI
 

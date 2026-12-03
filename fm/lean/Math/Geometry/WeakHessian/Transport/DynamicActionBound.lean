@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.DyadicTimes
+import Geometry.WeakHessian.LocalBounds.DyadicTimes
 
 namespace OAI
 

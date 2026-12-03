@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationJets
-import analysis.pde.dirichlet.SchauderIsometry
-import analysis.pde.elliptic.boundary.DifferentiatedOperator
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationJets
+import Analysis.PDE.Dirichlet.SchauderIsometry
+import Analysis.PDE.Elliptic.Boundary.DifferentiatedOperator
 
 noncomputable section
 open Set Metric

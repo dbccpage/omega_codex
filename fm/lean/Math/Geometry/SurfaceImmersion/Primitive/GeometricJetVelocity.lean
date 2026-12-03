@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CalibratedJetAngle
-import geometry.surface_immersion.primitive.GeometricControlledVelocity
+import Geometry.SurfaceImmersion.Primitive.CalibratedJetAngle
+import Geometry.SurfaceImmersion.Primitive.GeometricControlledVelocity
 
 namespace OAI
 

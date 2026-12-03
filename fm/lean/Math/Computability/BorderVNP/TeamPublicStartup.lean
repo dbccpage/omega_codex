@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPublicWords
+import Computability.BorderVNP.TeamPublicWords
 
 /-! # Public RAM registers from the remaining literal bits
 

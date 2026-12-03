@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.FormSquare
+import Geometry.Convex.GeneralMahler.FormSquare
 
 namespace OAI
 /-! Linear chaos coefficients for balance. -/

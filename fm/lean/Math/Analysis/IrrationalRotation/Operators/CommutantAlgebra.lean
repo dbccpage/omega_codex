@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.Commutant
-import analysis.irrational_rotation.operators.CommutantProper
+import Analysis.IrrationalRotation.Operators.Commutant
+import Analysis.IrrationalRotation.Operators.CommutantProper
 
 namespace OAI
 

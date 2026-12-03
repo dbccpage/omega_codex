@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.BlockRank
-import algebraic_geometry.isogenies.neighbor_counting.geometric.PointRank
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.BlockRank
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.PointRank
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateKernel
 
 /-! # Geometric Points -/
 

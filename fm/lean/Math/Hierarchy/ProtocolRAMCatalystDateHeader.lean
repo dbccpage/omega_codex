@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystStripDates
-import hierarchy.ProtocolRAMCoreRoutePaid
-import hierarchy.ProtocolRAMCalendarEconomicHistory
+import Hierarchy.ProtocolRAMCatalystStripDates
+import Hierarchy.ProtocolRAMCoreRoutePaid
+import Hierarchy.ProtocolRAMCalendarEconomicHistory
 
 namespace OAI
 /-! # The core route and strip header read by every date of the original calendar -/

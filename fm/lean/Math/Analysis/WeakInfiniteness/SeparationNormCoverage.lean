@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.SeparationScalar
+import Analysis.WeakInfiniteness.SeparationScalar
 
 namespace OAI
 

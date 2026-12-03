@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveLinkedEvaluatorHandoff
-import computability.vpvnp.LiveProgramAdviceSplice
+import Computability.VPVNP.LiveLinkedEvaluatorHandoff
+import Computability.VPVNP.LiveProgramAdviceSplice
 
 /-!
 # Returning from a framed evaluator stage in the linked program

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ReferencePerturbationStability
-import geometry.surface_immersion.atlas.PhaseCovectorFamily
+import Geometry.SurfaceImmersion.Geometry.ReferencePerturbationStability
+import Geometry.SurfaceImmersion.Atlas.PhaseCovectorFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.MetricFactorBounds
-import group_theory.polycyclic_recognition.analysis.SequenceVolumeComparison
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.MetricFactorBounds
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceVolumeComparison
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

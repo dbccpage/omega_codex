@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.MaskedVolume
-import number_theory.dirichlet_l.CenteredExceptionalProfile
-import number_theory.dirichlet_l.hecke.Euler
-import number_theory.dirichlet_l.moments.ExceptionalPair
+import NumberTheory.DirichletL.Moments.MaskedVolume
+import NumberTheory.DirichletL.CenteredExceptionalProfile
+import NumberTheory.DirichletL.Hecke.Euler
+import NumberTheory.DirichletL.Moments.ExceptionalPair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.TensorPairing
+import Geometry.EinsteinFour.TensorPairing
 
 namespace OAI
 

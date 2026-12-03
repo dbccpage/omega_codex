@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofTheta
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofLogCount
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofTheta
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofLogCount
 
 namespace OAI
 

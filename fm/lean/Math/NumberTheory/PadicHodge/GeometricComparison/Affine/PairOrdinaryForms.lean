@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.affine.PairSectionAlgebraPullback
-import number_theory.padic_hodge.geometric_comparison.OrdinarySection
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.Affine.PairSectionAlgebraPullback
+import NumberTheory.PadicHodge.GeometricComparison.OrdinarySection
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
 
 /-! # Pair Ordinary Forms -/
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TraceSuffixFixed
+import ThreeFlat.RAM.TraceSuffixFixed
 
 namespace OAI
 /-! # Word correctness of the single-read uniform scalar kernel -/

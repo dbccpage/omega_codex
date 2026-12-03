@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.IntegralLaw
+import Algebra.FormalGroup.Honda.IntegralLaw
 
 namespace OAI
 

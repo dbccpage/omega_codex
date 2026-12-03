@@ -1,6 +1,6 @@
-import combinatorics.gotsman_linial.BinomialMoments
-import combinatorics.gotsman_linial.FiniteCoupling
-import combinatorics.gotsman_linial.ProjectionBlocks
+import Combinatorics.GotsmanLinial.BinomialMoments
+import Combinatorics.GotsmanLinial.FiniteCoupling
+import Combinatorics.GotsmanLinial.ProjectionBlocks
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

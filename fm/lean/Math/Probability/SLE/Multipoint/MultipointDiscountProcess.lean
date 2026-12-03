@@ -1,7 +1,7 @@
-import probability.sle.stochastic.BrownianStateAE
-import probability.sle.multipoint.MultipointCompactField
-import probability.sle.multipoint.MultipointPiecewiseClock
-import probability.sle.multipoint.MultipointDiscountCost
+import Probability.SLE.Stochastic.BrownianStateAE
+import Probability.SLE.Multipoint.MultipointCompactField
+import Probability.SLE.Multipoint.MultipointPiecewiseClock
+import Probability.SLE.Multipoint.MultipointDiscountCost
 
 namespace OAI
 

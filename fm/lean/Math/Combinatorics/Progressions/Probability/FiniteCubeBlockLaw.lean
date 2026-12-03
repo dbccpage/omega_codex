@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ProgressionCubeEmbedding
+import Combinatorics.Progressions.Estimates.ProgressionCubeEmbedding
 
 namespace OAI
 

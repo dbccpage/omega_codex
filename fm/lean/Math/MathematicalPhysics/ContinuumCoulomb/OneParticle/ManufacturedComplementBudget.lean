@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.ComplementScaleBudget
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSobolev
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.ComplementScaleBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSobolev
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetVenueEnd
-import hierarchy.DescentRecordedVenueComplete
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentDatedVenueFloor
+import Hierarchy.DescentResetVenueEnd
+import Hierarchy.DescentRecordedVenueComplete
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentDatedVenueFloor
 
 namespace OAI
 /-! # Successor registers at a completed physical reset -/

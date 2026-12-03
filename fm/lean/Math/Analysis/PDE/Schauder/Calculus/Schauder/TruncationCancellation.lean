@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Truncation
-import analysis.pde.schauder.calculus.schauder.Poisson
+import Analysis.PDE.Schauder.Calculus.Schauder.Truncation
+import Analysis.PDE.Schauder.Calculus.Schauder.Poisson
 
 /-! The radially truncated Newtonian Hessian still has zero mean on every centered ball. -/
 

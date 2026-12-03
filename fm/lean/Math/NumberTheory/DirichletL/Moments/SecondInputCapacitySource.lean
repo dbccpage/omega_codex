@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstAmplifiedCapacityCommon
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceSupport
+import NumberTheory.DirichletL.Moments.FirstAmplifiedCapacityCommon
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceSupport
 
 namespace OAI
 

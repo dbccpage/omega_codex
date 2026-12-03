@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.SobolevAverageRepresentative
-import geometry.rcd.coordinates.IntervalVectorExtension
-import geometry.rcd.sobolev.RadialLocalSobolev
+import Geometry.RCD.Sobolev.SobolevAverageRepresentative
+import Geometry.RCD.Coordinates.IntervalVectorExtension
+import Geometry.RCD.Sobolev.RadialLocalSobolev
 
 namespace OAI
 

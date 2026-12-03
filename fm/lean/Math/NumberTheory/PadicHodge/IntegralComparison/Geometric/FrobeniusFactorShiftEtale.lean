@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.FactorShiftUnramified
-import number_theory.padic_hodge.integral_comparison.geometric.FrobeniusShiftEtale
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.FactorShiftUnramified
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.FrobeniusShiftEtale
 
 /-! # Frobenius Factor Shift Etale -/
 

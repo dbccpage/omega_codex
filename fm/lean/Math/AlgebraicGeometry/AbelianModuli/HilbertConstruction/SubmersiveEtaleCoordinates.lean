@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubmersiveSplitJacobian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubmersiveSplitJacobian
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 
 /-! # Submersive Etale Coordinates -/

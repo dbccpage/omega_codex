@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineCechTensorIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AllDegreeComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ModuleTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineCechTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AllDegreeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ModuleTensorHomology
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # Flat Cohomology Base Change -/

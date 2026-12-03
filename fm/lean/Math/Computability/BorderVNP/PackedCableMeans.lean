@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCableColumns
+import Computability.BorderVNP.PackedCableColumns
 
 /-! # Packing labels computed from the produced native arrays
 

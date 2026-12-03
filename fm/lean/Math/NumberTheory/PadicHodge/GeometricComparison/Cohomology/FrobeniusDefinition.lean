@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.CanonicalSmallFrobenius
-import algebraic_geometry.crystalline.cohomology.GoodReductionOperators
-import number_theory.padic_hodge.geometric_comparison.DVR
+import NumberTheory.PadicHodge.GeometricComparison.CanonicalSmallFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.GoodReductionOperators
+import NumberTheory.PadicHodge.GeometricComparison.DVR
 
 /-! # Frobenius Definition -/
 

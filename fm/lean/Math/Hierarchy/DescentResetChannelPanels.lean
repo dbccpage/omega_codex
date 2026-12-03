@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMeasuredChannels
-import hierarchy.DescentResetGLPanels
+import Hierarchy.DescentResetMeasuredChannels
+import Hierarchy.DescentResetGLPanels
 
 namespace OAI
 /-! # Physical suffix panels and true original-order bits from one remixed bank -/

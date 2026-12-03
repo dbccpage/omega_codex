@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.DivisorDimension
-import algebraic_geometry.intersection_theory.projection_formula.affine.ResidueDegree
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DivisorDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 
 /-! # Image Dimension -/
 

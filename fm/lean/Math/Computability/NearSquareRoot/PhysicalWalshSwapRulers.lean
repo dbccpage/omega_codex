@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSwapGeometry
-import computability.near_square_root.PhysicalWalshSwapPrefix
+import Computability.NearSquareRoot.PhysicalWalshSwapGeometry
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefix
 
 /-! # Computing the three headers of a wide Walsh slot swap
 

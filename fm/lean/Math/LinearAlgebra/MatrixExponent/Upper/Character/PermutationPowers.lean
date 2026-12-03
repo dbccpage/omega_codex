@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.character.Permutations
-import linear_algebra.matrix_exponent.upper.character.DotsPower
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.Character.Permutations
+import LinearAlgebra.MatrixExponent.Upper.Character.DotsPower
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

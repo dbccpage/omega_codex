@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.DisjointProjectiveBlocks
-import algebraic_geometry.pel_moduli.integral_model.DisjointClosedCoproduct
-import arithmetic_geometry.models.spreading_out.ProperCoproducts
-import algebraic_geometry.foundations.scheme.IntegralProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DisjointProjectiveBlocks
+import AlgebraicGeometry.PELModuli.IntegralModel.DisjointClosedCoproduct
+import ArithmeticGeometry.Models.SpreadingOut.ProperCoproducts
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
 
 /-! # Projective Blocks -/
 

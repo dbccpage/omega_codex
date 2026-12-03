@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.ColoredSplit
-import analysis.free_words.PatchingGapWords
+import Analysis.FreeWords.ColoredSplit
+import Analysis.FreeWords.PatchingGapWords
 
 namespace OAI
 

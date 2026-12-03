@@ -1,4 +1,4 @@
-import geometry.translative_covering.GeometryDimension
+import Geometry.TranslativeCovering.GeometryDimension
 
 namespace OAI
 

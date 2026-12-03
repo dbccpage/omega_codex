@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.LocalPullback
+import Analysis.DifferentialForms.Manifold.LocalPullback
 
 /-! # Smooth Form Local Sections -/
 

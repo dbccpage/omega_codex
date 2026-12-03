@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatSymbol
+import Geometry.WeakHessian.HeatFlow.HeatSymbol
 
 namespace OAI
 

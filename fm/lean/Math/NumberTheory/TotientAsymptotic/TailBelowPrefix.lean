@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CofactorShellDecay
-import number_theory.totient_asymptotic.SuffixSize
-import number_theory.totient_asymptotic.CollisionIndices
+import NumberTheory.TotientAsymptotic.CofactorShellDecay
+import NumberTheory.TotientAsymptotic.SuffixSize
+import NumberTheory.TotientAsymptotic.CollisionIndices
 
 namespace OAI
 

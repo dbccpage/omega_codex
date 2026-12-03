@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SheafificationTransportUnit
-import number_theory.padic_hodge.integral_comparison.crystalline.StructureDescent
+import NumberTheory.PadicHodge.IntegralComparison.SheafificationTransportUnit
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.StructureDescent
 
 /-! # Structure Transport Unit -/
 

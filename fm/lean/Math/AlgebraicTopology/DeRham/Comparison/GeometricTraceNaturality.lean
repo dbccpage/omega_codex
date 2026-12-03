@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleTrace
-import algebraic_topology.de_rham.comparison.CycleIsomorphismDiffeomorph
-import algebraic_topology.de_rham.comparison.CycleIsomorphismDimensions
-import algebraic_topology.duality.poincare.ComplexManifoldTraceDimension
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTrace
+import AlgebraicTopology.DeRham.Comparison.CycleIsomorphismDiffeomorph
+import AlgebraicTopology.DeRham.Comparison.CycleIsomorphismDimensions
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTraceDimension
 
 /-! # Geometric Trace Naturality -/
 

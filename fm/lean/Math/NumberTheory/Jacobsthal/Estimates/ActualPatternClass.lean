@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SmallModelSourceScales
+import NumberTheory.Jacobsthal.Estimates.SmallModelSourceScales
 
 namespace OAI
 

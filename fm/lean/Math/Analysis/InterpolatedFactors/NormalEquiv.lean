@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Scaling
+import Analysis.InterpolatedFactors.Scaling
 
 namespace OAI
 

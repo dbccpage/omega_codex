@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInterpreter
-import three_flat.ram.ExpressionRelocate
+import ThreeFlat.RAM.HistoryInterpreter
+import ThreeFlat.RAM.ExpressionRelocate
 
 namespace OAI
 /-! # Entering the weighted history interpreter after deterministic preparation -/

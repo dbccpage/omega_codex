@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.ZeroFamilyTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.PointSectionTensorFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.ZeroFamilyTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.PointSectionTensorFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
 
 /-! # Residue Section Tensor Criterion -/
 

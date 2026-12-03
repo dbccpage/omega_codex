@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstructedBinnedCharacterPriors
-import number_theory.ostmann.characters.CharacterConstructedEndpointContradiction
+import NumberTheory.Ostmann.Construction.ConstructedBinnedCharacterPriors
+import NumberTheory.Ostmann.Characters.CharacterConstructedEndpointContradiction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.NumericalSupport
-import ring_theory.multiplicity.SumEstimate
+import RingTheory.Multiplicity.NumericalSupport
+import RingTheory.Multiplicity.SumEstimate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.concentration.MeanIdentity
+import Analysis.PDE.Concentration.MeanIdentity
 
 namespace OAI.Analysis.PDE.Concentration
 

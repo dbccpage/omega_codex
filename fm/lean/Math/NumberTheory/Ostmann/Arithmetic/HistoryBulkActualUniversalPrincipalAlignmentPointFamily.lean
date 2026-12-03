@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalAlignmentPointFamilyDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalAlignmentPointFamilyDefs
 
 namespace OAI
 

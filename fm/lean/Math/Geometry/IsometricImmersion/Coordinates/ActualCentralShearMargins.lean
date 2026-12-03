@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.BoundedClassInitialJet
-import geometry.isometric_immersion.pulses.PulseMomentGeometry
+import Geometry.IsometricImmersion.Calculus.BoundedClassInitialJet
+import Geometry.IsometricImmersion.Pulses.PulseMomentGeometry
 
 namespace OAI
 

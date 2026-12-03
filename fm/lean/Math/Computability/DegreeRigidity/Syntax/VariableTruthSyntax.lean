@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalDefinablePower
+import Computability.DegreeRigidity.SetModels.InternalDefinablePower
 
 namespace OAI
 

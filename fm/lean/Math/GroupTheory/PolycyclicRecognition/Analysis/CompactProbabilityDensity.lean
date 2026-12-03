@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.OccupationSampling
+import GroupTheory.PolycyclicRecognition.Analysis.OccupationSampling
 import Mathlib.Topology.UrysohnsLemma
 
 namespace OAI

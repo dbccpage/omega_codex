@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ComparisonLiftStep
-import combinatorics.edit_approximation.refinement.StageComparisonEnergy
-import combinatorics.edit_approximation.refinement.StageParameterBounds
+import Combinatorics.EditApproximation.Geometry.ComparisonLiftStep
+import Combinatorics.EditApproximation.Refinement.StageComparisonEnergy
+import Combinatorics.EditApproximation.Refinement.StageParameterBounds
 
 namespace OAI
 

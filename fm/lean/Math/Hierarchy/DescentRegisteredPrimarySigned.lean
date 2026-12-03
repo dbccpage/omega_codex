@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedOriginSigned
-import hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentRetainedOriginSigned
+import Hierarchy.DescentResetMiddleCalendar
 
 namespace OAI
 /-! # Original signed reset register at a retained primary -/

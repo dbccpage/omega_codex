@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityWindowEnergy
-import number_theory.ostmann.preliminaries.LocalizedMultiplicativeSieve
+import NumberTheory.Ostmann.ZeroDensity.DensityWindowEnergy
+import NumberTheory.Ostmann.Preliminaries.LocalizedMultiplicativeSieve
 
 namespace OAI
 

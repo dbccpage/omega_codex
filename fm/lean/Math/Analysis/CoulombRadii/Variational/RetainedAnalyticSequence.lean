@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.variational.PuncturedPosition
+import Analysis.CoulombRadii.Variational.PuncturedPosition
 
 namespace OAI
 

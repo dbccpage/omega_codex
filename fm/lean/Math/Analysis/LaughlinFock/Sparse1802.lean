@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.Sparse1801
+import Analysis.LaughlinFock.Sparse1801
 
 namespace OAI
 

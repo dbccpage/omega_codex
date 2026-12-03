@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.SubalgebraMatrixColumns
-import analysis.bounded_hochschild.WeakAlgebras
+import Analysis.BoundedHochschild.SubalgebraMatrixColumns
+import Analysis.BoundedHochschild.WeakAlgebras
 
 namespace OAI
 

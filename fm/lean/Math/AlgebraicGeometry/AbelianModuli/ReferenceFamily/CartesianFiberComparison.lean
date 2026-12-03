@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.field.ProductBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.Picard.PoincareBundle.Field.ProductBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Cartesian Fiber Comparison -/
 

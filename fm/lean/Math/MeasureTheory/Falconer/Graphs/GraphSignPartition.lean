@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphSignChart
+import MeasureTheory.Falconer.Graphs.GraphSignChart
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.InnerProductSpace.Calculus
 

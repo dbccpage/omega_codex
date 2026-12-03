@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshLocal
-import hierarchy.DescentPackedWalshTotalColumn
+import Hierarchy.DescentPackedWalshLocal
+import Hierarchy.DescentPackedWalshTotalColumn
 
 namespace OAI
 /-! # One measured depth, from a retained integer Walsh spectrum to the central integer bank -/

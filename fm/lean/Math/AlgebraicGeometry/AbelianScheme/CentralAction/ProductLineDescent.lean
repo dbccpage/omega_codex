@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.LocalDescent
-import algebraic_geometry.abelian_scheme.central_action.NormalizedComparison
+import AlgebraicGeometry.AbelianScheme.CentralAction.LocalDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.NormalizedComparison
 
 /-! # Product Line Descent -/
 

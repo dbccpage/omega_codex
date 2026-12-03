@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.OpenDoubleArcLift
-import geometry.surface_immersion.geometry.OpenIntervalExtension
-import geometry.surface_immersion.geometry.CompactSingletonFiber
+import Geometry.SurfaceImmersion.Whitney.OpenDoubleArcLift
+import Geometry.SurfaceImmersion.Geometry.OpenIntervalExtension
+import Geometry.SurfaceImmersion.Geometry.CompactSingletonFiber
 
 namespace OAI
 

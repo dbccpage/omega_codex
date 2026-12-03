@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedProjectorLog
-import probability.invariant_ising.magnetic.RestrictedRotationLogMean
-import probability.invariant_ising.cavity.CavityRotationProbability
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorLog
+import Probability.InvariantIsing.Magnetic.RestrictedRotationLogMean
+import Probability.InvariantIsing.Cavity.CavityRotationProbability
 
 namespace OAI
 

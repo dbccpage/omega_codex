@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SchwartzConjugation
-import analysis.lipschitz_hilbert.estimates.ShortL2Operator
+import Analysis.LipschitzHilbert.Fourier.SchwartzConjugation
+import Analysis.LipschitzHilbert.Estimates.ShortL2Operator
 
 namespace OAI
 

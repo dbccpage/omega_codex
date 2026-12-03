@@ -1,6 +1,6 @@
-import combinatorics.complete_crossing.AlgebraDefs
-import combinatorics.complete_crossing.CycleSpace
-import combinatorics.complete_crossing.Plane
+import Combinatorics.CompleteCrossing.AlgebraDefs
+import Combinatorics.CompleteCrossing.CycleSpace
+import Combinatorics.CompleteCrossing.Plane
 
 namespace OAI
 

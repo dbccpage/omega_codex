@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.Residual
-import algebraic_geometry.intersection_theory.projection_formula.proper.ImageBounds
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Residual
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.ImageBounds
 
 /-! # Residual Intersection -/
 

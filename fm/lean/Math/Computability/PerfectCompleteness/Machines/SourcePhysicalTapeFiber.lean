@@ -1,4 +1,4 @@
-import computability.perfect_completeness.repetition.CleanPhysicalReplayLaw
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplayLaw
 
 namespace OAI
 

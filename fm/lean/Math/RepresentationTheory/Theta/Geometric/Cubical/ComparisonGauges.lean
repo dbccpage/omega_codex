@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cubical.CoordinateNonvanishing
-import representation_theory.theta.geometric.PowerGaugeCover
+import RepresentationTheory.Theta.Geometric.Cubical.CoordinateNonvanishing
+import RepresentationTheory.Theta.Geometric.PowerGaugeCover
 
 /-! # Comparison Gauges -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.ReesCoefficients
+import AlgebraicGeometry.Divisors.LineBundles.ReesCoefficients
 import Mathlib.RingTheory.Ideal.Cotangent
-import algebraic_geometry.divisors.line_bundles.symmetric.Extension
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.Extension
 
 /-! # Cone Symmetric -/
 

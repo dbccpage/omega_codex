@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
-import algebraic_geometry.intersection_theory.projection_formula.parameter.QuotientComplex
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.QuotientComplex
 import Mathlib.RingTheory.Regular.Free
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 

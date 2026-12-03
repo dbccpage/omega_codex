@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.ShortenPreparedLabels
-import computability.border_vnp.ShortenEpochSampleMean
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenPreparedLabels
+import Computability.BorderVNP.ShortenEpochSampleMean
 
 /-!
 # The norm of the sampled bin mean for prepared segment types

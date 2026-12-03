@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkRoutingPaths
-import mathematical_physics.continuum_coulomb.quantum.QuantumComputedRouteSelector
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkRoutingPaths
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumComputedRouteSelector
 
 namespace OAI
 

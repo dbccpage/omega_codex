@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.PairSimulationPrivateSlices
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.PairSimulationPrivateSlices
 
 /-!
 # Loading a finite family of operand expressions into live registers

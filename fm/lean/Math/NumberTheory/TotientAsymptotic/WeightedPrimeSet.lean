@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PrimeInterval
-import number_theory.totient_asymptotic.LowerPrimeCutoff
-import number_theory.totient_asymptotic.WeightedIntervalGeometry
+import NumberTheory.TotientAsymptotic.PrimeInterval
+import NumberTheory.TotientAsymptotic.LowerPrimeCutoff
+import NumberTheory.TotientAsymptotic.WeightedIntervalGeometry
 
 namespace OAI
 

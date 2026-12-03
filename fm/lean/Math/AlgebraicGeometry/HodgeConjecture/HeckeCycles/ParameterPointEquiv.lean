@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ParameterPointTo
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ParameterPointTo
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeEvaluation
 
 /-! # Parameter Point Equiv -/
 

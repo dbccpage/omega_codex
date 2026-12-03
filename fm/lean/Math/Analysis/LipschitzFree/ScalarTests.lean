@@ -1,6 +1,6 @@
-import analysis.lipschitz_free.Attachment
-import analysis.lipschitz_free.GraphWalks
-import analysis.lipschitz_free.LabelBumps
+import Analysis.LipschitzFree.Attachment
+import Analysis.LipschitzFree.GraphWalks
+import Analysis.LipschitzFree.LabelBumps
 
 namespace OAI
 

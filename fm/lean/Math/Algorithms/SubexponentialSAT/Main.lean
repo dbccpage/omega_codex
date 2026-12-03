@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.ExecutionNativeFinal
-import algorithms.subexponential_sat.sqrt_log_space.Final
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionNativeFinal
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Final
 
 namespace OAI.Algorithms
 

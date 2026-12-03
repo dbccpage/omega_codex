@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedKernelFactorization
-import probability.invariant_ising.magnetic.RestrictedEndpointKernel
+import Probability.InvariantIsing.Magnetic.RestrictedKernelFactorization
+import Probability.InvariantIsing.Magnetic.RestrictedEndpointKernel
 
 namespace OAI
 

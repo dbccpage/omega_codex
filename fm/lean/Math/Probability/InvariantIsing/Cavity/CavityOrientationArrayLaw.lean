@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityOrientationProbability
-import probability.invariant_ising.cavity.CavityReplicaDisorderTransport
-import probability.invariant_ising.arrays.TensorArrayLaw
+import Probability.InvariantIsing.Cavity.CavityOrientationProbability
+import Probability.InvariantIsing.Cavity.CavityReplicaDisorderTransport
+import Probability.InvariantIsing.Arrays.TensorArrayLaw
 
 namespace OAI
 

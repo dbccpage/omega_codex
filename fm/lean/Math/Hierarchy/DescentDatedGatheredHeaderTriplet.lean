@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeaderTriplet
-import hierarchy.DescentDatedPreviousHeaderWords
+import Hierarchy.DescentDatedOperandHeaderTriplet
+import Hierarchy.DescentDatedPreviousHeaderWords
 
 namespace OAI
 /-! # The original, previous, and newborn headers on one physical operand-preparation execution -/

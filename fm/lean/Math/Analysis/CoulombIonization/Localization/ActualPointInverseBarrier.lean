@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BandInverseNumericsBarrier
+import Analysis.CoulombIonization.RadialBounds.BandInverseNumericsBarrier
 
 namespace OAI
 

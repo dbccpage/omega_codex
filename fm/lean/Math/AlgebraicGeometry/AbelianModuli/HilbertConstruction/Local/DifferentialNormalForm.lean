@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.MinimalDifferential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.MinimalDifferential
 
 /-! # Differential Normal Form -/
 

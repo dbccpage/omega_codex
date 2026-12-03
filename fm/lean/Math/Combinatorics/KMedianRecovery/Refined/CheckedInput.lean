@@ -1,6 +1,6 @@
-import combinatorics.k_median.binary.InstanceParserProgram
-import combinatorics.k_median.binary.BinaryAutoExtras
-import combinatorics.k_median.programs.FinsetMaskProgram
+import Combinatorics.KMedian.Binary.InstanceParserProgram
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
+import Combinatorics.KMedian.Programs.FinsetMaskProgram
 
 namespace OAI
 

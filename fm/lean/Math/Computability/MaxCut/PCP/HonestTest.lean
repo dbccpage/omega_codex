@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.pcp.ClauseVerifier
-import computability.max_cut.pcp.Folding
-import computability.max_cut.games.FiniteNoise
+import Computability.MaxCut.PCP.ClauseVerifier
+import Computability.MaxCut.PCP.Folding
+import Computability.MaxCut.Games.FiniteNoise
 
 namespace OAI
 

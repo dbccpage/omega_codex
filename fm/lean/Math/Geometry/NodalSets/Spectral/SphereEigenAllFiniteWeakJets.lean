@@ -1,5 +1,5 @@
-import geometry.nodal_sets.smooth_limit.SphereFiniteWeakJetIteration
-import geometry.nodal_sets.spectral.SphereEigenInitialWeakJet
+import Geometry.NodalSets.SmoothLimit.SphereFiniteWeakJetIteration
+import Geometry.NodalSets.Spectral.SphereEigenInitialWeakJet
 
 namespace OAI
 

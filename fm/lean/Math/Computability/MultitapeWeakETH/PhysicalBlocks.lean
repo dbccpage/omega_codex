@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.TraceNetwork
-import computability.multitape_weak_eth.Deadline
-import computability.multitape_weak_eth.Trace
+import Computability.MultitapeWeakETH.TraceNetwork
+import Computability.MultitapeWeakETH.Deadline
+import Computability.MultitapeWeakETH.Trace
 
 /-! # Tape-block alphabets and the participating blocks of each stage -/
 

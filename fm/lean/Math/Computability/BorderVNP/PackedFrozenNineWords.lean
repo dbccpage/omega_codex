@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenTapeRows
-import computability.border_vnp.PackedInheritedLayerFreeze
+import Computability.BorderVNP.PackedFrozenTapeRows
+import Computability.BorderVNP.PackedInheritedLayerFreeze
 
 /-! # Nine-word interval commands as frozen site records -/
 

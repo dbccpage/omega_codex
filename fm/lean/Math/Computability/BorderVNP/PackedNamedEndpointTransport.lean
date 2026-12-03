@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedEndpointViews
-import computability.border_vnp.PackedHistoryDenseReady
+import Computability.BorderVNP.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedHistoryDenseReady
 
 /-! # Recovering the pre-save endpoints from the real node output
 

@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyCavityBounds
-import probability.free_ising.trees.OrbitAverage
+import Probability.FreeIsing.Ising.CopyCavityBounds
+import Probability.FreeIsing.Trees.OrbitAverage
 
 namespace OAI
 

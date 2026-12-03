@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProbeFixedNativeStockRun
 
 namespace OAI
 /-! # The two fixed strip frames come from the same scheduled instruction -/

@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceCursorState
-import three_flat.diagonal.SlotImage
-import three_flat.diagonal.CompressorWordEncoding
-import three_flat.diagonal.TraceSourceFibers
+import ThreeFlat.Diagonal.TraceCursorState
+import ThreeFlat.Diagonal.SlotImage
+import ThreeFlat.Diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.TraceSourceFibers
 
 namespace OAI
 /-! # Native site, lane and clipped paired-pin ordinals of the initial cursor -/

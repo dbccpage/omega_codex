@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIICyclicSeparating
-import analysis.kadison_kastler.IsometricStateBicentralizer
+import Analysis.KadisonKastler.TypeIIICyclicSeparating
+import Analysis.KadisonKastler.IsometricStateBicentralizer
 
 namespace OAI
 

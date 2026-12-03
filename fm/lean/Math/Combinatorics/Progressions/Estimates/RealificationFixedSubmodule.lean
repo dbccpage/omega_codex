@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.BCHQuotientLocalIsometry
+import Combinatorics.Progressions.Nilpotent.BCHQuotientLocalIsometry
 
 namespace OAI
 

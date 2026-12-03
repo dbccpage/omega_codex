@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_points.analytic.SmoothClosedImmersion
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
-import algebraic_geometry.complex_points.analytic.SchemeClosed
-import algebraic_geometry.foundations.scheme.ClosedImmersionDimension
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeClosed
+import AlgebraicGeometry.Foundations.Scheme.ClosedImmersionDimension
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
 
 /-! # Intrinsic Smooth Closed Immersion -/
 

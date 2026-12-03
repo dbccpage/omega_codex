@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.SelectedChartRelation
-import measure_theory.falconer.angular.CappedOriginalCover
+import MeasureTheory.Falconer.Geometry.SelectedChartRelation
+import MeasureTheory.Falconer.Angular.CappedOriginalCover
 
 namespace OAI
 

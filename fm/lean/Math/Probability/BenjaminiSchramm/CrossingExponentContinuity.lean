@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CrossingPositivity
+import Probability.BenjaminiSchramm.CrossingPositivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteOperatorDuality
-import analysis.kadison_kastler.IsometryComplement
+import Analysis.KadisonKastler.FiniteOperatorDuality
+import Analysis.KadisonKastler.IsometryComplement
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.SequentialExposure
-import probability.critical_percolation.entropy.BinaryInterpolation
-import probability.critical_percolation.exploration.ReachableIncidenceImp
+import Probability.CriticalPercolation.Exploration.SequentialExposure
+import Probability.CriticalPercolation.Entropy.BinaryInterpolation
+import Probability.CriticalPercolation.Exploration.ReachableIncidenceImp
 
 namespace OAI
 

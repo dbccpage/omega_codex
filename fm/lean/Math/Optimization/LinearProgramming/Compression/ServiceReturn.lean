@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.CallableDecision
-import optimization.linear_programming.compression.IngressCore
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.CallableDecision
+import Optimization.LinearProgramming.Compression.IngressCore
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! The public service has two distinct physical halt instructions. A relative fragment
 may use either branch and may publish an arbitrarily long explicit rational packet.

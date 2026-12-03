@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierTranslation
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierTranslation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ThreePrimitiveIntegerFamily
-import group_theory.polycyclic_recognition.algebra.SquareZeroPower
+import GroupTheory.PolycyclicRecognition.Algebra.ThreePrimitiveIntegerFamily
+import GroupTheory.PolycyclicRecognition.Algebra.SquareZeroPower
 import Mathlib.Data.Matrix.Mul
 import Mathlib.Data.ZMod.Basic
 

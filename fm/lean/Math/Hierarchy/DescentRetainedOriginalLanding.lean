@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarCarriedOperand
+import Hierarchy.DescentCalendarCarriedOperand
 
 namespace OAI
 /-! # Original retained node and earlier signed grain at the reached primary terminal -/

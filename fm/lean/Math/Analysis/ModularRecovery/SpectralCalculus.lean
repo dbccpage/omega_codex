@@ -1,4 +1,4 @@
-import analysis.modular_recovery.Model
+import Analysis.ModularRecovery.Model
 
 namespace OAI
 

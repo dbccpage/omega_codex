@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrefixGeometry
+import NumberTheory.TotientAsymptotic.PrefixGeometry
 
 namespace OAI
 

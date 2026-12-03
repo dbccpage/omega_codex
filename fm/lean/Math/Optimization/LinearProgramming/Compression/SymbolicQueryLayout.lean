@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SymbolicResidentLayout
-import optimization.linear_programming.compression.SmallProxyCachePack
+import Optimization.LinearProgramming.Compression.SymbolicResidentLayout
+import Optimization.LinearProgramming.Compression.SmallProxyCachePack
 
 /-! The cached numerical input determines the symbolic flags and affine operands. -/
 namespace OAI

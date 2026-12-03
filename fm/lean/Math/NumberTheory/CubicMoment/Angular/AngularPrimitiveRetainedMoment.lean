@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularPrimitiveDualMoments
-import number_theory.cubic_moment.estimates.PrimitiveRetainedMoment
-import number_theory.cubic_moment.angular.AngularDyadicMoment
-import number_theory.cubic_moment.estimates.PrimaryDualMoment
+import NumberTheory.CubicMoment.Angular.AngularPrimitiveDualMoments
+import NumberTheory.CubicMoment.Estimates.PrimitiveRetainedMoment
+import NumberTheory.CubicMoment.Angular.AngularDyadicMoment
+import NumberTheory.CubicMoment.Estimates.PrimaryDualMoment
 
 namespace OAI
 

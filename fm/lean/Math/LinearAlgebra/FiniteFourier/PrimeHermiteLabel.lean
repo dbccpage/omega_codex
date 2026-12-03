@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeHermiteTable
+import LinearAlgebra.FiniteFourier.PrimeHermiteTable
 
 /-! # Independent spectral coordinates for each rectangle label -/
 

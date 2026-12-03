@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternSupportedMean
-import number_theory.ostmann.arithmetic.MovingPrimePatternPriorSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternSupportedMean
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternPriorSupport
 
 namespace OAI
 

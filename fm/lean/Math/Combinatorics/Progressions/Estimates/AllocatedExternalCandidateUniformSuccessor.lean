@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedExternalCandidateCoveredBudget
-import combinatorics.progressions.geometry.AllocatedExternalCandidateRefilteredSupportedStep
+import Combinatorics.Progressions.Dynamics.AllocatedExternalCandidateCoveredBudget
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateRefilteredSupportedStep
 
 namespace OAI
 

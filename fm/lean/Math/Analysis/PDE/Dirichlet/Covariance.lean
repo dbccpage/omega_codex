@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.AffineField
+import Analysis.PDE.Dirichlet.AffineField
 
 open scoped Matrix
 

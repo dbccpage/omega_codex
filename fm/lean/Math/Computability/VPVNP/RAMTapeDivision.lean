@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeDivisionForward
-import computability.vpvnp.RAMTapeDivisionInit
-import computability.vpvnp.RAMTapeDivisionRestore
+import Computability.VPVNP.RAMTapeDivisionForward
+import Computability.VPVNP.RAMTapeDivisionInit
+import Computability.VPVNP.RAMTapeDivisionRestore
 
 /-!
 # Restoring division in quadratic bit-stack time

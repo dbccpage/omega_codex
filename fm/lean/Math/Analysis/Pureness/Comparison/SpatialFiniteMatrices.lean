@@ -1,6 +1,6 @@
-import analysis.pureness.comparison.SpatialTensorOperators
-import analysis.pureness.stabilization.CompactMatrixUnits
-import analysis.pureness.stabilization.MatrixSystem
+import Analysis.Pureness.Comparison.SpatialTensorOperators
+import Analysis.Pureness.Stabilization.CompactMatrixUnits
+import Analysis.Pureness.Stabilization.MatrixSystem
 
 namespace OAI
 noncomputable section

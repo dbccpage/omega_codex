@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.ModuleBarCochain
+import Algebra.AuslanderReiten.Bar.ModuleBarCochain
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 namespace OAI

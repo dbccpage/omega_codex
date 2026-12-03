@@ -1,4 +1,4 @@
-import computability.fourier_circuit.DisplacementKernel
+import Computability.FourierCircuit.DisplacementKernel
 
 namespace OAI
 

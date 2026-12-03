@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CorrelatedModerateFourierShift
+import Combinatorics.Progressions.Fourier.CorrelatedModerateFourierShift
 
 namespace OAI
 

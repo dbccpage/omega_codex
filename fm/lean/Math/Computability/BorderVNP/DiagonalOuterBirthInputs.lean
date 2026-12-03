@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSubdivisionBirthInputs
-import computability.border_vnp.DiagonalInnerBirthInputs
-import computability.border_vnp.DiagonalOuterPowerRead
-import computability.border_vnp.DiagonalFlatBirthInput
+import Computability.BorderVNP.DiagonalSubdivisionBirthInputs
+import Computability.BorderVNP.DiagonalInnerBirthInputs
+import Computability.BorderVNP.DiagonalOuterPowerRead
+import Computability.BorderVNP.DiagonalFlatBirthInput
 
 /-! # Original physical birth lanes through the attained enriched outer history
 

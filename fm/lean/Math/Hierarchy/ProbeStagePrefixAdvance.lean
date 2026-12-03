@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePrefixMemory
+import Hierarchy.ProbeStagePrefixMemory
 
 namespace OAI
 /-! # Advance the true chronological counter and mask invariant one ordinal -/

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCandidateShape
+import Hierarchy.DescentResetCandidateShape
 
 namespace OAI
 /-! # Numeric footprint of old signed donors, reciprocal lanes, and relative-neighbor ranks -/

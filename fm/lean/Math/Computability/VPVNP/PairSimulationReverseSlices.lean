@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationPrivateSlices
+import Computability.VPVNP.PairSimulationPrivateSlices
 
 /-!
 # Reading a subdivision slice from the new supply field

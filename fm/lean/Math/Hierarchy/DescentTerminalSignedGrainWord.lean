@@ -1,8 +1,8 @@
-import hierarchy.DescentRetainedOriginFacts
-import hierarchy.DescentDatedOriginCodes
-import hierarchy.DescentTerminalGrainPrefix
-import hierarchy.DescentPackedMatchPrepareIssued
-import hierarchy.DescentPackedLocalLookup
+import Hierarchy.DescentRetainedOriginFacts
+import Hierarchy.DescentDatedOriginCodes
+import Hierarchy.DescentTerminalGrainPrefix
+import Hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentPackedLocalLookup
 
 namespace OAI
 /-! # The terminal's physical signed chip and local grain number -/

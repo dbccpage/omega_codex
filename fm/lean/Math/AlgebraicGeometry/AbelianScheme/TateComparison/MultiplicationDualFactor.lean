@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingAction
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedComposites
-import algebraic_geometry.abelian_scheme.central_action.Quotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedComposites
+import AlgebraicGeometry.AbelianScheme.CentralAction.Quotient
 
 /-! # Multiplication Dual Factor -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryBroadcast
-import computability.border_vnp.TransmissionHeaderFields
-import computability.border_vnp.PackedHistoryOuterCapacity
+import Computability.BorderVNP.PackedHistoryBroadcast
+import Computability.BorderVNP.TransmissionHeaderFields
+import Computability.BorderVNP.PackedHistoryOuterCapacity
 
 /-! # Reading the dependent outer pack history from the native header copy
 

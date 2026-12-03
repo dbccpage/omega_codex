@@ -1,4 +1,4 @@
-import computability.near_square_root.BoxShape
+import Computability.NearSquareRoot.BoxShape
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Sum

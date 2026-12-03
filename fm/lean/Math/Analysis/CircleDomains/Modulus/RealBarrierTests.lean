@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RealBarrierSize
-import analysis.circle_domains.topology.GreedyOpenSelection
+import Analysis.CircleDomains.Modulus.RealBarrierSize
+import Analysis.CircleDomains.Topology.GreedyOpenSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.TerminalWords
-import computability.multitape_weak_eth.GridProgram
+import Computability.MultitapeWeakETH.TerminalWords
+import Computability.MultitapeWeakETH.GridProgram
 
 /-! # Gathering the two ends of the terminal wires from a shared assignment -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRankedInvoice
+import Hierarchy.DescentResetRankedInvoice
 
 namespace OAI
 /-! # The mounted rank and signed-window pages have a linear volume invoice -/

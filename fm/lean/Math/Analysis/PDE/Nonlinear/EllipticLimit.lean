@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.NormalizedLimit
-import analysis.pde.schauder.calculus.schauder.EllipticLocal
+import Analysis.PDE.Nonlinear.NormalizedLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.EllipticLocal
 
 /-! The finite-difference limit theorem for arbitrary positive frozen coefficients. -/
 

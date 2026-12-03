@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicTestCalculus
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicTestCalculus
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 namespace OAI

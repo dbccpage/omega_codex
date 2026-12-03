@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.CompactSupportHomeomorph
+import AlgebraicTopology.Duality.Poincare.CompactSupportHomeomorph
 import Mathlib.Topology.Maps.Proper.Basic
 
 /-! # Proper Compact Support Pullback -/

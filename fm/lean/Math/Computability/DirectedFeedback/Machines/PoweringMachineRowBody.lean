@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.PoweringFieldPlan
+import Computability.DirectedFeedback.Probability.PoweringFieldPlan
 
 namespace OAI
 

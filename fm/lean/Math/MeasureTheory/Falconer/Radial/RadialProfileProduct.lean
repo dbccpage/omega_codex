@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RegularizationProperties
-import measure_theory.falconer.incidence.RadialBlockDepths
-import measure_theory.falconer.recursion.ProfileTelescoping
+import MeasureTheory.Falconer.Estimates.RegularizationProperties
+import MeasureTheory.Falconer.Incidence.RadialBlockDepths
+import MeasureTheory.Falconer.Recursion.ProfileTelescoping
 
 namespace OAI
 

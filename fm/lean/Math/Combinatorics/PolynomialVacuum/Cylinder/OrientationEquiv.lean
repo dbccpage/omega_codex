@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.SystemUniqueness
+import Combinatorics.PolynomialVacuum.Cylinder.SystemUniqueness
 
 namespace OAI
 

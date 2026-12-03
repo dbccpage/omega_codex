@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.SampledHistoryEnergy
-import number_theory.ostmann.construction.CompensatedAdaptiveSupport
+import NumberTheory.Ostmann.Arithmetic.SampledHistoryEnergy
+import NumberTheory.Ostmann.Construction.CompensatedAdaptiveSupport
 
 namespace OAI
 

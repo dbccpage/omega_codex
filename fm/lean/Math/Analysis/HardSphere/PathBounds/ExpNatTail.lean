@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.WienerGaussian
-import analysis.hard_sphere.path_bounds.FreeVisitProbability
+import Analysis.HardSphere.Bridges.WienerGaussian
+import Analysis.HardSphere.PathBounds.FreeVisitProbability
 
 namespace OAI
 

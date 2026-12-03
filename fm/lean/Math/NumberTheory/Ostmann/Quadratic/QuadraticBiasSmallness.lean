@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DyadicTwoTailContradiction
-import number_theory.ostmann.construction.SelectedSmallPrimes
-import number_theory.ostmann.construction.EndpointBaseScale
+import NumberTheory.Ostmann.Construction.DyadicTwoTailContradiction
+import NumberTheory.Ostmann.Construction.SelectedSmallPrimes
+import NumberTheory.Ostmann.Construction.EndpointBaseScale
 
 namespace OAI
 

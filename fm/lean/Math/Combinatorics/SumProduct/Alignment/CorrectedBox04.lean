@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CorrectedBox02
-import combinatorics.sum_product.alignment.CorrectedBox03
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CorrectedBox02
+import Combinatorics.SumProduct.Alignment.CorrectedBox03
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

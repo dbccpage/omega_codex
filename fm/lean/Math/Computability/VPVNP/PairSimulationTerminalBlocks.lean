@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalFive
-import computability.vpvnp.PairSimulationTerminalPhaseBuild
+import Computability.VPVNP.PairSimulationTerminalFive
+import Computability.VPVNP.PairSimulationTerminalPhaseBuild
 
 /-!
 # Native phase blocks at the terminal workspace

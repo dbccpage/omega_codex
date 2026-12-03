@@ -1,6 +1,6 @@
-import hierarchy.DescentResetEvidenceTraffic
-import hierarchy.DescentNamedFrontWords
-import hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentResetEvidenceTraffic
+import Hierarchy.DescentNamedFrontWords
+import Hierarchy.DescentResetReceiverPitch
 
 namespace OAI
 /-! The actual raw-evidence and peer stages read each live host or packed group a

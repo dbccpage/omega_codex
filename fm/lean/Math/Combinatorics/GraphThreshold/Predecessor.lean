@@ -1,6 +1,6 @@
-import combinatorics.graph_threshold.Basic
-import combinatorics.graph_threshold.LocalFailureNumerics
-import combinatorics.graph_threshold.CopyOrbits
+import Combinatorics.GraphThreshold.Basic
+import Combinatorics.GraphThreshold.LocalFailureNumerics
+import Combinatorics.GraphThreshold.CopyOrbits
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Data.Finset.Max
 import Mathlib.Analysis.Complex.ExponentialBounds

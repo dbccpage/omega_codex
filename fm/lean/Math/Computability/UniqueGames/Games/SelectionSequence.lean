@@ -1,6 +1,6 @@
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.games.FactorizationLemmas
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Games.FactorizationLemmas
 
 namespace OAI
 

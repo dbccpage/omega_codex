@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProfileSlottedNetwork
-import computability.border_vnp.PackedRoutingChooserHeader
-import computability.border_vnp.PackedDirectoryRowFields
+import Computability.BorderVNP.FiniteProfileSlottedNetwork
+import Computability.BorderVNP.PackedRoutingChooserHeader
+import Computability.BorderVNP.PackedDirectoryRowFields
 
 /-! # The actual label chooser on a published finite-field directory -/
 

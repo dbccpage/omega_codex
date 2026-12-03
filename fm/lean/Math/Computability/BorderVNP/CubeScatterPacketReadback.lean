@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedRowSelectors
+import Computability.BorderVNP.CubeISAOwnedRowSelectors
 
 /-! # Reading owned vertex words after the chronological packet-row scan -/
 

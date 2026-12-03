@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CommonPredictions
+import Combinatorics.HadwigerCounterexample.CommonPredictions
 
 namespace OAI
 

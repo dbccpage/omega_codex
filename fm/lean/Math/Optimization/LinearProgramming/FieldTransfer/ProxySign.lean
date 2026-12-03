@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Proxy
+import Optimization.LinearProgramming.Compression.Proxy
 
 /-! Implementing integer affine comparisons of hybrid proxies for arbitrary positive **real**
 minor magnitudes. Only the proof interprets a symbolic large magnitude by its logarithm. -/

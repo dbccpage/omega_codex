@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateSymbolic
-import number_theory.ostmann.characters.TemplateWeightProfiles
+import NumberTheory.Ostmann.Characters.TemplateSymbolic
+import NumberTheory.Ostmann.Characters.TemplateWeightProfiles
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillFeedShapes
-import hierarchy.TaggedWideCalendarFeedRead
-import hierarchy.TaggedWideFundedIndexedReplay
+import Hierarchy.ProbeFixedWideSpillFeedShapes
+import Hierarchy.TaggedWideCalendarFeedRead
+import Hierarchy.TaggedWideFundedIndexedReplay
 
 namespace OAI
 /-! # The local matrix entry of the selected funded feed -/

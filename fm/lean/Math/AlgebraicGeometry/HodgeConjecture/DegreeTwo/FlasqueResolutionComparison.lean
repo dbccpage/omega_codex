@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueConeComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ExtensionComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ResolutionHomotopy
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueConeComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExtensionComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ResolutionHomotopy
 
 /-! # Flasque Resolution Comparison -/
 

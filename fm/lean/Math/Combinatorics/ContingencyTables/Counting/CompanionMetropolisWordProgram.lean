@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionMetropolisProgram
-import combinatorics.contingency_tables.dense.DenseWordProgram
+import Combinatorics.ContingencyTables.Counting.CompanionMetropolisProgram
+import Combinatorics.ContingencyTables.Dense.DenseWordProgram
 
 namespace OAI
 

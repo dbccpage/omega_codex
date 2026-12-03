@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.InvariantAffineCoverSpecialization
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerEmbedding
-import algebraic_geometry.pel_moduli.integral_model.SpecializedReducedOrbits
-import algebraic_geometry.pel_moduli.integral_model.reduced.Parameter
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.InvariantAffineCoverSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.SpecializedReducedOrbits
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.Parameter
 
 /-! # Reduced Orbit -/
 

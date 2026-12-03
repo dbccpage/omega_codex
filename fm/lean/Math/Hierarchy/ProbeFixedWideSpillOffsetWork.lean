@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSpillOffsets
-import hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProbeFixedWideSpillOffsets
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
 
 namespace OAI
 /-! # Height-independent cost of the original spill-offset operand programs -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.DegreeZeroComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.DegreeZeroComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyScalars
 
 /-! # Degree Zero Linearity -/
 

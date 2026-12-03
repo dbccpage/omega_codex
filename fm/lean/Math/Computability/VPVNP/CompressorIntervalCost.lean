@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorOnlineBranchCut
+import Computability.VPVNP.CompressorOnlineBranchCut
 
 /-! # Probe costs of online descriptor intervals
 

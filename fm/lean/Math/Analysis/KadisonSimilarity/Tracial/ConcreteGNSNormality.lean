@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialBoundedBalls
-import analysis.kadison_similarity.tracial.GNSTracialGeometry
+import Analysis.KadisonSimilarity.Tracial.TracialBoundedBalls
+import Analysis.KadisonSimilarity.Tracial.GNSTracialGeometry
 
 namespace OAI
 

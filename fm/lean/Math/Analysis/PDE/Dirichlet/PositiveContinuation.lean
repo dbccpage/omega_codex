@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.PositiveOpen
-import analysis.pde.dirichlet.C2HolderImplicit
+import Analysis.PDE.Dirichlet.PositiveOpen
+import Analysis.PDE.Dirichlet.C2HolderImplicit
 
 open Set Filter Module
 open scoped Topology Matrix.Norms.Elementwise ComplexOrder

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicCoefficientLattice
-import algebraic_geometry.pel_moduli.cm_points.ComplexBlockCard
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicCoefficientLattice
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexBlockCard
 
 /-! # Coefficient Block Card -/
 

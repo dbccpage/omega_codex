@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.active.Basis
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalSpan
+import RepresentationTheory.Theta.Geometric.Active.Basis
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalSpan
 
 /-! # Cartan -/
 

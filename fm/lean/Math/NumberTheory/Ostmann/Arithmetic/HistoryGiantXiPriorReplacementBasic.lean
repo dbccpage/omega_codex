@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridMixed
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridPrime
-import number_theory.ostmann.arithmetic.HistoryPairGiantCoordinates
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedPrior
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedReindex
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryPairGiantCoordinates
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedPrior
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedReindex
 
 namespace OAI
 

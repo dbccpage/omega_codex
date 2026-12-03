@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.closed.PushforwardCohomology
+import AlgebraicGeometry.Comparison.Betti.Closed.PushforwardCohomology
 import Mathlib.Topology.LocalAtTarget
 
 /-! # Image Restriction -/

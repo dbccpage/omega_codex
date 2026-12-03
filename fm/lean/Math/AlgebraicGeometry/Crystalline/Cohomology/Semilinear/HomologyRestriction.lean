@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.semilinear.HomologyBijective
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.HomologyBijective
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomology
 
 /-! # Homology Restriction -/
 

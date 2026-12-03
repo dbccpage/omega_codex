@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.KoszulDualTransport
+import NumberTheory.PiExponent.LocalAlgebra.KoszulDualTransport
 
 namespace OAI
 

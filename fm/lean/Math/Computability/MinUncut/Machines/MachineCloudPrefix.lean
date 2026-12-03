@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.MachinePreservingLookup
-import computability.min_uncut.machines.MachineCloudPadding
-import computability.min_uncut.pcp.PreprocessingPaddingOffsets
+import Computability.MinUncut.Machines.MachinePreservingLookup
+import Computability.MinUncut.Machines.MachineCloudPadding
+import Computability.MinUncut.PCP.PreprocessingPaddingOffsets
 
 namespace OAI
 

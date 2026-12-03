@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.Transitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.Transitions
 
 /-! # Compatible Sheaf -/
 

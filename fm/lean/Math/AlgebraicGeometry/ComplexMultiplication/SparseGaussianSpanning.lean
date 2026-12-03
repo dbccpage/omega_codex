@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SparseLatticeSums
-import algebraic_geometry.complex_multiplication.LatticeGaussian
+import AlgebraicGeometry.ComplexMultiplication.SparseLatticeSums
+import AlgebraicGeometry.ComplexMultiplication.LatticeGaussian
 import Mathlib.Analysis.Complex.Basic
 
 /-! # Sparse Gaussian Spanning -/

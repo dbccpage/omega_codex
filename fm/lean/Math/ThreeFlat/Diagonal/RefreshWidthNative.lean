@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshInputBounds
-import three_flat.diagonal.RefreshWidthPhysical
-import three_flat.diagonal.RefreshWidthFits
+import ThreeFlat.Diagonal.RefreshInputBounds
+import ThreeFlat.Diagonal.RefreshWidthPhysical
+import ThreeFlat.Diagonal.RefreshWidthFits
 
 namespace OAI
 /-! # Exact outgoing widths of the native refresh commit procedure -/

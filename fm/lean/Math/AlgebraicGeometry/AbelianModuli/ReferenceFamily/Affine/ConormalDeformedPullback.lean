@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftDeformedPullback
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartLiftInclusion
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConormalLiftDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftDeformedPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartLiftInclusion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConormalLiftDifference
 
 /-! # Conormal Deformed Pullback -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicOperandDateTables
+import Hierarchy.DescentPublicOperandDateTables
 
 namespace OAI
 /-! # Physical output rows expressed with the original board and actual operand packet -/

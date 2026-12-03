@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.matrices.Fl1
-import probability.sk_ratio.matrices.Quadratic
-import probability.sk_ratio.matrices.PathResolvent
-import probability.sk_ratio.matrices.InverseSubSquareMul
+import Probability.SKRatio.Matrices.Fl1
+import Probability.SKRatio.Matrices.Quadratic
+import Probability.SKRatio.Matrices.PathResolvent
+import Probability.SKRatio.Matrices.InverseSubSquareMul
 
 namespace OAI
 

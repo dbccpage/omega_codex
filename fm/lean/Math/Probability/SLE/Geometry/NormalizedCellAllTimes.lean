@@ -1,5 +1,5 @@
-import probability.sle.geometry.NormalizedRawAllTimes
-import probability.sle.geometry.RestartCellBounds
+import Probability.SLE.Geometry.NormalizedRawAllTimes
+import Probability.SLE.Geometry.RestartCellBounds
 
 namespace OAI
 

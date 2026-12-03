@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.hardness.LiteralSlotGraph
+import Computability.BinPacking.Hardness.LiteralSlotGraph
 
 namespace OAI
 

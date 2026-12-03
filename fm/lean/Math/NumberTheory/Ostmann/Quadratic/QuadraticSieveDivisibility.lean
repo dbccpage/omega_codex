@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSieveMonotone
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveMonotone
 
 namespace OAI
 

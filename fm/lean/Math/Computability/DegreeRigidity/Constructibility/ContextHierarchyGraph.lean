@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.ContextDefinablePower
-import computability.degree_rigidity.constructibility.HierarchyGraph
+import Computability.DegreeRigidity.Constructibility.ContextDefinablePower
+import Computability.DegreeRigidity.Constructibility.HierarchyGraph
 
 namespace OAI
 

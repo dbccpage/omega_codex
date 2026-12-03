@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.CovarianceLimit
-import probability.free_ising.stochastic.FiniteIsingBrownianPosterior
-import probability.free_ising.stochastic.SelectedBrownianSufficiency
+import Probability.FreeIsing.Conditioning.CovarianceLimit
+import Probability.FreeIsing.Stochastic.FiniteIsingBrownianPosterior
+import Probability.FreeIsing.Stochastic.SelectedBrownianSufficiency
 
 namespace OAI
 

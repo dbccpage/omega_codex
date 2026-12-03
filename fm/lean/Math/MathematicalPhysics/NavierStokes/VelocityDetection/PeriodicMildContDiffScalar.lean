@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicMildGlobalJetsClamp
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicEvaluation
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicMildGlobalJetsClamp
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicEvaluation
 
 namespace OAI
 

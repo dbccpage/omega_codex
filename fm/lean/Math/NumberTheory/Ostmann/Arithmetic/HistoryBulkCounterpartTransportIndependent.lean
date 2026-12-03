@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCounterpartTransportPair
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentReferenceTransportCoordinates
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCounterpartTransportPair
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentReferenceTransportCoordinates
 
 namespace OAI
 

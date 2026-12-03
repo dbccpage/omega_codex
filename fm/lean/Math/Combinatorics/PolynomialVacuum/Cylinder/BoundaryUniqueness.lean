@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.BoundaryArc
+import Combinatorics.PolynomialVacuum.Cylinder.BoundaryArc
 
 namespace OAI
 

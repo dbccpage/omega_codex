@@ -1,4 +1,4 @@
-import analysis.product_spaces.CoefficientLaw
+import Analysis.ProductSpaces.CoefficientLaw
 
 namespace OAI
 

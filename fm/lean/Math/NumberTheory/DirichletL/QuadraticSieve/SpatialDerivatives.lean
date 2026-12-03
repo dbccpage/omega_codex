@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.PrincipalDifference
+import NumberTheory.DirichletL.QuadraticSieve.PrincipalDifference
 
 namespace OAI
 

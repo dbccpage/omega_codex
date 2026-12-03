@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.lattice.Bisection
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.Lattice.Bisection
 
 /-! Materializing one dyadic sign query in three contiguous scalar arrays. -/
 namespace OAI

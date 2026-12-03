@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SupportedPrimitiveGeometry
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitiveGeometry
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

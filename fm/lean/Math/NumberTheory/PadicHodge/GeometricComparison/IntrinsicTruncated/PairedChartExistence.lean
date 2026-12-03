@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedParameters
-import number_theory.padic_hodge.integral_comparison.projective_point.ChartExistence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedParameters
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ChartExistence
 
 /-! # Paired Chart Existence -/
 

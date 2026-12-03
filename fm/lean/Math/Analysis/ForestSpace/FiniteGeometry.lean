@@ -1,4 +1,4 @@
-import analysis.forest_space.Segments
+import Analysis.ForestSpace.Segments
 
 namespace OAI
 

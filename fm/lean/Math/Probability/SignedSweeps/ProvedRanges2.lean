@@ -1,5 +1,5 @@
-import probability.signed_sweeps.OccurrenceDimension
-import probability.signed_sweeps.ProvedRanges
+import Probability.SignedSweeps.OccurrenceDimension
+import Probability.SignedSweeps.ProvedRanges
 
 namespace OAI
 

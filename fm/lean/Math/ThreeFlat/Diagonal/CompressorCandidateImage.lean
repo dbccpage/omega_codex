@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorCandidatePayload
-import three_flat.diagonal.CompressorSelectedSlot
+import ThreeFlat.Diagonal.CompressorCandidatePayload
+import ThreeFlat.Diagonal.CompressorSelectedSlot
 
 namespace OAI
 /-! # Support and payload of the complete bounded shrink-candidate traversal -/

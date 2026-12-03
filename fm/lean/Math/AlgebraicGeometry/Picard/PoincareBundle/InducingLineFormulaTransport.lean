@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.PositivePoincareMultiple
+import AlgebraicGeometry.Picard.PoincareBundle.PositivePoincareMultiple
 
 /-! # Inducing Line Formula Transport -/
 

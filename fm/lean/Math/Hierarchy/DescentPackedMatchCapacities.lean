@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchNeeds
-import hierarchy.DescentPackedHoleMatch
+import Hierarchy.DescentPackedMatchNeeds
+import Hierarchy.DescentPackedHoleMatch
 
 namespace OAI
 /-! # Thick capacity in every nonempty and every empty numerical bin -/

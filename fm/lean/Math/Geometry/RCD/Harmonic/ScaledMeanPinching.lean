@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.ScaledSharpNeighborhood
-import geometry.rcd.coordinates.RegularSharpNeighborhood
-import geometry.rcd.coordinates.RegularMassMatrices
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.ScaledSharpNeighborhood
+import Geometry.RCD.Coordinates.RegularSharpNeighborhood
+import Geometry.RCD.Coordinates.RegularMassMatrices
 
 namespace OAI
 

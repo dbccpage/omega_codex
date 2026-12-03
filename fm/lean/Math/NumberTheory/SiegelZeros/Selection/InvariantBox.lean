@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.differentials.InvariantDerivation
-import number_theory.siegel_zeros.local_algebra.BoxPolynomials
+import NumberTheory.SiegelZeros.Differentials.InvariantDerivation
+import NumberTheory.SiegelZeros.LocalAlgebra.BoxPolynomials
 
 namespace OAI
 

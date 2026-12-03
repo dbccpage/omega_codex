@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.GraphAmbientAnalytic
-import algebraic_geometry.cycle_class.thom.SmoothAffineGlobalCoordinates
-import algebraic_geometry.cycle_class.thom.tensor.ProductDomain
+import AlgebraicGeometry.CycleClass.Thom.Affine.GraphAmbientAnalytic
+import AlgebraicGeometry.CycleClass.Thom.SmoothAffineGlobalCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductDomain
 
 /-! # Affine Graph Ambient -/
 

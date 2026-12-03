@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.WeightedCubic
+import Analysis.TriangularHilbert.WeightedCubic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.SchoenfliesInsideTransport
+import Probability.SLE.Geometry.SchoenfliesInsideTransport
 
 namespace OAI
 

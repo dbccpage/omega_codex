@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.AmplifiedTowerStage
-import analysis.commutator.MatrixTensorRange
+import Analysis.Commutator.AmplifiedTowerStage
+import Analysis.Commutator.MatrixTensorRange
 
 namespace OAI
 

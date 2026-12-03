@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.ClockPathPressureSup
-import probability.sk_fluctuations.InverseConstraintQuantile
+import Probability.SKFluctuations.ClockPathPressureSup
+import Probability.SKFluctuations.InverseConstraintQuantile
 
 namespace OAI
 

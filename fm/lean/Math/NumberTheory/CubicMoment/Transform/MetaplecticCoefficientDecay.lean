@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticCoefficientMajorant
+import NumberTheory.CubicMoment.Transform.MetaplecticCoefficientMajorant
 
 namespace OAI
 

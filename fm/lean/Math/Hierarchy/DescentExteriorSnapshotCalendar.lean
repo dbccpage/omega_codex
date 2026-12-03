@@ -1,7 +1,7 @@
-import hierarchy.DescentExteriorSnapshotFields
-import hierarchy.DescentOrdinaryPublicDegree
-import hierarchy.DescentFixedResetHops
-import hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentExteriorSnapshotFields
+import Hierarchy.DescentOrdinaryPublicDegree
+import Hierarchy.DescentFixedResetHops
+import Hierarchy.DescentChronologicalGrains
 
 namespace OAI
 /-! # A common public literal image for ordinary and reset dates -/

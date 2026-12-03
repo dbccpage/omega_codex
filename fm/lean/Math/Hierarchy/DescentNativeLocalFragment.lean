@@ -1,11 +1,11 @@
-import hierarchy.DescentTicketFragment
-import hierarchy.DescentPriorOperandFragment
-import hierarchy.DescentPackedRawTicket
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentPackedOperandROM
-import hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentTicketFragment
+import Hierarchy.DescentPriorOperandFragment
+import Hierarchy.DescentPackedRawTicket
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPackedOperandROM
+import Hierarchy.DescentColonySplitRAM
 
 namespace OAI
 /-! Replace the two changed local handle columns at an ordinary payment date.

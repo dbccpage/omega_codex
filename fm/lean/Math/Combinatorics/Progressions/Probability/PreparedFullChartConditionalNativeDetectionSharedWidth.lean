@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SharedWidthPreparedLateToleranceFreeTrimSource
-import combinatorics.progressions.geometry.PreparedFullChartNativeDetection
+import Combinatorics.Progressions.Estimates.SharedWidthPreparedLateToleranceFreeTrimSource
+import Combinatorics.Progressions.Geometry.PreparedFullChartNativeDetection
 
 namespace OAI
 

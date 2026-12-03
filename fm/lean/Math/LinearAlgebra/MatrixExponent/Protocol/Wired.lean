@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.protocol.Alignment
-import linear_algebra.matrix_exponent.transport.System
+import LinearAlgebra.MatrixExponent.Protocol.Alignment
+import LinearAlgebra.MatrixExponent.Transport.System
 
 /-!
 # Wiring a local board expansion into transport banks

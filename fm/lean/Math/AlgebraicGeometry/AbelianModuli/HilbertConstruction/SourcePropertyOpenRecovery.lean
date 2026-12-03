@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.SourcePropertyBaseOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactoredBaseRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.SourcePropertyBaseOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactoredBaseRecovery
 
 /-! # Source Property Open Recovery -/
 

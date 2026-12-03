@@ -1,5 +1,5 @@
-import analysis.ode.smooth_flow.Flow
-import analysis.ode.smooth_flow.Cutoff
+import Analysis.ODE.SmoothFlow.Flow
+import Analysis.ODE.SmoothFlow.Cutoff
 
 noncomputable section
 open Set

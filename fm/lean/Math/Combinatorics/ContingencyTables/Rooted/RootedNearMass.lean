@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedTreeExteriorMass
-import combinatorics.contingency_tables.rooted.RootedFarMass
-import combinatorics.contingency_tables.counting.CompanionNearMass
+import Combinatorics.ContingencyTables.Rooted.RootedTreeExteriorMass
+import Combinatorics.ContingencyTables.Rooted.RootedFarMass
+import Combinatorics.ContingencyTables.Counting.CompanionNearMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedWalshAddresses
-import hierarchy.DescentPackedWalshRead
-import hierarchy.DescentPackedWalshWeights
-import hierarchy.DescentDyadicReductionGhosts
+import Hierarchy.DescentPackedWalshAddresses
+import Hierarchy.DescentPackedWalshRead
+import Hierarchy.DescentPackedWalshWeights
+import Hierarchy.DescentDyadicReductionGhosts
 
 namespace OAI
 /-! # The native gain/normalization pass supplies the actual first dyadic summation bank -/

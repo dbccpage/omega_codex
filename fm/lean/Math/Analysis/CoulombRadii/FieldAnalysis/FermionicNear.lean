@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.PhysicalEnsemble
-import analysis.coulomb_radii.packets.NearLpCoulomb
-import analysis.coulomb_radii.field_analysis.FreshPotentialTower
-import analysis.coulomb_radii.variational.PhysicalDensityWeighted
-import analysis.coulomb_radii.screening.PhysicalLTBridge
+import Analysis.CoulombRadii.FormDomain.PhysicalEnsemble
+import Analysis.CoulombRadii.Packets.NearLpCoulomb
+import Analysis.CoulombRadii.FieldAnalysis.FreshPotentialTower
+import Analysis.CoulombRadii.Variational.PhysicalDensityWeighted
+import Analysis.CoulombRadii.Screening.PhysicalLTBridge
 
 namespace OAI
 

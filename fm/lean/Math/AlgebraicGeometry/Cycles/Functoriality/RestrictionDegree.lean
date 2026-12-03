@@ -1,7 +1,7 @@
-import algebraic_geometry.cycles.functoriality.AnalyticRestriction
-import algebraic_geometry.cycles.functoriality.ResidueDegree
-import algebraic_geometry.cycles.functoriality.IntrinsicFiberDegree
-import algebraic_geometry.cycles.functoriality.GenericEtale
+import AlgebraicGeometry.Cycles.Functoriality.AnalyticRestriction
+import AlgebraicGeometry.Cycles.Functoriality.ResidueDegree
+import AlgebraicGeometry.Cycles.Functoriality.IntrinsicFiberDegree
+import AlgebraicGeometry.Cycles.Functoriality.GenericEtale
 
 /-! # Restriction Degree -/
 

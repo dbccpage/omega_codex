@@ -1,6 +1,6 @@
-import number_theory.splitting.Schur
-import number_theory.splitting.Polynomial
-import number_theory.splitting.Integral
+import NumberTheory.Splitting.Schur
+import NumberTheory.Splitting.Polynomial
+import NumberTheory.Splitting.Integral
 import Lean.Util.CollectAxioms
 
 /-! # Split Primes -/

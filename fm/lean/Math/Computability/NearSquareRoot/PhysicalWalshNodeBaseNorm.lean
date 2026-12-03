@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeGuard
-import computability.near_square_root.PhysicalWalshBaseNorm
+import Computability.NearSquareRoot.PhysicalWalshNodeGuard
+import Computability.NearSquareRoot.PhysicalWalshBaseNorm
 
 /-! # Numerical stability at a terminal recursive Walsh node
 

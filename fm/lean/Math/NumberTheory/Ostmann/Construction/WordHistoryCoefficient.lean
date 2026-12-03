@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HistoryCoefficientData
-import number_theory.ostmann.arithmetic.ReconstructedWordCoprimality
+import NumberTheory.Ostmann.Construction.HistoryCoefficientData
+import NumberTheory.Ostmann.Arithmetic.ReconstructedWordCoprimality
 
 namespace OAI
 

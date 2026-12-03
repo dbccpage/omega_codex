@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceTensor
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceTensor
 
 namespace OAI
 

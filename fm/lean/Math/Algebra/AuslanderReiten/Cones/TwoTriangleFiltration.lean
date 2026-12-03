@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.TriangleGradedSequence
-import algebra.auslander_reiten.cones.TwoConeFiltration
+import Algebra.AuslanderReiten.Homology.TriangleGradedSequence
+import Algebra.AuslanderReiten.Cones.TwoConeFiltration
 
 namespace OAI
 

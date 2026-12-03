@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnTerminalHistory
-import computability.border_vnp.PackedSewnPhysicalOperands
-import computability.border_vnp.PackedHistorySewnTagModels
+import Computability.BorderVNP.PackedSewnTerminalHistory
+import Computability.BorderVNP.PackedSewnPhysicalOperands
+import Computability.BorderVNP.PackedHistorySewnTagModels
 
 /-! # The public terminal tape of the genuinely sewn grid
 

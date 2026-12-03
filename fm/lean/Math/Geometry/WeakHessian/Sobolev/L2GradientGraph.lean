@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.MapEvalReal
-import geometry.weak_hessian.local_bounds.InclusionDoubleDualSurjective
+import Geometry.WeakHessian.Transport.MapEvalReal
+import Geometry.WeakHessian.LocalBounds.InclusionDoubleDualSurjective
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateAsymptotics
-import combinatorics.balanced_ryser.candidates.CandidateGraphReduction
+import Combinatorics.BalancedRyser.Candidates.CandidateAsymptotics
+import Combinatorics.BalancedRyser.Candidates.CandidateGraphReduction
 
 namespace OAI
 

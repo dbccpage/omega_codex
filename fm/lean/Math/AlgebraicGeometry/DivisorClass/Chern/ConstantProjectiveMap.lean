@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GeneratingPointTransitions
-import algebraic_geometry.divisor_class.chern.regular.FrameTrivial
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingPointTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FrameTrivial
 
 /-! # Constant Projective Map -/
 

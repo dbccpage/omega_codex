@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWireRouting
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWireRouting
 
 namespace OAI
 

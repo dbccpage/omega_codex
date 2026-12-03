@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.ReducedCongruence
+import NumberTheory.Ostmann.Characters.ReducedCongruence
 
 namespace OAI
 

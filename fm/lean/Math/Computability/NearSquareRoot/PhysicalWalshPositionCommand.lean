@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshPositionCommandRate
-import computability.near_square_root.PhysicalWalshPositionCloth
-import computability.near_square_root.PhysicalWalshSelectedCommand
-import computability.near_square_root.PhysicalWalshAgendaOps
-import computability.near_square_root.CRTControlledReserveNative
+import Computability.NearSquareRoot.PhysicalWalshPositionCommandRate
+import Computability.NearSquareRoot.PhysicalWalshPositionCloth
+import Computability.NearSquareRoot.PhysicalWalshSelectedCommand
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.CRTControlledReserveNative
 
 /-! # The named native position router on physical Walsh records
 

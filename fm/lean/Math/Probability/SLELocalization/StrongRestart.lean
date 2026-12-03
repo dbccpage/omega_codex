@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle_localization.BrownianSupport
-import probability.sle_localization.CommonClocks
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.BrownianSupport
+import Probability.SLELocalization.CommonClocks
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

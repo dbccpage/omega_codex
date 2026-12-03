@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMPayload
+import Computability.BorderVNP.DiagonalResidueRAMPayload
 
 /-!
 # Unpacking residue advice supplied as distributed literal bits

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FiberCardinality
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LinearAnalyticImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FiberCardinality
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LinearAnalyticImage
 
 /-! # Linear Fiber Cardinality -/
 

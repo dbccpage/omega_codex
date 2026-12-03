@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.volume.RadialNull
-import analysis.biholder_transport.volume.MeasureContacts
-import analysis.biholder_transport.duality.AEDual
-import analysis.biholder_transport.volume.AESelection
-import analysis.biholder_transport.contact.ContactImage
+import Analysis.BiholderTransport.Volume.RadialNull
+import Analysis.BiholderTransport.Volume.MeasureContacts
+import Analysis.BiholderTransport.Duality.AEDual
+import Analysis.BiholderTransport.Volume.AESelection
+import Analysis.BiholderTransport.Contact.ContactImage
 
 namespace OAI
 

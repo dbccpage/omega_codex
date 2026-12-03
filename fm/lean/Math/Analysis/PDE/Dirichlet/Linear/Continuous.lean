@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.linear.Local
+import Analysis.PDE.Dirichlet.Linear.Local
 
 open Set Filter Module
 open scoped Topology Matrix ComplexOrder

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.EvaluationRelations
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlacePositions
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.EvaluationRelations
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlacePositions
 
 /-! # Product Relations -/
 

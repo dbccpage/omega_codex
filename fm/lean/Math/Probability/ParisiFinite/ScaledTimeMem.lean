@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.GlobalDyadicFieldError
+import Probability.ParisiFinite.GlobalDyadicFieldError
 
 namespace OAI
 

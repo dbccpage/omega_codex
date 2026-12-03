@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedOptimizer
+import Combinatorics.EditApproximation.Binary.BinaryPreparedOptimizer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.ExactVariationalLower
-import probability.diluted_spin.ProxyRateIncrement
+import Probability.DilutedSpin.ExactVariationalLower
+import Probability.DilutedSpin.ProxyRateIncrement
 
 namespace OAI
 

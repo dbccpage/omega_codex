@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.StructureUnitGluing
-import algebraic_geometry.picard.poincare_bundle.line.FrameUnits
-import algebraic_geometry.isogenies.neighbor_counting.ModuleScalar
+import AlgebraicGeometry.Picard.PoincareBundle.StructureUnitGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FrameUnits
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModuleScalar
 
 /-! # Line Trivialization Coboundary -/
 

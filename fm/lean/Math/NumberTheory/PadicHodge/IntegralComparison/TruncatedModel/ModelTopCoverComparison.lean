@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCover
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoverCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoverCoefficients
 
 /-! # Model Top Cover Comparison -/
 

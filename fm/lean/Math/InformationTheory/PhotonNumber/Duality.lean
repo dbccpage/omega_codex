@@ -1,4 +1,4 @@
-import information_theory.photon_number.Contraction
+import InformationTheory.PhotonNumber.Contraction
 
 namespace OAI
 

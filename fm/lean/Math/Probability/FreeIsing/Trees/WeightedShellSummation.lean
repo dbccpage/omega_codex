@@ -1,5 +1,5 @@
-import probability.free_ising.trees.SubcriticalPathSums
-import probability.free_ising.trees.WeightedPathSummation
+import Probability.FreeIsing.Trees.SubcriticalPathSums
+import Probability.FreeIsing.Trees.WeightedPathSummation
 
 namespace OAI
 

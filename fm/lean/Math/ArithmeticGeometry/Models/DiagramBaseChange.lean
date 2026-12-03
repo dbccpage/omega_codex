@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Scheme
+import ArithmeticGeometry.Models.Scheme
 import Mathlib.CategoryTheory.PathCategory.Basic
 
 /-! # Diagram Base Change -/

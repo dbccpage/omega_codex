@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSamplePrecision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSamplePrecision
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.ForceFalseSubset
+import Probability.CriticalPercolation.GraphGeometry.ForceFalseSubset
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.young_diagram.Prefixes
+import Combinatorics.YoungDiagram.Prefixes
 
 namespace OAI
 

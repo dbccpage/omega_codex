@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BookIndependence
-import linear_algebra.spectral_books.book.BookNormal
-import linear_algebra.spectral_books.AngularWidth
+import LinearAlgebra.SpectralBooks.BookIndependence
+import LinearAlgebra.SpectralBooks.Book.BookNormal
+import LinearAlgebra.SpectralBooks.AngularWidth
 
 /-!
 # The two outward width increments

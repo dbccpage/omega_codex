@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.CoordinateVariation
-import analysis.biholder_transport.geodesics.CompleteSpray
-import analysis.biholder_transport.local_flow.SmoothIntegralCurve
+import Analysis.BiholderTransport.Coordinates.CoordinateVariation
+import Analysis.BiholderTransport.Geodesics.CompleteSpray
+import Analysis.BiholderTransport.LocalFlow.SmoothIntegralCurve
 
 namespace OAI
 

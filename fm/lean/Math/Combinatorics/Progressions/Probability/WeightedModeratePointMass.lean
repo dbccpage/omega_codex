@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.WeightedBlockTorus
-import combinatorics.progressions.lattices.IntegerPMFNormalizedSource
-import combinatorics.progressions.sampling.WeightedUniformGridDensity
+import Combinatorics.Progressions.Fourier.WeightedBlockTorus
+import Combinatorics.Progressions.Lattices.IntegerPMFNormalizedSource
+import Combinatorics.Progressions.Sampling.WeightedUniformGridDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedOriginalExterior
+import Hierarchy.DescentNamedOriginalExterior
 
 namespace OAI
 /-! # Transporting an individual physical address pin across the true copy-count equality -/

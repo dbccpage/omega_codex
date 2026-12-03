@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.PolynomialFuel
+import Optimization.LinearProgramming.OracleSpec.PolynomialFuel
 
 /-! Fixed bit-stack loops with a checked word-length bound. A malformed initial array may
 contain arbitrary integers. Each actual step is computed from its input and its result is

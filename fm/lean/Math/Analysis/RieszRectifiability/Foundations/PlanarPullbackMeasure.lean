@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.OrthogonalNormalFrame
-import analysis.riesz_rectifiability.kernel.KernelBasic
+import Analysis.RieszRectifiability.Packing.OrthogonalNormalFrame
+import Analysis.RieszRectifiability.Kernel.KernelBasic
 
 namespace OAI
 

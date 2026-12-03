@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BilateralCoordinateSigma
-import analysis.kadison_kastler.IndependentL2Variance
+import Analysis.KadisonKastler.BilateralCoordinateSigma
+import Analysis.KadisonKastler.IndependentL2Variance
 
 namespace OAI
 

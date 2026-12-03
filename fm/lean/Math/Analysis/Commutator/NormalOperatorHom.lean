@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.BicommutantRange
-import analysis.commutator.KaplanskyStarHomNet
-import analysis.commutator.VonNeumannCStar
-import analysis.commutator.WeakOperatorAlgebra
-import analysis.commutator.WeakOperatorLimit
+import Analysis.Commutator.BicommutantRange
+import Analysis.Commutator.KaplanskyStarHomNet
+import Analysis.Commutator.VonNeumannCStar
+import Analysis.Commutator.WeakOperatorAlgebra
+import Analysis.Commutator.WeakOperatorLimit
 
 namespace OAI
 

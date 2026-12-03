@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.projective.Charts
+import RepresentationTheory.Theta.Geometric.Projective.Charts
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 import Mathlib.RingTheory.MvPolynomial.Ideal
 

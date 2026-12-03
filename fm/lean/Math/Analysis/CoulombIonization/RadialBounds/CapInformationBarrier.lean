@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.BarrierInitialDeterministicBarrier
-import analysis.coulomb_ionization.localization.ActualPointInverseBarrier
-import analysis.coulomb_ionization.radial_bounds.SpatialCapSubmeanBarrier
+import Analysis.CoulombIonization.Ionization.BarrierInitialDeterministicBarrier
+import Analysis.CoulombIonization.Localization.ActualPointInverseBarrier
+import Analysis.CoulombIonization.RadialBounds.SpatialCapSubmeanBarrier
 
 namespace OAI
 

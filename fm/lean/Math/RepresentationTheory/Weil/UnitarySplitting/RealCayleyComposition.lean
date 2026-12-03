@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealCayleyMatrixCoefficient
-import representation_theory.weil.unitary_splitting.QuadraticGaussianRegularization
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyMatrixCoefficient
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticGaussianRegularization
 
 /-! # Real Cayley Composition -/
 

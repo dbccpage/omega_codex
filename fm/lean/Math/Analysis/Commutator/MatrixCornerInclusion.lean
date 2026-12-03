@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.MatrixInclusion
-import analysis.commutator.MatrixNormalTrace
-import analysis.commutator.MatrixRowCorner
-import analysis.commutator.NormalSubalgebra
+import Analysis.Commutator.MatrixInclusion
+import Analysis.Commutator.MatrixNormalTrace
+import Analysis.Commutator.MatrixRowCorner
+import Analysis.Commutator.NormalSubalgebra
 
 namespace OAI
 

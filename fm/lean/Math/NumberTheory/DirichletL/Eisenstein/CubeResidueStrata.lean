@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reciprocity.PrimaryCongruences
+import NumberTheory.DirichletL.Reciprocity.PrimaryCongruences
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ParentGraphEnergy
-import measure_theory.falconer.graphs.ParentGraphIndices
-import measure_theory.falconer.graphs.GraphProfileCoefficient
+import MeasureTheory.Falconer.Graphs.ParentGraphEnergy
+import MeasureTheory.Falconer.Graphs.ParentGraphIndices
+import MeasureTheory.Falconer.Graphs.GraphProfileCoefficient
 
 namespace OAI
 

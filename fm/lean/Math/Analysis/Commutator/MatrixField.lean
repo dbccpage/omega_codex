@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.DecomposableAlgebra
-import analysis.commutator.L2FiniteSum
-import analysis.commutator.MainMatrix
-import analysis.commutator.OperatorAmplification
+import Analysis.Commutator.DecomposableAlgebra
+import Analysis.Commutator.L2FiniteSum
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.OperatorAmplification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzSiteLoad
+import Computability.BorderVNP.CoverLorentzSiteLoad
 
 /-!
 # Incidence concentration for the actual geodesic catalog

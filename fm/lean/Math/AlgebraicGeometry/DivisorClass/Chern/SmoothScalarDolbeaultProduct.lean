@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
-import algebraic_geometry.divisor_class.chern.SmoothHolomorphicScalar
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.SmoothHolomorphicScalar
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 
 /-! # Smooth Scalar Dolbeault Product -/

@@ -1,5 +1,5 @@
-import geometry.einstein_four.ScalarPoissonKernelPotential
-import geometry.einstein_four.ScalarLocalL2Source
+import Geometry.EinsteinFour.ScalarPoissonKernelPotential
+import Geometry.EinsteinFour.ScalarLocalL2Source
 
 namespace OAI
 

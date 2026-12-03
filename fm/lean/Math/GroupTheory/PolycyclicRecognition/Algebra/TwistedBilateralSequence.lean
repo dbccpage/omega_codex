@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TwistedBilateralDifference
+import GroupTheory.PolycyclicRecognition.Algebra.TwistedBilateralDifference
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 namespace OAI

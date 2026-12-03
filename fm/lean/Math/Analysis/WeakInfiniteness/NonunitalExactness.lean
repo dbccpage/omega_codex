@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.NonunitalHeredity
-import analysis.weak_infiniteness.TensorIdealCut
+import Analysis.WeakInfiniteness.NonunitalHeredity
+import Analysis.WeakInfiniteness.TensorIdealCut
 
 namespace OAI
 

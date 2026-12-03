@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportBitsRead
-import computability.border_vnp.DiagonalTallyReportChoices
-import computability.border_vnp.CellGuardedObservations
+import Computability.BorderVNP.DiagonalTallyReportBitsRead
+import Computability.BorderVNP.DiagonalTallyReportChoices
+import Computability.BorderVNP.CellGuardedObservations
 
 /-! # The unique native little-endian count spelling in each physical report -/
 

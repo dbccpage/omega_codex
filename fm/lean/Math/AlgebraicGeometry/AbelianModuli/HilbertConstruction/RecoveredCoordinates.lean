@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.CoordinateBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ClosedFamilies
-import algebraic_geometry.hilbert_scheme.presentations.QuotientRankBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.CoordinateBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ClosedFamilies
+import AlgebraicGeometry.HilbertScheme.Presentations.QuotientRankBaseChange
 
 /-! # Recovered Coordinates -/
 

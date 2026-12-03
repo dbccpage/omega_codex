@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.processes.Basic
+import Probability.BinarySweep.Processes.Basic
 
 namespace OAI
 

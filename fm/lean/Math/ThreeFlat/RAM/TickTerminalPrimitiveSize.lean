@@ -1,4 +1,4 @@
-import three_flat.ram.TickTerminalPrimitive
+import ThreeFlat.RAM.TickTerminalPrimitive
 
 namespace OAI
 /-! # Register count after mounting the true operand reader -/

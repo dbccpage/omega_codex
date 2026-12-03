@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.EntireCosine
+import Combinatorics.HoneycombChords.EntireCosine
 
 namespace OAI
 

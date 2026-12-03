@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketOriginalFits
+import ThreeFlat.RAM.TraceBucketOriginalFits
 
 namespace OAI
 /-! # Every arithmetic operation of the first-stage generator fits its native word -/

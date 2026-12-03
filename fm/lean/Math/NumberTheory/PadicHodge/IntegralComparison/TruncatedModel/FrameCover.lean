@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated.AffineModelFrame
-import number_theory.padic_hodge.integral_comparison.truncated.FrameAlgebras
-import number_theory.padic_hodge.integral_comparison.bounded.PrincipalCovers
-import number_theory.padic_hodge.integral_comparison.principal.OpenCover
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsSheafDetection
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.AffineModelFrame
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.FrameAlgebras
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PrincipalCovers
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OpenCover
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsSheafDetection
 
 /-! # Frame Cover -/
 

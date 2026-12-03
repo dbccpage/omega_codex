@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.ReciprocalDiagonal
+import NumberTheory.Ostmann.Tree.ReciprocalDiagonal
 
 namespace OAI
 

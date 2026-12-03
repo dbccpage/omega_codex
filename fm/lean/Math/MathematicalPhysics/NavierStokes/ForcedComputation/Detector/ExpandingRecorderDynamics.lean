@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingRecorderGates
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateCollars
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingRecorderGates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateCollars
 
 namespace OAI
 

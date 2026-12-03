@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphRetainedDirect
+import MeasureTheory.FalconerCompletion.Graphs.GraphRetainedDirect
 
 namespace OAI
 

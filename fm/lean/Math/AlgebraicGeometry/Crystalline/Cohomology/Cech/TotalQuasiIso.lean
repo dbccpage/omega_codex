@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.ColumnQuasiIso
-import number_theory.padic_hodge.geometric_comparison.TotalFlip
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import NumberTheory.PadicHodge.GeometricComparison.Cech.ColumnQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.TotalFlip
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 
 /-! # Total Quasi Iso -/
 

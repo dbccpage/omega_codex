@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationCenteredFamily
-import analysis.lipschitz_hilbert.trees.SourceLabeledMainSlots
-import analysis.lipschitz_hilbert.trees.SourceSlottedConcentration
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationCenteredFamily
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMainSlots
+import Analysis.LipschitzHilbert.Trees.SourceSlottedConcentration
 
 namespace OAI
 

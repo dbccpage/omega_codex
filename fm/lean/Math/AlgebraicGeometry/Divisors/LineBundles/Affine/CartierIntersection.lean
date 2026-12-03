@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine.Divisor
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
-import algebraic_geometry.divisors.line_bundles.SurfaceCartierSymmetry
+import AlgebraicGeometry.Divisors.LineBundles.Affine.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceCartierSymmetry
 
 /-! # Cartier Intersection -/
 

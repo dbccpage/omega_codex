@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalIssuedDispatch
-import computability.border_vnp.DiagonalRoutedCoreReadback
-import computability.border_vnp.DiagonalSupportedNativeCalls
+import Computability.BorderVNP.DiagonalIssuedDispatch
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalSupportedNativeCalls
 
 /-! # Issued all-zero private banks on the supported native continuations -/
 

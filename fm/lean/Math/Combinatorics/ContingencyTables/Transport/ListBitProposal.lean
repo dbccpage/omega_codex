@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteLawDecidableEq
+import Combinatorics.ContingencyTables.Transport.FiniteLawDecidableEq
 import Mathlib.Data.List.Nodup
 
 namespace OAI

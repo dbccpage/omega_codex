@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneOverlap
-import algebraic_geometry.sheaf_cohomology.projective.OverScalarRestriction
-import algebraic_geometry.sheaf_cohomology.projective.DualOverlapTransition
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneOverlap
+import AlgebraicGeometry.SheafCohomology.Projective.OverScalarRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.DualOverlapTransition
 
 /-! # Hyperplane Transitions -/
 

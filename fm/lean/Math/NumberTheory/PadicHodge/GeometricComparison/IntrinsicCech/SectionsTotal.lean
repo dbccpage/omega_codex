@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Terms
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Terms
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
 
 /-! # Sections Total -/
 

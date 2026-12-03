@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ResidueSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.DifferentialTensorKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.SectionTensorModelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ResidueSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.DifferentialTensorKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.SectionTensorModelCriterion
 
 /-! # Model Section Base Change -/
 

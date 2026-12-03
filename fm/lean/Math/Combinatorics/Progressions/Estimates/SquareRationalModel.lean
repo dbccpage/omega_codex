@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.SquareBasisGeometry
-import combinatorics.progressions.nilpotent.AdaptedBasisNilmanifold
+import Combinatorics.Progressions.Linear.SquareBasisGeometry
+import Combinatorics.Progressions.Nilpotent.AdaptedBasisNilmanifold
 
 namespace OAI
 

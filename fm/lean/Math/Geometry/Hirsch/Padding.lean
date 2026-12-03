@@ -1,4 +1,4 @@
-import geometry.hirsch.Product
+import Geometry.Hirsch.Product
 
 noncomputable section
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafCacheWrite
-import computability.vpvnp.CompressorRecordRegisterSetup
+import Computability.VPVNP.PairSimulationLeafCacheWrite
+import Computability.VPVNP.CompressorRecordRegisterSetup
 
 /-!
 # Publishing computed operand words to a private call descriptor

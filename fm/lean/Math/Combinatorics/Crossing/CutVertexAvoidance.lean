@@ -1,4 +1,4 @@
-import combinatorics.crossing.ExteriorCrossingCut
+import Combinatorics.Crossing.ExteriorCrossingCut
 
 namespace OAI
 

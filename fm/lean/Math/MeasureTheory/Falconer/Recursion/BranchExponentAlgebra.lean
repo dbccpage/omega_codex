@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.BranchPotential
-import measure_theory.falconer.recursion.SourceBranchDepth
+import MeasureTheory.Falconer.Recursion.BranchPotential
+import MeasureTheory.Falconer.Recursion.SourceBranchDepth
 
 namespace OAI
 

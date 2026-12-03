@@ -1,5 +1,5 @@
-import algebra.formal_group.honda.ChainRule
-import algebra.formal_group.honda.Tangent
+import Algebra.FormalGroup.Honda.ChainRule
+import Algebra.FormalGroup.Honda.Tangent
 
 namespace OAI
 

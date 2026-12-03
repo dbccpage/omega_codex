@@ -1,5 +1,5 @@
-import geometry.rcd.heat.EventualHeatCumulative
-import geometry.rcd.heat.DyadicHeatFamily
+import Geometry.RCD.Heat.EventualHeatCumulative
+import Geometry.RCD.Heat.DyadicHeatFamily
 
 namespace OAI
 

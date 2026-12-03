@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SimultaneousModularCluster
+import Analysis.KadisonKastler.SimultaneousModularCluster
 import Mathlib.Topology.Ultrafilter
 
 namespace OAI

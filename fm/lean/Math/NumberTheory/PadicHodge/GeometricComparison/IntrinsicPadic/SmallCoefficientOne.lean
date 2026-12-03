@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallCoefficient
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallCoefficientLevel
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.RefinementCohomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallCoefficientLevel
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.RefinementCohomology
 
 /-! # Small Coefficient One -/
 

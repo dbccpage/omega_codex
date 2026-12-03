@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.stable.StableHomology
+import Algebra.AuslanderReiten.Stable.StableHomology
 
 namespace OAI
 

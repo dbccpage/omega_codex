@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.FlatCellCenterTransfer
-import analysis.riesz_rectifiability.nets.CellDyadicScales
-import analysis.riesz_rectifiability.nets.CellOscillationTransfer
-import analysis.riesz_rectifiability.flatness.FlatSeedChainPropagation
+import Analysis.RieszRectifiability.Flatness.FlatCellCenterTransfer
+import Analysis.RieszRectifiability.Nets.CellDyadicScales
+import Analysis.RieszRectifiability.Nets.CellOscillationTransfer
+import Analysis.RieszRectifiability.Flatness.FlatSeedChainPropagation
 
 namespace OAI
 

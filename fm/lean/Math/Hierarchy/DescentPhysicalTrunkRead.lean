@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetTrunkScene
-import hierarchy.DescentResetTrunkOperand
-import hierarchy.DescentResetTrunkCompactSuffix
+import Hierarchy.DescentPhysicalResetTrunkScene
+import Hierarchy.DescentResetTrunkOperand
+import Hierarchy.DescentResetTrunkCompactSuffix
 
 namespace OAI
 /-! # Reading the signed trunk field on the original dated reset procedure -/

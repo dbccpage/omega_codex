@@ -1,4 +1,4 @@
-import geometry.hirsch.ProjectionRows
+import Geometry.Hirsch.ProjectionRows
 
 noncomputable section
 

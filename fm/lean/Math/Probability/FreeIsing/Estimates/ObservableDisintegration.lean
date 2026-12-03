@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.Copies
-import probability.free_ising.factors.Transport
+import Probability.FreeIsing.Conditioning.Copies
+import Probability.FreeIsing.Factors.Transport
 
 namespace OAI
 

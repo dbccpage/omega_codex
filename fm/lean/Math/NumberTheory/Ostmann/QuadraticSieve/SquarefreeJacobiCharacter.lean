@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.ChineseRemainder
 import Mathlib.Data.Nat.Squarefree
-import number_theory.ostmann.quadratic_sieve.PrimeJacobiCharacter
+import NumberTheory.Ostmann.QuadraticSieve.PrimeJacobiCharacter
 
 namespace OAI
 

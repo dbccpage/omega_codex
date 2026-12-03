@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ClassInvariance
-import algebraic_geometry.pel_moduli.integral_model.scalar.Line
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ClassInvariance
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.Line
 
 /-! # Scalar Iso -/
 

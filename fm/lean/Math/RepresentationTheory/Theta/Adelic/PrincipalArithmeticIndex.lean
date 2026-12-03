@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.PrincipalRegularIntegral
-import representation_theory.theta.adelic.RegularCongruenceReflection
-import representation_theory.theta.adelic.IntegralModelCongruence
+import RepresentationTheory.Theta.Adelic.PrincipalRegularIntegral
+import RepresentationTheory.Theta.Adelic.RegularCongruenceReflection
+import RepresentationTheory.Theta.Adelic.IntegralModelCongruence
 
 /-! # Principal Arithmetic Index -/
 

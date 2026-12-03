@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.EmbeddedModuleCharts
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationScalarRestriction
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Square
+import AlgebraicGeometry.HilbertScheme.Presentations.EmbeddedModuleCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationScalarRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Square
 
 /-! # Embedded Chart Restriction -/
 

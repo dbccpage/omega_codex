@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeTwoVariableSplitFreezing
-import combinatorics.progressions.nilpotent.PreparedDilationNiltest
+import Combinatorics.Progressions.Estimates.NativeTwoVariableSplitFreezing
+import Combinatorics.Progressions.Nilpotent.PreparedDilationNiltest
 
 namespace OAI
 

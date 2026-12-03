@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWidePartyCapacity
-import hierarchy.ProbeFixedPartyIndex
-import hierarchy.ProbeFixedWidePartyTender
-import hierarchy.ProbeFixedElectedTurnFields
-import hierarchy.ProbeFixedElectedMiddle
+import Hierarchy.ProbeFixedWidePartyCapacity
+import Hierarchy.ProbeFixedPartyIndex
+import Hierarchy.ProbeFixedWidePartyTender
+import Hierarchy.ProbeFixedElectedTurnFields
+import Hierarchy.ProbeFixedElectedMiddle
 
 namespace OAI
 /-! # The selected local circuit in the native packet menu -/

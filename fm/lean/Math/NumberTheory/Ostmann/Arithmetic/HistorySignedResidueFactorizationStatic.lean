@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationBasic
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationRoot
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationSquares
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationRoot
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationSquares
 
 namespace OAI
 

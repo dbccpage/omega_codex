@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.completion.Complement
-import analysis.mutually_unbiased.completion.ComplementAlgebra
+import Analysis.MutuallyUnbiased.Completion.Complement
+import Analysis.MutuallyUnbiased.Completion.ComplementAlgebra
 
 namespace OAI
 

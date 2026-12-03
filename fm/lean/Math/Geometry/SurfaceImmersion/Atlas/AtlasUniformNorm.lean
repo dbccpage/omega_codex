@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
-import geometry.surface_immersion.geometry.C1ImmersionApproximation
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionApproximation
 
 namespace OAI
 

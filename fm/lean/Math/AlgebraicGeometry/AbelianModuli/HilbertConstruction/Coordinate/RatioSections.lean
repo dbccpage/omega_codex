@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.RatioRestrictions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.RestrictionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.RatioRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.RestrictionCoordinates
 
 /-! # Ratio Sections -/
 

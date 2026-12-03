@@ -1,9 +1,9 @@
 import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.Tactic
-import combinatorics.progressions.estimates.BlockSubsetCount
-import combinatorics.progressions.nilpotent.SquarefreeBracketCoefficients
-import combinatorics.progressions.polynomial.SquarefreeBlockDegree
+import Combinatorics.Progressions.Estimates.BlockSubsetCount
+import Combinatorics.Progressions.Nilpotent.SquarefreeBracketCoefficients
+import Combinatorics.Progressions.Polynomial.SquarefreeBlockDegree
 
 namespace OAI
 

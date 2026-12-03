@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialCoordinatesTemplateCells
-import number_theory.ostmann.construction.InitialSourceChoice
-import number_theory.ostmann.construction.NominalTotals
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateCells
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.NominalTotals
 
 namespace OAI
 

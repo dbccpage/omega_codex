@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.PatternInvariant
-import combinatorics.independent_sets.machines.RawInitialMachineBudget
+import Combinatorics.IndependentSets.Geometry.PatternInvariant
+import Combinatorics.IndependentSets.Machines.RawInitialMachineBudget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSewnTrackedPowerRead
-import computability.border_vnp.DiagonalBottomBundlePowerRead
-import computability.border_vnp.DiagonalEnrichedTape
-import computability.border_vnp.PackedRetainedSiteReportUse
+import Computability.BorderVNP.DiagonalSewnTrackedPowerRead
+import Computability.BorderVNP.DiagonalBottomBundlePowerRead
+import Computability.BorderVNP.DiagonalEnrichedTape
+import Computability.BorderVNP.PackedRetainedSiteReportUse
 
 /-! # One original wired grammar power occurrence on the returned cube path
 

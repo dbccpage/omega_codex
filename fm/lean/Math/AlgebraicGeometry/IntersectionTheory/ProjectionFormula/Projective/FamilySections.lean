@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyOnSource
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveProper
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyOnSource
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveProper
 
 /-! # Family Sections -/
 

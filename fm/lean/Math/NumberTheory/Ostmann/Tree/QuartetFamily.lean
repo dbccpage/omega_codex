@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetActions
-import number_theory.ostmann.tree.QuartetHeld
+import NumberTheory.Ostmann.Tree.QuartetActions
+import NumberTheory.Ostmann.Tree.QuartetHeld
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeBounds
-import analysis.lipschitz_hilbert.trees.SourceSimplexLpExhaustion
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeBounds
+import Analysis.LipschitzHilbert.Trees.SourceSimplexLpExhaustion
 
 namespace OAI
 

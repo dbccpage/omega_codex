@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SlicedPolynomialPatchReset
+import Combinatorics.Progressions.Polynomial.SlicedPolynomialPatchReset
 
 namespace OAI
 

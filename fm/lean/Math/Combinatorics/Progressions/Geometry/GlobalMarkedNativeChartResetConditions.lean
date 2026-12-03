@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeRefilteredSymbolConditions
-import combinatorics.progressions.lattices.CertifiedFullChartAffineTerminal
+import Combinatorics.Progressions.Estimates.NativeRefilteredSymbolConditions
+import Combinatorics.Progressions.Lattices.CertifiedFullChartAffineTerminal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedIssuedReportBodies
-import computability.border_vnp.FragmentRowsSparseLaunch
-import computability.border_vnp.DiagonalSelectedSparseSeen
+import Computability.BorderVNP.DiagonalSignedIssuedReportBodies
+import Computability.BorderVNP.FragmentRowsSparseLaunch
+import Computability.BorderVNP.DiagonalSelectedSparseSeen
 
 /-! # The selected report array supplies the original bodies of its team's sparse calls -/
 

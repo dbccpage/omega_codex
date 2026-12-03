@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceSlotScan
+import Optimization.LinearProgramming.Compression.ServiceSlotScan
 
 /-! Finite RAM code for the exact order used by generator lookup and insertion. Two slots
 are compared in linear time, with unchanged scalar storage outside registers 0, 5, and 6. -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveSmoothedPsi
+import NumberTheory.TwoPoint.Fourier.ModFiveSmoothedPsi
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

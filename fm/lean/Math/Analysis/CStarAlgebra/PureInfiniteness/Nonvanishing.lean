@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Graph
+import Analysis.CStarAlgebra.PureInfiniteness.Graph
 
 namespace OAI
 

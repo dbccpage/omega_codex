@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.StageSampling
+import Combinatorics.ListHadwiger.StageSampling
 
 namespace OAI
 

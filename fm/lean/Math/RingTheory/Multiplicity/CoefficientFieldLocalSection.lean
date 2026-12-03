@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.PowerSeriesFinDimension
+import RingTheory.Multiplicity.PowerSeriesFinDimension
 
 namespace OAI
 

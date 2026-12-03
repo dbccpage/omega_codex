@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PoissonHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.PoissonHolder
 
 /-! Global C²,α bounds with a fixed compact support for the datum. -/
 

@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MultimodularGenerators
-import analysis.bounded_hochschild.RightAveragingAlgebra
+import Analysis.BoundedHochschild.MultimodularGenerators
+import Analysis.BoundedHochschild.RightAveragingAlgebra
 
 namespace OAI
 

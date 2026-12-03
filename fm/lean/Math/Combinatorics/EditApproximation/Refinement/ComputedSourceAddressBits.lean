@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedNumericalParameters
-import combinatorics.edit_approximation.geometry.ParameterLocalAsymptotics
+import Combinatorics.EditApproximation.Refinement.ComputedNumericalParameters
+import Combinatorics.EditApproximation.Geometry.ParameterLocalAsymptotics
 
 namespace OAI
 

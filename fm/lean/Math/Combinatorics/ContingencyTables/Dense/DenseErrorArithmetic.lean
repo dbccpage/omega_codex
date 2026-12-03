@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseMixing
+import Combinatorics.ContingencyTables.Dense.DenseMixing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.IntrinsicEmbedding
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeParametrization
+import RepresentationTheory.Theta.Geometric.Projective.IntrinsicEmbedding
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeParametrization
 
 /-! # Open Image Charts -/
 

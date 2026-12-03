@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.surface.OrderFinitePrograms
-import algebraic_geometry.resolution.blowups.surface.HistoryProgramNaturality
-import algebraic_geometry.resolution.blowups.surface.HistoryIncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Surface.OrderFinitePrograms
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryIncidenceTrace
 
 /-! # Positive Surface -/
 

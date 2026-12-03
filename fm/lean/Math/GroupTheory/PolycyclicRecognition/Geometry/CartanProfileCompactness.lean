@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanDProfiles
-import group_theory.polycyclic_recognition.analysis.ProfilePointwiseBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.ProfilePointwiseBounds
 
 namespace OAI
 

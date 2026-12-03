@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallWedgeDecomposition
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteSourceFamilies
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcretePrincipalPersistence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallWedgeDecomposition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteSourceFamilies
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcretePrincipalPersistence
 
 /-! # Concrete Wedge Decomposition -/
 

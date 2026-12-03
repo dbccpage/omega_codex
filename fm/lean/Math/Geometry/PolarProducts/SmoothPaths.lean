@@ -1,4 +1,4 @@
-import geometry.polar_products.Contraction
+import Geometry.PolarProducts.Contraction
 
 namespace OAI
 

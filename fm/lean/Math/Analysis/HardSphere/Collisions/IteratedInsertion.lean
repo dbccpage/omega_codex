@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.RawCutoffGradientIntegral
-import analysis.hard_sphere.form_domain.RmsPermuteFunBosonic
+import Analysis.HardSphere.FormDomain.RawCutoffGradientIntegral
+import Analysis.HardSphere.FormDomain.RmsPermuteFunBosonic
 
 namespace OAI
 

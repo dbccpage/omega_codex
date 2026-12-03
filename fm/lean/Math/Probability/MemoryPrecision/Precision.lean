@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.KernelAdmissibility
-import probability.memory_precision.KernelStream
-import probability.memory_precision.Reflection
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.KernelAdmissibility
+import Probability.MemoryPrecision.KernelStream
+import Probability.MemoryPrecision.Reflection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.StripKernels
+import Probability.SLE.StripKernels
 
 namespace OAI
 

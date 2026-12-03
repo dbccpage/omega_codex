@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalSignedBootedSites
-import computability.border_vnp.PackedSeedLiteralMatrix
-import computability.border_vnp.DiagonalEnrichedSiteWiring
-import computability.border_vnp.PackedHistoryChosenTableGeometry
-import computability.border_vnp.ParseBatchWiredWitnessTape
-import computability.border_vnp.CellPacketGeometryChosenReceipt
-import computability.border_vnp.DiagonalTallyAllocatedInputsBundle
+import Computability.BorderVNP.DiagonalSignedBootedSites
+import Computability.BorderVNP.PackedSeedLiteralMatrix
+import Computability.BorderVNP.DiagonalEnrichedSiteWiring
+import Computability.BorderVNP.PackedHistoryChosenTableGeometry
+import Computability.BorderVNP.ParseBatchWiredWitnessTape
+import Computability.BorderVNP.CellPacketGeometryChosenReceipt
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsBundle
 
 /-! # Joint installation of the public gate packet and original signed verifier literals -/
 

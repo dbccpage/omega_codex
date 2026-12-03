@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.StandardEtaleLiftAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.StandardEtaleLiftAlgebra
 import Mathlib.RingTheory.Polynomial.Basic
 
 /-! # Standard Etale Lift -/

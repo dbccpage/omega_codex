@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenHookStaging
-import computability.border_vnp.PackedCellAddressRead
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.ShortenHookStaging
+import Computability.BorderVNP.PackedCellAddressRead
+import Computability.BorderVNP.CellSparseSemantics
 
 /-!
 # Hook equality records in the concrete compact cell bank

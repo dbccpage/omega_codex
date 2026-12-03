@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.AffineSubspaceFrostman
-import measure_theory.falconer.angular.AngularTubes
+import MeasureTheory.Falconer.Radial.AffineSubspaceFrostman
+import MeasureTheory.Falconer.Angular.AngularTubes
 
 namespace OAI
 

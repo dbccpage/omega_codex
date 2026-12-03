@@ -1,4 +1,4 @@
-import computability.superstring.LayerCode
+import Computability.Superstring.LayerCode
 
 namespace OAI
 

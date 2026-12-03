@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Nat.Log
-import number_theory.ostmann.QuadraticSieveDivisorRanges
+import NumberTheory.Ostmann.QuadraticSieveDivisorRanges
 
 namespace OAI
 

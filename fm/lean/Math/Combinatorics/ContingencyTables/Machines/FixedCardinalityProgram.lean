@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityBits
-import combinatorics.contingency_tables.machines.ScaledWordProgram
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityBits
+import Combinatorics.ContingencyTables.Machines.ScaledWordProgram
 
 namespace OAI
 

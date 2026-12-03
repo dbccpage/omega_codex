@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredTreeRange
-import hierarchy.DescentCalendarProducedOperand
+import Hierarchy.DescentMeasuredTreeRange
+import Hierarchy.DescentCalendarProducedOperand
 
 namespace OAI
 /-! # All fields of every installed node in an exceptional reset tree -/

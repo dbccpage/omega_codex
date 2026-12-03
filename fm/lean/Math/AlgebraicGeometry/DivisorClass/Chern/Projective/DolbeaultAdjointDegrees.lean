@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.UnitaryForms
-import algebraic_geometry.divisor_class.chern.projective.ScalarDolbeaultAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Projective.UnitaryForms
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ScalarDolbeaultAdjoint
 
 /-! # Dolbeault Adjoint Degrees -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationEndpointBits
-import computability.vpvnp.PairSimulationCounters
-import computability.vpvnp.CursorBranchCommunication
+import Computability.VPVNP.PairSimulationEndpointBits
+import Computability.VPVNP.PairSimulationCounters
+import Computability.VPVNP.CursorBranchCommunication
 
 /-!
 # Native traffic for the shared bits and final history visits

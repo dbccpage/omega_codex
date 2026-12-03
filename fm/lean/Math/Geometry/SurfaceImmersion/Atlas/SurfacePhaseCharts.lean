@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PhaseBoundaryProfile
-import geometry.surface_immersion.atlas.AtlasJetCoordinateRelation
-import geometry.surface_immersion.primitive.LocalIntrinsicCrossing
+import Geometry.SurfaceImmersion.Primitive.PhaseBoundaryProfile
+import Geometry.SurfaceImmersion.Atlas.AtlasJetCoordinateRelation
+import Geometry.SurfaceImmersion.Primitive.LocalIntrinsicCrossing
 
 namespace OAI
 

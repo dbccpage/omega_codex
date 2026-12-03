@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.QuotientDiskTopology
+import Analysis.CircleDomains.Topology.QuotientDiskTopology
 
 namespace OAI
 

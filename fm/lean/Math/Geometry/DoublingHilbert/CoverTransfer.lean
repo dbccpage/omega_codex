@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.doubling_hilbert.IntrinsicCovers
+import Geometry.DoublingHilbert.IntrinsicCovers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OccupationWeakLimit
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationWeakLimit
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 

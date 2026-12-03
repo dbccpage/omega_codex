@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothContours
-import geometry.stable_bernstein.estimates.PuncturedSard
+import Analysis.CircleDomains.Sobolev.SmoothContours
+import Geometry.StableBernstein.Estimates.PuncturedSard
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.local_algebra.LocalComponentDegree
-import number_theory.pi_exponent.local_algebra.LocalizedCyclicFactor
-import number_theory.pi_exponent.local_algebra.SubquotientLength
+import NumberTheory.PiExponent.LocalAlgebra.LocalComponentDegree
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedCyclicFactor
+import NumberTheory.PiExponent.LocalAlgebra.SubquotientLength
 
 namespace OAI
 

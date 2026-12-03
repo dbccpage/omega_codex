@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.Poincare
+import Probability.LogConcave.Analysis.Poincare
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOperandSetup
-import hierarchy.DescentResetPublicOperandBook
-import hierarchy.DescentRotorFlatFields
+import Hierarchy.DescentResetOperandSetup
+import Hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentRotorFlatFields
 
 namespace OAI
 /-! The four ROM programs for reciprocal operands share one board and one fixed ordered argument list. -/

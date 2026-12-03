@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveCoreAbsent
-import computability.border_vnp.DiagonalPositiveReportClaimFiber
+import Computability.BorderVNP.DiagonalPositiveCoreAbsent
+import Computability.BorderVNP.DiagonalPositiveReportClaimFiber
 
 /-! # Passing private native weights force all original cell guards -/
 

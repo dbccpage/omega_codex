@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.CanonicalRootBasic
+import NumberTheory.DukePrimeDegree.Geometry.CanonicalRootBasic
 
 namespace OAI
 

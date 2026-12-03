@@ -1,5 +1,5 @@
-import analysis.pureness.states.ScalarMatrixUltraEmbedding
-import analysis.pureness.quasitrace.QuasitraceUltralimitComplex
+import Analysis.Pureness.States.ScalarMatrixUltraEmbedding
+import Analysis.Pureness.Quasitrace.QuasitraceUltralimitComplex
 
 namespace OAI
 noncomputable section

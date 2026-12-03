@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.Ungroup
+import Analysis.Laughlin.FourBody.Ungroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GeometricCoefficientShrink
-import arithmetic_geometry.models.Foundations
+import ArithmeticGeometry.Models.SpreadingOut.GeometricCoefficientShrink
+import ArithmeticGeometry.Models.Foundations
 
 /-! # Affine Geometric -/
 

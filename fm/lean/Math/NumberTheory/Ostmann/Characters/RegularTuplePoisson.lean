@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRegularTransfer
-import number_theory.ostmann.arithmetic.PeriodicWeightPoisson
-import number_theory.ostmann.characters.NormalizedFourierProfile
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTransfer
+import NumberTheory.Ostmann.Arithmetic.PeriodicWeightPoisson
+import NumberTheory.Ostmann.Characters.NormalizedFourierProfile
 
 namespace OAI
 

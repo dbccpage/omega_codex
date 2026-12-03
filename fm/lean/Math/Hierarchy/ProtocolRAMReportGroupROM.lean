@@ -1,5 +1,5 @@
-import hierarchy.ProbeActualGroups
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProbeActualGroups
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Public translation of local CT group words to global stage-group ordinals -/

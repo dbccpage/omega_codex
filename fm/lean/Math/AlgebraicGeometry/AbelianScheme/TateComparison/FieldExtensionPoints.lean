@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.Splitting
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.SubgroupChoices
-import algebraic_geometry.abelian_scheme.tate_comparison.Functor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.Splitting
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.SubgroupChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.Functor
 
 /-! # Field Extension Points -/
 

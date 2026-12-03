@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.OrderedFactorizations
-import number_theory.totient_asymptotic.RoughPrimeMass
+import NumberTheory.TotientAsymptotic.OrderedFactorizations
+import NumberTheory.TotientAsymptotic.RoughPrimeMass
 
 namespace OAI
 

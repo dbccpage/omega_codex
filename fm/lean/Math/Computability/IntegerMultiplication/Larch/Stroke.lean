@@ -1,4 +1,4 @@
-import computability.integer_multiplication.larch.Split
+import Computability.IntegerMultiplication.Larch.Split
 
 namespace OAI
 namespace Computability

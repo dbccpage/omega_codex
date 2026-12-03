@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AdjointFrameImages
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleFrameLocal
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GeneratorChanges
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AdjointFrameImages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleFrameLocal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GeneratorChanges
 
 /-! # Adjoint Frame Compatibility -/
 

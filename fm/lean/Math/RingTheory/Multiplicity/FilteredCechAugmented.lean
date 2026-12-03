@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FilteredCechAugmentationRing
+import RingTheory.Multiplicity.FilteredCechAugmentationRing
 
 namespace OAI
 

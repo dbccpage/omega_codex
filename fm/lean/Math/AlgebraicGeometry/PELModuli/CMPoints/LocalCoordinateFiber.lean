@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.LocalHolomorphicFiber
-import algebraic_geometry.pel_moduli.cm_points.CoordinateRealization
+import AlgebraicGeometry.PELModuli.CMPoints.LocalHolomorphicFiber
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateRealization
 
 /-! # Local Coordinate Fiber -/
 

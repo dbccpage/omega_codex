@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.ConormalInclusions
-import algebraic_geometry.abelian_moduli.reference_family.affine.OpenConormalLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.ConormalInclusions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OpenConormalLinearity
 
 /-! # Conormal Coordinates -/
 

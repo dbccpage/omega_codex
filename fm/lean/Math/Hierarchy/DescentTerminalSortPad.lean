@@ -1,6 +1,6 @@
-import hierarchy.TaggedSortLiftStage
-import hierarchy.TaggedSortLiftPadRows
-import hierarchy.DescentTerminalShortSort
+import Hierarchy.TaggedSortLiftStage
+import Hierarchy.TaggedSortLiftPadRows
+import Hierarchy.DescentTerminalShortSort
 import Mathlib.Data.Finset.Max
 
 namespace OAI

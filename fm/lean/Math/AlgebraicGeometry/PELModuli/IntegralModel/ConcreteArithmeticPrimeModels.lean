@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ModelsFromGraphFactory
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.GraphPowerLocusFactory
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ModelsFromGraphFactory
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.GraphPowerLocusFactory
 
 /-! # Concrete Arithmetic Prime Models -/
 

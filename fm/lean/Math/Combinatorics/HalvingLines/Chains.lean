@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Batches
+import Combinatorics.HalvingLines.Batches
 
 namespace OAI
 

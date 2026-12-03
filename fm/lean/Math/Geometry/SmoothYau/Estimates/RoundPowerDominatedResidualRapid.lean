@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.RoundPowerWeightedChartJets
-import geometry.smooth_yau.spectrum.TransverseZeroKernel
+import Geometry.SmoothYau.Smoothness.RoundPowerWeightedChartJets
+import Geometry.SmoothYau.Spectrum.TransverseZeroKernel
 
 namespace OAI
 

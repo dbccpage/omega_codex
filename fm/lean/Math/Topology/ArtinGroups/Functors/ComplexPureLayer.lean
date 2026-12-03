@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.functors.SupportedCycles
-import topology.artin_groups.functors.Placement
-import topology.artin_groups.functors.ReversibleQuiverMap
-import topology.artin_groups.complexes.MinimalModelEquivalence
-import topology.artin_groups.complexes.LevelArrayComplexMinimal
+import Topology.ArtinGroups.Functors.SupportedCycles
+import Topology.ArtinGroups.Functors.Placement
+import Topology.ArtinGroups.Functors.ReversibleQuiverMap
+import Topology.ArtinGroups.Complexes.MinimalModelEquivalence
+import Topology.ArtinGroups.Complexes.LevelArrayComplexMinimal
 
 namespace OAI
 

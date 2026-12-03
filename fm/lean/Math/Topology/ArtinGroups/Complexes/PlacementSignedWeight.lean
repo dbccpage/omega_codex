@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.cancellation.Retained
-import topology.artin_groups.complexes.FiniteHomotopySetoid
-import topology.artin_groups.complexes.GeneratorArray
-import topology.artin_groups.complexes.HomSpace
+import Topology.ArtinGroups.Cancellation.Retained
+import Topology.ArtinGroups.Complexes.FiniteHomotopySetoid
+import Topology.ArtinGroups.Complexes.GeneratorArray
+import Topology.ArtinGroups.Complexes.HomSpace
 
 namespace OAI
 

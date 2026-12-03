@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.CategoryReduction
-import computability.degree_rigidity.representation.Assembly
+import Computability.DegreeRigidity.Representation.CategoryReduction
+import Computability.DegreeRigidity.Representation.Assembly
 
 namespace OAI
 

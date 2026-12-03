@@ -1,4 +1,4 @@
-import measure_theory.kakeya.MaximalL1
+import MeasureTheory.Kakeya.MaximalL1
 
 open OAI.Analysis.Fourier.Wave
 

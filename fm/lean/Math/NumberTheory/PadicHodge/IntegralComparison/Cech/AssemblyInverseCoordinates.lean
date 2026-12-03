@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.Iso
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.Iso
 
 /-! # Assembly Inverse Coordinates -/
 

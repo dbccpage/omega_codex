@@ -1,6 +1,6 @@
-import probability.diluted_spin.EarliestChildDepth
-import probability.diluted_spin.MatrixEnergy
-import probability.diluted_spin.SingletonSelection
+import Probability.DilutedSpin.EarliestChildDepth
+import Probability.DilutedSpin.MatrixEnergy
+import Probability.DilutedSpin.SingletonSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.HiddenBucketBias
-import computability.perfect_completeness.foundations.HierarchicalAgreementMean
+import Computability.PerfectCompleteness.Construction.HiddenBucketBias
+import Computability.PerfectCompleteness.Foundations.HierarchicalAgreementMean
 
 namespace OAI
 

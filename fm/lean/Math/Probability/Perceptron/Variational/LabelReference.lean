@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.FreshGeometry
+import Probability.Perceptron.Cavity.FreshGeometry
 
 namespace OAI
 

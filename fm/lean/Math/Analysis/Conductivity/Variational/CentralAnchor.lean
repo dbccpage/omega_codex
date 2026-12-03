@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.RectanglePoincare
+import Analysis.Conductivity.Geometry.RectanglePoincare
 
 namespace OAI
 

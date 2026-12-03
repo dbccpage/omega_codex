@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.LocalJet
-import analysis.pde.schauder.calculus.interior.ThirdTensor
+import Analysis.PDE.Schauder.Calculus.Interior.LocalJet
+import Analysis.PDE.Schauder.Calculus.Interior.ThirdTensor
 
 noncomputable section
 open Set Metric

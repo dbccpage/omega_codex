@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.Pairing
+import Geometry.CAT0Fillings.Gradient.Pairing
 
 namespace OAI
 

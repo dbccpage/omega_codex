@@ -1,5 +1,5 @@
-import probability.first_passage.PassageTime
-import probability.first_passage.TiltPath
+import Probability.FirstPassage.PassageTime
+import Probability.FirstPassage.TiltPath
 import Mathlib.Analysis.Calculus.FDeriv.Add
 
 namespace OAI

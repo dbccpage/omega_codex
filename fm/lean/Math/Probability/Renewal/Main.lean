@@ -1,21 +1,21 @@
-import probability.renewal.Laplace
-import probability.renewal.Fourier
-import probability.renewal.GaussianCore
+import Probability.Renewal.Laplace
+import Probability.Renewal.Fourier
+import Probability.Renewal.GaussianCore
 
-import probability.renewal.SumLaw
-import probability.renewal.Tilt
-import probability.renewal.Moments
-import probability.renewal.Annuli
-import probability.renewal.Decay
-import probability.renewal.Centered
+import Probability.Renewal.SumLaw
+import Probability.Renewal.Tilt
+import Probability.Renewal.Moments
+import Probability.Renewal.Annuli
+import Probability.Renewal.Decay
+import Probability.Renewal.Centered
 
-import probability.renewal.TiltMoments
-import probability.renewal.LocalInversion
-import probability.renewal.Envelope
-import probability.renewal.UniformLocal
-import probability.renewal.Untilt
-import probability.renewal.Counting
-import probability.renewal.ScaledWindow
+import Probability.Renewal.TiltMoments
+import Probability.Renewal.LocalInversion
+import Probability.Renewal.Envelope
+import Probability.Renewal.UniformLocal
+import Probability.Renewal.Untilt
+import Probability.Renewal.Counting
+import Probability.Renewal.ScaledWindow
 
-import probability.renewal.LocalRenewal
-import probability.renewal.Concentration
+import Probability.Renewal.LocalRenewal
+import Probability.Renewal.Concentration

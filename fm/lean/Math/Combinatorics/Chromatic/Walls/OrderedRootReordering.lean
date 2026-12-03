@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GeometricRootClosure
-import combinatorics.chromatic.walls.RootClosureFacts
+import Combinatorics.Chromatic.Shuffle.GeometricRootClosure
+import Combinatorics.Chromatic.Walls.RootClosureFacts
 
 namespace OAI
 

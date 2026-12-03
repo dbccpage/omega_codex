@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelTraffic
-import computability.border_vnp.CubeLabelISAEdgeRows
-import computability.border_vnp.CubeLabelISABins
+import Computability.BorderVNP.CubeLabelTraffic
+import Computability.BorderVNP.CubeLabelISAEdgeRows
+import Computability.BorderVNP.CubeLabelISABins
 
 /-! # Reading the incident bin subtotals from the actual label directory
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterWitness
-import computability.integer_multiplication.code.Finite
-import computability.integer_multiplication.Interface
+import Computability.NearSquareRoot.ScheduleRegisterWitness
+import Computability.IntegerMultiplication.Code.Finite
+import Computability.IntegerMultiplication.Interface
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 /-! # Finite-state selection on an absolute register bank

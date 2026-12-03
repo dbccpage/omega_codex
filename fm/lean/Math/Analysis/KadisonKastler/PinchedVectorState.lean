@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertPairRepresentation
-import analysis.kadison_kastler.NormalCyclicRealization
+import Analysis.KadisonKastler.HilbertPairRepresentation
+import Analysis.KadisonKastler.NormalCyclicRealization
 
 namespace OAI
 

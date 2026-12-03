@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.AutomorphismExhaustion
-import group_theory.polycyclic_recognition.algebra.CharacteristicQuotientAction
-import group_theory.polycyclic_recognition.algebra.FinitelyGeneratedLift
+import GroupTheory.PolycyclicRecognition.Algebra.AutomorphismExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicQuotientAction
+import GroupTheory.PolycyclicRecognition.Algebra.FinitelyGeneratedLift
 
 namespace OAI
 

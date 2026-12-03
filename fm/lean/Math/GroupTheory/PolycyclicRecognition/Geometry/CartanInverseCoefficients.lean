@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SublinearHeightComposition
-import group_theory.polycyclic_recognition.geometry.CartanHeightRays
+import GroupTheory.PolycyclicRecognition.Geometry.SublinearHeightComposition
+import GroupTheory.PolycyclicRecognition.Geometry.CartanHeightRays
 
 namespace OAI
 

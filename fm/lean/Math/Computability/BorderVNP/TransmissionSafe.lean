@@ -1,7 +1,7 @@
-import computability.border_vnp.TransmissionLegRoom
-import computability.border_vnp.TransmissionSafeTables
-import computability.border_vnp.TransmissionProgram
-import computability.border_vnp.TransmissionInverseBit
+import Computability.BorderVNP.TransmissionLegRoom
+import Computability.BorderVNP.TransmissionSafeTables
+import Computability.BorderVNP.TransmissionProgram
+import Computability.BorderVNP.TransmissionInverseBit
 
 /-!
 # Address safety for the transmitted bits of a range

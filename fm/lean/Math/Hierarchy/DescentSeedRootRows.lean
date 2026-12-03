@@ -1,12 +1,12 @@
-import hierarchy.DescentSeedHubTrivalence
-import hierarchy.DescentSeedCableWords
-import hierarchy.DescentSeedSiteIndex
-import hierarchy.DescentSeedScalarSelectors
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentSeedOriginalVertex
-import hierarchy.DescentSeedWorld
-import hierarchy.DescentSeedMenuSize
-import hierarchy.DescentInitialInvoice
+import Hierarchy.DescentSeedHubTrivalence
+import Hierarchy.DescentSeedCableWords
+import Hierarchy.DescentSeedSiteIndex
+import Hierarchy.DescentSeedScalarSelectors
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentSeedOriginalVertex
+import Hierarchy.DescentSeedWorld
+import Hierarchy.DescentSeedMenuSize
+import Hierarchy.DescentInitialInvoice
 
 namespace OAI
 /-! # Immutable startup records for the actual stacked trivalent input and its hubs -/

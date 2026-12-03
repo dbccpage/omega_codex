@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.GammaNatMulLeft
-import geometry.weak_hessian.sobolev.MulBounded
+import Geometry.WeakHessian.LocalBounds.GammaNatMulLeft
+import Geometry.WeakHessian.Sobolev.MulBounded
 
 namespace OAI
 

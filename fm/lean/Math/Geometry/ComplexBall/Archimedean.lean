@@ -1,5 +1,5 @@
-import geometry.complex_ball.RealPlaces
-import geometry.complex_ball.IntegralLattice
+import Geometry.ComplexBall.RealPlaces
+import Geometry.ComplexBall.IntegralLattice
 
 /-! # Archimedean -/
 

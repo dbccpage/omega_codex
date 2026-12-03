@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.ModulusRefinement
-import number_theory.dirichlet_l.hecke.Dyadic
+import NumberTheory.DirichletL.Hecke.ModulusRefinement
+import NumberTheory.DirichletL.Hecke.Dyadic
 
 namespace OAI
 

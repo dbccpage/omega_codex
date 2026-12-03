@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingParameterVariation
+import NumberTheory.JointDickman.Counting.CountingParameterVariation
 
 namespace OAI
 

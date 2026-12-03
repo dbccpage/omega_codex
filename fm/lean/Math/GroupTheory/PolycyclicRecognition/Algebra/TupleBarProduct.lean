@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ListBarProductPrism
-import group_theory.polycyclic_recognition.geometry.ListBarDifferential
+import GroupTheory.PolycyclicRecognition.Algebra.ListBarProductPrism
+import GroupTheory.PolycyclicRecognition.Geometry.ListBarDifferential
 import Mathlib.Data.List.FinRange
 
 namespace OAI

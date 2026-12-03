@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FourNaturalitySquares
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalFactorAllCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalFactorCohomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CommonCoverZeroNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FourNaturalitySquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalFactorAllCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalFactorCohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CommonCoverZeroNaturality
 
 /-! # External All Cohomology Naturality -/
 

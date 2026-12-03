@@ -1,7 +1,7 @@
 import Mathlib.CategoryTheory.Limits.Preserves.Opposites
-import number_theory.padic_hodge.integral_comparison.ext.SourceExactFunctorModule
-import number_theory.padic_hodge.integral_comparison.contravariant.Resolution
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionCycleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceExactFunctorModule
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionCycleMaps
 
 /-! # Exact Functor Complex -/
 

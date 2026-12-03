@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedOracleStepProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleStepProgram
 
 namespace OAI
 

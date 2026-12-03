@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineGlobalExact
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineGlobalExact
 import Mathlib.Topology.Sheaves.Skyscraper
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 

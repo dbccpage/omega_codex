@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.EtaleBlockBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.EtaleBlockBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
 
 /-! # Etale Base Change Naturality -/
 

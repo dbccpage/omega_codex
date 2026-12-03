@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.AcyclicTerms
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.AcyclicTerms
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 
 /-! # Cohomology -/
 

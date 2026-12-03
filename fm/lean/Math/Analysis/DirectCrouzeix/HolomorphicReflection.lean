@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.HarmonicReflection
+import Analysis.DirectCrouzeix.HarmonicReflection
 
 namespace OAI
 

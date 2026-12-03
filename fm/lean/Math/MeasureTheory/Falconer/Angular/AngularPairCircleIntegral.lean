@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularCellSpatialIntegral
-import measure_theory.falconer.angular.ActualTwoPointStationary
-import measure_theory.falconer.angular.InverseCircleArcLength
+import MeasureTheory.Falconer.Angular.AngularCellSpatialIntegral
+import MeasureTheory.Falconer.Angular.ActualTwoPointStationary
+import MeasureTheory.Falconer.Angular.InverseCircleArcLength
 
 namespace OAI
 

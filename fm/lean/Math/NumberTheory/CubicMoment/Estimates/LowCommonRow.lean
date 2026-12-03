@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowCoprimeReal
-import number_theory.cubic_moment.estimates.SmallBCommonRow
+import NumberTheory.CubicMoment.Estimates.LowCoprimeReal
+import NumberTheory.CubicMoment.Estimates.SmallBCommonRow
 
 namespace OAI
 noncomputable section

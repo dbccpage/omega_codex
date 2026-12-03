@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.lookup.Counter
-import linear_algebra.matrix_exponent.lookup.Scan
-import linear_algebra.matrix_exponent.diagram.Wide
+import LinearAlgebra.MatrixExponent.Lookup.Counter
+import LinearAlgebra.MatrixExponent.Lookup.Scan
+import LinearAlgebra.MatrixExponent.Diagram.Wide
 
 section
 /-! # Uniqueness of the guessed multiplicities and their product -/

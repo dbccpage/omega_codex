@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataCrossPairingBound
-import analysis.lipschitz_hilbert.packets.PacketDataIntrinsicCrossEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossPairingBound
+import Analysis.LipschitzHilbert.Packets.PacketDataIntrinsicCrossEnergy
 
 namespace OAI
 

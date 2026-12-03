@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.FinrankSpanImage
+import Combinatorics.RamseyFive.Geometry.FinrankSpanImage
 
 namespace OAI
 

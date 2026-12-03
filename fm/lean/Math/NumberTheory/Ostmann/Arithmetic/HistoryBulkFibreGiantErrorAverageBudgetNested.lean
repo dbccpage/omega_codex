@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.GiantCollisionError
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageBudget
-import number_theory.ostmann.arithmetic.HistorySelectedRootErrorBudget
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageBudget
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedRootErrorBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryIterations
-import combinatorics.k_median.expanders.ExpanderGuard
+import Combinatorics.KMedian.Binary.BinaryIterations
+import Combinatorics.KMedian.Expanders.ExpanderGuard
 
 namespace OAI
 

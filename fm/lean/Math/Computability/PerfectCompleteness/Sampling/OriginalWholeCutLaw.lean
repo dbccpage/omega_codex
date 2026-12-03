@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.OriginalChildBlockProducts
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.foundations.OriginalWholeCut
+import Computability.PerfectCompleteness.Construction.OriginalChildBlockProducts
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Foundations.OriginalWholeCut
 
 namespace OAI
 

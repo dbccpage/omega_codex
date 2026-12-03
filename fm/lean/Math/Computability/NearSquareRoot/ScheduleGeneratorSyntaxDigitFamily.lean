@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitRows
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitRun
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitRows
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitRun
 
 /-! # Effective finite-control digit multipliers with physical time and space bounds -/
 

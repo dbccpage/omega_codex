@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityResidual
-import probability.invariant_ising.cavity.CavityInnovationLeaves
+import Probability.InvariantIsing.Cavity.CavityResidual
+import Probability.InvariantIsing.Cavity.CavityInnovationLeaves
 
 namespace OAI
 

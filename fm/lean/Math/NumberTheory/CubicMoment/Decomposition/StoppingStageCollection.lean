@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppingLabelCollection
-import number_theory.cubic_moment.decomposition.StoppingFailedPair
+import NumberTheory.CubicMoment.Decomposition.StoppingLabelCollection
+import NumberTheory.CubicMoment.Decomposition.StoppingFailedPair
 
 namespace OAI
 

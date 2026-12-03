@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.GroupScheme
-import algebraic_geometry.abelian_moduli.reference_family.SplitFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.GroupScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SplitFrames
 
 /-! # Independent Frames -/
 

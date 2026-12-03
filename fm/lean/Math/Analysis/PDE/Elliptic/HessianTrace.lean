@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.ContactMeasure
-import analysis.pde.elliptic.Determinant
+import Analysis.PDE.Elliptic.ContactMeasure
+import Analysis.PDE.Elliptic.Determinant
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 

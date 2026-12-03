@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeMellinControlEstimates
-import number_theory.cubic_moment.estimates.IdealMangoldtBoxEstimate
+import NumberTheory.CubicMoment.Estimates.PrimeMellinControlEstimates
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtBoxEstimate
 
 namespace OAI
 

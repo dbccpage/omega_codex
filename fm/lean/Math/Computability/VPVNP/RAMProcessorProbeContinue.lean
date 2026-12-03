@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorProbeStep
-import computability.vpvnp.RAMProcessorProbeFailure
+import Computability.VPVNP.RAMProcessorProbeStep
+import Computability.VPVNP.RAMProcessorProbeFailure
 
 /-!
 # Resuming the physical call after an admitted probe

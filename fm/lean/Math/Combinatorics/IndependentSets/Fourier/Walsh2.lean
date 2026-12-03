@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.AssignmentTester
-import combinatorics.independent_sets.repetition.CayleySampling
+import Combinatorics.IndependentSets.PCP.AssignmentTester
+import Combinatorics.IndependentSets.Repetition.CayleySampling
 
 namespace OAI
 

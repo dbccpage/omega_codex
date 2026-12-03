@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedCenteredForecastModelExtensionAnd
+import Combinatorics.Progressions.Sampling.PreparedCenteredForecastModelExtensionAnd
 
 namespace OAI
 

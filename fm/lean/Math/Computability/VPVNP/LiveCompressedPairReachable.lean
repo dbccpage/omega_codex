@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCompressedPairHandoff
-import computability.vpvnp.LiveCompressedPairExecution
+import Computability.VPVNP.LiveCompressedPairHandoff
+import Computability.VPVNP.LiveCompressedPairExecution
 
 /-!
 # The reachable online and terminal phases of a compressed pair

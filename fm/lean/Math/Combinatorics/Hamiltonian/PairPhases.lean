@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.CycleReversal
+import Combinatorics.Hamiltonian.CycleReversal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPaletteBirth
-import hierarchy.DescentOrdinaryBornDonor
+import Hierarchy.DescentOrdinaryPaletteBirth
+import Hierarchy.DescentOrdinaryBornDonor
 
 namespace OAI
 /-! # The issued marked donor's newborn word is its genuine global coefficient token -/

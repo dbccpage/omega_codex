@@ -1,5 +1,5 @@
-import geometry.conjugate_points.Coordinates
-import geometry.conjugate_points.Returning
+import Geometry.ConjugatePoints.Coordinates
+import Geometry.ConjugatePoints.Returning
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceMaximalBound
+import Analysis.LipschitzHilbert.Trees.SourceMaximalBound
 
 namespace OAI
 

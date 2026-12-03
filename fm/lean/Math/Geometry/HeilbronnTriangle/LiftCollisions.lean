@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.ProportionalPairs
-import geometry.heilbronn_triangle.CRTLifting
+import Geometry.HeilbronnTriangle.ProportionalPairs
+import Geometry.HeilbronnTriangle.CRTLifting
 
 namespace OAI
 

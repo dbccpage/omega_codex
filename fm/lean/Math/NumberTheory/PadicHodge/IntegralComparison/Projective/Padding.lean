@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.Hyperplane
-import algebraic_geometry.divisors.line_bundles.projective.ClosedImmersion
-import number_theory.padic_hodge.integral_comparison.Projectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.Hyperplane
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ClosedImmersion
+import NumberTheory.PadicHodge.IntegralComparison.Projectivity
 
 /-! # Padding -/
 

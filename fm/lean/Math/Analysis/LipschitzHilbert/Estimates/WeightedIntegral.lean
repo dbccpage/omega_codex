@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialEnvelope
+import Analysis.LipschitzHilbert.Estimates.PolynomialEnvelope
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 import Mathlib.MeasureTheory.Integral.Prod
 

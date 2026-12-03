@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainScalarEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralFirstTest
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicScalarPairing
-import mathematical_physics.defocusing_nls.spectrum.SpectralObservationZero
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainScalarEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFirstTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicScalarPairing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralObservationZero
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.sphere.waves.Price
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.sphere.general.Ballot
-import linear_algebra.matrix_exponent.sphere.verifier.Caps
-import linear_algebra.matrix_exponent.sphere.panel.Shapes
-import linear_algebra.matrix_exponent.sphere.general.Weight
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.General.Ballot
+import LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Shapes
+import LinearAlgebra.MatrixExponent.Sphere.General.Weight
 
 /-!
 # Choosing physical codes for dictionary addresses

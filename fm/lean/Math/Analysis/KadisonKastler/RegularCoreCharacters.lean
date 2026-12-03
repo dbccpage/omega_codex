@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreRepresentation
+import Analysis.KadisonKastler.RegularCoreRepresentation
 import Mathlib.Analysis.Complex.Circle
 
 namespace OAI

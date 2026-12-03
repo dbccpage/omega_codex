@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth.CoordinateRegularity
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.CoordinateRegularity
 import Mathlib.RingTheory.Regular.RegularSequence
 import Mathlib.Data.List.OfFn
 

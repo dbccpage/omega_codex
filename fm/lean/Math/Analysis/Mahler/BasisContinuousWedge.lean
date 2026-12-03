@@ -1,5 +1,5 @@
-import analysis.mahler.ExteriorCoefficient
-import analysis.mahler.WedgeEven
+import Analysis.Mahler.ExteriorCoefficient
+import Analysis.Mahler.WedgeEven
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

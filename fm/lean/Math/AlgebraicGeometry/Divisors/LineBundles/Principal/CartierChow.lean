@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.SupportedCartierFiberRelation
-import algebraic_geometry.divisors.line_bundles.cartier.FiberPointClass
+import AlgebraicGeometry.Divisors.LineBundles.SupportedCartierFiberRelation
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.FiberPointClass
 
 /-! # Cartier Chow -/
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryContraction
+import ThreeFlat.Diagonal.HistoryContraction
 
 namespace OAI
 /-! # Relabelling a history step between successive public lane coordinates -/

@@ -1,5 +1,5 @@
-import topology.coarse_assembly.IndexPairing
-import topology.coarse_assembly.CompactHomotopy
+import Topology.CoarseAssembly.IndexPairing
+import Topology.CoarseAssembly.CompactHomotopy
 
 namespace OAI
 

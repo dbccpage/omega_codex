@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitCanonicalTree
+import NumberTheory.TwoPoint.Circuits.CircuitCanonicalTree
 
 namespace OAI
 

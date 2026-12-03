@@ -18,13 +18,13 @@ This file has been modified.
 
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cycle.Support
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicGeometry.Cycle.Support
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.Locus
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.Locus
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Basic
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Basic
 import Mathlib.AlgebraicGeometry.AlgebraicCycle.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

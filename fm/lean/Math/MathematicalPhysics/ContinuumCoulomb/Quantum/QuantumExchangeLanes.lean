@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLaneSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumExchangeRoutes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLaneSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumExchangeRoutes
 
 namespace OAI
 

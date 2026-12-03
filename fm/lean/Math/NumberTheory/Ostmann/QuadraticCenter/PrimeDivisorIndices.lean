@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.PrimeSubsetSieve
-import number_theory.ostmann.supply.WeightedMultiplierSupply
+import NumberTheory.Ostmann.Supply.PrimeSubsetSieve
+import NumberTheory.Ostmann.Supply.WeightedMultiplierSupply
 
 namespace OAI
 

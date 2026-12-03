@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ResidualLowerCentralLayers
-import group_theory.polycyclic_recognition.algebra.RelativeNilpotentExtension
+import GroupTheory.PolycyclicRecognition.Algebra.ResidualLowerCentralLayers
+import GroupTheory.PolycyclicRecognition.Algebra.RelativeNilpotentExtension
 
 namespace OAI
 

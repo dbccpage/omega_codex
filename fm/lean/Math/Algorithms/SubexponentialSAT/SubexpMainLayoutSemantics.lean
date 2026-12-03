@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLayoutData
-import algorithms.subexponential_sat.SubexpNumericRowCache
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLayoutData
+import Algorithms.SubexponentialSAT.SubexpNumericRowCache
 
 namespace OAI.Algorithms
 

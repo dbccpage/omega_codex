@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.StrongRowDefect
+import Analysis.BoundedHochschild.StrongRowDefect
 
 namespace OAI
 

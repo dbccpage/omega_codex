@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ExistsDiameterCoverOfHausdorffZero
+import Geometry.Perimeter.Regularity.ExistsDiameterCoverOfHausdorffZero
 
 namespace OAI
 

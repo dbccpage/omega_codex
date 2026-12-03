@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedSourceCall
-import computability.border_vnp.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalIssuedSourceCall
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
 
 /-! # Native issuance through the positive scheduler's actual dispatch table -/
 

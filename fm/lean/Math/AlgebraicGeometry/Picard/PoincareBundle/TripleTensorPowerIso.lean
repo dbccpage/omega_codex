@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Gluing
 
 /-! # Triple Tensor Power Iso -/
 

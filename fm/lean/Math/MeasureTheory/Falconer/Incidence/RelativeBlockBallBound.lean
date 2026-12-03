@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockPrefixBallBound
-import measure_theory.falconer.geometry.RelativePrefixBallBound
+import MeasureTheory.Falconer.Incidence.BlockPrefixBallBound
+import MeasureTheory.Falconer.Geometry.RelativePrefixBallBound
 
 namespace OAI
 

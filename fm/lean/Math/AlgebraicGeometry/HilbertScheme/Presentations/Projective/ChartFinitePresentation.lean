@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicHomogeneousCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ChartPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicHomogeneousCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ChartPresentation
 
 /-! # Chart Finite Presentation -/
 

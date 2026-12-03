@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorLocalIncidence
-import three_flat.diagonal.ShrinkGraph
+import ThreeFlat.Diagonal.CompressorLocalIncidence
+import ThreeFlat.Diagonal.ShrinkGraph
 
 namespace OAI
 /-! # Building sorted incoming and outgoing slot lists by a bounded local scan

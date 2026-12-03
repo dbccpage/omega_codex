@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallPlaneGroups
-import algebraic_geometry.hodge_conjecture.theta_cycle.SplitPlaneElimination
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallPlaneGroups
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SplitPlaneElimination
 
 /-! # Ball Perfect -/
 

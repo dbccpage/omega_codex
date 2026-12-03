@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedOperandWordRoom
-import hierarchy.DescentRetainedOperandCounts
-import hierarchy.DescentResetRankCalendar
-import hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentNamedOperandWordRoom
+import Hierarchy.DescentRetainedOperandCounts
+import Hierarchy.DescentResetRankCalendar
+import Hierarchy.DescentOccurrenceAllowance
 
 namespace OAI
 /-! Word room for the retained operand, its native donor and both argument rectangles at a reset. -/

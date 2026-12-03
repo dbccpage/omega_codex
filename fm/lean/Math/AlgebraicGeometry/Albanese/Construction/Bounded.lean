@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.CommonRefinement
-import algebraic_geometry.albanese.construction.MaximalRefinement
-import algebraic_geometry.albanese.construction.Trivial
+import AlgebraicGeometry.Albanese.Construction.CommonRefinement
+import AlgebraicGeometry.Albanese.Construction.MaximalRefinement
+import AlgebraicGeometry.Albanese.Construction.Trivial
 
 /-! # Bounded -/
 

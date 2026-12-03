@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.DilationMRT
-import number_theory.two_point.bounds.SmoothWindowBound
+import NumberTheory.TwoPoint.Bounds.DilationMRT
+import NumberTheory.TwoPoint.Bounds.SmoothWindowBound
 
 namespace OAI
 

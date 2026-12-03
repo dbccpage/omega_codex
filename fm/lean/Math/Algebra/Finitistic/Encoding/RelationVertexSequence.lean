@@ -1,6 +1,6 @@
-import algebra.finitistic.encoding.RelationVertexCoordinates
-import algebra.finitistic.localization.FiniteSumTransport
-import algebra.finitistic.rectification.SourceFiltrationComplex
+import Algebra.Finitistic.Encoding.RelationVertexCoordinates
+import Algebra.Finitistic.Localization.FiniteSumTransport
+import Algebra.Finitistic.Rectification.SourceFiltrationComplex
 
 namespace OAI
 noncomputable section

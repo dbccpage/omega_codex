@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ContinuousInnerDerivations
-import number_theory.arithmetic_groups.lattices.bracket.ExponentialEquiv
-import number_theory.arithmetic_groups.lattices.ZeroSetLocalOrbit
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousInnerDerivations
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.ExponentialEquiv
+import NumberTheory.ArithmeticGroups.Lattices.ZeroSetLocalOrbit
 
 /-! # Killing Bracket Local Rigidity -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMMessageBounds
-import computability.vpvnp.RAMSerialization
-import computability.vpvnp.RAMSharedFields
-import computability.vpvnp.RAMTranscript
+import Computability.VPVNP.RAMMessageBounds
+import Computability.VPVNP.RAMSerialization
+import Computability.VPVNP.RAMSharedFields
+import Computability.VPVNP.RAMTranscript
 
 /-!
 # Parsimonious transcripts over individual shared bits

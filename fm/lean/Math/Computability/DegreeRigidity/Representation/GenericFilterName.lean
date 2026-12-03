@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.GroundInclusion
+import Computability.DegreeRigidity.Representation.GroundInclusion
 
 namespace OAI
 

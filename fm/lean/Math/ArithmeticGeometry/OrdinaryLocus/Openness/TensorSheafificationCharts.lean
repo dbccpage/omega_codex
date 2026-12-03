@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleEvaluation
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleEvaluation
 
 /-! # Tensor Sheafification Charts -/
 

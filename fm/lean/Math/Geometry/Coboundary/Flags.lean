@@ -1,4 +1,4 @@
-import combinatorics.coboundary.Cosets
+import Combinatorics.Coboundary.Cosets
 
 namespace OAI
 

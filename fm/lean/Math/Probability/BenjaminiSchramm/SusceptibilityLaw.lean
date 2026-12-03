@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.SusceptibilityDerivative
-import probability.benjamini_schramm.CriticalSusceptibility
-import probability.benjamini_schramm.ReciprocalGrowth
+import Probability.BenjaminiSchramm.SusceptibilityDerivative
+import Probability.BenjaminiSchramm.CriticalSusceptibility
+import Probability.BenjaminiSchramm.ReciprocalGrowth
 
 namespace OAI
 

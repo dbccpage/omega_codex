@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticImplicitBias
+import Probability.InvariantIsing.Magnetic.MagneticImplicitBias
 
 namespace OAI
 

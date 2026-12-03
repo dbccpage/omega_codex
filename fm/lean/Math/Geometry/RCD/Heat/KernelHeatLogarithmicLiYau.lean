@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelHeatLogarithmicEquation
-import geometry.rcd.heat.HeatLiYauParameter
+import Geometry.RCD.Heat.KernelHeatLogarithmicEquation
+import Geometry.RCD.Heat.HeatLiYauParameter
 
 namespace OAI
 

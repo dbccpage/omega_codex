@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CanonicalWordProgram
-import algorithms.subexponential_sat.BinaryPrograms
-import algorithms.subexponential_sat.ProgramFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CanonicalWordProgram
+import Algorithms.SubexponentialSAT.BinaryPrograms
+import Algorithms.SubexponentialSAT.ProgramFrames
 
 /-! A fixed finite binary accumulator with actual source traces and local prefixSteps bounds. -/
 

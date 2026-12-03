@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SymbolicCost
-import algorithms.subexponential_sat.SubexpLiftRing
-import algorithms.subexponential_sat.SubexpQuarticRing
-import algorithms.subexponential_sat.SubexpPreparedQuartic
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SymbolicCost
+import Algorithms.SubexponentialSAT.SubexpLiftRing
+import Algorithms.SubexponentialSAT.SubexpQuarticRing
+import Algorithms.SubexponentialSAT.SubexpPreparedQuartic
 
 namespace OAI.Algorithms
 

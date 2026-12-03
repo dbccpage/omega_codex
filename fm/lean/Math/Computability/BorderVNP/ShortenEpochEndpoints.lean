@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochPlacement
-import computability.border_vnp.ShortenEpochBins
+import Computability.BorderVNP.ShortenEpochPlacement
+import Computability.BorderVNP.ShortenEpochBins
 
 /-!
 # Endpoint tolerance inside direction and position bins

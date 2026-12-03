@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshPieceExecution
+import Computability.NearSquareRoot.PhysicalWalshPieceExecution
 
 /-! # Uniform size bounds for the rounded Walsh-piece trajectory
 

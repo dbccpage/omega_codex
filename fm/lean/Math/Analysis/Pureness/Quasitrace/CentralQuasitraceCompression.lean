@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.ComplexQuasitraceBounds
-import analysis.pureness.quasitrace.ComplexQuasitracePullback
+import Analysis.Pureness.Quasitrace.ComplexQuasitraceBounds
+import Analysis.Pureness.Quasitrace.ComplexQuasitracePullback
 import Mathlib.Analysis.CStarAlgebra.Projection
 
 namespace OAI

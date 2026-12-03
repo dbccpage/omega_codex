@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarGlobalTests
-import hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProtocolRAMCalendarGlobalTests
+import Hierarchy.ProtocolRAMCalendarBoot
 
 namespace OAI
 /-! # Placing all finite-mesh score tables in the original finite header -/

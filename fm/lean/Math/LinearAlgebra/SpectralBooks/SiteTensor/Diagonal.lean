@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TensorSemiring
-import linear_algebra.spectral_books.site_tensor.DiagonalRaw
+import LinearAlgebra.SpectralBooks.TensorSemiring
+import LinearAlgebra.SpectralBooks.SiteTensor.DiagonalRaw
 import Mathlib.Data.Fintype.Option
 
 /-! # Natural numbers in the tensor semiring -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.Volterra
+import Combinatorics.TriangleRemoval.Stability.Volterra
 
 namespace OAI
 

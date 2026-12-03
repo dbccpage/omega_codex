@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorNative
-import computability.near_square_root.PhysicalWalshXorSquare
-import computability.near_square_root.PhysicalWalshXorGateCommand
-import computability.near_square_root.PhysicalWalshXorDuskCommand
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorNative
+import Computability.NearSquareRoot.PhysicalWalshXorSquare
+import Computability.NearSquareRoot.PhysicalWalshXorGateCommand
+import Computability.NearSquareRoot.PhysicalWalshXorDuskCommand
 
 /-! # Compiling a family of named native gates for the large Walsh interior -/
 

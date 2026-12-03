@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.AffineGeneratorIntegrability
+import GroupTheory.SimpleAmenable.RandomFields.AffineGeneratorIntegrability
 
 namespace OAI
 

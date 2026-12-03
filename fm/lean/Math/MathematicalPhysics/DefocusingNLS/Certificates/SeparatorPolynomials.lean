@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.SeparatorArithmetic
+import MathematicalPhysics.DefocusingNLS.Certificates.SeparatorArithmetic
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Algebra.Polynomial.Coeff
 

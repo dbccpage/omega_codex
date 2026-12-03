@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.HaarCornerLetters
-import analysis.kadison_similarity.tensor.TensorHeadSlices
+import Analysis.KadisonSimilarity.FreeProduct.HaarCornerLetters
+import Analysis.KadisonSimilarity.Tensor.TensorHeadSlices
 
 namespace OAI
 

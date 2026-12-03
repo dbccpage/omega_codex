@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
-import algorithms.subexponential_sat.subexp.BlockZeroProgram
-import algorithms.subexponential_sat.subexp.SelectorMapProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.Subexp.BlockZeroProgram
+import Algorithms.SubexponentialSAT.Subexp.SelectorMapProgram
 
 namespace OAI.Algorithms
 

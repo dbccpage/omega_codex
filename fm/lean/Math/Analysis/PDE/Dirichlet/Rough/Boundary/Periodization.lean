@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.ShiftGeometry
-import analysis.calculus.smooth_extension.periodic.TangentPeriodization
+import Analysis.PDE.Dirichlet.Rough.Boundary.ShiftGeometry
+import Analysis.Calculus.SmoothExtension.Periodic.TangentPeriodization
 
 noncomputable section
 open Set Filter Metric

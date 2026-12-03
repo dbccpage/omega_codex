@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.PackedLocatedFrozenRoutingShape
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.PackedLocatedFrozenRoutingShape
 
 /-! # The two appended banks of the calendar gate table -/
 

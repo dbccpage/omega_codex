@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.ProjectiveAmbientNaturality
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.DegreeLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.ProjectiveAmbientNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.DegreeLocus
 
 /-! # Bounded Polynomial Family -/
 

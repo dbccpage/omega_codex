@@ -1,6 +1,6 @@
-import computability.border_vnp.Diagonal
-import computability.border_vnp.ResiduePinsBasis
-import computability.border_vnp.ResidueFourierCount
+import Computability.BorderVNP.Diagonal
+import Computability.BorderVNP.ResiduePinsBasis
+import Computability.BorderVNP.ResidueFourierCount
 
 /-!
 # One residue entry per expanded contraction assignment

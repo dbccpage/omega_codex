@@ -1,4 +1,4 @@
-import combinatorics.crossing.OrderedExteriorPaths
+import Combinatorics.Crossing.OrderedExteriorPaths
 
 namespace OAI
 

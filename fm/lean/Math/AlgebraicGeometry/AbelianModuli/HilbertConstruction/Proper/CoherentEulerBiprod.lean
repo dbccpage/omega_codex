@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CohomologyEulerAdditivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.BinaryBiproduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CohomologyEulerAdditivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.BinaryBiproduct
 
 /-! # Coherent Euler Biprod -/
 

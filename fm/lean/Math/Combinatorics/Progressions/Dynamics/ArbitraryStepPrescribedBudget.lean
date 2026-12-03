@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.lattices.StrideSelectedResidueBadProduct
+import Combinatorics.Progressions.Lattices.StrideSelectedResidueBadProduct
 
 namespace OAI
 

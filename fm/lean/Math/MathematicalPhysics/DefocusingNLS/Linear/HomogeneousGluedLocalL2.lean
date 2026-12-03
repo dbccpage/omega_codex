@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedOriginRegularity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedOriginRegularity
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

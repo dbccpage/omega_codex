@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallPartSizes
+import NumberTheory.CubicMoment.Estimates.SmallPartSizes
 
 namespace OAI
 

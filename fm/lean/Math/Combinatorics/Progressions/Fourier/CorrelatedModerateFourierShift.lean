@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCorrelatedModeratePlateau
-import combinatorics.progressions.sampling.ForecastModerateWeightedSite
+import Combinatorics.Progressions.Estimates.AllocatedCorrelatedModeratePlateau
+import Combinatorics.Progressions.Sampling.ForecastModerateWeightedSite
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DiagonalRegroupingRootCorrection
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingRootCorrection
 
 namespace OAI
 

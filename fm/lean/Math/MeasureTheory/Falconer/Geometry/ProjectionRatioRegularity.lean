@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionRatioGeometry
-import measure_theory.falconer.estimates.ScalarRatioFamily
+import MeasureTheory.Falconer.Geometry.ProjectionRatioGeometry
+import MeasureTheory.Falconer.Estimates.ScalarRatioFamily
 
 namespace OAI
 

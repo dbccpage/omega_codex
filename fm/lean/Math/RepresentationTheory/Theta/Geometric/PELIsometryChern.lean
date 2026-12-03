@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.reference.MarkedChernIsometry
+import RepresentationTheory.Theta.Geometric.Reference.MarkedChernIsometry
 
 /-! # PEL Isometry Chern -/
 

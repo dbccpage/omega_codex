@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionSwapAverage
+import Analysis.KadisonKastler.ProjectionSwapAverage
 
 namespace OAI
 

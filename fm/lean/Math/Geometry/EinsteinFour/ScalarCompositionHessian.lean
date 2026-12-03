@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarL4ProductConvergence
+import Geometry.EinsteinFour.ScalarL4ProductConvergence
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

@@ -1,7 +1,7 @@
-import hierarchy.DescentScalarOwnerEvidence
-import hierarchy.DescentScalarActorPublisherROM
-import hierarchy.DescentGroupPeerOrder
-import hierarchy.DescentIssuedOwnerBoard
+import Hierarchy.DescentScalarOwnerEvidence
+import Hierarchy.DescentScalarActorPublisherROM
+import Hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentIssuedOwnerBoard
 
 namespace OAI
 /-! # The actor publisher consumes the old owner board and its issued six headed rows -/

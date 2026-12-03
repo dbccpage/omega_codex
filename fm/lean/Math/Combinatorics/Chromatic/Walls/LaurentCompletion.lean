@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutationCoordinates
-import combinatorics.chromatic.graded_algebra.RationalRegrade
-import combinatorics.chromatic.graded_algebra.BiRegrade
+import Combinatorics.Chromatic.GradedAlgebra.MutationCoordinates
+import Combinatorics.Chromatic.GradedAlgebra.RationalRegrade
+import Combinatorics.Chromatic.GradedAlgebra.BiRegrade
 
 namespace OAI
 

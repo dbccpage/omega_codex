@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.UnionEntryFormula
+import SetTheory.PartitionPrinciple.Definability.UnionEntryFormula
 
 namespace OAI
 

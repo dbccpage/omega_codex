@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LipschitzL2Density
+import Analysis.RieszRectifiability.Kernel.LipschitzL2Density
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.measure.OptimalTimeLawSupported
-import geometry.weak_hessian.transport.OptimalPlansShort
+import Geometry.WeakHessian.Measure.OptimalTimeLawSupported
+import Geometry.WeakHessian.Transport.OptimalPlansShort
 
 namespace OAI
 

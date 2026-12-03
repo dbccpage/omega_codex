@@ -1,4 +1,4 @@
-import analysis.modular_theory.CornerTensorBound
+import Analysis.ModularTheory.CornerTensorBound
 
 namespace OAI
 

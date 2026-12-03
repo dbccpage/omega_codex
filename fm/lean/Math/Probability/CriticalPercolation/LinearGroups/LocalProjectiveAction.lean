@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_topology.LocalProjectiveTopology
-import probability.critical_percolation.product_measure.CompactInvariantMeasure
+import Probability.CriticalPercolation.GraphTopology.LocalProjectiveTopology
+import Probability.CriticalPercolation.ProductMeasure.CompactInvariantMeasure
 
 namespace OAI
 

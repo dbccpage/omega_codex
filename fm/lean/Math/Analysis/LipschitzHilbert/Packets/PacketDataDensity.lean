@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketLatticeData
-import analysis.lipschitz_hilbert.packets.SourceDensityPacketGeometry
-import analysis.lipschitz_hilbert.trees.SourceTreeDensityTerm
-import analysis.lipschitz_hilbert.geometry.SourceShortTreeOverlap
+import Analysis.LipschitzHilbert.Packets.PacketLatticeData
+import Analysis.LipschitzHilbert.Packets.SourceDensityPacketGeometry
+import Analysis.LipschitzHilbert.Trees.SourceTreeDensityTerm
+import Analysis.LipschitzHilbert.Geometry.SourceShortTreeOverlap
 
 namespace OAI
 

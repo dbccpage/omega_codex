@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.jet_estimates.TensorTerm
-import probability.log_concave.complexity.PolynomialBudget
-import probability.log_concave.sampling.FinSnocSlots
+import Probability.LogConcave.JetEstimates.TensorTerm
+import Probability.LogConcave.Complexity.PolynomialBudget
+import Probability.LogConcave.Sampling.FinSnocSlots
 
 namespace OAI
 

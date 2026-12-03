@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Algebra.Hom
-import algebra.finitistic.localization.OddDouble
+import Algebra.Finitistic.Localization.OddDouble
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.finiteness.RationalRootCoreHomology
-import group_theory.polycyclic_recognition.finiteness.FiniteDimensionHomology
-import group_theory.polycyclic_recognition.finiteness.TrivialGroupDuality
-import group_theory.polycyclic_recognition.finiteness.DimensionFromRegularCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalRootCoreHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteDimensionHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.TrivialGroupDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.DimensionFromRegularCohomology
 
 namespace OAI
 

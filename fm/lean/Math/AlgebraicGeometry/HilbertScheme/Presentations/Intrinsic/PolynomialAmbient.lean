@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialInclusion
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Functor
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialInclusion
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Functor
 
 /-! # Polynomial Ambient -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.InvariantMeanGenerators
-import group_theory.thompson.FiniteAverage
+import GroupTheory.PolycyclicRecognition.Analysis.InvariantMeanGenerators
+import GroupTheory.Thompson.FiniteAverage
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import Mathlib.Analysis.SpecificLimits.Basic
 

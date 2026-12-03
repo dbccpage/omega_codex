@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.HighRankContext
-import combinatorics.sharp_ramsey.selection.LiveFamilies
+import Combinatorics.SharpRamsey.Marking.HighRankContext
+import Combinatorics.SharpRamsey.Selection.LiveFamilies
 
 namespace OAI
 

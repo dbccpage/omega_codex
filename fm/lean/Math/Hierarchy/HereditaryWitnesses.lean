@@ -1,5 +1,5 @@
-import hierarchy.FixedWitnessTransfer
-import hierarchy.WitnessSubgraphs
+import Hierarchy.FixedWitnessTransfer
+import Hierarchy.WitnessSubgraphs
 
 namespace OAI
 /-! # Fitting each fixed path and tree inside the explicit witness family -/

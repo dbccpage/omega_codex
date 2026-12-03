@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.Projection
-import algebraic_geometry.divisors.line_bundles.integral.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.Projection
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberGenericPoint
 import Mathlib.AlgebraicGeometry.AffineSpace
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.Algebra.MvPolynomial.Equiv

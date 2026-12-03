@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.BaseSectionVectorChange
-import algebraic_geometry.cycle_class.thom.section.BaseRestriction
-import algebraic_geometry.cycle_class.thom.regular.SequenceTailChange
-import algebraic_geometry.cycle_class.thom.normalization.GoodSmoothMap
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionVectorChange
+import AlgebraicGeometry.CycleClass.Thom.Section.BaseRestriction
+import AlgebraicGeometry.CycleClass.Thom.Regular.SequenceTailChange
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GoodSmoothMap
 
 /-! # Stalk Map -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicSubmodule
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicSubmodule
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.Algebra.Exact.Basic
 

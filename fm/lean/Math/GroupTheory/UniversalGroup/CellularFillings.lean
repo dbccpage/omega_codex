@@ -1,4 +1,4 @@
-import group_theory.universal_group.CellularChains
+import GroupTheory.UniversalGroup.CellularChains
 
 namespace OAI
 

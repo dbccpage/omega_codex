@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealFieldTheorem
-import representation_theory.weil.local.ComplexFieldTheorem
+import RepresentationTheory.Weil.Local.RealFieldTheorem
+import RepresentationTheory.Weil.Local.ComplexFieldTheorem
 
 /-! # Archimedean Theorem -/
 

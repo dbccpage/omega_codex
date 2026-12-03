@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.BlendedDensityCompact
-import geometry.surface_immersion.geometry.DensityNormalizedPath
+import Geometry.SurfaceImmersion.Geometry.BlendedDensityCompact
+import Geometry.SurfaceImmersion.Geometry.DensityNormalizedPath
 
 namespace OAI
 

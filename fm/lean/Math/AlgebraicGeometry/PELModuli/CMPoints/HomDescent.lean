@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComplexComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComplexComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Hom Descent -/
 

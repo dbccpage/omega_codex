@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamUnit
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamUnit
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamFiniteness
 
 /-! # De Rham Cech Unit -/
 

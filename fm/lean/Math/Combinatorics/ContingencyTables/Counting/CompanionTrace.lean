@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionMinMass
-import combinatorics.contingency_tables.counting.CompanionConcentration
-import combinatorics.contingency_tables.transport.TraceBounds
+import Combinatorics.ContingencyTables.Counting.CompanionMinMass
+import Combinatorics.ContingencyTables.Counting.CompanionConcentration
+import Combinatorics.ContingencyTables.Transport.TraceBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsNormalize
-import number_theory.ostmann.arithmetic.HistorySmoothWeightSourceXi
-import number_theory.ostmann.conclusion.Scales
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsNormalize
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightSourceXi
+import NumberTheory.Ostmann.Conclusion.Scales
 
 namespace OAI
 

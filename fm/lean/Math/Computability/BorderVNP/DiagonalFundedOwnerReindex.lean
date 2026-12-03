@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNativeDemandCableCast
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.PackedNativeDemandCableCast
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
 
 /-! # Original ownership on the native report's reindexed cable directory -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterConstructedRanges
-import number_theory.ostmann.construction.PrimeLogLogIntervalMass
+import NumberTheory.Ostmann.Characters.CharacterConstructedRanges
+import NumberTheory.Ostmann.Construction.PrimeLogLogIntervalMass
 
 namespace OAI
 

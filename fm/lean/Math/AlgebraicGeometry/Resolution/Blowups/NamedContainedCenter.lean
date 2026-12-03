@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.modeled.ContainedHypersurfaceCenter
+import AlgebraicGeometry.Resolution.Blowups.Modeled.ContainedHypersurfaceCenter
 
 /-! # Named Contained Center -/
 

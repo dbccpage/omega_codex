@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.CurveZeroEuler
-import number_theory.pi_exponent.polynomials.FrameCoefficients
+import NumberTheory.PiExponent.Cohomology.CurveZeroEuler
+import NumberTheory.PiExponent.Polynomials.FrameCoefficients
 
 namespace OAI
 

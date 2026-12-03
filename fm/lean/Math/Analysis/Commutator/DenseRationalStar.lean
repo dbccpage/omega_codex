@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CountablyGeneratedCStar
+import Analysis.Commutator.CountablyGeneratedCStar
 
 namespace OAI
 

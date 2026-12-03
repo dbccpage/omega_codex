@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.BitStackPowers
-import computability.quantum_factoring.ExpressionPowerEmission
+import Computability.QuantumFactoring.BitStackPowers
+import Computability.QuantumFactoring.ExpressionPowerEmission
 
 namespace OAI
 

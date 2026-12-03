@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianEntropyEvent
+import Analysis.FreeEntropy.GaussianEntropyEvent
 
 namespace OAI
 

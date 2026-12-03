@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialTimeEigenpair
-import mathematical_physics.defocusing_nls.profile.RadialTimeBounds
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTimeEigenpair
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTimeBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
 
 namespace OAI
 

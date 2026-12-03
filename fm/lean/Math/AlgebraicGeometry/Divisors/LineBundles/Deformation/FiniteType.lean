@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.GenericFiber
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiber
 
 /-! # Finite Type -/
 

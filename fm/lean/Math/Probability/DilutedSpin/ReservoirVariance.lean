@@ -1,4 +1,4 @@
-import probability.diluted_spin.ConvexBounds
+import Probability.DilutedSpin.ConvexBounds
 
 namespace OAI
 

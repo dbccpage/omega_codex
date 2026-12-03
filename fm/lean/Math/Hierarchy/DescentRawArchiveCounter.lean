@@ -1,5 +1,5 @@
-import hierarchy.DescentRawGeometryStore
-import hierarchy.DescentIssuedEdgeCounter
+import Hierarchy.DescentRawGeometryStore
+import Hierarchy.DescentIssuedEdgeCounter
 
 namespace OAI
 /-! # Carry the private-bit register across the actual issued native field publisher -/

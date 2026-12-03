@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimaryConvolutionEnergy
-import number_theory.cubic_moment.estimates.PrimePowerMoments
-import number_theory.cubic_gram.InnerExtension
+import NumberTheory.CubicMoment.Estimates.PrimaryConvolutionEnergy
+import NumberTheory.CubicMoment.Estimates.PrimePowerMoments
+import NumberTheory.CubicGram.InnerExtension
 
 namespace OAI
 

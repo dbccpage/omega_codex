@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.Reflection
-import information_theory.quantum_circuit.Polynomial
+import InformationTheory.QuantumCircuit.Reflection
+import InformationTheory.QuantumCircuit.Polynomial
 
 namespace OAI
 

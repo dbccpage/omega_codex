@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernLuGradient
-import geometry.prescribed_ricci.KahlerGradientEnergy
-import geometry.prescribed_ricci.ChernLuConnection
-import geometry.prescribed_ricci.GlobalKahlerEnergy
-import geometry.prescribed_ricci.KaehlerLogTrace
+import Geometry.PrescribedRicci.ChernLuGradient
+import Geometry.PrescribedRicci.KahlerGradientEnergy
+import Geometry.PrescribedRicci.ChernLuConnection
+import Geometry.PrescribedRicci.GlobalKahlerEnergy
+import Geometry.PrescribedRicci.KaehlerLogTrace
 
 namespace OAI
 

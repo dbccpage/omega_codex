@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.path.Ellipticity
-import analysis.pde.dirichlet.LogGradientBound
-import analysis.pde.dirichlet.CompactInterior
+import Analysis.PDE.Dirichlet.Path.Ellipticity
+import Analysis.PDE.Dirichlet.LogGradientBound
+import Analysis.PDE.Dirichlet.CompactInterior
 
 open Set Module Metric
 open scoped Matrix ComplexOrder

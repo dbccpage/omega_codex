@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.PaperContinuousCorrection
+import NumberTheory.Jacobsthal.Analysis.PaperContinuousCorrection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationSharedBitPhase
-import computability.vpvnp.PairTerminalGatherGeometry
+import Computability.VPVNP.PairSimulationSharedBitPhase
+import Computability.VPVNP.PairTerminalGatherGeometry
 
 /-!
 # Wire assignments of the terminal scan in a nomination trace

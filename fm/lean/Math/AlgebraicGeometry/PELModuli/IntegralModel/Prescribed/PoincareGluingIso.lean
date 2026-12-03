@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPoincare
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.DescentGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.DescentGluing
 
 /-! # Poincare Gluing Iso -/
 
